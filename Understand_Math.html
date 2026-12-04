@@ -4148,7 +4148,7 @@ LESSONS.push(
   objectives: [
     T(`Read and simplify ratios like 2 : 3.`, `قراءة النسب مثل ٢ : ٣ وتبسيطها.`),
     T(`Solve proportions by scaling or cross-multiplying.`, `حل التناسبات بالتكبير أو بالضرب التبادلي.`),
-    T(`Recognise direct proportion: double one, double the other.`, `تمييز التناسب الطردي: ضاعف أحدهما يتضاعف الآخر.`)
+    T(`Distinguish direct and inverse proportion using a constant quotient or product.`, `تمييز التناسب الطردي والعكسي بمقارنة خارج القسمة أو حاصل الضرب.`)
   ],
   blocks: [
     { t: 'h', text: T(`Start with a real situation`, `لنبدأ بموقف من الواقع`) },
@@ -4175,6 +4175,26 @@ LESSONS.push(
       T(`Two towns 6 cm apart on the map are $6 × 500 = 3000$ m = 3 km apart.`, `بلدتان بينهما ٦ سم على الخريطة تفصلهما $6 × 500 = 3000$ م = ٣ كم.`) ] },
     { t: 'visual', kind: 'barmodel', total: 35, parts: 5, shade: 2, partLabel: `7`, totalLabel: T(`35 cups in total`, `٣٥ كوباً في المجموع`), shadeLabel: T(`lemon: 2 parts = 14`, `الليمون: جزآن = ١٤`), color: '#f59e0b',
       caption: T(`Split 35 cups in the ratio 2 : 3: each of the 5 parts is 7 cups.`, `قسّم ٣٥ كوباً بنسبة ٢ : ٣: كل جزء من الأجزاء الخمسة ٧ أكواب.`) },
+    { t: 'h', text: T(`Direct and inverse proportion`, `التناسب الطردي والعكسي`) },
+    { t: 'table', head: [T(`Relationship`, `العلاقة`), T(`What stays constant?`, `ما الذي يبقى ثابتاً؟`), T(`If x doubles`, `إذا تضاعف x`)],
+      rows: [
+        [T(`Direct: $y = kx$`, `طردي: $y = kx$`), T(`Quotient $[[y|x]] = k$`, `خارج القسمة $[[y|x]] = k$`), T(`y doubles`, `يتضاعف y`)],
+        [T(`Inverse: $y = [[k|x]]$`, `عكسي: $y = [[k|x]]$`), T(`Product $xy = k$`, `حاصل الضرب $xy = k$`), T(`y halves`, `يصبح y نصف قيمته`)] ],
+      caption: T(`Compare the two rules for positive quantities.`, `مقارنة بين نوعَي التناسب عندما تكون الكميتان موجبتين.`) },
+    { t: 'example', title: T(`Direct proportion: buying oranges`, `تناسب طردي: شراء البرتقال`), steps: [
+      T(`At a fixed price per kilogram, 3 kg of oranges cost 18 riyals. What do 5 kg cost?`, `إذا كان سعر الكيلوغرام ثابتاً وكان ثمن ٣ كغ من البرتقال ١٨ ريالاً، فكم ثمن ٥ كغ؟`),
+      T(`Divide the cost by the weight to find the constant price: $18 ÷ 3 = 6$ riyals per kilogram.`, `اقسم الثمن على الوزن لإيجاد السعر الثابت: $18 ÷ 3 = 6$ ريالات لكل كيلوغرام.`),
+      T(`Multiply the unit price by 5: $5 × 6 = 30$ riyals.`, `اضرب سعر الكيلوغرام في ٥: $5 × 6 = 30$ ريالاً.`) ] },
+    { t: 'example', title: T(`Inverse proportion: speed and travel time`, `تناسب عكسي: السرعة وزمن الرحلة`), steps: [
+      T(`A driver covers 240 km in 4 hours at 60 km/h. How long would the same trip take at 80 km/h?`, `قطع سائق ٢٤٠ كم في ٤ ساعات بسرعة ٦٠ كم/ساعة. كم تستغرق الرحلة نفسها بسرعة ٨٠ كم/ساعة؟`),
+      T(`Speed × time equals the fixed distance. Write $60 × 4 = 80 × t$.`, `حاصل ضرب السرعة في الزمن يساوي المسافة الثابتة. نكتب $60 × 4 = 80 × t$.`),
+      T(`Divide the distance by the new speed: $t = 240 ÷ 80 = 3$ hours.`, `اقسم المسافة على السرعة الجديدة: $t = 240 ÷ 80 = 3$ ساعات.`) ] },
+    { t: 'example', title: T(`Inverse proportion: sharing a fixed amount`, `تناسب عكسي: تقسيم كمية ثابتة`), steps: [
+      T(`Share 24 dates equally among 4 people. Each receives $24 ÷ 4 = 6$ dates.`, `وزّع ٢٤ تمرة بالتساوي على ٤ أشخاص. يحصل كل شخص على $24 ÷ 4 = 6$ تمرات.`),
+      T(`Double the group to 8 people. Each receives $24 ÷ 8 = 3$ dates, half as many as before.`, `ضاعف عدد الأشخاص إلى ٨. يحصل كل شخص على $24 ÷ 8 = 3$ تمرات، أي نصف نصيبه السابق.`),
+      T(`In both cases, people × dates per person = 24.`, `في الحالتين، حاصل ضرب عدد الأشخاص في نصيب كل شخص يساوي ٢٤.`) ] },
+    { t: 'why', text: T(`One quantity falling as the other rises is a clue. Check the product to confirm inverse proportion. For example, $x = 1, 2, 3$ and $y = 5, 4, 3$ give products 5, 8 and 9, so the relationship fails that test.`,
+      `انخفاض إحدى الكميتين عند زيادة الأخرى مجرد مؤشر. للتحقق من التناسب العكسي، احسب حاصل الضرب. مثلاً إذا كانت قيم $x$ هي ١، ٢، ٣ وقيم $y$ المناظرة هي ٥، ٤، ٣، فإن نواتج الضرب هي ٥، ٨، ٩. ولأنها غير ثابتة، فالعلاقة ليست تناسباً عكسياً.`) },
     { t: 'mistake', wrong: T(`To keep 2 : 3 when adding 2 cups of lemon, add 2 cups of water too (4 : 5).`, `للحفاظ على ٢ : ٣ عند إضافة كوبين من الليمون، أضف كوبين من الماء أيضاً (٤ : ٥).`), right: T(`Multiply, don't add: 4 cups of lemon need 6 cups of water.`, `اضرب ولا تجمع: ٤ أكواب ليمون تحتاج إلى ٦ أكواب ماء.`),
       why: T(`4 : 5 is a different mixture ($[[4|5]] ≠ [[2|3]]$); proportion means scaling both parts by the same factor.`, `٤ : ٥ خليط مختلف ($[[4|5]] ≠ [[2|3]]$)؛ والتناسب يعني تكبير الجزأين بالعامل نفسه.`) },
     { t: 'apply', items: [
@@ -4187,10 +4207,16 @@ LESSONS.push(
       explain: T(`Multiply both parts by 3: $9 : 12$.`, `اضرب الجزأين في ٣: $9 : 12$.`) },
     { t: 'num', q: T(`5 notebooks cost 30. How much do 8 notebooks cost?`, `٥ دفاتر ثمنها ٣٠. كم ثمن ٨ دفاتر؟`), answer: 48, tol: 0,
       solution: T(`One costs $30 ÷ 5 = 6$, so 8 cost $8 × 6 = 48$.`, `الدفتر الواحد $30 ÷ 5 = 6$، إذن ٨ دفاتر $8 × 6 = 48$.`) },
+    { t: 'num', q: T(`Three identical taps fill a tank in 12 minutes. How many minutes would four take if all taps run at the same steady rate?`,
+      `تملأ ٣ صنابير متماثلة خزاناً في ١٢ دقيقة. كم دقيقة تستغرق ٤ صنابير إذا كان معدل تدفّق كل صنبور ثابتاً ومساوياً للآخر؟`), answer: 9, tol: 0,
+      solution: T(`For the same tank, taps × minutes stays constant. Solve $3 × 12 = 4t$ to get $t = 9$ minutes.`,
+        `للخزان نفسه، يبقى حاصل ضرب عدد الصنابير في الزمن ثابتاً. بحل $3 × 12 = 4t$ نحصل على $t = 9$ دقائق.`) },
     { t: 'summary', items: [
       T(`A ratio $a : b$ compares quantities; equal ratios mean the same mix.`, `النسبة $a : b$ تقارن بين كميات، والنسب المتساوية تعني الخليط نفسه.`),
       T(`Solve proportions by scaling or cross-multiplying: $a × d = b × c$.`, `حل التناسبات بالتكبير أو الضرب التبادلي: $a × d = b × c$.`),
-      T(`Direct proportion: $y = kx$, a straight line through 0.`, `التناسب الطردي: $y = kx$، خط مستقيم يمر بالصفر.`) ] }
+      T(`Direct proportion: $y = kx$, a straight line through 0.`, `التناسب الطردي: $y = kx$، خط مستقيم يمر بالصفر.`),
+      T(`Inverse proportion: $xy = k$; multiplying one quantity by a factor divides the other by that factor.`,
+        `التناسب العكسي: $xy = k$؛ إذا ضربت إحدى الكميتين في عامل، تُقسم الأخرى على العامل نفسه.`) ] }
   ],
   refs: [
     { title: `OpenStax, Prealgebra 2e, Section 6.5: Solve Proportions and their Applications`, url: `https://openstax.org/books/prealgebra-2e/pages/6-5-solve-proportions-and-their-applications`, note: T(`proportions, unit rates and applications`, `التناسبات ومعدلات الوحدة والتطبيقات`) },
