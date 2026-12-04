@@ -2563,7 +2563,7 @@ LESSONS.push(
   title: T(`Mean, median and spread`, `المتوسط والوسيط والتشتت`),
   question: T(`What is a "typical" value, and why is the average salary often misleading?`, `ما القيمة «النموذجية»؟ ولماذا يكون متوسط الرواتب مضللاً في كثير من الأحيان؟`),
   objectives: [
-    T(`Compute mean, median and mode.`, `حساب المتوسط الحسابي والوسيط والمنوال.`),
+    T(`Read a frequency table and compute mean, median and mode.`, `قراءة جدول التكرار وحساب المتوسط الحسابي والوسيط والمنوال.`),
     T(`Measure spread with range and standard deviation.`, `قياس التشتت بالمدى والانحراف المعياري.`),
     T(`Choose the right summary for the data.`, `اختيار المقياس المناسب للبيانات.`)
   ],
@@ -2577,11 +2577,32 @@ LESSONS.push(
                       `متوسط كل منهما ١٠ نقاط، لذا لا يميّز **المتوسط** وحده بينهما. ويبيّن **الوسيط** أن مباراة حسن النموذجية ٦ نقاط فقط، ويبيّن **المدى** مقدار تذبذب نتائجه. ولوصف البيانات نحتاج إلى مقياس للمركز **و**مقياس للتشتت.`) },
     { t: 'visual', kind: 'chart', max: 20, items: [{ label: T(`Ali, lowest`, `علي، الأدنى`), value: 9, color: '#0d9488' }, { label: T(`Ali, highest`, `علي، الأعلى`), value: 11, color: '#0d9488' }, { label: T(`Hassan, lowest`, `حسن، الأدنى`), value: 2, color: '#e11d48' }, { label: T(`Hassan, highest`, `حسن، الأعلى`), value: 20, color: '#e11d48' }],
       caption: T(`Same average (10), very different spread.`, `المتوسط نفسه (١٠)، والتشتت مختلف جداً.`) },
+    { t: 'h', text: T(`Start with the basics`, `أساسيات الإحصاء الوصفي`) },
+    { t: 'p', text: T(`Suppose six students record how many books they read last month: 6, 2, 10, 4, 2, 6. Each student's count is an **observation**. The number of books read is the **variable**. The **frequency** of a value is how many times it occurs.`,
+      `سجّل ستة طلاب عدد الكتب التي قرؤوها الشهر الماضي: ٦، ٢، ١٠، ٤، ٢، ٦. عدد كتب كل طالب هو **مشاهدة**. وعدد الكتب المقروءة هو **المتغير**. أما **تكرار** القيمة فهو عدد مرات ظهورها.`) },
+    { t: 'table', head: [T(`Books read`, `عدد الكتب المقروءة`), `2`, `4`, `6`, `10`],
+      rows: [[T(`Frequency`, `التكرار`), `2`, `1`, `2`, `1`]],
+      caption: T(`The frequencies add up to six observations.`, `مجموع التكرارات يساوي ست مشاهدات.`) },
+    { t: 'example', title: T(`Four ways to summarise the same data`, `أربع طرق لتلخيص البيانات نفسها`), steps: [
+      T(`**Mean:** Add all six counts and divide by six: $[[6+2+10+4+2+6|6]]=5$ books.`,
+        `**المتوسط الحسابي:** اجمع القيم الست واقسم على ستة: $[[6+2+10+4+2+6|6]]=5$ كتب.`),
+      T(`**Median:** Sort the counts: $2, 2, 4, 6, 6, 10$. Average the middle two, 4 and 6: $[[4+6|2]]=5$ books. With an odd number of observations, use the single middle value.`,
+        `**الوسيط:** رتّب القيم: $2, 2, 4, 6, 6, 10$. احسب متوسط القيمتين الوسطيتين ٤ و٦: $[[4+6|2]]=5$ كتب. إذا كان عدد المشاهدات فردياً، خذ القيمة الوسطى وحدها.`),
+      T(`**Mode:** Both 2 and 6 occur twice, more often than any other count. Both are modes. If every value occurs once, there is no mode.`,
+        `**المنوال:** يظهر كل من ٢ و٦ مرتين، أي أكثر من بقية القيم، فكلاهما منوال. إذا ظهرت كل قيمة مرة واحدة فلا منوال.`),
+      T(`**Range:** Subtract the smallest count from the largest: $10-2=8$ books.`,
+        `**المدى:** اطرح أصغر قيمة من أكبر قيمة: $10-2=8$ كتب.`) ] },
+    { t: 'visual', kind: 'numberline', min: 0, max: 10, step: 1, points: [
+      { v: 2 }, { v: 4, label: '4' }, { v: 5, label: T(`Median`, `الوسيط`), color: '#e11d48' }, { v: 6, label: '6' }, { v: 10 }],
+      caption: T(`The median of the six book counts lies halfway between the two middle counts, 4 and 6. The line marks each distinct count once. Use the frequency table to see repeated values.`,
+        `يقع وسيط الأعداد الستة في منتصف المسافة بين القيمتين الوسطيتين ٤ و٦. يمثّل الخط كل قيمة مختلفة بنقطة واحدة. راجع جدول التكرار لمعرفة القيم المكررة.`) },
+    { t: 'why', text: T(`Suppose the largest book count were 22 instead of 10. The mean would rise from 5 to 7, and the range from 8 to 20. The middle pair would still be 4 and 6, so the median would stay at 5.`,
+      `إذا كانت أكبر قيمة ٢٢ بدلاً من ١٠، لارتفع المتوسط من ٥ إلى ٧، وارتفع المدى من ٨ إلى ٢٠. تبقى القيمتان الوسطيتان ٤ و٦، فيظل الوسيط ٥.`) },
     { t: 'h', text: T(`One number for a whole group`, `عدد واحد لمجموعة كاملة`) },
     { t: 'p', text: T(`Nine friends earn about 3000 each. A tenth friend earns 100000. The mean salary jumps to 12700, which describes nobody in the group. The **median**, the middle value, stays at 3000. Choosing the right "average" matters.`,
                       `تسعة أصدقاء يتقاضى كل منهم نحو ٣٠٠٠، وصديق عاشر يتقاضى ١٠٠٠٠٠. يقفز متوسط الراتب إلى ١٢٧٠٠، وهو رقم لا يصف أحداً في المجموعة. أما **الوسيط**، أي القيمة الوسطى، فيبقى ٣٠٠٠. اختيار «المتوسط» المناسب أمر مهم.`) },
-    { t: 'def', text: T(`**Mean**: sum ÷ count. **Median**: the middle value when sorted. **Mode**: the most common value. **Range**: largest − smallest. **Standard deviation**: a typical distance of the data from the mean.`,
-                        `**المتوسط الحسابي**: المجموع ÷ العدد. **الوسيط**: القيمة الوسطى بعد الترتيب. **المنوال**: القيمة الأكثر تكراراً. **المدى**: الأكبر − الأصغر. **الانحراف المعياري**: البعد النموذجي للبيانات عن المتوسط.`) },
+    { t: 'def', text: T(`**Mean**: sum ÷ count. **Median**: the middle value when sorted, or the mean of the two middle values if the count is even. **Mode**: the most common value. **Range**: largest − smallest. **Standard deviation**: a typical distance of the data from the mean.`,
+                        `**المتوسط الحسابي**: المجموع ÷ العدد. **الوسيط**: القيمة الوسطى بعد الترتيب، أو متوسط القيمتين الوسطيتين إذا كان عدد القيم زوجياً. **المنوال**: القيمة الأكثر تكراراً. **المدى**: الأكبر − الأصغر. **الانحراف المعياري**: البعد النموذجي للبيانات عن المتوسط.`) },
     { t: 'eq', tex: `x̄ = [[x₁ + x₂ + … + xₙ|n]]        σ = √([[Σ(xᵢ − x̄)²|n]])` },
     { t: 'why', text: T(`The mean is the balance point: if the data were weights on a ruler, it would balance there. A single extreme value pulls the balance point a long way, but it moves the median very little. Two classes can share a mean of 70 while one has scores from 68 to 72 and the other from 40 to 100; spread tells them apart.`,
                         `المتوسط هو نقطة التوازن: لو كانت البيانات أثقالاً على مسطرة لتوازنت عنده. والقيمة المتطرفة الواحدة تسحب نقطة التوازن مسافة كبيرة، لكنها تحرك الوسيط قليلاً جداً. وقد يكون لصفين المتوسط نفسه ٧٠، لكن درجات أحدهما بين ٦٨ و٧٢ والآخر بين ٤٠ و١٠٠، والتشتت هو ما يميز بينهما.`) },
@@ -2597,6 +2618,11 @@ LESSONS.push(
     { t: 'mcq', q: T(`House prices in a street: most around 300000, one mansion at 5 million. Which best describes a typical house?`, `أسعار المنازل في شارع: معظمها نحو ٣٠٠٠٠٠ وقصر واحد بخمسة ملايين. أي مقياس يصف المنزل النموذجي بأفضل صورة؟`), options: [T(`Median`, `الوسيط`), T(`Mean`, `المتوسط الحسابي`), T(`Range`, `المدى`), T(`Maximum`, `القيمة العظمى`)], answer: 0,
       explain: T(`The median ignores how extreme the mansion is; the mean is pulled up by it.`, `الوسيط لا يتأثر بمدى تطرف سعر القصر، أما المتوسط فيرتفع بسببه.`) },
     { t: 'num', q: T(`Find the mean of 3, 7, 8, 10, 12.`, `أوجد المتوسط الحسابي للأعداد ٣، ٧، ٨، ١٠، ١٢.`), answer: 8, tol: 0, solution: T(`$[[40|5]] = 8$.`, `$[[40|5]] = 8$.`) },
+    { t: 'num', q: T(`Find the median of 12, 3, 9, 4.`, `أوجد وسيط الأعداد ١٢، ٣، ٩، ٤.`), answer: 6.5, tol: 0,
+      solution: T(`Sort the data: 3, 4, 9, 12. The median is $[[4+9|2]]=6.5$.`, `رتّب البيانات: $3, 4, 9, 12$. الوسيط هو $[[4+9|2]]=6.5$.`) },
+    { t: 'mcq', q: T(`Which measure identifies the most popular colour in a class survey?`, `أي مقياس يحدد اللون الأكثر شيوعاً في استطلاع للصف؟`),
+      options: [T(`Mode`, `المنوال`), T(`Median`, `الوسيط`), T(`Mean`, `المتوسط الحسابي`), T(`Range`, `المدى`)], answer: 0,
+      explain: T(`The mode is the category chosen most frequently.`, `المنوال هو الفئة التي تكرر اختيارها أكثر من غيرها.`) },
     { t: 'summary', items: [
       T(`Mean = balance point; median = middle; mode = most common.`, `المتوسط = نقطة التوازن؛ الوسيط = المنتصف؛ المنوال = الأكثر تكراراً.`),
       T(`Use the median when there are extreme values.`, `استخدم الوسيط عند وجود قيم متطرفة.`),
@@ -2605,6 +2631,7 @@ LESSONS.push(
   refs: [
     { title: `OpenStax, Introductory Statistics 2e, Section 2.5: Measures of the Center of the Data`, url: `https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data`, note: T(`mean, median and mode`, `المتوسط والوسيط والمنوال`) },
     { title: `OpenStax, Introductory Statistics 2e, Section 2.7: Measures of the Spread of the Data`, url: `https://openstax.org/books/introductory-statistics-2e/pages/2-7-measures-of-the-spread-of-the-data`, note: T(`standard deviation explained`, `شرح الانحراف المعياري`) },
+    { title: `Math Is Fun: Median Value`, url: `https://www.mathsisfun.com/median.html`, note: T(`worked examples and practice questions`, `أمثلة محلولة وأسئلة تدريبية`) },
     { title: `Math is Fun: Standard Deviation`, url: `https://www.mathsisfun.com/data/standard-deviation.html`, note: T(`step-by-step example`, `مثال خطوة بخطوة`) },
     { title: `Seeing Theory (Brown University)`, url: `https://seeing-theory.brown.edu/basic-probability/`, note: T(`visual probability experiments`, `تجارب بصرية في الاحتمالات`) }
   ]
