@@ -5973,6 +5973,7 @@ addBlocks('topology', [{ at: 'def', blocks: [
     caption: T(`Topology keeps only what survives stretching: neighbours stay neighbours even when lengths and angles change.`, `الطوبولوجيا تحتفظ فقط بما يبقى بعد المدّ: الجيران يبقون جيراناً حتى لو تغيرت الأطوال والزوايا.`) } ] }]);
 
 </script>
+<script src="school-math.js"></script>
 <script>/* ===== resources.js ===== */
 /* Understand Math — curated resource library (from the project's reference document).
    Each item: name, url (optional), desc: T(en, ar). Shown in the "Educational resources" section. */
@@ -6267,13 +6268,13 @@ const I18N = {
    ============================================================ */
 const TOPICS = [
   { sym: '123', color: '#4f46e5', name: { en: 'Numbers & arithmetic', ar: 'الأعداد والحساب' }, desc: { en: 'From counting to number systems', ar: 'من العد إلى أنظمة الأعداد' }, lessons: [
-    { en: 'Counting and place value', ar: 'العد والقيمة المنزلية', slug: 'place-value' }, { en: 'Fractions', ar: 'الكسور', lab: 'fractions', slug: 'fractions', alt: 'fraction numerator denominator كسر بسط مقام' },
+    { en: 'Counting and place value', ar: 'العد والقيمة المنزلية', slug: 'place-value' }, { en: 'Multiplication and division', ar: 'الضرب والقسمة', slug: 'multiplication-division' }, { en: 'Order of operations', ar: 'ترتيب العمليات', slug: 'order-of-operations' }, { en: 'Fractions', ar: 'الكسور', lab: 'fractions', slug: 'fractions', alt: 'fraction numerator denominator كسر بسط مقام' },
     { en: 'Decimals and percentages', ar: 'الأعداد العشرية والنسب المئوية', slug: 'percentages' }, { en: 'Negative numbers', ar: 'الأعداد السالبة', slug: 'negative-numbers' },
-    { en: 'Powers and roots', ar: 'القوى والجذور', slug: 'powers-roots' }, { en: 'Prime numbers', ar: 'الأعداد الأولية', slug: 'prime-numbers' }, { en: 'Estimation and number sense', ar: 'التقدير والحس العددي', slug: 'estimation' }, { en: 'Odd and even numbers', ar: 'الأعداد الفردية والزوجية', slug: 'odd-even' }, { en: 'Ratio and proportion', ar: 'النسبة والتناسب', slug: 'ratio-proportion' }] },
+    { en: 'Powers and roots', ar: 'القوى والجذور', slug: 'powers-roots' }, { en: 'Scientific notation', ar: 'الصيغة العلمية', slug: 'scientific-notation' }, { en: 'Prime numbers', ar: 'الأعداد الأولية', slug: 'prime-numbers' }, { en: 'Estimation and number sense', ar: 'التقدير والحس العددي', slug: 'estimation' }, { en: 'Odd and even numbers', ar: 'الأعداد الفردية والزوجية', slug: 'odd-even' }, { en: 'Ratio and proportion', ar: 'النسبة والتناسب', slug: 'ratio-proportion' }] },
   { sym: 'x²', color: '#2563eb', name: { en: 'Algebra', ar: 'الجبر' }, desc: { en: 'Patterns, expressions and equations', ar: 'الأنماط والتعابير والمعادلات' }, lessons: [
     { en: 'Expressions and identities', ar: 'التعابير والمتطابقات', slug: 'expressions-identities' }, { en: 'Linear equations', ar: 'المعادلات الخطية', slug: 'linear-equations' },
-    { en: 'Systems of equations', ar: 'أنظمة المعادلات', slug: 'systems-of-equations' }, { en: 'Polynomials', ar: 'كثيرات الحدود', slug: 'polynomials' },
-    { en: 'Quadratic functions', ar: 'الدوال التربيعية', lab: 'quadratic', slug: 'quadratic-functions', alt: 'parabola quadratic equation roots قطع مكافئ معادلة تربيعية جذور' }, { en: 'Inequalities', ar: 'المتباينات', slug: 'inequalities' }, { en: 'Absolute value', ar: 'القيمة المطلقة', slug: 'absolute-value', alt: 'absolute value modulus distance zero قيمة مطلقة بعد مسافة صفر' }, { en: 'Absolute value equations', ar: 'معادلات القيمة المطلقة', slug: 'absolute-value-equations', alt: 'absolute value equation no solution معادلة قيمة مطلقة لا حل' }, { en: 'Absolute value inequalities', ar: 'متباينات القيمة المطلقة', slug: 'absolute-value-inequalities', alt: 'absolute value inequality all real numbers متباينة قيمة مطلقة جميع الأعداد الحقيقية' }] },
+    { en: 'Systems of equations', ar: 'أنظمة المعادلات', slug: 'systems-of-equations' }, { en: 'Polynomials', ar: 'كثيرات الحدود', slug: 'polynomials' }, { en: 'Factoring quadratics', ar: 'تحليل العبارات التربيعية', slug: 'factoring-quadratics' },
+    { en: 'Quadratic functions', ar: 'الدوال التربيعية', lab: 'quadratic', slug: 'quadratic-functions', alt: 'parabola quadratic equation roots قطع مكافئ معادلة تربيعية جذور' }, { en: 'Inequalities', ar: 'المتباينات', slug: 'inequalities' }, { en: 'Graphing inequalities in two variables', ar: 'تمثيل المتباينات بمتغيرين', slug: 'graphing-inequalities' }, { en: 'Absolute value', ar: 'القيمة المطلقة', slug: 'absolute-value', alt: 'absolute value modulus distance zero قيمة مطلقة بعد مسافة صفر' }, { en: 'Absolute value equations', ar: 'معادلات القيمة المطلقة', slug: 'absolute-value-equations', alt: 'absolute value equation no solution معادلة قيمة مطلقة لا حل' }, { en: 'Absolute value inequalities', ar: 'متباينات القيمة المطلقة', slug: 'absolute-value-inequalities', alt: 'absolute value inequality all real numbers متباينة قيمة مطلقة جميع الأعداد الحقيقية' }] },
   { sym: '△', color: '#0d9488', name: { en: 'Geometry', ar: 'الهندسة' }, desc: { en: 'Shapes, space and reasoning', ar: 'الأشكال والفضاء والاستدلال' }, lessons: [
     { en: 'Perpendicular lines', ar: 'المستقيمات المتعامدة', slug: 'perpendicular-lines', alt: 'vertical angles right angles linear pair تعامد الزوايا المتقابلة بالرأس زوج خطي' },
     { en: 'Parallel lines and transversals', ar: 'المستقيمات المتوازية والقواطع', slug: 'parallel-lines', alt: 'corresponding alternate interior angles التوازي الزوايا المتناظرة المتبادلة' },
@@ -6283,7 +6284,7 @@ const TOPICS = [
   { sym: 'f(x)', color: '#c026d3', name: { en: 'Functions & graphs', ar: 'الدوال والرسوم البيانية' }, desc: { en: 'Understand relationships visually', ar: 'افهم العلاقات بصرياً' }, lessons: [
     { en: 'Domain and range', ar: 'المجال والمدى', slug: 'domain-range' }, { en: 'Linear functions', ar: 'الدوال الخطية', slug: 'linear-functions' },
     { en: 'Quadratic functions', ar: 'الدوال التربيعية', lab: 'quadratic', slug: 'quadratic-functions', alt: 'parabola quadratic equation roots قطع مكافئ معادلة تربيعية جذور' }, { en: 'Exponential and logarithmic functions', ar: 'الدوال الأسية واللوغاريتمية', slug: 'exponential-logarithmic', alt: 'Euler number natural logarithm ln عدد أويلر اللوغاريتم الطبيعي' },
-    { en: 'Inverse and composite functions', ar: 'الدوال العكسية والمركبة', slug: 'inverse-composite' }] },
+    { en: 'Inverse and composite functions', ar: 'الدوال العكسية والمركبة', slug: 'inverse-composite' }, { en: 'Piecewise functions', ar: 'الدوال المعرّفة على أجزاء', slug: 'piecewise-functions' }, { en: 'Rational functions: holes and asymptotes', ar: 'الدوال الكسرية: الثقوب وخطوط التقارب', slug: 'rational-functions' }] },
   { sym: 'sin', color: '#0891b2', name: { en: 'Trigonometry', ar: 'حساب المثلثات' }, desc: { en: 'Angles, waves and periodicity', ar: 'الزوايا والموجات والدورية' }, lessons: [
     { en: 'Right triangle ratios', ar: 'النسب المثلثية', slug: 'right-triangle-ratios' }, { en: 'Unit circle', ar: 'دائرة الوحدة', slug: 'trigonometric-functions' }, { en: 'Coterminal angles', ar: 'الزوايا المشتركة في الضلع النهائي', slug: 'coterminal-angles', alt: 'coterminal standard position terminal side زوايا مشتركة الضلع النهائي الوضع القياسي' }, { en: 'Reference angles', ar: 'الزوايا المرجعية', slug: 'reference-angles', alt: 'reference angle quadrant ASTC زاوية مرجعية ربع' }, { en: 'Radians and degrees', ar: 'الراديان والدرجات', slug: 'radians-degrees', alt: 'radian rad degree convert conversion arc length راديان درجة تحويل طول القوس' },
     { en: 'Trig identities', ar: 'المتطابقات المثلثية', slug: 'trig-identities' }, { en: 'Sine and cosine rules', ar: 'قانونا الجيب وجيب التمام', slug: 'sine-cosine-rules' },
@@ -6292,7 +6293,7 @@ const TOPICS = [
     { en: 'Limits and continuity', ar: 'النهايات والاتصال', slug: 'limits-continuity' }, { en: 'Derivatives', ar: 'المشتقات', slug: 'derivatives' },
     { en: 'Optimization', ar: 'الأمثلية', slug: 'optimization' }, { en: 'Integrals', ar: 'التكاملات', slug: 'integration' }, { en: 'Differential equations', ar: 'المعادلات التفاضلية', slug: 'differential-equations' }] },
   { sym: '▥', color: '#d97706', name: { en: 'Probability & statistics', ar: 'الاحتمالات والإحصاء' }, desc: { en: 'Data, uncertainty and decisions', ar: 'البيانات وعدم اليقين والقرارات' }, lessons: [
-    { en: 'Data visualization', ar: 'تمثيل البيانات', slug: 'data-visualization' }, { en: 'Mean and spread', ar: 'المتوسط والتشتت', slug: 'mean-spread' },
+    { en: 'Data visualization', ar: 'تمثيل البيانات', slug: 'data-visualization' }, { en: 'Mean and spread', ar: 'المتوسط والتشتت', slug: 'mean-spread' }, { en: 'Quartiles and box plots', ar: 'الربيعات ومخططات الصندوق', slug: 'box-plots' }, { en: 'Two-way tables and conditional probability', ar: 'الجداول الثنائية والاحتمال الشرطي', slug: 'two-way-tables' },
     { en: 'Probability', ar: 'الاحتمالات', lab: 'probability', slug: 'probability', alt: 'chance coin toss احتمال عملة' }, { en: 'Distributions', ar: 'التوزيعات', slug: 'distributions' },
     { en: 'Statistical inference', ar: 'الاستدلال الإحصائي', slug: 'statistical-inference' }] },
   { sym: '⊂', color: '#475569', name: { en: 'Logic & discrete math', ar: 'المنطق والرياضيات المتقطعة' }, desc: { en: 'Reasoning, sets and networks', ar: 'الاستدلال والمجموعات والشبكات' }, lessons: [
@@ -7206,6 +7207,7 @@ function visualSVG(b, prog = 1) {
     case 'circlearea': return vCircleArea(b, P);
     case 'balance': return vBalance(b, P);
     case 'venn': return vVenn(b, P);
+    case 'box-plot': return vBoxPlot(b, P);
     case 'vec': return vVec(b, P);
     default: return { h: 0, svg: '' };
   }
@@ -7378,6 +7380,24 @@ function vArray(b, P) {
   }
   if (b.label) s += vText(320, R * cell + 44, b.label, 'var(--ink)', 16, 'middle', `opacity="${vPhase(P, .8, 1)}"`);
   return { h: R * cell + (b.label ? 56 : 24), svg: s };
+}
+
+/* A five-number box plot on a number line. */
+function vBoxPlot(b, P) {
+  const [minimum, lower, median, upper, maximum] = b.values;
+  const right = Math.ceil(maximum / 5) * 5;
+  const x = v => 55 + (v / right) * 530;
+  const color = 'var(--primary-text)';
+  const reveal = vPhase(P, .15, .85);
+  let svg = '<path d="M55 112 H585" stroke="currentColor"/>';
+  for (let tick = 0; tick <= right; tick += 5) {
+    svg += `<path d="M${x(tick)} 108 v8" stroke="currentColor"/>` + vText(x(tick), 135, tick);
+  }
+  svg += `<g opacity="${reveal}"><path d="M${x(minimum)} 67 H${x(maximum)} M${x(minimum)} 55 v24 M${x(maximum)} 55 v24" stroke="${color}" stroke-width="3"/>
+    <rect x="${x(lower)}" y="46" width="${x(upper) - x(lower)}" height="42" fill="var(--soft)" stroke="${color}" stroke-width="3"/>
+    <path d="M${x(median)} 46 v42" stroke="${color}" stroke-width="3"/>` +
+    b.values.map(value => vText(x(value), 34, value, color, 17)).join('') + '</g>';
+  return { h: 150, svg };
 }
 
 /* Pythagoras: squares grow on the three sides of a right triangle. b.a, b.b (legs). */
