@@ -3253,6 +3253,31 @@ LESSONS.push(
                       `٢، ٥، ٨، ١١… أضف ٣ في كل مرة. ٣، ٦، ١٢، ٢٤… ضاعف في كل مرة. ١، ١، ٢، ٣، ٥، ٨… اجمع الحدين السابقين. كل قاعدة تقول كيف نحصل على الحد **التالي** من الحدود السابقة، وهذا هو **الاستدعاء الذاتي**، الفكرة نفسها التي تستخدمها الحواسيب لتكرار خطوة.`) },
     { t: 'def', text: T(`**Arithmetic** sequence: add a constant $d$, so $a_n = a_1 + (n − 1)d$. **Geometric** sequence: multiply by a constant $r$, so $a_n = a_1 r^{n−1}$. A **recursive** formula gives $a_{n+1}$ in terms of earlier terms.`,
                         `المتتالية **الحسابية**: نضيف ثابتاً $d$، فيكون $a_n = a_1 + (n − 1)d$. المتتالية **الهندسية**: نضرب في ثابت $r$، فيكون $a_n = a_1 r^{n−1}$. والصيغة **الاستدعائية** تعطي $a_{n+1}$ بدلالة الحدود السابقة.`) },
+    { t: 'h', text: T(`Arithmetic sequences: add the same amount`, `المتتاليات الحسابية: أضف المقدار نفسه`) },
+    { t: 'p', text: T(`Start with 2 counters and add 2 each round. The counts are **2, 4, 6, 8, 10**. Subtract each term from the next. The answer is always 2, so the **common difference** is $d=2$. On the graph, every step of one term to the right adds the same height.`,
+      `ابدأ بقطعتين وأضف قطعتين في كل جولة. الأعداد هي **٢، ٤، ٦، ٨، ١٠**. اطرح كل حد من الحد الذي يليه. الناتج دائماً ٢، لذا فإن **الفرق المشترك** هو $d=2$. في الرسم، يقابل الانتقال خطوة واحدة يميناً الارتفاع نفسه في كل مرة.`) },
+    { t: 'visual', kind: 'sequence', values: [2, 4, 6, 8, 10], stepLabel: '+2',
+      caption: T(`Arithmetic growth. The points line up because the vertical change is +2 at every step. Each point shows (term number, term value).`,
+        `النمو الحسابي. تقع النقاط على مستقيم لأن التغيّر الرأسي +٢ في كل خطوة. تمثّل كل نقطة (رقم الحد، قيمة الحد).`) },
+    { t: 'example', title: T(`Find the 10th arithmetic term without listing all the terms`, `أوجد الحد الحسابي العاشر دون كتابة كل الحدود`), steps: [
+      T(`From term 1 to term 10 there are nine steps. Start at 2 and add 2 nine times: $a_{10}=2+9×2=20$.`,
+        `من الحد الأول إلى الحد العاشر تسع خطوات. ابدأ من ٢ وأضف ٢ تسع مرات: $a_{10}=2+9×2=20$.`),
+      T(`For term $n$, use $a_n=a_1+(n−1)d$. The difference can also be negative. In 12, 9, 6, 3, …, each step adds $−3$.`,
+        `لإيجاد الحد رقم $n$، استخدم $a_n=a_1+(n−1)d$. وقد يكون الفرق سالباً. في ١٢، ٩، ٦، ٣، … نضيف $−3$ في كل خطوة.`) ] },
+    { t: 'h', text: T(`Geometric sequences: multiply by the same factor`, `المتتاليات الهندسية: اضرب في العامل نفسه`) },
+    { t: 'p', text: T(`Start with 2 counters and double the whole collection each round. The counts are **2, 4, 8, 16, 32**. Divide each term by the one before it. The answer is always 2, so the **common ratio** is $r=2$. The collection gets bigger, so doubling it adds more counters each time.`,
+      `ابدأ بقطعتين وضاعف المجموعة كلها في كل جولة. الأعداد هي **٢، ٤، ٨، ١٦، ٣٢**. اقسم كل حد على الحد الذي قبله. الناتج دائماً ٢، لذا فإن **النسبة المشتركة** هي $r=2$. تكبر المجموعة، فتضيف مضاعفتها عدداً أكبر من القطع في كل مرة.`) },
+    { t: 'visual', kind: 'sequence', values: [2, 4, 8, 16, 32], stepLabel: '×2',
+      caption: T(`Geometric growth, on the same axes as the previous graph. Each point is twice as high as the previous one. The increases are 2, 4, 8 and 16.`,
+        `النمو الهندسي على مقياس الرسم السابق نفسه. ارتفاع كل نقطة ضعف ارتفاع سابقتها. الزيادات هي ٢، ٤، ٨، ١٦.`) },
+    { t: 'example', title: T(`Find the 6th geometric term`, `أوجد الحد الهندسي السادس`), steps: [
+      T(`From term 1 to term 6 there are five steps. Double five times: $a_6=2×2^5=64$. In general, $a_n=a_1×r^{n−1}$.`,
+        `من الحد الأول إلى الحد السادس خمس خطوات. ضاعف خمس مرات: $a_6=2×2^5=64$. وبصورة عامة، $a_n=a_1×r^{n−1}$.`),
+      T(`A factor between 0 and 1 shrinks positive terms. For example, 48, 24, 12, 6, … uses $r=[[1|2]]$. Each step halves the previous term.`,
+        `إذا كان العامل بين ٠ و١، تصغر الحدود الموجبة. مثلاً، في ٤٨، ٢٤، ١٢، ٦، … تكون $r=[[1|2]]$. كل حد نصف الحد السابق.`) ] },
+    { t: 'key', text: T(`Both examples start 2, 4. Those two terms fit both rules. Compare the third term: adding 2 gives 6, while doubling gives 8. Each graph marks whole-number term positions only.`,
+      `يبدأ المثالان بالحدّين ٢، ٤، وهما يوافقان القاعدتين. قارن الحد الثالث: إضافة ٢ تعطي ٦، والمضاعفة تعطي ٨. يعرض كل رسم نقاطاً عند أرقام الحدود الصحيحة فقط.`) },
+    { t: 'h', text: T(`From sequences to sums`, `من المتتاليات إلى المجاميع`) },
     { t: 'eq', tex: `Sₙ = [[n(a₁ + aₙ)|2]]  (arithmetic)        Sₙ = a₁ [[1 − rⁿ|1 − r]]  (geometric, r ≠ 1)` },
     { t: 'why', text: T(`For an arithmetic sum, write it forwards and backwards and add: each pair of terms gives the same total $a_1 + a_n$, and there are $n$ pairs counting each term twice, so divide by 2. For a geometric sum $S$, the trick is that $S − rS$ cancels almost every term.`,
                         `في المجموع الحسابي، اكتبه من البداية ومن النهاية واجمع: كل زوج من الحدود يعطي المجموع نفسه $a_1 + a_n$، وهناك $n$ من الأزواج يُحسب فيها كل حد مرتين، فنقسم على ٢. وفي المجموع الهندسي $S$ تكمن الحيلة في أن $S − rS$ تلغي معظم الحدود.`) },
@@ -3273,6 +3298,10 @@ LESSONS.push(
     { t: 'visual', kind: 'chart', max: 21, items: [{ label: `1`, value: 1 }, { label: `1`, value: 1 }, { label: `2`, value: 2 }, { label: `3`, value: 3 }, { label: `5`, value: 5 }, { label: `8`, value: 8 }, { label: `13`, value: 13 }, { label: `21`, value: 21 }], caption: T(`Each bar is the sum of the two above it.`, `كل عمود مجموع العمودين اللذين فوقه.`) },
     { t: 'list', items: [T(`A recursive sequence: $F_{n+1} = F_n + F_{n−1}$.`, `متتالية استدعائية: $F_{n+1} = F_n + F_{n−1}$.`), T(`Ratios of neighbours approach the golden ratio ≈ 1.618.`, `نسبة كل عدد إلى الذي قبله تقترب من النسبة الذهبية ≈ 1.618.`)] },
     { t: 'example', title: T(`Next numbers and the ratio`, `الأعداد التالية والنسبة`), steps: [T(`After 13, 21 come $34$ and $55$.`, `بعد ١٣ و٢١ يأتي $34$ و $55$.`), T(`$[[55|34]] ≈ 1.618$: very close to the golden ratio.`, `$[[55|34]] ≈ 1.618$: قريبة جداً من النسبة الذهبية.`)] },
+    { t: 'mcq', q: T(`Both patterns begin 2, 4. Which third term gives an arithmetic sequence?`,
+      `يبدأ النمطان بـ٢، ٤. أيُّ حد ثالث يعطي متتالية حسابية؟`), options: [`6`, `8`, `10`, `4`], answer: 0,
+      explain: T(`The first difference is $4−2=2$. Add that same difference to 4 to get 6.`,
+        `الفرق الأول هو $4−2=2$. أضف الفرق نفسه إلى ٤ لتحصل على ٦.`) },
     { t: 'mcq', q: T(`What is the next term of 2, 6, 18, 54, …?`, `ما الحد التالي في ٢، ٦، ١٨، ٥٤، …؟`), options: [`162`, `108`, `72`, `90`], answer: 0,
       explain: T(`Geometric with ratio 3: $54 × 3 = 162$.`, `متتالية هندسية أساسها ٣: $54 × 3 = 162$.`) },
     { t: 'num', q: T(`Find $1 + 2 + 4 + 8 + ⋯ + 512$ (10 terms).`, `أوجد $1 + 2 + 4 + 8 + ⋯ + 512$ (١٠ حدود).`), answer: 1023, tol: 0,
@@ -6298,7 +6327,7 @@ const TOPICS = [
   { sym: '⊂', color: '#475569', name: { en: 'Logic & discrete math', ar: 'المنطق والرياضيات المتقطعة' }, desc: { en: 'Reasoning, sets and networks', ar: 'الاستدلال والمجموعات والشبكات' }, lessons: [
     { en: 'Sets and logic', ar: 'المجموعات والمنطق', slug: 'sets-logic' }, { en: 'Proof techniques', ar: 'طرق البرهان', slug: 'proof-techniques' },
     { en: 'Counting and combinatorics', ar: 'العد والتوافقيات', slug: 'combinatorics' }, { en: 'Graph theory', ar: 'نظرية الرسوم البيانية', slug: 'graph-theory' },
-    { en: 'Sequences and recursion', ar: 'المتتاليات والاستدعاء الذاتي', slug: 'sequences-recursion' }, { en: 'Visual proofs', ar: 'البراهين البصرية', slug: 'visual-proofs' }, { en: 'Series', ar: 'المتسلسلات', slug: 'series', alt: 'sum sums arithmetic geometric infinite مجموع حسابية هندسية' }] },
+    { en: 'Sequences and recursion', ar: 'المتتاليات والاستدعاء الذاتي', slug: 'sequences-recursion', alt: 'arithmetic geometric sequences common difference ratio متتاليات حسابية هندسية فرق مشترك نسبة مشتركة' }, { en: 'Visual proofs', ar: 'البراهين البصرية', slug: 'visual-proofs' }, { en: 'Series', ar: 'المتسلسلات', slug: 'series', alt: 'sum sums arithmetic geometric infinite مجموع حسابية هندسية' }] },
   { sym: '[A]', color: '#7c3aed', name: { en: 'Linear algebra', ar: 'الجبر الخطي' }, desc: { en: 'Vectors, matrices and transformations', ar: 'المتجهات والمصفوفات والتحويلات' }, lessons: [
     { en: 'Vectors', ar: 'المتجهات', slug: 'vectors' }, { en: 'Matrices', ar: 'المصفوفات', slug: 'matrices' },
     { en: 'Linear transformations', ar: 'التحويلات الخطية', slug: 'linear-transformations' }, { en: 'Eigenvalues and eigenvectors', ar: 'القيم والمتجهات الذاتية', slug: 'eigenvalues' }] },
@@ -7199,6 +7228,7 @@ function visualSVG(b, prog = 1) {
     case 'sort': return vSort(b, P);
     case 'area': return vArea(b, P);
     case 'fn': return vFn(b, P);
+    case 'sequence': return vSequence(b, P);
     case 'slope': return vSlope(b, P);
     case 'array': return vArray(b, P);
     case 'pythag': return vPythag(b, P);
@@ -7363,6 +7393,23 @@ function vSlope(b, P) {
         `(${x}, ${y})`, color, 16, dx === 0 ? 'end' : 'middle');
   });
   return { h: 292, svg };
+}
+
+/* Show the values at integer term indices, revealing one term at a time. */
+function vSequence(b, P) {
+  const { X, Y, s } = plotFrame([0, 6], [0, 36], { xstep: 1, ystep: 4 });
+  const color = 'var(--primary-text)';
+  let svg = s + vText(325, 326, T('Term number', 'رقم الحد'), 'var(--ink)', 18) +
+    vText(50, 15, 'aₙ', 'var(--ink)', 18);
+  b.values.forEach((value, i) => {
+    const x = X(i + 1), y = Y(value);
+    const visible = vPhase(P, i * .16, i * .16 + .18);
+    svg += `<g opacity="${visible}"><path d="M${x} ${Y(0)} V${y}" stroke="${color}" stroke-opacity=".45" stroke-dasharray="4 5"/>
+      <circle cx="${x}" cy="${y}" r="6" fill="${color}"/>` +
+      vText(x, y - 11, value, color, 19) +
+      (i > 0 ? vText((X(i) + x) / 2, 305, b.stepLabel, 'var(--predict-ink)', 17) : '') + '</g>';
+  });
+  return { h: 338, svg };
 }
 
 /* Rectangular arrays of dots: rows × cols, filled row by row. b.groups splits columns with gaps; b.mark = number of dots highlighted. */
