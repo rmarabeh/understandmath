@@ -83,7 +83,8 @@ p{margin:8px 0 18px;color:var(--muted)}
 .hero svg{width:100%;max-height:340px}
 .orbit{transform-origin:200px 170px;animation:spin 24s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-section{margin:56px 0;scroll-margin-top:90px}
+html{scroll-padding-top:130px}
+section{margin:56px 0}
 .sectionhead{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:20px}
 
 /* Cards */
@@ -99,9 +100,10 @@ a.tag{color:var(--primary-text);font-weight:600}
 a.tag:hover{text-decoration:underline}
 
 /* Search */
-.searchbox{position:relative;width:300px;max-width:100%}
+.searchbar{max-width:1200px;margin:auto;padding:0 24px 10px}
+.searchbox{position:relative;width:min(100%, 440px)}
 .search{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--card)}
-.results{margin:0 0 18px;padding:16px;border:1px dashed var(--line);border-radius:14px}
+.results{position:absolute;z-index:1;inset-inline:0;top:calc(100% + 4px);max-height:min(55vh, 420px);overflow:auto;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--card);box-shadow:var(--shadow)}
 .results h3{font-size:14px;margin:0 0 10px;color:var(--muted)}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{border:1px solid var(--line);background:var(--card);border-radius:30px;padding:6px 14px;font-size:14px;text-align:start}
@@ -184,6 +186,7 @@ html[lang=ar] .bigq small{letter-spacing:0}
 .box>b.label{display:block;font-size:12px;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:6px}
 html[lang=ar] .box>b.label{letter-spacing:0;font-size:13px}
 .box p{margin:4px 0}
+.lesson .lesson-definition h2{color:var(--blue);font-size:16px;margin:0 0 4px}
 .box.def{border-inline-start:5px solid var(--blue)}.box.def>b.label{color:var(--blue)}
 .box.thm{border-inline-start:5px solid var(--purple)}.box.thm>b.label{color:var(--purple)}
 .box.why{border-inline-start:5px solid var(--teal);background:var(--predict-bg)}.box.why>b.label{color:var(--teal)}
@@ -288,7 +291,7 @@ details.proof ol{margin:10px 0 0}
   .grid{gap:10px}
   .tile,.panel{padding:15px}
   .sectionhead,.callout{align-items:stretch;flex-direction:column}
-  .searchbox{width:100%}
+  .searchbar{padding-inline:16px}
   .brand{font-size:14px}
   .btn{padding:10px 14px}
   .iconbtn{width:38px;height:38px}
@@ -315,6 +318,13 @@ details.proof ol{margin:10px 0 0}
       <button class="iconbtn" id="theme" type="button" aria-label="Switch to dark mode">☾</button>
       <button class="btn outline" id="lang" type="button" lang="ar">العربية</button>
       <button class="iconbtn menubtn" id="menu" type="button" aria-expanded="false" aria-controls="navlinks" data-i18n-aria="menu" aria-label="Menu">☰</button>
+    </div>
+  </div>
+  <div class="searchbar">
+    <div class="searchbox" role="search">
+      <label for="search" class="visually-hidden" data-i18n="search.aria">Search topics, lessons, mathematicians and experiments</label>
+      <input class="search" id="search" type="search" autocomplete="off" enterkeyhint="search" aria-controls="results" placeholder="Search…" data-i18n-ph="search.placeholder">
+      <div class="results hidden" id="results" aria-live="polite"></div>
     </div>
   </div>
 </header>
@@ -356,14 +366,8 @@ details.proof ol{margin:10px 0 0}
         <h2 data-i18n="topics.title">Explore mathematics by topic</h2>
         <p data-i18n="topics.text">Choose any subject. Start with intuition and go as deep as you like.</p>
       </div>
-      <div class="searchbox" role="search">
-        <label for="search" class="visually-hidden" data-i18n="search.aria">Search topics, lessons, mathematicians and experiments</label>
-        <input class="search" id="search" type="search" autocomplete="off" placeholder="Search…" data-i18n-ph="search.placeholder">
-      </div>
     </div>
-    <div class="results hidden" id="results" aria-live="polite"></div>
     <div class="grid" id="topicgrid"></div>
-    <p id="noresults" class="hidden" data-i18n="search.none">No matching topics.</p>
   </section>
 
   <section id="lessons">
@@ -812,11 +816,16 @@ const LESSONS = [
       T(`Subtract the fixed fee from both sides: $0.25x = 40 − 15 = 25$. Meaning: 25 of the bill was caused by the minutes.`, `اطرح الرسم الثابت من الطرفين: $0.25x = 40 − 15 = 25$. المعنى: ٢٥ من الفاتورة سببها الدقائق.`),
       T(`Divide both sides by the price per minute: $x = [[25|0.25]] = 100$. Meaning: 25 buys 100 minutes at 0.25 each.`, `اقسم الطرفين على سعر الدقيقة: $x = [[25|0.25]] = 100$. المعنى: مبلغ ٢٥ يشتري ١٠٠ دقيقة بسعر ٠٫٢٥ للدقيقة.`),
       T(`Check in the model: $0.25 × 100 + 15 = 40$ ✓. On the graph, 100 minutes is where the line reaches the height 40.`, `تحقّق في النموذج: $0.25 × 100 + 15 = 40$ ✓. وعلى الرسم، ١٠٠ دقيقة هي حيث يصل المستقيم إلى الارتفاع ٤٠.`) ] },
-    { t: 'p', text: T(`The same steps work for any linear equation. Try your own numbers below: the graph shows the solution as the point where the line $y = ax + b$ meets the horizontal line $y = c$.`,
-                      `الخطوات نفسها تصلح لأي معادلة خطية. جرّب أعدادك أدناه: يبيّن الرسم الحل نقطةَ التقاء المستقيم $y = ax + b$ بالمستقيم الأفقي $y = c$.`) },
+    { t: 'p', text: T(`To solve by graphing, draw each side of the equation as its own graph. The graphs intersect where the two sides have the same value. In the phone example, $y = 0.25x + 15$ and $y = 40$ meet at $(100, 40)$. The horizontal coordinate $x = 100$ answers how many minutes you used, and the vertical coordinate gives the shared bill amount, 40. Try changing the two lines below.`,
+                      `لحلّ المعادلة بالرسم، ارسم كل طرف على حدة. يتقاطع الرسمان عندما تكون للطرفين القيمة نفسها. في مثال الهاتف، يلتقي المستقيمان $y = 0.25x + 15$ و$y = 40$ عند $(100, 40)$. الإحداثي الأفقي $x = 100$ هو عدد الدقائق المطلوبة، والإحداثي الرأسي ٤٠ هو قيمة الفاتورة المشتركة. جرّب تغيير المستقيمين أدناه.`) },
+    { t: 'visual', kind: 'fn', xr: [0, 160], yr: [0, 60], xstep: 20, ystep: 10,
+      curves: [{ f: '0.25*x+15', color: '#2563eb', label: 'y = 0.25x + 15', lx: 132 }, { f: '40', color: '#b45309', label: 'y = 40', lx: 43, dash: true }],
+      vlines: [{ x: 100, color: '#0d9488' }], points: [{ x: 100, y: 40, label: '(100, 40)', dy: 24 }],
+      caption: T(`The two sides are equal when $x = 100$. At $x = 80$ the left side is 35, so the points at that input have different heights.`,
+                 `يتساوى طرفا المعادلة عند $x = 100$. وعند $x = 80$ يساوي الطرف الأيسر ٣٥، ولذلك تكون النقطتان عند هذا المدخل على ارتفاعين مختلفين.`) },
     { t: 'widget', w: 'linear' },
-    { t: 'def', text: T(`A **linear equation** in one unknown can be written $ax + b = c$ with $a ≠ 0$. It has exactly one solution, $x = [[c − b|a]]$.`,
-                        `**المعادلة الخطية** في مجهول واحد يمكن كتابتها على الصورة $ax + b = c$ حيث $a ≠ 0$، ولها حل واحد فقط هو $x = [[c − b|a]]$.`) },
+    { t: 'def', text: T(`A **linear equation** in one unknown can be written $ax + b = c$ with $a ≠ 0$. It has exactly one solution, $x = [[c − b|a]]$. If a term with $x^2$ remains after simplifying a polynomial equation and 2 is the highest power, the equation is quadratic.`,
+                        `**المعادلة الخطية** في مجهول واحد يمكن كتابتها على الصورة $ax + b = c$ حيث $a ≠ 0$، ولها حل واحد فقط هو $x = [[c − b|a]]$. وإذا بقي حدّ فيه $x^2$ بعد تبسيط معادلة كثيرة حدود وكان ٢ أكبر أُسّ، فالمعادلة تربيعية.`) },
     { t: 'eq', tex: `ax + b = c   ⇒   ax = c − b   ⇒   x = [[c − b|a]]` },
     { t: 'why', text: T(`If two quantities are equal, they stay equal after we add, subtract, multiply or divide both by the same number (never dividing by 0). These are the properties of equality. Each step gives a simpler equation with exactly the same solution, until $x$ stands alone. "Moving a term to the other side and changing its sign" is only a shortcut for subtracting it from both sides.`,
                         `إذا تساوت كميتان فإنهما تبقيان متساويتين بعد أن نجمع إليهما العدد نفسه أو نطرحه منهما أو نضربهما فيه أو نقسمهما عليه (دون القسمة على الصفر أبداً). هذه خصائص المساواة. وكل خطوة تعطي معادلة أبسط لها الحل نفسه تماماً، حتى يبقى $x$ وحده. و«نقل الحد إلى الطرف الآخر مع تغيير إشارته» مجرد اختصار لطرحه من الطرفين.`) },
@@ -6156,7 +6165,7 @@ const I18N = {
     'topics.eyebrow': 'Your learning journey', 'topics.title': 'Explore mathematics by topic',
     'topics.text': 'Choose any subject. Start with intuition and go as deep as you like.',
     'search.placeholder': 'Search topics, lessons, people…', 'search.aria': 'Search topics, lessons, mathematicians and experiments',
-    'search.none': 'No matching topics.', 'search.found': 'Also found', 'search.nothing': 'Nothing matches “{q}”. Try another word, in English or Arabic.',
+    'search.found': 'Search results', 'search.nothing': 'Nothing matches “{q}”. Try another word, in English or Arabic.',
     'type.lesson': 'Lesson', 'type.person': 'Mathematician', 'type.experiment': 'Experiment',
     'topic.count': '{n} lessons · Explore →',
     'lab.eyebrow': 'Learn by doing', 'lab.title': 'Interactive Math Lab',
@@ -6242,6 +6251,7 @@ const I18N = {
     'wl.none': 'No solution: with a = 0 the left side is always {b}, which never equals {c}.', 'wl.all': 'With a = 0 and b = c, every number x is a solution.',
     'wl.graph': 'Graph: the line y = ax + b meets the horizontal line y = c at the solution.', 'wl.aria': 'Graph of y = {a}x + {b} and y = {c}',
     'wu.title': 'From a circle to a wave', 'wu.angle': 'Angle θ', 'wu.play': '▶ Play', 'wu.pause': '❚❚ Pause', 'wu.restart': '↺ Restart', 'wu.speed': 'Speed',
+    'wu.markers': 'The same angle has the same colour and height on both graphs. Choose a marked angle to compare the points.',
     'wu.undef': 'undefined', 'wu.predict': 'At which angles is $\\sin θ$ equal to 0? Where is it largest?', 'wu.aria': 'Unit circle at angle {d} degrees and the sine wave',
     'wt.title': 'From secant to tangent', 'wt.f': 'Function', 'wt.a': 'Point a', 'wt.h': 'Gap h', 'wt.secant': 'Secant slope', 'wt.tangent': 'Tangent slope f′(a)',
     'wt.predict': 'For $f(x) = x²$ at $a = 1$, what number does the secant slope approach as h shrinks?', 'wt.aria': 'Graph of the function with a secant and a tangent at x = {a}',
@@ -6259,7 +6269,7 @@ const I18N = {
     'topics.eyebrow': 'رحلتك التعليمية', 'topics.title': 'استكشف الرياضيات حسب الموضوع',
     'topics.text': 'اختر أي موضوع. ابدأ بالفهم البديهي وتعمّق كما تشاء.',
     'search.placeholder': 'ابحث عن موضوع أو درس أو عالِم…', 'search.aria': 'ابحث في الموضوعات والدروس والعلماء والتجارب',
-    'search.none': 'لا توجد نتائج مطابقة.', 'search.found': 'نتائج أخرى', 'search.nothing': 'لا توجد نتائج لـ «{q}». جرّب كلمة أخرى بالعربية أو الإنجليزية.',
+    'search.found': 'نتائج البحث', 'search.nothing': 'لا توجد نتائج لـ «{q}». جرّب كلمة أخرى بالعربية أو الإنجليزية.',
     'type.lesson': 'درس', 'type.person': 'عالِم رياضيات', 'type.experiment': 'تجربة',
     'topic.count': '{n} دروس · استكشف ←',
     'lab.eyebrow': 'تعلم بالتجربة', 'lab.title': 'مختبر الرياضيات التفاعلي',
@@ -6345,6 +6355,7 @@ const I18N = {
     'wl.none': 'لا حل: عندما a = 0 يكون الطرف الأيسر دائماً {b}، ولا يساوي {c} أبداً.', 'wl.all': 'عندما a = 0 و b = c يكون كل عدد x حلاً.',
     'wl.graph': 'الرسم: المستقيم y = ax + b يلتقي بالمستقيم الأفقي y = c عند الحل.', 'wl.aria': 'رسم y = {a}x + {b} و y = {c}',
     'wu.title': 'من الدائرة إلى الموجة', 'wu.angle': 'الزاوية θ', 'wu.play': '▶ تشغيل', 'wu.pause': '❚❚ إيقاف مؤقت', 'wu.restart': '↺ من البداية', 'wu.speed': 'السرعة',
+    'wu.markers': 'لكل زاوية اللون نفسه والارتفاع نفسه في الرسمين. اختر زاوية من الزوايا المحدّدة لتقارن بين نقطتيها.',
     'wu.undef': 'غير معرّف', 'wu.predict': 'عند أي الزوايا يكون $\\sin θ$ مساوياً للصفر؟ ومتى يكون أكبر ما يمكن؟', 'wu.aria': 'دائرة الوحدة عند الزاوية {d} درجة وموجة الجيب',
     'wt.title': 'من القاطع إلى المماس', 'wt.f': 'الدالة', 'wt.a': 'النقطة a', 'wt.h': 'المسافة h', 'wt.secant': 'ميل القاطع', 'wt.tangent': 'ميل المماس f′(a)',
     'wt.predict': 'للدالة $f(x) = x²$ عند $a = 1$، إلى أي عدد يقترب ميل القاطع عندما تصغر h؟', 'wt.aria': 'رسم الدالة مع قاطع ومماس عند x = {a}',
@@ -6364,7 +6375,7 @@ const TOPICS = [
     { en: 'Counting and place value', ar: 'العد والقيمة المنزلية', slug: 'place-value' }, { en: 'Multiplication and division', ar: 'الضرب والقسمة', slug: 'multiplication-division' }, { en: 'Order of operations', ar: 'ترتيب العمليات', slug: 'order-of-operations' }, { en: 'Fractions', ar: 'الكسور', lab: 'fractions', slug: 'fractions', alt: 'fraction numerator denominator كسر بسط مقام' },
     { en: 'Decimals and percentages', ar: 'الأعداد العشرية والنسب المئوية', slug: 'percentages' }, { en: 'Negative numbers', ar: 'الأعداد السالبة', slug: 'negative-numbers' },
     { en: 'Powers and roots', ar: 'القوى والجذور', slug: 'powers-roots' }, { en: 'Scientific notation', ar: 'الصيغة العلمية', slug: 'scientific-notation' }, { en: 'Prime numbers', ar: 'الأعداد الأولية', slug: 'prime-numbers' }, { en: 'Estimation and number sense', ar: 'التقدير والحس العددي', slug: 'estimation' }, { en: 'Odd and even numbers', ar: 'الأعداد الفردية والزوجية', slug: 'odd-even' }, { en: 'Ratio and proportion', ar: 'النسبة والتناسب', slug: 'ratio-proportion' }] },
-  { sym: 'x²', color: '#2563eb', name: { en: 'Algebra', ar: 'الجبر' }, desc: { en: 'Patterns, expressions and equations', ar: 'الأنماط والتعابير والمعادلات' }, lessons: [
+  { sym: 'x', color: '#2563eb', name: { en: 'Algebra', ar: 'الجبر' }, desc: { en: 'Patterns, expressions and equations', ar: 'الأنماط والتعابير والمعادلات' }, lessons: [
     { en: 'Expressions and identities', ar: 'التعابير والمتطابقات', slug: 'expressions-identities' }, { en: 'Linear equations', ar: 'المعادلات الخطية', slug: 'linear-equations' },
     { en: 'Systems of equations', ar: 'أنظمة المعادلات', slug: 'systems-of-equations' }, { en: 'Polynomials', ar: 'كثيرات الحدود', slug: 'polynomials' }, { en: 'Factoring quadratics', ar: 'تحليل العبارات التربيعية', slug: 'factoring-quadratics' },
     { en: 'Quadratic functions', ar: 'الدوال التربيعية', lab: 'quadratic', slug: 'quadratic-functions', alt: 'parabola quadratic equation roots قطع مكافئ معادلة تربيعية جذور' }, { en: 'Inequalities', ar: 'المتباينات', slug: 'inequalities' }, { en: 'Graphing inequalities in two variables', ar: 'تمثيل المتباينات بمتغيرين', slug: 'graphing-inequalities' }, { en: 'Absolute value', ar: 'القيمة المطلقة', slug: 'absolute-value', alt: 'absolute value modulus distance zero قيمة مطلقة بعد مسافة صفر' }, { en: 'Absolute value equations', ar: 'معادلات القيمة المطلقة', slug: 'absolute-value-equations', alt: 'absolute value equation no solution معادلة قيمة مطلقة لا حل' }, { en: 'Absolute value inequalities', ar: 'متباينات القيمة المطلقة', slug: 'absolute-value-inequalities', alt: 'absolute value inequality all real numbers متباينة قيمة مطلقة جميع الأعداد الحقيقية' }] },
@@ -6540,33 +6551,36 @@ let INDEX = [];
 function renderSearch() {
   const raw = $('search').value.trim();
   const tokens = normalize(raw).split(' ').filter(Boolean);
-  let shown = 0;
-  $('topicgrid').innerHTML = TOPICS.map((tp, i) => {
-    if (tokens.length && !matches(TOPIC_HAY[i], tokens)) return '';
-    shown++;
-    return `<button class="tile" type="button" style="--accent:${tp.color}" data-topic="${i}">
+  const box = $('results');
+  box.classList.toggle('hidden', !tokens.length);
+  if (!tokens.length) { box.innerHTML = ''; return; }
+
+  const topics = TOPICS.map((tp, i) =>
+    matches(TOPIC_HAY[i], tokens)
+      ? `<button class="chip" type="button" data-topic="${i}">${esc(L(tp.name))}</button>` : '').join('');
+  const hits = INDEX.map((item, i) => ({ item, i })).filter(({ item }) => matches(item.hay, tokens)).slice(0, 14);
+  if (!hits.length && !topics) {
+    box.innerHTML = `<h3>${esc(t('search.nothing', { q: raw }))}</h3>`;
+    return;
+  }
+  const entries = hits.map(({ item, i }) =>
+    `<button class="chip" type="button" data-hit="${i}">${esc(item.label())}<small>${esc(t('type.' + item.type))}${item.sub() ? ' · ' + esc(item.sub()) : ''}</small></button>`).join('');
+  box.innerHTML = `<h3>${esc(t('search.found'))}</h3><div class="chips">${entries}${topics}</div>`;
+}
+
+function renderTopics() {
+  $('topicgrid').innerHTML = TOPICS.map((tp, i) => `<button class="tile" type="button" style="--accent:${tp.color}" data-topic="${i}">
       <span class="symbol" aria-hidden="true">${esc(tp.sym)}</span>
       <h3>${esc(L(tp.name))}</h3><p>${esc(L(tp.desc))}</p>
-      <span class="tag">${esc(t('topic.count', { n: tp.lessons.length }))}</span></button>`;
-  }).join('');
-
-  const box = $('results');
-  if (!tokens.length) { box.classList.add('hidden'); box.innerHTML = ''; $('noresults').classList.add('hidden'); return; }
-  const hits = INDEX.filter(it => matches(it.hay, tokens)).slice(0, 14);
-  box.classList.remove('hidden');
-  if (!hits.length && !shown) {
-    box.innerHTML = `<h3>${esc(t('search.nothing', { q: raw }))}</h3>`;
-  } else if (hits.length) {
-    box.innerHTML = `<h3>${esc(t('search.found'))}</h3><div class="chips">${hits.map(it =>
-      `<button class="chip" type="button" data-hit="${INDEX.indexOf(it)}">${esc(it.label())}<small>${esc(t('type.' + it.type))}${it.sub() ? ' · ' + esc(it.sub()) : ''}</small></button>`).join('')}</div>`;
-  } else { box.classList.add('hidden'); }
-  $('noresults').classList.toggle('hidden', shown > 0 || !hits.length);
+      <span class="tag">${esc(t('topic.count', { n: tp.lessons.length }))}</span></button>`
+  ).join('');
 }
 
 function focusCard(id) {
   const el = $(id);
   if (!el) return;
   if ($('detail').open) $('detail').close();
+  if (currentRoute().lesson) { location.hash = id; return; }
   el.scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: 'center' });
   el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash');
   const focusable = el.querySelector('input,button,a');
@@ -7104,10 +7118,12 @@ function renderLesson(slug, topic) {
     return pre + blockHTML(b, slug + ':' + k);
   }).join('');
   const prev = roadmap[i - 1], next = i >= 0 ? roadmap[i + 1] : undefined;
+  const definition = LESSON_DEFINITIONS[slug];
   view.innerHTML = `<article class="lesson" style="--accent:${tp.color}" aria-labelledby="lessontitle">
     <nav class="crumbs" aria-label="breadcrumb"><a href="#home">${esc(t('ls.home'))}</a><span aria-hidden="true">/</span><a href="#lessons">${esc(t('ls.all'))}</a><span aria-hidden="true">/</span><span>${esc(L(tp.name))}</span></nav>
     <h1 id="lessontitle" tabindex="-1">${esc(L(ls.title))}</h1>
     <div class="meta"><span class="pill level">${esc(t('lvl.' + ls.difficulty))}</span><span class="pill">${esc(L(tp.name))}</span><span class="pill">${esc(t('ls.minutes'))}</span></div>
+    ${definition ? `<section class="box def lesson-definition" aria-labelledby="definition-title"><h2 id="definition-title" class="label">${esc(t('ls.def'))}</h2><p>${rich(L(definition))}</p></section>` : ''}
     <div class="bigq"><small>${esc(t('ls.question'))}</small>${rich(L(ls.question))}</div>
     <div class="box"><b class="label">${esc(t('ls.objectives'))}</b><ul>${ls.objectives.map(o => `<li>${rich(L(o))}</li>`).join('')}</ul></div>
     ${ls.prereq.length ? `<p class="tag">${esc(t('ls.prereq'))}:</p><div class="chiplinks">${ls.prereq.map(link).join('')}</div>` : ''}
@@ -7211,6 +7227,7 @@ function renderRoute() {
   return r;
 }
 function onHashChange() {
+  $('results').classList.add('hidden');
   if ($('detail').open) $('detail').close();
   const r = renderRoute();
   if (r.lesson) { window.scrollTo(0, 0); const h = $('lessontitle'); if (h) h.focus({ preventScroll: true }); }
@@ -8480,16 +8497,26 @@ WIDGETS.absineq = {
 };
 
 /* 10.4 Unit circle and sine wave, with play / pause / restart / speed */
+const WAVE_MARKERS = [
+  { angle: 0, color: '#db2777', circleLabel: [8, -12], waveLabel: [0, 22] },
+  { angle: 30, color: '#0d9488', circleLabel: [13, -4], waveLabel: [-9, -14] },
+  { angle: 45, color: '#2563eb', circleLabel: [12, -7], waveLabel: [0, -25] },
+  { angle: 69, color: '#b45309', circleLabel: [4, -13], waveLabel: [12, -15] }
+];
 WIDGETS.unitcircle = {
   title: 'wu.title', predict: 'wu.predict', defaults: { deg: 30, playing: false, speed: 1 },
   build: st => `<svg viewBox="0 0 640 270" role="img" data-svg></svg><div class="steps" data-res aria-live="off"></div>
     <div class="wctl"><button type="button" class="btn" data-act="play">${esc(t('wu.play'))}</button>
     <button type="button" class="btn outline" data-act="restart">${esc(t('wu.restart'))}</button>
     <span class="tag">${esc(t('wu.speed'))}</span>${seg('speed', [['0.5', '½×'], ['1', '1×'], ['2', '2×']], st.speed)}</div>
+    <p class="tag">${esc(t('wu.markers'))}</p>
+    <div class="wctl">${seg('markedAngle', WAVE_MARKERS.map(({ angle }) => [String(angle), angle + '°']), st.deg)}</div>
     ${slider('deg', t('wu.angle'), 0, 360, 1, st.deg)}`,
   act(a, v, st, el, redraw) {
     if (a === 'speed') st.speed = +v;
     if (a === 'restart') { st.deg = 0; }
+    if (a === 'markedAngle') { st.playing = false; st.deg = +v; }
+    el.querySelector('[data-k="deg"]').value = Math.round(st.deg);
     if (a === 'play') {
       st.playing = !st.playing;
       if (st.playing) {
@@ -8508,6 +8535,7 @@ WIDGETS.unitcircle = {
     const d = st.deg, th = d * Math.PI / 180, cs = Math.cos(th), sn = Math.sin(th);
     const pb = el.querySelector('[data-act="play"]'); pb.textContent = t(st.playing ? 'wu.pause' : 'wu.play');
     setOut(el, 'deg', Math.round(d) + '°'); setSeg(el, 'speed', st.speed);
+    setSeg(el, 'markedAngle', d);
     const cx = 130, cy = 135, R = 100, W = x => 270 + x;   // 1 px per degree on the wave
     const px = cx + R * cs, py = cy - R * sn;
     let s = `<path d="M20 ${cy} H240 M${cx} 25 V245 M260 ${cy} H636" class="g-axis"/>`;
@@ -8525,7 +8553,17 @@ WIDGETS.unitcircle = {
     s += `<line x1="${px}" y1="${cy}" x2="${px}" y2="${py}" stroke="#9333ea" stroke-width="4"/>`;     // sine: vertical
     s += `<line x1="${cx}" y1="${cy}" x2="${px}" y2="${cy}" stroke="#0d9488" stroke-width="4"/>`;     // cosine: horizontal
     s += `<line x1="${px}" y1="${py}" x2="${W(d)}" y2="${py}" stroke="#9333ea" stroke-dasharray="4 4" opacity=".7"/>`;
-    s += `<circle cx="${px}" cy="${py}" r="6" fill="#4f46e5"/><circle cx="${W(d)}" cy="${py}" r="6" fill="#9333ea"/>`;
+    s += `<circle cx="${px}" cy="${py}" r="7" fill="none" stroke="#4f46e5" stroke-width="2"/><circle cx="${W(d)}" cy="${py}" r="7" fill="none" stroke="#9333ea" stroke-width="2"/>`;
+    for (const { angle, color, circleLabel, waveLabel } of WAVE_MARKERS) {
+      const theta = angle * Math.PI / 180;
+      const y = cy - R * Math.sin(theta);
+      const labelPoint = (x, [dx, dy], graph) => `<g data-angle="${angle}" data-graph="${graph}">
+        <path d="M${x} ${y} L${x + dx} ${y + dy + (dy < 0 ? 3 : -11)}" stroke="${color}"/>
+        <circle cx="${x}" cy="${y}" r="4" fill="${color}" stroke="var(--card)" stroke-width="1.2"/>
+        <text x="${x + dx}" y="${y + dy}" class="g-text" font-size="13" font-weight="bold" text-anchor="middle">${angle}°</text>
+      </g>`;
+      s += labelPoint(cx + R * Math.cos(theta), circleLabel, 'circle') + labelPoint(W(angle), waveLabel, 'wave');
+    }
     s += `<text x="${cx}" y="262" font-size="12" text-anchor="middle" fill="#0d9488" font-weight="bold">cos θ</text><text x="600" y="30" font-size="12" text-anchor="end" fill="#9333ea" font-weight="bold">y = sin θ</text>`;
     const svg = el.querySelector('[data-svg]'); svg.innerHTML = s; svg.setAttribute('aria-label', t('wu.aria', { d: Math.round(d) }));
     const tan = Math.abs(cs) < 1e-9 ? t('wu.undef') : fmt(sn / cs, 3);
@@ -8603,7 +8641,9 @@ WIDGETS.riemann = {
    ============================================================ */
 function renderAll() {
   INDEX = buildIndex();
-  renderSearch(); renderStories(); renderLessonGrid(); renderResources();
+  renderTopics();
+  if (!$('results').classList.contains('hidden')) renderSearch();
+  renderStories(); renderLessonGrid(); renderResources();
   fraction(); pyth(); labelQuadControls(); quadratic(); coin();
   renderRoute();
   rerenderDialog();
@@ -8621,9 +8661,32 @@ function init() {
   });
   $('navlinks').addEventListener('click', e => { if (e.target.closest('a')) { $('navlinks').classList.remove('open'); $('menu').setAttribute('aria-expanded', 'false'); } });
 
-  $('search').addEventListener('input', renderSearch);
+  const search = $('search'), results = $('results');
+  const closeSearch = () => results.classList.add('hidden');
+  search.addEventListener('input', renderSearch);
+  search.addEventListener('focus', renderSearch);
+  search.addEventListener('click', () => { if (results.classList.contains('hidden')) renderSearch(); });
+  document.addEventListener('focusin', e => { if (!e.target.closest('.searchbox')) closeSearch(); });
+  document.addEventListener('click', e => { if (!e.target.closest('.searchbox')) closeSearch(); });
+  search.closest('.searchbox').addEventListener('keydown', e => {
+    if (e.key === 'Escape' && !results.classList.contains('hidden')) {
+      e.preventDefault();
+      search.focus();
+      closeSearch();
+    }
+    if (e.key === 'Enter' && e.target === search && !results.classList.contains('hidden')) {
+      results.querySelector('button')?.click();
+    }
+  });
   $('topicgrid').addEventListener('click', e => { const b = e.target.closest('[data-topic]'); if (b) showTopic(+b.dataset.topic); });
-  $('results').addEventListener('click', e => { const b = e.target.closest('[data-hit]'); if (b) INDEX[+b.dataset.hit].go(); });
+  results.addEventListener('click', e => {
+    const hit = e.target.closest('[data-hit]'), topic = e.target.closest('[data-topic]');
+    if (!hit && !topic) return;
+    search.focus({ preventScroll: true });
+    closeSearch();
+    if (hit) INDEX[+hit.dataset.hit].go();
+    else showTopic(+topic.dataset.topic);
+  });
   $('detailbody').addEventListener('click', e => {
     const lesson = e.target.closest('[data-lesson]');
     if (lesson) { const [i, j] = lesson.dataset.lesson.split(',').map(Number); openLesson(i, j); return; }
@@ -8655,6 +8718,7 @@ function init() {
   if (currentRoute().lesson) window.scrollTo(0, 0);
 }
 </script>
+<script src="lesson-definitions.js"></script>
 <script src="conceptual.js"></script>
 <script src="limit-bands.js"></script>
 <script src="line-angles.js"></script>
