@@ -6809,12 +6809,14 @@ function renderLesson(slug) {
   mountPractical(view);
 }
 
-/** Animate a picture block: shapes fill in / grow / jump over about 1.4 s. */
-/* Animation speed: one shared setting (0.5×, 1×, 1.5×) used by every animation through a virtual clock. */
-let SPEED = (() => { try { return +localStorage.getItem('um.speed') || 1; } catch (e) { return 1; } })();
+/* Figure animations share a virtual clock so the speed control applies across lessons. */
+const DEFAULT_ANIMATION_SPEED = 0.8;
+const ANIMATION_SPEEDS = [0.5, DEFAULT_ANIMATION_SPEED, 1, 1.5];
+const savedAnimationSpeed = Number(recall('um.speed'));
+let SPEED = ANIMATION_SPEEDS.includes(savedAnimationSpeed) ? savedAnimationSpeed : DEFAULT_ANIMATION_SPEED;
 let _vReal = performance.now(), _vT = _vReal;
 function aNow(real = performance.now()) { _vT += Math.max(0, real - _vReal) * SPEED; _vReal = Math.max(_vReal, real); return _vT; }
-const speedCtl = () => `<span class="speedctl" role="group" aria-label="${esc(t('an.speed'))}">${[0.5, 1, 1.5].map(v =>
+const speedCtl = () => `<span class="speedctl" role="group" aria-label="${esc(t('an.speed'))}">${ANIMATION_SPEEDS.map(v =>
   `<button type="button" data-speed="${v}" aria-pressed="${v === SPEED}" title="${esc(t('an.speed'))}">${v}×</button>`).join('')}</span>`;
 function setSpeed(v) {
   aNow(); SPEED = v; store('um.speed', String(v));
