@@ -1688,7 +1688,94 @@ LESSONS.push(
 
 /* ---------------- Geometry ---------------- */
 {
-  slug: 'angles-triangles', difficulty: 'foundation', topic: 2, prereq: [], related: ['pythagorean-theorem', 'right-triangle-ratios'],
+  slug: 'perpendicular-lines', difficulty: 'foundation', topic: 2, prereq: [], related: ['parallel-lines', 'complementary-supplementary'],
+  title: T(`Perpendicular lines and angles at a crossing`, `المستقيمات المتعامدة والزوايا عند التقاطع`),
+  question: T(`If one angle at a crossing is 90°, why must all four be right angles?`, `إذا كانت إحدى الزوايا عند التقاطع ٩٠°، فلماذا تكون الزوايا الأربع قائمة؟`),
+  objectives: [
+    T(`Use a half-turn to explain vertically opposite and adjacent angles.`, `تفسير الزوايا المتقابلة بالرأس والمتجاورة باستخدام نصف دورة.`),
+    T(`Recognise perpendicular lines from one right angle.`, `تمييز المستقيمات المتعامدة من زاوية قائمة واحدة.`)
+  ],
+  blocks: [
+    { t: 'model', title: T(`Tilt a crossbar`, `أمِل عارضة عند تقاطع مستقيمين`), text: T(`Picture two straight strips pinned at a crossing. Tilt one strip. When one opening gets wider, which opening grows with it? Predict before moving the slider in the discovery activity.`,
+      `تخيّل شريطين مستقيمين مثبّتين عند نقطة تقاطعهما. أمِل أحدهما. إذا اتّسعت إحدى الزوايا، فأيّ زاوية تتّسع معها؟ توقّع قبل تحريك المنزلق في نشاط الاكتشاف.`) },
+    { t: 'def', text: T(`Two lines are **perpendicular** when they meet at a right angle, a quarter-turn of 90°. The symbol is $⊥$.`,
+      `يكون المستقيمان **متعامدين** إذا التقيا بزاوية قائمة، أي ربع دورة يساوي ٩٠°. ورمز التعامد هو $⊥$.`) },
+    { t: 'concept' },
+    { t: 'proof', title: T(`Why one right angle forces four`, `لماذا تكفي زاوية قائمة واحدة لإثبات أن الأربع قائمة؟`), steps: [
+      T(`A half-turn about the crossing maps each ray to its opposite ray. It sends one angle onto the angle across from it and preserves its size, so **vertically opposite angles are equal**.`,
+        `يدير نصف دورة حول نقطة التقاطع كل شعاع إلى الشعاع المقابل له. فتنتقل الزاوية إلى الزاوية المقابلة لها مع بقاء قياسها، لذا فإن **الزوايا المتقابلة بالرأس متساوية**.`),
+      T(`Two adjacent angles whose outside sides form a straight line make a **linear pair**. Together they measure 180°.`,
+        `تكوّن زاويتان متجاورتان **زوجاً خطياً** إذا كان ضلعاهما الخارجيان على استقامة واحدة. ومجموع قياسيهما ١٨٠°.`),
+      T(`If one angle is 90°, its neighbour is $180° − 90° = 90°$. Their vertical opposites are also 90°.`,
+        `إذا كانت إحدى الزوايا ٩٠° فإن قياس الزاوية المجاورة لها هو $180° − 90° = 90°$. وكذلك الزاويتان المقابلتان لهما بالرأس.`) ] },
+    { t: 'example', title: T(`One measurement determines the other three`, `قياس واحد يحدّد القياسات الثلاثة الأخرى`), steps: [
+      T(`If one opening is 64°, the opening straight across is 64° by the vertical-angle theorem.`,
+        `إذا كان قياس إحدى الزوايا ٦٤°، فإن قياس الزاوية المقابلة لها بالرأس ٦٤° أيضاً.`),
+      T(`Each neighbouring opening is $180° − 64° = 116°$ by the linear-pair rule.`,
+        `قياس كل زاوية مجاورة هو $180° − 64° = 116°$ وفق قاعدة الزوج الخطي.`) ] },
+    { t: 'num', q: T(`Two intersecting lines make an angle of 73°. What is the adjacent angle in the linear pair, in degrees?`,
+      `كوّن مستقيمان متقاطعان زاوية قياسها ٧٣°. ما قياس الزاوية المجاورة لها في الزوج الخطي بالدرجات؟`),
+      answer: 107, tol: 0, solution: T(`Together they make a half-turn: $180 − 73 = 107$ degrees.`, `تكوّن الزاويتان نصف دورة: $180 − 73 = 107$ درجات.`) },
+    { t: 'mcq', q: T(`All four angles at a crossing are equal. What must each angle be?`, `الزوايا الأربع عند التقاطع متساوية. ما قياس كل زاوية؟`),
+      options: [`90°`, `45°`, `60°`, `180°`], answer: 0,
+      explain: T(`The four angles share the full turn equally: $360° ÷ 4 = 90°$.`, `تقسم الزوايا الأربع الدورة الكاملة بالتساوي: $360° ÷ 4 = 90°$.`) }
+  ],
+  refs: [
+    { title: `OpenStax: Properties of Angles and Triangles`, url: `https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem` }
+  ]
+},
+
+{
+  slug: 'parallel-lines', difficulty: 'foundation', topic: 2, prereq: ['perpendicular-lines'], related: ['angles-triangles'],
+  title: T(`Parallel lines and transversals`, `المستقيمات المتوازية والقواطع`),
+  question: T(`How can measuring one angle tell you the size of seven more?`, `كيف يكفي قياس زاوية واحدة لمعرفة قياسات سبع زوايا أخرى؟`),
+  objectives: [
+    T(`Explain corresponding, alternate and same-side interior angle relationships.`, `تفسير علاقات الزوايا المتناظرة والمتبادلة والداخلية على جهة واحدة.`),
+    T(`Use an angle relationship to decide whether two lines are parallel.`, `استخدام علاقة بين الزوايا لتحديد ما إذا كان مستقيمان متوازيين.`)
+  ],
+  blocks: [
+    { t: 'model', title: T(`One path across two rails`, `مسار واحد يقطع سكتين`), text: T(`Imagine walking along a straight path that crosses two parallel rails. At each crossing you turn the same amount to face along the rail. Which angles agree if you keep walking in the same direction?`,
+      `تخيّل أنك تسير في مسار مستقيم يقطع سكتين متوازيتين. عند كل تقاطع تدور بالمقدار نفسه لتواجه اتجاه السكة. أيّ الزوايا تتساوى إذا واصلت السير في الاتجاه نفسه؟`) },
+    { t: 'def', text: T(`Distinct lines in the same plane are **parallel** if they never meet, even when extended. A **transversal** is a line that crosses both at separate points. The symbol for parallel is $∥$.`,
+      `يكون مستقيمان مختلفان في مستوى واحد **متوازيين** إذا لم يلتقيا مهما امتدّا. و**القاطع** مستقيم يقطعهما عند نقطتين مختلفتين. ورمز التوازي هو $∥$.`) },
+    { t: 'concept' },
+    { t: 'proof', title: T(`One translation explains the angle rules`, `إزاحة واحدة تفسّر قواعد الزوايا`), steps: [
+      T(`Slide the first crossing along the transversal until it reaches the second. The transversal stays on itself and the first parallel line lands on the second. A translation preserves angles, so angles in matching positions are equal.`,
+        `أزِح التقاطع الأول على امتداد القاطع حتى يصل إلى التقاطع الثاني. ينطبق القاطع على نفسه وينطبق المستقيم الموازي الأول على الثاني. تحافظ الإزاحة على قياسات الزوايا، فتتساوى الزوايا الواقعة في المواضع المتناظرة.`),
+      T(`Take the vertical opposite of a corresponding angle to obtain an equal alternate angle across the transversal. This works for interior and exterior pairs.`,
+        `خذ الزاوية المقابلة بالرأس لإحدى الزوايا المتناظرة لتحصل على زاوية متبادلة تساويها في القياس على الجهة الأخرى من القاطع. وينطبق ذلك على الزوايا المتبادلة الداخلية والخارجية.`),
+      T(`An alternate interior angle and its neighbour form a linear pair. Replacing the alternate angle with its equal partner at the first crossing shows that same-side interior angles add to 180°.`,
+        `تكوّن إحدى الزوايا المتبادلة الداخلية وزاويتها المجاورة زوجاً خطياً. باستبدال الزاوية المتبادلة بنظيرتها المساوية عند التقاطع الأول يتبيّن أن مجموع الزاويتين الداخليتين على الجهة نفسها من القاطع ١٨٠°.`) ] },
+    { t: 'table', head: [T(`Pair`, `الزوج`), T(`How to spot it`, `كيف تميّزه؟`), T(`When lines are parallel`, `عندما يكون المستقيمان متوازيين`)],
+      rows: [
+        [T(`Corresponding`, `متناظرتان`), T(`Same position at each crossing`, `الموضع نفسه عند كل تقاطع`), T(`Equal`, `متساويتان`)],
+        [T(`Alternate interior`, `متبادلتان داخلياً`), T(`Between the lines, opposite sides of the transversal`, `بين المستقيمين وعلى جهتين متقابلتين من القاطع`), T(`Equal`, `متساويتان`)],
+        [T(`Alternate exterior`, `متبادلتان خارجياً`), T(`Outside the lines, opposite sides of the transversal`, `خارج المستقيمين وعلى جهتين متقابلتين من القاطع`), T(`Equal`, `متساويتان`)],
+        [T(`Same-side interior`, `داخليتان على جهة واحدة`), T(`Between the lines, same side of the transversal`, `بين المستقيمين وعلى الجهة نفسها من القاطع`), T(`Sum is 180°`, `مجموعهما ١٨٠°`)] ] },
+    { t: 'why', text: T(`The test also works in reverse. If corresponding angles are equal, both lines make the same turn from the same transversal direction. The lines have the same direction and are parallel. The vertical-angle and linear-pair rules turn the alternate-angle and same-side tests into this same test.`,
+      `يصحّ الاختبار في الاتجاه العكسي أيضاً. إذا تساوت زاويتان متناظرتان، فإن المستقيمين يصنعان مقدار الدوران نفسه من اتجاه القاطع نفسه. وبما أن لهما الاتجاه نفسه فهما متوازيان. وباستخدام قواعد الزوايا المتقابلة بالرأس والأزواج الخطية يمكن ردّ اختبارات الزوايا المتبادلة والداخلية على جهة واحدة إلى هذا الاختبار نفسه.`) },
+    { t: 'example', title: T(`A square corner at both rails`, `زاوية قائمة عند كلتا السكتين`), steps: [
+      T(`If a transversal is perpendicular to one of two parallel lines, its corresponding angle at the other crossing is also 90°. So it is perpendicular to both.`,
+        `إذا كان القاطع عمودياً على أحد مستقيمين متوازيين، فالزاوية المتناظرة عند التقاطع الآخر تساوي ٩٠° أيضاً. لذا يكون القاطع عمودياً على كليهما.`),
+      T(`Conversely, two distinct lines in a plane perpendicular to the same line have equal corresponding angles of 90°, so they are parallel.`,
+        `وبالعكس، إذا تعامد مستقيمان مختلفان في مستوى واحد على المستقيم نفسه، فزاويتاهما المتناظرتان متساويتان وقياس كل منهما ٩٠°، لذا فهما متوازيان.`) ] },
+    { t: 'num', q: T(`A transversal cuts two parallel lines. One interior angle is 68°. How many degrees is its same-side interior partner?`,
+      `قطع قاطع مستقيمين متوازيين. قياس إحدى الزوايا الداخلية ٦٨°. ما قياس الزاوية الداخلية التي تقع على الجهة نفسها من القاطع؟`),
+      answer: 112, tol: 0, solution: T(`Same-side interior angles are supplementary: $180 − 68 = 112$ degrees.`,
+        `الزاويتان الداخليتان على الجهة نفسها متكاملتان: $180 − 68 = 112$ درجة.`) },
+    { t: 'mcq', q: T(`Two lines are cut by a transversal and a corresponding pair measures 57° and 63°. What follows?`,
+      `قطع قاطع مستقيمين فكان قياس زاويتين متناظرتين ٥٧° و٦٣°. ما النتيجة؟`),
+      options: [T(`The lines are not parallel.`, `المستقيمان غير متوازيين.`), T(`The lines are parallel.`, `المستقيمان متوازيان.`), T(`The lines are perpendicular.`, `المستقيمان متعامدان.`)], answer: 0,
+      explain: T(`Parallel lines would give equal corresponding angles. These angles differ by 6°.`,
+        `المستقيمان المتوازيان يعطيان زاويتين متناظرتين متساويتين. والفرق بين هاتين الزاويتين ٦°.`) }
+  ],
+  refs: [
+    { title: `OpenStax: Properties of Angles and Triangles`, url: `https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem` }
+  ]
+},
+
+{
+  slug: 'angles-triangles', difficulty: 'foundation', topic: 2, prereq: ['parallel-lines'], related: ['pythagorean-theorem', 'right-triangle-ratios'],
   title: T(`Angles and triangles`, `الزوايا والمثلثات`),
   question: T(`Why do the angles of every triangle add up to exactly 180°?`, `لماذا يساوي مجموع زوايا أي مثلث ١٨٠° تماماً؟`),
   objectives: [
@@ -6048,6 +6135,8 @@ const TOPICS = [
     { en: 'Systems of equations', ar: 'أنظمة المعادلات', slug: 'systems-of-equations' }, { en: 'Polynomials', ar: 'كثيرات الحدود', slug: 'polynomials' },
     { en: 'Quadratic functions', ar: 'الدوال التربيعية', lab: 'quadratic', slug: 'quadratic-functions', alt: 'parabola quadratic equation roots قطع مكافئ معادلة تربيعية جذور' }, { en: 'Inequalities', ar: 'المتباينات', slug: 'inequalities' }, { en: 'Absolute value', ar: 'القيمة المطلقة', slug: 'absolute-value', alt: 'absolute value modulus distance zero قيمة مطلقة بعد مسافة صفر' }, { en: 'Absolute value equations', ar: 'معادلات القيمة المطلقة', slug: 'absolute-value-equations', alt: 'absolute value equation no solution معادلة قيمة مطلقة لا حل' }, { en: 'Absolute value inequalities', ar: 'متباينات القيمة المطلقة', slug: 'absolute-value-inequalities', alt: 'absolute value inequality all real numbers متباينة قيمة مطلقة جميع الأعداد الحقيقية' }] },
   { sym: '△', color: '#0d9488', name: { en: 'Geometry', ar: 'الهندسة' }, desc: { en: 'Shapes, space and reasoning', ar: 'الأشكال والفضاء والاستدلال' }, lessons: [
+    { en: 'Perpendicular lines', ar: 'المستقيمات المتعامدة', slug: 'perpendicular-lines', alt: 'vertical angles right angles linear pair تعامد الزوايا المتقابلة بالرأس زوج خطي' },
+    { en: 'Parallel lines and transversals', ar: 'المستقيمات المتوازية والقواطع', slug: 'parallel-lines', alt: 'corresponding alternate interior angles التوازي الزوايا المتناظرة المتبادلة' },
     { en: 'Angles and triangles', ar: 'الزوايا والمثلثات', slug: 'angles-triangles' }, { en: 'Complementary and supplementary angles', ar: 'الزوايا المتتامة والمتكاملة', slug: 'complementary-supplementary', alt: 'complement supplement complementry متتامة متكاملة' }, { en: 'Pythagorean theorem', ar: 'نظرية فيثاغورس', lab: 'pythagoras', slug: 'pythagorean-theorem', alt: 'Pythagoras hypotenuse right triangle فيثاغورث الوتر المثلث القائم' },
     { en: 'Circles', ar: 'الدوائر', slug: 'circles' }, { en: 'Area and volume', ar: 'المساحة والحجم', slug: 'area-volume' },
     { en: 'Transformations and symmetry', ar: 'التحويلات والتماثل', slug: 'transformations-symmetry' }, { en: 'Coordinate geometry', ar: 'الهندسة التحليلية', slug: 'coordinate-geometry' }] },
@@ -6845,6 +6934,7 @@ function blockHTML(b, key) {
   const box = (cls, label, inner) => `<div class="box ${cls}"><b class="label">${label}</b>${inner}</div>`;
   switch (b.t) {
     case 'practical': return practicalHTML(b.id);
+    case 'concept': return conceptualHTML(key.split(':')[0]);
     case 'h': return `<h2>${rich(L(b.text))}</h2>`;
     case 'p': return `<p>${rich(L(b.text))}</p>`;
     case 'visual': return visualHTML(b, key);
@@ -6894,7 +6984,7 @@ function renderLesson(slug) {
     <div class="box"><b class="label">${esc(t('ls.objectives'))}</b><ul>${ls.objectives.map(o => `<li>${rich(L(o))}</li>`).join('')}</ul></div>
     ${ls.prereq.length ? `<p class="tag">${esc(t('ls.prereq'))}:</p><div class="chiplinks">${ls.prereq.map(link).join('')}</div>` : ''}
     ${blocks}
-    ${conceptualHTML(slug)}
+    ${ls.blocks.some(b => b.t === 'concept') ? '' : conceptualHTML(slug)}
     ${extraPracticeHTML(slug)}
     ${ls.related.length ? `<h2>${esc(t('ls.related'))}</h2><div class="chiplinks">${ls.related.map(link).join('')}</div>` : ''}
     <h2 id="refs">${esc(t('ls.refs'))}</h2><div class="refbox"><p class="tag">${esc(t('ls.refsNote'))}</p><ol class="reflist">${ls.refs.map(r => `<li><a class="tag" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer" hreflang="en">${esc(r.title)} ↗</a>${r.note ? ` <span class="tag">— ${rich(L(r.note))}</span>` : ''}</li>`).join('')}</ol></div>
@@ -8308,6 +8398,7 @@ function init() {
 }
 </script>
 <script src="conceptual.js"></script>
+<script src="line-angles.js"></script>
 <script src="practical.js"></script>
 <script src="history.js"></script>
 <script src="practice-questions.js"></script>
