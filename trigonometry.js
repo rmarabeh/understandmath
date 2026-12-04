@@ -1,0 +1,195 @@
+/* Trigonometry experiments for the shared conceptual lesson panel. */
+const trigRadians = degrees => degrees * Math.PI / 180;
+const trigNumber = value => Number(value.toFixed(3));
+const trigPrimary = 'var(--primary-text)';
+const trigAccent = 'var(--predict-ink)';
+
+function trigPoint(cx, cy, radius, angle) {
+  return [cx + radius * Math.cos(angle), cy - radius * Math.sin(angle)];
+}
+
+function trigDot([x, y], color = trigPrimary) {
+  return `<circle cx="${x}" cy="${y}" r="4" fill="${color}"/>`;
+}
+
+function trigLine([x1, y1], [x2, y2], color = 'currentColor', width = 2) {
+  return `<path d="M${x1} ${y1} L${x2} ${y2}" fill="none" stroke="${color}" stroke-width="${width}"/>`;
+}
+
+function trigArc(cx, cy, radius, start, end) {
+  const a = trigPoint(cx, cy, radius, start);
+  const b = trigPoint(cx, cy, radius, end);
+  return `<path d="M${a.join(' ')} A${radius} ${radius} 0 ${Math.abs(end - start) > Math.PI ? 1 : 0} ${end < start ? 1 : 0} ${b.join(' ')}"
+    fill="none" stroke="${trigPrimary}" stroke-width="3"/>`;
+}
+
+function trigText([x, y], label, color = 'currentColor') {
+  return `<text x="${x}" y="${y}" text-anchor="middle" fill="${color}" font-size="12" direction="ltr">${esc(label)}</text>`;
+}
+
+function trigCircle(cx, cy, radius, angle, projections = false) {
+  const center = [cx, cy];
+  const point = trigPoint(cx, cy, radius, angle);
+  const foot = [point[0], cy];
+  const axes = `<path d="M${cx - radius - 8} ${cy} H${cx + radius + 8} M${cx} ${cy - radius - 8} V${cy + radius + 8}"
+    stroke="currentColor" opacity=".5"/>
+    <circle cx="${cx}" cy="${cy}" r="${radius}" fill="none" stroke="currentColor" opacity=".65"/>`;
+  const components = projections ? trigLine(center, foot, trigPrimary, 4) + trigLine(foot, point, trigAccent, 4) : '';
+  return axes + components + trigLine(center, point, 'currentColor', 2) + trigDot(point);
+}
+
+Object.assign(CEX, {
+  'right-triangle-ratios': {
+    guide: T('Scale the 3–4–5 triangle. From θ, the vertical side is opposite and the horizontal side is adjacent.',
+      'غيّر حجم المثلث ذي الأضلاع ٣ و٤ و٥. بالنسبة إلى θ، الضلع الرأسي هو المقابل والأفقي هو المجاور.'),
+    controls: [[T('Scale factor', 'عامل التكبير'), 0.5, 2, 0.25, 1]],
+    draw: ([scale]) => {
+      const a = [70, 134], b = [70 + 72 * scale, 134], c = [b[0], 134 - 54 * scale];
+      const rightAngle = `<path d="M${b[0] - 8} 134 v-8 h8" fill="none" stroke="currentColor"/>`;
+      return [
+        trigLine(a, b, trigPrimary, 3) + trigLine(b, c, trigAccent, 3) + trigLine(a, c) + rightAngle +
+        trigText([a[0] + 20, 130], 'θ') + trigText([(a[0] + b[0]) / 2, 151], String(4 * scale)) +
+        trigText([b[0] + 18, (b[1] + c[1]) / 2], String(3 * scale)) +
+        trigText([(a[0] + c[0]) / 2, (a[1] + c[1]) / 2 - 9], String(5 * scale)),
+        `sin θ = ${3 * scale}/${5 * scale} = 0.6 · cos θ = 0.8 · tan θ = 0.75`
+      ];
+    }
+  },
+  'trigonometric-functions': {
+    guide: T('Rotate the radius. The horizontal leg gives cosine and the vertical leg gives sine. Read their signs from the axes.',
+      'أدر نصف القطر. يمثّل الضلع الأفقي جيب التمام ويمثّل الضلع الرأسي الجيب. حدّد إشارتيهما من المحورين.'),
+    controls: [[T('Angle (°)', 'الزاوية (°)'), 0, 360, 1, 210]],
+    draw: ([degrees]) => {
+      const angle = trigRadians(degrees);
+      const sine = Math.sin(angle), cosine = Math.cos(angle);
+      const tangent = degrees % 180 === 90 ? CT('undefined', 'غير معرّف') : trigNumber(sine / cosine);
+      return [
+        trigCircle(160, 80, 62, angle, true) + trigText([234, 95], 'x') + trigText([172, 16], 'y'),
+        `cos θ = ${trigNumber(cosine)} · sin θ = ${trigNumber(sine)} · tan θ = ${tangent}`
+      ];
+    }
+  },
+  'coterminal-angles': {
+    guide: T('Choose a starting angle, then add or subtract whole turns. Compare the terminal ray with the original one.',
+      'اختر زاوية ابتدائية، ثم أضف دورات كاملة أو اطرحها. قارن الضلع النهائي بالضلع الأصلي.'),
+    controls: [[T('Starting angle (°)', 'الزاوية الابتدائية (°)'), 0, 359, 1, 30],
+      [T('Signed number of full turns', 'عدد الدورات الكاملة بإشارته'), -2, 2, 1, 1]],
+    draw: ([degrees, turns]) => {
+      const angle = trigRadians(degrees);
+      const turnRing = turns === 0 ? '' : `<circle cx="160" cy="80" r="72" fill="none" stroke="${trigAccent}" stroke-dasharray="4 5"/>`;
+      return [
+        turnRing + trigCircle(160, 80, 59, angle) + trigArc(160, 80, 25, 0, angle),
+        `${degrees}° + (${turns} × 360°) = ${degrees + 360 * turns}°`
+      ];
+    }
+  },
+  'reference-angles': {
+    guide: T('The short arc shows the angle from the terminal ray to the nearest horizontal ray. Watch how the signs change across quadrants.',
+      'يوضّح القوس القصير الزاوية بين الضلع النهائي وأقرب شعاع أفقي. لاحظ تغيّر الإشارات بين الأرباع.'),
+    controls: [[T('Angle (°)', 'الزاوية (°)'), 0, 360, 1, 150]],
+    draw: ([degrees]) => {
+      const angle = trigRadians(degrees);
+      const horizontal = Math.round(degrees / 180) * 180;
+      const reference = Math.abs(degrees - horizontal);
+      const label = CT('Angle to the horizontal', 'الزاوية مع المحور الأفقي');
+      return [
+        trigCircle(160, 80, 62, angle, true) + trigArc(160, 80, 28, trigRadians(horizontal), angle),
+        `${label}: ${reference}° · sin θ = ${trigNumber(Math.sin(angle))} · cos θ = ${trigNumber(Math.cos(angle))}`
+      ];
+    }
+  },
+  'radians-degrees': {
+    guide: T('Change the radius while keeping the angle fixed. Compare the highlighted arc length with the radius.',
+      'غيّر نصف القطر مع تثبيت الزاوية. قارن طول القوس الملوّن بنصف القطر.'),
+    controls: [[T('Radius', 'نصف القطر'), 1, 4, 0.5, 2],
+      [T('Angle (radians)', 'الزاوية (راديان)'), 0, 6.25, 0.25, 1]],
+    draw: ([radius, angle]) => {
+      const center = [160, 82], size = 16 * radius;
+      return [
+        trigCircle(...center, size, angle) + trigLine(center, [center[0] + size, center[1]], trigAccent, 3) +
+        trigArc(...center, size, 0, angle),
+        `r = ${radius} · s = ${trigNumber(radius * angle)} · s/r = ${angle} rad ≈ ${trigNumber(angle * 180 / Math.PI)}°`
+      ];
+    }
+  },
+  'trig-identities': {
+    guide: T('Rotate the unit radius. Its two perpendicular components can change sign, but their squares always add to 1. The bar shows how the two squares share that total.',
+      'أدر نصف قطر دائرة الوحدة. قد تتغير إشارة كل مركبة متعامدة، لكن مجموع مربعيهما يساوي دائماً ١. يبيّن الشريط نصيب كل مربع من هذا المجموع.'),
+    controls: [[T('Angle (°)', 'الزاوية (°)'), 0, 360, 1, 45]],
+    draw: ([degrees]) => {
+      const angle = trigRadians(degrees);
+      const sineSquared = trigNumber(Math.sin(angle) ** 2);
+      const cosineSquared = trigNumber(Math.cos(angle) ** 2);
+      return [
+        trigCircle(160, 74, 58, angle, true) +
+        `<rect x="62" y="146" width="196" height="10" rx="2" fill="${trigAccent}"/>
+        <path d="M62 151 H${62 + 196 * cosineSquared}" stroke="${trigPrimary}" stroke-width="10"/>`,
+        `cos² θ + sin² θ ≈ ${cosineSquared} + ${sineSquared} = 1`
+      ];
+    }
+  },
+  'sine-cosine-rules': {
+    guide: T('Hold sides 5 and 7 fixed. Open or close the angle between them and watch the opposite side c. At 90°, the cosine term is zero. Compare c divided by the sine of its opposite angle with 5 divided by the sine of its opposite angle β.',
+      'ثبّت الضلعين ٥ و٧. وسّع الزاوية بينهما أو ضيّقها وراقب الضلع المقابل c. عند ٩٠° يساوي حد جيب التمام صفراً. قارن قسمة c على جيب زاويته المقابلة بقسمة ٥ على جيب زاويته المقابلة β.'),
+    controls: [[T('Included angle (°)', 'الزاوية المحصورة (°)'), 15, 165, 1, 60]],
+    draw: ([degrees]) => {
+      const angle = trigRadians(degrees);
+      const origin = [132, 132], end = [237, 132];
+      const point = trigPoint(...origin, 75, angle);
+      const correction = trigNumber(-70 * Math.cos(angle));
+      const side = Math.sqrt(74 - 70 * Math.cos(angle));
+      const beta = Math.atan2(end[1] - point[1], end[0] - point[0]);
+      const ratio = trigNumber(side / Math.sin(angle));
+      return [
+        trigLine(origin, end) + trigLine(origin, point) + trigLine(end, point, trigPrimary, 3) +
+        trigArc(...origin, 23, 0, angle) + trigArc(...end, 22, Math.PI - beta, Math.PI) +
+        trigText([205, 128], 'β') + trigText([184, 151], '7') +
+        trigText(trigPoint(...origin, 50, angle + 0.32), '5') +
+        trigText([(end[0] + point[0]) / 2 + 8, (end[1] + point[1]) / 2 - 8], 'c', trigPrimary),
+        `c² = 5² + 7² − 70 cos(${degrees}°) ≈ 74 ${correction < 0 ? '−' : '+'} ${Math.abs(correction)} · c ≈ ${trigNumber(side)} · c/sin(${degrees}°) = 5/sin β ≈ ${ratio}`
+      ];
+    }
+  },
+  'trig-graphs': {
+    guide: T('Move along the graph. The linked dot tracks the height of the rotating point. Increase speed and count how many waves fit in the same interval.',
+      'تحرّك على طول المنحنى. تتبع النقطة على المنحنى ارتفاع النقطة الدائرة. زد سرعة الدوران وعدّ الموجات في الفترة نفسها.'),
+    controls: [[T('Graph input x (°)', 'مدخل المنحنى x (°)'), 0, 360, 1, 60],
+      [T('Speed multiplier', 'مضاعف سرعة الدوران'), 1, 3, 1, 1]],
+    draw: ([degrees, speed]) => {
+      const angle = trigRadians(degrees * speed);
+      const graphX = x => 115 + x * 188 / 360;
+      const graphY = y => 77 - y * 39;
+      const circlePoint = trigPoint(51, 77, 39, angle);
+      const graphPoint = [graphX(degrees), graphY(Math.sin(angle))];
+      const graph = Array.from({ length: 181 }, (_, i) =>
+        `${i === 0 ? 'M' : 'L'}${graphX(i * 2)} ${graphY(Math.sin(trigRadians(i * 2 * speed)))}`).join(' ');
+      return [
+        `<path d="M115 28 V126 M115 77 H307" stroke="currentColor" opacity=".5"/>
+        <path d="M${circlePoint.join(' ')} H${graphPoint[0]}" stroke="${trigAccent}" stroke-dasharray="4 4" opacity=".65"/>
+        <path d="${graph}" fill="none" stroke="${trigPrimary}" stroke-width="2.5"/>` +
+        trigCircle(51, 77, 39, angle, true) + trigDot(graphPoint, trigAccent) +
+        trigText([115, 143], '0°') + trigText([297, 143], '360°'),
+        `y = sin(${speed}x) · y(${degrees}°) ≈ ${trigNumber(Math.sin(angle))} · ${CT('Period', 'الدور')} = ${360 / speed}°`
+      ];
+    }
+  }
+});
+
+Object.assign(TRANSFER_SOLUTIONS, {
+  'right-triangle-ratios': T('In a 30° right triangle, the opposite side is half the hypotenuse. Their units cancel, so sine is the number 1/2 regardless of size.',
+    'في مثلث قائم فيه زاوية ٣٠°، يساوي الضلع المقابل نصف الوتر. تختصر وحدتا الطول، فيبقى الجيب ١/٢ مهما كان حجم المثلث.'),
+  'trigonometric-functions': T('At 0° and 180° the radius lies on the horizontal axis, so its vertical coordinate is zero.',
+    'عند ٠° و١٨٠° يقع نصف القطر على المحور الأفقي، فيكون إحداثيه الرأسي صفراً.'),
+  'coterminal-angles': T('Subtract one full turn: 30° − 360° = −330°. Both angles end on the same ray.',
+    'اطرح دورة كاملة: 30° − 360° = −330°. تنتهي الزاويتان عند الضلع نفسه.'),
+  'reference-angles': T('A half-turn sends the point at 30° to the opposite side of the circle at 210°. The heights are +1/2 and −1/2.',
+    'تنقل نصف دورة النقطة عند ٣٠° إلى الجهة المقابلة من الدائرة عند ٢١٠°. الإحداثيان الرأسيان هما +١/٢ و−١/٢.'),
+  'radians-degrees': T('A full turn traces the circumference 2πr. Divide by r to get 2π radians.',
+    'تقطع الدورة الكاملة محيطاً طوله 2πr. بالقسمة على r نحصل على 2π راديان.'),
+  'trig-identities': T('With radius 3 the raw coordinates satisfy x² + y² = 9. Dividing x and y by 3 gives cosine and sine, whose squares add to 1.',
+    'عندما يكون نصف القطر ٣ تحقق الإحداثيات x² + y² = 9. بقسمة x وy على ٣ نحصل على جيب التمام والجيب، ومجموع مربعيهما ١.'),
+  'sine-cosine-rules': T('With adjacent sides 5 and 7, c² = 39 at 60° and c² = 109 at 120°. The obtuse angle puts the endpoints farther apart.',
+    'مع ضلعين مجاورين طولهما ٥ و٧، يكون c² = 39 عند ٦٠° وc² = 109 عند ١٢٠°. تزيد الزاوية المنفرجة المسافة بين طرفي الضلعين.'),
+  'trig-graphs': T('At twice the speed a full turn takes half the input interval. The period shrinks from 360° to 180°.',
+    'عند مضاعفة السرعة، تحتاج الدورة الكاملة إلى نصف فترة المدخل. يتقلص الدور من ٣٦٠° إلى ١٨٠°.'),
+});

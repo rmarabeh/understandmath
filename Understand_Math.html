@@ -630,6 +630,19 @@ const LESSONS = [
                       `قراءة ميزان الحرارة −٥ درجات مئوية تعني خمس درجات أبرد من الصفر. ورصيد مصرفي قدره −٢٠٠ يعني أنك مدين بمبلغ ٢٠٠. فالأعداد السالبة تقيس في **الاتجاه المعاكس** انطلاقاً من الصفر.`) },
     { t: 'def', text: T(`Every number $a$ has an **opposite** $−a$ such that $a + (−a) = 0$. On the number line, $−a$ is the same distance from 0 as $a$, on the other side. That distance is the absolute value $|a|$.`,
                         `لكل عدد $a$ **معكوس جمعي** $−a$ بحيث يكون $a + (−a) = 0$. ويقع $−a$ على خط الأعداد على البعد نفسه عن الصفر الذي يقع عليه $a$، ولكن في الجهة الأخرى. وهذا البعد هو القيمة المطلقة $|a|$.`) },
+    { t: 'example', title: T(`A loan, a profit, and two negative numbers`, `قرض وربح وعددان سالبان`), steps: [
+      T(`Maha borrows 10 riyals for a school trip and spends all 10 on the trip. She has no cash left and owes 10 riyals. In this example, she tracks **cash minus what she owes**, so she starts at $−10$. Assume the loan has no interest.`,
+        `اقترضت مها ١٠ ريالات لرحلة مدرسية وأنفقتها كلها في الرحلة. لم يبقَ معها نقد، وعليها دين قدره ١٠ ريالات. في هذا المثال تحسب **ما معها من نقد مطروحاً منه ما عليها من دين**، فتبدأ عند $−10$. نفترض أن القرض بلا فوائد.`),
+      T(`Maha makes 7 riyals in profit from a school stall after costs and uses it to repay part of the loan. Now she owes 3 riyals, so her position is $−10 + 7 = −3$.`,
+        `حقّقت مها ربحاً قدره ٧ ريالات من كشك مدرسي بعد خصم التكاليف، واستخدمته لسداد جزء من القرض. بقي عليها ٣ ريالات، فأصبح رصيدها وفق هذا الحساب $−10 + 7 = −3$.`),
+      T(`**−3 is greater than −10** because it is seven steps to the right on the number line. Both are debts in this example. At −3, Maha owes less, so her position is better.`,
+        `**العدد −٣ أكبر من −١٠** لأنه يقع إلى يمينه بسبع خطوات على خط الأعداد. كلاهما يمثّل ديناً في هذا المثال. وعند −٣ يكون الدين أقل، فيكون وضع مها أفضل.`),
+      T(`If she makes 5 more riyals in profit, she repays the remaining 3 and keeps 2. The calculation $−3 + 5 = +2$ takes her past zero to a positive position.`,
+        `إذا ربحت ٥ ريالات إضافية، تسدّد الريالات الثلاثة المتبقية ويبقى معها ريالان. ويمثّل الحساب $−3 + 5 = +2$ عبورها الصفر إلى رصيد موجب.`) ] },
+    { t: 'visual', kind: 'numberline', min: -10, max: 2, step: 1,
+      jumps: [{ from: -10, to: -3, label: '+7' }, { from: -3, to: 2, label: '+5' }],
+      caption: T(`Start at −10. A 7-riyal profit moves you right to −3. Another 5 moves you past zero to +2. Numbers increase from left to right.`,
+        `ابدأ عند −١٠. ينقلك ربح ٧ ريالات يميناً إلى −٣. وتنقلك ٥ ريالات أخرى عبر الصفر إلى +٢. تزداد الأعداد من اليسار إلى اليمين.`) },
     { t: 'widget', w: 'numberline' },
     { t: 'h', text: T(`Why does subtracting a negative add?`, `لماذا يؤدي طرح السالب إلى الجمع؟`) },
     { t: 'why', text: T(`Subtracting means taking something away. If someone cancels a debt of 4 that you owe, your wealth goes **up** by 4: $x − (−4) = x + 4$. You can also see it in a pattern: $3 − 2 = 1$, $3 − 1 = 2$, $3 − 0 = 3$. Each time we subtract one less, the answer grows by one, so $3 − (−1) = 4$.`,
@@ -653,6 +666,11 @@ const LESSONS = [
       { title: T(`Money`, `المال`), text: T(`Accountants record debts and withdrawals as negative amounts.`, `يسجّل المحاسبون الديون والسحوبات مبالغ سالبة.`) } ] },
     { t: 'history', evidence: 'documented', text: T(`The Chinese text Nine Chapters on the Mathematical Art (compiled by about the 1st century CE) used red counting rods for positive and black rods for negative quantities. In 628 CE the Indian mathematician Brahmagupta stated rules for calculating with "fortunes" and "debts", including zero. Many European mathematicians still doubted negative numbers until the 17th and 18th centuries.`,
       `استخدم الكتاب الصيني «الفصول التسعة في فن الرياضيات» (الذي جُمع بحلول القرن الأول الميلادي تقريباً) أعواد عدّ حمراء للكميات الموجبة وسوداء للسالبة. وفي عام ٦٢٨م وضع عالم الرياضيات الهندي براهماغوبتا قواعد للحساب بـ«الأرصدة» و«الديون» وبالصفر. وظل كثير من علماء الرياضيات الأوروبيين يتشككون في الأعداد السالبة حتى القرنين السابع عشر والثامن عشر.`) },
+    { t: 'mcq', q: T(`One stall owes 10 riyals and another owes 3 riyals, and neither has any cash. Which has the greater position?`,
+      `على كشك دين قدره ١٠ ريالات وعلى كشك آخر دين قدره ٣ ريالات، ولا نقد لدى أيّ منهما. أيّهما رصيده أكبر؟`),
+      options: [`$−3$`, `$−10$`, T(`Both are equal`, `الرصيدان متساويان`)], answer: 0,
+      explain: T(`The stall that owes 3 is closer to clearing its debt. Its position of −3 is to the right of −10, so $−3 > −10$.`,
+        `الكشك المدين بثلاثة ريالات أقرب إلى سداد دينه. يقع رصيده −٣ إلى يمين −١٠، لذا $−3 > −10$.`) },
     { t: 'mcq', q: T(`$−8 + 5 = ?$`, `$−8 + 5 = ?$`), options: [`$−3$`, `$3$`, `$−13$`, `$13$`], answer: 0,
       explain: T(`Start at −8 and move 5 steps to the right: you reach −3.`, `ابدأ من −٨ وتحرك ٥ خطوات إلى اليمين فتصل إلى −٣.`) },
     { t: 'num', q: T(`The temperature is −6 °C and rises by 9 degrees. What is the new temperature?`, `درجة الحرارة −٦ درجات مئوية، ثم ارتفعت ٩ درجات. ما درجة الحرارة الجديدة؟`), answer: 3, tol: 0,
@@ -2094,6 +2112,7 @@ LESSONS.push(
   objectives: [
     T(`Tell exponential growth from linear growth.`, `التمييز بين النمو الأسي والنمو الخطي.`),
     T(`Model growth and decay with $a · b^t$.`, `نمذجة النمو والاضمحلال بالصيغة $a · b^t$.`),
+    T(`Describe where Euler’s number comes from and what ln means.`, `شرح كيف يظهر عدد أويلر وما معنى ln.`),
     T(`Use logarithms to find how long growth takes.`, `استخدام اللوغاريتمات لإيجاد مدة النمو.`)
   ],
   blocks: [
@@ -2111,6 +2130,27 @@ LESSONS.push(
                       `النمو الخطي **يضيف** المقدار نفسه في كل خطوة: ١٠٠، ١١٠، ١٢٠، ١٣٠… أما النمو الأسي فـ**يضرب** في العامل نفسه: ١٠٠، ١١٠، ١٢١، ١٣٣٫١… يتشابهان في البداية، لكن الضرب يتفوق بفارق هائل على المدى الطويل. فالبكتيريا التي تتضاعف كل ٢٠ دقيقة تصبح ملايين خلال ساعات قليلة.`) },
     { t: 'def', text: T(`An exponential function has the form $f(t) = a · b^t$ with $a > 0$, $b > 0$, $b ≠ 1$. If $b > 1$ it grows; if $0 < b < 1$ it decays. The logarithm undoes it: $\\log_b y = t$ means $b^t = y$.`,
                         `الدالة الأسية على الصورة $f(t) = a · b^t$ حيث $a > 0$ و $b > 0$ و $b ≠ 1$. إذا كان $b > 1$ فهي متزايدة، وإذا كان $0 < b < 1$ فهي متناقصة (اضمحلال). واللوغاريتم يعكسها: $\\log_b y = t$ تعني $b^t = y$.`) },
+    { t: 'h', text: T(`Euler’s number: what is e?`, `عدد أويلر: ما هو e؟`) },
+    { t: 'p', text: T(`Euler’s number, written $e$, is a fixed number about **2.71828**. One way to see where it comes from is to add growth in smaller and smaller steps.`,
+      `عدد أويلر، ورمزه $e$، عدد ثابت يساوي تقريباً **٢٫٧١٨٢٨**. ولنفهم من أين يأتي، يمكننا حساب النمو على دفعات أصغر فأصغر.`) },
+    { t: 'example', title: T(`Grow 100 riyals in smaller steps`, `نمِّ ١٠٠ ريال على دفعات أصغر`), steps: [
+      T(`Imagine starting with 100 riyals at a yearly rate of 100%. This unusually high rate makes the maths easy to see. If you add all the growth once at the end of the year, you finish with 200 riyals.`,
+        `تخيّل أنك تبدأ بـ١٠٠ ريال بمعدل نمو سنوي ١٠٠٪. اخترنا هذا المعدل المرتفع لتسهيل الحساب. إذا أضفت النمو كله دفعة واحدة في نهاية السنة، فسيصبح معك ٢٠٠ ريال.`),
+      T(`Split the yearly rate into two 50% steps. The first step takes you to 150. The second adds 50% of **150**, so you finish with 225.`,
+        `قسّم المعدل السنوي إلى دفعتين بنسبة ٥٠٪ لكل منهما. يصبح المبلغ ١٥٠ ريالاً بعد الدفعة الأولى. ثم تضيف الدفعة الثانية ٥٠٪ من **١٥٠**، فيصبح المبلغ ٢٢٥ ريالاً.`),
+      T(`With more steps, each percentage is smaller, but you start earning growth on earlier gains sooner. The year-end amount gets closer and closer to $100 × e$, about 271.83 riyals.`,
+        `كلما زاد عدد الدفعات صغرت النسبة في كل دفعة، لكن الزيادات السابقة تبدأ في النمو في وقت أبكر. يقترب مبلغ نهاية السنة أكثر فأكثر من $100 × e$، أي نحو ٢٧١٫٨٣ ريالاً.`) ] },
+    { t: 'table', head: [T(`Growth steps per year`, `عدد دفعات النمو في السنة`), T(`Calculation`, `الحساب`), T(`After one year (riyals)`, `بعد سنة واحدة (ريال)`)],
+      rows: [
+        [`1`, `$100 × 2$`, `200.00`],
+        [`2`, `$100 × (1.5)^2$`, `225.00`],
+        [`4`, `$100 × (1.25)^4$`, `244.14`],
+        [`365`, `$100 × (1 + [[1|365]])^{365}$`, `271.46`],
+        [T(`Continuous growth`, `نمو مستمر`), `$100 × e$`, `271.83`] ],
+      caption: T(`The starting amount and yearly rate stay the same in every row. Only how often growth is added changes.`,
+        `يبقى المبلغ الابتدائي والمعدل السنوي ثابتين في كل صف. ويتغيّر فقط عدد مرات إضافة النمو.`) },
+    { t: 'p', text: T(`You’ll see $e$ in formulas for continuous growth and decay. On a calculator, **ln** is the logarithm with base $e$. It answers “what power of $e$ gives this number?” For example, $ln(e) = 1$ because $e^1 = e$.`,
+      `يظهر $e$ في صيغ النمو والتناقص المستمرين. على الآلة الحاسبة، **ln** هو اللوغاريتم للأساس $e$. يجيب عن السؤال «إلى أي أس نرفع $e$ لنحصل على هذا العدد؟». مثلاً، $ln(e) = 1$ لأن $e^1 = e$.`) },
     { t: 'eq', tex: `log_b(xy) = log_b x + log_b y        log_b(xⁿ) = n · log_b x` },
     { t: 'why', text: T(`A logarithm answers the question "how many times must I multiply by $b$?" Since multiplying powers adds exponents, logarithms turn multiplication into addition. That is why they were invented: to make hard multiplications easy.`,
                         `اللوغاريتم يجيب عن السؤال: «كم مرة يجب أن أضرب في $b$؟» ولأن ضرب القوى يجمع الأسس، فإن اللوغاريتمات تحوّل الضرب إلى جمع، ولهذا اخترعت: لتسهيل عمليات الضرب الصعبة.`) },
@@ -2128,6 +2168,11 @@ LESSONS.push(
     { t: 'mcq', q: T(`A population doubles every 5 years. Starting from 1000, what is it after 15 years?`, `مجتمع يتضاعف كل ٥ سنوات. إذا بدأ بـ ١٠٠٠، فكم يصبح بعد ١٥ سنة؟`), options: [`8000`, `3000`, `6000`, `4000`], answer: 0,
       explain: T(`15 years = 3 doublings: $1000 × 2^3 = 8000$.`, `١٥ سنة = ٣ مرات تضاعف: $1000 × 2^3 = 8000$.`) },
     { t: 'num', q: T(`Calculate $\\log_2 32$.`, `احسب $\\log_2 32$.`), answer: 5, tol: 0, solution: T(`$2^5 = 32$.`, `$2^5 = 32$.`) },
+    { t: 'mcq', q: T(`Start with 100 riyals and apply 25% growth four times. How much do you have at the end, to the nearest 0.01 riyal?`,
+      `ابدأ بـ١٠٠ ريال وزِد المبلغ بنسبة ٢٥٪ أربع مرات. كم يصبح المبلغ إلى أقرب جزء من مئة من الريال؟`),
+      options: [`244.14`, `200.00`, `225.00`, `271.83`], answer: 0,
+      explain: T(`Each step multiplies the current amount by 1.25, so $100 × (1.25)^4 ≈ 244.14$.`,
+        `في كل دفعة نضرب المبلغ الحالي في ١٫٢٥، لذا $100 × (1.25)^4 ≈ 244.14$.`) },
     { t: 'summary', items: [
       T(`Linear adds a constant; exponential multiplies by a constant.`, `الخطي يضيف ثابتاً، والأسي يضرب في ثابت.`),
       T(`$a · b^t$: growth if $b > 1$, decay if $0 < b < 1$.`, `$a · b^t$: نمو إذا $b > 1$، واضمحلال إذا $0 < b < 1$.`),
@@ -2587,7 +2632,7 @@ LESSONS.push(
   title: T(`Mean, median and spread`, `المتوسط والوسيط والتشتت`),
   question: T(`What is a "typical" value, and why is the average salary often misleading?`, `ما القيمة «النموذجية»؟ ولماذا يكون متوسط الرواتب مضللاً في كثير من الأحيان؟`),
   objectives: [
-    T(`Compute mean, median and mode.`, `حساب المتوسط الحسابي والوسيط والمنوال.`),
+    T(`Read a frequency table and compute mean, median and mode.`, `قراءة جدول التكرار وحساب المتوسط الحسابي والوسيط والمنوال.`),
     T(`Measure spread with range and standard deviation.`, `قياس التشتت بالمدى والانحراف المعياري.`),
     T(`Choose the right summary for the data.`, `اختيار المقياس المناسب للبيانات.`)
   ],
@@ -2601,11 +2646,32 @@ LESSONS.push(
                       `متوسط كل منهما ١٠ نقاط، لذا لا يميّز **المتوسط** وحده بينهما. ويبيّن **الوسيط** أن مباراة حسن النموذجية ٦ نقاط فقط، ويبيّن **المدى** مقدار تذبذب نتائجه. ولوصف البيانات نحتاج إلى مقياس للمركز **و**مقياس للتشتت.`) },
     { t: 'visual', kind: 'chart', max: 20, items: [{ label: T(`Ali, lowest`, `علي، الأدنى`), value: 9, color: '#0d9488' }, { label: T(`Ali, highest`, `علي، الأعلى`), value: 11, color: '#0d9488' }, { label: T(`Hassan, lowest`, `حسن، الأدنى`), value: 2, color: '#e11d48' }, { label: T(`Hassan, highest`, `حسن، الأعلى`), value: 20, color: '#e11d48' }],
       caption: T(`Same average (10), very different spread.`, `المتوسط نفسه (١٠)، والتشتت مختلف جداً.`) },
+    { t: 'h', text: T(`Start with the basics`, `أساسيات الإحصاء الوصفي`) },
+    { t: 'p', text: T(`Suppose six students record how many books they read last month: 6, 2, 10, 4, 2, 6. Each student's count is an **observation**. The number of books read is the **variable**. The **frequency** of a value is how many times it occurs.`,
+      `سجّل ستة طلاب عدد الكتب التي قرؤوها الشهر الماضي: ٦، ٢، ١٠، ٤، ٢، ٦. عدد كتب كل طالب هو **مشاهدة**. وعدد الكتب المقروءة هو **المتغير**. أما **تكرار** القيمة فهو عدد مرات ظهورها.`) },
+    { t: 'table', head: [T(`Books read`, `عدد الكتب المقروءة`), `2`, `4`, `6`, `10`],
+      rows: [[T(`Frequency`, `التكرار`), `2`, `1`, `2`, `1`]],
+      caption: T(`The frequencies add up to six observations.`, `مجموع التكرارات يساوي ست مشاهدات.`) },
+    { t: 'example', title: T(`Four ways to summarise the same data`, `أربع طرق لتلخيص البيانات نفسها`), steps: [
+      T(`**Mean:** Add all six counts and divide by six: $[[6+2+10+4+2+6|6]]=5$ books.`,
+        `**المتوسط الحسابي:** اجمع القيم الست واقسم على ستة: $[[6+2+10+4+2+6|6]]=5$ كتب.`),
+      T(`**Median:** Sort the counts: $2, 2, 4, 6, 6, 10$. Average the middle two, 4 and 6: $[[4+6|2]]=5$ books. With an odd number of observations, use the single middle value.`,
+        `**الوسيط:** رتّب القيم: $2, 2, 4, 6, 6, 10$. احسب متوسط القيمتين الوسطيتين ٤ و٦: $[[4+6|2]]=5$ كتب. إذا كان عدد المشاهدات فردياً، خذ القيمة الوسطى وحدها.`),
+      T(`**Mode:** Both 2 and 6 occur twice, more often than any other count. Both are modes. If every value occurs once, there is no mode.`,
+        `**المنوال:** يظهر كل من ٢ و٦ مرتين، أي أكثر من بقية القيم، فكلاهما منوال. إذا ظهرت كل قيمة مرة واحدة فلا منوال.`),
+      T(`**Range:** Subtract the smallest count from the largest: $10-2=8$ books.`,
+        `**المدى:** اطرح أصغر قيمة من أكبر قيمة: $10-2=8$ كتب.`) ] },
+    { t: 'visual', kind: 'numberline', min: 0, max: 10, step: 1, points: [
+      { v: 2 }, { v: 4, label: '4' }, { v: 5, label: T(`Median`, `الوسيط`), color: '#e11d48' }, { v: 6, label: '6' }, { v: 10 }],
+      caption: T(`The median of the six book counts lies halfway between the two middle counts, 4 and 6. The line marks each distinct count once. Use the frequency table to see repeated values.`,
+        `يقع وسيط الأعداد الستة في منتصف المسافة بين القيمتين الوسطيتين ٤ و٦. يمثّل الخط كل قيمة مختلفة بنقطة واحدة. راجع جدول التكرار لمعرفة القيم المكررة.`) },
+    { t: 'why', text: T(`Suppose the largest book count were 22 instead of 10. The mean would rise from 5 to 7, and the range from 8 to 20. The middle pair would still be 4 and 6, so the median would stay at 5.`,
+      `إذا كانت أكبر قيمة ٢٢ بدلاً من ١٠، لارتفع المتوسط من ٥ إلى ٧، وارتفع المدى من ٨ إلى ٢٠. تبقى القيمتان الوسطيتان ٤ و٦، فيظل الوسيط ٥.`) },
     { t: 'h', text: T(`One number for a whole group`, `عدد واحد لمجموعة كاملة`) },
     { t: 'p', text: T(`Nine friends earn about 3000 each. A tenth friend earns 100000. The mean salary jumps to 12700, which describes nobody in the group. The **median**, the middle value, stays at 3000. Choosing the right "average" matters.`,
                       `تسعة أصدقاء يتقاضى كل منهم نحو ٣٠٠٠، وصديق عاشر يتقاضى ١٠٠٠٠٠. يقفز متوسط الراتب إلى ١٢٧٠٠، وهو رقم لا يصف أحداً في المجموعة. أما **الوسيط**، أي القيمة الوسطى، فيبقى ٣٠٠٠. اختيار «المتوسط» المناسب أمر مهم.`) },
-    { t: 'def', text: T(`**Mean**: sum ÷ count. **Median**: the middle value when sorted. **Mode**: the most common value. **Range**: largest − smallest. **Standard deviation**: a typical distance of the data from the mean.`,
-                        `**المتوسط الحسابي**: المجموع ÷ العدد. **الوسيط**: القيمة الوسطى بعد الترتيب. **المنوال**: القيمة الأكثر تكراراً. **المدى**: الأكبر − الأصغر. **الانحراف المعياري**: البعد النموذجي للبيانات عن المتوسط.`) },
+    { t: 'def', text: T(`**Mean**: sum ÷ count. **Median**: the middle value when sorted, or the mean of the two middle values if the count is even. **Mode**: the most common value. **Range**: largest − smallest. **Standard deviation**: a typical distance of the data from the mean.`,
+                        `**المتوسط الحسابي**: المجموع ÷ العدد. **الوسيط**: القيمة الوسطى بعد الترتيب، أو متوسط القيمتين الوسطيتين إذا كان عدد القيم زوجياً. **المنوال**: القيمة الأكثر تكراراً. **المدى**: الأكبر − الأصغر. **الانحراف المعياري**: البعد النموذجي للبيانات عن المتوسط.`) },
     { t: 'eq', tex: `x̄ = [[x₁ + x₂ + … + xₙ|n]]        σ = √([[Σ(xᵢ − x̄)²|n]])` },
     { t: 'why', text: T(`The mean is the balance point: if the data were weights on a ruler, it would balance there. A single extreme value pulls the balance point a long way, but it moves the median very little. Two classes can share a mean of 70 while one has scores from 68 to 72 and the other from 40 to 100; spread tells them apart.`,
                         `المتوسط هو نقطة التوازن: لو كانت البيانات أثقالاً على مسطرة لتوازنت عنده. والقيمة المتطرفة الواحدة تسحب نقطة التوازن مسافة كبيرة، لكنها تحرك الوسيط قليلاً جداً. وقد يكون لصفين المتوسط نفسه ٧٠، لكن درجات أحدهما بين ٦٨ و٧٢ والآخر بين ٤٠ و١٠٠، والتشتت هو ما يميز بينهما.`) },
@@ -2621,6 +2687,11 @@ LESSONS.push(
     { t: 'mcq', q: T(`House prices in a street: most around 300000, one mansion at 5 million. Which best describes a typical house?`, `أسعار المنازل في شارع: معظمها نحو ٣٠٠٠٠٠ وقصر واحد بخمسة ملايين. أي مقياس يصف المنزل النموذجي بأفضل صورة؟`), options: [T(`Median`, `الوسيط`), T(`Mean`, `المتوسط الحسابي`), T(`Range`, `المدى`), T(`Maximum`, `القيمة العظمى`)], answer: 0,
       explain: T(`The median ignores how extreme the mansion is; the mean is pulled up by it.`, `الوسيط لا يتأثر بمدى تطرف سعر القصر، أما المتوسط فيرتفع بسببه.`) },
     { t: 'num', q: T(`Find the mean of 3, 7, 8, 10, 12.`, `أوجد المتوسط الحسابي للأعداد ٣، ٧، ٨، ١٠، ١٢.`), answer: 8, tol: 0, solution: T(`$[[40|5]] = 8$.`, `$[[40|5]] = 8$.`) },
+    { t: 'num', q: T(`Find the median of 12, 3, 9, 4.`, `أوجد وسيط الأعداد ١٢، ٣، ٩، ٤.`), answer: 6.5, tol: 0,
+      solution: T(`Sort the data: 3, 4, 9, 12. The median is $[[4+9|2]]=6.5$.`, `رتّب البيانات: $3, 4, 9, 12$. الوسيط هو $[[4+9|2]]=6.5$.`) },
+    { t: 'mcq', q: T(`Which measure identifies the most popular colour in a class survey?`, `أي مقياس يحدد اللون الأكثر شيوعاً في استطلاع للصف؟`),
+      options: [T(`Mode`, `المنوال`), T(`Median`, `الوسيط`), T(`Mean`, `المتوسط الحسابي`), T(`Range`, `المدى`)], answer: 0,
+      explain: T(`The mode is the category chosen most frequently.`, `المنوال هو الفئة التي تكرر اختيارها أكثر من غيرها.`) },
     { t: 'summary', items: [
       T(`Mean = balance point; median = middle; mode = most common.`, `المتوسط = نقطة التوازن؛ الوسيط = المنتصف؛ المنوال = الأكثر تكراراً.`),
       T(`Use the median when there are extreme values.`, `استخدم الوسيط عند وجود قيم متطرفة.`),
@@ -2629,6 +2700,7 @@ LESSONS.push(
   refs: [
     { title: `OpenStax, Introductory Statistics 2e, Section 2.5: Measures of the Center of the Data`, url: `https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data`, note: T(`mean, median and mode`, `المتوسط والوسيط والمنوال`) },
     { title: `OpenStax, Introductory Statistics 2e, Section 2.7: Measures of the Spread of the Data`, url: `https://openstax.org/books/introductory-statistics-2e/pages/2-7-measures-of-the-spread-of-the-data`, note: T(`standard deviation explained`, `شرح الانحراف المعياري`) },
+    { title: `Math Is Fun: Median Value`, url: `https://www.mathsisfun.com/median.html`, note: T(`worked examples and practice questions`, `أمثلة محلولة وأسئلة تدريبية`) },
     { title: `Math is Fun: Standard Deviation`, url: `https://www.mathsisfun.com/data/standard-deviation.html`, note: T(`step-by-step example`, `مثال خطوة بخطوة`) },
     { title: `Seeing Theory (Brown University)`, url: `https://seeing-theory.brown.edu/basic-probability/`, note: T(`visual probability experiments`, `تجارب بصرية في الاحتمالات`) }
   ]
@@ -4145,7 +4217,7 @@ LESSONS.push(
   objectives: [
     T(`Read and simplify ratios like 2 : 3.`, `قراءة النسب مثل ٢ : ٣ وتبسيطها.`),
     T(`Solve proportions by scaling or cross-multiplying.`, `حل التناسبات بالتكبير أو بالضرب التبادلي.`),
-    T(`Recognise direct proportion: double one, double the other.`, `تمييز التناسب الطردي: ضاعف أحدهما يتضاعف الآخر.`)
+    T(`Distinguish direct and inverse proportion using a constant quotient or product.`, `تمييز التناسب الطردي والعكسي بمقارنة خارج القسمة أو حاصل الضرب.`)
   ],
   blocks: [
     { t: 'h', text: T(`Start with a real situation`, `لنبدأ بموقف من الواقع`) },
@@ -4172,6 +4244,26 @@ LESSONS.push(
       T(`Two towns 6 cm apart on the map are $6 × 500 = 3000$ m = 3 km apart.`, `بلدتان بينهما ٦ سم على الخريطة تفصلهما $6 × 500 = 3000$ م = ٣ كم.`) ] },
     { t: 'visual', kind: 'barmodel', total: 35, parts: 5, shade: 2, partLabel: `7`, totalLabel: T(`35 cups in total`, `٣٥ كوباً في المجموع`), shadeLabel: T(`lemon: 2 parts = 14`, `الليمون: جزآن = ١٤`), color: '#f59e0b',
       caption: T(`Split 35 cups in the ratio 2 : 3: each of the 5 parts is 7 cups.`, `قسّم ٣٥ كوباً بنسبة ٢ : ٣: كل جزء من الأجزاء الخمسة ٧ أكواب.`) },
+    { t: 'h', text: T(`Direct and inverse proportion`, `التناسب الطردي والعكسي`) },
+    { t: 'table', head: [T(`Relationship`, `العلاقة`), T(`What stays constant?`, `ما الذي يبقى ثابتاً؟`), T(`If x doubles`, `إذا تضاعف x`)],
+      rows: [
+        [T(`Direct: $y = kx$`, `طردي: $y = kx$`), T(`Quotient $[[y|x]] = k$`, `خارج القسمة $[[y|x]] = k$`), T(`y doubles`, `يتضاعف y`)],
+        [T(`Inverse: $y = [[k|x]]$`, `عكسي: $y = [[k|x]]$`), T(`Product $xy = k$`, `حاصل الضرب $xy = k$`), T(`y halves`, `يصبح y نصف قيمته`)] ],
+      caption: T(`Compare the two rules for positive quantities.`, `مقارنة بين نوعَي التناسب عندما تكون الكميتان موجبتين.`) },
+    { t: 'example', title: T(`Direct proportion: buying oranges`, `تناسب طردي: شراء البرتقال`), steps: [
+      T(`At a fixed price per kilogram, 3 kg of oranges cost 18 riyals. What do 5 kg cost?`, `إذا كان سعر الكيلوغرام ثابتاً وكان ثمن ٣ كغ من البرتقال ١٨ ريالاً، فكم ثمن ٥ كغ؟`),
+      T(`Divide the cost by the weight to find the constant price: $18 ÷ 3 = 6$ riyals per kilogram.`, `اقسم الثمن على الوزن لإيجاد السعر الثابت: $18 ÷ 3 = 6$ ريالات لكل كيلوغرام.`),
+      T(`Multiply the unit price by 5: $5 × 6 = 30$ riyals.`, `اضرب سعر الكيلوغرام في ٥: $5 × 6 = 30$ ريالاً.`) ] },
+    { t: 'example', title: T(`Inverse proportion: speed and travel time`, `تناسب عكسي: السرعة وزمن الرحلة`), steps: [
+      T(`A driver covers 240 km in 4 hours at 60 km/h. How long would the same trip take at 80 km/h?`, `قطع سائق ٢٤٠ كم في ٤ ساعات بسرعة ٦٠ كم/ساعة. كم تستغرق الرحلة نفسها بسرعة ٨٠ كم/ساعة؟`),
+      T(`Speed × time equals the fixed distance. Write $60 × 4 = 80 × t$.`, `حاصل ضرب السرعة في الزمن يساوي المسافة الثابتة. نكتب $60 × 4 = 80 × t$.`),
+      T(`Divide the distance by the new speed: $t = 240 ÷ 80 = 3$ hours.`, `اقسم المسافة على السرعة الجديدة: $t = 240 ÷ 80 = 3$ ساعات.`) ] },
+    { t: 'example', title: T(`Inverse proportion: sharing a fixed amount`, `تناسب عكسي: تقسيم كمية ثابتة`), steps: [
+      T(`Share 24 dates equally among 4 people. Each receives $24 ÷ 4 = 6$ dates.`, `وزّع ٢٤ تمرة بالتساوي على ٤ أشخاص. يحصل كل شخص على $24 ÷ 4 = 6$ تمرات.`),
+      T(`Double the group to 8 people. Each receives $24 ÷ 8 = 3$ dates, half as many as before.`, `ضاعف عدد الأشخاص إلى ٨. يحصل كل شخص على $24 ÷ 8 = 3$ تمرات، أي نصف نصيبه السابق.`),
+      T(`In both cases, people × dates per person = 24.`, `في الحالتين، حاصل ضرب عدد الأشخاص في نصيب كل شخص يساوي ٢٤.`) ] },
+    { t: 'why', text: T(`One quantity falling as the other rises is a clue. Check the product to confirm inverse proportion. For example, $x = 1, 2, 3$ and $y = 5, 4, 3$ give products 5, 8 and 9, so the relationship fails that test.`,
+      `انخفاض إحدى الكميتين عند زيادة الأخرى مجرد مؤشر. للتحقق من التناسب العكسي، احسب حاصل الضرب. مثلاً إذا كانت قيم $x$ هي ١، ٢، ٣ وقيم $y$ المناظرة هي ٥، ٤، ٣، فإن نواتج الضرب هي ٥، ٨، ٩. ولأنها غير ثابتة، فالعلاقة ليست تناسباً عكسياً.`) },
     { t: 'mistake', wrong: T(`To keep 2 : 3 when adding 2 cups of lemon, add 2 cups of water too (4 : 5).`, `للحفاظ على ٢ : ٣ عند إضافة كوبين من الليمون، أضف كوبين من الماء أيضاً (٤ : ٥).`), right: T(`Multiply, don't add: 4 cups of lemon need 6 cups of water.`, `اضرب ولا تجمع: ٤ أكواب ليمون تحتاج إلى ٦ أكواب ماء.`),
       why: T(`4 : 5 is a different mixture ($[[4|5]] ≠ [[2|3]]$); proportion means scaling both parts by the same factor.`, `٤ : ٥ خليط مختلف ($[[4|5]] ≠ [[2|3]]$)؛ والتناسب يعني تكبير الجزأين بالعامل نفسه.`) },
     { t: 'apply', items: [
@@ -4184,10 +4276,16 @@ LESSONS.push(
       explain: T(`Multiply both parts by 3: $9 : 12$.`, `اضرب الجزأين في ٣: $9 : 12$.`) },
     { t: 'num', q: T(`5 notebooks cost 30. How much do 8 notebooks cost?`, `٥ دفاتر ثمنها ٣٠. كم ثمن ٨ دفاتر؟`), answer: 48, tol: 0,
       solution: T(`One costs $30 ÷ 5 = 6$, so 8 cost $8 × 6 = 48$.`, `الدفتر الواحد $30 ÷ 5 = 6$، إذن ٨ دفاتر $8 × 6 = 48$.`) },
+    { t: 'num', q: T(`Three identical taps fill a tank in 12 minutes. How many minutes would four take if all taps run at the same steady rate?`,
+      `تملأ ٣ صنابير متماثلة خزاناً في ١٢ دقيقة. كم دقيقة تستغرق ٤ صنابير إذا كان معدل تدفّق كل صنبور ثابتاً ومساوياً للآخر؟`), answer: 9, tol: 0,
+      solution: T(`For the same tank, taps × minutes stays constant. Solve $3 × 12 = 4t$ to get $t = 9$ minutes.`,
+        `للخزان نفسه، يبقى حاصل ضرب عدد الصنابير في الزمن ثابتاً. بحل $3 × 12 = 4t$ نحصل على $t = 9$ دقائق.`) },
     { t: 'summary', items: [
       T(`A ratio $a : b$ compares quantities; equal ratios mean the same mix.`, `النسبة $a : b$ تقارن بين كميات، والنسب المتساوية تعني الخليط نفسه.`),
       T(`Solve proportions by scaling or cross-multiplying: $a × d = b × c$.`, `حل التناسبات بالتكبير أو الضرب التبادلي: $a × d = b × c$.`),
-      T(`Direct proportion: $y = kx$, a straight line through 0.`, `التناسب الطردي: $y = kx$، خط مستقيم يمر بالصفر.`) ] }
+      T(`Direct proportion: $y = kx$, a straight line through 0.`, `التناسب الطردي: $y = kx$، خط مستقيم يمر بالصفر.`),
+      T(`Inverse proportion: $xy = k$; multiplying one quantity by a factor divides the other by that factor.`,
+        `التناسب العكسي: $xy = k$؛ إذا ضربت إحدى الكميتين في عامل، تُقسم الأخرى على العامل نفسه.`) ] }
   ],
   refs: [
     { title: `OpenStax, Prealgebra 2e, Section 6.5: Solve Proportions and their Applications`, url: `https://openstax.org/books/prealgebra-2e/pages/6-5-solve-proportions-and-their-applications`, note: T(`proportions, unit rates and applications`, `التناسبات ومعدلات الوحدة والتطبيقات`) },
@@ -5983,7 +6081,7 @@ const TOPICS = [
     { en: 'Transformations and symmetry', ar: 'التحويلات والتماثل', slug: 'transformations-symmetry' }, { en: 'Coordinate geometry', ar: 'الهندسة التحليلية', slug: 'coordinate-geometry' }] },
   { sym: 'f(x)', color: '#c026d3', name: { en: 'Functions & graphs', ar: 'الدوال والرسوم البيانية' }, desc: { en: 'Understand relationships visually', ar: 'افهم العلاقات بصرياً' }, lessons: [
     { en: 'Domain and range', ar: 'المجال والمدى', slug: 'domain-range' }, { en: 'Linear functions', ar: 'الدوال الخطية', slug: 'linear-functions' },
-    { en: 'Quadratic functions', ar: 'الدوال التربيعية', lab: 'quadratic', slug: 'quadratic-functions', alt: 'parabola quadratic equation roots قطع مكافئ معادلة تربيعية جذور' }, { en: 'Exponential and logarithmic functions', ar: 'الدوال الأسية واللوغاريتمية', slug: 'exponential-logarithmic' },
+    { en: 'Quadratic functions', ar: 'الدوال التربيعية', lab: 'quadratic', slug: 'quadratic-functions', alt: 'parabola quadratic equation roots قطع مكافئ معادلة تربيعية جذور' }, { en: 'Exponential and logarithmic functions', ar: 'الدوال الأسية واللوغاريتمية', slug: 'exponential-logarithmic', alt: 'Euler number natural logarithm ln عدد أويلر اللوغاريتم الطبيعي' },
     { en: 'Inverse and composite functions', ar: 'الدوال العكسية والمركبة', slug: 'inverse-composite' }] },
   { sym: 'sin', color: '#0891b2', name: { en: 'Trigonometry', ar: 'حساب المثلثات' }, desc: { en: 'Angles, waves and periodicity', ar: 'الزوايا والموجات والدورية' }, lessons: [
     { en: 'Right triangle ratios', ar: 'النسب المثلثية', slug: 'right-triangle-ratios' }, { en: 'Unit circle', ar: 'دائرة الوحدة', slug: 'trigonometric-functions' }, { en: 'Coterminal angles', ar: 'الزوايا المشتركة في الضلع النهائي', slug: 'coterminal-angles', alt: 'coterminal standard position terminal side زوايا مشتركة الضلع النهائي الوضع القياسي' }, { en: 'Reference angles', ar: 'الزوايا المرجعية', slug: 'reference-angles', alt: 'reference angle quadrant ASTC زاوية مرجعية ربع' }, { en: 'Radians and degrees', ar: 'الراديان والدرجات', slug: 'radians-degrees', alt: 'radian rad degree convert conversion arc length راديان درجة تحويل طول القوس' },
@@ -6837,12 +6935,14 @@ function renderLesson(slug) {
   mountPractical(view);
 }
 
-/** Animate a picture block: shapes fill in / grow / jump over about 1.4 s. */
-/* Animation speed: one shared setting (0.5×, 1×, 1.5×) used by every animation through a virtual clock. */
-let SPEED = (() => { try { return +localStorage.getItem('um.speed') || 1; } catch (e) { return 1; } })();
+/* Figure animations share a virtual clock so the speed control applies across lessons. */
+const DEFAULT_ANIMATION_SPEED = 0.8;
+const ANIMATION_SPEEDS = [0.5, DEFAULT_ANIMATION_SPEED, 1, 1.5];
+const savedAnimationSpeed = Number(recall('um.speed'));
+let SPEED = ANIMATION_SPEEDS.includes(savedAnimationSpeed) ? savedAnimationSpeed : DEFAULT_ANIMATION_SPEED;
 let _vReal = performance.now(), _vT = _vReal;
 function aNow(real = performance.now()) { _vT += Math.max(0, real - _vReal) * SPEED; _vReal = Math.max(_vReal, real); return _vT; }
-const speedCtl = () => `<span class="speedctl" role="group" aria-label="${esc(t('an.speed'))}">${[0.5, 1, 1.5].map(v =>
+const speedCtl = () => `<span class="speedctl" role="group" aria-label="${esc(t('an.speed'))}">${ANIMATION_SPEEDS.map(v =>
   `<button type="button" data-speed="${v}" aria-pressed="${v === SPEED}" title="${esc(t('an.speed'))}">${v}×</button>`).join('')}</span>`;
 function setSpeed(v) {
   aNow(); SPEED = v; store('um.speed', String(v));
@@ -8239,6 +8339,7 @@ function init() {
 <script src="practical.js"></script>
 <script src="history.js"></script>
 <script src="practice-questions.js"></script>
+<script src="trigonometry.js"></script>
 <script src="site-services.js"></script>
 <script>init(); initSiteServices();</script>
 </body>
