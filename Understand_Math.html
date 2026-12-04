@@ -1445,8 +1445,8 @@ LESSONS.push(
   ],
   blocks: [
     { t: 'h', text: T(`Start with a real situation`, `لنبدأ بموقف من الواقع`) },
-    { t: 'model', title: T(`Arranging chairs`, `ترتيب الكراسي`), text: T(`A school hall needs chairs arranged in equal rows. With 12 chairs there are several choices. With 13 chairs, the only option is one long row. Which numbers allow many arrangements, and which allow only one?`,
-      `تحتاج قاعة مدرسة إلى ترتيب الكراسي في صفوف متساوية. مع ١٢ كرسياً هناك عدة خيارات، أما مع ١٣ كرسياً فالخيار الوحيد صف واحد طويل. أي الأعداد تسمح بترتيبات كثيرة، وأيها تسمح بترتيب واحد فقط؟`) },
+    { t: 'model', title: T(`Arranging chairs`, `ترتيب الكراسي`), text: T(`A school hall needs chairs arranged in equal rows. With 12 chairs there are several choices. With 13 chairs, a full rectangle requires one long row or one long column. Which numbers allow many arrangements, and which allow only one?`,
+      `تحتاج قاعة مدرسة إلى ترتيب الكراسي في صفوف متساوية. مع ١٢ كرسياً هناك عدة خيارات، أما مع ١٣ كرسياً، فلا يكتمل المستطيل إلا بصف واحد طويل أو عمود واحد طويل. أي الأعداد تسمح بترتيبات كثيرة، وأيها تسمح بترتيب واحد فقط؟`) },
     { t: 'table', head: [T(`Chairs`, `الكراسي`), T(`Possible rectangles (rows × chairs)`, `المستطيلات الممكنة (صفوف × كراسٍ)`), T(`Type`, `النوع`)],
       rows: [[`12`, `1×12, 2×6, 3×4`, T(`composite`, `مؤلف`)], [`13`, `1×13`, T(`prime`, `أولي`)], [`15`, `1×15, 3×5`, T(`composite`, `مؤلف`)], [`17`, `1×17`, T(`prime`, `أولي`)], [`18`, `1×18, 2×9, 3×6`, T(`composite`, `مؤلف`)]],
       caption: T(`Prime numbers can only be arranged as a single row.`, `الأعداد الأولية لا يمكن ترتيبها إلا صفاً واحداً.`) },
@@ -7281,6 +7281,11 @@ function visualSVG(b, prog = 1) {
     case 'unit-grid': return vUnitGrid(b, P);
     case 'triangle-match': return vTriangleMatch(b, P);
     case 'fn': return vFn(b, P);
+    case 'orange-groups': return vOrangeGroups(P);
+    case 'matchstick-bundles': return vMatchstickBundles(P);
+    case 'chair-arrangements': return vChairArrangements(P);
+    case 'opening-flow': return vOpeningFlow(b, P);
+    case 'metro-stations': return vMetroStations(P);
     case 'sequence': return vSequence(b, P);
     case 'slope': return vSlope(b, P);
     case 'array': return vArray(b, P);
@@ -8618,6 +8623,7 @@ function init() {
 <script src="practice-questions.js"></script>
 <script src="trigonometry.js"></script>
 <script src="site-services.js"></script>
-<script>init(); initSiteServices();</script>
+<script src="opening-visuals.js"></script>
+<script>arrangeOpeningFigures(); init(); initSiteServices();</script>
 </body>
 </html>
