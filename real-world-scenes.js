@@ -269,11 +269,6 @@ const realWorldScenes = {
     scenePanel('👥', 'Fourteen students', 'أربعة عشر طالباً', '7 × 2'),
     scenePanel('👤', 'Fifteen students', 'خمسة عشر طالباً', '7 × 2 + 1')
   ],
-  'ratio-proportion': [
-    scenePanel('🍋', 'Cups of lemon juice', 'أكواب عصير الليمون', '2'),
-    scenePanel('💧', 'Cups of water', 'أكواب الماء', '3'),
-    scenePanel('🥤', 'Double both ingredients', 'ضاعف المكوّنين معاً', '4 : 6')
-  ],
   series: [
     scenePanel('💰', 'Week 1', 'الأسبوع الأول', '10'),
     scenePanel('💰', 'Week 2', 'الأسبوع الثاني', '20'),
@@ -399,19 +394,28 @@ const realWorldScenes = {
   ]
 };
 
+const illustratedOpenings = {
+  'powers-roots': {
+    kind: 'message-tree', dur: 3300,
+    caption: T('One sender reaches 3 different friends on day 1. Each of those 3 reaches 3 new friends on day 2, making 9 new recipients. Repeat the same rule to predict day 5.',
+      'يصل الإرسال من شخص واحد إلى ٣ أصدقاء مختلفين في اليوم الأول. وفي اليوم الثاني يرسل كلٌّ من الثلاثة إلى ٣ أصدقاء جدد، فيصل العدد إلى ٩. كرّر القاعدة نفسها لتتوقّع عدد المستلمين في اليوم الخامس.')
+  },
+  'ratio-proportion': {
+    kind: 'lemonade-pour', dur: 3400,
+    caption: T('Two cups of lemon juice and three cups of water fill the small pitcher. The larger pitcher uses four cups of juice and six of water. Both recipes have the ratio 2 : 3.',
+      'نملأ الإبريق الصغير بكوبين من عصير الليمون وثلاثة أكواب من الماء. وللإبريق الأكبر نستخدم أربعة أكواب من العصير وستة من الماء. النسبة في الوصفتين هي ٢ : ٣.')
+  }
+};
+
 function addRealWorldScenes() {
   for (const lesson of LESSONS) {
     const { blocks, slug } = lesson;
     const panels = realWorldScenes[slug];
-    const figure = slug === 'powers-roots' ? {
-      kind: 'message-tree', dur: 3300,
-      caption: T('One sender reaches 3 different friends on day 1. Each of those 3 reaches 3 new friends on day 2, making 9 new recipients. Repeat the same rule to predict day 5.',
-        'يصل الإرسال من شخص واحد إلى ٣ أصدقاء مختلفين في اليوم الأول. وفي اليوم الثاني يرسل كلٌّ من الثلاثة إلى ٣ أصدقاء جدد، فيصل العدد إلى ٩. كرّر القاعدة نفسها لتتوقّع عدد المستلمين في اليوم الخامس.')
-    } : panels && {
+    const figure = illustratedOpenings[slug] || (panels && {
       kind: 'real-world-scene', panels,
       caption: T(...['en', 'ar'].map(lang => panels.map(({label, value}) =>
         label[lang] + (value ? ' (' + value + ')' : '')).join(lang === 'ar' ? '، ' : ', ') + '.'))
-    };
+    });
     if (!figure) continue;
     const opening = blocks.findIndex(b => b.t === 'model' || b.t === 'example');
     if (opening >= 0) blocks.splice(opening + 1, 0, { t: 'visual', ...figure });
@@ -493,4 +497,50 @@ function vEvenShares(P) {
     return svg;
   };
   return { h: 242, svg: draw(14, 4, 0) + draw(15, 123, .42) };
+}
+
+function vLemonadePour(P) {
+  const lemon = '#e6a826', water = '#48a6d3', glass = 'var(--ink)';
+  const cup = (color, level = 1) =>
+    `<path d="M-11 -13 H11 L8 11 H-8 Z" fill="var(--card)" stroke="${glass}" stroke-width="1.6"/>
+    <path d="M${-8 - 2 * level} ${10 - 19 * level} H${8 + 2 * level} L7 10 H-7 Z" fill="${color}" opacity=".85"/>`;
+
+  const pour = (x, y, start, end, color) => {
+    const progress = vPhase(P, start, end);
+    if (progress === 0 || progress === 1) return '';
+    const tip = Math.min(progress * 3, 1);
+    return `<g transform="translate(${x - 26} ${y - 19}) rotate(${58 * tip})">${cup(color, 1 - progress)}</g>
+      <path d="M${x - 13} ${y - 18} Q${x + 2} ${y - 13} ${x + 2} ${y + 16}"
+        fill="none" stroke="${color}" stroke-width="5" stroke-linecap="round" opacity="${tip}"/>`;
+  };
+
+  const recipe = (left, servings) => {
+    const centre = left + 145, height = servings === 1 ? 78 : 102;
+    const half = servings === 1 ? 30 : 43;
+    const bottom = 244, top = bottom - height;
+    const juiceProgress = vPhase(P, .16, .48), waterProgress = vPhase(P, .48, .83);
+    const level = .4 * juiceProgress + .6 * waterProgress;
+    const fillBottom = bottom - 5, fillTop = fillBottom - (height - 17) * level;
+    let svg = `<g data-recipe="${servings}"><rect x="${left}" y="9" width="290" height="278" rx="17" fill="var(--card)" stroke="var(--line)"/>` +
+      vText(centre, 35, servings === 1 ? T('One pitcher', 'إبريق واحد') : T('Double the recipe', 'ضاعف الوصفة'), glass, 22);
+    for (const [row, count, color] of [[0, 2 * servings, lemon], [1, 3 * servings, water]]) {
+      const y = 65 + 37 * row;
+      const label = row === 0 ? T('Lemon juice', 'عصير الليمون') : T('Water', 'الماء');
+      svg += vText(left + 60, y + 5, label, glass, 17);
+      for (let i = 0; i < count; i++) {
+        svg += `<g data-ingredient="${row === 0 ? 'juice' : 'water'}" transform="translate(${left + 116 + i * 28} ${y})">${cup(color)}</g>`;
+      }
+    }
+    svg += `<path d="M${centre + half - 4} ${top + 13} c40 -12 42 46 -2 43" fill="none" stroke="${glass}" stroke-width="4"/>
+      <path d="M${centre - half - 9} ${top} H${centre + half} L${centre + half - 4} ${bottom - 8}
+        Q${centre + half - 4} ${bottom} ${centre + half - 13} ${bottom} H${centre - half + 13}
+        Q${centre - half + 4} ${bottom} ${centre - half + 4} ${bottom - 8} L${centre - half} ${top + 10} Z"
+        fill="var(--bg)" stroke="${glass}" stroke-width="2.5" stroke-linejoin="round"/>
+      <rect class="lemonade-level" x="${centre - half + 7}" y="${fillTop}" width="${2 * half - 14}"
+        height="${fillBottom - fillTop}" rx="3" fill="${lemon}" opacity=".8"/>`;
+    svg += pour(centre, top, .16, .48, lemon) + pour(centre, top, .48, .83, water) +
+      vText(centre, 272, servings === 1 ? '2 : 3' : '4 : 6 = 2 : 3', 'var(--primary-text)', 23) + '</g>';
+    return svg;
+  };
+  return { h: 297, svg: recipe(20, 1) + recipe(330, 2) };
 }
