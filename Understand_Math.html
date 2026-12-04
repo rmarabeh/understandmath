@@ -2070,6 +2070,7 @@ LESSONS.push(
   objectives: [
     T(`Tell exponential growth from linear growth.`, `التمييز بين النمو الأسي والنمو الخطي.`),
     T(`Model growth and decay with $a · b^t$.`, `نمذجة النمو والاضمحلال بالصيغة $a · b^t$.`),
+    T(`Describe where Euler’s number comes from and what ln means.`, `شرح كيف يظهر عدد أويلر وما معنى ln.`),
     T(`Use logarithms to find how long growth takes.`, `استخدام اللوغاريتمات لإيجاد مدة النمو.`)
   ],
   blocks: [
@@ -2087,6 +2088,27 @@ LESSONS.push(
                       `النمو الخطي **يضيف** المقدار نفسه في كل خطوة: ١٠٠، ١١٠، ١٢٠، ١٣٠… أما النمو الأسي فـ**يضرب** في العامل نفسه: ١٠٠، ١١٠، ١٢١، ١٣٣٫١… يتشابهان في البداية، لكن الضرب يتفوق بفارق هائل على المدى الطويل. فالبكتيريا التي تتضاعف كل ٢٠ دقيقة تصبح ملايين خلال ساعات قليلة.`) },
     { t: 'def', text: T(`An exponential function has the form $f(t) = a · b^t$ with $a > 0$, $b > 0$, $b ≠ 1$. If $b > 1$ it grows; if $0 < b < 1$ it decays. The logarithm undoes it: $\\log_b y = t$ means $b^t = y$.`,
                         `الدالة الأسية على الصورة $f(t) = a · b^t$ حيث $a > 0$ و $b > 0$ و $b ≠ 1$. إذا كان $b > 1$ فهي متزايدة، وإذا كان $0 < b < 1$ فهي متناقصة (اضمحلال). واللوغاريتم يعكسها: $\\log_b y = t$ تعني $b^t = y$.`) },
+    { t: 'h', text: T(`Euler’s number: what is e?`, `عدد أويلر: ما هو e؟`) },
+    { t: 'p', text: T(`Euler’s number, written $e$, is a fixed number about **2.71828**. One way to see where it comes from is to add growth in smaller and smaller steps.`,
+      `عدد أويلر، ورمزه $e$، عدد ثابت يساوي تقريباً **٢٫٧١٨٢٨**. ولنفهم من أين يأتي، يمكننا حساب النمو على دفعات أصغر فأصغر.`) },
+    { t: 'example', title: T(`Grow 100 riyals in smaller steps`, `نمِّ ١٠٠ ريال على دفعات أصغر`), steps: [
+      T(`Imagine starting with 100 riyals at a yearly rate of 100%. This unusually high rate makes the maths easy to see. If you add all the growth once at the end of the year, you finish with 200 riyals.`,
+        `تخيّل أنك تبدأ بـ١٠٠ ريال بمعدل نمو سنوي ١٠٠٪. اخترنا هذا المعدل المرتفع لتسهيل الحساب. إذا أضفت النمو كله دفعة واحدة في نهاية السنة، فسيصبح معك ٢٠٠ ريال.`),
+      T(`Split the yearly rate into two 50% steps. The first step takes you to 150. The second adds 50% of **150**, so you finish with 225.`,
+        `قسّم المعدل السنوي إلى دفعتين بنسبة ٥٠٪ لكل منهما. يصبح المبلغ ١٥٠ ريالاً بعد الدفعة الأولى. ثم تضيف الدفعة الثانية ٥٠٪ من **١٥٠**، فيصبح المبلغ ٢٢٥ ريالاً.`),
+      T(`With more steps, each percentage is smaller, but you start earning growth on earlier gains sooner. The year-end amount gets closer and closer to $100 × e$, about 271.83 riyals.`,
+        `كلما زاد عدد الدفعات صغرت النسبة في كل دفعة، لكن الزيادات السابقة تبدأ في النمو في وقت أبكر. يقترب مبلغ نهاية السنة أكثر فأكثر من $100 × e$، أي نحو ٢٧١٫٨٣ ريالاً.`) ] },
+    { t: 'table', head: [T(`Growth steps per year`, `عدد دفعات النمو في السنة`), T(`Calculation`, `الحساب`), T(`After one year (riyals)`, `بعد سنة واحدة (ريال)`)],
+      rows: [
+        [`1`, `$100 × 2$`, `200.00`],
+        [`2`, `$100 × (1.5)^2$`, `225.00`],
+        [`4`, `$100 × (1.25)^4$`, `244.14`],
+        [`365`, `$100 × (1 + [[1|365]])^{365}$`, `271.46`],
+        [T(`Continuous growth`, `نمو مستمر`), `$100 × e$`, `271.83`] ],
+      caption: T(`The starting amount and yearly rate stay the same in every row. Only how often growth is added changes.`,
+        `يبقى المبلغ الابتدائي والمعدل السنوي ثابتين في كل صف. ويتغيّر فقط عدد مرات إضافة النمو.`) },
+    { t: 'p', text: T(`You’ll see $e$ in formulas for continuous growth and decay. On a calculator, **ln** is the logarithm with base $e$. It answers “what power of $e$ gives this number?” For example, $ln(e) = 1$ because $e^1 = e$.`,
+      `يظهر $e$ في صيغ النمو والتناقص المستمرين. على الآلة الحاسبة، **ln** هو اللوغاريتم للأساس $e$. يجيب عن السؤال «إلى أي أس نرفع $e$ لنحصل على هذا العدد؟». مثلاً، $ln(e) = 1$ لأن $e^1 = e$.`) },
     { t: 'eq', tex: `log_b(xy) = log_b x + log_b y        log_b(xⁿ) = n · log_b x` },
     { t: 'why', text: T(`A logarithm answers the question "how many times must I multiply by $b$?" Since multiplying powers adds exponents, logarithms turn multiplication into addition. That is why they were invented: to make hard multiplications easy.`,
                         `اللوغاريتم يجيب عن السؤال: «كم مرة يجب أن أضرب في $b$؟» ولأن ضرب القوى يجمع الأسس، فإن اللوغاريتمات تحوّل الضرب إلى جمع، ولهذا اخترعت: لتسهيل عمليات الضرب الصعبة.`) },
@@ -2104,6 +2126,11 @@ LESSONS.push(
     { t: 'mcq', q: T(`A population doubles every 5 years. Starting from 1000, what is it after 15 years?`, `مجتمع يتضاعف كل ٥ سنوات. إذا بدأ بـ ١٠٠٠، فكم يصبح بعد ١٥ سنة؟`), options: [`8000`, `3000`, `6000`, `4000`], answer: 0,
       explain: T(`15 years = 3 doublings: $1000 × 2^3 = 8000$.`, `١٥ سنة = ٣ مرات تضاعف: $1000 × 2^3 = 8000$.`) },
     { t: 'num', q: T(`Calculate $\\log_2 32$.`, `احسب $\\log_2 32$.`), answer: 5, tol: 0, solution: T(`$2^5 = 32$.`, `$2^5 = 32$.`) },
+    { t: 'mcq', q: T(`Start with 100 riyals and apply 25% growth four times. How much do you have at the end, to the nearest 0.01 riyal?`,
+      `ابدأ بـ١٠٠ ريال وزِد المبلغ بنسبة ٢٥٪ أربع مرات. كم يصبح المبلغ إلى أقرب جزء من مئة من الريال؟`),
+      options: [`244.14`, `200.00`, `225.00`, `271.83`], answer: 0,
+      explain: T(`Each step multiplies the current amount by 1.25, so $100 × (1.25)^4 ≈ 244.14$.`,
+        `في كل دفعة نضرب المبلغ الحالي في ١٫٢٥، لذا $100 × (1.25)^4 ≈ 244.14$.`) },
     { t: 'summary', items: [
       T(`Linear adds a constant; exponential multiplies by a constant.`, `الخطي يضيف ثابتاً، والأسي يضرب في ثابت.`),
       T(`$a · b^t$: growth if $b > 1$, decay if $0 < b < 1$.`, `$a · b^t$: نمو إذا $b > 1$، واضمحلال إذا $0 < b < 1$.`),
@@ -5955,7 +5982,7 @@ const TOPICS = [
     { en: 'Transformations and symmetry', ar: 'التحويلات والتماثل', slug: 'transformations-symmetry' }, { en: 'Coordinate geometry', ar: 'الهندسة التحليلية', slug: 'coordinate-geometry' }] },
   { sym: 'f(x)', color: '#c026d3', name: { en: 'Functions & graphs', ar: 'الدوال والرسوم البيانية' }, desc: { en: 'Understand relationships visually', ar: 'افهم العلاقات بصرياً' }, lessons: [
     { en: 'Domain and range', ar: 'المجال والمدى', slug: 'domain-range' }, { en: 'Linear functions', ar: 'الدوال الخطية', slug: 'linear-functions' },
-    { en: 'Quadratic functions', ar: 'الدوال التربيعية', lab: 'quadratic', slug: 'quadratic-functions', alt: 'parabola quadratic equation roots قطع مكافئ معادلة تربيعية جذور' }, { en: 'Exponential and logarithmic functions', ar: 'الدوال الأسية واللوغاريتمية', slug: 'exponential-logarithmic' },
+    { en: 'Quadratic functions', ar: 'الدوال التربيعية', lab: 'quadratic', slug: 'quadratic-functions', alt: 'parabola quadratic equation roots قطع مكافئ معادلة تربيعية جذور' }, { en: 'Exponential and logarithmic functions', ar: 'الدوال الأسية واللوغاريتمية', slug: 'exponential-logarithmic', alt: 'Euler number natural logarithm ln عدد أويلر اللوغاريتم الطبيعي' },
     { en: 'Inverse and composite functions', ar: 'الدوال العكسية والمركبة', slug: 'inverse-composite' }] },
   { sym: 'sin', color: '#0891b2', name: { en: 'Trigonometry', ar: 'حساب المثلثات' }, desc: { en: 'Angles, waves and periodicity', ar: 'الزوايا والموجات والدورية' }, lessons: [
     { en: 'Right triangle ratios', ar: 'النسب المثلثية', slug: 'right-triangle-ratios' }, { en: 'Unit circle', ar: 'دائرة الوحدة', slug: 'trigonometric-functions' }, { en: 'Coterminal angles', ar: 'الزوايا المشتركة في الضلع النهائي', slug: 'coterminal-angles', alt: 'coterminal standard position terminal side زوايا مشتركة الضلع النهائي الوضع القياسي' }, { en: 'Reference angles', ar: 'الزوايا المرجعية', slug: 'reference-angles', alt: 'reference angle quadrant ASTC زاوية مرجعية ربع' }, { en: 'Radians and degrees', ar: 'الراديان والدرجات', slug: 'radians-degrees', alt: 'radian rad degree convert conversion arc length راديان درجة تحويل طول القوس' },
