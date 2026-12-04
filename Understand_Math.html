@@ -13,8 +13,8 @@
 
   Structure of this file:
     1. CSS  — design tokens (light + dark), layout, components
-    2. HTML — header, hero, topics, lab, real life, history, footer, dialog
-    3. JS   — I18N (UI strings), CONTENT (topics, applications, people),
+    2. HTML — header, hero, topics, lab, history, footer, dialog
+    3. JS   — I18N (UI strings), CONTENT (topics and people),
               language/theme handling, search, topic dialog, lab experiments
   To add a language: add a key to I18N, add that key to every {en, ar} content
   object, and list it in LANGS with its text direction.
@@ -216,8 +216,6 @@ svg text{unicode-bidi:plaintext}
 .tl-item{border:0;background:hsl(calc(var(--era) * 60 + 200) 70% 50% / .08);display:flex;flex-direction:column;align-items:center;gap:6px;padding:6px 4px;cursor:pointer;color:var(--ink);scroll-snap-align:center;position:relative}
 .tl-year{font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap}.tl-pin{width:14px;height:14px;border-radius:50%;background:var(--c);border:3px solid var(--card);box-shadow:0 0 0 2px var(--c);z-index:1}
 .tl-name{font-size:12px;line-height:1.25;text-align:center}.tl-item.on .tl-pin{transform:scale(1.4)}.tl-item.on .tl-name{font-weight:800;color:var(--c)}.tl-item:focus-visible{outline:2px solid var(--primary)}.tl-av{position:relative;display:inline-flex;align-items:center;justify-content:center;width:var(--s);height:var(--s);min-width:var(--s);border-radius:50%;background:var(--c);color:#fff;overflow:hidden;box-shadow:0 0 0 3px var(--card),0 0 0 5px var(--c);font-weight:800;font-size:var(--f);font-family:Cambria Math,Georgia,serif;line-height:1}.tl-em{padding:0 4px;white-space:nowrap}.tl-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;background:var(--card)}.tl-who{display:flex;gap:14px;align-items:center;margin:6px 0 10px}.tl-who h3{margin:0 0 2px}.tl-credit{font-size:11px;color:var(--muted);margin:10px 0 0}.tl-credit a{color:inherit}.tl-item .tl-pin{width:10px;height:10px}.tl-item .tl-av{margin:2px 0}.tl-item.on .tl-av{transform:scale(1.12)}.story .tl-av{margin-bottom:8px}.vreplay{position:absolute;top:8px;inset-inline-end:8px;width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--muted);font-size:16px;line-height:1}.vreplay:hover{color:var(--primary-text);border-color:var(--primary)}
-.appcard{text-align:start;cursor:pointer;transition:transform .2s,border-color .2s}.appcard:hover{transform:translateY(-4px);border-color:var(--accent)}.appcard .symbol{font-size:28px}.apptag{color:var(--accent);font-weight:700}
-dialog:has(.appdlg){max-width:760px}.appdlg h2 span{font-size:30px}
 .convrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center;justify-content:center;margin:12px 0}.convin{width:140px;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--card);direction:ltr;font-size:18px}.convsel{border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--card);font-size:15px;max-width:220px}.convarrow{font-size:22px;color:var(--muted)}html[dir=rtl] .convarrow{transform:scaleX(-1)}
 .keyline{font-size:20px;font-weight:700;color:#d97706;text-align:center;margin:18px 0}
 .box.tip{border-inline-start:5px solid #059669;background:color-mix(in srgb,#059669 8%,var(--card))}.box.tip>b.label{color:#059669}
@@ -309,7 +307,6 @@ details.proof ol{margin:10px 0 0}
       <a href="#topics" data-i18n="nav.topics">Topics</a>
       <a href="#lessons" data-i18n="nav.lessons">Lessons</a>
       <a href="#lab" data-i18n="nav.lab">Math Lab</a>
-      <a href="#applications" data-i18n="nav.applications">Real life</a>
       <a href="#history" data-i18n="nav.history">History</a>
       <a href="#resources" data-i18n="nav.resources">Resources</a>
     </nav>
@@ -429,13 +426,6 @@ details.proof ol{margin:10px 0 0}
         </div>
       </article>
     </div>
-  </section>
-
-  <section id="applications">
-    <div class="eyebrow" data-i18n="apps.eyebrow">Beyond the textbook</div>
-    <h2 data-i18n="apps.title">Mathematics in real life</h2>
-    <p data-i18n="apps.text">Discover the ideas behind everyday patterns and powerful technologies.</p>
-    <div class="storygrid" id="appgrid"></div>
   </section>
 
   <section id="history">
@@ -582,6 +572,11 @@ const LESSONS = [
       { title: T(`Chance`, `الاحتمال`), text: T(`Probabilities are fractions: the chance of rolling a 6 on a fair die is $[[1|6]]$.`, `الاحتمالات كسور: احتمال ظهور العدد ٦ عند رمي حجر نرد منتظم هو $[[1|6]]$.`) } ] },
     { t: 'history', evidence: 'documented', text: T(`Ancient Egyptian scribes wrote fractions as sums of unit fractions such as $[[1|2]] + [[1|4]]$; the Rhind papyrus (about 1550 BCE) contains tables of them. The horizontal fraction bar appears in the work of the 12th-century Maghrebi mathematician al-Hassar, and Fibonacci's Liber Abaci (1202) helped spread it in Europe.`,
       `كتب الكتبة المصريون القدماء الكسور على صورة مجموع كسور وحدية مثل $[[1|2]] + [[1|4]]$، وتحتوي بردية ريند (نحو ١٥٥٠ ق.م.) على جداول منها. ويظهر خط الكسر الأفقي في أعمال عالم الرياضيات المغاربي الحصّار في القرن الثاني عشر، وأسهم كتاب «ليبر أباتشي» لفيبوناتشي (١٢٠٢م) في نشره في أوروبا.`) },
+    { t: 'h', text: T(`Cooking and recipes`, `الطبخ والوصفات`), searchText: T(`Doubling or shrinking a recipe is fraction arithmetic in your kitchen.`, `مضاعفة الوصفة أو تصغيرها حساب كسور في مطبخك.`) },
+    { t: 'p', text: T(`A cake for 4 people needs **¾ cup** of sugar. You are baking for 6. Every ingredient must be multiplied by $[[6|4]] = 1½$.`, `كعكة لأربعة أشخاص تحتاج إلى **¾ كوب** من السكر، وأنت تخبز لستة. يجب ضرب كل مكوّن في $[[6|4]] = 1½$.`) },
+    { t: 'visual', kind: 'pies', items: [{ n: 4, k: 3, label: '3/4' }, { n: 8, k: 8, label: '1', color: '#f59e0b' }, { n: 8, k: 1, label: '1/8', color: '#f59e0b' }], caption: T(`$[[3|4]] × [[3|2]] = [[9|8]] = 1[[1|8]]$ cups: one full cup and one eighth more.`, `$[[3|4]] × [[3|2]] = [[9|8]] = 1[[1|8]]$ كوب: كوب كامل وثُمن إضافي.`) },
+    { t: 'list', items: [T(`Scaling a recipe means multiplying every amount by the same fraction.`, `تكبير الوصفة يعني ضرب كل كمية في الكسر نفسه.`), T(`Multiply fractions: tops together, bottoms together.`, `ضرب الكسور: البسط في البسط والمقام في المقام.`)] },
+    { t: 'example', title: T(`Half a recipe that needs 2⅓ cups of flour`, `نصف وصفة تحتاج إلى ٢⅓ كوب دقيق`), steps: [T(`$2[[1|3]] = [[7|3]]$.`, `$2[[1|3]] = [[7|3]]$.`), T(`$[[7|3]] × [[1|2]] = [[7|6]] = 1[[1|6]]$ cups.`, `$[[7|3]] × [[1|2]] = [[7|6]] = 1[[1|6]]$ كوب.`)] },
     { t: 'mcq', q: T(`Which fraction is equal to $[[2|5]]$?`, `أي الكسور الآتية يساوي $[[2|5]]$؟`), options: [`$[[4|10]]$`, `$[[4|7]]$`, `$[[2|10]]$`, `$[[5|2]]$`], answer: 0,
       explain: T(`Multiply the numerator and denominator of $[[2|5]]$ by 2 to get $[[4|10]]$. Adding the same number to both (giving $[[4|7]]$) changes the value.`,
                  `اضرب بسط $[[2|5]]$ ومقامه في ٢ فتحصل على $[[4|10]]$. أما إضافة العدد نفسه إلى الحدّين (فيصبح $[[4|7]]$) فتغيّر قيمة الكسر.`) },
@@ -693,7 +688,7 @@ const LESSONS = [
 
 /* ------------------------------------------------------------------ 3 */
 {
-  slug: 'percentages', difficulty: 'beginner', topic: 0, prereq: ['fractions'], related: ['probability'],
+  slug: 'percentages', difficulty: 'beginner', topic: 0, prereq: ['fractions'], related: ['probability', 'fractions'],
   title: T(`Understanding percentages`, `فهم النسب المئوية`),
   question: T(`What does "per cent" mean, and why does a 50% rise followed by a 50% fall not bring you back to where you started?`,
               `ماذا تعني «في المئة»؟ ولماذا لا تعيدك زيادة بنسبة ٥٠٪ يليها انخفاض بنسبة ٥٠٪ إلى نقطة البداية؟`),
@@ -753,6 +748,11 @@ const LESSONS = [
       { title: T(`Health`, `الصحة`), text: T(`Food labels give nutrients as a percentage of a recommended daily amount.`, `تعرض ملصقات الأغذية العناصر الغذائية نسبةً مئوية من الكمية اليومية الموصى بها.`) } ] },
     { t: 'history', evidence: 'documented', text: T(`Calculating in hundredths is old: the Roman emperor Augustus introduced a tax of one hundredth on goods sold at auction (the *centesima rerum venalium*). The % sign developed gradually from abbreviations of "per cento" in Italian commercial manuscripts from the 15th century onward.`,
       `الحساب بأجزاء من مئة قديم؛ فقد فرض الإمبراطور الروماني أغسطس ضريبة مقدارها جزء من مئة على السلع المبيعة في المزادات. وتطوّر الرمز ٪ تدريجياً من اختصارات عبارة «per cento» في المخطوطات التجارية الإيطالية منذ القرن الخامس عشر.`) },
+    { t: 'h', text: T(`Shopping and discounts`, `التسوق والتخفيضات`), searchText: T(`How much do you really pay in a sale? Percentages and fractions tell you in seconds.`, `كم تدفع فعلاً في التخفيضات؟ النسب المئوية والكسور تخبرك في ثوانٍ.`) },
+    { t: 'p', text: T(`A jacket costs 250 and the shop offers **20% off**. Instead of working out the discount and subtracting it, notice that you pay the remaining **80%** of the price.`, `سعر سترة ٢٥٠ والمتجر يقدّم **خصماً بنسبة ٢٠٪**. بدلاً من حساب الخصم وطرحه، لاحظ أنك تدفع **٨٠٪** المتبقية من السعر.`) },
+    { t: 'visual', kind: 'barmodel', total: 250, parts: 5, shade: 4, partLabel: `50`, totalLabel: T(`250 = 100%`, `250 = 100%`), shadeLabel: T(`you pay 80% = 200`, `تدفع 80% = 200`), color: '#e11d48' },
+    { t: 'list', items: [T(`20% means 20 out of every 100, or one fifth.`, `٢٠٪ تعني ٢٠ من كل ١٠٠، أي الخُمس.`), T(`A discount of p% means paying $(100 − p)\\%$: multiply by $1 − [[p|100]]$.`, `خصم بنسبة p٪ يعني دفع $(100 − p)\\%$: أي الضرب في $1 − [[p|100]]$.`), T(`Two discounts in a row multiply; they do not add.`, `الخصمان المتتاليان يُضربان ولا يُجمعان.`)] },
+    { t: 'example', title: T(`30% off a 60 book`, `خصم ٣٠٪ على كتاب سعره ٦٠`), steps: [T(`You pay 70%: $0.7 × 60 = 42$.`, `تدفع ٧٠٪: $0.7 × 60 = 42$.`), T(`You save $60 − 42 = 18$, which is $0.3 × 60$ ✓.`, `توفّر $60 − 42 = 18$، وهو $0.3 × 60$ ✓.`)] },
     { t: 'mcq', q: T(`After a 25% discount a shirt costs 60. What was the original price?`, `بعد خصم ٢٥٪ أصبح سعر قميص ٦٠. ما سعره الأصلي؟`), options: [`80`, `75`, `85`, `48`], answer: 0,
       explain: T(`60 is 75% of the original: $original = 60 ÷ 0.75 = 80$. Adding 25% of 60 (giving 75) uses the wrong base.`, `٦٠ تمثل ٧٥٪ من السعر الأصلي: $60 ÷ 0.75 = 80$. أما إضافة ٢٥٪ من ٦٠ (فيصبح ٧٥) فتستخدم أساساً خاطئاً.`) },
     { t: 'num', q: T(`What is 30% of 250?`, `كم تساوي ٣٠٪ من ٢٥٠؟`), answer: 75, tol: 0, solution: T(`$0.3 × 250 = 75$.`, `$0.3 × 250 = 75$.`) },
@@ -1161,7 +1161,7 @@ const LESSONS = [
 
 /* ------------------------------------------------------------------ 9 */
 {
-  slug: 'derivatives', difficulty: 'advanced', topic: 5, prereq: ['quadratic-functions', 'linear-equations'], related: ['integration'],
+  slug: 'derivatives', difficulty: 'advanced', topic: 5, prereq: ['quadratic-functions', 'linear-equations'], related: ['integration', 'quadratic-functions'],
   title: T(`Introduction to derivatives`, `مدخل إلى المشتقات`),
   question: T(`How fast is something changing at one exact instant?`, `ما سرعة تغيّر شيء ما في لحظة واحدة بعينها؟`),
   objectives: [
@@ -1210,6 +1210,11 @@ const LESSONS = [
       { title: T(`Machine learning`, `تعلّم الآلة`), text: T(`Gradient descent follows derivatives downhill to reduce a model's error.`, `تتبع طريقة الانحدار التدريجي المشتقات نزولاً لتقليل خطأ النموذج.`) } ] },
     { t: 'history', evidence: 'documented', text: T(`Pierre de Fermat found tangents and maxima with a method close to the derivative in the 1630s. Isaac Newton (his "fluxions", from the 1660s) and Gottfried Wilhelm Leibniz (who published in 1684 and introduced the notation $[[dy|dx]]$) developed calculus independently, which led to a bitter priority dispute. The precise limit definition came in the 19th century with Cauchy and Weierstrass.`,
       `توصّل بيير دي فيرما في ثلاثينيات القرن السابع عشر إلى المماسات والقيم العظمى بطريقة قريبة من المشتقة. وطوّر إسحاق نيوتن («التدفقات» منذ ستينيات القرن السابع عشر) وغوتفريد لايبنتز (الذي نشر عام ١٦٨٤ وأدخل الرمز $[[dy|dx]]$) حساب التفاضل كلٌّ على حدة، مما أدى إلى نزاع مرير على الأسبقية. أما تعريف النهاية الدقيق فجاء في القرن التاسع عشر على يد كوشي وفايرشتراس.`) },
+    { t: 'h', text: T(`Sport and motion`, `الرياضة والحركة`), searchText: T(`Every throw, kick and jump follows a parabola. The top of the curve is the vertex.`, `كل رمية وركلة وقفزة تتبع قطعاً مكافئاً، وقمة المنحنى هي الرأس.`) },
+    { t: 'p', text: T(`Throw a ball straight up at 20 m/s. Gravity slows it by about 10 m/s every second, so it rises, stops for an instant at the top, and falls back. Its height over time is a **parabola**.`, `اقذف كرة إلى الأعلى بسرعة ٢٠ م/ث. تبطئها الجاذبية نحو ١٠ م/ث كل ثانية، فترتفع، وتتوقف لحظة في القمة، ثم تعود. وارتفاعها عبر الزمن **قطع مكافئ**.`) },
+    { t: 'widget', w: 'throwstory' },
+    { t: 'list', items: [T(`Height $h = 20t − 5t²$ is a quadratic function.`, `الارتفاع $h = 20t − 5t²$ دالة تربيعية.`), T(`The highest point is the vertex; the derivative (speed) is zero there.`, `أعلى نقطة هي الرأس، والمشتقة (السرعة) تساوي صفراً عندها.`)] },
+    { t: 'example', title: T(`How high does it go?`, `إلى أي ارتفاع تصل؟`), steps: [T(`Vertex at $t = [[20|2 × 5]] = 2$ s.`, `الرأس عند $t = [[20|2 × 5]] = 2$ ثانية.`), T(`$h(2) = 40 − 20 = 20$ m; it lands at $t = 4$ s.`, `$h(2) = 40 − 20 = 20$ م، وتعود إلى الأرض عند $t = 4$ ثوانٍ.`)] },
     { t: 'mcq', q: T(`What is the derivative of $x⁴$?`, `ما مشتقة $x⁴$؟`), options: [`$4x³$`, `$x³$`, `$4x⁴$`, `$3x⁴$`], answer: 0,
       explain: T(`Power rule: bring the 4 down and reduce the power by one: $4x³$.`, `قاعدة القوة: ننزل الأس ٤ معاملاً ونطرح واحداً من الأس: $4x³$.`) },
     { t: 'num', q: T(`What is the slope of the tangent to $y = x²$ at $x = 3$?`, `ما ميل المماس للمنحنى $y = x²$ عند $x = 3$؟`), answer: 6, tol: 0, solution: T(`$y′ = 2x = 6$.`, `$y′ = 2x = 6$.`) },
@@ -1964,7 +1969,7 @@ LESSONS.push(
 },
 
 {
-  slug: 'transformations-symmetry', difficulty: 'beginner', topic: 2, prereq: ['angles-triangles', 'coordinate-geometry'], related: ['linear-transformations', 'abstract-algebra'],
+  slug: 'transformations-symmetry', difficulty: 'beginner', topic: 2, prereq: ['angles-triangles', 'coordinate-geometry'], related: ['linear-transformations', 'abstract-algebra', 'angles-triangles'],
   title: T(`Transformations and symmetry`, `التحويلات الهندسية والتماثل`),
   question: T(`What does it mean for a shape to be symmetric, and how do repeating patterns fill a plane?`, `ماذا يعني أن يكون الشكل متماثلاً؟ وكيف تملأ الأنماط المتكررة المستوى؟`),
   objectives: [
@@ -1998,10 +2003,15 @@ LESSONS.push(
     { t: 'mistake', wrong: T(`A parallelogram has two lines of symmetry along its diagonals.`, `لمتوازي الأضلاع محورا تماثل على قطريه.`), right: T(`A general parallelogram has no lines of symmetry, only rotational symmetry of order 2.`, `متوازي الأضلاع العام ليس له محاور تماثل، بل تماثل دوراني من الرتبة ٢ فقط.`),
       why: T(`Folding along a diagonal does not match the two halves unless it is a rhombus.`, `الطي على القطر لا يطابق النصفين إلا إذا كان معيناً.`) },
     { t: 'apply', items: [
-      { title: T(`Islamic geometric art`, `الفن الهندسي الإسلامي`), text: T(`Mosaics in places like the Alhambra combine rotations and reflections into intricate repeating patterns.`, `تجمع الفسيفساء في أماكن مثل قصر الحمراء بين الدوران والانعكاس في أنماط متكررة معقدة.`) },
+      { title: T(`Alhambra mosaics`, `فسيفساء قصر الحمراء`), text: T(`Mosaics in places like the Alhambra combine rotations and reflections into intricate repeating patterns.`, `تجمع الفسيفساء في أماكن مثل قصر الحمراء بين الدوران والانعكاس في أنماط متكررة معقدة.`) },
       { title: T(`Computer graphics`, `رسوميات الحاسوب`), text: T(`Games move and rotate objects with transformation formulas many times a second.`, `تحرّك الألعاب الأجسام وتديرها بصيغ التحويل مرات كثيرة في الثانية.`) } ] },
     { t: 'history', evidence: 'documented', text: T(`Mathematicians proved in the 19th century that there are exactly 17 types of repeating wallpaper pattern in the plane. Many types can be found in historic Islamic architecture, though historians debate whether all 17 appear in the Alhambra.`,
       `برهن الرياضيون في القرن التاسع عشر أن هناك ١٧ نوعاً فقط من أنماط ورق الجدران المتكررة في المستوى. ويمكن العثور على كثير منها في العمارة الإسلامية التاريخية، وإن كان المؤرخون يختلفون في ظهور الأنواع السبعة عشر كلها في قصر الحمراء.`) },
+    { t: 'h', text: T(`Islamic geometric art`, `الفن الهندسي الإسلامي`), searchText: T(`Stars and tilings in mosques and palaces are built from rotations and reflections.`, `النجوم والزخارف في المساجد والقصور مبنية من الدوران والانعكاس.`) },
+    { t: 'p', text: T(`Many patterns in Islamic architecture are based on an **8-pointed star**. Turn it by one eighth of a full turn and it looks exactly the same. Repeat that turn 8 times and you are back where you started.`, `تقوم أنماط كثيرة في العمارة الإسلامية على **النجمة الثمانية**. أدِرها ثُمن دورة كاملة فتبدو كما هي تماماً، وكرّر ذلك ٨ مرات فتعود إلى حيث بدأت.`) },
+    { t: 'visual', kind: 'pies', items: [{ n: 8, k: 1, label: '45°' }, { n: 8, k: 2, label: '90°' }, { n: 8, k: 4, label: '180°' }, { n: 8, k: 8, label: '360°' }], caption: T(`Turns of the 8-pointed star: each step is $360° ÷ 8 = 45°$.`, `دورانات النجمة الثمانية: كل خطوة $360° ÷ 8 = 45°$.`) },
+    { t: 'list', items: [T(`Rotational symmetry of order 8: the angle of turn is $360° ÷ 8$.`, `تماثل دوراني من الرتبة ٨: زاوية الدوران $360° ÷ 8$.`), T(`Reflections and rotations combine into a symmetry group.`, `الانعكاسات والدورانات تتركب في زمرة تماثل.`), T(`Repeating a tile without gaps is a tessellation.`, `تكرار بلاطة دون فراغات يُسمى تبليطاً.`)] },
+    { t: 'example', title: T(`A 12-pointed star`, `نجمة ذات ١٢ رأساً`), steps: [T(`Smallest turn: $360° ÷ 12 = 30°$.`, `أصغر دوران: $360° ÷ 12 = 30°$.`), T(`It has 12 rotations (including no turn) and, if regular, 12 lines of reflection.`, `لها ١٢ دوراناً (بما فيها عدم الدوران)، وإذا كانت منتظمة فلها ١٢ محور انعكاس.`)] },
     { t: 'mcq', q: T(`Reflect $(3, −2)$ in the x-axis.`, `اعكس النقطة $(3, −2)$ حول المحور السيني.`), options: [`$(3, 2)$`, `$(−3, −2)$`, `$(−3, 2)$`, `$(2, 3)$`], answer: 0,
       explain: T(`Reflecting in the x-axis keeps $x$ and changes the sign of $y$.`, `الانعكاس حول المحور السيني يُبقي $x$ ويغيّر إشارة $y$.`) },
     { t: 'num', q: T(`What is the order of rotational symmetry of a regular hexagon?`, `ما رتبة التماثل الدوراني للسداسي المنتظم؟`), answer: 6, tol: 0,
@@ -2020,7 +2030,7 @@ LESSONS.push(
 },
 
 {
-  slug: 'coordinate-geometry', difficulty: 'beginner', topic: 2, prereq: ['negative-numbers', 'pythagorean-theorem'], related: ['linear-functions', 'vectors'],
+  slug: 'coordinate-geometry', difficulty: 'beginner', topic: 2, prereq: ['negative-numbers', 'pythagorean-theorem'], related: ['linear-functions', 'vectors', 'pythagorean-theorem'],
   title: T(`Coordinate geometry`, `الهندسة التحليلية`),
   question: T(`How can a pair of numbers describe a point, and turn geometry into algebra?`, `كيف يصف زوج من الأعداد نقطة، فيحوّل الهندسة إلى جبر؟`),
   objectives: [
@@ -2058,6 +2068,11 @@ LESSONS.push(
       { title: T(`Screens`, `الشاشات`), text: T(`Every pixel has coordinates; drawing software uses these formulas constantly.`, `لكل بكسل إحداثيات، وتستخدم برامج الرسم هذه الصيغ باستمرار.`) } ] },
     { t: 'history', evidence: 'documented', text: T(`René Descartes (La Géométrie, 1637) and Pierre de Fermat independently developed the idea of describing curves by equations. Omar Khayyam had earlier combined algebra and geometry when solving cubic equations with conic sections.`,
       `طوّر رينيه ديكارت (كتاب «الهندسة»، ١٦٣٧) وبيير دي فيرما كلٌّ على حدة فكرة وصف المنحنيات بالمعادلات. وكان عمر الخيام قد جمع قبلهما بين الجبر والهندسة في حل المعادلات التكعيبية بالقطوع المخروطية.`) },
+    { t: 'h', text: T(`Maps and GPS`, `الخرائط ونظام تحديد المواقع`), searchText: T(`Coordinates, Pythagoras and triangles turn signals into "you are here".`, `الإحداثيات وفيثاغورس والمثلثات تحوّل الإشارات إلى «أنت هنا».`) },
+    { t: 'p', text: T(`A map app knows you walked **3 km east** and then **4 km north**. How far are you from the start in a straight line? The two walks are at right angles, so the answer comes from **Pythagoras**.`, `يعرف تطبيق الخرائط أنك مشيت **٣ كم شرقاً** ثم **٤ كم شمالاً**. كم تبعد عن نقطة البداية في خط مستقيم؟ المسيران متعامدان، لذا تأتي الإجابة من **نظرية فيثاغورس**.`) },
+    { t: 'visual', kind: 'chart', max: 7, items: [{ label: T(`east`, `شرقاً`), value: 3, color: '#2563eb' }, { label: T(`north`, `شمالاً`), value: 4, color: '#0d9488' }, { label: T(`walked in total`, `المشي الكلي`), value: 7, color: '#94a3b8' }, { label: T(`straight line`, `الخط المستقيم`), value: 5, color: '#e11d48' }], caption: T(`$√(3² + 4²) = 5$ km: a straight path saves 2 km.`, `$√(3² + 4²) = 5$ كم: الطريق المستقيم يوفّر ٢ كم.`) },
+    { t: 'list', items: [T(`Coordinates give every place an address $(x, y)$.`, `الإحداثيات تعطي كل مكان عنواناً $(x, y)$.`), T(`Distance $= √(Δx² + Δy²)$.`, `المسافة $= √(Δx² + Δy²)$.`), T(`GPS finds you by combining distances to several satellites.`, `يحدد نظام GPS موقعك بدمج المسافات إلى عدة أقمار صناعية.`)] },
+    { t: 'example', title: T(`From (1, 2) to (7, 10)`, `من (1, 2) إلى (7, 10)`), steps: [T(`$Δx = 6$, $Δy = 8$.`, `$Δx = 6$ و $Δy = 8$.`), T(`Distance $= √(36 + 64) = 10$.`, `المسافة $= √(36 + 64) = 10$.`)] },
     { t: 'mcq', q: T(`What is the gradient of the line through $(0, 4)$ and $(2, 0)$?`, `ما ميل المستقيم المار بالنقطتين $(0, 4)$ و $(2, 0)$؟`), options: [`$−2$`, `$2$`, `$−[[1|2]]$`, `$4$`], answer: 0,
       explain: T(`$m = [[0 − 4|2 − 0]] = −2$: the line goes down as $x$ increases.`, `$m = [[0 − 4|2 − 0]] = −2$: المستقيم ينحدر كلما زادت $x$.`) },
     { t: 'num', q: T(`Find the distance between $(−1, 1)$ and $(2, 5)$.`, `أوجد المسافة بين $(−1, 1)$ و $(2, 5)$.`), answer: 5, tol: 0,
@@ -2138,7 +2153,7 @@ LESSONS.push(
 },
 
 {
-  slug: 'linear-functions', difficulty: 'beginner', topic: 3, prereq: ['domain-range', 'coordinate-geometry'], related: ['linear-equations', 'derivatives'],
+  slug: 'linear-functions', difficulty: 'beginner', topic: 3, prereq: ['domain-range', 'coordinate-geometry'], related: ['linear-equations', 'derivatives', 'systems-of-equations'],
   title: T(`Linear functions`, `الدوال الخطية`),
   question: T(`What does it mean for something to change at a constant rate?`, `ماذا يعني أن يتغير شيء بمعدل ثابت؟`),
   objectives: [
@@ -2175,6 +2190,11 @@ LESSONS.push(
       { title: T(`Unit conversion`, `تحويل الوحدات`), text: T(`°F $= 1.8 ×$ °C $+ 32$ is linear.`, `الفهرنهايت $= 1.8 ×$ المئوية $+ 32$ علاقة خطية.`) },
       { title: T(`Saving`, `الادخار`), text: T(`Saving a fixed amount each week makes savings grow linearly.`, `ادخار مبلغ ثابت أسبوعياً يجعل المدّخرات تنمو خطياً.`) },
       { title: T(`Speed`, `السرعة`), text: T(`At constant speed, distance $= $ speed $×$ time.`, `عند سرعة ثابتة تكون المسافة $=$ السرعة $×$ الزمن.`) } ] },
+    { t: 'h', text: T(`Phone and data plans`, `باقات الهاتف والبيانات`), searchText: T(`A fixed fee plus a price per minute is a straight line. Compare plans by finding where the lines cross.`, `رسم ثابت مع سعر لكل دقيقة خط مستقيم. قارن الباقات بإيجاد نقطة تقاطع المستقيمات.`) },
+    { t: 'p', text: T(`A plan charges **15 per month** plus **0.25 per minute**. The fixed fee is where the graph starts (the y-intercept) and the price per minute is how steeply it climbs (the slope). Move the sliders to build your own plan.`, `تتقاضى باقة **١٥ شهرياً** و**٠٫٢٥ لكل دقيقة**. الرسم الثابت هو نقطة بداية المنحنى (المقطع الصادي)، وسعر الدقيقة هو مدى انحداره (الميل). حرّك المؤشرات لتبني باقتك.`) },
+    { t: 'widget', w: 'plan' },
+    { t: 'list', items: [T(`Bill $= m × \\text{minutes} + b$: a linear model.`, `الفاتورة $= m ×$ الدقائق $+ b$: نموذج خطي.`), T(`Two plans cost the same where their lines intersect: solve the two equations together.`, `تتساوى تكلفة باقتين عند تقاطع مستقيميهما: نحل المعادلتين معاً.`)] },
+    { t: 'example', title: T(`Plan A: 15 + 0.25x. Plan B: 0.40x.`, `الباقة أ: 15 + 0.25x. الباقة ب: 0.40x.`), steps: [T(`Equal when $15 + 0.25x = 0.40x$, so $x = 100$ minutes.`, `تتساويان عندما $15 + 0.25x = 0.40x$، أي $x = 100$ دقيقة.`), T(`Use fewer than 100 minutes? Choose B. More? Choose A.`, `تستهلك أقل من ١٠٠ دقيقة؟ اختر ب. أكثر؟ اختر أ.`)] },
     { t: 'mcq', q: T(`A plant is 4 cm tall and grows 1.5 cm per week. Which function gives its height after $w$ weeks?`, `نبتة طولها ٤ سم وتنمو ١٫٥ سم أسبوعياً. أي دالة تعطي طولها بعد $w$ أسبوعاً؟`), options: [`$h = 1.5w + 4$`, `$h = 4w + 1.5$`, `$h = 5.5w$`, `$h = 1.5 + w$`], answer: 0,
       explain: T(`Starting value 4 (intercept), rate 1.5 per week (slope).`, `القيمة الابتدائية ٤ (المقطع)، والمعدل ١٫٥ أسبوعياً (الميل).`) },
     { t: 'num', q: T(`What is the slope of the line through $(1, 3)$ and $(4, 12)$?`, `ما ميل المستقيم المار بالنقطتين $(1, 3)$ و $(4, 12)$؟`), answer: 3, tol: 0,
@@ -2193,7 +2213,7 @@ LESSONS.push(
 },
 
 {
-  slug: 'exponential-logarithmic', difficulty: 'intermediate', topic: 3, prereq: ['powers-roots', 'linear-functions'], related: ['differential-equations', 'percentages'],
+  slug: 'exponential-logarithmic', difficulty: 'intermediate', topic: 3, prereq: ['powers-roots', 'linear-functions'], related: ['differential-equations', 'percentages', 'statistical-inference'],
   title: T(`Exponential and logarithmic functions`, `الدوال الأسية واللوغاريتمية`),
   question: T(`Why do some things grow slowly at first and then explode, and how do we undo that growth?`, `لماذا تنمو بعض الأشياء ببطء في البداية ثم تنفجر؟ وكيف نعكس هذا النمو؟`),
   objectives: [
@@ -2252,6 +2272,11 @@ LESSONS.push(
       { title: T(`Earthquakes and pH`, `الزلازل ودرجة الحموضة`), text: T(`Magnitude scales and pH are logarithms, so each step is a factor, not an addition.`, `مقاييس قوة الزلازل ودرجة الحموضة لوغاريتمية، فكل درجة تعني ضرباً في عامل لا إضافة.`) } ] },
     { t: 'history', evidence: 'documented', text: T(`John Napier published logarithms in 1614 to simplify astronomical calculations, and Henry Briggs soon produced base-10 tables. For more than 300 years, until electronic calculators, logarithm tables and slide rules were the main tools for heavy computation.`,
       `نشر جون نابير اللوغاريتمات عام ١٦١٤ لتبسيط الحسابات الفلكية، وسرعان ما أعدّ هنري بريغز جداول للأساس ١٠. وظلت جداول اللوغاريتمات والمساطر الحاسبة أكثر من ٣٠٠ عام، حتى ظهور الحاسبات الإلكترونية، الأداة الرئيسية للحسابات الثقيلة.`) },
+    { t: 'h', text: T(`Medicine and health`, `الطب والصحة`), searchText: T(`How long a medicine stays in the body follows an exponential curve.`, `مدة بقاء الدواء في الجسم تتبع منحنى أسياً.`) },
+    { t: 'p', text: T(`A patient takes **400 mg** of a medicine whose half-life is **6 hours**: every 6 hours, half of what remains is removed by the body. Doctors use this to decide how often to give a dose.`, `يتناول مريض **٤٠٠ ملغ** من دواء عمر النصف له **٦ ساعات**: كل ٦ ساعات يتخلص الجسم من نصف الكمية المتبقية. ويستخدم الأطباء ذلك لتحديد عدد مرات إعطاء الجرعة.`) },
+    { t: 'visual', kind: 'chart', max: 400, items: [{ label: T(`0 h`, `٠ ساعة`), value: 400 }, { label: T(`6 h`, `٦ ساعات`), value: 200 }, { label: T(`12 h`, `١٢ ساعة`), value: 100 }, { label: T(`18 h`, `١٨ ساعة`), value: 50 }, { label: T(`24 h`, `٢٤ ساعة`), value: 25 }], caption: T(`mg remaining: halved every 6 hours.`, `الملغ المتبقية: تنقص إلى النصف كل ٦ ساعات.`) },
+    { t: 'list', items: [T(`Exponential decay: $A = 400 × (½)^{t/6}$.`, `اضمحلال أسي: $A = 400 × (½)^{t/6}$.`), T(`Clinical trials use statistics to test whether a treatment really works.`, `تستخدم التجارب السريرية الإحصاء لاختبار ما إذا كان العلاج فعالاً حقاً.`)] },
+    { t: 'example', title: T(`When is less than 30 mg left?`, `متى يتبقى أقل من ٣٠ ملغ؟`), steps: [T(`After 18 h: 50 mg; after 24 h: 25 mg.`, `بعد ١٨ ساعة: ٥٠ ملغ، وبعد ٢٤ ساعة: ٢٥ ملغ.`), T(`So somewhere between 18 and 24 hours (about 22.4 h, using logarithms).`, `إذن في وقت ما بين ١٨ و٢٤ ساعة (نحو ٢٢٫٤ ساعة باستخدام اللوغاريتمات).`)] },
     { t: 'mcq', q: T(`A population doubles every 5 years. Starting from 1000, what is it after 15 years?`, `مجتمع يتضاعف كل ٥ سنوات. إذا بدأ بـ ١٠٠٠، فكم يصبح بعد ١٥ سنة؟`), options: [`8000`, `3000`, `6000`, `4000`], answer: 0,
       explain: T(`15 years = 3 doublings: $1000 × 2^3 = 8000$.`, `١٥ سنة = ٣ مرات تضاعف: $1000 × 2^3 = 8000$.`) },
     { t: 'num', q: T(`Calculate $\\log_2 32$.`, `احسب $\\log_2 32$.`), answer: 5, tol: 0, solution: T(`$2^5 = 32$.`, `$2^5 = 32$.`) },
@@ -2518,6 +2543,32 @@ LESSONS.push(
     { t: 'widget', w: 'tangent' },
     { t: 'def', text: T(`$\\lim_{x→a} f(x) = L$ means $f(x)$ can be made as close to $L$ as we like by taking $x$ close enough to $a$ (but not equal to $a$). $f$ is **continuous** at $a$ if $\\lim_{x→a} f(x) = f(a)$: no jumps, holes or breaks.`,
                         `$\\lim_{x→a} f(x) = L$ تعني أنه يمكن جعل $f(x)$ قريبة من $L$ بالقدر الذي نريده بأخذ $x$ قريبة بما يكفي من $a$ (دون أن تساويها). وتكون $f$ **متصلة** عند $a$ إذا كان $\\lim_{x→a} f(x) = f(a)$: لا قفزات ولا ثقوب ولا انقطاعات.`) },
+    { t: 'h', text: T(`The ε–δ definition, one distance at a time`, `تعريف إبسيلون–دلتا خطوة بخطوة`) },
+    { t: 'def', text: T(`Suppose there are domain points arbitrarily close to $a$ other than $a$ itself. We write $\\lim_{x→a} f(x) = L$ if **for every** $ε > 0$ there is a $δ > 0$ such that **every** $x$ in the domain satisfying $0 < |x − a| < δ$ also satisfies $|f(x) − L| < ε$.`,
+      `لنفترض أن في مجال الدالة نقاطاً غير $a$ تقترب من $a$ بالقدر الذي نريده. نكتب $\\lim_{x→a} f(x) = L$ إذا كان **لكل** $ε > 0$ عدد $δ > 0$ بحيث إن **كل** $x$ في مجال الدالة تحقق $0 < |x − a| < δ$ تحقق أيضاً $|f(x) − L| < ε$.`) },
+    { t: 'list', items: [
+      T(`First choose $ε$ (epsilon). It sets how far the output may be from $L$: between $L−ε$ and $L+ε$.`,
+        `اختر أولاً $ε$ (إبسيلون). فهو يحدّد المسافة المسموح بها بين قيمة الدالة و$L$، أي بين $L−ε$ و$L+ε$.`),
+      T(`Then choose $δ$ (delta). It sets how close the input must be to $a$: between $a−δ$ and $a+δ$, excluding $a$ itself.`,
+        `ثم اختر $δ$ (دلتا). فهو يحدّد مدى اقتراب المدخل من $a$، أي بين $a−δ$ و$a+δ$ مع استبعاد $a$ نفسها.`),
+      T(`Every point on the graph with an allowed input must lie inside the output band. Shrinking $ε$ may require shrinking $δ$.`,
+        `يجب أن تقع كل نقطة على الرسم لها مدخل مسموح داخل نطاق المخرجات. وقد يتطلّب تصغير $ε$ تصغير $δ$ أيضاً.`) ] },
+    { t: 'p', text: T(`The line is $y=x+2$ near $x=2$. Start with the horizontal $ε$ band. Narrow the vertical $δ$ band until the line inside it fits. Then change the value at $x=2$ and watch what happens to the limit and to continuity.`,
+      `المستقيم في الرسم هو $y=x+2$ قرب $x=2$. ابدأ بالنطاق الأفقي $ε$. ضيّق النطاق الرأسي $δ$ حتى يقع الجزء المحصور من المستقيم داخل النطاق الأفقي. ثم غيّر قيمة الدالة عند $x=2$ ولاحظ ما يحدث للنهاية والاتصال.`) },
+    { t: 'concept' },
+    { t: 'example', title: T(`Choose δ for a line`, `اختيار دلتا لدالة خطية`), steps: [
+      T(`For $f(x)=3x+1$ near $a=2$, the proposed limit is $L=7$. The output error is $|f(x)−7| = |3x−6| = 3|x−2|$.`,
+        `للدالة $f(x)=3x+1$ قرب $a=2$، النهاية المقترحة هي $L=7$. وبُعد المخرج عن النهاية هو $|f(x)−7| = |3x−6| = 3|x−2|$.`),
+      T(`Given any $ε>0$, choose $δ = [[ε|3]]$. Then $0 < |x−2| < δ$ gives $|f(x)−7| < 3δ = ε$. For example, $ε=0.3$ works with $δ=0.1$.`,
+        `لكل $ε>0$ اختر $δ = [[ε|3]]$. عندئذٍ ينتج من $0 < |x−2| < δ$ أن $|f(x)−7| < 3δ = ε$. مثلاً إذا كان $ε=0.3$ فيكفي اختيار $δ=0.1$.`) ] },
+    { t: 'h', text: T(`Continuity includes the point`, `الاتصال يشمل النقطة نفسها`) },
+    { t: 'def', text: T(`For continuity at $a$, the value $f(a)$ must be defined. For every $ε>0$, there must be a $δ>0$ such that every $x$ in the domain with $|x−a|<δ$ satisfies $|f(x)−f(a)|<ε$. In other words, the nearby values approach the actual value at $a$.`,
+      `لكي تكون الدالة متصلة عند $a$، يجب أن تكون $f(a)$ معرّفة. ولكل $ε>0$ يجب أن يوجد $δ>0$ بحيث إن كل $x$ في المجال تحقق $|x−a|<δ$ تحقق أيضاً $|f(x)−f(a)|<ε$. أي إن القيم القريبة تقترب من قيمة الدالة الفعلية عند $a$.`) },
+    { t: 'visual', kind: 'fn', xr: [0, 4], yr: [0, 6], xstep: 1, ystep: 1,
+      curves: [{ f: 'x < 2 ? 3 : NaN', color: '#0d9488' }, { f: 'x >= 2 ? 5 : NaN', color: '#6366f1' }],
+      points: [{ x: 2, y: 3, color: '#0d9488', open: true }, { x: 2, y: 5, color: '#6366f1' }],
+      caption: T(`A jump at x = 2. Points to the left stay at 3 and points to the right stay at 5. An output band with ε = 0.5 is only 1 unit tall and cannot contain both, however narrow the input band becomes. The two-sided limit does not exist.`,
+        `قفزة عند x = 2. تبقى القيم يسار النقطة عند ٣، ويمينها عند ٥. عرض نطاق المخرجات عند ε = 0.5 يساوي وحدة واحدة فقط، فلا يمكنه احتواء القيمتين مهما ضيّقنا نطاق المدخلات. لذا لا توجد نهاية من الجهتين.`) },
     { t: 'eq', tex: `lim (x → 2) [[x² − 4|x − 2]] = lim (x → 2) (x + 2) = 4` },
     { t: 'why', text: T(`At $x = 2$ the fraction $[[x^2 − 4|x − 2]]$ is $[[0|0]]$, which has no value. But for every other $x$ it equals $x + 2$ (cancel the factor $x − 2$). The limit only cares about values **near** 2, and near 2 the function is near 4.`,
                         `عند $x = 2$ يصبح الكسر $[[x^2 − 4|x − 2]]$ مساوياً لـ $[[0|0]]$، وهذا لا قيمة له. لكنه لكل $x$ أخرى يساوي $x + 2$ (بعد اختصار العامل $x − 2$). والنهاية لا تهتم إلا بالقيم **القريبة** من ٢، وقرب ٢ تقترب الدالة من ٤.`) },
@@ -2536,6 +2587,11 @@ LESSONS.push(
       explain: T(`Factor: $[[(x − 3)(x + 3)|x − 3]] = x + 3 → 6$.`, `بالتحليل: $[[(x − 3)(x + 3)|x − 3]] = x + 3 → 6$.`) },
     { t: 'num', q: T(`Find $\\lim_{x→1} (3x^2 + 2)$.`, `أوجد $\\lim_{x→1} (3x^2 + 2)$.`), answer: 5, tol: 0,
       solution: T(`Polynomials are continuous, so substitute: $3 + 2 = 5$.`, `كثيرات الحدود متصلة، فنعوّض مباشرة: $3 + 2 = 5$.`) },
+    { t: 'mcq', q: T(`For $f(x)=3x+1$ near $x=2$, which δ guarantees an output error below ε = 0.6?`,
+      `للدالة $f(x)=3x+1$ قرب $x=2$، أي قيمة لـ δ تضمن أن يكون خطأ المخرج أقل من ε = 0.6؟`),
+      options: [`0.2`, `0.3`, `0.6`, `1.8`], answer: 0,
+      explain: T(`The output error is three times the input error. Choose $δ = [[0.6|3]] = 0.2$.`,
+        `خطأ المخرج يساوي ثلاثة أضعاف خطأ المدخل. اختر $δ = [[0.6|3]] = 0.2$.`) },
     { t: 'summary', items: [
       T(`A limit is the value a function approaches near a point.`, `النهاية هي القيمة التي تقترب منها الدالة قرب نقطة.`),
       T(`$[[0|0]]$ forms often simplify by cancelling a common factor.`, `صيغ $[[0|0]]$ تُبسّط غالباً باختصار عامل مشترك.`),
@@ -2715,7 +2771,7 @@ LESSONS.push(
 },
 
 {
-  slug: 'mean-spread', difficulty: 'beginner', topic: 6, prereq: ['data-visualization'], related: ['distributions'],
+  slug: 'mean-spread', difficulty: 'beginner', topic: 6, prereq: ['data-visualization'], related: ['distributions', 'data-visualization', 'probability'],
   title: T(`Mean, median and spread`, `المتوسط والوسيط والتشتت`),
   question: T(`What is a "typical" value, and why is the average salary often misleading?`, `ما القيمة «النموذجية»؟ ولماذا يكون متوسط الرواتب مضللاً في كثير من الأحيان؟`),
   objectives: [
@@ -2771,6 +2827,11 @@ LESSONS.push(
       { title: T(`Income and house prices`, `الدخل وأسعار المنازل`), text: T(`Official statistics usually report the median because a few huge values distort the mean.`, `تنشر الإحصاءات الرسمية عادةً الوسيط لأن قيماً ضخمة قليلة تشوّه المتوسط.`) },
       { title: T(`Manufacturing`, `التصنيع`), text: T(`A small standard deviation in product size means consistent quality.`, `الانحراف المعياري الصغير في مقاس المنتج يعني جودة متسقة.`) },
       { title: T(`Weather`, `الطقس`), text: T(`Average temperature plus spread tells you what to pack.`, `متوسط درجة الحرارة مع تشتتها يخبرك بما يجب أن تحمله معك.`) } ] },
+    { t: 'h', text: T(`Weather and climate`, `الطقس والمناخ`), searchText: T(`Forecasts are statistics: averages, ranges, graphs and probabilities.`, `التنبؤات الجوية إحصاء: متوسطات ومديات ورسوم واحتمالات.`) },
+    { t: 'p', text: T(`A week of noon temperatures: 31, 33, 34, 30, 28, 29, 32 °C. A chart shows the pattern at a glance, the **mean** gives a typical day, and the **range** shows how much it varied.`, `درجات الحرارة عند الظهر خلال أسبوع: ٣١، ٣٣، ٣٤، ٣٠، ٢٨، ٢٩، ٣٢ درجة مئوية. الرسم يُظهر النمط بنظرة، و**المتوسط** يعطي يوماً نموذجياً، و**المدى** يبيّن مقدار التفاوت.`) },
+    { t: 'visual', kind: 'chart', max: 34, items: [{ label: T(`Mon`, `الاثنين`), value: 31 }, { label: T(`Tue`, `الثلاثاء`), value: 33 }, { label: T(`Wed`, `الأربعاء`), value: 34, color: '#e11d48' }, { label: T(`Thu`, `الخميس`), value: 30 }, { label: T(`Fri`, `الجمعة`), value: 28, color: '#2563eb' }, { label: T(`Sat`, `السبت`), value: 29 }, { label: T(`Sun`, `الأحد`), value: 32 }], caption: T(`Hottest day in red, coolest in blue.`, `أحرّ يوم بالأحمر، وأبرده بالأزرق.`) },
+    { t: 'list', items: [T(`Mean, median and range summarise the data.`, `المتوسط والوسيط والمدى تلخّص البيانات.`), T(`"70% chance of rain" is a probability based on many similar past days.`, `«احتمال المطر ٧٠٪» احتمال مبني على أيام سابقة مشابهة كثيرة.`)] },
+    { t: 'example', title: T(`Mean and range of the week`, `متوسط الأسبوع ومداه`), steps: [T(`Sum: $31 + 33 + 34 + 30 + 28 + 29 + 32 = 217$.`, `المجموع: $31 + 33 + 34 + 30 + 28 + 29 + 32 = 217$.`), T(`Mean: $217 ÷ 7 = 31$ °C. Range: $34 − 28 = 6$ °C.`, `المتوسط: $217 ÷ 7 = 31$ °م. المدى: $34 − 28 = 6$ °م.`)] },
     { t: 'mcq', q: T(`House prices in a street: most around 300000, one mansion at 5 million. Which best describes a typical house?`, `أسعار المنازل في شارع: معظمها نحو ٣٠٠٠٠٠ وقصر واحد بخمسة ملايين. أي مقياس يصف المنزل النموذجي بأفضل صورة؟`), options: [T(`Median`, `الوسيط`), T(`Mean`, `المتوسط الحسابي`), T(`Range`, `المدى`), T(`Maximum`, `القيمة العظمى`)], answer: 0,
       explain: T(`The median ignores how extreme the mansion is; the mean is pulled up by it.`, `الوسيط لا يتأثر بمدى تطرف سعر القصر، أما المتوسط فيرتفع بسببه.`) },
     { t: 'num', q: T(`Find the mean of 3, 7, 8, 10, 12.`, `أوجد المتوسط الحسابي للأعداد ٣، ٧، ٨، ١٠، ١٢.`), answer: 8, tol: 0, solution: T(`$[[40|5]] = 8$.`, `$[[40|5]] = 8$.`) },
@@ -3136,7 +3197,7 @@ LESSONS.push(
 },
 
 {
-  slug: 'sequences-recursion', difficulty: 'intermediate', topic: 7, prereq: ['linear-functions', 'exponential-logarithmic'], related: ['proof-techniques', 'dynamical-systems'],
+  slug: 'sequences-recursion', difficulty: 'intermediate', topic: 7, prereq: ['linear-functions', 'exponential-logarithmic'], related: ['proof-techniques', 'dynamical-systems', 'exponential-logarithmic'],
   title: T(`Sequences and recursion`, `المتتاليات والاستدعاء الذاتي`),
   question: T(`How can each step of a pattern be built from the steps before it?`, `كيف يمكن بناء كل خطوة في نمط من الخطوات التي سبقتها؟`),
   objectives: [
@@ -3174,6 +3235,11 @@ LESSONS.push(
       { title: T(`Programming`, `البرمجة`), text: T(`Recursive functions solve big problems by calling themselves on smaller ones.`, `الدوال الاستدعائية تحل المسائل الكبيرة باستدعاء نفسها على مسائل أصغر.`) } ] },
     { t: 'history', evidence: 'documented', text: T(`Fibonacci's Liber Abaci (1202) posed a puzzle about breeding rabbits whose answer is the sequence 1, 1, 2, 3, 5, 8, … The sequence had appeared earlier in Indian work on the rhythms of Sanskrit poetry.`,
       `طرح كتاب «ليبر أباتشي» لفيبوناتشي (١٢٠٢م) لغزاً عن تكاثر الأرانب جوابه المتتالية ١، ١، ٢، ٣، ٥، ٨، … وكانت هذه المتتالية قد ظهرت قبل ذلك في أعمال هندية عن أوزان الشعر السنسكريتي.`) },
+    { t: 'h', text: T(`Nature and growth`, `الطبيعة والنمو`), searchText: T(`Sunflowers, pine cones and shells hide number patterns.`, `عباد الشمس والأكواز الصنوبرية والأصداف تخفي أنماطاً عددية.`) },
+    { t: 'p', text: T(`Count the spirals in the head of many sunflowers and you often find neighbouring **Fibonacci numbers**, such as 34 and 55. Each Fibonacci number is the sum of the two before it.`, `اعدد الحلزونات في رأس كثير من أزهار عباد الشمس فتجد غالباً **عددين متتاليين من أعداد فيبوناتشي**، مثل ٣٤ و٥٥. وكل عدد من أعداد فيبوناتشي مجموع العددين اللذين قبله.`) },
+    { t: 'visual', kind: 'chart', max: 21, items: [{ label: `1`, value: 1 }, { label: `1`, value: 1 }, { label: `2`, value: 2 }, { label: `3`, value: 3 }, { label: `5`, value: 5 }, { label: `8`, value: 8 }, { label: `13`, value: 13 }, { label: `21`, value: 21 }], caption: T(`Each bar is the sum of the two above it.`, `كل عمود مجموع العمودين اللذين فوقه.`) },
+    { t: 'list', items: [T(`A recursive sequence: $F_{n+1} = F_n + F_{n−1}$.`, `متتالية استدعائية: $F_{n+1} = F_n + F_{n−1}$.`), T(`Ratios of neighbours approach the golden ratio ≈ 1.618.`, `نسبة كل عدد إلى الذي قبله تقترب من النسبة الذهبية ≈ 1.618.`)] },
+    { t: 'example', title: T(`Next numbers and the ratio`, `الأعداد التالية والنسبة`), steps: [T(`After 13, 21 come $34$ and $55$.`, `بعد ١٣ و٢١ يأتي $34$ و $55$.`), T(`$[[55|34]] ≈ 1.618$: very close to the golden ratio.`, `$[[55|34]] ≈ 1.618$: قريبة جداً من النسبة الذهبية.`)] },
     { t: 'mcq', q: T(`What is the next term of 2, 6, 18, 54, …?`, `ما الحد التالي في ٢، ٦، ١٨، ٥٤، …؟`), options: [`162`, `108`, `72`, `90`], answer: 0,
       explain: T(`Geometric with ratio 3: $54 × 3 = 162$.`, `متتالية هندسية أساسها ٣: $54 × 3 = 162$.`) },
     { t: 'num', q: T(`Find $1 + 2 + 4 + 8 + ⋯ + 512$ (10 terms).`, `أوجد $1 + 2 + 4 + 8 + ⋯ + 512$ (١٠ حدود).`), answer: 1023, tol: 0,
@@ -3575,7 +3641,7 @@ LESSONS.push(
 },
 
 {
-  slug: 'mathematics-of-ai', difficulty: 'advanced', topic: 9, prereq: ['vectors', 'optimization', 'probability'], related: ['matrices', 'statistical-inference'],
+  slug: 'mathematics-of-ai', difficulty: 'advanced', topic: 9, prereq: ['vectors', 'optimization', 'probability'], related: ['matrices', 'statistical-inference', 'optimization', 'probability'],
   title: T(`The mathematics of artificial intelligence`, `رياضيات الذكاء الاصطناعي`),
   question: T(`What mathematics lets a computer learn from examples?`, `ما الرياضيات التي تمكّن الحاسوب من التعلم من الأمثلة؟`),
   objectives: [
@@ -3611,6 +3677,11 @@ LESSONS.push(
       { title: T(`Medical imaging`, `التصوير الطبي`), text: T(`Models help doctors spot signs of disease in scans.`, `تساعد النماذج الأطباء على رصد علامات المرض في الصور الطبية.`) },
       { title: T(`Language tools`, `أدوات اللغة`), text: T(`Translation and chat assistants represent words as vectors and predict the next word with probabilities.`, `أدوات الترجمة والمحادثة تمثّل الكلمات متجهات وتتنبأ بالكلمة التالية بالاحتمالات.`) },
       { title: T(`Recommendations`, `التوصيات`), text: T(`Streaming and shopping sites match your vector of tastes with items.`, `مواقع البث والتسوق تطابق متجه ذوقك مع العناصر.`) } ] },
+    { t: 'h', text: T(`Artificial intelligence`, `الذكاء الاصطناعي`), searchText: T(`AI learns by adjusting numbers to make its errors smaller: calculus, matrices and probability at work.`, `يتعلّم الذكاء الاصطناعي بضبط الأعداد لتقليل أخطائه: التفاضل والمصفوفات والاحتمالات في العمل.`) },
+    { t: 'p', text: T(`A program guesses house prices, checks how wrong it was, and nudges its numbers to be a little less wrong. After thousands of nudges it predicts well. Each nudge uses a **derivative**; the data is stored in **matrices**.`, `يخمّن برنامج أسعار المنازل، ثم يفحص مقدار خطئه، ويعدّل أعداده ليصبح أقل خطأً قليلاً. وبعد آلاف التعديلات يتنبأ جيداً. كل تعديل يستخدم **مشتقة**، والبيانات مخزنة في **مصفوفات**.`) },
+    { t: 'visual', kind: 'chart', max: 100, items: [{ label: T(`step 0`, `الخطوة ٠`), value: 100 }, { label: T(`step 1`, `الخطوة ١`), value: 45 }, { label: T(`step 2`, `الخطوة ٢`), value: 15 }, { label: T(`step 3`, `الخطوة ٣`), value: 5, color: '#059669' }], caption: T(`Error shrinking with each learning step.`, `الخطأ يتقلص مع كل خطوة تعلّم.`) },
+    { t: 'list', items: [T(`Vectors and matrices store and transform data.`, `المتجهات والمصفوفات تخزّن البيانات وتحوّلها.`), T(`Gradient descent: move each number against the derivative of the error.`, `الانحدار التدريجي: حرّك كل عدد عكس اتجاه مشتقة الخطأ.`), T(`Probability turns outputs into confidence ("90% cat").`, `الاحتمالات تحوّل المخرجات إلى درجة ثقة («قطة بنسبة ٩٠٪»).`)] },
+    { t: 'example', title: T(`One learning step`, `خطوة تعلّم واحدة`), steps: [T(`Error $L(w) = (w − 3)^2$, start at $w = 0$, step size 0.1.`, `الخطأ $L(w) = (w − 3)^2$، نبدأ من $w = 0$، وحجم الخطوة ٠٫١.`), T(`$L′(0) = −6$, so $w = 0 − 0.1 × (−6) = 0.6$: closer to the best value 3.`, `$L′(0) = −6$، إذن $w = 0 − 0.1 × (−6) = 0.6$: أقرب إلى القيمة المثلى ٣.`)] },
     { t: 'mcq', q: T(`In gradient descent, if the derivative of the loss with respect to $w$ is positive, $w$ should…`, `في الانحدار التدريجي، إذا كانت مشتقة الخسارة بالنسبة إلى $w$ موجبة، فيجب أن…`), options: [T(`decrease`, `تنقص $w$`), T(`increase`, `تزيد $w$`), T(`stay the same`, `تبقى $w$ كما هي`), T(`become zero`, `تصبح $w$ صفراً`)], answer: 0,
       explain: T(`A positive slope means the loss rises as $w$ rises, so move $w$ down.`, `الميل الموجب يعني أن الخسارة تزيد بزيادة $w$، لذا نحرك $w$ إلى الأسفل.`) },
     { t: 'num', q: T(`With $L(w) = (w − 3)^2$, $w = 0.6$ and $η = 0.1$, what is the next $w$?`, `مع $L(w) = (w − 3)^2$ و $w = 0.6$ و $η = 0.1$، ما قيمة $w$ التالية؟`), answer: 1.08, tol: 0.0001,
@@ -3740,7 +3811,7 @@ LESSONS.push(
 },
 
 {
-  slug: 'cryptography', difficulty: 'intermediate', topic: 10, prereq: ['modular-arithmetic', 'prime-numbers'], related: ['combinatorics'],
+  slug: 'cryptography', difficulty: 'intermediate', topic: 10, prereq: ['modular-arithmetic', 'prime-numbers'], related: ['combinatorics', 'prime-numbers', 'modular-arithmetic'],
   title: T(`Cryptography`, `التشفير`),
   question: T(`How can two strangers share a secret over a channel everyone can listen to?`, `كيف يمكن لشخصين غريبين أن يتبادلا سراً عبر قناة يستطيع الجميع الاستماع إليها؟`),
   objectives: [
@@ -3756,8 +3827,6 @@ LESSONS.push(
       caption: T(`Multiplying is easy, un-multiplying is hard: a mathematical one-way street.`, `الضرب سهل، أما عكسه فصعب: طريق رياضي باتجاه واحد.`) },
     { t: 'p', text: T(`Modern **cryptography** is built on such one-way problems. The shop publishes a key based on a huge product of two primes; anyone can lock a message with it, but only the shop, which knows the primes, can unlock it.`,
                       `يقوم **التشفير** الحديث على مثل هذه المسائل ذات الاتجاه الواحد. ينشر المتجر مفتاحاً مبنياً على حاصل ضرب ضخم لعددين أوليين، فيستطيع أي شخص قفل رسالة به، لكن المتجر وحده، الذي يعرف العددين الأوليين، يستطيع فتحها.`) },
-    { t: 'visual', kind: 'numberline', min: 0, max: 25, step: 1, labels: { 0: 'A', 5: 'F', 10: 'K', 12: 'M', 15: 'P', 20: 'U', 25: 'Z' }, jumps: [{ from: 12, to: 15, label: '+3' }],
-      caption: T(`A shift cipher moves every letter the same number of places: M → P.`, `شيفرة الإزاحة تحرّك كل حرف بعدد المواضع نفسه: M ← P.`) },
     { t: 'h', text: T(`Hiding messages`, `إخفاء الرسائل`) },
     { t: 'p', text: T(`Shift every letter 3 places along the alphabet and "CAT" becomes "FDW". It looks scrambled, but anyone who tries all 26 shifts will crack it in minutes. Modern cryptography is built on mathematical problems that would take even the fastest computers longer than the age of the universe to reverse.`,
                       `أزِح كل حرف ٣ مواضع في الأبجدية فتصبح "CAT" هي "FDW". تبدو الرسالة مشوشة، لكن من يجرّب الإزاحات الـ ٢٦ كلها سيكسرها في دقائق. أما التشفير الحديث فمبني على مسائل رياضية يحتاج عكسها، حتى بأسرع الحواسيب، إلى وقت أطول من عمر الكون.`) },
@@ -3777,6 +3846,11 @@ LESSONS.push(
       { title: T(`Banking`, `المصارف`), text: T(`Card payments and online banking rely on cryptographic protocols.`, `تعتمد مدفوعات البطاقات والخدمات المصرفية الإلكترونية على بروتوكولات التشفير.`) } ] },
     { t: 'history', evidence: 'documented', text: T(`In the 9th century the scholar al-Kindi wrote the earliest known description of frequency analysis: in a long text the most common symbols probably stand for the most common letters. Public-key cryptography was published by Diffie and Hellman in 1976, and RSA by Rivest, Shamir and Adleman in 1977.`,
       `في القرن التاسع كتب العالم الكندي أقدم وصف معروف لتحليل التكرار: في نص طويل تمثّل الرموز الأكثر شيوعاً على الأرجح الحروف الأكثر شيوعاً. ونُشر التشفير بالمفتاح العام على يد ديفي وهيلمان عام ١٩٧٦، وخوارزمية RSA على يد ريفست وشامير وأدلمان عام ١٩٧٧.`) },
+    { t: 'h', text: T(`Internet security`, `أمن الإنترنت`), searchText: T(`Every padlock in your browser is protected by prime numbers.`, `كل قفل في متصفحك محمي بالأعداد الأولية.`) },
+    { t: 'p', text: T(`When you pay online, your browser and the shop agree on a secret key in public. It works because **multiplying** two large primes is easy, but **un-multiplying** the result is practically impossible.`, `عندما تدفع عبر الإنترنت يتفق متصفحك والمتجر على مفتاح سري علناً. وينجح ذلك لأن **ضرب** عددين أوليين كبيرين سهل، أما **تحليل** الناتج رجوعاً فمستحيل عملياً.`) },
+    { t: 'visual', kind: 'numberline', min: 0, max: 25, step: 1, labels: { 0: 'A', 5: 'F', 10: 'K', 12: 'M', 15: 'P', 20: 'U', 25: 'Z' }, jumps: [{ from: 12, to: 15, label: '+3' }], caption: T(`An old idea: shift every letter by 3 (M → P). Modern codes use far bigger, cleverer "shifts" built on primes.`, `فكرة قديمة: أزِح كل حرف ٣ مواضع (M ← P). أما الشيفرات الحديثة فتستخدم «إزاحات» أكبر وأذكى بكثير مبنية على الأعداد الأولية.`) },
+    { t: 'list', items: [T(`Prime numbers and factorisation.`, `الأعداد الأولية والتحليل إلى العوامل.`), T(`Modular (clock) arithmetic keeps huge numbers manageable.`, `الحساب المعياري (حساب الساعة) يجعل الأعداد الضخمة قابلة للتعامل.`)] },
+    { t: 'example', title: T(`Easy one way, hard the other`, `سهل باتجاه وصعب بالعكس`), steps: [T(`$61 × 53 = 3233$: a few seconds.`, `$61 × 53 = 3233$: بضع ثوانٍ.`), T(`Given only 3233, finding 61 and 53 means trying divisor after divisor; with 600-digit numbers, no computer can do it in time.`, `إذا أُعطيت ٣٢٣٣ فقط، فإيجاد ٦١ و٥٣ يعني تجريب قاسم بعد قاسم، ومع أعداد من ٦٠٠ رقم لا يستطيع أي حاسوب فعل ذلك في وقت معقول.`)] },
     { t: 'mcq', q: T(`Decrypt "KHOOR" (shift 3).`, `فك تشفير "KHOOR" (إزاحة ٣).`), options: [`HELLO`, `JELLY`, `NKRRU`, `HOLLA`], answer: 0,
       explain: T(`Shift each letter back 3: K→H, H→E, O→L, O→L, R→O.`, `أزِح كل حرف ٣ إلى الوراء: K←H، H←E، O←L، O←L، R←O.`) },
     { t: 'num', q: T(`With letters numbered A = 0 … Z = 25, encrypt Y (24) with shift 5. What number do you get?`, `بترقيم الحروف A = 0 … Z = 25، شفّر الحرف Y (٢٤) بإزاحة ٥. ما الرقم الناتج؟`), answer: 3, tol: 0,
@@ -4126,7 +4200,7 @@ LESSONS.push(
 },
 
 {
-  slug: 'waves-signals', difficulty: 'advanced', topic: 9, prereq: ['trigonometric-functions'], related: ['complex-numbers', 'trig-identities'],
+  slug: 'waves-signals', difficulty: 'advanced', topic: 9, prereq: ['trigonometric-functions'], related: ['complex-numbers', 'trig-identities', 'trigonometric-functions', 'fractions'],
   title: T(`Waves and signals`, `الموجات والإشارات`),
   question: T(`How can every sound, from a violin note to your voice, be built from simple sine waves?`, `كيف يمكن بناء كل صوت، من نغمة الكمان إلى صوتك، من موجات جيبية بسيطة؟`),
   objectives: [
@@ -4163,6 +4237,11 @@ LESSONS.push(
       { title: T(`Communications`, `الاتصالات`), text: T(`Radio, Wi-Fi and phone networks send information on carefully separated frequencies.`, `الراديو والواي فاي وشبكات الهاتف ترسل المعلومات على ترددات مفصولة بعناية.`) } ] },
     { t: 'history', evidence: 'documented', text: T(`Joseph Fourier introduced these series in his work on heat flow, published in 1822 as The Analytical Theory of Heat. His claim that any function could be written as such a series was controversial and took decades of work by mathematicians such as Dirichlet and Riemann to make precise.`,
       `قدّم جوزيف فورييه هذه المتسلسلات في عمله عن انتقال الحرارة، الذي نُشر عام ١٨٢٢ بعنوان «النظرية التحليلية للحرارة». وكان ادعاؤه بأن أي دالة يمكن كتابتها على صورة هذه المتسلسلة مثيراً للجدل، واحتاج إلى عقود من عمل رياضيين مثل ديريكليه وريمان لجعله دقيقاً.`) },
+    { t: 'h', text: T(`Music and sound`, `الموسيقى والصوت`), searchText: T(`Notes are waves; octaves are doublings; chords are simple ratios.`, `النغمات موجات، والأوكتافات مضاعفات، والتآلفات نسب بسيطة.`) },
+    { t: 'p', text: T(`Press a guitar string halfway along its length and the note jumps up exactly one **octave**: half the length vibrates **twice as fast**. Musicians have used these simple ratios for thousands of years.`, `اضغط وتر الغيتار عند منتصف طوله فترتفع النغمة **أوكتافاً** واحداً تماماً: نصف الطول يهتز **بضعف السرعة**. وقد استخدم الموسيقيون هذه النسب البسيطة منذ آلاف السنين.`) },
+    { t: 'visual', kind: 'bars', rows: [{ n: 1, k: 1, label: T(`110 Hz`, `110 Hz`) }, { n: 2, k: 1, label: T(`220 Hz`, `220 Hz`) }, { n: 4, k: 1, label: T(`440 Hz`, `440 Hz`) }], caption: T(`Halve the vibrating length, double the frequency: each row is one octave higher.`, `نصّف الطول المهتز فيتضاعف التردد: كل صف أعلى بأوكتاف واحد.`) },
+    { t: 'list', items: [T(`A pure tone is a sine wave; pitch is its frequency.`, `النغمة النقية موجة جيبية، وحدّتها ترددها.`), T(`Octave = frequency × 2; a perfect fifth ≈ frequency × $[[3|2]]$.`, `الأوكتاف = التردد × ٢، والخامسة التامة ≈ التردد × $[[3|2]]$.`)] },
+    { t: 'example', title: T(`From A to the A above`, `من «لا» إلى «لا» الأعلى`), steps: [T(`A = 440 Hz, so the next A is $2 × 440 = 880$ Hz.`, `«لا» = ٤٤٠ هرتز، إذن «لا» التالية $2 × 440 = 880$ هرتز.`), T(`A fifth above 440 Hz is about $440 × 1.5 = 660$ Hz (the note E).`, `الخامسة فوق ٤٤٠ هرتز نحو $440 × 1.5 = 660$ هرتز (نغمة «مي»).`)] },
     { t: 'mcq', q: T(`A sound wave repeats 200 times per second. What is its period?`, `موجة صوتية تتكرر ٢٠٠ مرة في الثانية. ما دورها؟`), options: [T(`0.005 s`, `٠٫٠٠٥ ثانية`), T(`200 s`, `٢٠٠ ثانية`), T(`0.05 s`, `٠٫٠٥ ثانية`), T(`2 s`, `٢ ثانية`)], answer: 0,
       explain: T(`$T = [[1|f]] = [[1|200]] = 0.005$ s.`, `$T = [[1|f]] = [[1|200]] = 0.005$ ثانية.`) },
     { t: 'num', q: T(`A note has frequency 330 Hz. What is the frequency one octave higher?`, `نغمة ترددها ٣٣٠ هرتز. ما التردد بعد أوكتاف واحد إلى الأعلى؟`), answer: 660, tol: 0,
@@ -5724,7 +5803,7 @@ addBlocks('integration', [{ at: 'def', blocks: [
     caption: T(`The integral $∫₀² x^2 dx = [[8|3]]$ is the shaded area under the curve: the total of infinitely many thin rectangles.`, `التكامل من 0 إلى 2 لـ $x^2$ يساوي $[[8|3]]$، وهو المساحة المظللة تحت المنحنى: مجموع عدد لا نهائي من المستطيلات الرفيعة.`) } ] }]);
 addBlocks('limits-continuity', [{ at: 'def', blocks: [
   { t: 'visual', kind: 'fn', xr: [-10, 10], yr: [-0.4, 1.2], xstep: 2, ystep: 0.2, curves: [{ f: 'x==0?NaN:sin(x)/x', color: '#6366f1', label: 'sin x / x', lx: 4 }],
-    points: [{ x: 0, y: 1, label: T(`approaches 1, but undefined at 0`, `يقترب من 1، لكنه غير معرّف عند 0`), color: '#e11d48' }],
+    points: [{ x: 0, y: 1, open: true, label: T(`approaches 1, but undefined at 0`, `يقترب من 1، لكنه غير معرّف عند 0`), color: '#e11d48' }],
     caption: T(`$[[\\sin x|x]]$ cannot be calculated at $x = 0$, yet the graph heads to height 1 from both sides: the limit is 1.`, `لا يمكن حساب $[[\\sin x|x]]$ عند $x = 0$، لكن المنحنى يتجه إلى الارتفاع 1 من الجهتين: النهاية تساوي 1.`) } ] }]);
 addBlocks('optimization', [{ at: 'def', blocks: [
   { t: 'visual', kind: 'fn', xr: [0, 10], yr: [0, 30], xstep: 1, ystep: 5, curves: [{ f: 'x*(10-x)', color: '#6366f1', label: T(`area = x(10 − x)`, `المساحة = x(10 − x)`), lx: 8.2 }, { f: '25', color: '#e11d48', dash: true }],
@@ -5942,7 +6021,7 @@ const LANGS = { en: { dir: 'ltr', name: 'English' }, ar: { dir: 'rtl', name: 'ا
 const I18N = {
   en: {
     'brand': 'Understand Math', 'skip': 'Skip to content', 'menu': 'Menu', 'nav.label': 'Main',
-    'nav.topics': 'Topics', 'nav.lab': 'Math Lab', 'nav.applications': 'Real life', 'nav.history': 'History',
+    'nav.topics': 'Topics', 'nav.lab': 'Math Lab', 'nav.history': 'History',
     'theme.toDark': 'Switch to dark mode', 'theme.toLight': 'Switch to light mode', 'lang.aria': 'التبديل إلى العربية (Switch to Arabic)',
     'hero.eyebrow': 'Mathematics without borders', 'hero.title': 'Discover the beauty of mathematics.',
     'hero.text': "Don't just solve mathematics. Understand it. Explore ideas through visual stories, interactive experiments and real-world models.",
@@ -5951,7 +6030,7 @@ const I18N = {
     'topics.text': 'Choose any subject. Start with intuition and go as deep as you like.',
     'search.placeholder': 'Search topics, lessons, people…', 'search.aria': 'Search topics, lessons, mathematicians and experiments',
     'search.none': 'No matching topics.', 'search.found': 'Also found', 'search.nothing': 'Nothing matches “{q}”. Try another word, in English or Arabic.',
-    'type.lesson': 'Lesson', 'type.person': 'Mathematician', 'type.experiment': 'Experiment', 'type.application': 'Real life',
+    'type.lesson': 'Lesson', 'type.person': 'Mathematician', 'type.experiment': 'Experiment',
     'topic.count': '{n} lessons · Explore →',
     'lab.eyebrow': 'Learn by doing', 'lab.title': 'Interactive Math Lab',
     'lab.text': 'Move the sliders. Make predictions. Discover what changes and what stays the same.',
@@ -5978,8 +6057,8 @@ const I18N = {
     'coin.info': '{h} heads, {t} tails. Theoretical probability of heads: 50%.',
     'coin.note': 'With more tosses the observed frequency usually gets closer to 50%, but it rarely lands exactly on it. This is the law of large numbers.',
     'coin.aria': 'Bar chart: heads {hp}, tails {tp}',
-    'apps.eyebrow': 'Beyond the textbook', 'apps.title': 'Mathematics in real life',
-    'apps.text': 'Discover the ideas behind everyday patterns and powerful technologies.',
+
+
     'hist.eyebrow': 'Ideas across civilizations', 'hist.title': 'People & stories of mathematics',
     'hist.text': 'Meet the people who changed how we understand the world.', 'hist.read': 'Read biography (MacTutor) ↗',
     'callout.title': 'See it. Explore it. Understand it.', 'callout.text': 'Mathematics is for everyone, everywhere.', 'callout.cta': 'Keep exploring',
@@ -6001,7 +6080,7 @@ const I18N = {
     'ls.practice': 'Practice', 'ls.check': 'Check', 'ls.solution': 'Show solution', 'ls.correct': 'Correct.', 'ls.incorrect': 'Not quite.',
     'ls.answerIs': 'The answer is {a}.', 'ls.enter': 'Your answer', 'ls.summary': 'Summary', 'ls.related': 'Related lessons',
     'ls.refs': 'References and further reading', 'ls.prev': '← Previous lesson', 'ls.next': 'Next lesson →', 'ls.notfound': 'Lesson not found.',
-    'ls.minutes': 'Interactive · exercises with feedback', 'ls.model': 'Real-world model', 'tl.all': 'All', 'tl.portrait': 'Portrait', 'tl.noportrait': 'No portrait made in their lifetime survives, so we show an emblem of their work instead of an invented face.', 'tl.bce': 'BCE', 'tl.play': '▶ Play the timeline', 'tl.pause': '❚❚ Pause', 'tl.map': 'World map of where mathematical ideas appeared', 'tl.more': 'Read more (MacTutor) ↗', 'an.speed': 'Animation speed', 'wav.d.title': 'Distance from zero', 'wav.d.predict': 'Which is bigger, |−6| or |4|? Think about how far each number is from 0.', 'wav.d.zero': 'Distance from 0', 'wav.d.between': 'Distance between a and b', 'wav.d.play': '▶ Walk a along the line', 'wav.d.aria': 'Number line with a = {a} at distance {d}, and the graph of the absolute value below it', 'wav.d.zeroTxt': '{a} is {d} units from 0. A distance is never negative.', 'wav.d.betweenTxt': '{a} and {b} are {d} units apart.', 'wav.d.same': 'same distance in either direction', 'wav.e.title': 'Solve |x − h| compared with r', 'wav.e.predict': 'What happens when r becomes negative? Can a distance be −2?', 'wav.e.play': '▶ Slide r from −4 to 5', 'wav.e.h': 'centre h', 'wav.e.r': 'distance r', 'wav.e.aria': 'Number line and graph showing the solutions of {e}', 'wav.or': 'or', 'wav.e.mean': 'Meaning: the distance from x to {h} is {w} {r}.', 'wav.w.eq': 'exactly', 'wav.w.lt': 'less than', 'wav.w.le': 'at most', 'wav.w.gt': 'more than', 'wav.w.ge': 'at least', 'wav.e.set': 'Solution set:', 'wav.k.none': 'No solution: a distance is never negative, and nothing is less than 0 units away, so no point on the line works.', 'wav.k.all': 'All real numbers: every distance is 0 or more, so every x works.', 'wav.k.point': 'Exactly one solution: the only point at distance 0 from {h} is {h} itself.', 'wav.k.allbut': 'Every x except {h}: all points are a positive distance from {h}, except {h} itself.', 'wc.title': 'Unit converter', 'wc.predict': 'Before you convert: will the number get bigger or smaller? (Hint: smaller units mean more of them.)', 'wc.length': 'Length', 'wc.mass': 'Mass', 'wc.volume': 'Volume', 'wc.time': 'Time', 'wc.data': 'Data', 'wc.currency': 'Currency', 'wc.temp': 'Temperature', 'wc.value': 'Value', 'wc.from': 'From unit', 'wc.to': 'To unit', 'wc.cancel': 'The {a} on top and bottom cancel, leaving the new unit.', 'wc.size': '1 {a} = {n} {b}', 'wc.tempNote': '°F = 1.8 × °C + 32,   K = °C + 273.15', 'wc.rates': 'Currency rates are examples for learning: the Gulf currencies and the Jordanian dinar are pegged to the US dollar, but euro and pound rates change every day. Check a bank for today\'s rate.', 'wn2.next': 'Next step ›', 'wn2.play': '▶ Play all steps', 'wn2.reset': '↺ Reset', 'wn2.b.title': 'Trap the root of x² − 2 by halving', 'wn2.b.predict': 'How many halvings until the interval is narrower than 0.01?', 'wn2.b.alt': 'Graph of y = x² − 2 with the bisection interval shrinking around √2', 'wn2.b.neg': 'f(m) is negative, so the root is in the right half. New width: {w}', 'wn2.b.pos': 'f(m) is positive, so the root is in the left half. New width: {w}', 'wn2.n.title': 'Slide down the tangents to √2', 'wn2.n.predict': 'Starting at 2.5, how many steps until 4 decimal places are correct?', 'wn2.n.alt': 'Graph of y = x² − 2 with Newton tangent lines converging to √2', 'wn2.n.err': 'Distance from √2: {e}', 'wn2.n.errh': 'error', 'wn2.i.title': 'Estimate the area under sin x from 0 to π', 'wn2.i.predict': 'With the same number of strips, which method do you think is closest to 2?', 'wn2.i.mid': 'Midpoint', 'wn2.i.trap': 'Trapezoid', 'wn2.i.play': '▶ More and more strips', 'wn2.i.n': 'Number of strips n', 'wn2.i.est': 'Estimate', 'wn2.i.exact': 'exact', 'wn2.i.err': 'error', 'wn2.i.alt': 'Area under y = sin x from 0 to pi approximated by strips', 'wn2.e.title': 'Step along the slopes of y′ = y', 'wn2.e.predict': 'Will Euler steps land above or below the true curve? Why?', 'wn2.e.play': '▶ Take the steps', 'wn2.e.res': 'Euler estimate y = {y} (exact at x = 2: e² ≈ {e})', 'wn2.e.alt': 'Euler method steps compared with the exact curve y = e to the x', 'wr2.title': 'Wrap the radius around the circle', 'wr2.predict': 'How many radius-lengths fit around the whole circle? Guess, then press play.', 'wr2.play': '▶ Wrap the radius', 'wr2.angle': 'Angle (degrees)', 'wr2.ruler': 'Arc length measured in radii:', 'wr2.arc': 'The arc is {n} radii long, so the angle is {n} rad.', 'wr2.aria': '{d} degrees equals {r} radians', 'wg.title': 'Draw sin, cos and tan from the circle', 'wg.predict': 'What happens to the wave if you double B? And if you change D?', 'wg.play': '▶ Trace the graph', 'wg.A': 'Amplitude A', 'wg.B': 'Frequency B (period = 360° ÷ B)', 'wg.C': 'Phase shift C', 'wg.D': 'Vertical shift D', 'wg.feats': 'Amplitude {a} · period {p}° · max {max} · min {min}', 'wg.featsTan': 'Period {p}° · no maximum or minimum · vertical asymptotes (red dashes)', 'wg.aria': 'Graph of y = {f} with a unit circle tracing it', 'wa.sweep': '▶ Sweep the angle', 'wa.c.title': 'Angles that add up', 'wa.c.predict': 'If one angle grows, what happens to its partner? Does the total ever change?', 'wa.c.comp': 'Complementary (90°)', 'wa.c.supp': 'Supplementary (180°)', 'wa.c.angle': 'Angle', 'wa.t.title': 'Spin the terminal side', 'wa.t.predict': 'Turn 60°, then one more full turn. Where does the red side end up?', 'wa.t.play': '▶ Spin two extra turns', 'wa.t.angle': 'Angle θ (degrees)', 'wa.t.same': 'Same terminal side:', 'wa.t.turns': '{n} full turn(s) added or removed: the red side ends in the same place.', 'wa.t.aria': 'Angle {d} degrees has the same terminal side as {s} degrees', 'wa.r.title': 'Find the reference angle', 'wa.r.predict': 'As the red side sweeps round, which quadrants give the same reference angle as 30°?', 'wa.r.angle': 'Angle θ (degrees)', 'wa.r.quad': 'Quadrant {q}', 'wa.r.ref': 'Reference angle', 'wa.r.aria': 'Angle {d} degrees has reference angle {r} degrees', 'app.eyebrow': 'Mathematics in real life', 'app.maths': 'The maths inside', 'app.example': 'Try the numbers', 'app.lessons': 'Learn it in these lessons', 'app.explore': 'Explore the story →', 'ls.tip': 'Remember', 'an.play': '▶ Play the story', 'an.replay': '↺ Replay',
+    'ls.minutes': 'Interactive · exercises with feedback', 'ls.model': 'Real-world model', 'tl.all': 'All', 'tl.portrait': 'Portrait', 'tl.noportrait': 'No portrait made in their lifetime survives, so we show an emblem of their work instead of an invented face.', 'tl.bce': 'BCE', 'tl.play': '▶ Play the timeline', 'tl.pause': '❚❚ Pause', 'tl.map': 'World map of where mathematical ideas appeared', 'tl.more': 'Read more (MacTutor) ↗', 'an.speed': 'Animation speed', 'wav.d.title': 'Distance from zero', 'wav.d.predict': 'Which is bigger, |−6| or |4|? Think about how far each number is from 0.', 'wav.d.zero': 'Distance from 0', 'wav.d.between': 'Distance between a and b', 'wav.d.play': '▶ Walk a along the line', 'wav.d.aria': 'Number line with a = {a} at distance {d}, and the graph of the absolute value below it', 'wav.d.zeroTxt': '{a} is {d} units from 0. A distance is never negative.', 'wav.d.betweenTxt': '{a} and {b} are {d} units apart.', 'wav.d.same': 'same distance in either direction', 'wav.e.title': 'Solve |x − h| compared with r', 'wav.e.predict': 'What happens when r becomes negative? Can a distance be −2?', 'wav.e.play': '▶ Slide r from −4 to 5', 'wav.e.h': 'centre h', 'wav.e.r': 'distance r', 'wav.e.aria': 'Number line and graph showing the solutions of {e}', 'wav.or': 'or', 'wav.e.mean': 'Meaning: the distance from x to {h} is {w} {r}.', 'wav.w.eq': 'exactly', 'wav.w.lt': 'less than', 'wav.w.le': 'at most', 'wav.w.gt': 'more than', 'wav.w.ge': 'at least', 'wav.e.set': 'Solution set:', 'wav.k.none': 'No solution: a distance is never negative, and nothing is less than 0 units away, so no point on the line works.', 'wav.k.all': 'All real numbers: every distance is 0 or more, so every x works.', 'wav.k.point': 'Exactly one solution: the only point at distance 0 from {h} is {h} itself.', 'wav.k.allbut': 'Every x except {h}: all points are a positive distance from {h}, except {h} itself.', 'wc.title': 'Unit converter', 'wc.predict': 'Before you convert: will the number get bigger or smaller? (Hint: smaller units mean more of them.)', 'wc.length': 'Length', 'wc.mass': 'Mass', 'wc.volume': 'Volume', 'wc.time': 'Time', 'wc.data': 'Data', 'wc.currency': 'Currency', 'wc.temp': 'Temperature', 'wc.value': 'Value', 'wc.from': 'From unit', 'wc.to': 'To unit', 'wc.cancel': 'The {a} on top and bottom cancel, leaving the new unit.', 'wc.size': '1 {a} = {n} {b}', 'wc.tempNote': '°F = 1.8 × °C + 32,   K = °C + 273.15', 'wc.rates': 'Currency rates are examples for learning: the Gulf currencies and the Jordanian dinar are pegged to the US dollar, but euro and pound rates change every day. Check a bank for today\'s rate.', 'wn2.next': 'Next step ›', 'wn2.play': '▶ Play all steps', 'wn2.reset': '↺ Reset', 'wn2.b.title': 'Trap the root of x² − 2 by halving', 'wn2.b.predict': 'How many halvings until the interval is narrower than 0.01?', 'wn2.b.alt': 'Graph of y = x² − 2 with the bisection interval shrinking around √2', 'wn2.b.neg': 'f(m) is negative, so the root is in the right half. New width: {w}', 'wn2.b.pos': 'f(m) is positive, so the root is in the left half. New width: {w}', 'wn2.n.title': 'Slide down the tangents to √2', 'wn2.n.predict': 'Starting at 2.5, how many steps until 4 decimal places are correct?', 'wn2.n.alt': 'Graph of y = x² − 2 with Newton tangent lines converging to √2', 'wn2.n.err': 'Distance from √2: {e}', 'wn2.n.errh': 'error', 'wn2.i.title': 'Estimate the area under sin x from 0 to π', 'wn2.i.predict': 'With the same number of strips, which method do you think is closest to 2?', 'wn2.i.mid': 'Midpoint', 'wn2.i.trap': 'Trapezoid', 'wn2.i.play': '▶ More and more strips', 'wn2.i.n': 'Number of strips n', 'wn2.i.est': 'Estimate', 'wn2.i.exact': 'exact', 'wn2.i.err': 'error', 'wn2.i.alt': 'Area under y = sin x from 0 to pi approximated by strips', 'wn2.e.title': 'Step along the slopes of y′ = y', 'wn2.e.predict': 'Will Euler steps land above or below the true curve? Why?', 'wn2.e.play': '▶ Take the steps', 'wn2.e.res': 'Euler estimate y = {y} (exact at x = 2: e² ≈ {e})', 'wn2.e.alt': 'Euler method steps compared with the exact curve y = e to the x', 'wr2.title': 'Wrap the radius around the circle', 'wr2.predict': 'How many radius-lengths fit around the whole circle? Guess, then press play.', 'wr2.play': '▶ Wrap the radius', 'wr2.angle': 'Angle (degrees)', 'wr2.ruler': 'Arc length measured in radii:', 'wr2.arc': 'The arc is {n} radii long, so the angle is {n} rad.', 'wr2.aria': '{d} degrees equals {r} radians', 'wg.title': 'Draw sin, cos and tan from the circle', 'wg.predict': 'What happens to the wave if you double B? And if you change D?', 'wg.play': '▶ Trace the graph', 'wg.A': 'Amplitude A', 'wg.B': 'Frequency B (period = 360° ÷ B)', 'wg.C': 'Phase shift C', 'wg.D': 'Vertical shift D', 'wg.feats': 'Amplitude {a} · period {p}° · max {max} · min {min}', 'wg.featsTan': 'Period {p}° · no maximum or minimum · vertical asymptotes (red dashes)', 'wg.aria': 'Graph of y = {f} with a unit circle tracing it', 'wa.sweep': '▶ Sweep the angle', 'wa.c.title': 'Angles that add up', 'wa.c.predict': 'If one angle grows, what happens to its partner? Does the total ever change?', 'wa.c.comp': 'Complementary (90°)', 'wa.c.supp': 'Supplementary (180°)', 'wa.c.angle': 'Angle', 'wa.t.title': 'Spin the terminal side', 'wa.t.predict': 'Turn 60°, then one more full turn. Where does the red side end up?', 'wa.t.play': '▶ Spin two extra turns', 'wa.t.angle': 'Angle θ (degrees)', 'wa.t.same': 'Same terminal side:', 'wa.t.turns': '{n} full turn(s) added or removed: the red side ends in the same place.', 'wa.t.aria': 'Angle {d} degrees has the same terminal side as {s} degrees', 'wa.r.title': 'Find the reference angle', 'wa.r.predict': 'As the red side sweeps round, which quadrants give the same reference angle as 30°?', 'wa.r.angle': 'Angle θ (degrees)', 'wa.r.quad': 'Quadrant {q}', 'wa.r.ref': 'Reference angle', 'wa.r.aria': 'Angle {d} degrees has reference angle {r} degrees', 'ls.tip': 'Remember', 'an.play': '▶ Play the story', 'an.replay': '↺ Replay',
     'st.roll.title': 'Watch the wheel roll one full turn', 'st.roll.predict': 'How many diameters long will the red line be after one turn? Guess, then play.',
     'st.roll.alt': 'A bicycle wheel rolls one full turn; the tyre unrolls into a red line about 3.14 diameters long.',
     'st.roll.cap0': 'The red mark starts at the bottom. As the wheel turns, the tyre lays its length down on the road.',
@@ -6045,7 +6124,7 @@ const I18N = {
   },
   ar: {
     'brand': 'افهم الرياضيات', 'skip': 'تخطَّ إلى المحتوى', 'menu': 'القائمة', 'nav.label': 'التنقل الرئيسي',
-    'nav.topics': 'الموضوعات', 'nav.lab': 'مختبر الرياضيات', 'nav.applications': 'تطبيقات حياتية', 'nav.history': 'التاريخ',
+    'nav.topics': 'الموضوعات', 'nav.lab': 'مختبر الرياضيات', 'nav.history': 'التاريخ',
     'theme.toDark': 'التبديل إلى الوضع الداكن', 'theme.toLight': 'التبديل إلى الوضع الفاتح', 'lang.aria': 'Switch to English (التبديل إلى الإنجليزية)',
     'hero.eyebrow': 'رياضيات بلا حدود', 'hero.title': 'اكتشف جمال الرياضيات.',
     'hero.text': 'لا تكتفِ بحل المسائل الرياضية، بل افهمها. استكشف الأفكار عبر القصص البصرية والتجارب التفاعلية والنماذج الواقعية.',
@@ -6054,7 +6133,7 @@ const I18N = {
     'topics.text': 'اختر أي موضوع. ابدأ بالفهم البديهي وتعمّق كما تشاء.',
     'search.placeholder': 'ابحث عن موضوع أو درس أو عالِم…', 'search.aria': 'ابحث في الموضوعات والدروس والعلماء والتجارب',
     'search.none': 'لا توجد نتائج مطابقة.', 'search.found': 'نتائج أخرى', 'search.nothing': 'لا توجد نتائج لـ «{q}». جرّب كلمة أخرى بالعربية أو الإنجليزية.',
-    'type.lesson': 'درس', 'type.person': 'عالِم رياضيات', 'type.experiment': 'تجربة', 'type.application': 'تطبيق حياتي',
+    'type.lesson': 'درس', 'type.person': 'عالِم رياضيات', 'type.experiment': 'تجربة',
     'topic.count': '{n} دروس · استكشف ←',
     'lab.eyebrow': 'تعلم بالتجربة', 'lab.title': 'مختبر الرياضيات التفاعلي',
     'lab.text': 'حرّك المؤشرات، وتوقّع النتائج، واكتشف ما يتغير وما يبقى ثابتاً.',
@@ -6081,8 +6160,8 @@ const I18N = {
     'coin.info': '{h} صورة، {t} كتابة. الاحتمال النظري لظهور الصورة: ٥٠٪.',
     'coin.note': 'كلما زاد عدد الرميات اقترب التكرار النسبي عادةً من ٥٠٪، لكنه نادراً ما يساويه تماماً. هذا ما يُعرف بقانون الأعداد الكبيرة.',
     'coin.aria': 'مخطط أعمدة: الصورة {hp}، الكتابة {tp}',
-    'apps.eyebrow': 'ما وراء الكتاب', 'apps.title': 'الرياضيات في حياتنا',
-    'apps.text': 'اكتشف الأفكار وراء الأنماط اليومية والتقنيات المتقدمة.',
+
+
     'hist.eyebrow': 'أفكار عبر الحضارات', 'hist.title': 'علماء الرياضيات وقصصها',
     'hist.text': 'تعرّف على العلماء الذين غيّروا فهمنا للعالم.', 'hist.read': 'اقرأ السيرة (MacTutor، بالإنجليزية) ↗',
     'callout.title': 'شاهدها، استكشفها، افهمها.', 'callout.text': 'الرياضيات للجميع، في كل مكان.', 'callout.cta': 'واصل الاستكشاف',
@@ -6104,7 +6183,7 @@ const I18N = {
     'ls.practice': 'تدرّب', 'ls.check': 'تحقّق', 'ls.solution': 'اعرض الحل', 'ls.correct': 'إجابة صحيحة.', 'ls.incorrect': 'ليس تماماً.',
     'ls.answerIs': 'الإجابة هي {a}.', 'ls.enter': 'إجابتك', 'ls.summary': 'الخلاصة', 'ls.related': 'دروس ذات صلة',
     'ls.refs': 'المراجع والقراءات الإضافية', 'ls.prev': '→ الدرس السابق', 'ls.next': 'الدرس التالي ←', 'ls.notfound': 'الدرس غير موجود.',
-    'ls.minutes': 'تفاعلي · تمارين مع تغذية راجعة', 'ls.model': 'نموذج من الواقع', 'tl.all': 'الكل', 'tl.portrait': 'الصورة', 'tl.noportrait': 'لم تصلنا صورة من ذلك العصر، لذا نعرض رمزاً لهذا العمل بدلاً من وجه متخيَّل.', 'tl.bce': 'ق.م.', 'tl.play': '▶ شغّل الخط الزمني', 'tl.pause': '❚❚ إيقاف مؤقت', 'tl.map': 'خريطة العالم لأماكن ظهور الأفكار الرياضية', 'tl.more': 'اقرأ المزيد (MacTutor، بالإنجليزية) ↗', 'an.speed': 'سرعة الحركة', 'wav.d.title': 'البعد عن الصفر', 'wav.d.predict': 'أيهما أكبر: |−6| أم |4|؟ فكّر في بعد كل عدد عن الصفر.', 'wav.d.zero': 'البعد عن 0', 'wav.d.between': 'المسافة بين a و b', 'wav.d.play': '▶ حرّك a على الخط', 'wav.d.aria': 'خط أعداد عليه a = {a} على بعد {d}، وتحته منحنى القيمة المطلقة', 'wav.d.zeroTxt': 'العدد {a} يبعد {d} وحدة عن الصفر. والمسافة لا تكون سالبة أبداً.', 'wav.d.betweenTxt': 'المسافة بين {a} و {b} تساوي {d} وحدة.', 'wav.d.same': 'المسافة نفسها في الاتجاهين', 'wav.e.title': 'حل |x − h| مقارنةً بـ r', 'wav.e.predict': 'ماذا يحدث عندما تصبح r سالبة؟ هل يمكن أن تكون المسافة −2؟', 'wav.e.play': '▶ حرّك r من −4 إلى 5', 'wav.e.h': 'المركز h', 'wav.e.r': 'المسافة r', 'wav.e.aria': 'خط أعداد ومنحنى يبيّنان حلول {e}', 'wav.or': 'أو', 'wav.e.mean': 'المعنى: المسافة بين x و {h} {w} {r}.', 'wav.w.eq': 'تساوي تماماً', 'wav.w.lt': 'أقل من', 'wav.w.le': 'لا تزيد على', 'wav.w.gt': 'أكبر من', 'wav.w.ge': 'لا تقل عن', 'wav.e.set': 'مجموعة الحل:', 'wav.k.none': 'لا يوجد حل: المسافة لا تكون سالبة أبداً، ولا شيء يبعد أقل من 0 وحدة، فلا تصلح أي نقطة على الخط.', 'wav.k.all': 'جميع الأعداد الحقيقية: كل مسافة تساوي 0 أو أكثر، فكل قيمة لـ x تصلح.', 'wav.k.point': 'حل واحد فقط: النقطة الوحيدة التي تبعد 0 عن {h} هي {h} نفسها.', 'wav.k.allbut': 'كل قيم x ما عدا {h}: كل النقاط تبعد مسافة موجبة عن {h}، إلا {h} نفسها.', 'wc.title': 'محوّل الوحدات', 'wc.predict': 'قبل التحويل: هل سيكبر العدد أم يصغر؟ (تلميح: الوحدات الأصغر تعني عدداً أكبر منها.)', 'wc.length': 'الطول', 'wc.mass': 'الكتلة', 'wc.volume': 'الحجم', 'wc.time': 'الزمن', 'wc.data': 'البيانات', 'wc.currency': 'العملات', 'wc.temp': 'درجة الحرارة', 'wc.value': 'القيمة', 'wc.from': 'من الوحدة', 'wc.to': 'إلى الوحدة', 'wc.cancel': 'الوحدة {a} في البسط والمقام تُختصر، فتبقى الوحدة الجديدة.', 'wc.size': '1 {a} = {n} {b}', 'wc.tempNote': '°F = 1.8 × °C + 32,   K = °C + 273.15', 'wc.rates': 'أسعار العملات أمثلة للتعلّم: عملات الخليج والدينار الأردني مربوطة بالدولار الأمريكي، أما سعرا اليورو والجنيه فيتغيران يومياً. راجع مصرفاً لمعرفة سعر اليوم.', 'wn2.next': 'الخطوة التالية ›', 'wn2.play': '▶ شغّل كل الخطوات', 'wn2.reset': '↺ من البداية', 'wn2.b.title': 'حاصر جذر x² − 2 بالتنصيف', 'wn2.b.predict': 'كم مرة تنصيف حتى يصبح عرض الفترة أقل من 0.01؟', 'wn2.b.alt': 'منحنى y = x² − 2 مع فترة التنصيف تضيق حول √2', 'wn2.b.neg': 'f(m) سالبة، إذن الجذر في النصف الأيمن. العرض الجديد: {w}', 'wn2.b.pos': 'f(m) موجبة، إذن الجذر في النصف الأيسر. العرض الجديد: {w}', 'wn2.n.title': 'انزلق على المماسات نحو √2', 'wn2.n.predict': 'بدءاً من 2.5، كم خطوة حتى تصح أربع منازل عشرية؟', 'wn2.n.alt': 'منحنى y = x² − 2 مع مماسات نيوتن تقترب من √2', 'wn2.n.err': 'البعد عن √2: {e}', 'wn2.n.errh': 'الخطأ', 'wn2.i.title': 'قدّر المساحة تحت sin x من 0 إلى π', 'wn2.i.predict': 'بالعدد نفسه من الشرائح، أي طريقة تظنها الأقرب إلى ٢؟', 'wn2.i.mid': 'النقطة الوسطى', 'wn2.i.trap': 'شبه المنحرف', 'wn2.i.play': '▶ شرائح أكثر فأكثر', 'wn2.i.n': 'عدد الشرائح n', 'wn2.i.est': 'التقدير', 'wn2.i.exact': 'الدقيقة', 'wn2.i.err': 'الخطأ', 'wn2.i.alt': 'المساحة تحت y = sin x من 0 إلى π مقرّبة بشرائح', 'wn2.e.title': 'تقدّم على ميول y′ = y', 'wn2.e.predict': 'هل تقع خطوات أويلر فوق المنحنى الحقيقي أم تحته؟ ولماذا؟', 'wn2.e.play': '▶ خذ الخطوات', 'wn2.e.res': 'تقدير أويلر y = {y} (القيمة الدقيقة عند x = 2: e² ≈ {e})', 'wn2.e.alt': 'خطوات طريقة أويلر مقارنة بالمنحنى الدقيق y = e^x', 'wr2.title': 'لُفّ نصف القطر حول الدائرة', 'wr2.predict': 'كم نصف قطر يتسع حول الدائرة كلها؟ خمّن، ثم اضغط تشغيل.', 'wr2.play': '▶ لُفّ نصف القطر', 'wr2.angle': 'الزاوية (بالدرجات)', 'wr2.ruler': 'طول القوس مقيساً بأنصاف الأقطار:', 'wr2.arc': 'طول القوس {n} نصف قطر، إذن الزاوية {n} راديان.', 'wr2.aria': '{d} درجة تساوي {r} راديان', 'wg.title': 'ارسم الجيب وجيب التمام والظل من الدائرة', 'wg.predict': 'ماذا يحدث للموجة إذا ضاعفت B؟ وإذا غيّرت D؟', 'wg.play': '▶ ارسم المنحنى', 'wg.A': 'السعة A', 'wg.B': 'التردد B (الدور = 360° ÷ B)', 'wg.C': 'الإزاحة الأفقية C', 'wg.D': 'الإزاحة الرأسية D', 'wg.feats': 'السعة {a} · الدور {p}° · العظمى {max} · الصغرى {min}', 'wg.featsTan': 'الدور {p}° · لا قيمة عظمى ولا صغرى · خطوط تقارب رأسية (خطوط حمراء متقطعة)', 'wg.aria': 'منحنى y = {f} مع دائرة وحدة ترسمه', 'wa.sweep': '▶ حرّك الزاوية', 'wa.c.title': 'زوايا مجموعها ثابت', 'wa.c.predict': 'إذا كبرت إحدى الزاويتين، ماذا يحدث لشريكتها؟ وهل يتغير المجموع أبداً؟', 'wa.c.comp': 'متتامتان (90°)', 'wa.c.supp': 'متكاملتان (180°)', 'wa.c.angle': 'الزاوية', 'wa.t.title': 'أدِر الضلع النهائي', 'wa.t.predict': 'أدِر 60° ثم دورة كاملة أخرى. أين ينتهي الضلع الأحمر؟', 'wa.t.play': '▶ أدِر دورتين إضافيتين', 'wa.t.angle': 'الزاوية θ (بالدرجات)', 'wa.t.same': 'الضلع النهائي نفسه:', 'wa.t.turns': 'أضيفت أو حُذفت {n} دورة كاملة: الضلع الأحمر ينتهي في المكان نفسه.', 'wa.t.aria': 'الزاوية {d} درجة لها الضلع النهائي نفسه للزاوية {s} درجة', 'wa.r.title': 'أوجد الزاوية المرجعية', 'wa.r.predict': 'مع دوران الضلع الأحمر، أي الأرباع تعطي الزاوية المرجعية نفسها للزاوية 30°؟', 'wa.r.angle': 'الزاوية θ (بالدرجات)', 'wa.r.quad': 'الربع {q}', 'wa.r.ref': 'الزاوية المرجعية', 'wa.r.aria': 'الزاوية {d} درجة زاويتها المرجعية {r} درجة', 'app.eyebrow': 'الرياضيات في حياتنا', 'app.maths': 'الرياضيات في الداخل', 'app.example': 'جرّب الأرقام', 'app.lessons': 'تعلّمها في هذه الدروس', 'app.explore': 'استكشف القصة ←', 'ls.tip': 'تذكّر', 'an.play': '▶ شغّل القصة', 'an.replay': '↺ أعد التشغيل',
+    'ls.minutes': 'تفاعلي · تمارين مع تغذية راجعة', 'ls.model': 'نموذج من الواقع', 'tl.all': 'الكل', 'tl.portrait': 'الصورة', 'tl.noportrait': 'لم تصلنا صورة من ذلك العصر، لذا نعرض رمزاً لهذا العمل بدلاً من وجه متخيَّل.', 'tl.bce': 'ق.م.', 'tl.play': '▶ شغّل الخط الزمني', 'tl.pause': '❚❚ إيقاف مؤقت', 'tl.map': 'خريطة العالم لأماكن ظهور الأفكار الرياضية', 'tl.more': 'اقرأ المزيد (MacTutor، بالإنجليزية) ↗', 'an.speed': 'سرعة الحركة', 'wav.d.title': 'البعد عن الصفر', 'wav.d.predict': 'أيهما أكبر: |−6| أم |4|؟ فكّر في بعد كل عدد عن الصفر.', 'wav.d.zero': 'البعد عن 0', 'wav.d.between': 'المسافة بين a و b', 'wav.d.play': '▶ حرّك a على الخط', 'wav.d.aria': 'خط أعداد عليه a = {a} على بعد {d}، وتحته منحنى القيمة المطلقة', 'wav.d.zeroTxt': 'العدد {a} يبعد {d} وحدة عن الصفر. والمسافة لا تكون سالبة أبداً.', 'wav.d.betweenTxt': 'المسافة بين {a} و {b} تساوي {d} وحدة.', 'wav.d.same': 'المسافة نفسها في الاتجاهين', 'wav.e.title': 'حل |x − h| مقارنةً بـ r', 'wav.e.predict': 'ماذا يحدث عندما تصبح r سالبة؟ هل يمكن أن تكون المسافة −2؟', 'wav.e.play': '▶ حرّك r من −4 إلى 5', 'wav.e.h': 'المركز h', 'wav.e.r': 'المسافة r', 'wav.e.aria': 'خط أعداد ومنحنى يبيّنان حلول {e}', 'wav.or': 'أو', 'wav.e.mean': 'المعنى: المسافة بين x و {h} {w} {r}.', 'wav.w.eq': 'تساوي تماماً', 'wav.w.lt': 'أقل من', 'wav.w.le': 'لا تزيد على', 'wav.w.gt': 'أكبر من', 'wav.w.ge': 'لا تقل عن', 'wav.e.set': 'مجموعة الحل:', 'wav.k.none': 'لا يوجد حل: المسافة لا تكون سالبة أبداً، ولا شيء يبعد أقل من 0 وحدة، فلا تصلح أي نقطة على الخط.', 'wav.k.all': 'جميع الأعداد الحقيقية: كل مسافة تساوي 0 أو أكثر، فكل قيمة لـ x تصلح.', 'wav.k.point': 'حل واحد فقط: النقطة الوحيدة التي تبعد 0 عن {h} هي {h} نفسها.', 'wav.k.allbut': 'كل قيم x ما عدا {h}: كل النقاط تبعد مسافة موجبة عن {h}، إلا {h} نفسها.', 'wc.title': 'محوّل الوحدات', 'wc.predict': 'قبل التحويل: هل سيكبر العدد أم يصغر؟ (تلميح: الوحدات الأصغر تعني عدداً أكبر منها.)', 'wc.length': 'الطول', 'wc.mass': 'الكتلة', 'wc.volume': 'الحجم', 'wc.time': 'الزمن', 'wc.data': 'البيانات', 'wc.currency': 'العملات', 'wc.temp': 'درجة الحرارة', 'wc.value': 'القيمة', 'wc.from': 'من الوحدة', 'wc.to': 'إلى الوحدة', 'wc.cancel': 'الوحدة {a} في البسط والمقام تُختصر، فتبقى الوحدة الجديدة.', 'wc.size': '1 {a} = {n} {b}', 'wc.tempNote': '°F = 1.8 × °C + 32,   K = °C + 273.15', 'wc.rates': 'أسعار العملات أمثلة للتعلّم: عملات الخليج والدينار الأردني مربوطة بالدولار الأمريكي، أما سعرا اليورو والجنيه فيتغيران يومياً. راجع مصرفاً لمعرفة سعر اليوم.', 'wn2.next': 'الخطوة التالية ›', 'wn2.play': '▶ شغّل كل الخطوات', 'wn2.reset': '↺ من البداية', 'wn2.b.title': 'حاصر جذر x² − 2 بالتنصيف', 'wn2.b.predict': 'كم مرة تنصيف حتى يصبح عرض الفترة أقل من 0.01؟', 'wn2.b.alt': 'منحنى y = x² − 2 مع فترة التنصيف تضيق حول √2', 'wn2.b.neg': 'f(m) سالبة، إذن الجذر في النصف الأيمن. العرض الجديد: {w}', 'wn2.b.pos': 'f(m) موجبة، إذن الجذر في النصف الأيسر. العرض الجديد: {w}', 'wn2.n.title': 'انزلق على المماسات نحو √2', 'wn2.n.predict': 'بدءاً من 2.5، كم خطوة حتى تصح أربع منازل عشرية؟', 'wn2.n.alt': 'منحنى y = x² − 2 مع مماسات نيوتن تقترب من √2', 'wn2.n.err': 'البعد عن √2: {e}', 'wn2.n.errh': 'الخطأ', 'wn2.i.title': 'قدّر المساحة تحت sin x من 0 إلى π', 'wn2.i.predict': 'بالعدد نفسه من الشرائح، أي طريقة تظنها الأقرب إلى ٢؟', 'wn2.i.mid': 'النقطة الوسطى', 'wn2.i.trap': 'شبه المنحرف', 'wn2.i.play': '▶ شرائح أكثر فأكثر', 'wn2.i.n': 'عدد الشرائح n', 'wn2.i.est': 'التقدير', 'wn2.i.exact': 'الدقيقة', 'wn2.i.err': 'الخطأ', 'wn2.i.alt': 'المساحة تحت y = sin x من 0 إلى π مقرّبة بشرائح', 'wn2.e.title': 'تقدّم على ميول y′ = y', 'wn2.e.predict': 'هل تقع خطوات أويلر فوق المنحنى الحقيقي أم تحته؟ ولماذا؟', 'wn2.e.play': '▶ خذ الخطوات', 'wn2.e.res': 'تقدير أويلر y = {y} (القيمة الدقيقة عند x = 2: e² ≈ {e})', 'wn2.e.alt': 'خطوات طريقة أويلر مقارنة بالمنحنى الدقيق y = e^x', 'wr2.title': 'لُفّ نصف القطر حول الدائرة', 'wr2.predict': 'كم نصف قطر يتسع حول الدائرة كلها؟ خمّن، ثم اضغط تشغيل.', 'wr2.play': '▶ لُفّ نصف القطر', 'wr2.angle': 'الزاوية (بالدرجات)', 'wr2.ruler': 'طول القوس مقيساً بأنصاف الأقطار:', 'wr2.arc': 'طول القوس {n} نصف قطر، إذن الزاوية {n} راديان.', 'wr2.aria': '{d} درجة تساوي {r} راديان', 'wg.title': 'ارسم الجيب وجيب التمام والظل من الدائرة', 'wg.predict': 'ماذا يحدث للموجة إذا ضاعفت B؟ وإذا غيّرت D؟', 'wg.play': '▶ ارسم المنحنى', 'wg.A': 'السعة A', 'wg.B': 'التردد B (الدور = 360° ÷ B)', 'wg.C': 'الإزاحة الأفقية C', 'wg.D': 'الإزاحة الرأسية D', 'wg.feats': 'السعة {a} · الدور {p}° · العظمى {max} · الصغرى {min}', 'wg.featsTan': 'الدور {p}° · لا قيمة عظمى ولا صغرى · خطوط تقارب رأسية (خطوط حمراء متقطعة)', 'wg.aria': 'منحنى y = {f} مع دائرة وحدة ترسمه', 'wa.sweep': '▶ حرّك الزاوية', 'wa.c.title': 'زوايا مجموعها ثابت', 'wa.c.predict': 'إذا كبرت إحدى الزاويتين، ماذا يحدث لشريكتها؟ وهل يتغير المجموع أبداً؟', 'wa.c.comp': 'متتامتان (90°)', 'wa.c.supp': 'متكاملتان (180°)', 'wa.c.angle': 'الزاوية', 'wa.t.title': 'أدِر الضلع النهائي', 'wa.t.predict': 'أدِر 60° ثم دورة كاملة أخرى. أين ينتهي الضلع الأحمر؟', 'wa.t.play': '▶ أدِر دورتين إضافيتين', 'wa.t.angle': 'الزاوية θ (بالدرجات)', 'wa.t.same': 'الضلع النهائي نفسه:', 'wa.t.turns': 'أضيفت أو حُذفت {n} دورة كاملة: الضلع الأحمر ينتهي في المكان نفسه.', 'wa.t.aria': 'الزاوية {d} درجة لها الضلع النهائي نفسه للزاوية {s} درجة', 'wa.r.title': 'أوجد الزاوية المرجعية', 'wa.r.predict': 'مع دوران الضلع الأحمر، أي الأرباع تعطي الزاوية المرجعية نفسها للزاوية 30°؟', 'wa.r.angle': 'الزاوية θ (بالدرجات)', 'wa.r.quad': 'الربع {q}', 'wa.r.ref': 'الزاوية المرجعية', 'wa.r.aria': 'الزاوية {d} درجة زاويتها المرجعية {r} درجة', 'ls.tip': 'تذكّر', 'an.play': '▶ شغّل القصة', 'an.replay': '↺ أعد التشغيل',
     'st.roll.title': 'شاهد العجلة تدور دورة كاملة', 'st.roll.predict': 'كم قطراً سيكون طول الخط الأحمر بعد دورة واحدة؟ خمّن، ثم شغّل.',
     'st.roll.alt': 'عجلة دراجة تدور دورة كاملة، فيتمدد إطارها خطاً أحمر طوله نحو 3.14 أقطار.',
     'st.roll.cap0': 'العلامة الحمراء تبدأ في الأسفل. ومع دوران العجلة يمدّ الإطار طوله على الطريق.',
@@ -6210,103 +6289,6 @@ const TOPICS = [
     { en: 'Speed, distance and time', ar: 'السرعة والمسافة والزمن', slug: 'speed-distance-time' }] }
 ];
 
-const APPLICATIONS = [
-  { sym: '🛍', color: '#e11d48', name: T(`Shopping and discounts`, `التسوق والتخفيضات`),
-    text: T(`How much do you really pay in a sale? Percentages and fractions tell you in seconds.`, `كم تدفع فعلاً في التخفيضات؟ النسب المئوية والكسور تخبرك في ثوانٍ.`),
-    story: T(`A jacket costs 250 and the shop offers **20% off**. Instead of working out the discount and subtracting it, notice that you pay the remaining **80%** of the price.`, `سعر سترة ٢٥٠ والمتجر يقدّم **خصماً بنسبة ٢٠٪**. بدلاً من حساب الخصم وطرحه، لاحظ أنك تدفع **٨٠٪** المتبقية من السعر.`),
-    visual: { t: 'visual', kind: 'barmodel', total: 250, parts: 5, shade: 4, partLabel: `50`, totalLabel: T(`250 = 100%`, `250 = 100%`), shadeLabel: T(`you pay 80% = 200`, `تدفع 80% = 200`), color: '#e11d48' },
-    maths: [T(`20% means 20 out of every 100, or one fifth.`, `٢٠٪ تعني ٢٠ من كل ١٠٠، أي الخُمس.`), T(`A discount of p% means paying $(100 − p)\\%$: multiply by $1 − [[p|100]]$.`, `خصم بنسبة p٪ يعني دفع $(100 − p)\\%$: أي الضرب في $1 − [[p|100]]$.`), T(`Two discounts in a row multiply; they do not add.`, `الخصمان المتتاليان يُضربان ولا يُجمعان.`)],
-    example: { title: T(`30% off a 60 book`, `خصم ٣٠٪ على كتاب سعره ٦٠`), steps: [T(`You pay 70%: $0.7 × 60 = 42$.`, `تدفع ٧٠٪: $0.7 × 60 = 42$.`), T(`You save $60 − 42 = 18$, which is $0.3 × 60$ ✓.`, `توفّر $60 − 42 = 18$، وهو $0.3 × 60$ ✓.`)] },
-    lessons: ['percentages', 'fractions'] },
-
-  { sym: '📱', color: '#2563eb', name: T(`Phone and data plans`, `باقات الهاتف والبيانات`),
-    text: T(`A fixed fee plus a price per minute is a straight line. Compare plans by finding where the lines cross.`, `رسم ثابت مع سعر لكل دقيقة خط مستقيم. قارن الباقات بإيجاد نقطة تقاطع المستقيمات.`),
-    story: T(`A plan charges **15 per month** plus **0.25 per minute**. The fixed fee is where the graph starts (the y-intercept) and the price per minute is how steeply it climbs (the slope). Move the sliders to build your own plan.`, `تتقاضى باقة **١٥ شهرياً** و**٠٫٢٥ لكل دقيقة**. الرسم الثابت هو نقطة بداية المنحنى (المقطع الصادي)، وسعر الدقيقة هو مدى انحداره (الميل). حرّك المؤشرات لتبني باقتك.`),
-    widget: 'plan',
-    maths: [T(`Bill $= m × \\text{minutes} + b$: a linear model.`, `الفاتورة $= m ×$ الدقائق $+ b$: نموذج خطي.`), T(`Two plans cost the same where their lines intersect: solve the two equations together.`, `تتساوى تكلفة باقتين عند تقاطع مستقيميهما: نحل المعادلتين معاً.`)],
-    example: { title: T(`Plan A: 15 + 0.25x. Plan B: 0.40x.`, `الباقة أ: 15 + 0.25x. الباقة ب: 0.40x.`), steps: [T(`Equal when $15 + 0.25x = 0.40x$, so $x = 100$ minutes.`, `تتساويان عندما $15 + 0.25x = 0.40x$، أي $x = 100$ دقيقة.`), T(`Use fewer than 100 minutes? Choose B. More? Choose A.`, `تستهلك أقل من ١٠٠ دقيقة؟ اختر ب. أكثر؟ اختر أ.`)] },
-    lessons: ['linear-equations', 'linear-functions', 'systems-of-equations'] },
-
-  { sym: '⚽', color: '#0d9488', name: T(`Sport and motion`, `الرياضة والحركة`),
-    text: T(`Every throw, kick and jump follows a parabola. The top of the curve is the vertex.`, `كل رمية وركلة وقفزة تتبع قطعاً مكافئاً، وقمة المنحنى هي الرأس.`),
-    story: T(`Throw a ball straight up at 20 m/s. Gravity slows it by about 10 m/s every second, so it rises, stops for an instant at the top, and falls back. Its height over time is a **parabola**.`, `اقذف كرة إلى الأعلى بسرعة ٢٠ م/ث. تبطئها الجاذبية نحو ١٠ م/ث كل ثانية، فترتفع، وتتوقف لحظة في القمة، ثم تعود. وارتفاعها عبر الزمن **قطع مكافئ**.`),
-    widget: 'throwstory',
-    maths: [T(`Height $h = 20t − 5t²$ is a quadratic function.`, `الارتفاع $h = 20t − 5t²$ دالة تربيعية.`), T(`The highest point is the vertex; the derivative (speed) is zero there.`, `أعلى نقطة هي الرأس، والمشتقة (السرعة) تساوي صفراً عندها.`)],
-    example: { title: T(`How high does it go?`, `إلى أي ارتفاع تصل؟`), steps: [T(`Vertex at $t = [[20|2 × 5]] = 2$ s.`, `الرأس عند $t = [[20|2 × 5]] = 2$ ثانية.`), T(`$h(2) = 40 − 20 = 20$ m; it lands at $t = 4$ s.`, `$h(2) = 40 − 20 = 20$ م، وتعود إلى الأرض عند $t = 4$ ثوانٍ.`)] },
-    lessons: ['quadratic-functions', 'derivatives'] },
-
-  { sym: '🍰', color: '#f59e0b', name: T(`Cooking and recipes`, `الطبخ والوصفات`),
-    text: T(`Doubling or shrinking a recipe is fraction arithmetic in your kitchen.`, `مضاعفة الوصفة أو تصغيرها حساب كسور في مطبخك.`),
-    story: T(`A cake for 4 people needs **¾ cup** of sugar. You are baking for 6. Every ingredient must be multiplied by $[[6|4]] = 1½$.`, `كعكة لأربعة أشخاص تحتاج إلى **¾ كوب** من السكر، وأنت تخبز لستة. يجب ضرب كل مكوّن في $[[6|4]] = 1½$.`),
-    visual: { t: 'visual', kind: 'pies', items: [{ n: 4, k: 3, label: '3/4' }, { n: 8, k: 8, label: '1', color: '#f59e0b' }, { n: 8, k: 1, label: '1/8', color: '#f59e0b' }], caption: T(`$[[3|4]] × [[3|2]] = [[9|8]] = 1[[1|8]]$ cups: one full cup and one eighth more.`, `$[[3|4]] × [[3|2]] = [[9|8]] = 1[[1|8]]$ كوب: كوب كامل وثُمن إضافي.`) },
-    maths: [T(`Scaling a recipe means multiplying every amount by the same fraction.`, `تكبير الوصفة يعني ضرب كل كمية في الكسر نفسه.`), T(`Multiply fractions: tops together, bottoms together.`, `ضرب الكسور: البسط في البسط والمقام في المقام.`)],
-    example: { title: T(`Half a recipe that needs 2⅓ cups of flour`, `نصف وصفة تحتاج إلى ٢⅓ كوب دقيق`), steps: [T(`$2[[1|3]] = [[7|3]]$.`, `$2[[1|3]] = [[7|3]]$.`), T(`$[[7|3]] × [[1|2]] = [[7|6]] = 1[[1|6]]$ cups.`, `$[[7|3]] × [[1|2]] = [[7|6]] = 1[[1|6]]$ كوب.`)] },
-    lessons: ['fractions', 'percentages'] },
-
-  { sym: '✴', color: '#0891b2', name: T(`Islamic geometric art`, `الفن الهندسي الإسلامي`),
-    text: T(`Stars and tilings in mosques and palaces are built from rotations and reflections.`, `النجوم والزخارف في المساجد والقصور مبنية من الدوران والانعكاس.`),
-    story: T(`Many patterns in Islamic architecture are based on an **8-pointed star**. Turn it by one eighth of a full turn and it looks exactly the same. Repeat that turn 8 times and you are back where you started.`, `تقوم أنماط كثيرة في العمارة الإسلامية على **النجمة الثمانية**. أدِرها ثُمن دورة كاملة فتبدو كما هي تماماً، وكرّر ذلك ٨ مرات فتعود إلى حيث بدأت.`),
-    visual: { t: 'visual', kind: 'pies', items: [{ n: 8, k: 1, label: '45°' }, { n: 8, k: 2, label: '90°' }, { n: 8, k: 4, label: '180°' }, { n: 8, k: 8, label: '360°' }], caption: T(`Turns of the 8-pointed star: each step is $360° ÷ 8 = 45°$.`, `دورانات النجمة الثمانية: كل خطوة $360° ÷ 8 = 45°$.`) },
-    maths: [T(`Rotational symmetry of order 8: the angle of turn is $360° ÷ 8$.`, `تماثل دوراني من الرتبة ٨: زاوية الدوران $360° ÷ 8$.`), T(`Reflections and rotations combine into a symmetry group.`, `الانعكاسات والدورانات تتركب في زمرة تماثل.`), T(`Repeating a tile without gaps is a tessellation.`, `تكرار بلاطة دون فراغات يُسمى تبليطاً.`)],
-    example: { title: T(`A 12-pointed star`, `نجمة ذات ١٢ رأساً`), steps: [T(`Smallest turn: $360° ÷ 12 = 30°$.`, `أصغر دوران: $360° ÷ 12 = 30°$.`), T(`It has 12 rotations (including no turn) and, if regular, 12 lines of reflection.`, `لها ١٢ دوراناً (بما فيها عدم الدوران)، وإذا كانت منتظمة فلها ١٢ محور انعكاس.`)] },
-    lessons: ['transformations-symmetry', 'angles-triangles', 'abstract-algebra'] },
-
-  { sym: '🌻', color: '#059669', name: T(`Nature and growth`, `الطبيعة والنمو`),
-    text: T(`Sunflowers, pine cones and shells hide number patterns.`, `عباد الشمس والأكواز الصنوبرية والأصداف تخفي أنماطاً عددية.`),
-    story: T(`Count the spirals in the head of many sunflowers and you often find neighbouring **Fibonacci numbers**, such as 34 and 55. Each Fibonacci number is the sum of the two before it.`, `اعدد الحلزونات في رأس كثير من أزهار عباد الشمس فتجد غالباً **عددين متتاليين من أعداد فيبوناتشي**، مثل ٣٤ و٥٥. وكل عدد من أعداد فيبوناتشي مجموع العددين اللذين قبله.`),
-    visual: { t: 'visual', kind: 'chart', max: 21, items: [{ label: `1`, value: 1 }, { label: `1`, value: 1 }, { label: `2`, value: 2 }, { label: `3`, value: 3 }, { label: `5`, value: 5 }, { label: `8`, value: 8 }, { label: `13`, value: 13 }, { label: `21`, value: 21 }], caption: T(`Each bar is the sum of the two above it.`, `كل عمود مجموع العمودين اللذين فوقه.`) },
-    maths: [T(`A recursive sequence: $F_{n+1} = F_n + F_{n−1}$.`, `متتالية استدعائية: $F_{n+1} = F_n + F_{n−1}$.`), T(`Ratios of neighbours approach the golden ratio ≈ 1.618.`, `نسبة كل عدد إلى الذي قبله تقترب من النسبة الذهبية ≈ 1.618.`)],
-    example: { title: T(`Next numbers and the ratio`, `الأعداد التالية والنسبة`), steps: [T(`After 13, 21 come $34$ and $55$.`, `بعد ١٣ و٢١ يأتي $34$ و $55$.`), T(`$[[55|34]] ≈ 1.618$: very close to the golden ratio.`, `$[[55|34]] ≈ 1.618$: قريبة جداً من النسبة الذهبية.`)] },
-    lessons: ['sequences-recursion', 'exponential-logarithmic'] },
-
-  { sym: '💊', color: '#db2777', name: T(`Medicine and health`, `الطب والصحة`),
-    text: T(`How long a medicine stays in the body follows an exponential curve.`, `مدة بقاء الدواء في الجسم تتبع منحنى أسياً.`),
-    story: T(`A patient takes **400 mg** of a medicine whose half-life is **6 hours**: every 6 hours, half of what remains is removed by the body. Doctors use this to decide how often to give a dose.`, `يتناول مريض **٤٠٠ ملغ** من دواء عمر النصف له **٦ ساعات**: كل ٦ ساعات يتخلص الجسم من نصف الكمية المتبقية. ويستخدم الأطباء ذلك لتحديد عدد مرات إعطاء الجرعة.`),
-    visual: { t: 'visual', kind: 'chart', max: 400, items: [{ label: T(`0 h`, `٠ ساعة`), value: 400 }, { label: T(`6 h`, `٦ ساعات`), value: 200 }, { label: T(`12 h`, `١٢ ساعة`), value: 100 }, { label: T(`18 h`, `١٨ ساعة`), value: 50 }, { label: T(`24 h`, `٢٤ ساعة`), value: 25 }], caption: T(`mg remaining: halved every 6 hours.`, `الملغ المتبقية: تنقص إلى النصف كل ٦ ساعات.`) },
-    maths: [T(`Exponential decay: $A = 400 × (½)^{t/6}$.`, `اضمحلال أسي: $A = 400 × (½)^{t/6}$.`), T(`Clinical trials use statistics to test whether a treatment really works.`, `تستخدم التجارب السريرية الإحصاء لاختبار ما إذا كان العلاج فعالاً حقاً.`)],
-    example: { title: T(`When is less than 30 mg left?`, `متى يتبقى أقل من ٣٠ ملغ؟`), steps: [T(`After 18 h: 50 mg; after 24 h: 25 mg.`, `بعد ١٨ ساعة: ٥٠ ملغ، وبعد ٢٤ ساعة: ٢٥ ملغ.`), T(`So somewhere between 18 and 24 hours (about 22.4 h, using logarithms).`, `إذن في وقت ما بين ١٨ و٢٤ ساعة (نحو ٢٢٫٤ ساعة باستخدام اللوغاريتمات).`)] },
-    lessons: ['exponential-logarithmic', 'differential-equations', 'statistical-inference'] },
-
-  { sym: '🔒', color: '#475569', name: T(`Internet security`, `أمن الإنترنت`),
-    text: T(`Every padlock in your browser is protected by prime numbers.`, `كل قفل في متصفحك محمي بالأعداد الأولية.`),
-    story: T(`When you pay online, your browser and the shop agree on a secret key in public. It works because **multiplying** two large primes is easy, but **un-multiplying** the result is practically impossible.`, `عندما تدفع عبر الإنترنت يتفق متصفحك والمتجر على مفتاح سري علناً. وينجح ذلك لأن **ضرب** عددين أوليين كبيرين سهل، أما **تحليل** الناتج رجوعاً فمستحيل عملياً.`),
-    visual: { t: 'visual', kind: 'numberline', min: 0, max: 25, step: 1, labels: { 0: 'A', 5: 'F', 10: 'K', 12: 'M', 15: 'P', 20: 'U', 25: 'Z' }, jumps: [{ from: 12, to: 15, label: '+3' }], caption: T(`An old idea: shift every letter by 3 (M → P). Modern codes use far bigger, cleverer "shifts" built on primes.`, `فكرة قديمة: أزِح كل حرف ٣ مواضع (M ← P). أما الشيفرات الحديثة فتستخدم «إزاحات» أكبر وأذكى بكثير مبنية على الأعداد الأولية.`) },
-    maths: [T(`Prime numbers and factorisation.`, `الأعداد الأولية والتحليل إلى العوامل.`), T(`Modular (clock) arithmetic keeps huge numbers manageable.`, `الحساب المعياري (حساب الساعة) يجعل الأعداد الضخمة قابلة للتعامل.`)],
-    example: { title: T(`Easy one way, hard the other`, `سهل باتجاه وصعب بالعكس`), steps: [T(`$61 × 53 = 3233$: a few seconds.`, `$61 × 53 = 3233$: بضع ثوانٍ.`), T(`Given only 3233, finding 61 and 53 means trying divisor after divisor; with 600-digit numbers, no computer can do it in time.`, `إذا أُعطيت ٣٢٣٣ فقط، فإيجاد ٦١ و٥٣ يعني تجريب قاسم بعد قاسم، ومع أعداد من ٦٠٠ رقم لا يستطيع أي حاسوب فعل ذلك في وقت معقول.`)] },
-    lessons: ['prime-numbers', 'modular-arithmetic', 'cryptography'] },
-
-  { sym: '⛅', color: '#d97706', name: T(`Weather and climate`, `الطقس والمناخ`),
-    text: T(`Forecasts are statistics: averages, ranges, graphs and probabilities.`, `التنبؤات الجوية إحصاء: متوسطات ومديات ورسوم واحتمالات.`),
-    story: T(`A week of noon temperatures: 31, 33, 34, 30, 28, 29, 32 °C. A chart shows the pattern at a glance, the **mean** gives a typical day, and the **range** shows how much it varied.`, `درجات الحرارة عند الظهر خلال أسبوع: ٣١، ٣٣، ٣٤، ٣٠، ٢٨، ٢٩، ٣٢ درجة مئوية. الرسم يُظهر النمط بنظرة، و**المتوسط** يعطي يوماً نموذجياً، و**المدى** يبيّن مقدار التفاوت.`),
-    visual: { t: 'visual', kind: 'chart', max: 34, items: [{ label: T(`Mon`, `الاثنين`), value: 31 }, { label: T(`Tue`, `الثلاثاء`), value: 33 }, { label: T(`Wed`, `الأربعاء`), value: 34, color: '#e11d48' }, { label: T(`Thu`, `الخميس`), value: 30 }, { label: T(`Fri`, `الجمعة`), value: 28, color: '#2563eb' }, { label: T(`Sat`, `السبت`), value: 29 }, { label: T(`Sun`, `الأحد`), value: 32 }], caption: T(`Hottest day in red, coolest in blue.`, `أحرّ يوم بالأحمر، وأبرده بالأزرق.`) },
-    maths: [T(`Mean, median and range summarise the data.`, `المتوسط والوسيط والمدى تلخّص البيانات.`), T(`"70% chance of rain" is a probability based on many similar past days.`, `«احتمال المطر ٧٠٪» احتمال مبني على أيام سابقة مشابهة كثيرة.`)],
-    example: { title: T(`Mean and range of the week`, `متوسط الأسبوع ومداه`), steps: [T(`Sum: $31 + 33 + 34 + 30 + 28 + 29 + 32 = 217$.`, `المجموع: $31 + 33 + 34 + 30 + 28 + 29 + 32 = 217$.`), T(`Mean: $217 ÷ 7 = 31$ °C. Range: $34 − 28 = 6$ °C.`, `المتوسط: $217 ÷ 7 = 31$ °م. المدى: $34 − 28 = 6$ °م.`)] },
-    lessons: ['data-visualization', 'mean-spread', 'probability'] },
-
-  { sym: '🎵', color: '#9333ea', name: T(`Music and sound`, `الموسيقى والصوت`),
-    text: T(`Notes are waves; octaves are doublings; chords are simple ratios.`, `النغمات موجات، والأوكتافات مضاعفات، والتآلفات نسب بسيطة.`),
-    story: T(`Press a guitar string halfway along its length and the note jumps up exactly one **octave**: half the length vibrates **twice as fast**. Musicians have used these simple ratios for thousands of years.`, `اضغط وتر الغيتار عند منتصف طوله فترتفع النغمة **أوكتافاً** واحداً تماماً: نصف الطول يهتز **بضعف السرعة**. وقد استخدم الموسيقيون هذه النسب البسيطة منذ آلاف السنين.`),
-    visual: { t: 'visual', kind: 'bars', rows: [{ n: 1, k: 1, label: T(`110 Hz`, `110 Hz`) }, { n: 2, k: 1, label: T(`220 Hz`, `220 Hz`) }, { n: 4, k: 1, label: T(`440 Hz`, `440 Hz`) }], caption: T(`Halve the vibrating length, double the frequency: each row is one octave higher.`, `نصّف الطول المهتز فيتضاعف التردد: كل صف أعلى بأوكتاف واحد.`) },
-    maths: [T(`A pure tone is a sine wave; pitch is its frequency.`, `النغمة النقية موجة جيبية، وحدّتها ترددها.`), T(`Octave = frequency × 2; a perfect fifth ≈ frequency × $[[3|2]]$.`, `الأوكتاف = التردد × ٢، والخامسة التامة ≈ التردد × $[[3|2]]$.`)],
-    example: { title: T(`From A to the A above`, `من «لا» إلى «لا» الأعلى`), steps: [T(`A = 440 Hz, so the next A is $2 × 440 = 880$ Hz.`, `«لا» = ٤٤٠ هرتز، إذن «لا» التالية $2 × 440 = 880$ هرتز.`), T(`A fifth above 440 Hz is about $440 × 1.5 = 660$ Hz (the note E).`, `الخامسة فوق ٤٤٠ هرتز نحو $440 × 1.5 = 660$ هرتز (نغمة «مي»).`)] },
-    lessons: ['waves-signals', 'trigonometric-functions', 'fractions'] },
-
-  { sym: '🧭', color: '#16a34a', name: T(`Maps and GPS`, `الخرائط ونظام تحديد المواقع`),
-    text: T(`Coordinates, Pythagoras and triangles turn signals into "you are here".`, `الإحداثيات وفيثاغورس والمثلثات تحوّل الإشارات إلى «أنت هنا».`),
-    story: T(`A map app knows you walked **3 km east** and then **4 km north**. How far are you from the start in a straight line? The two walks are at right angles, so the answer comes from **Pythagoras**.`, `يعرف تطبيق الخرائط أنك مشيت **٣ كم شرقاً** ثم **٤ كم شمالاً**. كم تبعد عن نقطة البداية في خط مستقيم؟ المسيران متعامدان، لذا تأتي الإجابة من **نظرية فيثاغورس**.`),
-    visual: { t: 'visual', kind: 'chart', max: 7, items: [{ label: T(`east`, `شرقاً`), value: 3, color: '#2563eb' }, { label: T(`north`, `شمالاً`), value: 4, color: '#0d9488' }, { label: T(`walked in total`, `المشي الكلي`), value: 7, color: '#94a3b8' }, { label: T(`straight line`, `الخط المستقيم`), value: 5, color: '#e11d48' }], caption: T(`$√(3² + 4²) = 5$ km: a straight path saves 2 km.`, `$√(3² + 4²) = 5$ كم: الطريق المستقيم يوفّر ٢ كم.`) },
-    maths: [T(`Coordinates give every place an address $(x, y)$.`, `الإحداثيات تعطي كل مكان عنواناً $(x, y)$.`), T(`Distance $= √(Δx² + Δy²)$.`, `المسافة $= √(Δx² + Δy²)$.`), T(`GPS finds you by combining distances to several satellites.`, `يحدد نظام GPS موقعك بدمج المسافات إلى عدة أقمار صناعية.`)],
-    example: { title: T(`From (1, 2) to (7, 10)`, `من (1, 2) إلى (7, 10)`), steps: [T(`$Δx = 6$, $Δy = 8$.`, `$Δx = 6$ و $Δy = 8$.`), T(`Distance $= √(36 + 64) = 10$.`, `المسافة $= √(36 + 64) = 10$.`)] },
-    lessons: ['coordinate-geometry', 'pythagorean-theorem', 'vectors'] },
-
-  { sym: '🤖', color: '#7c3aed', name: T(`Artificial intelligence`, `الذكاء الاصطناعي`),
-    text: T(`AI learns by adjusting numbers to make its errors smaller: calculus, matrices and probability at work.`, `يتعلّم الذكاء الاصطناعي بضبط الأعداد لتقليل أخطائه: التفاضل والمصفوفات والاحتمالات في العمل.`),
-    story: T(`A program guesses house prices, checks how wrong it was, and nudges its numbers to be a little less wrong. After thousands of nudges it predicts well. Each nudge uses a **derivative**; the data is stored in **matrices**.`, `يخمّن برنامج أسعار المنازل، ثم يفحص مقدار خطئه، ويعدّل أعداده ليصبح أقل خطأً قليلاً. وبعد آلاف التعديلات يتنبأ جيداً. كل تعديل يستخدم **مشتقة**، والبيانات مخزنة في **مصفوفات**.`),
-    visual: { t: 'visual', kind: 'chart', max: 100, items: [{ label: T(`step 0`, `الخطوة ٠`), value: 100 }, { label: T(`step 1`, `الخطوة ١`), value: 45 }, { label: T(`step 2`, `الخطوة ٢`), value: 15 }, { label: T(`step 3`, `الخطوة ٣`), value: 5, color: '#059669' }], caption: T(`Error shrinking with each learning step.`, `الخطأ يتقلص مع كل خطوة تعلّم.`) },
-    maths: [T(`Vectors and matrices store and transform data.`, `المتجهات والمصفوفات تخزّن البيانات وتحوّلها.`), T(`Gradient descent: move each number against the derivative of the error.`, `الانحدار التدريجي: حرّك كل عدد عكس اتجاه مشتقة الخطأ.`), T(`Probability turns outputs into confidence ("90% cat").`, `الاحتمالات تحوّل المخرجات إلى درجة ثقة («قطة بنسبة ٩٠٪»).`)],
-    example: { title: T(`One learning step`, `خطوة تعلّم واحدة`), steps: [T(`Error $L(w) = (w − 3)^2$, start at $w = 0$, step size 0.1.`, `الخطأ $L(w) = (w − 3)^2$، نبدأ من $w = 0$، وحجم الخطوة ٠٫١.`), T(`$L′(0) = −6$, so $w = 0 − 0.1 × (−6) = 0.6$: closer to the best value 3.`, `$L′(0) = −6$، إذن $w = 0 − 0.1 × (−6) = 0.6$: أقرب إلى القيمة المثلى ٣.`)] },
-    lessons: ['mathematics-of-ai', 'matrices', 'optimization', 'probability'] }
-];
 const PEOPLE = [
   { sym: 'الخ', color: '#0d9488', name: { en: 'Al-Khwarizmi', ar: 'الخوارزمي' }, dates: { en: 'c. 780–850', ar: 'نحو ٧٨٠–٨٥٠' }, text: { en: 'His systematic treatment of equations helped establish algebra as a discipline.', ar: 'ساهم عرضه المنهجي للمعادلات في تأسيس الجبر علماً مستقلاً.' }, url: 'https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/' },
   { sym: '△', color: '#2563eb', name: { en: 'Euclid', ar: 'إقليدس' }, dates: { en: 'c. 300 BCE', ar: 'نحو ٣٠٠ ق.م.' }, text: { en: 'The Elements organized geometry around definitions, axioms and proofs.', ar: 'نظّم كتاب «العناصر» الهندسة حول التعريفات والمسلّمات والبراهين.' }, url: 'https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/' },
@@ -6413,10 +6395,15 @@ function buildIndex() {
   // Complete lessons first (title, central question and objectives are searchable).
   LESSONS.forEach(ls => items.push({ type: 'lesson', label: () => L(ls.title), sub: () => t('dlg.ready') + ' · ' + t('lvl.' + ls.difficulty),
     hay: normalize([allLangs(ls.title), allLangs(ls.question), ...ls.objectives.map(allLangs)].join(' ') + ' ' + lessonAlt(ls.slug)), go: () => goLesson(ls.slug) }));
+  // A search for a worked example opens its lesson.
+  LESSONS.forEach(ls => ls.blocks.filter(b => b.searchText).forEach(b => items.push({
+    type: 'lesson', label: () => L(b.text), sub: () => L(ls.title),
+    hay: normalize(allLangs(b.text) + ' ' + allLangs(b.searchText)),
+    go: () => goLesson(ls.slug)
+  })));
   // Planned topic entries that do not have a complete lesson yet.
   TOPICS.forEach((tp, i) => tp.lessons.forEach((ls, j) => !(ls.slug && lessonBySlug(ls.slug)) && items.push({ type: 'lesson', label: () => L(ls), sub: () => L(tp.name), hay: normalize(allLangs(ls)), go: () => openLesson(i, j) })));
   PEOPLE.forEach((p, k) => items.push({ type: 'person', label: () => L(p.name), sub: () => L(p.dates), hay: normalize(allLangs(p.name) + ' ' + allLangs(p.text)), go: () => focusCard('person-' + k) }));
-  APPLICATIONS.forEach((a, k) => items.push({ type: 'application', label: () => L(a.name), sub: () => '', hay: normalize(allLangs(a.name) + ' ' + allLangs(a.text)), go: () => showApp(k) }));
   EXPERIMENTS.forEach(ex => items.push({ type: 'experiment', label: () => t(ex.key).replace(/^[\d٠-٩]+ · /, ''), sub: () => '', hay: normalize(I18N.en[ex.key] + ' ' + I18N.ar[ex.key]), go: () => focusCard(ex.id) }));
   return items;
 }
@@ -6486,30 +6473,9 @@ function openLesson(i, j) {
   if (!$('detail').open) $('detail').showModal();
 }
 
-/* Real-life story page, shown in the dialog. */
-function showApp(k) {
-  dialogState = { kind: 'app', k };
-  const a = APPLICATIONS[k], key = 'app:' + k;
-  const media = a.widget ? `<div class="widget panel" data-widget="${a.widget}" data-key="${key}"></div>` : a.visual ? visualHTML(a.visual, key) : '';
-  $('detailbody').innerHTML = `<div class="appdlg" style="--accent:${a.color}">
-    <div class="eyebrow">${esc(t('app.eyebrow'))}</div>
-    <h2 id="detailtitle"><span aria-hidden="true">${esc(a.sym)}</span> ${esc(L(a.name))}</h2>
-    <div class="box model"><b class="label">${esc(t('ls.model'))}</b><p>${rich(L(a.story))}</p></div>
-    ${media}
-    <h3>${esc(t('app.maths'))}</h3><ul>${a.maths.map(m => `<li>${rich(L(m))}</li>`).join('')}</ul>
-    <div class="example"><b class="tag">${esc(t('app.example'))}</b><h3>${rich(L(a.example.title))}</h3><ol>${a.example.steps.map(s => `<li>${rich(L(s))}</li>`).join('')}</ol></div>
-    <h3>${esc(t('app.lessons'))}</h3><div class="chiplinks">${a.lessons.map(sl => { const o = lessonBySlug(sl); return o ? `<a class="chip" href="#lesson/${sl}">${esc(L(o.title))}</a>` : ''; }).join('')}</div>
-  </div>`;
-  if (!$('detail').open) $('detail').showModal();
-  const fig = $('detailbody').querySelector('figure.visual');
-  if (fig) { fig._vblock = a.visual; animateVisual(fig); }
-  const w = $('detailbody').querySelector('[data-widget]');
-  if (w) mountWidget(w);
-}
-
 function rerenderDialog() {
   if (!$('detail').open || !dialogState) return;
-  if (dialogState.kind === 'topic') showTopic(dialogState.i); else if (dialogState.kind === 'app') showApp(dialogState.k); else openLesson(dialogState.i, dialogState.j);
+  if (dialogState.kind === 'topic') showTopic(dialogState.i); else openLesson(dialogState.i, dialogState.j);
 }
 
 /* ============================================================
@@ -6517,8 +6483,6 @@ function rerenderDialog() {
    ============================================================ */
 function renderStories() {
   renderTimeline();
-  $('appgrid').innerHTML = APPLICATIONS.map((a, k) => `<button type="button" class="panel story appcard" id="app-${k}" data-app="${k}" style="--accent:${a.color}">
-    <span class="symbol" aria-hidden="true">${esc(a.sym)}</span><h3>${esc(L(a.name))}</h3><p>${rich(L(a.text))}</p><span class="tag apptag">${esc(t('app.explore'))}</span></button>`).join('');
   $('historygrid').innerHTML = PEOPLE.map((p, k) => { const te = TIMELINE.find(e => L(e.n).includes(L(p.name)) || L(p.name).includes(L(e.n))); return `<article class="panel story" id="person-${k}" style="--accent:${p.color}">
     ${te ? tlAvatar(te, 64) : `<span class="symbol" aria-hidden="true">${esc(p.sym)}</span>`}<h3>${esc(L(p.name))}</h3>
     <span class="tag">${esc(L(p.dates))}</span><p>${esc(L(p.text))}</p>
@@ -6965,6 +6929,7 @@ function blockHTML(b, key) {
     case 'concept': return conceptualHTML(key.split(':')[0]);
     case 'h': return `<h2>${rich(L(b.text))}</h2>`;
     case 'p': return `<p>${rich(L(b.text))}</p>`;
+    case 'list': return `<ul>${b.items.map(item => `<li>${rich(L(item))}</li>`).join('')}</ul>`;
     case 'visual': return visualHTML(b, key);
     case 'key': return `<p class="keyline">${rich(L(b.text))}</p>`;
     case 'tip': return box('tip', esc(t('ls.tip')), `<p>${rich(L(b.text))}</p>`);
@@ -7043,7 +7008,7 @@ document.addEventListener('click', e => {
   setSpeed(+b.dataset.speed);
   const fig = b.closest('figure.visual'); if (fig) animateVisual(fig);
 });
-function animateVisual(fig) {  const key = fig.dataset.vkey, b = fig._vblock || lessonForKey(key), svg = fig.querySelector('svg');
+function animateVisual(fig) {  const key = fig.dataset.vkey, b = lessonForKey(key), svg = fig.querySelector('svg');
   if (!b || !svg) return;
   if (reduceMotion()) { svg.innerHTML = visualSVG(b, 1).svg; return; }
   const start = aNow(), dur = b.dur || 1400;
@@ -7330,7 +7295,7 @@ function vFn(b, P) {
   (b.curves || []).forEach((c, j) => { if (c.label && fin > 0) { const lx = c.lx ?? b.xr[0] + (b.xr[1] - b.xr[0]) * .82, ly = Math.max(b.yr[0], Math.min(b.yr[1], F(c)(lx)));
     s += `<text x="${pf.X(lx)}" y="${pf.Y(ly) - 10}" font-size="14" font-weight="bold" text-anchor="middle" fill="${c.color || VCOL[j % VCOL.length]}" opacity="${fin}">${esc(vlabel(c.label))}</text>`; } });
   (b.vlines || []).forEach(v => { s += `<line x1="${pf.X(v.x)}" y1="20" x2="${pf.X(v.x)}" y2="270" stroke="var(--muted)" stroke-dasharray="4 4" opacity="${fin}"/>` + (v.label ? `<text x="${pf.X(v.x) + 5}" y="34" font-size="12" fill="var(--muted)" opacity="${fin}">${esc(vlabel(v.label))}</text>` : ''); });
-  (b.points || []).forEach((p, i) => { if (fin > 0) s += `<g opacity="${fin}"><circle cx="${pf.X(p.x)}" cy="${pf.Y(p.y)}" r="6" fill="${p.color || '#e11d48'}" stroke="#fff" stroke-width="2"/>` +
+  (b.points || []).forEach((p, i) => { if (fin > 0) s += `<g opacity="${fin}"><circle cx="${pf.X(p.x)}" cy="${pf.Y(p.y)}" r="6" fill="${p.open ? 'var(--card)' : p.color || '#e11d48'}" stroke="${p.open ? p.color || '#e11d48' : '#fff'}" stroke-width="2"/>` +
     (p.label ? `<text x="${pf.X(p.x) + (p.dx ?? 10)}" y="${pf.Y(p.y) + (p.dy ?? -10)}" font-size="13" font-weight="bold" fill="${p.color || '#e11d48'}">${esc(vlabel(p.label))}</text>` : '') + '</g>'; });
   return { h: 292, svg: s };
 }
@@ -8391,8 +8356,6 @@ function init() {
 
   $('search').addEventListener('input', renderSearch);
   $('topicgrid').addEventListener('click', e => { const b = e.target.closest('[data-topic]'); if (b) showTopic(+b.dataset.topic); });
-  $('appgrid').addEventListener('click', e => { const b = e.target.closest('[data-app]'); if (b) showApp(+b.dataset.app); });
-  $('detailbody').addEventListener('click', e => { const rv = e.target.closest('[data-vreplay]'); if (rv) { const f = rv.closest('figure.visual'); if (f) animateVisual(f); } });
   $('results').addEventListener('click', e => { const b = e.target.closest('[data-hit]'); if (b) INDEX[+b.dataset.hit].go(); });
   $('detailbody').addEventListener('click', e => {
     const lesson = e.target.closest('[data-lesson]');
@@ -8426,6 +8389,7 @@ function init() {
 }
 </script>
 <script src="conceptual.js"></script>
+<script src="limit-bands.js"></script>
 <script src="line-angles.js"></script>
 <script src="practical.js"></script>
 <script src="history.js"></script>
