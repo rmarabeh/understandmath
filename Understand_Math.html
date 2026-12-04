@@ -2180,6 +2180,39 @@ LESSONS.push(
     { t: 'eq', tex: `m = [[change in y|change in x]] = [[y₂ − y₁|x₂ − x₁]]` },
     { t: 'why', text: T(`If the rate of change is constant, then from any point, moving 1 to the right always raises $y$ by $m$. Points that keep that same steepness all lie on one straight line. Positive $m$ means rising, negative means falling, $m = 0$ means flat.`,
                         `إذا كان معدل التغير ثابتاً، فإن التحرك ١ إلى اليمين من أي نقطة يرفع $y$ دائماً بمقدار $m$. والنقاط التي تحافظ على الانحدار نفسه تقع كلها على مستقيم واحد. الميل الموجب يعني الصعود، والسالب يعني الهبوط، و $m = 0$ يعني خطاً أفقياً.`) },
+    { t: 'h', text: T(`Four kinds of slope`, `أربعة أنواع من الميل`) },
+    { t: 'p', text: T(`Start at a point on the line and choose another point. Find the horizontal change $Δx$ and the vertical change $Δy$. The slope tells you how much $y$ changes for a given change in $x$. On a straight line, the same horizontal step gives the same vertical change wherever you start.`,
+      `ابدأ من نقطة على المستقيم واختر نقطة أخرى. احسب التغيّر الأفقي $Δx$ والتغيّر الرأسي $Δy$. يخبرك الميل بمقدار تغيّر $y$ عندما تتغيّر $x$. وعلى المستقيم، تؤدي الخطوة الأفقية نفسها إلى التغيّر الرأسي نفسه أينما بدأت.`) },
+    { t: 'example', title: T(`Positive slope: right 3, up 4`, `ميل موجب: ٣ يميناً و٤ صعوداً`), steps: [
+      T(`From $(0,1)$ to $(3,5)$, $x$ increases by 3 and $y$ increases by 4. The slope is $m = [[+4|+3]] = [[4|3]]$.`,
+        `من $(0,1)$ إلى $(3,5)$، تزيد $x$ بمقدار ٣ وتزيد $y$ بمقدار ٤. الميل هو $m = [[+4|+3]] = [[4|3]]$.`),
+      T(`For every **3-unit increase in x, y increases by 4 units**. Another 3 units to the right takes you from $(3,5)$ to $(6,9)$.`,
+        `مع كل **زيادة في x بمقدار ٣ وحدات، تزيد y بمقدار ٤ وحدات**. والتحرّك ٣ وحدات أخرى يميناً ينقلك من $(3,5)$ إلى $(6,9)$.`) ] },
+    { t: 'visual', kind: 'slope', points: [[0, 1], [3, 5], [6, 9]],
+      caption: T(`A rising line repeats the step +3 horizontally, +4 vertically.`, `يكرّر المستقيم الصاعد الخطوة +٣ أفقياً و+٤ رأسياً.`) },
+    { t: 'example', title: T(`Negative slope: right 3, down 4`, `ميل سالب: ٣ يميناً و٤ نزولاً`), steps: [
+      T(`From $(0,9)$ to $(3,5)$, $x$ increases by 3 and $y$ decreases by 4. The slope is $m = [[−4|+3]] = −[[4|3]]$.`,
+        `من $(0,9)$ إلى $(3,5)$، تزيد $x$ بمقدار ٣ وتنقص $y$ بمقدار ٤. الميل هو $m = [[−4|+3]] = −[[4|3]]$.`),
+      T(`For every **3-unit increase in x, y decreases by 4 units**. Repeat the step to reach $(6,1)$.`,
+        `مع كل **زيادة في x بمقدار ٣ وحدات، تنقص y بمقدار ٤ وحدات**. كرّر الخطوة لتصل إلى $(6,1)$.`) ] },
+    { t: 'visual', kind: 'slope', points: [[0, 9], [3, 5], [6, 1]],
+      caption: T(`A falling line repeats the step +3 horizontally, −4 vertically.`, `يكرّر المستقيم الهابط الخطوة +٣ أفقياً و−٤ رأسياً.`) },
+    { t: 'example', title: T(`Zero slope: right 3, stay at the same height`, `ميل صفري: ٣ يميناً مع بقاء الارتفاع ثابتاً`), steps: [
+      T(`From $(0,4)$ to $(3,4)$, $x$ increases by 3 and $y$ changes by 0. The slope is $m = [[0|3]] = 0$.`,
+        `من $(0,4)$ إلى $(3,4)$، تزيد $x$ بمقدار ٣ ولا تتغيّر $y$. الميل هو $m = [[0|3]] = 0$.`),
+      T(`Move 3 more units to $(6,4)$ and $y$ stays at 4. The line $y=4$ is horizontal.`,
+        `تحرّك ٣ وحدات أخرى إلى $(6,4)$، فتبقى $y$ عند ٤. المستقيم $y=4$ أفقي.`) ] },
+    { t: 'visual', kind: 'slope', points: [[0, 4], [3, 4], [6, 4]],
+      caption: T(`On the horizontal line, each 3-unit increase in x gives zero change in y.`,
+        `على المستقيم الأفقي، كل زيادة في x بمقدار ٣ وحدات تقابلها زيادة صفرية في y.`) },
+    { t: 'example', title: T(`Undefined slope: up 4, no horizontal change`, `ميل غير معرّف: ٤ صعوداً دون تغيّر أفقي`), steps: [
+      T(`From $(2,1)$ to $(2,5)$, $y$ increases by 4 and $x$ stays at 2. The slope would require $[[4|0]]$, which is undefined.`,
+        `من $(2,1)$ إلى $(2,5)$، تزيد $y$ بمقدار ٤ وتبقى $x$ عند ٢. ولحساب الميل نحتاج إلى $[[4|0]]$، وهو غير معرّف.`),
+      T(`You can go up 4 more units to $(2,9)$, still with no horizontal change. The vertical line $x=2$ gives several values of $y$ for the same $x$, so it cannot be written as $y=f(x)$.`,
+        `يمكنك الصعود ٤ وحدات أخرى إلى $(2,9)$ من دون تغيّر أفقي. يعطي المستقيم الرأسي $x=2$ عدة قيم لـ $y$ عند قيمة $x$ نفسها، لذا لا يمكن كتابته على الصورة $y=f(x)$.`) ] },
+    { t: 'visual', kind: 'slope', points: [[2, 1], [2, 5], [2, 9]],
+      caption: T(`On the vertical line, y increases by 4 each step and x stays fixed. There is no 3-unit step in x along this line.`,
+        `على المستقيم الرأسي، تزيد y بمقدار ٤ في كل خطوة وتبقى x ثابتة. لا توجد خطوة أفقية مقدارها ٣ وحدات على هذا المستقيم.`) },
     { t: 'example', title: T(`A phone plan`, `باقة هاتف`), steps: [
       T(`A plan costs 20 per month plus 0.5 per GB of data.`, `باقة تكلف ٢٠ شهرياً و٠٫٥ لكل غيغابايت من البيانات.`),
       T(`Cost $C(g) = 0.5g + 20$. Slope 0.5 per GB, intercept 20.`, `التكلفة $C(g) = 0.5g + 20$. الميل ٠٫٥ لكل غيغابايت، والمقطع ٢٠.`),
@@ -7166,6 +7199,7 @@ function visualSVG(b, prog = 1) {
     case 'sort': return vSort(b, P);
     case 'area': return vArea(b, P);
     case 'fn': return vFn(b, P);
+    case 'slope': return vSlope(b, P);
     case 'array': return vArray(b, P);
     case 'pythag': return vPythag(b, P);
     case 'anglesum': return vAngleSum(b, P);
@@ -7298,6 +7332,37 @@ function vFn(b, P) {
   (b.points || []).forEach((p, i) => { if (fin > 0) s += `<g opacity="${fin}"><circle cx="${pf.X(p.x)}" cy="${pf.Y(p.y)}" r="6" fill="${p.open ? 'var(--card)' : p.color || '#e11d48'}" stroke="${p.open ? p.color || '#e11d48' : '#fff'}" stroke-width="2"/>` +
     (p.label ? `<text x="${pf.X(p.x) + (p.dx ?? 10)}" y="${pf.Y(p.y) + (p.dy ?? -10)}" font-size="13" font-weight="bold" fill="${p.color || '#e11d48'}">${esc(vlabel(p.label))}</text>` : '') + '</g>'; });
   return { h: 292, svg: s };
+}
+
+/* Plot a line and two repeated steps from three points on it. */
+function vSlope(b, P) {
+  const { X, Y, s } = plotFrame([-1, 7], [0, 10], { xstep: 1, ystep: 1 });
+  const [first, , last] = b.points;
+  const dx = last[0] - first[0], dy = last[1] - first[1];
+  const color = 'var(--primary-text)';
+  const steps = vPhase(P, .3, .85);
+  const signed = n => n > 0 ? '+' + n : n < 0 ? '−' + Math.abs(n) : '0';
+  const stepStroke = 'fill="none" stroke="var(--predict-ink)" stroke-width="3" stroke-dasharray="8 5"';
+  let svg = s + vText(625, 274, 'x') + vText(36, 18, 'y');
+  svg += `<path d="M${X(first[0] - dx * .08)} ${Y(first[1] - dy * .08)} L${X(last[0] + dx * .08)} ${Y(last[1] + dy * .08)}"
+    fill="none" stroke="${color}" stroke-width="3"/>`;
+  b.points.slice(1).forEach(([x2, y2], i) => {
+    const [x1, y1] = b.points[i];
+    const X1 = X(x1), X2 = X(x2), Y1 = Y(y1), Y2 = Y(y2);
+    const opacity = `opacity="${steps}"`;
+    svg += `<g ${opacity}><path d="M${X1} ${Y1} H${X2} V${Y2}" ${stepStroke}/>` +
+      vText(X1 === X2 ? X1 - 12 : (X1 + X2) / 2, Y1 + 22, `Δx = ${signed(x2 - x1)}`,
+        'var(--ink)', 17, X1 === X2 ? 'end' : 'middle') +
+      vText(X2 + 12, Y1 === Y2 ? Y2 + 22 : (Y1 + Y2) / 2, `Δy = ${signed(y2 - y1)}`, 'var(--ink)', 17, 'start') +
+      '</g>';
+  });
+  b.points.forEach(([x, y], i) => {
+    const labelBelow = dx > 0 && dy < 0;
+    svg += `<circle cx="${X(x)}" cy="${Y(y)}" r="5" fill="${color}"/>` +
+      vText(X(x) - (dx === 0 ? 12 : 0), Y(y) + (labelBelow && i === 0 ? 18 : -11),
+        `(${x}, ${y})`, color, 16, dx === 0 ? 'end' : 'middle');
+  });
+  return { h: 292, svg };
 }
 
 /* Rectangular arrays of dots: rows × cols, filled row by row. b.groups splits columns with gaps; b.mark = number of dots highlighted. */
