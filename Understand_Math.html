@@ -297,6 +297,7 @@ details.proof ol{margin:10px 0 0}
 <link rel="stylesheet" href="conceptual.css">
 <link rel="stylesheet" href="history.css">
 <link rel="stylesheet" href="practical.css">
+<link rel="stylesheet" href="worked-example-visuals.css">
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -7066,7 +7067,8 @@ function blockHTML(b, key) {
     case 'thm': return box('thm', esc(t('ls.thm')) + (b.title ? ' · ' + rich(L(b.title)) : ''), `<p>${rich(L(b.text))}</p>`);
     case 'why': return box('why', esc(t('ls.why')), `<p>${rich(L(b.text))}</p>`);
     case 'proof': return `<details class="proof"><summary>${esc(t('ls.proof'))}: ${rich(L(b.title))}</summary><ol>${b.steps.map(s => `<li>${rich(L(s))}</li>`).join('')}</ol></details>`;
-    case 'example': return `<div class="example"><b class="tag">${esc(t('ls.example'))}</b><h3>${rich(L(b.title))}</h3><ol>${b.steps.map(s => `<li>${rich(L(s))}</li>`).join('')}</ol></div>`;
+    case 'example': return `<div class="example"><b class="tag">${esc(t('ls.example'))}</b><h3>${rich(L(b.title))}</h3>
+      <ol${b.stepDiagram ? ' class="worked-step-diagram" role="list"' : ''}>${b.steps.map(s => `<li>${rich(L(s))}</li>`).join('')}</ol></div>`;
     case 'lab': return `<div class="labhost" data-lab="${b.id}"></div>`;
     case 'widget': return `<div class="widget panel" data-widget="${b.w}" data-key="${key}"></div>`;
     case 'apply': return `<h2>${esc(t('ls.apply'))}</h2><div class="applist">${b.items.map(it => `<div class="panel"><h3>${rich(L(it.title))}</h3><p>${rich(L(it.text))}</p></div>`).join('')}</div>`;
@@ -7303,6 +7305,11 @@ function visualSVG(b, prog = 1) {
     case 'real-world-scene': return vRealWorldScene(b, P);
     case 'message-tree': return vMessageTree(P);
     case 'lemonade-pour': return vLemonadePour(P);
+    case 'worked-right-triangle': return vWorkedRightTriangle(b, P);
+    case 'dice-sum': return vDiceSum(P);
+    case 'factor-tree': return vFactorTree(P);
+    case 'garden-circle': return vGardenCircle(P);
+    case 'angle-partition': return vAnglePartition(P);
     case 'pizza-sharing': return vPizzaSharing(P);
     case 'park-shortcut': return vParkShortcut(P);
     case 'ferris-wheel-scene': return vFerrisWheelScene(P);
@@ -8652,6 +8659,7 @@ function init() {
 <script src="site-services.js"></script>
 <script src="opening-visuals.js"></script>
 <script src="real-world-scenes.js"></script>
-<script>arrangeOpeningFigures(); addRealWorldScenes(); init(); initSiteServices();</script>
+<script src="worked-example-visuals.js"></script>
+<script>arrangeOpeningFigures(); addRealWorldScenes(); addWorkedExampleFigures(); init(); initSiteServices();</script>
 </body>
 </html>
