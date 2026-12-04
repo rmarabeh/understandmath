@@ -7128,7 +7128,7 @@ function renderLesson(slug, topic) {
 /* Figure animations share a virtual clock so the speed control applies across lessons. */
 const DEFAULT_ANIMATION_SPEED = 1;
 const ANIMATION_SPEEDS = [0.5, 1, 1.5];
-const ANIMATION_CLOCK_RATE = 0.45;
+const ANIMATION_CLOCK_RATE = 0.3;
 const savedAnimationSpeed = Number(recall('um.speed'));
 let SPEED = ANIMATION_SPEEDS.includes(savedAnimationSpeed) ? savedAnimationSpeed : DEFAULT_ANIMATION_SPEED;
 let _vReal = performance.now(), _vT = _vReal;
