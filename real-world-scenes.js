@@ -1,11 +1,6 @@
 /* Each panel depicts a quantity, group, or step in its lesson's opening example. */
 const scenePanel = (icon, en, ar, value = '') => ({ icon, label: T(en, ar), value });
 const realWorldScenes = {
-  fractions: [
-    scenePanel('🍕', 'Pizzas to share', 'بيتزا للتوزيع', '3'),
-    scenePanel('👥', 'Friends', 'أصدقاء', '4'),
-    scenePanel('🍕', 'Slices for each friend', 'قطع لكل صديق', '3 × ¼')
-  ],
   'negative-numbers': [
     scenePanel('🌡️', '6 p.m.', '٦ مساءً', '+6 °C'),
     scenePanel('🌆', '10 p.m.', '١٠ مساءً', '0 °C'),
@@ -21,16 +16,6 @@ const realWorldScenes = {
     scenePanel('⏱️', 'For each minute', 'لكل دقيقة', '+0.25'),
     scenePanel('🧾', 'Total bill', 'الفاتورة', '15 + 0.25x')
   ],
-  'pythagorean-theorem': [
-    scenePanel('🚶', 'Walk east', 'سر شرقاً', '300 m'),
-    scenePanel('🚶', 'Turn north', 'انعطف شمالاً', '400 m'),
-    scenePanel('🏫', 'Park shortcut', 'طريق مختصر عبر الحديقة', '? m')
-  ],
-  'trigonometric-functions': [
-    scenePanel('🎡', 'Wheel radius', 'نصف قطر العجلة', '10 m'),
-    scenePanel('📏', 'Centre above ground', 'ارتفاع المركز عن الأرض', '12 m'),
-    scenePanel('↺', 'Height after turning', 'الارتفاع بعد الدوران', '30° → ?')
-  ],
   probability: [
     scenePanel('⚽', 'Who kicks off?', 'من يبدأ اللعب؟'),
     scenePanel('🪙', 'Toss the coin', 'ارمِ العملة'),
@@ -40,11 +25,6 @@ const realWorldScenes = {
     scenePanel('🚗', 'Constant speed', 'سرعة ثابتة', '20 m/s'),
     scenePanel('⏱️', 'Time on the road', 'الزمن على الطريق', '3 s'),
     scenePanel('📏', 'Distance travelled', 'المسافة المقطوعة', '60 m')
-  ],
-  'expressions-identities': [
-    scenePanel('🪑', 'One table', 'طاولة واحدة', '4'),
-    scenePanel('🪑', 'Two tables', 'طاولتان', '6'),
-    scenePanel('🪑', 'Three tables', 'ثلاث طاولات', '8')
   ],
   'systems-of-equations': [
     scenePanel('📱', 'Plan A', 'الباقة أ', '15 + 0.25x'),
@@ -169,11 +149,6 @@ const realWorldScenes = {
     scenePanel('🚚', 'Delivery driver', 'سائقة التوصيل'),
     scenePanel('🏪', 'Shops on the route', 'المتاجر على المسار', '5'),
     scenePanel('🛣️', 'Can every road be used once?', 'هل تمرّ بكل طريق مرة واحدة؟')
-  ],
-  'sequences-recursion': [
-    scenePanel('□', 'One square', 'مربع واحد', '4'),
-    scenePanel('□□', 'Two share a side', 'مربعان يشتركان في ضلع', '7'),
-    scenePanel('□□□', 'Three squares in a row', 'ثلاثة مربعات في صف', '10')
   ],
   vectors: [
     scenePanel('✈️', 'Plane flies north', 'الطائرة تتجه شمالاً', '300 km/h'),
@@ -395,6 +370,31 @@ const realWorldScenes = {
 };
 
 const illustratedOpenings = {
+  fractions: {
+    kind: 'pizza-sharing', dur: 2600,
+    caption: T('Cut each of the three pizzas into four equal slices. Each friend gets one slice from each pizza, making three quarters of a pizza.',
+      'قسّم كل بيتزا من الثلاث إلى أربع قطع متساوية. يأخذ كل صديق قطعة من كل بيتزا، فيحصل على ثلاثة أرباع بيتزا.')
+  },
+  'pythagorean-theorem': {
+    kind: 'park-shortcut', dur: 2600,
+    caption: T('The street route goes 300 m east and 400 m north. The shortcut runs from the same starting point to the same school across the park.',
+      'يمتد طريق الشوارع ٣٠٠ متر شرقاً و٤٠٠ متر شمالاً. يربط الطريق المختصر نقطة البداية نفسها بالمدرسة عبر الحديقة.')
+  },
+  'trigonometric-functions': {
+    kind: 'ferris-wheel-scene', dur: 2800,
+    caption: T('The cabin starts level with the wheel’s centre, 12 m above the ground. After a 30° turn, it rises by half the radius, or 5 m. Its height above ground is 17 m.',
+      'تبدأ العربة على مستوى مركز العجلة، على ارتفاع ١٢ متراً عن الأرض. وبعد دوران ٣٠° ترتفع نصف نصف القطر، أي ٥ أمتار. فيصبح ارتفاعها عن الأرض ١٧ متراً.')
+  },
+  'expressions-identities': {
+    kind: 'cafe-tables', dur: 2700,
+    caption: T('Each new table adds a chair above and a chair below. The two chairs at the ends stay, so n tables seat 2n + 2 people.',
+      'تضيف كل طاولة كرسياً في الأعلى وآخر في الأسفل. ويبقى كرسيّ الطرفين، لذا يتّسع صفّ من n طاولات لـ 2n + 2 شخصاً.')
+  },
+  'sequences-recursion': {
+    kind: 'matchstick-squares',
+    caption: T('The first square uses four matches. Each next square shares a side, so only three new matches are needed.',
+      'يحتاج المربع الأول إلى أربعة أعواد. ويشترك كل مربع جديد في ضلع مع سابقه، فتحتاج إلى ثلاثة أعواد إضافية فقط.')
+  },
   'powers-roots': {
     kind: 'message-tree', dur: 3300,
     caption: T('One sender reaches 3 different friends on day 1. Each of those 3 reaches 3 new friends on day 2, making 9 new recipients. Repeat the same rule to predict day 5.',
@@ -543,4 +543,102 @@ function vLemonadePour(P) {
     return svg;
   };
   return { h: 297, svg: recipe(20, 1) + recipe(330, 2) };
+}
+
+function vPizzaSharing(P) {
+  const colours = ['#de7344', '#e8b242', '#86a84d', '#529dba'];
+  const cut = vPhase(P, .05, .42), share = vPhase(P, .46, .95);
+  const slice = (index, radius) =>
+    `<path d="M0 0 H${radius} A${radius} ${radius} 0 0 1 0 ${radius} Z"
+      transform="rotate(${90 * index})" fill="${colours[index]}" stroke="#754723" stroke-width="2"/>
+      <circle cx="${radius * .42}" cy="${radius * .42}" r="${radius * .11}" fill="#a53732" transform="rotate(${90 * index})"/>`;
+  let svg = vText(320, 22, T('Cut three pizzas into quarters', 'قسّم ثلاث بيتزا إلى أرباع'), 'var(--ink)', 22);
+  for (const x of [172, 320, 468]) {
+    svg += `<g transform="translate(${x} 68)"><circle r="32" fill="#e8b242" stroke="#754723" stroke-width="3"/>
+      <g opacity="${cut}">${colours.map((_, i) => slice(i, 32)).join('')}</g></g>`;
+  }
+  for (const [i, x] of [95, 245, 395, 545].entries()) {
+    svg += `<circle cx="${x}" cy="166" r="49" fill="var(--card)" stroke="var(--line)" stroke-width="3"/>
+      <g opacity="${share}" class="pizza-portion">${[x - 22, x, x + 22].map(tx =>
+        `<g transform="translate(${tx} 160) rotate(${-90 * i})">${slice(i, 19)}</g>`).join('')}</g>` +
+      vText(x, 231, '3 × ¼ = ¾', 'var(--ink)', 18);
+  }
+  return { h: 248, svg };
+}
+
+function vParkShortcut(P) {
+  const legs = vPhase(P, 0, .56), shortcut = vPhase(P, .55, .96);
+  const route = (d, color, progress) => `<path d="${d}" fill="none" stroke="${color}" stroke-width="7"
+    stroke-linecap="round" pathLength="100" stroke-dasharray="100 100" stroke-dashoffset="${100 * (1 - progress)}"/>`;
+  const trees = [[343, 165], [301, 193], [363, 134], [382, 101]].map(([x, y]) =>
+    `<path d="M${x} ${y} l-10 17 h20 Z" fill="#238654"/><path d="M${x} ${y + 17} v6" stroke="#875c3f" stroke-width="3"/>`).join('');
+  const svg = '<path d="M250 219 H389 V34 Z" fill="#8bc67a" opacity=".25"/>' + trees +
+    route('M250 219 H389 V34', 'var(--primary-text)', legs) +
+    route('M250 219 L389 34', 'var(--predict-ink)', shortcut) +
+    '<path d="M373 219 v-16 h16" fill="none" stroke="var(--ink)" stroke-width="2"/>' +
+    '<circle cx="250" cy="219" r="6" fill="var(--ink)"/><circle cx="389" cy="34" r="6" fill="var(--ink)"/>' +
+    vText(242, 250, T('Start', 'البداية'), 'var(--ink)', 19) +
+    vText(418, 37, T('School', 'المدرسة'), 'var(--ink)', 19, 'start') +
+    vText(324, 245, '300 m', 'var(--primary-text)', 20) +
+    vText(411, 135, '400 m', 'var(--primary-text)', 20, 'start') +
+    vText(302, 124, '? m', 'var(--predict-ink)', 23);
+  return { h: 262, svg };
+}
+
+function vFerrisWheelScene(P) {
+  const cx = 320, cy = 106, r = 78, ground = cy + 1.2 * r;
+  const angle = vPhase(P, .15, .85) * Math.PI / 6;
+  const cabinX = cx + r * Math.cos(angle), cabinY = cy - r * Math.sin(angle);
+  const spokes = Array.from({ length: 12 }, (_, i) => {
+    const theta = i * Math.PI / 6 + angle;
+    return `<path d="M${cx} ${cy} L${cx + r * Math.cos(theta)} ${cy - r * Math.sin(theta)}" stroke="var(--muted)" opacity=".6"/>`;
+  }).join('');
+  const svg = `<path d="M140 ${ground} H508 M285 ${ground} L320 106 L355 ${ground}" fill="none" stroke="var(--muted)" stroke-width="3"/>
+    <circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="var(--primary-text)" stroke-width="4"/>` + spokes +
+    `<path d="M${cx} ${cy} L${cabinX} ${cabinY}" stroke="var(--primary-text)" stroke-width="4"/>
+    <path d="M${cabinX} ${cabinY} H463 M463 ${cabinY} V${ground}" fill="none" stroke="var(--predict-ink)" stroke-dasharray="5 4"/>
+    <rect class="ferris-cabin" x="${cabinX - 11}" y="${cabinY - 7}" width="22" height="15" rx="5" fill="#e6a826" stroke="var(--ink)"/>
+    <circle cx="${cx}" cy="${cy}" r="5" fill="var(--primary-text)"/>` +
+    vText(210, 151, '12 m', 'var(--ink)', 20) +
+    vText(349, 82, '10 m', 'var(--primary-text)', 17) +
+    vText(485, 143, T('Cabin height', 'ارتفاع العربة'), 'var(--predict-ink)', 17, 'start') +
+    vText(cx, 229, T('Ground', 'الأرض'), 'var(--ink)', 19);
+  return { h: 246, svg };
+}
+
+function vCafeTables(P) {
+  const chair = (x, y) => `<rect class="cafe-chair" x="${x - 7}" y="${y - 7}" width="14" height="14" rx="4"
+    fill="var(--primary-text)" stroke="var(--card)" stroke-width="1.5"/>`;
+  let svg = '';
+  for (const [i, cx] of [110, 320, 530].entries()) {
+    const count = i + 1, width = count * 32, left = cx - width / 2;
+    svg += `<g opacity="${vPhase(P, i * .2, i * .2 + .4)}">` + chair(left - 15, 77) + chair(left + width + 15, 77);
+    for (let j = 0; j < count; j++) {
+      const x = left + j * 32;
+      svg += `<rect x="${x}" y="61" width="32" height="32" rx="3" fill="#c89261" stroke="#72401e"/>` +
+        chair(x + 16, 47) + chair(x + 16, 107);
+    }
+    svg += vText(cx, 145, `2 × ${count} + 2 = ${2 * count + 2}`, 'var(--ink)', 20) + '</g>';
+  }
+  return { h: 164, svg };
+}
+
+function vMatchstickSquares(P) {
+  const match = (x1, y1, x2, y2, color) =>
+    `<path class="square-matchstick" d="M${x1} ${y1} L${x2} ${y2}" stroke="#ba8256" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="${x1}" cy="${y1}" r="3.4" fill="${color}"/>`;
+  let svg = '';
+  for (const [i, cx] of [110, 320, 530].entries()) {
+    const count = i + 1, left = cx - 19 * count, top = 41, bottom = 79;
+    svg += `<g opacity="${vPhase(P, i * .2, i * .2 + .36)}">` +
+      match(left, top, left, bottom, '#c93c44');
+    for (let j = 0; j < count; j++) {
+      const a = left + j * 38, b = a + 38;
+      const color = j === count - 1 && i > 0 ? '#0d897a' : '#c93c44';
+      svg += match(a + 3, top, b - 3, top, color) + match(a + 3, bottom, b - 3, bottom, color) +
+        match(b, top, b, bottom, color);
+    }
+    svg += vText(cx, 116, 1 + 3 * count, 'var(--ink)', 22) + '</g>';
+  }
+  return { h: 135, svg };
 }
