@@ -4435,7 +4435,7 @@ LESSONS.push(
 {
   slug: 'odd-even', difficulty: 'foundation', topic: 0, prereq: ['place-value'], related: ['prime-numbers', 'proof-techniques', 'visual-proofs'],
   title: T(`Odd and even numbers`, `الأعداد الفردية والزوجية`),
-  question: T(`Why is odd + odd always even, and how can you tell instantly whether a huge number is even?`, `لماذا يكون مجموع عددين فرديين زوجياً دائماً؟ وكيف تعرف فوراً إن كان عدد ضخم زوجياً؟`),
+  question: T(`Which can you share equally between two baskets: 14 apples or 15 apples?`, `أيّهما يمكنك توزيعه بالتساوي على سلّتين: ١٤ تفاحة أم ١٥ تفاحة؟`),
   objectives: [
     T(`Recognise odd and even numbers by pairing.`, `تمييز الأعداد الفردية والزوجية بالتزويج.`),
     T(`Explain the rules for adding and multiplying odd and even numbers.`, `تفسير قواعد جمع الأعداد الفردية والزوجية وضربها.`),
@@ -4443,6 +4443,14 @@ LESSONS.push(
   ],
   blocks: [
     { t: 'h', text: T(`Start with a real situation`, `لنبدأ بموقف من الواقع`) },
+    { t: 'example', title: T(`Can two baskets hold equal shares?`, `هل نوزّع التفاح بالتساوي على سلّتين؟`), steps: [
+      T(`Put one apple in each basket at a time. With 14 apples, you make 7 pairs. Each basket gets 7 and none are left over, so 14 is **even**.`,
+        `ضع تفاحة في كل سلّة في كل مرة. من ١٤ تفاحة تكوّن ٧ أزواج. تحصل كل سلّة على ٧ ولا يتبقّى شيء، فالعدد ١٤ **زوجي**.`),
+      T(`Start with 15 instead. After 7 pairs, one apple is left. Giving it to either basket would make the shares unequal, so 15 is **odd**.`,
+        `ابدأ بـ١٥ تفاحة. بعد توزيع ٧ أزواج تبقى تفاحة واحدة. إذا وضعتها في أي سلّة تصبح الحصّتان غير متساويتين، فالعدد ١٥ **فردي**.`) ] },
+    { t: 'visual', kind: 'even-shares', dur: 2700,
+      caption: T(`Fourteen splits into 7 and 7. Fifteen splits into two equal groups of 7 with one left over.`,
+        `ينقسم العدد ١٤ إلى مجموعتين من ٧. ويعطي العدد ١٥ مجموعتين متساويتين من ٧ مع تفاحة واحدة متبقّية.`) },
     { t: 'model', title: T(`Pairing up for a dance`, `التزاوج في حلقة رقص`), text: T(`A teacher asks the class to stand in pairs. With 14 students everyone has a partner. With 15 students, one student is left over. Numbers that split into pairs with nobody left over are **even**; numbers that leave one over are **odd**.`,
       `يطلب معلم من الطلاب الوقوف أزواجاً. مع ١٤ طالباً يجد كل طالب شريكاً، ومع ١٥ طالباً يبقى طالب واحد دون شريك. الأعداد التي تنقسم إلى أزواج دون أن يبقى أحد **زوجية**، والتي يبقى فيها واحد **فردية**.`) },
     { t: 'table', head: [T(`Students`, `الطلاب`), T(`Pairs`, `الأزواج`), T(`Left over`, `الباقي`), T(`Type`, `النوع`)],
@@ -4471,14 +4479,11 @@ LESSONS.push(
       { title: T(`Error checking`, `اكتشاف الأخطاء`), text: T(`Computers add a "parity bit" so a data error that flips one bit can be detected.`, `تضيف الحواسيب «بت الزوجية» لاكتشاف الخطأ الذي يقلب بتاً واحداً في البيانات.`) } ] },
     { t: 'history', evidence: 'documented', text: T(`Greek mathematicians treated odd and even numbers as a basic division of the numbers; Euclid's Elements (Book IX, Propositions 21–34) proves rules such as "an even number added to an even number is even".`,
       `عامل الرياضيون الإغريق الأعداد الفردية والزوجية تقسيماً أساسياً للأعداد، ويبرهن كتاب «العناصر» لإقليدس (المقالة التاسعة، القضايا ٢١–٣٤) قواعد مثل «العدد الزوجي المضاف إلى عدد زوجي زوجي».`) },
-    { t: 'example', title: T(`Can two baskets hold equal shares?`, `هل نوزّع التفاح بالتساوي على سلّتين؟`), steps: [
-      T(`Put one apple in each basket at a time. With 14 apples, you make 7 pairs. Each basket gets 7 and none are left over, so 14 is **even**.`,
-        `ضع تفاحة في كل سلّة في كل مرة. من ١٤ تفاحة تكوّن ٧ أزواج. تحصل كل سلّة على ٧ ولا يتبقّى شيء، فالعدد ١٤ **زوجي**.`),
-      T(`Start with 15 instead. After 7 pairs, one apple is left. Giving it to either basket would make the shares unequal, so 15 is **odd**.`,
-        `ابدأ بـ١٥ تفاحة. بعد توزيع ٧ أزواج تبقى تفاحة واحدة. إذا وضعتها في أي سلّة تصبح الحصّتان غير متساويتين، فالعدد ١٥ **فردي**.`) ] },
-    { t: 'visual', kind: 'even-shares', dur: 2700,
-      caption: T(`Fourteen splits into 7 and 7. Fifteen splits into two equal groups of 7 with one left over.`,
-        `ينقسم العدد ١٤ إلى مجموعتين من ٧. ويعطي العدد ١٥ مجموعتين متساويتين من ٧ مع تفاحة واحدة متبقّية.`) },
+    { t: 'mcq', q: T(`You put as many of the 15 apples as you can into two baskets with equal shares. How many are left over?`,
+      `لديك ١٥ تفاحة. إذا وضعت أكبر عدد ممكن منها في سلّتين بحصّتين متساويتين، فكم تفاحة تتبقّى؟`),
+      options: [`1`, `0`, `2`, `7`], answer: 0,
+      explain: T(`Put seven apples in each basket. One apple remains, so 15 is odd.`,
+        `ضع سبع تفاحات في كل سلّة. تبقى تفاحة واحدة، لذا فالعدد ١٥ فردي.`) },
     { t: 'mcq', q: T(`Which is odd?`, `أيّها فردي؟`), options: [`$9 × 7$`, `$8 × 7$`, `$9 + 7$`, `$5 + 5$`], answer: 0,
       explain: T(`Odd × odd = odd: $63$. The others are even.`, `فردي × فردي = فردي: $63$. أما البقية فزوجية.`) },
     { t: 'num', q: T(`How many even numbers are there from 1 to 50?`, `كم عدداً زوجياً يوجد من ١ إلى ٥٠؟`), answer: 25, tol: 0,
@@ -7119,12 +7124,13 @@ function renderLesson(slug, topic) {
 }
 
 /* Figure animations share a virtual clock so the speed control applies across lessons. */
-const DEFAULT_ANIMATION_SPEED = 0.6;
-const ANIMATION_SPEEDS = [0.5, DEFAULT_ANIMATION_SPEED, 0.8, 1, 1.5];
+const DEFAULT_ANIMATION_SPEED = 1;
+const ANIMATION_SPEEDS = [0.5, 1, 1.5];
+const ANIMATION_CLOCK_RATE = 0.45;
 const savedAnimationSpeed = Number(recall('um.speed'));
 let SPEED = ANIMATION_SPEEDS.includes(savedAnimationSpeed) ? savedAnimationSpeed : DEFAULT_ANIMATION_SPEED;
 let _vReal = performance.now(), _vT = _vReal;
-function aNow(real = performance.now()) { _vT += Math.max(0, real - _vReal) * SPEED; _vReal = Math.max(_vReal, real); return _vT; }
+function aNow(real = performance.now()) { _vT += Math.max(0, real - _vReal) * ANIMATION_CLOCK_RATE * SPEED; _vReal = Math.max(_vReal, real); return _vT; }
 const speedCtl = () => `<span class="speedctl" role="group" aria-label="${esc(t('an.speed'))}">${ANIMATION_SPEEDS.map(v =>
   `<button type="button" data-speed="${v}" aria-pressed="${v === SPEED}" title="${esc(t('an.speed'))}">${v}×</button>`).join('')}</span>`;
 function setSpeed(v) {

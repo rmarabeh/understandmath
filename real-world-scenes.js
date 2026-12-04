@@ -417,7 +417,8 @@ function addRealWorldScenes() {
         label[lang] + (value ? ' (' + value + ')' : '')).join(lang === 'ar' ? '، ' : ', ') + '.'))
     });
     if (!figure) continue;
-    const opening = blocks.findIndex(b => b.t === 'model' || b.t === 'example');
+    const model = blocks.findIndex(b => b.t === 'model');
+    const opening = model >= 0 ? model : blocks.findIndex(b => b.t === 'example');
     if (opening >= 0) blocks.splice(opening + 1, 0, { t: 'visual', ...figure });
   }
 }
