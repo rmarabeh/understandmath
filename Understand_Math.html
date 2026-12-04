@@ -4471,6 +4471,14 @@ LESSONS.push(
       { title: T(`Error checking`, `اكتشاف الأخطاء`), text: T(`Computers add a "parity bit" so a data error that flips one bit can be detected.`, `تضيف الحواسيب «بت الزوجية» لاكتشاف الخطأ الذي يقلب بتاً واحداً في البيانات.`) } ] },
     { t: 'history', evidence: 'documented', text: T(`Greek mathematicians treated odd and even numbers as a basic division of the numbers; Euclid's Elements (Book IX, Propositions 21–34) proves rules such as "an even number added to an even number is even".`,
       `عامل الرياضيون الإغريق الأعداد الفردية والزوجية تقسيماً أساسياً للأعداد، ويبرهن كتاب «العناصر» لإقليدس (المقالة التاسعة، القضايا ٢١–٣٤) قواعد مثل «العدد الزوجي المضاف إلى عدد زوجي زوجي».`) },
+    { t: 'example', title: T(`Can two baskets hold equal shares?`, `هل نوزّع التفاح بالتساوي على سلّتين؟`), steps: [
+      T(`Put one apple in each basket at a time. With 14 apples, you make 7 pairs. Each basket gets 7 and none are left over, so 14 is **even**.`,
+        `ضع تفاحة في كل سلّة في كل مرة. من ١٤ تفاحة تكوّن ٧ أزواج. تحصل كل سلّة على ٧ ولا يتبقّى شيء، فالعدد ١٤ **زوجي**.`),
+      T(`Start with 15 instead. After 7 pairs, one apple is left. Giving it to either basket would make the shares unequal, so 15 is **odd**.`,
+        `ابدأ بـ١٥ تفاحة. بعد توزيع ٧ أزواج تبقى تفاحة واحدة. إذا وضعتها في أي سلّة تصبح الحصّتان غير متساويتين، فالعدد ١٥ **فردي**.`) ] },
+    { t: 'visual', kind: 'even-shares', dur: 2700,
+      caption: T(`Fourteen splits into 7 and 7. Fifteen splits into two equal groups of 7 with one left over.`,
+        `ينقسم العدد ١٤ إلى مجموعتين من ٧. ويعطي العدد ١٥ مجموعتين متساويتين من ٧ مع تفاحة واحدة متبقّية.`) },
     { t: 'mcq', q: T(`Which is odd?`, `أيّها فردي؟`), options: [`$9 × 7$`, `$8 × 7$`, `$9 + 7$`, `$5 + 5$`], answer: 0,
       explain: T(`Odd × odd = odd: $63$. The others are even.`, `فردي × فردي = فردي: $63$. أما البقية فزوجية.`) },
     { t: 'num', q: T(`How many even numbers are there from 1 to 50?`, `كم عدداً زوجياً يوجد من ١ إلى ٥٠؟`), answer: 25, tol: 0,
@@ -7111,8 +7119,8 @@ function renderLesson(slug, topic) {
 }
 
 /* Figure animations share a virtual clock so the speed control applies across lessons. */
-const DEFAULT_ANIMATION_SPEED = 0.8;
-const ANIMATION_SPEEDS = [0.5, DEFAULT_ANIMATION_SPEED, 1, 1.5];
+const DEFAULT_ANIMATION_SPEED = 0.6;
+const ANIMATION_SPEEDS = [0.5, DEFAULT_ANIMATION_SPEED, 0.8, 1, 1.5];
 const savedAnimationSpeed = Number(recall('um.speed'));
 let SPEED = ANIMATION_SPEEDS.includes(savedAnimationSpeed) ? savedAnimationSpeed : DEFAULT_ANIMATION_SPEED;
 let _vReal = performance.now(), _vT = _vReal;
@@ -7292,6 +7300,10 @@ function visualSVG(b, prog = 1) {
     case 'triangle-match': return vTriangleMatch(b, P);
     case 'fn': return vFn(b, P);
     case 'orange-groups': return vOrangeGroups(P);
+    case 'real-world-scene': return vRealWorldScene(b, P);
+    case 'message-tree': return vMessageTree(P);
+    case 'lemonade-pour': return vLemonadePour(P);
+    case 'even-shares': return vEvenShares(P);
     case 'matchstick-bundles': return vMatchstickBundles(P);
     case 'chair-arrangements': return vChairArrangements(P);
     case 'opening-flow': return vOpeningFlow(b, P);
@@ -8634,6 +8646,7 @@ function init() {
 <script src="trigonometry.js"></script>
 <script src="site-services.js"></script>
 <script src="opening-visuals.js"></script>
-<script>arrangeOpeningFigures(); init(); initSiteServices();</script>
+<script src="real-world-scenes.js"></script>
+<script>arrangeOpeningFigures(); addRealWorldScenes(); init(); initSiteServices();</script>
 </body>
 </html>

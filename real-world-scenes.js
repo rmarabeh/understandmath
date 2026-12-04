@@ -1,0 +1,546 @@
+/* Each panel depicts a quantity, group, or step in its lesson's opening example. */
+const scenePanel = (icon, en, ar, value = '') => ({ icon, label: T(en, ar), value });
+const realWorldScenes = {
+  fractions: [
+    scenePanel('🍕', 'Pizzas to share', 'بيتزا للتوزيع', '3'),
+    scenePanel('👥', 'Friends', 'أصدقاء', '4'),
+    scenePanel('🍕', 'Slices for each friend', 'قطع لكل صديق', '3 × ¼')
+  ],
+  'negative-numbers': [
+    scenePanel('🌡️', '6 p.m.', '٦ مساءً', '+6 °C'),
+    scenePanel('🌆', '10 p.m.', '١٠ مساءً', '0 °C'),
+    scenePanel('🌙', 'Midnight', 'منتصف الليل', '−3 °C')
+  ],
+  percentages: [
+    scenePanel('📝', 'Class A: passed', 'الصف أ: الناجحون', '18 / 24'),
+    scenePanel('📝', 'Class B: passed', 'الصف ب: الناجحون', '21 / 30'),
+    scenePanel('⚖️', 'Compare out of 100', 'قارن من أصل ١٠٠', '%')
+  ],
+  'linear-equations': [
+    scenePanel('📱', 'Monthly fee', 'الرسم الشهري', '15'),
+    scenePanel('⏱️', 'For each minute', 'لكل دقيقة', '+0.25'),
+    scenePanel('🧾', 'Total bill', 'الفاتورة', '15 + 0.25x')
+  ],
+  'pythagorean-theorem': [
+    scenePanel('🚶', 'Walk east', 'سر شرقاً', '300 m'),
+    scenePanel('🚶', 'Turn north', 'انعطف شمالاً', '400 m'),
+    scenePanel('🏫', 'Park shortcut', 'طريق مختصر عبر الحديقة', '? m')
+  ],
+  'trigonometric-functions': [
+    scenePanel('🎡', 'Wheel radius', 'نصف قطر العجلة', '10 m'),
+    scenePanel('📏', 'Centre above ground', 'ارتفاع المركز عن الأرض', '12 m'),
+    scenePanel('↺', 'Height after turning', 'الارتفاع بعد الدوران', '30° → ?')
+  ],
+  probability: [
+    scenePanel('⚽', 'Who kicks off?', 'من يبدأ اللعب؟'),
+    scenePanel('🪙', 'Toss the coin', 'ارمِ العملة'),
+    scenePanel('📝', 'Count heads and tails', 'عدّ نتائج كل وجه')
+  ],
+  integration: [
+    scenePanel('🚗', 'Constant speed', 'سرعة ثابتة', '20 m/s'),
+    scenePanel('⏱️', 'Time on the road', 'الزمن على الطريق', '3 s'),
+    scenePanel('📏', 'Distance travelled', 'المسافة المقطوعة', '60 m')
+  ],
+  'expressions-identities': [
+    scenePanel('🪑', 'One table', 'طاولة واحدة', '4'),
+    scenePanel('🪑', 'Two tables', 'طاولتان', '6'),
+    scenePanel('🪑', 'Three tables', 'ثلاث طاولات', '8')
+  ],
+  'systems-of-equations': [
+    scenePanel('📱', 'Plan A', 'الباقة أ', '15 + 0.25x'),
+    scenePanel('📱', 'Plan B', 'الباقة ب', '0.40x'),
+    scenePanel('🧾', 'Same cost at?', 'متى تتساوى التكلفة؟', '? min')
+  ],
+  polynomials: [
+    scenePanel('▧', 'Card sheet', 'ورقة مقوّاة', '20 × 20 cm'),
+    scenePanel('✂️', 'Cut each corner', 'اقطع الأركان الأربعة', 'x × x'),
+    scenePanel('📦', 'Fold up the sides', 'اطوِ الجوانب', '(20 − 2x)² × x')
+  ],
+  inequalities: [
+    scenePanel('📱', 'Monthly allowance', 'الباقة الشهرية', '20 GB'),
+    scenePanel('📶', 'Already used', 'الاستهلاك السابق', '6 GB'),
+    scenePanel('▶', 'Video per hour', 'الفيديو لكل ساعة', '1.5 GB')
+  ],
+  'angles-triangles': [
+    scenePanel('□', 'Four sticks make a square', 'أربعة أعواد تشكّل مربعاً'),
+    scenePanel('▱', 'The frame can tilt', 'يمكن للإطار أن يميل'),
+    scenePanel('△', 'Triangle holds its shape', 'المثلث يحافظ على شكله')
+  ],
+  'area-volume': [
+    scenePanel('▱', 'Tank base', 'قاعدة الخزان', '2 × 1.5 m'),
+    scenePanel('💧', 'A layer 1 m high', 'طبقة بارتفاع متر', '3 m³'),
+    scenePanel('▽', 'Matching cone', 'مخروط مماثل', '? m³')
+  ],
+  'transformations-symmetry': [
+    scenePanel('▧', 'Slide the tile', 'أزِح البلاطة', '→'),
+    scenePanel('▧', 'Flip the tile', 'اعكس البلاطة', '↔'),
+    scenePanel('▨', 'Turn the tile', 'أدِر البلاطة', '↻')
+  ],
+  'coordinate-geometry': [
+    scenePanel('🏠', 'Your home', 'منزلك', '(1, 2)'),
+    scenePanel('📍', 'Meeting point', 'نقطة اللقاء', '?'),
+    scenePanel('🏠', 'Friend’s home', 'منزل الصديق', '(7, 10)')
+  ],
+  'domain-range': [
+    scenePanel('🚙', 'Allowed parking time', 'مدة الوقوف المسموحة', '1–8 h'),
+    scenePanel('🅿️', 'Rate per hour', 'الأجرة لكل ساعة', '2'),
+    scenePanel('🧾', 'One price per duration', 'سعر واحد لكل مدة', '2x')
+  ],
+  'linear-functions': [
+    scenePanel('🏊', 'Water already in the pool', 'الماء الموجود في المسبح', '2000 L'),
+    scenePanel('💧', 'Added each hour', 'يُضاف كل ساعة', '+500 L'),
+    scenePanel('⏱️', 'After one hour', 'بعد ساعة واحدة', '2500 L')
+  ],
+  'exponential-logarithmic': [
+    scenePanel('💰', 'Same starting amount', 'المبلغ الابتدائي نفسه', '1000'),
+    scenePanel('➕', 'Sara adds each year', 'سارة تضيف كل سنة', '+100'),
+    scenePanel('📈', 'Omar’s yearly multiplier', 'معامل نمو مبلغ عمر سنوياً', '×1.1')
+  ],
+  'inverse-composite': [
+    scenePanel('🧥', 'Jacket price', 'سعر السترة', '50 USD'),
+    scenePanel('💱', 'Convert to riyals', 'حوّل إلى الريال', '×3.64'),
+    scenePanel('🧾', 'Add tax', 'أضف الضريبة', '×1.05')
+  ],
+  'right-triangle-ratios': [
+    scenePanel('☀️', 'Same sun angle', 'زاوية الشمس نفسها'),
+    scenePanel('📏', 'Stick and its shadow', 'العصا وظلّها', '1 m → 1.5 m'),
+    scenePanel('🌳', 'Tree and its shadow', 'الشجرة وظلّها', '? m → 12 m')
+  ],
+  'trig-identities': [
+    scenePanel('🚗', 'Original direction', 'الاتجاه الأصلي', '30°'),
+    scenePanel('↻', 'Turn again', 'استدر مرة أخرى', '+45°'),
+    scenePanel('🧭', 'New heading', 'الاتجاه الجديد', '75°')
+  ],
+  'sine-cosine-rules': [
+    scenePanel('🌊', 'Across the lake', 'عبر البحيرة', '? m'),
+    scenePanel('📏', 'Measured from shore', 'مسافتان من الشاطئ', '300 m, 400 m'),
+    scenePanel('∠', 'Angle between directions', 'الزاوية بين الاتجاهين', '50°')
+  ],
+  'limits-continuity': [
+    scenePanel('🏃', 'Sprint filmed at', 'تصوير العدّاءة عند', '2.0 s'),
+    scenePanel('🎥', 'Zoom into shorter times', 'قرّب الصورة إلى فترات أقصر', '0.1 s → 0.01 s'),
+    scenePanel('⏱️', 'Speed approaches', 'تقترب السرعة من', '10 m/s')
+  ],
+  optimization: [
+    scenePanel('🪴', 'Fence available', 'طول السياج المتاح', '100 m'),
+    scenePanel('▭', 'Long, narrow garden', 'حديقة طويلة وضيّقة'),
+    scenePanel('□', 'Compare with a square', 'قارنها بمربع')
+  ],
+  'differential-equations': [
+    scenePanel('☕', 'Freshly poured tea', 'شاي صُبّ للتو', '90 °C'),
+    scenePanel('🌡️', 'Room temperature', 'درجة حرارة الغرفة', '20 °C'),
+    scenePanel('⏱️', 'Cooling slows over time', 'يتباطأ التبريد مع الزمن')
+  ],
+  'data-visualization': [
+    scenePanel('🌡️', 'Read at noon daily', 'قِس الحرارة ظهراً كل يوم'),
+    scenePanel('📋', 'Month of measurements', 'قياسات شهر', '30'),
+    scenePanel('📉', 'Spot the unusual day', 'ابحث عن اليوم غير المعتاد')
+  ],
+  'mean-spread': [
+    scenePanel('🏀', 'Ali: five games', 'علي: خمس مباريات', '10, 11, 9, 10, 10'),
+    scenePanel('🏀', 'Hassan: five games', 'حسن: خمس مباريات', '2, 20, 4, 18, 6')
+  ],
+  distributions: [
+    scenePanel('🍞', 'Target per loaf', 'الوزن المستهدف للرغيف', '500 g'),
+    scenePanel('⚖️', 'Loaves weighed', 'عدد الأرغفة الموزونة', '1000'),
+    scenePanel('📊', 'Count in each weight band', 'عدّ الأرغفة في كل فئة وزن')
+  ],
+  'statistical-inference': [
+    scenePanel('👥', 'Randomly assigned', 'توزيع عشوائي', '200'),
+    scenePanel('💊', 'Medicine: recovered', 'الدواء: عدد المتعافين', '62 / 100'),
+    scenePanel('💊', 'Placebo: recovered', 'الدواء الوهمي: المتعافون', '50 / 100')
+  ],
+  'sets-logic': [
+    scenePanel('🏊', 'Can swim', 'يجيدون السباحة', '18'),
+    scenePanel('🚲', 'Can ride a bike', 'يجيدون ركوب الدراجة', '15'),
+    scenePanel('🏊🚲', 'Can do both', 'يجيدون النشاطين', '7')
+  ],
+  'proof-techniques': [
+    scenePanel('◯', 'Mark points on a circle', 'ضع نقاطاً على دائرة'),
+    scenePanel('⊗', 'Join every pair', 'صِل كل نقطتين'),
+    scenePanel('🔍', 'Count the new regions', 'عدّ المناطق الناتجة')
+  ],
+  combinatorics: [
+    scenePanel('🔢', 'Choices per position', 'خيارات في كل خانة', '0–9'),
+    scenePanel('🔒', 'Positions in the PIN', 'خانات الرمز', '4'),
+    scenePanel('⏱️', 'One try per second', 'محاولة كل ثانية')
+  ],
+  'graph-theory': [
+    scenePanel('🚚', 'Delivery driver', 'سائقة التوصيل'),
+    scenePanel('🏪', 'Shops on the route', 'المتاجر على المسار', '5'),
+    scenePanel('🛣️', 'Can every road be used once?', 'هل تمرّ بكل طريق مرة واحدة؟')
+  ],
+  'sequences-recursion': [
+    scenePanel('□', 'One square', 'مربع واحد', '4'),
+    scenePanel('□□', 'Two share a side', 'مربعان يشتركان في ضلع', '7'),
+    scenePanel('□□□', 'Three squares in a row', 'ثلاثة مربعات في صف', '10')
+  ],
+  vectors: [
+    scenePanel('✈️', 'Plane flies north', 'الطائرة تتجه شمالاً', '300 km/h'),
+    scenePanel('💨', 'Wind blows east', 'الريح تهب شرقاً', '40 km/h'),
+    scenePanel('↗', 'Combined motion', 'الحركة الناتجة', '?')
+  ],
+  matrices: [
+    scenePanel('🥤', 'Small and large prices', 'سعرا الكوب الصغير والكبير', '8, 12'),
+    scenePanel('🏪', 'Branch 1 quantities', 'الكميات في الفرع الأول', '30, 20'),
+    scenePanel('🏪', 'Branch 2 quantities', 'الكميات في الفرع الثاني', '25, 40')
+  ],
+  'linear-transformations': [
+    scenePanel('🖼️', 'Original photo', 'الصورة الأصلية'),
+    scenePanel('↔', 'Stretch horizontally', 'مدّد أفقياً', '×2'),
+    scenePanel('▭', 'Pixels follow one rule', 'تتحرك البكسلات بقاعدة واحدة')
+  ],
+  eigenvalues: [
+    scenePanel('🏙️', 'City residents', 'سكان المدينة', '600,000'),
+    scenePanel('⇄', 'Each year', 'كل سنة', '10% / 5%'),
+    scenePanel('🏘️', 'Suburb residents', 'سكان الضواحي', '400,000')
+  ],
+  'mathematical-modelling': [
+    scenePanel('👥', 'Customers arrive', 'وصول الزبائن', '1 / min'),
+    scenePanel('☕', 'One drink takes', 'تحضير مشروب يستغرق', '1.5 min'),
+    scenePanel('🚶', 'Will the queue grow?', 'هل يطول الطابور؟')
+  ],
+  'numerical-methods': [
+    scenePanel('□', 'Square room area', 'مساحة غرفة مربعة', '2 m²'),
+    scenePanel('📏', 'Trial side length', 'طول ضلع تجريبي', '1.4 m'),
+    scenePanel('🧮', 'Refine the estimate', 'حسّن التقدير', '√2')
+  ],
+  'dynamical-systems': [
+    scenePanel('🐟', 'Fish reproduce', 'تتكاثر الأسماك'),
+    scenePanel('🌿', 'Food is limited', 'الغذاء محدود'),
+    scenePanel('🗓️', 'Next year’s population', 'عدد الأسماك العام المقبل', 'rx(1 − x)')
+  ],
+  'mathematics-of-ai': [
+    scenePanel('🏡', 'House size and price', 'مساحة المنزل وسعره'),
+    scenePanel('🧮', 'Predict, then check', 'تنبّأ ثم تحقّق', 'w × size'),
+    scenePanel('🎯', 'Adjust the prediction', 'عدّل التنبؤ')
+  ],
+  divisibility: [
+    scenePanel('✏️', 'Pencils', 'أقلام رصاص', '84'),
+    scenePanel('▰', 'Erasers', 'مماحٍ', '36'),
+    scenePanel('🎁', 'Identical gift bags', 'أكياس هدايا متماثلة', '?')
+  ],
+  'modular-arithmetic': [
+    scenePanel('🗓️', 'Today is Monday', 'اليوم الاثنين'),
+    scenePanel('↻', 'Weeks repeat', 'يتكرر الأسبوع', '7 days'),
+    scenePanel('📝', 'Exam after 100 days', 'الاختبار بعد ١٠٠ يوم', '?')
+  ],
+  cryptography: [
+    scenePanel('💳', 'Shopping online', 'التسوّق عبر الإنترنت'),
+    scenePanel('🔒', 'Protect the message', 'احمِ الرسالة'),
+    scenePanel('🛍️', 'The shop receives it', 'يستلمها المتجر')
+  ],
+  'complex-numbers': [
+    scenePanel('→', 'Face east', 'اتّجه شرقاً'),
+    scenePanel('↑', 'Quarter turn left', 'ربع دورة يساراً', '× i'),
+    scenePanel('←', 'Another quarter turn', 'ربع دورة آخر', '× i')
+  ],
+  'real-analysis': [
+    scenePanel('🚶', 'Start 1 m from the wall', 'ابدأ على بُعد متر من الجدار'),
+    scenePanel('→', 'Walk half the gap', 'اقطع نصف المسافة المتبقية', '½ m'),
+    scenePanel('▉', 'Keep halving the gap', 'واصل تنصيف المسافة', '¼ m, ⅛ m, …')
+  ],
+  'abstract-algebra': [
+    scenePanel('▣', 'Square tile in its frame', 'بلاطة مربعة في إطارها'),
+    scenePanel('↻', 'Quarter turns still fit', 'ربع الدورة يبقيها منطبقة', '90°, 180°, 270°'),
+    scenePanel('▣', 'Full turn returns it', 'دورة كاملة تعيدها', '360°')
+  ],
+  estimation: [
+    scenePanel('🪑', 'Estimate one row', 'قدّر مقاعد صف واحد'),
+    scenePanel('▦', 'Count rows per section', 'عدّ الصفوف في كل قسم'),
+    scenePanel('🏟️', 'Scale to the stadium', 'عمّم التقدير على الملعب')
+  ],
+  'visual-proofs': [
+    scenePanel('■', 'Start with one tile', 'ابدأ ببلاطة واحدة', '1'),
+    scenePanel('▦', 'Add an L of 3 tiles', 'أضف ٣ بلاطات على شكل زاوية', '1 + 3 = 4'),
+    scenePanel('▦', 'Add another L of 5', 'أضف ٥ بلاطات أخرى', '4 + 5 = 9')
+  ],
+  'waves-signals': [
+    scenePanel('🎸', 'Whole string', 'الوتر كاملاً', '110 Hz'),
+    scenePanel('〰', 'String halves', 'نصفا الوتر', '220 Hz'),
+    scenePanel('〰', 'String thirds', 'أثلاث الوتر', '330 Hz')
+  ],
+  'game-theory': [
+    scenePanel('🏪', 'First shop chooses a price', 'المتجر الأول يختار سعراً'),
+    scenePanel('🏪', 'Second shop chooses', 'المتجر الثاني يختار'),
+    scenePanel('📱', 'Both sell the same phone', 'كلاهما يبيع الهاتف نفسه')
+  ],
+  'odd-even': [
+    scenePanel('👥', 'Fourteen students', 'أربعة عشر طالباً', '7 × 2'),
+    scenePanel('👤', 'Fifteen students', 'خمسة عشر طالباً', '7 × 2 + 1')
+  ],
+  series: [
+    scenePanel('💰', 'Week 1', 'الأسبوع الأول', '10'),
+    scenePanel('💰', 'Week 2', 'الأسبوع الثاني', '20'),
+    scenePanel('💰', 'Week 3', 'الأسبوع الثالث', '30')
+  ],
+  'speed-distance-time': [
+    scenePanel('🚗', 'Steady speed', 'سرعة ثابتة', '80 km/h'),
+    scenePanel('⏱️', 'Time travelled', 'زمن الرحلة', '2½ h'),
+    scenePanel('📍', 'How far?', 'ما المسافة؟', '? km')
+  ],
+  'coterminal-angles': [
+    scenePanel('⛸️', 'One and a half turns', 'دورة ونصف', '540°'),
+    scenePanel('⛸️', 'Half a turn', 'نصف دورة', '180°'),
+    scenePanel('←', 'Same final direction', 'الاتجاه النهائي نفسه')
+  ],
+  'reference-angles': [
+    scenePanel('🔦', 'Beam to the east', 'الشعاع شرقاً', '30°'),
+    scenePanel('🔦', 'Beam to the west', 'الشعاع غرباً', '150°'),
+    scenePanel('↕', 'Same reference angle', 'الزاوية المرجعية نفسها', '30°')
+  ],
+  'trig-graphs': [
+    scenePanel('⛵', 'High tide', 'المدّ', '3.5 m'),
+    scenePanel('⚓', 'Low tide', 'الجزر', '0.5 m'),
+    scenePanel('↻', 'Cycle repeats', 'تتكرر الدورة', '12 h')
+  ],
+  'radians-degrees': [
+    scenePanel('◯', 'Start with a round plate', 'ابدأ بطبق دائري'),
+    scenePanel('📏', 'String as long as radius', 'خيط بطول نصف القطر', 'r'),
+    scenePanel('⌒', 'Lay it on the rim', 'ضع الخيط على المحيط', '1 rad')
+  ],
+  'bisection-method': [
+    scenePanel('🔢', 'Possible numbers', 'الأعداد الممكنة', '1–1000'),
+    scenePanel('🎯', 'First guess', 'التخمين الأول', '500'),
+    scenePanel('↔', 'Keep the indicated half', 'أبقِ النصف الذي يشير إليه الجواب')
+  ],
+  'newton-method': [
+    scenePanel('🧮', 'Calculator starts here', 'تبدأ الآلة الحاسبة هنا', '2.5'),
+    scenePanel('↻', 'Improve each guess', 'حسّن كل تخمين'),
+    scenePanel('🎯', 'Approaches the answer', 'يقترب من الناتج', '√2')
+  ],
+  'numerical-integration': [
+    scenePanel('🏊', 'Pool dimensions', 'أبعاد المسبح', '10 × 4 m'),
+    scenePanel('📏', 'Measure depth every', 'قِس العمق كل', '2.5 m'),
+    scenePanel('💧', 'Estimate total volume', 'قدّر الحجم الكلّي', '? m³')
+  ],
+  'euler-method': [
+    scenePanel('⛵', 'Current position', 'الموقع الحالي'),
+    scenePanel('🧭', 'Speed and heading', 'السرعة والاتجاه'),
+    scenePanel('📍', 'Position one hour later', 'الموقع بعد ساعة')
+  ],
+  'unit-conversion': [
+    scenePanel('🏃', 'Race sign', 'لافتة السباق', '5 km'),
+    scenePanel('📏', 'Same distance in metres', 'المسافة نفسها بالمتر', '5000 m'),
+    scenePanel('⌚', 'A different unit', 'وحدة أخرى', '≈3.1 mi')
+  ],
+  'length-mass-volume': [
+    scenePanel('🍚', 'Mass of rice', 'كتلة الأرز', '2.5 kg'),
+    scenePanel('🧃', 'Volume of juice', 'حجم العصير', '1.5 L'),
+    scenePanel('🎀', 'Length of ribbon', 'طول الشريط', '3 m')
+  ],
+  'currency-conversion': [
+    scenePanel('🏨', 'One hotel night', 'ليلة في الفندق', '150 USD'),
+    scenePanel('💱', 'Riyals per dollar', 'ريالات لكل دولار', '3.64'),
+    scenePanel('🧾', 'Price in riyals', 'السعر بالريال', '? QAR')
+  ],
+  'bits-bytes': [
+    scenePanel('📱', 'Phone capacity', 'سعة الهاتف', '128 GB'),
+    scenePanel('📷', 'One photo', 'صورة واحدة', '3 MB'),
+    scenePanel('🎬', 'One film', 'فيلم واحد', '4 GB')
+  ],
+  'absolute-value': [
+    scenePanel('🅿️', 'Underground parking', 'موقف تحت الأرض', '−3'),
+    scenePanel('🛗', 'Ground floor', 'الطابق الأرضي', '0'),
+    scenePanel('☕', 'Café upstairs', 'المقهى في الأعلى', '+3')
+  ],
+  'absolute-value-equations': [
+    scenePanel('🚶', 'Three kilometres before', 'قبلها بثلاثة كيلومترات', '−1 km'),
+    scenePanel('🚏', 'Bus stop', 'محطة الحافلة', '2 km'),
+    scenePanel('🚶', 'Three kilometres after', 'بعدها بثلاثة كيلومترات', '5 km')
+  ],
+  'absolute-value-inequalities': [
+    scenePanel('🔩', 'Shortest accepted', 'أقصر طول مقبول', '49.8 mm'),
+    scenePanel('📏', 'Target length', 'الطول المستهدف', '50 mm'),
+    scenePanel('🔩', 'Longest accepted', 'أطول طول مقبول', '50.2 mm')
+  ],
+  'order-of-operations': [
+    scenePanel('📚', 'Two stacks of six', 'رزمتان في كلٍّ منهما ستة', '2 × 6'),
+    scenePanel('📒', 'Six loose notebooks', 'ستة دفاتر منفردة', '+6'),
+    scenePanel('▦', 'Count the groups first', 'احسب المجموعات أولاً', '18')
+  ],
+  'scientific-notation': [
+    scenePanel('📏', 'First sensor', 'المستشعر الأول', '9 × 10⁻⁴ m'),
+    scenePanel('📏', 'Second sensor', 'المستشعر الثاني', '2 × 10⁻³ m'),
+    scenePanel('🔍', 'Use the same scale', 'استخدم المقياس نفسه', '9 vs 20')
+  ],
+  'factoring-quadratics': [
+    scenePanel('▦', 'Put the area pieces together', 'ركّب قطع المساحة', 'x² + 5x + 6'),
+    scenePanel('▭', 'Read both side lengths', 'اقرأ طولي الضلعين', '(x + 2)(x + 3)')
+  ],
+  'graphing-inequalities': [
+    scenePanel('🔨', 'Hours building', 'ساعات البناء', 'x'),
+    scenePanel('🎨', 'Hours painting', 'ساعات الطلاء', 'y'),
+    scenePanel('⏱️', 'At most six hours total', 'ست ساعات على الأكثر', 'x + y ≤ 6')
+  ],
+  'piecewise-functions': [
+    scenePanel('🚪', 'Room booking', 'حجز قاعة'),
+    scenePanel('⏱️', 'Up to two hours', 'حتى ساعتين', '6 QAR'),
+    scenePanel('⏱️', 'More than two hours', 'أكثر من ساعتين', '10 QAR')
+  ],
+  'rational-functions': [
+    scenePanel('◌', 'Cancel the factor: a hole', 'اختصار العامل: ثقب', '(2, 3)'),
+    scenePanel('↕', 'Divide near zero: unbounded', 'القسمة قرب الصفر: قيم غير محدودة', 'x = 2')
+  ],
+  'box-plots': [
+    scenePanel('📖', 'Eight reading times', 'ثماني مدد للقراءة'),
+    scenePanel('📋', 'Sort from short to long', 'رتّب من الأقصر إلى الأطول', '2 … 24 min'),
+    scenePanel('▭', 'Box spans the quartiles', 'يمتد الصندوق بين الربيعين', '5 … 13 min')
+  ],
+  'two-way-tables': [
+    scenePanel('🏛️', 'Museum visitors', 'زوّار المتحف', '40'),
+    scenePanel('🌅', 'Morning visitors', 'زوّار الصباح', '20'),
+    scenePanel('🎨', 'Morning sketchers', 'اختاروا الرسم صباحاً', '12')
+  ]
+};
+
+const illustratedOpenings = {
+  'powers-roots': {
+    kind: 'message-tree', dur: 3300,
+    caption: T('One sender reaches 3 different friends on day 1. Each of those 3 reaches 3 new friends on day 2, making 9 new recipients. Repeat the same rule to predict day 5.',
+      'يصل الإرسال من شخص واحد إلى ٣ أصدقاء مختلفين في اليوم الأول. وفي اليوم الثاني يرسل كلٌّ من الثلاثة إلى ٣ أصدقاء جدد، فيصل العدد إلى ٩. كرّر القاعدة نفسها لتتوقّع عدد المستلمين في اليوم الخامس.')
+  },
+  'ratio-proportion': {
+    kind: 'lemonade-pour', dur: 3400,
+    caption: T('Two cups of lemon juice and three cups of water fill the small pitcher. The larger pitcher uses four cups of juice and six of water. Both recipes have the ratio 2 : 3.',
+      'نملأ الإبريق الصغير بكوبين من عصير الليمون وثلاثة أكواب من الماء. وللإبريق الأكبر نستخدم أربعة أكواب من العصير وستة من الماء. النسبة في الوصفتين هي ٢ : ٣.')
+  }
+};
+
+function addRealWorldScenes() {
+  for (const lesson of LESSONS) {
+    const { blocks, slug } = lesson;
+    const panels = realWorldScenes[slug];
+    const figure = illustratedOpenings[slug] || (panels && {
+      kind: 'real-world-scene', panels,
+      caption: T(...['en', 'ar'].map(lang => panels.map(({label, value}) =>
+        label[lang] + (value ? ' (' + value + ')' : '')).join(lang === 'ar' ? '، ' : ', ') + '.'))
+    });
+    if (!figure) continue;
+    const opening = blocks.findIndex(b => b.t === 'model' || b.t === 'example');
+    if (opening >= 0) blocks.splice(opening + 1, 0, { t: 'visual', ...figure });
+  }
+}
+
+function vRealWorldScene(b, P) {
+  const width = 600 / b.panels.length;
+  const svg = b.panels.map(({icon, label, value}, i) => {
+    const left = 20 + i * width, centre = left + width / 2;
+    const appear = vPhase(P, i * .2, i * .2 + .35);
+    const lines = [];
+    for (const word of L(label).split(' ')) {
+      const last = lines.length - 1;
+      if (last >= 0 && lines[last].length + word.length < 22) lines[last] += ' ' + word;
+      else lines.push(word);
+    }
+    return `<rect x="${left + 5}" y="14" width="${width - 10}" height="125" rx="14" fill="var(--card)" stroke="var(--line)"/>
+      <g opacity="${appear}" transform="translate(0,${(1 - appear) * 8})">
+        <text x="${centre}" y="59" text-anchor="middle" font-size="32">${esc(icon)}</text>
+        ${lines.map((line, n) => vText(centre, 81 + n * 19, line, 'var(--ink)', 17)).join('')}
+        ${vText(centre, 125, value, 'var(--primary-text)', 19, 'middle', 'direction="ltr"')}
+      </g>`;
+  }).join('');
+  return { h: 145, svg };
+}
+
+function vMessageTree(P) {
+  const stages = [[250], [105, 250, 395], [53, 105, 157, 198, 250, 302, 343, 395, 447]];
+  const heights = [35, 104, 184];
+  const colours = ['var(--primary-text)', 'var(--predict-ink)', 'var(--primary-text)'];
+  const labels = [
+    T('Sender', 'المرسل'),
+    T('Day 1: 3 recipients', 'اليوم الأول: ٣ مستلمين'),
+    T('Day 2: 9 recipients', 'اليوم الثاني: ٩ مستلمين')
+  ];
+  let svg = '';
+  stages.forEach((row, day) => {
+    const phase = vPhase(P, day * .28, day * .28 + .28);
+    const y = heights[day];
+    row.forEach((x, i) => {
+      if (day > 0) {
+        const parent = stages[day - 1][Math.floor(i / 3)];
+        svg += `<path d="M${parent} ${heights[day - 1] + 11} L${x} ${y - 11}"
+          stroke="${colours[day]}" stroke-width="2" opacity="${phase * .65}"
+          pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="${1 - phase}"/>`;
+      }
+      svg += `<g class="message-recipient" data-day="${day}" opacity="${phase}">
+        <rect x="${x - 14}" y="${y - 10}" width="28" height="20" rx="4" fill="var(--card)" stroke="${colours[day]}" stroke-width="2"/>
+        <path d="M${x - 12} ${y - 7} l12 8 12 -8" fill="none" stroke="${colours[day]}" stroke-width="2"/>
+      </g>`;
+    });
+    svg += vText(550, y + 5, labels[day], 'var(--ink)', 18, 'middle', `opacity="${phase}"`);
+  });
+  return { h: 214, svg };
+}
+
+function vEvenShares(P) {
+  const apple = (x, y, opacity) => `<g class="share-apple" opacity="${opacity}">
+    <path d="M${x} ${y - 8} q2 -6 6 -7" fill="none" stroke="#0f766e" stroke-width="3"/>
+    <path d="M${x} ${y - 8} C${x - 20} ${y - 18} ${x - 16} ${y + 13} ${x} ${y + 9}
+      C${x + 16} ${y + 13} ${x + 20} ${y - 18} ${x} ${y - 8}Z" fill="#e11d48"/>
+    </g>`;
+  const draw = (total, top, start) => {
+    let svg = vText(320, top + 23, total === 14
+      ? T('14 apples: even', '١٤ تفاحة: زوجي') : T('15 apples: odd', '١٥ تفاحة: فردي'), 'var(--ink)', 23);
+    const baskets = [20, 252];
+    for (const [index, x] of baskets.entries()) {
+      svg += `<rect x="${x}" y="${top + 35}" width="220" height="48" rx="14" fill="var(--soft)" stroke="var(--line)"/>`;
+      svg += `<g data-basket="${index}">` + Array.from({ length: 7 }, (_, pair) =>
+        apple(x + 18 + pair * 30, top + 60, vPhase(P, start + pair * .055, start + pair * .055 + .11))
+      ).join('') + '</g>' + vText(x + 110, top + 106, '7', 'var(--primary-text)', 19);
+    }
+    const leftover = total % 2;
+    const visible = vPhase(P, start + .43, start + .55);
+    svg += `<g data-leftover="${leftover}" opacity="${visible}">` +
+      (leftover ? apple(552, top + 60, 1) : '') +
+      vText(552, top + 106, leftover ? T('1 left', 'تبقّت ١') : T('None left', 'لم يتبقّ شيء'), 'var(--ink)', 18) + '</g>';
+    return svg;
+  };
+  return { h: 242, svg: draw(14, 4, 0) + draw(15, 123, .42) };
+}
+
+function vLemonadePour(P) {
+  const lemon = '#e6a826', water = '#48a6d3', glass = 'var(--ink)';
+  const cup = (color, level = 1) =>
+    `<path d="M-11 -13 H11 L8 11 H-8 Z" fill="var(--card)" stroke="${glass}" stroke-width="1.6"/>
+    <path d="M${-8 - 2 * level} ${10 - 19 * level} H${8 + 2 * level} L7 10 H-7 Z" fill="${color}" opacity=".85"/>`;
+
+  const pour = (x, y, start, end, color) => {
+    const progress = vPhase(P, start, end);
+    if (progress === 0 || progress === 1) return '';
+    const tip = Math.min(progress * 3, 1);
+    return `<g transform="translate(${x - 26} ${y - 19}) rotate(${58 * tip})">${cup(color, 1 - progress)}</g>
+      <path d="M${x - 13} ${y - 18} Q${x + 2} ${y - 13} ${x + 2} ${y + 16}"
+        fill="none" stroke="${color}" stroke-width="5" stroke-linecap="round" opacity="${tip}"/>`;
+  };
+
+  const recipe = (left, servings) => {
+    const centre = left + 145, height = servings === 1 ? 78 : 102;
+    const half = servings === 1 ? 30 : 43;
+    const bottom = 244, top = bottom - height;
+    const juiceProgress = vPhase(P, .16, .48), waterProgress = vPhase(P, .48, .83);
+    const level = .4 * juiceProgress + .6 * waterProgress;
+    const fillBottom = bottom - 5, fillTop = fillBottom - (height - 17) * level;
+    let svg = `<g data-recipe="${servings}"><rect x="${left}" y="9" width="290" height="278" rx="17" fill="var(--card)" stroke="var(--line)"/>` +
+      vText(centre, 35, servings === 1 ? T('One pitcher', 'إبريق واحد') : T('Double the recipe', 'ضاعف الوصفة'), glass, 22);
+    for (const [row, count, color] of [[0, 2 * servings, lemon], [1, 3 * servings, water]]) {
+      const y = 65 + 37 * row;
+      const label = row === 0 ? T('Lemon juice', 'عصير الليمون') : T('Water', 'الماء');
+      svg += vText(left + 60, y + 5, label, glass, 17);
+      for (let i = 0; i < count; i++) {
+        svg += `<g data-ingredient="${row === 0 ? 'juice' : 'water'}" transform="translate(${left + 116 + i * 28} ${y})">${cup(color)}</g>`;
+      }
+    }
+    svg += `<path d="M${centre + half - 4} ${top + 13} c40 -12 42 46 -2 43" fill="none" stroke="${glass}" stroke-width="4"/>
+      <path d="M${centre - half - 9} ${top} H${centre + half} L${centre + half - 4} ${bottom - 8}
+        Q${centre + half - 4} ${bottom} ${centre + half - 13} ${bottom} H${centre - half + 13}
+        Q${centre - half + 4} ${bottom} ${centre - half + 4} ${bottom - 8} L${centre - half} ${top + 10} Z"
+        fill="var(--bg)" stroke="${glass}" stroke-width="2.5" stroke-linejoin="round"/>
+      <rect class="lemonade-level" x="${centre - half + 7}" y="${fillTop}" width="${2 * half - 14}"
+        height="${fillBottom - fillTop}" rx="3" fill="${lemon}" opacity=".8"/>`;
+    svg += pour(centre, top, .16, .48, lemon) + pour(centre, top, .48, .83, water) +
+      vText(centre, 272, servings === 1 ? '2 : 3' : '4 : 6 = 2 : 3', 'var(--primary-text)', 23) + '</g>';
+    return svg;
+  };
+  return { h: 297, svg: recipe(20, 1) + recipe(330, 2) };
+}
