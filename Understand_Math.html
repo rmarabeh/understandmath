@@ -6576,7 +6576,7 @@ function showTopic(i) {
 
 function openLesson(i, j) {
   const ls = TOPICS[i].lessons[j];
-  if (ls.slug && lessonBySlug(ls.slug)) { dialogState = null; if ($('detail').open) $('detail').close(); goLesson(ls.slug); return; }
+  if (ls.slug && lessonBySlug(ls.slug)) { dialogState = null; if ($('detail').open) $('detail').close(); goLesson(ls.slug, i); return; }
   if (ls.lab) { dialogState = null; focusCard(ls.lab); return; }
   dialogState = { kind: 'lesson', i, j };
   $('detailbody').innerHTML = `<button class="btn outline" type="button" data-topic="${i}">${esc(t('dlg.back'))}</button>
@@ -6948,7 +6948,10 @@ const QSTATE = {};   // exercise answers, kept when the language changes
 const WSTATE = {};   // widget settings, kept when the language changes
 let ANIMS = [];      // running animation frames, cancelled when leaving a lesson
 
-function goLesson(slug) { location.hash = 'lesson/' + slug; }
+function lessonHref(slug, topic) {
+  return '#lesson/' + slug + (topic === undefined ? '' : '?topic=' + topic);
+}
+function goLesson(slug, topic) { location.hash = lessonHref(slug, topic); }
 
 /** Render a maths string: [[a|b]] fractions, _{..} ^{..} scripts, \sin \cos \tan \lim, \, \% \text{}. */
 function renderMath(src) {
@@ -7070,10 +7073,14 @@ function blockHTML(b, key) {
   }
 }
 
-function renderLesson(slug) {
+function renderLesson(slug, topic) {
   const ls = lessonBySlug(slug), view = $('lessonview');
   if (!ls) { view.innerHTML = `<div class="lesson"><p class="notice">${esc(t('ls.notfound'))}</p><a class="btn" href="#lessons">${esc(t('ls.all'))}</a></div>`; return; }
-  const tp = TOPICS[ls.topic], i = LESSONS.indexOf(ls);
+  // Some lessons appear in more than one topic. Follow the topic the reader opened.
+  const activeTopic = TOPICS[topic]?.lessons.some(entry => entry.slug === slug) ? topic : ls.topic;
+  const tp = TOPICS[activeTopic];
+  const roadmap = tp.lessons.map(entry => entry.slug).filter(lessonBySlug);
+  const i = roadmap.indexOf(slug);
   const link = s => { const o = lessonBySlug(s); return o ? `<a class="chip" href="#lesson/${s}">${esc(L(o.title))}</a>` : ''; };
   let practiceShown = false;
   const blocks = ls.blocks.map((b, k) => {
@@ -7081,7 +7088,7 @@ function renderLesson(slug) {
     if ((b.t === 'mcq' || b.t === 'num') && !practiceShown) { practiceShown = true; pre = `<h2>${esc(t('ls.practice'))}</h2>`; }
     return pre + blockHTML(b, slug + ':' + k);
   }).join('');
-  const prev = LESSONS[i - 1], next = LESSONS[i + 1];
+  const prev = roadmap[i - 1], next = i >= 0 ? roadmap[i + 1] : undefined;
   view.innerHTML = `<article class="lesson" style="--accent:${tp.color}" aria-labelledby="lessontitle">
     <nav class="crumbs" aria-label="breadcrumb"><a href="#home">${esc(t('ls.home'))}</a><span aria-hidden="true">/</span><a href="#lessons">${esc(t('ls.all'))}</a><span aria-hidden="true">/</span><span>${esc(L(tp.name))}</span></nav>
     <h1 id="lessontitle" tabindex="-1">${esc(L(ls.title))}</h1>
@@ -7094,7 +7101,7 @@ function renderLesson(slug) {
     ${extraPracticeHTML(slug)}
     ${ls.related.length ? `<h2>${esc(t('ls.related'))}</h2><div class="chiplinks">${ls.related.map(link).join('')}</div>` : ''}
     <h2 id="refs">${esc(t('ls.refs'))}</h2><div class="refbox"><p class="tag">${esc(t('ls.refsNote'))}</p><ol class="reflist">${ls.refs.map(r => `<li><a class="tag" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer" hreflang="en">${esc(r.title)} ↗</a>${r.note ? ` <span class="tag">— ${rich(L(r.note))}</span>` : ''}</li>`).join('')}</ol></div>
-    <nav class="lessonnav">${prev ? `<a class="btn outline" href="#lesson/${prev.slug}">${esc(t('ls.prev'))}</a>` : '<span></span>'}${next ? `<a class="btn" href="#lesson/${next.slug}">${esc(t('ls.next'))}</a>` : ''}</nav>
+    <nav class="lessonnav">${prev ? `<a class="btn outline" href="${lessonHref(prev, activeTopic)}">${esc(t('ls.prev'))}</a>` : '<span></span>'}${next ? `<a class="btn" href="${lessonHref(next, activeTopic)}">${esc(t('ls.next'))}</a>` : ''}</nav>
   </article>`;
   view.querySelectorAll('.labhost').forEach(h => { const lab = $(h.dataset.lab); if (lab) h.appendChild(lab); });
   view.querySelectorAll('[data-widget]').forEach(el => mountWidget(el));
@@ -7172,7 +7179,10 @@ function stopAnimations() { ANIMS.forEach(cancelAnimationFrame); ANIMS = []; Obj
 
 function currentRoute() {
   const h = decodeURIComponent(location.hash.slice(1));
-  return h.startsWith('lesson/') ? { lesson: h.slice(7) } : { section: h };
+  if (!h.startsWith('lesson/')) return { section: h };
+  const [lesson, query] = h.slice(7).split('?', 2);
+  const topic = new URLSearchParams(query).get('topic');
+  return { lesson, topic: /^\d+$/.test(topic) ? Number(topic) : undefined };
 }
 function renderRoute() {
   stopAnimations(); restoreLabs();
@@ -7180,7 +7190,7 @@ function renderRoute() {
   const inLesson = !!r.lesson;
   $('homeview').hidden = inLesson;
   $('lessonview').hidden = !inLesson;
-  if (inLesson) renderLesson(r.lesson); else $('lessonview').innerHTML = '';
+  if (inLesson) renderLesson(r.lesson, r.topic); else $('lessonview').innerHTML = '';
   document.title = inLesson && lessonBySlug(r.lesson) ? `${L(lessonBySlug(r.lesson).title)} | ${t('brand')}` : 'Understand Math | افهم الرياضيات';
   return r;
 }
