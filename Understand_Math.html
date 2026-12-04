@@ -1843,6 +1843,28 @@ LESSONS.push(
       { title: T(`Navigation`, `الملاحة`), text: T(`Triangulation finds positions from angles measured at two known points.`, `التثليث يحدد المواقع من زوايا تُقاس عند نقطتين معلومتين.`) } ] },
     { t: 'history', evidence: 'documented', text: T(`The proof above appears in Euclid's Elements (Book I, Proposition 32). It depends on the parallel postulate; in the 19th century mathematicians found consistent geometries without it, where triangle angles do not add to 180°.`,
       `يظهر البرهان أعلاه في كتاب «العناصر» لإقليدس (المقالة الأولى، القضية ٣٢)، ويعتمد على مسلّمة التوازي. وفي القرن التاسع عشر اكتشف الرياضيون هندسات متسقة لا تعتمد عليها، لا يساوي فيها مجموع زوايا المثلث $180°$.`) },
+    { t: 'h', text: T(`Similar and congruent triangles`, `تشابه المثلثات وتطابقها`) },
+    { t: 'def', text: T(`**Similar triangles** have the same shape. Matching angles are equal and all matching sides scale by the same factor. **Congruent triangles** have the same shape and size. A slide, turn or flip can make them fit exactly. Congruence is similarity with scale factor 1.`,
+      `**المثلثات المتشابهة** لها الشكل نفسه. تتساوى زواياها المتناظرة، وتتناسب أضلاعها المتناظرة بمعامل واحد. ولـ**المثلثات المتطابقة** الشكل والحجم نفسيهما. يمكن أن ينطبق أحدها على الآخر بالإزاحة أو الدوران أو الانعكاس. التطابق حالة تشابه معاملها ١.`) },
+    { t: 'example', title: T(`Similarity: enlarge a triangle`, `التشابه: تكبير مثلث`), steps: [
+      T(`Compare sides 3, 4, 5 with 6, 8, 10. Match shortest with shortest, longest with longest, and the remaining sides together. Each length doubles, so the triangles are similar by SSS similarity.`,
+        `قارن الأضلاع ٣، ٤، ٥ بالأضلاع ٦، ٨، ١٠. طابق الأقصر بالأقصر والأطول بالأطول والضلعين الباقيين. كل طول يتضاعف، فالمثلثان متشابهان بتناسب الأضلاع الثلاثة.`),
+      T(`The perimeter doubles from 12 to 24. The area goes from 6 to 24 square units because both the base and the height double.`,
+        `يتضاعف المحيط من ١٢ إلى ٢٤. وتزداد المساحة من ٦ إلى ٢٤ وحدة مربعة لأن القاعدة والارتفاع يتضاعفان.`) ] },
+    { t: 'visual', kind: 'triangle-match', scale: 2,
+      caption: T(`Match the same-coloured sides. All three lengths double and the matching angles stay equal.`,
+        `قارن الأضلاع ذات اللون نفسه. تتضاعف الأطوال الثلاثة، وتبقى الزوايا المتناظرة متساوية.`) },
+    { t: 'example', title: T(`Congruence: flip a triangle`, `التطابق: انعكاس مثلث`), steps: [
+      T(`Both triangles have sides 3, 4 and 5. Reflecting a triangle changes which way it faces and preserves the side lengths and angles. The triangles are congruent by SSS.`,
+        `أضلاع كل من المثلثين ٣ و٤ و٥. يغيّر الانعكاس اتجاه المثلث مع الحفاظ على أطوال أضلاعه وزواياه، لذا فالمثلثان متطابقان بتساوي الأضلاع الثلاثة.`) ] },
+    { t: 'visual', kind: 'triangle-match', scale: 1,
+      caption: T(`The reflection changes the orientation. Its side lengths, perimeter and area stay the same.`,
+        `يغيّر الانعكاس الاتجاه، وتبقى أطوال الأضلاع والمحيط والمساحة كما هي.`) },
+    { t: 'table', head: [T(`What you know`, `المعطيات`), T(`What it proves`, `ما الذي تثبته؟`)], rows: [
+      [T(`Two matching angles are equal (AA)`, `تتساوى زاويتان متناظرتان (AA)`), T(`Similarity. The third angle is fixed by the 180° sum.`, `التشابه. تحدَّد الزاوية الثالثة من مجموع الزوايا ١٨٠°.`)],
+      [T(`Three pairs of matching sides have the same ratio (SSS), or two pairs have the same ratio and the angle between them is equal (SAS)`, `تتناسب الأضلاع الثلاثة المتناظرة (SSS)، أو يتناسب ضلعان متناظران وتتساوى الزاوية المحصورة بينهما (SAS)`), T(`Similarity.`, `التشابه.`)],
+      [T(`Three matching sides are equal (SSS), or two sides and their included angle are equal (SAS)`, `تتساوى الأضلاع الثلاثة المتناظرة (SSS)، أو يتساوى ضلعان متناظران والزاوية المحصورة بينهما (SAS)`), T(`Congruence.`, `التطابق.`)],
+      [T(`Two matching angles and a corresponding side are equal (ASA or AAS)`, `تتساوى زاويتان متناظرتان وضلع متناظر (ASA أو AAS)`), T(`Congruence. The angles fix the shape and the side fixes the size.`, `التطابق. تحدّد الزوايا الشكل ويحدّد الضلع الحجم.`)] ] },
     { t: 'mcq', q: T(`An isosceles triangle has a top angle of 40°. What is each base angle?`, `مثلث متطابق الضلعين زاوية رأسه $40°$. كم قياس كل من زاويتي القاعدة؟`), options: [`70°`, `40°`, `140°`, `50°`], answer: 0,
       explain: T(`The base angles are equal: $(180° − 40°) ÷ 2 = 70°$.`, `زاويتا القاعدة متساويتان: $(180° − 40°) ÷ 2 = 70°$.`) },
     { t: 'num', q: T(`What is the sum of the interior angles of a quadrilateral (degrees)?`, `ما مجموع الزوايا الداخلية للشكل الرباعي (بالدرجات)؟`), answer: 360, tol: 0,
@@ -1920,11 +1942,39 @@ LESSONS.push(
   title: T(`Area and volume`, `المساحة والحجم`),
   question: T(`Why is the volume of a cone exactly one third of the cylinder around it?`, `لماذا يساوي حجم المخروط ثلث حجم الأسطوانة المحيطة به تماماً؟`),
   objectives: [
-    T(`Find areas of rectangles, triangles and parallelograms.`, `إيجاد مساحات المستطيل والمثلث ومتوازي الأضلاع.`),
+    T(`Explain area and perimeter using unit squares and outside edges.`, `تفسير المساحة والمحيط باستخدام مربعات الوحدة والحواف الخارجية.`),
     T(`Find volumes of prisms, cylinders, cones and spheres.`, `إيجاد أحجام المنشور والأسطوانة والمخروط والكرة.`),
     T(`Understand how area and volume scale.`, `فهم كيف تتغير المساحة والحجم عند التكبير.`)
   ],
   blocks: [
+    { t: 'h', text: T(`Area and perimeter: tiles inside, edging around`, `المساحة والمحيط: بلاط في الداخل وشريط حول الحواف`) },
+    { t: 'p', text: T(`To cover a shape, count the **unit squares** inside it. A square 1 cm by 1 cm has area 1 cm². To put a ribbon around the shape, add the lengths of its **outside edges**. Area uses square units, while perimeter uses length units.`,
+      `لتغطية الشكل، عُدَّ **مربعات الوحدة** داخله. مساحة المربع الذي طول ضلعه ١ سم هي ١ سم². ولوضع شريط حول الشكل، اجمع أطوال **حوافه الخارجية**. تُقاس المساحة بوحدات مربعة، ويُقاس المحيط بوحدات طول.`) },
+    { t: 'example', title: T(`Rectangle: 4 cm by 3 cm`, `مستطيل أبعاده ٤ سم و٣ سم`), steps: [
+      T(`There are 3 rows of 4 squares, so the area is $3 × 4 = 12$ cm². Multiplying counts all the squares without counting them one by one.`,
+        `هناك ٣ صفوف، في كل صف ٤ مربعات، فالمساحة $3 × 4 = 12$ سم². يحسب الضرب كل المربعات دفعة واحدة.`),
+      T(`Walk around the four sides: $4 + 3 + 4 + 3 = 14$ cm. The grid lines inside the rectangle are not part of its perimeter.`,
+        `تتبّع الأضلاع الأربعة: $4 + 3 + 4 + 3 = 14$ سم. خطوط الشبكة داخل المستطيل لا تدخل في حساب المحيط.`) ] },
+    { t: 'visual', kind: 'unit-grid', columns: 4, rows: 3,
+      caption: T(`Count 12 tiles inside and trace 14 cm around the outside.`, `عدّ ١٢ مربعاً في الداخل، ثم تتبّع ١٤ سم حول الحواف.`) },
+    { t: 'example', title: T(`Square: 3 cm on every side`, `مربع طول ضلعه ٣ سم`), steps: [
+      T(`A square is a rectangle with equal sides. Count 3 rows of 3 squares: $3 × 3 = 9$ cm².`,
+        `المربع مستطيل أضلاعه متساوية. عدّ ٣ صفوف في كل صف ٣ مربعات: $3 × 3 = 9$ سم².`),
+      T(`Each of its four sides is 3 cm long, so its perimeter is $4 × 3 = 12$ cm.`, `طول كل ضلع من أضلاعه الأربعة ٣ سم، فمحيطه $4 × 3 = 12$ سم.`) ] },
+    { t: 'visual', kind: 'unit-grid', columns: 3, rows: 3,
+      caption: T(`Nine square tiles cover the inside. Four equal edges make the boundary.`, `تغطّي تسعة مربعات الداخل، وتكوّن أربع حواف متساوية المحيط.`) },
+    { t: 'example', title: T(`Right triangle: half the rectangle`, `مثلث قائم: نصف المستطيل`), steps: [
+      T(`A diagonal splits our 4-by-3 rectangle into two matching triangles. Together they cover 12 unit squares, so one triangle covers $12 ÷ 2 = 6$ cm². Pieces of squares along the diagonal count toward the area too.`,
+        `يقسم قطر المستطيل ذي الأبعاد ٤ و٣ المستطيل إلى مثلثين متطابقين. يغطيان معاً ١٢ مربع وحدة، فمساحة أحدهما $12 ÷ 2 = 6$ سم². وتدخل أجزاء المربعات على طول القطر في حساب المساحة أيضاً.`),
+      T(`Trace the triangle’s own boundary. Its sides are 4 cm, 3 cm and 5 cm, so its perimeter is $4+3+5=12$ cm.`,
+        `تتبّع حواف المثلث نفسه. أطوال أضلاعه ٤ سم و٣ سم و٥ سم، فمحيطه $4+3+5=12$ سم.`) ] },
+    { t: 'visual', kind: 'unit-grid', columns: 4, rows: 3, diagonal: 5,
+      caption: T(`The shaded triangle covers half the grid. Its perimeter follows the bottom, the left and the diagonal.`,
+        `يغطي المثلث المظلّل نصف الشبكة. يمر محيطه بالحافة السفلية والحافة اليسرى والقطر.`) },
+    { t: 'why', text: T(`For any triangle, measure the height **perpendicular** to the chosen base. Rotate a copy by 180° around the midpoint of a sloping side to make a parallelogram with the same base and height. A parallelogram can be rearranged into a rectangle by moving one end triangle to the other end. One original triangle therefore has area $[[1|2]] × \\text{base} × \\text{height}$.`,
+      `في أي مثلث، قِس الارتفاع **عمودياً** على القاعدة المختارة. أدِر نسخة منه ١٨٠° حول منتصف ضلع جانبي لتشكيل متوازي أضلاع له القاعدة والارتفاع نفسيهما. ويمكن تحويل متوازي الأضلاع إلى مستطيل بنقل مثلث من طرف إلى الطرف الآخر. إذن مساحة المثلث الأصلي $[[1|2]] ×$ القاعدة $×$ الارتفاع.`) },
+    { t: 'key', text: T(`Same area can mean different perimeters. A 1-by-6 rectangle and a 2-by-3 rectangle both hold 6 unit squares. Their perimeters are 14 and 10 units.`,
+      `قد تتساوى المساحتان ويختلف المحيطان. يتّسع كلٌّ من المستطيل ١ × ٦ والمستطيل ٢ × ٣ لستة مربعات وحدة، لكن محيطيهما ١٤ و١٠ وحدات.`) },
     { t: 'h', text: T(`Start with a real situation`, `لنبدأ بموقف من الواقع`) },
     { t: 'model', title: T(`Filling a water tank`, `ملء خزان ماء`), text: T(`A rectangular water tank has a base of 2 m by 1.5 m. Pour in water layer by layer: each 1 m of height holds $2 × 1.5 = 3$ m³. A cone-shaped funnel with the same base and height holds much less. How much less?`,
       `خزان ماء على شكل متوازي مستطيلات قاعدته ٢ م × ١٫٥ م. اسكب الماء طبقة بعد طبقة: كل ١ م من الارتفاع يتسع لـ $2 × 1.5 = 3$ م³. أما قمع مخروطي له القاعدة نفسها والارتفاع نفسه فيتسع لكمية أقل بكثير. كم أقل؟`) },
@@ -7227,6 +7277,8 @@ function visualSVG(b, prog = 1) {
     }
     case 'sort': return vSort(b, P);
     case 'area': return vArea(b, P);
+    case 'unit-grid': return vUnitGrid(b, P);
+    case 'triangle-match': return vTriangleMatch(b, P);
     case 'fn': return vFn(b, P);
     case 'sequence': return vSequence(b, P);
     case 'slope': return vSlope(b, P);
@@ -7284,6 +7336,44 @@ function vSort(b, P) {
   });
   if (b.result && fin > .5) s += vText(320, top + boxH + 54, b.result, 'var(--ink)', 16);
   return { h: top + boxH + (b.result ? 66 : 36), svg: s };
+}
+
+function vUnitGrid(b, P) {
+  const { columns, rows, diagonal } = b;
+  const unit = 46, width = unit * columns, height = unit * rows;
+  const x = (640 - width) / 2, y = 28;
+  const right = x + width, bottom = y + height;
+  const grid = [];
+  for (let c = 1; c < columns; c++) grid.push(`M${x + c * unit} ${y} V${bottom}`);
+  for (let r = 1; r < rows; r++) grid.push(`M${x} ${y + r * unit} H${right}`);
+  const outline = diagonal ? `M${x} ${y} L${right} ${bottom} H${x} Z` : `M${x} ${y} H${right} V${bottom} H${x} Z`;
+  const tile = vPhase(P, 0, .4), trace = vPhase(P, .4, 1);
+  const svg = `<rect x="${x}" y="${y}" width="${width}" height="${height}" fill="none" stroke="var(--muted)" stroke-width="1"/>
+    <path d="${outline}" fill="var(--primary-text)" fill-opacity="${.2 * tile}"/>
+    <path d="${grid.join(' ')}" fill="none" stroke="var(--muted)" stroke-width="1"/>
+    <path d="${outline}" fill="none" stroke="var(--predict-ink)" stroke-width="4" pathLength="100" stroke-dasharray="100 100" stroke-dashoffset="${100 * (1 - trace)}"/>` +
+    vText(320, bottom + 24, columns + ' cm', 'var(--ink)', 19) +
+    vText(x - 12, y + height / 2 + 6, rows + ' cm', 'var(--ink)', 19, 'end') +
+    (diagonal ? vText(335, y + height / 2 - 11, diagonal + ' cm', 'var(--ink)', 19) :
+      vText(x + unit / 2, y + unit / 2 + 5, '1 cm²', 'var(--ink)', 15));
+  return { h: bottom + 38, svg };
+}
+
+function vTriangleMatch(b, P) {
+  const draw = (left, scale, reflected) => {
+    const width = 96 * scale, height = 72 * scale, floor = 184;
+    const corner = reflected ? left + width : left, tip = reflected ? left : left + width;
+    const apex = floor - height;
+    const legs = ['var(--primary-text)', 'var(--predict-ink)', 'var(--ink)'];
+    return `<path d="M${corner} ${floor} V${apex} L${tip} ${floor} Z" fill="var(--soft)"/>
+      <path d="M${corner} ${floor} H${tip}" stroke="${legs[0]}" stroke-width="4"/>
+      <path d="M${corner} ${floor} V${apex}" stroke="${legs[1]}" stroke-width="4"/>
+      <path d="M${corner} ${apex} L${tip} ${floor}" stroke="${legs[2]}" stroke-width="4"/>` +
+      vText(left + width / 2, floor + 22, 4 * scale, legs[0], 20) +
+      vText(corner + (reflected ? 16 : -16), floor - height / 2, 3 * scale, legs[1], 20) +
+      vText(left + width / 2, floor - height / 2 - 14, 5 * scale, legs[2], 20);
+  };
+  return { h: 218, svg: draw(107, 1, false) + `<g opacity="${vPhase(P, .2, .9)}">${draw(355, b.scale, b.scale === 1)}</g>` };
 }
 
 /* Area models: mode 'sq' (a+b)², 'prod' (a+b)(a+c), 'diff' (a−b)², 'dsq' a²−b² = (a+b)(a−b).
