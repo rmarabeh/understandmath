@@ -1,0 +1,71 @@
+.history-milestones {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding-inline-start: .75rem;
+  border-inline-start: 2px solid var(--amber);
+}
+
+.history-milestones li {
+  position: relative;
+  padding: .5rem .65rem;
+  border-radius: .45rem;
+  background: var(--card);
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.history-milestones li + li {
+  margin-block-start: .4rem;
+}
+
+.history-milestones li::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: -1.06rem;
+  inset-block-start: 1em;
+  width: .55rem;
+  height: .55rem;
+  border-radius: 50%;
+  background: var(--amber);
+}
+
+.history-diagram {
+  margin: 1rem 0 0;
+  color: var(--ink);
+}
+
+.history-diagram svg {
+  display: block;
+  width: min(100%, 21rem);
+  margin-inline: auto;
+  color: var(--primary-text);
+}
+
+.history-diagram path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+.history-diagram circle {
+  fill: var(--card);
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+.history-diagram text {
+  fill: var(--ink);
+  text-anchor: middle;
+  dominant-baseline: central;
+  direction: ltr;
+}
+
+.history-diagram rect {
+  fill: var(--card);
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+.history-diagram .history-shade {
+  fill: var(--soft);
+}

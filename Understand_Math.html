@@ -290,6 +290,7 @@ details.proof ol{margin:10px 0 0}
 }
 </style>
 <link rel="stylesheet" href="conceptual.css">
+<link rel="stylesheet" href="history.css">
 <link rel="stylesheet" href="practical.css">
 </head>
 <body>
@@ -6764,7 +6765,10 @@ function blockHTML(b, key) {
     case 'lab': return `<div class="labhost" data-lab="${b.id}"></div>`;
     case 'widget': return `<div class="widget panel" data-widget="${b.w}" data-key="${key}"></div>`;
     case 'apply': return `<h2>${esc(t('ls.apply'))}</h2><div class="applist">${b.items.map(it => `<div class="panel"><h3>${rich(L(it.title))}</h3><p>${rich(L(it.text))}</p></div>`).join('')}</div>`;
-    case 'history': return box('hist', `${esc(t('ls.history'))}<span class="evidence ${b.evidence}">${esc(t('ev.' + b.evidence))}</span>`, `<p>${rich(L(b.text))}</p>`);
+    case 'history': {
+      const visual = b.evidence === 'documented' ? historyVisualHTML(key.split(':')[0]) : '';
+      return box('hist', `${esc(t('ls.history'))}<span class="evidence ${b.evidence}">${esc(t('ev.' + b.evidence))}</span>`, `<p>${rich(L(b.text))}</p>${visual}`);
+    }
     case 'mistake': return box('mistake', esc(t('ls.mistake')), `<div class="wrongright"><div class="wrong">${esc(t('ls.wrong'))}: ${rich(L(b.wrong))}</div><div class="right">${esc(t('ls.right'))}: ${rich(L(b.right))}</div></div><p>${rich(L(b.why))}</p>`);
     case 'mcq': case 'num': return `<div data-quiz="${key}">${quizHTML(b, key)}</div>`;
     case 'summary': return `<div class="summary"><h2>${esc(t('ls.summary'))}</h2><ul>${b.items.map(s => `<li>${rich(L(s))}</li>`).join('')}</ul></div>`;
@@ -6793,6 +6797,7 @@ function renderLesson(slug) {
     ${ls.prereq.length ? `<p class="tag">${esc(t('ls.prereq'))}:</p><div class="chiplinks">${ls.prereq.map(link).join('')}</div>` : ''}
     ${blocks}
     ${conceptualHTML(slug)}
+    ${extraPracticeHTML(slug)}
     ${ls.related.length ? `<h2>${esc(t('ls.related'))}</h2><div class="chiplinks">${ls.related.map(link).join('')}</div>` : ''}
     <h2 id="refs">${esc(t('ls.refs'))}</h2><div class="refbox"><p class="tag">${esc(t('ls.refsNote'))}</p><ol class="reflist">${ls.refs.map(r => `<li><a class="tag" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer" hreflang="en">${esc(r.title)} ↗</a>${r.note ? ` <span class="tag">— ${rich(L(r.note))}</span>` : ''}</li>`).join('')}</ol></div>
     <nav class="lessonnav">${prev ? `<a class="btn outline" href="#lesson/${prev.slug}">${esc(t('ls.prev'))}</a>` : '<span></span>'}${next ? `<a class="btn" href="#lesson/${next.slug}">${esc(t('ls.next'))}</a>` : ''}</nav>
@@ -8204,6 +8209,8 @@ function init() {
 </script>
 <script src="conceptual.js"></script>
 <script src="practical.js"></script>
+<script src="history.js"></script>
+<script src="practice-questions.js"></script>
 <script>init();</script>
 </body>
 </html>
