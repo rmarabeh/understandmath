@@ -137,6 +137,13 @@ html[lang=ar] .predict b{letter-spacing:0}
 .callout{background:var(--callout);color:#fff;border-radius:24px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:20px}
 .callout p{color:var(--callout-ink)}
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
+#site-services{margin-top:1rem}
+#site-services p:empty{margin:0}
+#site-services summary{cursor:pointer;color:var(--primary-text);font-weight:700}
+#site-feedback{max-width:32rem;margin-block:1rem}
+#site-feedback label{display:block;color:var(--ink);font-weight:600}
+#site-feedback textarea,#site-feedback input{width:100%;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.55rem .7rem;margin-block:.25rem .8rem}
+#site-feedback textarea{resize:vertical}
 
 /* Dialog */
 dialog{border:1px solid var(--line);border-radius:20px;padding:28px;max-width:650px;width:calc(100% - 32px);background:var(--card);color:var(--ink);box-shadow:0 20px 80px #0004}
@@ -459,7 +466,24 @@ details.proof ol{margin:10px 0 0}
 </main>
 
 <footer>
-  <div class="wrap"><b data-i18n="brand">Understand Math</b> · <span data-i18n="footer.text">An independent bilingual learning prototype. No accounts or tracking.</span></div>
+  <div class="wrap"><b data-i18n="brand">Understand Math</b> · <span data-i18n="footer.text">An independent bilingual learning prototype.</span>
+    <section id="site-services" data-endpoint="" aria-labelledby="site-feedback-title">
+      <p id="site-visits" hidden><span data-i18n="site.visits">Website visits</span> <strong id="site-visit-count"></strong></p>
+      <p id="site-visits-error" role="status"></p>
+      <details>
+        <summary id="site-feedback-title" data-i18n="site.feedback">Feedback and suggestions</summary>
+        <form id="site-feedback" hidden>
+          <label for="site-feedback-message" data-i18n="site.message">Your message</label>
+          <textarea id="site-feedback-message" name="message" required maxlength="3000" rows="4"></textarea>
+          <label for="site-feedback-reply" data-i18n="site.reply">Your email, if you’d like a reply</label>
+          <input id="site-feedback-reply" name="reply" type="email" maxlength="254" autocomplete="email">
+          <div hidden><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <button type="submit" class="btn" id="site-feedback-send" data-i18n="site.send">Send feedback</button>
+        </form>
+        <p id="site-feedback-status" role="status"></p>
+      </details>
+    </section>
+  </div>
 </footer>
 
 <dialog id="detail" aria-labelledby="detailtitle">
@@ -5774,7 +5798,9 @@ const I18N = {
     'hist.eyebrow': 'Ideas across civilizations', 'hist.title': 'People & stories of mathematics',
     'hist.text': 'Meet the people who changed how we understand the world.', 'hist.read': 'Read biography (MacTutor) ↗',
     'callout.title': 'See it. Explore it. Understand it.', 'callout.text': 'Mathematics is for everyone, everywhere.', 'callout.cta': 'Keep exploring',
-    'footer.text': 'An independent bilingual learning prototype. No accounts or tracking.',
+    'footer.text': 'An independent bilingual learning prototype.',
+    'site.visits': 'Website visits', 'site.feedback': 'Feedback and suggestions',
+    'site.message': 'Your message', 'site.reply': 'Your email, if you’d like a reply', 'site.send': 'Send feedback',
     'dlg.close': 'Close', 'dlg.roadmap': 'Topic roadmap', 'dlg.interactive': 'Interactive demo', 'dlg.planned': 'Planned lesson',
     'dlg.back': '← Back to topic', 'dlg.notice': 'This lesson is planned, not yet written.',
     'dlg.structure': 'Planned lesson structure',
@@ -5875,7 +5901,9 @@ const I18N = {
     'hist.eyebrow': 'أفكار عبر الحضارات', 'hist.title': 'علماء الرياضيات وقصصها',
     'hist.text': 'تعرّف على العلماء الذين غيّروا فهمنا للعالم.', 'hist.read': 'اقرأ السيرة (MacTutor، بالإنجليزية) ↗',
     'callout.title': 'شاهدها، استكشفها، افهمها.', 'callout.text': 'الرياضيات للجميع، في كل مكان.', 'callout.cta': 'واصل الاستكشاف',
-    'footer.text': 'نموذج تعليمي مستقل ثنائي اللغة. لا حسابات ولا تتبع.',
+    'footer.text': 'نموذج تعليمي مستقل ثنائي اللغة.',
+    'site.visits': 'زيارات الموقع', 'site.feedback': 'الملاحظات والاقتراحات',
+    'site.message': 'رسالتك', 'site.reply': 'بريدك الإلكتروني إذا كنت ترغب في تلقي رد', 'site.send': 'إرسال الملاحظات',
     'dlg.close': 'إغلاق', 'dlg.roadmap': 'خريطة الموضوع', 'dlg.interactive': 'تجربة تفاعلية', 'dlg.planned': 'درس مخطط',
     'dlg.back': '→ العودة إلى الموضوع', 'dlg.notice': 'هذا الدرس مخطط ولم يُكتب بعد.',
     'dlg.structure': 'هيكل الدرس المخطط',
@@ -8211,6 +8239,7 @@ function init() {
 <script src="practical.js"></script>
 <script src="history.js"></script>
 <script src="practice-questions.js"></script>
-<script>init();</script>
+<script src="site-services.js"></script>
+<script>init(); initSiteServices();</script>
 </body>
 </html>
