@@ -99,6 +99,9 @@ html[data-theme=dark] .symbol{color:color-mix(in srgb,var(--accent) 55%,#fff);ba
 a.tag{color:var(--primary-text);font-weight:600}
 a.tag:hover{text-decoration:underline}
 
+.angle-circles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%, 165px),1fr));gap:12px;direction:ltr;text-align:center}
+.angle-circles svg{max-width:290px;margin-inline:auto}
+
 /* Search */
 .searchbar{max-width:1200px;margin:auto;padding:0 24px 10px}
 .searchbox{position:relative;width:min(100%, 440px)}
@@ -2510,7 +2513,7 @@ LESSONS.push(
   question: T(`Why do so many trigonometric formulas exist, and how are they all connected?`, `لماذا توجد صيغ مثلثية كثيرة؟ وكيف ترتبط جميعها ببعضها؟`),
   objectives: [
     T(`Use the Pythagorean identity.`, `استخدام متطابقة فيثاغورس.`),
-    T(`Use the angle-sum and double-angle formulas.`, `استخدام صيغ مجموع زاويتين وضعف الزاوية.`),
+    T(`Use the angle-sum, double-angle and half-angle formulas.`, `استخدام صيغ مجموع زاويتين وضعف الزاوية ونصفها.`),
     T(`Simplify expressions with identities.`, `تبسيط المقادير باستخدام المتطابقات.`)
   ],
   blocks: [
@@ -2532,6 +2535,23 @@ LESSONS.push(
       T(`$75° = 45° + 30°$.`, `$75° = 45° + 30°$.`),
       T(`$\\sin 75° = \\sin 45° \\cos 30° + \\cos 45° \\sin 30° = [[√2|2]] · [[√3|2]] + [[√2|2]] · [[1|2]]$.`, `$\\sin 75° = \\sin 45° \\cos 30° + \\cos 45° \\sin 30° = [[√2|2]] · [[√3|2]] + [[√2|2]] · [[1|2]]$.`),
       T(`$= [[√6 + √2|4]] ≈ 0.966$.`, `$= [[√6 + √2|4]] ≈ 0.966$.`) ] },
+    { t: 'h', text: T(`Double angles are two equal turns`, `ضعف الزاوية يعني دورانين متساويين`) },
+    { t: 'why', text: T(`Turn by $θ$ and then turn by $θ$ again. You land at $2θ$. In the sum formulas, set both angles to $θ$. The two sine terms match and add, while the cosine formula subtracts the two squares. Dividing the new sine by the new cosine gives the tangent formula where both sides are defined.`,
+      `أدر نصف القطر بزاوية $θ$ ثم أدره بالزاوية نفسها مرة أخرى، فتصل إلى $2θ$. في صيغ الجمع اجعل الزاويتين تساويان $θ$. يُجمع حدّا الجيب المتساويان، بينما تطرح صيغة جيب التمام أحد المربعين من الآخر. وبقسمة الجيب الجديد على جيب التمام الجديد نحصل على صيغة الظل حيث يكون الطرفان معرّفين.`) },
+    { t: 'eq', tex: `sin(2θ) = 2 sin θ cos θ` },
+    { t: 'eq', tex: `cos(2θ) = cos²θ − sin²θ = 1 − 2 sin²θ = 2 cos²θ − 1` },
+    { t: 'eq', tex: `tan(2θ) = [[2 tan θ|1 − tan²θ]]` },
+    { t: 'p', text: T(`The last two cosine forms come from replacing one square using $\\sin²θ+\\cos²θ=1$. Choose the form that uses the value you already know. For instance, with $θ=60°$ the radius lands at $120°$ after two turns. The point is left of the vertical axis, so $\\cos 120°=−[[1|2]]$.`,
+      `نحصل على الصورتين الأخيرتين لجيب التمام بتعويض أحد المربعين من $\\sin²θ+\\cos²θ=1$. اختر الصورة التي تستعمل القيمة المعروفة لديك. مثلاً، عندما تكون $θ=60°$ يصل نصف القطر إلى $120°$ بعد الدوران مرتين. تقع النقطة يسار المحور الرأسي، لذا فإن $\\cos 120°=−[[1|2]]$.`) },
+    { t: 'h', text: T(`Half angles undo the doubling`, `نصف الزاوية يعكس عملية المضاعفة`) },
+    { t: 'why', text: T(`Replace $θ$ in the double-angle cosine formulas with $θ/2$. Now the left side is $\\cos θ$. Solve for the squares of the sine and cosine of $θ/2$. The square root gives a magnitude. Choose its sign by checking where the **half-angle point** lies on the circle. Above or below the horizontal axis gives the sign of sine. Right or left of the vertical axis gives the sign of cosine. On the relevant axis, the coordinate is zero.`,
+      `عوّض بـ $θ/2$ مكان $θ$ في صيغ جيب التمام لضعف الزاوية. يصبح الطرف الأيسر $\\cos θ$. أوجد مربّعي جيب وجيب تمام نصف الزاوية. يعطي الجذر التربيعي المقدار، وتُحدّد الإشارة من موضع **نقطة نصف الزاوية** على الدائرة. فوق المحور الأفقي يكون الجيب موجباً وتحته يكون سالباً. يمين المحور الرأسي يكون جيب التمام موجباً ويساره يكون سالباً. وعلى المحور المعني يساوي الإحداثي صفراً.`) },
+    { t: 'eq', tex: `sin(θ/2) = ±√([[1 − cos θ|2]])` },
+    { t: 'eq', tex: `cos(θ/2) = ±√([[1 + cos θ|2]])` },
+    { t: 'eq', tex: `tan(θ/2) = [[sin(θ/2)|cos(θ/2)]] = ±√([[1 − cos θ|1 + cos θ]])` },
+    { t: 'p', text: T(`For example, half of $240°$ is $120°$. Its point lies above the horizontal axis and to the left of the vertical axis. So $\\sin 120°=[[√3|2]]$, $\\cos 120°=−[[1|2]]$, and $\\tan 120°=−√3$. Tangent is defined only when its cosine denominator is nonzero.`,
+      `مثلاً، نصف $240°$ هو $120°$. تقع نقطته فوق المحور الأفقي ويسار المحور الرأسي. إذن $\\sin 120°=[[√3|2]]$ و$\\cos 120°=−[[1|2]]$ و$\\tan 120°=−√3$. ويكون الظل معرّفاً فقط عندما يكون جيب التمام في المقام غير صفري.`) },
+    { t: 'widget', w: 'angleIdentities' },
     { t: 'mistake', wrong: T(`$\\sin 2θ = 2 \\sin θ$`, `$\\sin 2θ = 2 \\sin θ$`), right: T(`$\\sin 2θ = 2 \\sin θ \\cos θ$`, `$\\sin 2θ = 2 \\sin θ \\cos θ$`),
       why: T(`Try $θ = 90°$: $\\sin 180° = 0$, but $2 \\sin 90° = 2$.`, `جرّب $θ = 90°$: $\\sin 180° = 0$، بينما $2 \\sin 90° = 2$.`) },
     { t: 'apply', items: [
@@ -2540,11 +2560,16 @@ LESSONS.push(
       { title: T(`Computer graphics`, `رسوميات الحاسوب`), text: T(`Rotating an object twice is computed with angle-sum formulas.`, `تدوير جسم مرتين يُحسب بصيغ مجموع الزوايا.`) } ] },
     { t: 'mcq', q: T(`If $\\sin θ = 0.6$ and $\\cos θ = 0.8$, what is $\\sin 2θ$?`, `إذا كان $\\sin θ = 0.6$ و $\\cos θ = 0.8$، فما قيمة $\\sin 2θ$؟`), options: [`0.96`, `1.2`, `0.48`, `1.4`], answer: 0,
       explain: T(`$2 × 0.6 × 0.8 = 0.96$.`, `$2 × 0.6 × 0.8 = 0.96$.`) },
+    { t: 'mcq', q: T(`Why is the cosine of half of 240° negative?`, `لماذا يكون جيب تمام نصف ٢٤٠° سالباً؟`),
+      options: [T(`The point for 120° lies left of the vertical axis.`, `تقع نقطة ١٢٠° يسار المحور الرأسي.`),
+        T(`The point for 120° lies below the horizontal axis.`, `تقع نقطة ١٢٠° تحت المحور الأفقي.`),
+        T(`Taking half of an angle always gives a negative cosine.`, `يكون جيب تمام نصف الزاوية سالباً دائماً.`)],
+      answer: 0, explain: T(`Cosine is the horizontal coordinate, which is negative on the left.`, `جيب التمام هو الإحداثي الأفقي، ويكون سالباً على اليسار.`) },
     { t: 'num', q: T(`Simplify $\\sin^2 40° + \\cos^2 40°$.`, `بسّط $\\sin^2 40° + \\cos^2 40°$.`), answer: 1, tol: 0, solution: T(`The Pythagorean identity gives 1 for every angle.`, `متطابقة فيثاغورس تعطي ١ لكل زاوية.`) },
     { t: 'summary', items: [
       T(`Identities are unit-circle facts true for all angles.`, `المتطابقات حقائق عن دائرة الوحدة صحيحة لكل الزوايا.`),
       T(`Core: $\\sin^2 + \\cos^2 = 1$ and the angle-sum formulas.`, `الأساس: $\\sin^2 + \\cos^2 = 1$ وصيغ مجموع زاويتين.`),
-      T(`Many others (double angle) follow from these.`, `كثير من المتطابقات الأخرى (ضعف الزاوية) تُشتق منها.`) ] }
+      T(`Double-angle formulas use two equal turns. Half-angle formulas use the same identities and the signs of the half-angle point.`, `تستخدم صيغ ضعف الزاوية دورانين متساويين. وتستخدم صيغ نصف الزاوية المتطابقات نفسها وإشارتَي إحداثيَي نقطة نصف الزاوية.`) ] }
   ],
   refs: [
     { title: `OpenStax, Algebra and Trigonometry 2e, Section 9.2: Sum and Difference Identities`, url: `https://openstax.org/books/algebra-and-trigonometry-2e/pages/9-2-sum-and-difference-identities`, note: T(`angle-sum formulas with exact values`, `صيغ مجموع الزوايا مع قيم دقيقة`) },
@@ -6391,7 +6416,7 @@ const TOPICS = [
     { en: 'Inverse and composite functions', ar: 'الدوال العكسية والمركبة', slug: 'inverse-composite' }, { en: 'Piecewise functions', ar: 'الدوال المعرّفة على أجزاء', slug: 'piecewise-functions' }, { en: 'Rational functions: holes and asymptotes', ar: 'الدوال الكسرية: الثقوب وخطوط التقارب', slug: 'rational-functions' }] },
   { sym: 'sin', color: '#0891b2', name: { en: 'Trigonometry', ar: 'حساب المثلثات' }, desc: { en: 'Angles, waves and periodicity', ar: 'الزوايا والموجات والدورية' }, lessons: [
     { en: 'Right triangle ratios', ar: 'النسب المثلثية', slug: 'right-triangle-ratios' }, { en: 'Unit circle', ar: 'دائرة الوحدة', slug: 'trigonometric-functions' }, { en: 'Coterminal angles', ar: 'الزوايا المشتركة في الضلع النهائي', slug: 'coterminal-angles', alt: 'coterminal standard position terminal side زوايا مشتركة الضلع النهائي الوضع القياسي' }, { en: 'Reference angles', ar: 'الزوايا المرجعية', slug: 'reference-angles', alt: 'reference angle quadrant ASTC زاوية مرجعية ربع' }, { en: 'Radians and degrees', ar: 'الراديان والدرجات', slug: 'radians-degrees', alt: 'radian rad degree convert conversion arc length راديان درجة تحويل طول القوس' },
-    { en: 'Trig identities', ar: 'المتطابقات المثلثية', slug: 'trig-identities' }, { en: 'Sine and cosine rules', ar: 'قانونا الجيب وجيب التمام', slug: 'sine-cosine-rules' },
+    { en: 'Trig identities', ar: 'المتطابقات المثلثية', slug: 'trig-identities', alt: 'double angle half angle ضعف الزاوية نصف الزاوية' }, { en: 'Sine and cosine rules', ar: 'قانونا الجيب وجيب التمام', slug: 'sine-cosine-rules' },
     { en: 'Graphs of sin, cos and tan', ar: 'منحنيات الجيب وجيب التمام والظل', slug: 'trig-graphs', alt: 'periodic functions graph sine cosine tangent amplitude period tides دوال دورية منحنى سعة دور مد' }] },
   { sym: '∫', color: '#9333ea', name: { en: 'Calculus', ar: 'التفاضل والتكامل' }, desc: { en: 'Change, motion and accumulation', ar: 'التغير والحركة والتراكم' }, lessons: [
     { en: 'Limits and continuity', ar: 'النهايات والاتصال', slug: 'limits-continuity' }, { en: 'Derivatives', ar: 'المشتقات', slug: 'derivatives' },

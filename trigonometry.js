@@ -193,3 +193,58 @@ Object.assign(TRANSFER_SOLUTIONS, {
   'trig-graphs': T('At twice the speed a full turn takes half the input interval. The period shrinks from 360° to 180°.',
     'عند مضاعفة السرعة، تحتاج الدورة الكاملة إلى نصف فترة المدخل. يتقلص الدور من ٣٦٠° إلى ١٨٠°.'),
 });
+
+I18N.en['wangles.title'] = 'Compare rotations on the unit circle';
+I18N.ar['wangles.title'] = 'قارن الدوران على دائرة الوحدة';
+I18N.en['wangles.predict'] = 'Move θ. Predict which side of each axis the new point will land on. The horizontal projection gives cosine and the vertical projection gives sine.';
+I18N.ar['wangles.predict'] = 'حرّك θ وتوقّع على أي جهة من كل محور ستقع النقطة الجديدة. الإسقاط الأفقي يعطي جيب التمام، والإسقاط الرأسي يعطي الجيب.';
+
+WIDGETS.angleIdentities = {
+  title: 'wangles.title', predict: 'wangles.predict', defaults: { mode: 'double', deg: 60 },
+  build: st => `
+    <div class="wctl">${seg('mode', [
+      ['double', L(T('Double θ', 'ضعف الزاوية θ'))],
+      ['half', L(T('Halve θ', 'نصف الزاوية θ'))]
+    ], st.mode)}</div>
+    ${slider('deg', L(T('Starting angle θ (°)', 'زاوية البداية θ (°)')), 0, 360, 1, st.deg)}
+    <div class="angle-circles">
+      <div><svg viewBox="0 0 196 180" role="img" data-original></svg><div class="steps" data-original-values></div></div>
+      <div><svg viewBox="0 0 196 180" role="img" data-result-circle></svg><div class="steps" data-result-values></div></div>
+    </div>
+    <div class="steps" aria-live="polite" data-identity-values></div>`,
+  act(action, value, st) {
+    if (action === 'mode') st.mode = value;
+  },
+  draw(el, { mode, deg }) {
+    const doubling = mode === 'double';
+    const result = doubling ? 2 * deg : deg / 2;
+    const resultLabel = doubling ? '2θ' : 'θ/2';
+    const showCircle = (svg, value, label) => {
+      const angle = trigRadians(value);
+      const circleLabel = L(T('Unit circle at an angle of ', 'دائرة الوحدة عند زاوية قياسها ')) + value + '°';
+      svg.setAttribute('aria-label', circleLabel);
+      svg.innerHTML = trigCircle(98, 95, 63, angle, true) +
+        trigText([98, 17], label + ' = ' + value + '°') +
+        trigText([177, 109], 'x') + trigText([111, 32], 'y');
+      return [Math.cos(angle), Math.sin(angle)];
+    };
+    const original = showCircle(el.querySelector('[data-original]'), deg, 'θ');
+    const transformed = showCircle(el.querySelector('[data-result-circle]'), result, resultLabel);
+    el.querySelector('[data-original-values]').innerHTML = renderMath('(cos θ, sin θ) ≈ ') + renderMath(`(${original.map(x => fmt(x, 3)).join(', ')})`);
+    el.querySelector('[data-result-values]').innerHTML = renderMath(`(cos(${resultLabel}), sin(${resultLabel})) ≈ `) + renderMath(`(${transformed.map(x => fmt(x, 3)).join(', ')})`);
+    setOut(el, 'deg', deg + '°');
+    setSeg(el, 'mode', mode);
+
+    const [cos, sin] = original;
+    const [newCos, newSin] = transformed;
+    const signedRoot = (sign, square) => (sign < -1e-10 ? '−' : '') + `√(${fmt(square, 6)})`;
+    const rows = doubling ? [
+      `sin(2θ) ≈ 2 × (${fmt(sin, 3)}) × (${fmt(cos, 3)}) ≈ ${fmt(newSin, 3)}`,
+      `cos(2θ) ≈ (${fmt(cos, 3)})² − (${fmt(sin, 3)})² ≈ ${fmt(newCos, 3)}`
+    ] : [
+      `sin(θ/2) ≈ ${signedRoot(newSin, (1 - cos) / 2)} ≈ ${fmt(newSin, 3)}`,
+      `cos(θ/2) ≈ ${signedRoot(newCos, (1 + cos) / 2)} ≈ ${fmt(newCos, 3)}`
+    ];
+    el.querySelector('[data-identity-values]').innerHTML = rows.map(row => `<div>${renderMath(row)}</div>`).join('');
+  }
+};
