@@ -268,6 +268,7 @@ details.proof ol{margin:10px 0 0}
 .wctl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .seg button{border:0;background:var(--card);padding:8px 12px;font-size:14px}
+.wave-angle-picks .seg{flex-wrap:wrap}
 .seg button[aria-pressed=true]{background:var(--btn);color:#fff}
 .steps{font-family:"Cambria Math",Georgia,serif;text-align:center;font-size:18px;line-height:2}
 @media(max-width:700px){.applist,.opts,.wrongright{grid-template-columns:1fr}.lesson p,.lesson li{font-size:16px}}
@@ -1033,16 +1034,51 @@ const LESSONS = [
 
 /* ------------------------------------------------------------------ 7 */
 {
-  slug: 'trigonometric-functions', difficulty: 'intermediate', topic: 4, prereq: ['pythagorean-theorem'], related: ['derivatives'],
+  slug: 'trigonometric-functions', difficulty: 'intermediate', topic: 4, prereq: ['pythagorean-theorem'], related: ['right-triangle-ratios', 'trig-identities', 'derivatives'],
   title: T(`Trigonometric functions`, `الدوال المثلثية`),
   question: T(`How can a turning angle produce a wave?`, `كيف يمكن لزاوية تدور أن تولّد موجة؟`),
   objectives: [
-    T(`Define sine and cosine using the unit circle.`, `تعريف الجيب وجيب التمام باستخدام دائرة الوحدة.`),
-    T(`Connect them to right-triangle ratios and to waves.`, `ربطهما بنسب المثلث القائم وبالموجات.`),
+    T(`Define sine, cosine and tangent as ratios in a right triangle.`, `تعريف الجيب وجيب التمام والظل كنسب في مثلث قائم.`),
+    T(`Connect the ratios to coordinates on the unit circle and to waves.`, `ربط النسب بإحداثيات دائرة الوحدة وبالموجات.`),
     T(`Explain $\\sin²θ + \\cos²θ = 1$ and use radians.`, `تفسير العلاقة $\\sin²θ + \\cos²θ = 1$ واستخدام الراديان.`)
   ],
   blocks: [
-    { t: 'h', text: T(`Start with a real situation`, `لنبدأ بموقف من الواقع`) },
+    { t: 'h', text: T(`Read the three ratios in a right triangle`, `اقرأ النسب الثلاث في المثلث القائم`) },
+    { t: 'p', text: T(`Choose an acute angle $θ$. The **opposite** leg is across from $θ$, the **adjacent** leg touches $θ$, and the **hypotenuse** is across from the right angle. In the picture their lengths are $a$, $b$, and $c$.`,
+      `اختر زاوية حادّة $θ$. الضلع **المقابل** يقع أمام $θ$، والضلع **المجاور** يلامسها، و**الوتر** يقابل الزاوية القائمة. في الرسم أطوالها هي $a$ و$b$ و$c$، بالترتيب.`) },
+    { t: 'visual', kind: 'trig-ratio-triangle',
+      caption: T(`The purple side is opposite $θ$, the green side is adjacent to $θ$, and the side across from the right angle is the hypotenuse.`,
+        `الضلع البنفسجي مقابل للزاوية $θ$، والأخضر مجاور لها، والضلع المقابل للزاوية القائمة هو الوتر.`) },
+    { t: 'def', text: T(`For an acute angle, each trigonometric function is a **ratio of two side lengths**. **Sine** is opposite over hypotenuse, **cosine** is adjacent over hypotenuse, and **tangent** is opposite over adjacent.`,
+      `للزاوية الحادّة، كل دالة مثلثية هي **نسبة بين طولَي ضلعين**. **الجيب** هو المقابل على الوتر، و**جيب التمام** هو المجاور على الوتر، و**الظل** هو المقابل على المجاور.`) },
+    { t: 'eq', tex: `sin θ = [[a|c]]        cos θ = [[b|c]]        tan θ = [[a|b]]` },
+    { t: 'p', text: T(`Enlarge the triangle while keeping $θ$ fixed. Every side length is multiplied by the same factor, so the ratios stay the same. For example, $[[3|5]] = [[6|10]]$. That is why each ratio depends on the angle.`,
+      `كبّر المثلث مع تثبيت $θ$. يُضرب طول كل ضلع في العامل نفسه، فتبقى النسب كما هي. مثلاً، $[[3|5]] = [[6|10]]$. لهذا تعتمد كل نسبة على الزاوية.`) },
+    { t: 'h', text: T(`Quick check. Choose the ratio`, `اختبر نفسك واختر النسبة`) },
+    { t: 'mcq', inlinePractice: true, q: T(`Which ratio gives the sine of $θ$?`, `أيّ نسبة تعطي جيب الزاوية $θ$؟`),
+      options: [T(`$[[opposite|hypotenuse]]$`, `$[[المقابل|الوتر]]$`), T(`$[[adjacent|hypotenuse]]$`, `$[[المجاور|الوتر]]$`), T(`$[[opposite|adjacent]]$`, `$[[المقابل|المجاور]]$`)],
+      answer: 0, explain: T(`Sine compares the side across from $θ$ with the hypotenuse, so $sin θ = [[a|c]]$.`,
+        `يقارن الجيب الضلع المقابل لـ $θ$ بالوتر، لذا $sin θ = [[a|c]]$.`) },
+    { t: 'mcq', inlinePractice: true, q: T(`Which ratio gives the cosine of $θ$?`, `أيّ نسبة تعطي جيب تمام الزاوية $θ$؟`),
+      options: [T(`$[[adjacent|hypotenuse]]$`, `$[[المجاور|الوتر]]$`), T(`$[[opposite|hypotenuse]]$`, `$[[المقابل|الوتر]]$`), T(`$[[hypotenuse|adjacent]]$`, `$[[الوتر|المجاور]]$`)],
+      answer: 0, explain: T(`Cosine compares the leg touching $θ$ with the hypotenuse, so $cos θ = [[b|c]]$.`,
+        `يقارن جيب التمام الضلع القائم الملاصق لـ $θ$ بالوتر، لذا $cos θ = [[b|c]]$.`) },
+    { t: 'mcq', inlinePractice: true, q: T(`Which ratio gives the tangent of $θ$?`, `أيّ نسبة تعطي ظل الزاوية $θ$؟`),
+      options: [T(`$[[opposite|adjacent]]$`, `$[[المقابل|المجاور]]$`), T(`$[[adjacent|opposite]]$`, `$[[المجاور|المقابل]]$`), T(`$[[opposite|hypotenuse]]$`, `$[[المقابل|الوتر]]$`)],
+      answer: 0, explain: T(`Tangent compares the two legs, with the opposite leg on top, so $tan θ = [[a|b]]$.`,
+        `يقارن الظل بين الضلعين القائمين، ويكون المقابل في البسط، لذا $tan θ = [[a|b]]$.`) },
+    { t: 'h', text: T(`Why do the two squares add to 1?`, `لماذا يساوي مجموع المربعين ١؟`) },
+    { t: 'proof', title: T(`Pythagoras gives $sin²θ + cos²θ = 1$`, `من فيثاغورس نحصل على $sin²θ + cos²θ = 1$`), steps: [
+      T(`Look at the labeled triangle above. By Pythagoras, the square on the opposite side plus the square on the adjacent side equals the square on the hypotenuse, so $a²+b²=c²$.`,
+        `انظر إلى المثلث المرسوم أعلاه. بحسب فيثاغورس، مجموع مربّعي طولي الضلعين المقابل والمجاور يساوي مربّع طول الوتر، أي $a²+b²=c²$.`),
+      T(`Divide every term by the square of the hypotenuse, $c²$. This gives $([[a|c]])² + ([[b|c]])² = 1$.`,
+        `اقسم كل حد على مربّع طول الوتر $c²$، فتحصل على $([[a|c]])² + ([[b|c]])² = 1$.`),
+      T(`Replace $[[a|c]]$ with $sin θ$ and $[[b|c]]$ with $cos θ$. So $sin²θ + cos²θ = 1$. The square applies to each ratio.`,
+        `عوّض عن $[[a|c]]$ بـ $sin θ$ وعن $[[b|c]]$ بـ $cos θ$، فينتج $sin²θ + cos²θ = 1$. التربيع هنا للنسبة نفسها.`) ] },
+    { t: 'h', text: T(`From the triangle to the unit circle`, `من المثلث إلى دائرة الوحدة`) },
+    { t: 'p', text: T(`Scale the right triangle until its hypotenuse is 1. Place $θ$ at the origin with the adjacent leg on the positive horizontal axis. The endpoint now has coordinates $(cos θ, sin θ)$, because dividing both legs by 1 gives their lengths. Measure a turn from the positive horizontal axis, counterclockwise for positive angles. This extends the same coordinate rule to any angle. Left and below the centre give negative coordinates. Pythagoras still gives $x²+y²=1$ because every point is 1 unit from the centre. Tangent is $[[sin θ|cos θ]]$ wherever $cos θ ≠ 0$.`,
+      `غيّر حجم المثلث القائم حتى يصبح وتره ١. ضع $θ$ عند نقطة الأصل والضلع المجاور على المحور الأفقي الموجب. تصبح إحداثيات الطرف $(cos θ, sin θ)$ لأن قسمة طول كل ضلع على ١ تعطي طوله نفسه. قِس الدوران من المحور الأفقي الموجب. الدوران عكس عقارب الساعة يعطي زاوية موجبة. هكذا تمتدّ قاعدة الإحداثيات لأي زاوية. يكون الإحداثي سالباً إلى يسار المركز أو تحته بحسب المحور. وتبقى علاقة فيثاغورس $x²+y²=1$ صحيحة لأن كل نقطة تبعد وحدة واحدة عن المركز. والظل يساوي $[[sin θ|cos θ]]$ حيث $cos θ ≠ 0$.`) },
+    { t: 'h', text: T(`A real situation. Height on a Ferris wheel`, `موقف من الواقع. الارتفاع على العجلة الدوّارة`) },
     { t: 'model', title: T(`Riding a Ferris wheel`, `ركوب العجلة الدوّارة`), text: T(`A Ferris wheel has radius 10 m and its centre is 12 m above the ground. You start level with the centre, on the right, and the wheel turns anticlockwise. How high are you after the wheel has turned 30°, 90°, 180°, …?`,
       `عجلة دوّارة نصف قطرها ١٠ أمتار، ومركزها على ارتفاع ١٢ متراً عن الأرض. تبدأ في مستوى المركز على الجهة اليمنى، وتدور العجلة عكس اتجاه عقارب الساعة. كم يكون ارتفاعك بعد أن تدور العجلة $30°$ و $90°$ و $180°$ …؟`) },
     { t: 'table', head: [T(`Angle turned`, `زاوية الدوران`), T(`Height above centre`, `الارتفاع فوق المركز`), T(`Height above ground`, `الارتفاع عن الأرض`)],
@@ -1055,14 +1091,7 @@ const LESSONS = [
     { t: 'h', text: T(`A point going round`, `نقطة تدور`) },
     { t: 'p', text: T(`Imagine a point moving around a circle of radius 1. Its height above the centre rises and falls, again and again. Plot that height against the angle and you get a wave: the sine curve. Press play and watch.`,
                       `تخيّل نقطة تتحرك على دائرة نصف قطرها ١. يرتفع بعدها عن المركز وينخفض مرة بعد مرة. إذا رسمت هذا الارتفاع مقابل الزاوية حصلت على موجة هي منحنى الجيب. اضغط تشغيل وراقب.`) },
-    { t: 'widget', w: 'unitcircle' },
-    { t: 'def', text: T(`On the unit circle, the point reached by turning an angle $θ$ anticlockwise from the positive x-axis has coordinates $(\\cos θ, \\sin θ)$. Where $\\cos θ ≠ 0$, $\\tan θ = [[\\sin θ|\\cos θ]]$.`,
-                        `على دائرة الوحدة، النقطة التي نصل إليها بالدوران بزاوية $θ$ عكس اتجاه عقارب الساعة بدءاً من الاتجاه الموجب للمحور السيني إحداثياتها $(\\cos θ, \\sin θ)$. وحيث $\\cos θ ≠ 0$ يكون $\\tan θ = [[\\sin θ|\\cos θ]]$.`) },
-    { t: 'p', text: T(`For an acute angle in a right triangle this agrees with the familiar ratios: $\\sin θ = [[opposite|hypotenuse]]$ and $\\cos θ = [[adjacent|hypotenuse]]$. The circle definition extends them to every angle, including angles larger than 90° and negative angles.`,
-                      `في الزاوية الحادة من المثلث القائم يتفق هذا التعريف مع النسب المعروفة: $\\sin θ = [[المقابل|الوتر]]$ و $\\cos θ = [[المجاور|الوتر]]$. أما تعريف الدائرة فيمدّهما إلى كل الزوايا، بما فيها الزوايا الأكبر من $90°$ والزوايا السالبة.`) },
-    { t: 'why', text: T(`The point $(\\cos θ, \\sin θ)$ is at distance 1 from the centre. Its horizontal and vertical distances form a right triangle with hypotenuse 1, so by Pythagoras $\\cos²θ + \\sin²θ = 1$ for every angle.`,
-                        `النقطة $(\\cos θ, \\sin θ)$ تبعد ١ عن المركز، وبُعداها الأفقي والرأسي يكوّنان مثلثاً قائماً وتره ١، لذا وفق نظرية فيثاغورس يكون $\\cos²θ + \\sin²θ = 1$ لكل زاوية.`) },
-    { t: 'eq', tex: `sin²θ + cos²θ = 1        360° = 2π rad` },
+    { t: 'widget', w: 'unitcircle', standardAngles: true },
     { t: 'p', text: T(`**Radians.** An angle in radians is the length of arc it cuts on the unit circle. A full turn is $2π$, so the sine wave repeats every $2π$: its **period**.`,
                       `**الراديان.** قياس الزاوية بالراديان هو طول القوس الذي تقطعه على دائرة الوحدة. الدورة الكاملة تساوي $2π$، لذا تتكرر موجة الجيب كل $2π$، وهذا هو **دَورها**.`) },
     { t: 'example', title: T(`Why $\\sin 30° = [[1|2]]$`, `لماذا $\\sin 30° = [[1|2]]$`), steps: [
@@ -1088,8 +1117,10 @@ const LESSONS = [
     { t: 'num', q: T(`If $θ$ is acute and $\\sin θ = 0.6$, what is $\\cos θ$?`, `إذا كانت $θ$ حادة و $\\sin θ = 0.6$، فما قيمة $\\cos θ$؟`), answer: 0.8, tol: 0.001,
       solution: T(`$\\cos θ = √(1 − 0.36) = √0.64 = 0.8$ (positive because $θ$ is acute).`, `$\\cos θ = √(1 − 0.36) = √0.64 = 0.8$ (موجب لأن $θ$ حادة).`) },
     { t: 'summary', items: [
+      T(`In a right triangle, sine is opposite over hypotenuse, cosine is adjacent over hypotenuse, and tangent is opposite over adjacent.`,
+        `في المثلث القائم، الجيب هو المقابل على الوتر، وجيب التمام هو المجاور على الوتر، والظل هو المقابل على المجاور.`),
       T(`$(\\cos θ, \\sin θ)$ is the point on the unit circle at angle $θ$.`, `$(\\cos θ, \\sin θ)$ هي النقطة على دائرة الوحدة عند الزاوية $θ$.`),
-      T(`$\\sin²θ + \\cos²θ = 1$ is Pythagoras on the unit circle.`, `العلاقة $\\sin²θ + \\cos²θ = 1$ هي نظرية فيثاغورس على دائرة الوحدة.`),
+      T(`$\\sin²θ + \\cos²θ = 1$ comes from dividing the Pythagorean equation by the square of the hypotenuse.`, `العلاقة $\\sin²θ + \\cos²θ = 1$ تنتج من قسمة معادلة فيثاغورس على مربّع طول الوتر.`),
       T(`Sine and cosine repeat every $2π$ radians (360°), which makes them the language of waves.`, `يتكرر الجيب وجيب التمام كل $2π$ راديان ($360°$)، ولذلك هما لغة الموجات.`) ] }
   ],
   refs: [
@@ -2468,6 +2499,10 @@ LESSONS.push(
     T(`Solve real height and distance problems.`, `حل مسائل واقعية في الارتفاعات والمسافات.`)
   ],
   blocks: [
+    { t: 'h', text: T(`Start with a right triangle`, `لنبدأ بمثلث قائم`) },
+    { t: 'p', text: T(`Find the right angle first. The side across from it is the **hypotenuse**, the longest side. Now look from the marked angle $θ$. The leg across from $θ$ is the **opposite** leg. The leg that touches $θ$ is the **adjacent** leg. If you choose the other acute angle, these two legs swap names and the hypotenuse stays the same.`,
+      `حدّد الزاوية القائمة أولاً. الضلع المقابل لها هو **الوتر**، أطول أضلاع المثلث. ثم انظر من الزاوية المعلّمة $θ$. الضلع القائم الذي يقع قبالتها هو **المقابل**، والضلع القائم الذي يلامسها هو **المجاور**. إذا اخترت الزاوية الحادّة الأخرى يتبادل المقابل والمجاور اسميهما، ويبقى الوتر نفسه.`) },
+    { t: 'concept' },
     { t: 'h', text: T(`Start with a real situation`, `لنبدأ بموقف من الواقع`) },
     { t: 'model', title: T(`Shadows and heights`, `الظلال والارتفاعات`), text: T(`At the same moment on a sunny day, a 1 m stick casts a 1.5 m shadow and a tree casts a 12 m shadow. The sun's rays hit both at the same angle, so the two right triangles have the same shape.`,
       `في اللحظة نفسها من يوم مشمس يلقي عمود طوله ١ م ظلاً طوله ١٫٥ م، وتلقي شجرة ظلاً طوله ١٢ م. أشعة الشمس تسقط على الاثنين بالزاوية نفسها، لذا للمثلثين القائمين الشكل نفسه.`) },
@@ -4884,8 +4919,8 @@ LESSONS.push(
       `يدور شعاع منارة باستمرار. عندما يشير 30° فوق اتجاه الشرق يكون ارتفاعه على جرف بعيد هو نفسه عندما يشير 150° (30° فوق الغرب)، لكن في الجهة الأخرى. والزاوية التي يصنعها الشعاع مع **أقرب خط أفقي**، وهي هنا 30°، تُسمى **الزاوية المرجعية**.`) },
     { t: 'table', head: [T(`Angle θ`, `الزاوية θ`), `30°`, `150°`, `210°`, `330°`], rows: [[T(`Quadrant`, `الربع`), `I`, `II`, `III`, `IV`], [T(`Reference angle`, `الزاوية المرجعية`), `30°`, `30°`, `30°`, `30°`], [`sin θ`, `+0.5`, `+0.5`, `−0.5`, `−0.5`], [`cos θ`, `+0.866`, `−0.866`, `−0.866`, `+0.866`]],
       caption: T(`Same reference angle, same size of sine and cosine; only the signs change with the quadrant.`, `الزاوية المرجعية نفسها، فقيم الجيب وجيب التمام بالحجم نفسه، وإنما تتغير الإشارات بحسب الربع.`) },
-    { t: 'p', text: T(`The four angles look like mirror images of one another across the axes. Their sine and cosine have the same **size** as $\\sin 30°$ and $\\cos 30°$; only the **signs** depend on which quadrant the terminal side lands in. Sweep the angle below and watch the green reference angle and the signs change.`,
-                      `الزوايا الأربع تبدو صوراً متعاكسة بعضها لبعض حول المحاور. قيم جيوبها وجيوب تمامها لها **مقدار** $\\sin 30°$ و $\\cos 30°$ نفسه، وإنما تعتمد **الإشارات** على الربع الذي يقع فيه الضلع النهائي. حرّك الزاوية أدناه وراقب الزاوية المرجعية الخضراء والإشارات وهي تتغير.`) },
+    { t: 'p', text: T(`The four angles look like mirror images of one another across the axes. Their sine and cosine have the same **size** as $\\sin 30°$ and $\\cos 30°$; only the **signs** depend on which quadrant the terminal side lands in. Sweep the angle below and watch the green reference angle, its calculation in degrees and radians, and the signs change.`,
+                      `الزوايا الأربع تبدو صوراً متعاكسة بعضها لبعض حول المحاور. قيم جيوبها وجيوب تمامها لها **مقدار** $\\sin 30°$ و $\\cos 30°$ نفسه، وإنما تعتمد **الإشارات** على الربع الذي يقع فيه الضلع النهائي. حرّك الزاوية أدناه وراقب الزاوية المرجعية الخضراء وطريقة حسابها بالدرجات والراديان وتغيّر الإشارات.`) },
     { t: 'widget', w: 'refwidget' },
     { t: 'visual', kind: 'chart', max: 90, items: [{ label: `30°`, value: 30, color: '#0d9488' }, { label: `150°`, value: 30, color: '#0d9488' }, { label: `210°`, value: 30, color: '#0d9488' }, { label: `330°`, value: 30, color: '#0d9488' }, { label: `100°`, value: 80, color: '#f59e0b' }, { label: `260°`, value: 80, color: '#f59e0b' }],
       caption: T(`Reference angles: four angles share 30°, and 100° and 260° share 80°.`, `الزوايا المرجعية: أربع زوايا مرجعيتها 30°، والزاويتان 100° و260° مرجعيتهما 80°.`) },
@@ -5931,7 +5966,7 @@ addBlocks('right-triangle-ratios', [{ at: 'why', blocks: [
 addBlocks('sine-cosine-rules', [{ at: 'why', blocks: [
   { t: 'visual', kind: 'pythag', a: 3, b: 4, dur: 2600,
     caption: T(`When the angle is 90°, $\\cos 90° = 0$ and the cosine rule $c^2 = a^2 + b^2 − 2ab\\cos C$ becomes Pythagoras. The extra term corrects for angles that are not right.`, `عندما تكون الزاوية 90° يكون $\\cos 90° = 0$ وتصبح قاعدة جيب التمام $c^2 = a^2 + b^2 − 2ab\\cos C$ هي فيثاغورس. والحد الإضافي يصحّح للزوايا غير القائمة.`) } ] }]);
-addBlocks('trigonometric-functions', [{ at: 'def', blocks: [
+addBlocks('trigonometric-functions', [{ at: 'widget', blocks: [
   { t: 'visual', kind: 'fn', xr: [0, 2 * Math.PI], yr: [-1.3, 1.3], xstep: Math.PI / 2, ystep: 0.5, xfmt: 'pi', curves: [{ f: 'sin(x)', color: '#e11d48', label: 'sin x', lx: 1.6 }, { f: 'cos(x)', color: '#0d9488', label: 'cos x', lx: 0.25 }],
     caption: T(`As the point goes round the unit circle, its height traces $\\sin x$ and its horizontal position traces $\\cos x$: the same wave shifted by a quarter turn.`, `بينما تدور النقطة على دائرة الوحدة، يرسم ارتفاعها $\\sin x$ ويرسم موضعها الأفقي $\\cos x$: الموجة نفسها مزاحة بربع دورة.`) } ] }]);
 addBlocks('trig-identities', [{ at: 'why', blocks: [
@@ -7147,7 +7182,7 @@ function renderLesson(slug, topic) {
   let practiceShown = false;
   const blocks = ls.blocks.map((b, k) => {
     let pre = '';
-    if ((b.t === 'mcq' || b.t === 'num') && !practiceShown) { practiceShown = true; pre = `<h2>${esc(t('ls.practice'))}</h2>`; }
+    if ((b.t === 'mcq' || b.t === 'num') && !b.inlinePractice && !practiceShown) { practiceShown = true; pre = `<h2>${esc(t('ls.practice'))}</h2>`; }
     return pre + blockHTML(b, slug + ':' + k);
   }).join('');
   const prev = roadmap[i - 1], next = i >= 0 ? roadmap[i + 1] : undefined;
@@ -7357,6 +7392,7 @@ function visualSVG(b, prog = 1) {
     case 'unit-grid': return vUnitGrid(b, P);
     case 'triangle-match': return vTriangleMatch(b, P);
     case 'fn': return vFn(b, P);
+    case 'trig-ratio-triangle': return trigRatioTriangle();
     case 'orange-groups': return vOrangeGroups(P);
     case 'real-world-scene': return vRealWorldScene(b, P);
     case 'message-tree': return vMessageTree(P);
@@ -7756,8 +7792,9 @@ function mountWidget(el) {
   WSTATE[key] = WSTATE[key] || { ...w.defaults };
   const st = WSTATE[key];
   const uid = key.replace(/[^a-z0-9]/gi, '_');
-  el.innerHTML = `<div class="wspeed">${speedCtl()}</div><h3>${esc(t(w.title))}</h3><div class="predict"><b>${esc(t('predict'))}</b><span>${rich(t(w.predict))}</span></div>` + w.build(st, uid);
-  const redraw = () => w.draw(el, st, uid);
+  const block = lessonForKey(key);
+  el.innerHTML = `<div class="wspeed">${speedCtl()}</div><h3>${esc(t(w.title))}</h3><div class="predict"><b>${esc(t('predict'))}</b><span>${rich(t(w.predict))}</span></div>` + w.build(st, uid, block);
+  const redraw = () => w.draw(el, st, uid, block);
   el.addEventListener('input', e => { const n = e.target.dataset.k; if (n) { st[n] = +e.target.value; redraw(); } });
   el.addEventListener('click', e => { const b = e.target.closest('[data-act]'); if (b) { w.act && w.act(b.dataset.act, b.dataset.v, st, el, redraw); redraw(); } });
   redraw();
@@ -8081,34 +8118,74 @@ WIDGETS.cotermwidget = {
 
 WIDGETS.refwidget = {
   title: 'wa.r.title', predict: 'wa.r.predict', defaults: { d: 150, playing: false },
-  build: st => `<svg viewBox="0 0 640 320" role="img" data-svg></svg><div class="steps" data-res aria-live="polite"></div>
-    <div class="wctl"><button type="button" class="btn" data-act="play">${esc(t('wa.sweep'))}</button></div>
-    ${slider('d', t('wa.r.angle'), 0, 360, 1, st.d)}`,
-  act(a, v, st, el, redraw) { if (a === 'play' && !st.playing) angleAnim(st, el, redraw, 'd', 0, 360, 6000, () => { st.d = 150; }); },
+  build: st => `<p class="tag">${esc(L(T(
+      'The purple arc measures θ from the positive horizontal axis. The green sector measures α between the terminal ray and the nearest horizontal ray.',
+      'القوس البنفسجي يقيس θ من المحور الأفقي الموجب. القطاع الأخضر يقيس α بين الضلع النهائي وأقرب شعاع أفقي.')))}</p>
+    ${slider('d', t('wa.r.angle'), 0, 360, 1, st.d)}
+    <svg viewBox="0 0 360 310" role="img" data-svg></svg>
+    <div class="steps" data-res aria-live="polite"></div>
+    <div class="wctl"><button type="button" class="btn" data-act="play">${esc(t('wa.sweep'))}</button></div>`,
+  act(a, v, st, el, redraw) {
+    if (a === 'play' && !st.playing) angleAnim(st, el, redraw, 'd', 0, 360, 6000);
+  },
   draw(el, st) {
-    const d = ANG.norm(st.d) === 0 && st.d >= 360 ? 360 : ANG.norm(st.d), cx = 200, cy = 160, R = 120;
-    const q = d <= 90 ? 1 : d <= 180 ? 2 : d <= 270 ? 3 : 4;
-    const ref = q === 1 ? d : q === 2 ? 180 - d : q === 3 ? d - 180 : 360 - d;
-    const axis = q === 1 ? 0 : q === 2 ? 180 : q === 3 ? 180 : 360;
-    setOut(el, 'd', Math.round(d) + '°');
-    let s = ANG.axes(cx, cy, R) + `<circle cx="${cx}" cy="${cy}" r="${R}" fill="none" class="g-grid" stroke-width="1.5"/>`;
-    [['I', 45], ['II', 135], ['III', 225], ['IV', 315]].forEach(([n, a], i) => { s += ANG.label(cx, cy, R + 34, a, n, i + 1 === q ? '#e11d48' : 'var(--muted)'); });
-    if (d > 0.5) s += `<path d="${ANG.arc(cx, cy, 30, 0, d)}" fill="none" stroke="#9333ea" stroke-width="2.5"/>`;
-    if (ref > 0.5) s += `<path d="${ANG.wedge(cx, cy, 80, Math.min(axis, d), Math.max(axis, d))}" fill="#0d9488" opacity=".4"/>`;
-    s += ANG.ray(cx, cy, R, axis === 360 ? 0 : axis, '#0d9488', 3) + ANG.ray(cx, cy, R, d, '#e11d48');
-    if (ref > 8) s += ANG.label(cx, cy, 98, (Math.min(axis, d) + Math.max(axis, d)) / 2, Math.round(ref) + '°', '#0f766e');
-    // ASTC signs panel
-    const sinS = Math.sin(d * Math.PI / 180), cosS = Math.cos(d * Math.PI / 180);
-    const sg = v => (Math.abs(v) < 1e-9 ? '0' : v > 0 ? '+' : '−');
-    s += `<text x="390" y="60" font-size="15" font-weight="bold" fill="var(--ink)">${esc(t('wa.r.quad', { q: ['I', 'II', 'III', 'IV'][q - 1] }))}</text>`;
-    s += `<text x="390" y="100" font-size="15" fill="var(--ink)">${esc(t('wa.r.ref'))}: </text><text x="560" y="100" font-size="17" font-weight="bold" fill="#0f766e">${Math.round(ref)}°</text>`;
-    s += `<text x="390" y="140" font-size="15" fill="var(--ink)">sin θ</text><text x="560" y="140" font-size="17" font-weight="bold" fill="#e11d48">${sg(sinS)} sin ${Math.round(ref)}°</text>`;
-    s += `<text x="390" y="176" font-size="15" fill="var(--ink)">cos θ</text><text x="560" y="176" font-size="17" font-weight="bold" fill="#2563eb">${sg(cosS)} cos ${Math.round(ref)}°</text>`;
-    s += `<text x="390" y="222" font-size="13" class="g-text">sin θ = ${fmt(sinS, 3)}   cos θ = ${fmt(cosS, 3)}</text>`;
-    el.querySelector('[data-svg]').innerHTML = s;
-    el.querySelector('[data-svg]').setAttribute('aria-label', t('wa.r.aria', { d: Math.round(d), r: Math.round(ref) }));
-    const rule = [`${Math.round(ref)}° = θ`, `${Math.round(ref)}° = 180° − ${Math.round(d)}°`, `${Math.round(ref)}° = ${Math.round(d)}° − 180°`, `${Math.round(ref)}° = 360° − ${Math.round(d)}°`][q - 1];
-    el.querySelector('[data-res]').innerHTML = renderMath(rule);
+    const d = Math.round(st.d), cx = 180, cy = 151, radius = 112;
+    const q = Math.min(Math.floor(d / 90), 3);
+    const axis = [0, 180, 180, 360][q];
+    const ref = Math.abs(d - axis);
+    const onAxis = d % 90 === 0;
+    const radians = degrees => {
+      if (degrees === 0) return '0';
+      const divisor = gcd(degrees, 180), numerator = degrees / divisor, denominator = 180 / divisor;
+      const multiple = numerator === 1 ? 'π' : numerator + 'π';
+      return denominator === 1 ? multiple : multiple + '/' + denominator;
+    };
+    setOut(el, 'd', d + '°');
+    const green = '#059669', purple = '#9333ea';
+    let s = ANG.axes(cx, cy, radius) + `<circle cx="${cx}" cy="${cy}" r="${radius}" fill="none" class="g-axis"/>`;
+    const quadrants = ['I', 'II', 'III', 'IV'];
+    quadrants.forEach((name, i) => {
+      s += ANG.label(cx, cy, 145, 45 + i * 90, name, !onAxis && i === q ? 'var(--ink)' : 'var(--muted)');
+    });
+    s += ANG.label(cx + 19, cy, 134, 90, '90°', 'var(--muted)') +
+      ANG.label(cx, cy, 148, 180, '180°', 'var(--muted)') +
+      ANG.label(cx, cy, 145, 270, '270°', 'var(--muted)') +
+      ANG.label(cx, cy, 142, 0, '0° / 360°', 'var(--muted)');
+    if (ref > 0) {
+      const start = Math.min(axis, d), end = Math.max(axis, d);
+      s += `<path data-reference-sector d="${ANG.wedge(cx, cy, 83, start, end)}" fill="${green}" opacity=".22"/>` +
+        `<path d="${ANG.arc(cx, cy, 83, start, end)}" fill="none" stroke="${green}" stroke-width="3"/>`;
+      if (ref >= 12) s += ANG.label(cx, cy, 98, (start + end) / 2, 'α', 'var(--ink)');
+    }
+    s += ANG.ray(cx, cy, radius, axis, green, 3);
+    if (d > 0) s += `<path d="${ANG.arc(cx, cy, 38, 0, d)}" fill="none" stroke="${purple}" stroke-width="3"/>`;
+    s += ANG.ray(cx, cy, radius, d, purple, 3);
+    if (!onAxis) s += ANG.label(cx, cy, 53, d / 2, 'θ', 'var(--ink)');
+    const svg = el.querySelector('[data-svg]');
+    svg.innerHTML = s;
+    svg.setAttribute('aria-label', t('wa.r.aria', { d, r: ref }));
+
+    const degreesRules = ['θ', '180° − θ', 'θ − 180°', '360° − θ'];
+    const radianRules = ['θ', 'π − θ', 'θ − π', '2π − θ'];
+    const degreesSteps = [`${d}°`, `180° − ${d}°`, `${d}° − 180°`, `360° − ${d}°`];
+    const radiansSteps = [radians(d), `π − ${radians(d)}`, `${radians(d)} − π`, `2π − ${radians(d)}`];
+    const position = onAxis ? L(T('On an axis', 'على أحد المحاور')) : t('wa.r.quad', { q: quadrants[q] });
+    const explain = onAxis
+      ? L(T('The terminal ray is on an axis. Its distance from the horizontal is 0° or 90°.',
+          'يقع الضلع النهائي على أحد المحاور. والزاوية بينه وبين المحور الأفقي تكون ٠° أو ٩٠°.'))
+      : L(T('Measure from the highlighted horizontal ray to the terminal ray.',
+          'قِس من الشعاع الأفقي الملوّن إلى الضلع النهائي.'));
+    const formula = onAxis
+      ? [`α = ${ref}°`, `α = ${radians(ref)}`]
+      : [
+          `α = ${degreesRules[q]} = ${degreesSteps[q]}${q === 0 ? '' : ' = ' + ref + '°'}`,
+          `α = ${radianRules[q]} = ${radiansSteps[q]}${q === 0 ? '' : ' = ' + radians(ref)}`
+        ];
+    const sin = Math.sin(d * Math.PI / 180), cos = Math.cos(d * Math.PI / 180);
+    el.querySelector('[data-res]').innerHTML = `<div><b>${esc(position)}</b> · ${esc(explain)}</div>
+      <div>${esc(L(T('Degrees', 'بالدرجات')))} ${renderMath(formula[0])}</div>
+      <div>${esc(L(T('Radians', 'بالراديان')))} ${renderMath(formula[1])}</div>
+      <div>${renderMath(`sin θ = ${fmt(sin, 3)} · cos θ = ${fmt(cos, 3)}`)}</div>`;
   }
 };
 
@@ -8536,14 +8613,27 @@ const WAVE_MARKERS = [
   { angle: 45, color: '#2563eb', circleLabel: [12, -7], waveLabel: [0, -25] },
   { angle: 69, color: '#b45309', circleLabel: [4, -13], waveLabel: [12, -15] }
 ];
+const STANDARD_WAVE_MARKERS = [
+  0, 30, 45, 60, 90, 120, 135, 150, 180, 210, 225, 240, 270, 300, 315, 330, 360
+].map(angle => {
+  const remainder = angle % 180;
+  const reference = Math.min(remainder, 180 - remainder);
+  const color = { 0: '#db2777', 30: '#0d9488', 45: '#2563eb', 60: '#b45309', 90: '#7c3aed' }[reference];
+  const theta = angle * Math.PI / 180;
+  return {
+    angle, color,
+    circleLabel: [19 * Math.cos(theta), 4 - 19 * Math.sin(theta)],
+    waveLabel: [0, angle > 180 ? 19 : -12]
+  };
+});
 WIDGETS.unitcircle = {
   title: 'wu.title', predict: 'wu.predict', defaults: { deg: 30, playing: false, speed: 1 },
-  build: st => `<svg viewBox="0 0 640 270" role="img" data-svg></svg><div class="steps" data-res aria-live="off"></div>
+  build: (st, uid, { standardAngles }) => `<svg viewBox="0 0 ${standardAngles ? "655 288" : "640 270"}" role="img" data-svg></svg><div class="steps" data-res aria-live="off"></div>
     <div class="wctl"><button type="button" class="btn" data-act="play">${esc(t('wu.play'))}</button>
     <button type="button" class="btn outline" data-act="restart">${esc(t('wu.restart'))}</button>
     <span class="tag">${esc(t('wu.speed'))}</span>${seg('speed', [['0.5', '½×'], ['1', '1×'], ['2', '2×']], st.speed)}</div>
     <p class="tag">${esc(t('wu.markers'))}</p>
-    <div class="wctl">${seg('markedAngle', WAVE_MARKERS.map(({ angle }) => [String(angle), angle + '°']), st.deg)}</div>
+    <div class="wctl${standardAngles ? " wave-angle-picks" : ""}">${seg('markedAngle', (standardAngles ? STANDARD_WAVE_MARKERS : WAVE_MARKERS).map(({ angle }) => [String(angle), angle + '°']), st.deg)}</div>
     ${slider('deg', t('wu.angle'), 0, 360, 1, st.deg)}`,
   act(a, v, st, el, redraw) {
     if (a === 'speed') st.speed = +v;
@@ -8564,7 +8654,7 @@ WIDGETS.unitcircle = {
       }
     }
   },
-  draw(el, st) {
+  draw(el, st, uid, { standardAngles }) {
     const d = st.deg, th = d * Math.PI / 180, cs = Math.cos(th), sn = Math.sin(th);
     const pb = el.querySelector('[data-act="play"]'); pb.textContent = t(st.playing ? 'wu.pause' : 'wu.play');
     setOut(el, 'deg', Math.round(d) + '°'); setSeg(el, 'speed', st.speed);
@@ -8573,7 +8663,7 @@ WIDGETS.unitcircle = {
     const px = cx + R * cs, py = cy - R * sn;
     let s = `<path d="M20 ${cy} H240 M${cx} 25 V245 M260 ${cy} H636" class="g-axis"/>`;
     s += `<circle cx="${cx}" cy="${cy}" r="${R}" fill="none" class="g-axis" stroke-width="1.5"/>`;
-    [90, 180, 270, 360].forEach(k => { s += `<path d="M${W(k)} ${cy - 4} V${cy + 4}" class="g-axis"/><text x="${W(k)}" y="${cy + 18}" font-size="11" text-anchor="middle" class="g-text">${k}°</text>`; });
+    if (!standardAngles) [90, 180, 270, 360].forEach(k => { s += `<path d="M${W(k)} ${cy - 4} V${cy + 4}" class="g-axis"/><text x="${W(k)}" y="${cy + 18}" font-size="11" text-anchor="middle" class="g-text">${k}°</text>`; });
     s += `<text x="${W(0) - 6}" y="${cy - R + 4}" font-size="11" text-anchor="end" class="g-text">1</text><text x="${W(0) - 6}" y="${cy + R + 4}" font-size="11" text-anchor="end" class="g-text">−1</text>`;
     let full = '', part = '';
     for (let k = 0; k <= 360; k += 2) full += `${k ? 'L' : 'M'}${W(k)} ${cy - R * Math.sin(k * Math.PI / 180)} `;
@@ -8587,17 +8677,24 @@ WIDGETS.unitcircle = {
     s += `<line x1="${cx}" y1="${cy}" x2="${px}" y2="${cy}" stroke="#0d9488" stroke-width="4"/>`;     // cosine: horizontal
     s += `<line x1="${px}" y1="${py}" x2="${W(d)}" y2="${py}" stroke="#9333ea" stroke-dasharray="4 4" opacity=".7"/>`;
     s += `<circle cx="${px}" cy="${py}" r="7" fill="none" stroke="#4f46e5" stroke-width="2"/><circle cx="${W(d)}" cy="${py}" r="7" fill="none" stroke="#9333ea" stroke-width="2"/>`;
-    for (const { angle, color, circleLabel, waveLabel } of WAVE_MARKERS) {
+    const markers = standardAngles ? STANDARD_WAVE_MARKERS : WAVE_MARKERS;
+    for (const { angle, color, circleLabel, waveLabel } of markers) {
       const theta = angle * Math.PI / 180;
       const y = cy - R * Math.sin(theta);
-      const labelPoint = (x, [dx, dy], graph) => `<g data-angle="${angle}" data-graph="${graph}">
+      const labelPoint = (x, [dx, dy], graph, label = angle + '°') => `<g data-angle="${angle}" data-graph="${graph}">
         <path d="M${x} ${y} L${x + dx} ${y + dy + (dy < 0 ? 3 : -11)}" stroke="${color}"/>
         <circle cx="${x}" cy="${y}" r="4" fill="${color}" stroke="var(--card)" stroke-width="1.2"/>
-        <text x="${x + dx}" y="${y + dy}" class="g-text" font-size="13" font-weight="bold" text-anchor="middle">${angle}°</text>
+        <text x="${x + dx}" y="${y + dy}" class="g-text" font-size="13" font-weight="bold" text-anchor="middle">${label}</text>
       </g>`;
-      s += labelPoint(cx + R * Math.cos(theta), circleLabel, 'circle') + labelPoint(W(angle), waveLabel, 'wave');
+      // A full turn returns to the same point on the circle but a different point on the wave.
+      if (standardAngles && angle === 0) {
+        s += labelPoint(cx + R, [1, -14], 'circle', '0° / 360°');
+      } else if (!standardAngles || angle !== 360) {
+        s += labelPoint(cx + R * Math.cos(theta), circleLabel, 'circle');
+      }
+      s += labelPoint(W(angle), waveLabel, 'wave');
     }
-    s += `<text x="${cx}" y="262" font-size="12" text-anchor="middle" fill="#0d9488" font-weight="bold">cos θ</text><text x="600" y="30" font-size="12" text-anchor="end" fill="#9333ea" font-weight="bold">y = sin θ</text>`;
+    s += `<text x="${cx}" y="${standardAngles ? 281 : 262}" font-size="12" text-anchor="middle" fill="#0d9488" font-weight="bold">cos θ</text><text x="600" y="30" font-size="12" text-anchor="end" fill="#9333ea" font-weight="bold">y = sin θ</text>`;
     const svg = el.querySelector('[data-svg]'); svg.innerHTML = s; svg.setAttribute('aria-label', t('wu.aria', { d: Math.round(d) }));
     const tan = Math.abs(cs) < 1e-9 ? t('wu.undef') : fmt(sn / cs, 3);
     el.querySelector('[data-res]').innerHTML = renderMath(`θ = ${fmt(d, 1)}° = ${fmt(th, 3)} rad`) + '<br>' +
