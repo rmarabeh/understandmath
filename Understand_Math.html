@@ -2360,6 +2360,38 @@ LESSONS.push(
         `يبقى المبلغ الابتدائي والمعدل السنوي ثابتين في كل صف. ويتغيّر فقط عدد مرات إضافة النمو.`) },
     { t: 'p', text: T(`You’ll see $e$ in formulas for continuous growth and decay. On a calculator, **ln** is the logarithm with base $e$. It answers “what power of $e$ gives this number?” For example, $ln(e) = 1$ because $e^1 = e$.`,
       `يظهر $e$ في صيغ النمو والتناقص المستمرين. على الآلة الحاسبة، **ln** هو اللوغاريتم للأساس $e$. يجيب عن السؤال «إلى أي أس نرفع $e$ لنحصل على هذا العدد؟». مثلاً، $ln(e) = 1$ لأن $e^1 = e$.`) },
+    { t: 'example', title: T(`Profit compounded continuously`, `الربح المركّب باستمرار`),
+      intro: T(`Suppose you invest 1,000 riyals at a fixed annual rate of 5%, compounded continuously. With no deposits or withdrawals, what are the balance and the profit after 3 years?`,
+        `لنفترض أنك استثمرت ١٠٠٠ ريال بمعدل سنوي ثابت قدره ٥٪، مع تركيب الربح باستمرار. من دون إيداع أو سحب، كم يصبح الرصيد وكم يبلغ الربح بعد ٣ سنوات؟`),
+      figure: { kind: 'fn', xr: [0, 3.3], yr: [980, 1200], xstep: 1, ystep: 50,
+        curves: [{ f: '1000*exp(0.05*x)', color: '#0d9488' }, { f: '1000+50*x', color: '#9333ea', dash: true }],
+        points: [{ x: 3, y: 1000 * Math.exp(0.15), color: '#0d9488' }],
+        caption: T(`Horizontal axis: years. Vertical axis: balance in riyals. The solid curve compounds the gains. The dashed line adds a fixed 50 riyals per year.`,
+          `المحور الأفقي للسنوات والرأسي للرصيد بالريال. المنحنى المتصل يركّب الأرباح، والخط المتقطّع يضيف ٥٠ ريالاً ثابتة كل سنة.`) },
+      steps: [
+        T(`**Why the growth compounds.** Each new gain is calculated from the current balance, including earlier gains. Continuous compounding is the limit as the intervals between additions shrink. The balance after $t$ years is $A=Pe^{rt}$, where $P$ is the starting amount and $r$ is the annual rate as a decimal.`,
+          `**لماذا يتراكم الربح؟** تُحسب كل زيادة على الرصيد الحالي بما فيه الأرباح السابقة. ينتج التركيب المستمر عندما تصغر الفترات بين الإضافات حتى تقترب من الصفر. الرصيد بعد $t$ سنوات هو $A=Pe^{rt}$، حيث $P$ المبلغ الابتدائي و$r$ المعدل السنوي على صورة عدد عشري.`),
+        T(`**Find the balance.** Use $P=1000$, $r=0.05$ and $t=3$. Then $A=1000e^{0.15}≈1161.83$ riyals.`,
+          `**احسب الرصيد.** استخدم $P=1000$ و$r=0.05$ و$t=3$. إذن $A=1000e^{0.15}≈1161.83$ ريالاً.`),
+        T(`**Find the profit.** Subtract what you invested. The profit is $1161.83−1000=161.83$ riyals. A fixed gain of 50 each year would total 150 riyals over the same period.`,
+          `**احسب الربح.** اطرح المبلغ المستثمر. الربح هو $1161.83−1000=161.83$ ريالاً. ولو كانت الزيادة ثابتة عند ٥٠ ريالاً في السنة، لبلغ الربح ١٥٠ ريالاً خلال المدة نفسها.`) ] },
+    { t: 'example', title: T(`How fast are weekly infections increasing?`, `ما معدل زيادة الإصابات الأسبوعية؟`),
+      intro: T(`In a fictional outbreak, 80 new cases are counted in week 0 and 125 in week 2. If the number of new cases grows by the same percentage each week over this short period, what is the weekly growth rate? What would the model give for week 3?`,
+        `في تفشٍّ افتراضي، سُجّلت ٨٠ إصابة جديدة في الأسبوع ٠ و١٢٥ في الأسبوع ٢. إذا زاد عدد الإصابات الجديدة بالنسبة المئوية نفسها كل أسبوع خلال هذه الفترة القصيرة، فكم يبلغ معدل النمو الأسبوعي؟ وكم يعطي النموذج للأسبوع ٣؟`),
+      figure: { kind: 'chart', max: 160, items: [
+        { label: T(`Week 0`, `الأسبوع ٠`), value: 80, color: '#0d9488' },
+        { label: T(`Week 1`, `الأسبوع ١`), value: 100, color: '#9333ea' },
+        { label: T(`Week 2`, `الأسبوع ٢`), value: 125, color: '#0d9488' },
+        { label: T(`Week 3`, `الأسبوع ٣`), value: 156, color: '#9333ea' }
+      ], caption: T(`New cases per week. Green bars show the counts given in the question. Purple bars show values from the model, rounded to whole cases.`,
+        `عدد الإصابات الجديدة في كل أسبوع. الأعمدة الخضراء للأعداد المعطاة في السؤال، والبنفسجية لقيم النموذج بعد التقريب إلى عدد صحيح.`) },
+      steps: [
+        T(`**Find the multiplier.** Let $b$ be the weekly multiplier. Two weeks give $80b²=125$. So $b²=125/80=1.5625$ and $b=1.25$.`,
+          `**أوجد عامل النمو.** ليكن $b$ عامل الضرب الأسبوعي. بعد أسبوعين نحصل على $80b²=125$، إذن $b²=125/80=1.5625$ ومنها $b=1.25$.`),
+        T(`**Read the rate.** Since $1.25=1+0.25$, the model grows by **25% each week**. The same percentage adds 20 cases from week 0 to 1 and 25 from week 1 to 2 because the starting count has grown.`,
+          `**اقرأ معدل النمو.** بما أن $1.25=1+0.25$، يزداد العدد في النموذج بنسبة **٢٥٪ كل أسبوع**. تضيف النسبة نفسها ٢٠ إصابة من الأسبوع ٠ إلى ١، ثم ٢٥ من الأسبوع ١ إلى ٢ لأن العدد الذي نحسب منه النسبة أصبح أكبر.`),
+        T(`**Estimate the next week.** If the rate holds, $125×1.25=156.25$, or **about 156 new cases in week 3**. The estimate depends on the growth rate staying steady.`,
+          `**قدّر عدد الأسبوع التالي.** إذا بقي المعدل ثابتاً، فإن $125×1.25=156.25$، أي **نحو ١٥٦ إصابة جديدة في الأسبوع ٣**. يعتمد هذا التقدير على ثبات معدل النمو.`) ] },
     { t: 'eq', tex: `log_b(xy) = log_b x + log_b y        log_b(xⁿ) = n · log_b x` },
     { t: 'why', text: T(`A logarithm answers the question "how many times must I multiply by $b$?" Since multiplying powers adds exponents, logarithms turn multiplication into addition. That is why they were invented: to make hard multiplications easy.`,
                         `اللوغاريتم يجيب عن السؤال: «كم مرة يجب أن أضرب في $b$؟» ولأن ضرب القوى يجمع الأسس، فإن اللوغاريتمات تحوّل الضرب إلى جمع، ولهذا اخترعت: لتسهيل عمليات الضرب الصعبة.`) },
@@ -2595,13 +2627,13 @@ LESSONS.push(
   ],
   blocks: [
     { t: 'h', text: T(`Start with a real situation`, `لنبدأ بموقف من الواقع`) },
-    { t: 'model', title: T(`Measuring across a lake`, `القياس عبر بحيرة`), text: T(`You cannot walk across a lake, but from a point on the shore you can measure the distance to each end (300 m and 400 m) and the angle between those directions (50°). The three points form a triangle **without** a right angle. Is that enough to find the width?`,
+    { t: 'model', title: T(`Measuring across a lake`, `القياس عبر بحيرة`), text: T(`A surveyor knows the distances from one point on the shore to two points across the lake from each other (300 m and 400 m). The angle between those directions is 50°. Can the surveyor find the straight-line distance between the two points?`,
       `لا تستطيع المشي عبر بحيرة، لكن من نقطة على الشاطئ يمكنك قياس المسافة إلى كل طرف (٣٠٠ م و٤٠٠ م) والزاوية بين الاتجاهين ($50°$). تكوّن النقاط الثلاث مثلثاً **ليس** قائم الزاوية. هل يكفي ذلك لإيجاد عرض البحيرة؟`) },
-    { t: 'table', head: [T(`Angle between the sides`, `الزاوية بين الضلعين`), `30°`, `50°`, `90°`, `120°`], rows: [[T(`Third side (m)`, `الضلع الثالث (م)`), `208`, `309`, `500`, `608`]],
+    { t: 'table', head: [T(`Angle between the sides`, `الزاوية بين الضلعين`), `30°`, `50°`, `90°`, `120°`], rows: [[T(`Third side (m)`, `الضلع الثالث (م)`), `205`, `309`, `500`, `608`]],
       caption: T(`Sides 300 m and 400 m: as the angle opens, the third side grows; at 90° it is Pythagoras (500).`, `الضلعان ٣٠٠ م و٤٠٠ م: كلما اتسعت الزاوية طال الضلع الثالث، وعند $90°$ نحصل على فيثاغورس (٥٠٠).`) },
     { t: 'p', text: T(`Two sides and the angle between them fix the triangle completely, like a hinge locked at one angle. The **cosine rule** computes the third side for any angle, and reduces to Pythagoras at 90°. The **sine rule** handles cases where you know a side and the angle opposite it.`,
                       `ضلعان والزاوية المحصورة بينهما تحدد المثلث تماماً، مثل مفصلة مثبتة على زاوية واحدة. و**قانون جيب التمام** يحسب الضلع الثالث لأي زاوية، ويصبح نظرية فيثاغورس عند $90°$. أما **قانون الجيب** فيعالج الحالات التي تعرف فيها ضلعاً والزاوية المقابلة له.`) },
-    { t: 'visual', kind: 'chart', max: 608, items: [{ label: `30°`, value: 208 }, { label: `50°`, value: 309 }, { label: `90°`, value: 500 }, { label: `120°`, value: 608 }],
+    { t: 'visual', kind: 'chart', max: 608, items: [{ label: `30°`, value: 205 }, { label: `50°`, value: 309 }, { label: `90°`, value: 500 }, { label: `120°`, value: 608 }],
       caption: T(`Third side (m) for sides 300 m and 400 m: the wider the angle, the longer the side.`, `الضلع الثالث (م) للضلعين ٣٠٠ م و٤٠٠ م: كلما اتسعت الزاوية طال الضلع.`) },
     { t: 'h', text: T(`Beyond right triangles`, `ما بعد المثلث القائم`) },
     { t: 'p', text: T(`A ship sees a lighthouse at one angle, sails 5 km and sees it at another angle. The triangle formed has no right angle, so SOH-CAH-TOA alone does not help. Two rules handle **every** triangle.`,
@@ -2611,10 +2643,19 @@ LESSONS.push(
                         `في أي مثلث أضلاعه $a$ و $b$ و $c$ تقابل الزوايا $A$ و $B$ و $C$: **قانون الجيب** يربط كل ضلع بجيب الزاوية المقابلة له، و**قانون جيب التمام** يعطي ضلعاً من الضلعين الآخرين والزاوية المحصورة بينهما.`) },
     { t: 'why', text: T(`The cosine rule is Pythagoras with a correction: if $C = 90°$ then $\\cos C = 0$ and it becomes $c^2 = a^2 + b^2$. When $C$ is wider than 90°, $\\cos C$ is negative and $c$ gets longer, exactly as you would expect when you open a hinge.`,
                         `قانون جيب التمام هو نظرية فيثاغورس مع تصحيح: إذا كانت $C = 90°$ فإن $\\cos C = 0$ ويصبح $c^2 = a^2 + b^2$. وعندما تكون $C$ أوسع من $90°$ يكون $\\cos C$ سالباً فيطول $c$، تماماً كما تتوقع عند فتح مفصلة.`) },
-    { t: 'example', title: T(`Distance across a lake`, `المسافة عبر بحيرة`), steps: [
-      T(`From a point, two ends of a lake are 300 m and 400 m away, with 50° between the directions.`, `من نقطة ما يبعد طرفا البحيرة ٣٠٠ م و٤٠٠ م، والزاوية بين الاتجاهين $50°$.`),
-      T(`$c^2 = 300^2 + 400^2 − 2(300)(400)\\cos 50° ≈ 250000 − 154269 = 95731$.`, `$c^2 = 300^2 + 400^2 − 2(300)(400)\\cos 50° ≈ 250000 − 154269 = 95731$.`),
-      T(`$c ≈ 309$ m.`, `$c ≈ 309$ م.`) ] },
+    { t: 'example', title: T(`Distance across a lake`, `المسافة عبر بحيرة`),
+      intro: T(`A surveyor stands at point $C$ on the shore. Points $A$ and $B$ are on opposite sides of the lake. The surveyor knows that $CA=300$ m and $CB=400$ m and measures the angle between those directions, $∠ACB=50°$. What is the straight-line distance $AB$ across the water?`,
+        `يقف مسّاح عند النقطة $C$ على الشاطئ. تقع النقطتان $A$ و$B$ على ضفّتين متقابلتين. يعرف المسّاح أن المسافة $CA$ تساوي ٣٠٠ متر وأن المسافة $CB$ تساوي ٤٠٠ متر، ويقيس الزاوية بين الاتجاهين فيجد أن $∠ACB=50°$. ما المسافة المستقيمة $AB$ عبر الماء؟`),
+      figure: { kind: 'lake-distance', caption: T(`The 50° angle is at $C$, between the measured sides. The dashed segment $AB$ is the distance we want.`,
+        `تقع زاوية ٥٠° عند النقطة $C$ بين الضلعين المعلومين. والقطعة المتقطّعة $AB$ هي المسافة المطلوبة.`) },
+      steps: [
+        T(`**Choose the cosine rule.** We know two side lengths and the angle between them. The unknown side $AB$ is opposite the 50° angle.`,
+          `**اختر قانون جيب التمام.** نعرف طولَي ضلعين والزاوية المحصورة بينهما. والضلع المجهول $AB$ يقابل زاوية ٥٠°.`),
+        T(`**Substitute the measurements.** The squares add to $300²+400²=250 000$. The cosine correction is $2(300)(400)\\cos(50°)$, about $154 269.03$. Subtract it to get $AB²≈95 730.97$ square metres.`,
+          `**عوّض بالقياسات.** مجموع المربّعين $300²+400²=250 000$. وحدّ التصحيح بجيب التمام هو $2(300)(400)\\cos(50°)$، أي نحو $154 269.03$. بطرحه نحصل على $AB²≈95 730.97$ متراً مربعاً.`),
+        T(`**Take the positive square root.** $AB≈√(95 730.97)≈309.4$ m. The straight-line distance between the two points is **about 309 metres**.`,
+          `**خذ الجذر التربيعي الموجب.** $AB≈√(95 730.97)≈309.4$ م. المسافة المستقيمة بين النقطتين **نحو ٣٠٩ أمتار**.`)
+      ] },
     { t: 'mistake', wrong: T(`Using the sine rule with two sides and the angle between them.`, `استخدام قانون الجيب مع ضلعين والزاوية المحصورة بينهما.`), right: T(`Use the cosine rule for that case.`, `استخدم قانون جيب التمام في هذه الحالة.`),
       why: T(`The sine rule needs a side with its opposite angle as a known pair.`, `قانون الجيب يحتاج إلى ضلع وزاويته المقابلة زوجاً معلوماً.`) },
     { t: 'apply', items: [
@@ -6420,7 +6461,7 @@ const TOPICS = [
     { en: 'Transformations and symmetry', ar: 'التحويلات والتماثل', slug: 'transformations-symmetry' }, { en: 'Coordinate geometry', ar: 'الهندسة التحليلية', slug: 'coordinate-geometry' }] },
   { sym: 'f(x)', color: '#c026d3', name: { en: 'Functions & graphs', ar: 'الدوال والرسوم البيانية' }, desc: { en: 'Understand relationships visually', ar: 'افهم العلاقات بصرياً' }, lessons: [
     { en: 'Domain and range', ar: 'المجال والمدى', slug: 'domain-range' }, { en: 'Linear functions', ar: 'الدوال الخطية', slug: 'linear-functions' },
-    { en: 'Quadratic functions', ar: 'الدوال التربيعية', lab: 'quadratic', slug: 'quadratic-functions', alt: 'parabola quadratic equation roots قطع مكافئ معادلة تربيعية جذور' }, { en: 'Exponential and logarithmic functions', ar: 'الدوال الأسية واللوغاريتمية', slug: 'exponential-logarithmic', alt: 'Euler number natural logarithm ln عدد أويلر اللوغاريتم الطبيعي' },
+    { en: 'Quadratic functions', ar: 'الدوال التربيعية', lab: 'quadratic', slug: 'quadratic-functions', alt: 'parabola quadratic equation roots قطع مكافئ معادلة تربيعية جذور' }, { en: 'Exponential and logarithmic functions', ar: 'الدوال الأسية واللوغاريتمية', slug: 'exponential-logarithmic', alt: 'Euler number natural logarithm ln continuous compounding infection growth عدد أويلر اللوغاريتم الطبيعي الربح المركب باستمرار نمو الإصابات' },
     { en: 'Inverse and composite functions', ar: 'الدوال العكسية والمركبة', slug: 'inverse-composite' }, { en: 'Piecewise functions', ar: 'الدوال المعرّفة على أجزاء', slug: 'piecewise-functions' }, { en: 'Rational functions: holes and asymptotes', ar: 'الدوال الكسرية: الثقوب وخطوط التقارب', slug: 'rational-functions' }] },
   { sym: 'sin', color: '#0891b2', name: { en: 'Trigonometry', ar: 'حساب المثلثات' }, desc: { en: 'Angles, waves and periodicity', ar: 'الزوايا والموجات والدورية' }, lessons: [
     { en: 'Right triangle ratios', ar: 'النسب المثلثية', slug: 'right-triangle-ratios' }, { en: 'Unit circle', ar: 'دائرة الوحدة', slug: 'trigonometric-functions' }, { en: 'Coterminal angles', ar: 'الزوايا المشتركة في الضلع النهائي', slug: 'coterminal-angles', alt: 'coterminal standard position terminal side زوايا مشتركة الضلع النهائي الوضع القياسي' }, { en: 'Reference angles', ar: 'الزوايا المرجعية', slug: 'reference-angles', alt: 'reference angle quadrant ASTC زاوية مرجعية ربع' }, { en: 'Radians and degrees', ar: 'الراديان والدرجات', slug: 'radians-degrees', alt: 'radian rad degree convert conversion arc length راديان درجة تحويل طول القوس' },
@@ -7120,6 +7161,7 @@ function blockHTML(b, key) {
     case 'why': return box('why', esc(t('ls.why')), `<p>${rich(L(b.text))}</p>`);
     case 'proof': return `<details class="proof"><summary>${esc(t('ls.proof'))}: ${rich(L(b.title))}</summary><ol>${b.steps.map(s => `<li>${rich(L(s))}</li>`).join('')}</ol></details>`;
     case 'example': return `<div class="example"><b class="tag">${esc(t('ls.example'))}</b><h3>${rich(L(b.title))}</h3>
+      ${b.intro ? `<p>${rich(L(b.intro))}</p>` : ''}${b.figure ? visualHTML(b.figure) : ''}
       <ol${b.stepDiagram ? ' class="worked-step-diagram" role="list"' : ''}>${b.steps.map(s => `<li>${rich(L(s))}</li>`).join('')}</ol></div>`;
     case 'lab': return `<div class="labhost" data-lab="${b.id}"></div>`;
     case 'widget': return `<div class="widget panel" data-widget="${b.w}" data-key="${key}"></div>`;
@@ -7362,6 +7404,7 @@ function visualSVG(b, prog = 1) {
     case 'message-tree': return vMessageTree(P);
     case 'lemonade-pour': return vLemonadePour(P);
     case 'worked-right-triangle': return vWorkedRightTriangle(b, P);
+    case 'lake-distance': return vLakeDistance();
     case 'dice-sum': return vDiceSum(P);
     case 'factor-tree': return vFactorTree(P);
     case 'garden-circle': return vGardenCircle(P);
@@ -7738,7 +7781,8 @@ function vVec(b, P) {
 }
 function visualHTML(b, key) {
   const { h, svg } = visualSVG(b, 1);
-  return `<figure class="visual" data-vkey="${key}"><span class="vspeed">${speedCtl()}</span><button type="button" class="vreplay" data-vreplay="${key}" aria-label="${esc(t('an.replay'))}" title="${esc(t('an.replay'))}">↺</button>${b.title ? `<figcaption class="vtitle">${rich(L(b.title))}</figcaption>` : ''}
+  const controls = key ? `<span class="vspeed">${speedCtl()}</span><button type="button" class="vreplay" data-vreplay="${key}" aria-label="${esc(t('an.replay'))}" title="${esc(t('an.replay'))}">↺</button>` : '';
+  return `<figure class="visual"${key ? ` data-vkey="${key}"` : ''}>${controls}${b.title ? `<figcaption class="vtitle">${rich(L(b.title))}</figcaption>` : ''}
     <svg viewBox="0 0 640 ${h}" role="img" aria-label="${esc(b.alt ? L(b.alt) : (b.caption ? L(b.caption).replace(/\$/g, '') : ''))}">${svg}</svg>
     ${b.caption ? `<figcaption>${rich(L(b.caption))}</figcaption>` : ''}</figure>`;
 }
