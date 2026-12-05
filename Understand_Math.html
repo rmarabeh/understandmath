@@ -202,7 +202,7 @@ html[data-theme=dark] .box.model>b.label{color:var(--amber)}
 .datatable caption{caption-side:bottom;font-size:13px;color:var(--muted);padding-top:6px}
 .datatable th,.datatable td{border:1px solid var(--line);padding:8px 14px;text-align:center;unicode-bidi:plaintext}
 .datatable th{background:var(--soft)}
-.restitle{margin:26px 0 10px;font-size:18px}.resgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.resitem{padding:14px 16px}.resitem a{color:var(--primary-text)}.resitem p{font-size:14px;margin:4px 0 0}@media(max-width:900px){.resgrid{grid-template-columns:1fr 1fr}}@media(max-width:600px){.resgrid{grid-template-columns:1fr}}
+.restitle{margin:26px 0 10px;font-size:18px}.resgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.resitem{padding:14px 16px}.resitem a,.contact-email{color:var(--primary-text)}.contact-email{text-decoration:underline}.resitem p{font-size:14px;margin:4px 0 0}@media(max-width:900px){.resgrid{grid-template-columns:1fr 1fr}}@media(max-width:600px){.resgrid{grid-template-columns:1fr}}
 .visual{position:relative;margin:16px 0 20px;padding:12px 10px 8px;border-radius:16px;background:var(--card);border:1px solid var(--line)}.visual svg{width:100%;height:auto;display:block;max-height:340px;direction:ltr}.visual figcaption{text-align:center;font-size:15px;color:var(--muted);margin-top:4px}.visual .vtitle{font-weight:700;color:var(--ink);margin:0 0 6px}
 svg text{unicode-bidi:plaintext}
 .speedctl{direction:ltr;display:inline-flex;gap:2px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:2px}.speedctl button{border:0;background:none;color:var(--muted);font-size:12px;font-weight:700;padding:3px 8px;border-radius:999px;cursor:pointer;direction:ltr}.speedctl button[aria-pressed="true"]{background:var(--primary);color:#fff}.vspeed{position:absolute;top:8px;inset-inline-end:48px}.wspeed{float:inline-end;margin-inline-start:8px}
@@ -226,8 +226,6 @@ svg text{unicode-bidi:plaintext}
 .keyline{font-size:20px;font-weight:700;color:#d97706;text-align:center;margin:18px 0}
 .box.tip{border-inline-start:5px solid #059669;background:color-mix(in srgb,#059669 8%,var(--card))}.box.tip>b.label{color:#059669}
 .story{text-align:center}.story svg{width:100%;height:auto;max-height:300px;direction:ltr}
-.refbox{border:1px solid var(--line);border-radius:16px;padding:14px 20px;background:var(--card)}
-.refbox li{margin:4px 0}
 .box.mistake{border-inline-start:5px solid #e11d48}.box.mistake>b.label{color:#e11d48}
 .wrongright{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0}
 .wrongright>div{border-radius:10px;padding:8px 12px;font-size:16px}
@@ -258,7 +256,6 @@ details.proof ol{margin:10px 0 0}
 .summary{background:var(--callout);color:#fff;border-radius:20px;padding:20px 24px;margin:28px 0}
 .summary li,.summary h2{color:#fff}.summary h2{margin-top:0}
 .chiplinks{display:flex;gap:8px;flex-wrap:wrap}
-.reflist li{font-size:15px}
 .lessonnav{display:flex;justify-content:space-between;gap:10px;margin-top:30px;flex-wrap:wrap}
 .lessoncard .pill{margin-top:8px;display:inline-block}
 
@@ -447,8 +444,13 @@ details.proof ol{margin:10px 0 0}
 
   <section id="resources">
     <div class="eyebrow" data-i18n="res.eyebrow">Keep learning</div>
-    <h2 data-i18n="res.title">Educational resources</h2>
+    <h2 data-i18n="res.title">References and resources</h2>
     <p data-i18n="res.text">A curated library of trusted sites, open textbooks and books for going deeper, in English and Arabic.</p>
+    <p class="tag" data-i18n="res.credit">OpenStax open textbooks (CC BY 4.0) were used as main references.</p>
+    <div class="searchbox">
+      <label for="resource-search" class="visually-hidden" data-i18n="res.filter">Filter references</label>
+      <input class="search" id="resource-search" type="search" data-i18n-ph="res.filter" placeholder="Filter references">
+    </div>
     <div id="resourcegrid"></div>
   </section>
 
@@ -466,6 +468,8 @@ details.proof ol{margin:10px 0 0}
 
 <footer>
   <div class="wrap"><b data-i18n="brand">Understand Math</b> · <span data-i18n="footer.text">An independent bilingual learning prototype.</span>
+    <p><span data-i18n="footer.created">Created by</span> <strong lang="en">Dr. Raed Marabeh</strong> · <strong lang="ar">رائد مراعبه</strong></p>
+    <p><span data-i18n="footer.contact">Contact and feedback</span> · <a class="contact-email" href="mailto:raedmaraabeh@gmail.com" dir="ltr">raedmaraabeh@gmail.com</a></p>
     <section id="site-services" data-endpoint="" aria-labelledby="site-feedback-title">
       <p id="site-visits" hidden><span data-i18n="site.visits">Website visits</span> <strong id="site-visit-count"></strong></p>
       <p id="site-visits-error" role="status"></p>
@@ -1168,7 +1172,16 @@ const LESSONS = [
       T(`Two dice give $6 × 6 = 36$ equally likely ordered outcomes.`, `حجرا النرد يعطيان $6 × 6 = 36$ ناتجاً مرتباً متساوي الفرص.`),
       T(`Sum 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1), which is 6 outcomes.`, `المجموع ٧: (١،٦) و(٢،٥) و(٣،٤) و(٤،٣) و(٥،٢) و(٦،١)، أي ٦ نواتج.`),
       T(`$P(\\text{sum } 7) = [[6|36]] = [[1|6]]$.`, `$P(7) = [[6|36]] = [[1|6]]$.`) ] },
-    { t: 'example', title: T(`At least one head in two tosses`, `صورة واحدة على الأقل في رميتين`), steps: [
+    { t: 'example', title: T(`At least one head in two tosses`, `صورة واحدة على الأقل في رميتين`),
+      intro: T(`Toss a fair coin twice. What is the chance of seeing a head at least once?`, `ارمِ قطعة نقدية منتظمة مرتين. ما احتمال ظهور الصورة مرة واحدة على الأقل؟`),
+      figure: { kind: 'probability-tree', start: T(`Start`, `البداية`), stages: [T(`First toss`, `الرمية الأولى`), T(`Second toss`, `الرمية الثانية`)],
+        children: [
+          { label: T(`Heads`, `صورة`), chance: [1, 2], next: [{ label: T(`Heads`, `صورة`), chance: [1, 2] }, { label: T(`Tails`, `كتابة`), chance: [1, 2] }] },
+          { label: T(`Tails`, `كتابة`), chance: [1, 2], next: [{ label: T(`Heads`, `صورة`), chance: [1, 2] }, { label: T(`Tails`, `كتابة`), chance: [1, 2], highlight: true }] }
+        ],
+        caption: T(`Multiply along one path to find its probability. The highlighted path is tails on both tosses, with probability $[[1|2]] × [[1|2]] = [[1|4]]$.`,
+          `اضرب الاحتمالات على طول المسار الواحد. المسار الملوّن يمثّل ظهور الكتابة في الرميتين، واحتماله $[[1|2]] × [[1|2]] = [[1|4]]$.`) },
+      steps: [
       T(`The opposite event is "no heads", i.e. tails both times: $P = [[1|2]] × [[1|2]] = [[1|4]]$.`, `الحدث المتمم هو «لا صورة»، أي كتابة في المرتين: $P = [[1|2]] × [[1|2]] = [[1|4]]$.`),
       T(`So $P(\\text{at least one head}) = 1 − [[1|4]] = [[3|4]]$.`, `إذن احتمال صورة واحدة على الأقل $= 1 − [[1|4]] = [[3|4]]$.`) ] },
     { t: 'mistake', wrong: T(`After five heads in a row, tails is "due".`, `بعد خمس صور متتالية «حان دور» الكتابة.`), right: T(`The next toss is still $[[1|2]]$ heads, $[[1|2]]$ tails.`, `الرمية التالية احتمالها ما زال $[[1|2]]$ للصورة و $[[1|2]]$ للكتابة.`),
@@ -6308,6 +6321,7 @@ const I18N = {
     'hist.text': 'Meet the people who changed how we understand the world.', 'hist.read': 'Read biography (MacTutor) ↗',
     'callout.title': 'See it. Explore it. Understand it.', 'callout.text': 'Mathematics is for everyone, everywhere.', 'callout.cta': 'Keep exploring',
     'footer.text': 'An independent bilingual learning prototype.',
+    'footer.created': 'Created by', 'footer.contact': 'Contact and feedback',
     'site.visits': 'Website visits', 'site.feedback': 'Feedback and suggestions',
     'site.message': 'Your message', 'site.reply': 'Your email, if you’d like a reply', 'site.send': 'Send feedback',
     'dlg.close': 'Close', 'dlg.roadmap': 'Topic roadmap', 'dlg.interactive': 'Interactive demo', 'dlg.planned': 'Planned lesson',
@@ -6315,7 +6329,9 @@ const I18N = {
     'dlg.structure': 'Planned lesson structure',
     'dlg.structureText': 'Central question · Intuition · Visual explanation · Experiment · Definition · Why it works · Worked examples · Applications · History · Common mistakes · Practice',
     'dlg.ready': 'Full lesson', 'nav.lessons': 'Lessons', 'nav.resources': 'Resources',
-    'res.eyebrow': 'Keep learning', 'res.title': 'Educational resources', 'res.text': 'A curated library of trusted sites, open textbooks and books for going deeper, in English and Arabic.',
+    'res.filter': 'Filter references', 'res.empty': 'No matching references.',
+    'res.credit': 'OpenStax open textbooks (CC BY 4.0) were used as main references.',
+    'res.eyebrow': 'Keep learning', 'res.title': 'References and resources', 'res.text': 'A curated library of trusted sites, open textbooks and books for going deeper, in English and Arabic.',
     'lessons.eyebrow': 'Start here', 'lessons.title': 'Complete lessons',
     'lessons.text': 'Each lesson starts from intuition, lets you experiment, then builds up to the formal idea, with worked examples, common mistakes and practice.',
     'lvl.foundation': 'Foundation', 'lvl.beginner': 'Beginner', 'lvl.intermediate': 'Intermediate', 'lvl.advanced': 'Advanced', 'lvl.university': 'University', 'lvl.expert': 'Expert',
@@ -6324,7 +6340,7 @@ const I18N = {
     'ls.apply': 'Mathematics in real life', 'ls.history': 'History', 'ls.mistake': 'Common mistake', 'ls.wrong': '✗ Mistake', 'ls.right': '✓ Correct',
     'ls.practice': 'Practice', 'ls.check': 'Check', 'ls.solution': 'Show solution', 'ls.correct': 'Correct.', 'ls.incorrect': 'Not quite.',
     'ls.answerIs': 'The answer is {a}.', 'ls.enter': 'Your answer', 'ls.summary': 'Summary', 'ls.related': 'Related lessons',
-    'ls.refs': 'References and further reading', 'ls.prev': '← Previous lesson', 'ls.next': 'Next lesson →', 'ls.notfound': 'Lesson not found.',
+    'ls.prev': '← Previous lesson', 'ls.next': 'Next lesson →', 'ls.notfound': 'Lesson not found.',
     'ls.minutes': 'Interactive · exercises with feedback', 'ls.model': 'Real-world model', 'tl.all': 'All', 'tl.portrait': 'Portrait', 'tl.noportrait': 'No portrait made in their lifetime survives, so we show an emblem of their work instead of an invented face.', 'tl.bce': 'BCE', 'tl.play': '▶ Play the timeline', 'tl.pause': '❚❚ Pause', 'tl.map': 'World map of where mathematical ideas appeared', 'tl.more': 'Read more (MacTutor) ↗', 'an.speed': 'Animation speed', 'wav.d.title': 'Distance from zero', 'wav.d.predict': 'Which is bigger, |−6| or |4|? Think about how far each number is from 0.', 'wav.d.zero': 'Distance from 0', 'wav.d.between': 'Distance between a and b', 'wav.d.play': '▶ Walk a along the line', 'wav.d.aria': 'Number line with a = {a} at distance {d}, and the graph of the absolute value below it', 'wav.d.zeroTxt': '{a} is {d} units from 0. A distance is never negative.', 'wav.d.betweenTxt': '{a} and {b} are {d} units apart.', 'wav.d.same': 'same distance in either direction', 'wav.e.title': 'Solve |x − h| compared with r', 'wav.e.predict': 'What happens when r becomes negative? Can a distance be −2?', 'wav.e.play': '▶ Slide r from −4 to 5', 'wav.e.h': 'centre h', 'wav.e.r': 'distance r', 'wav.e.aria': 'Number line and graph showing the solutions of {e}', 'wav.or': 'or', 'wav.e.mean': 'Meaning: the distance from x to {h} is {w} {r}.', 'wav.w.eq': 'exactly', 'wav.w.lt': 'less than', 'wav.w.le': 'at most', 'wav.w.gt': 'more than', 'wav.w.ge': 'at least', 'wav.e.set': 'Solution set:', 'wav.k.none': 'No solution: a distance is never negative, and nothing is less than 0 units away, so no point on the line works.', 'wav.k.all': 'All real numbers: every distance is 0 or more, so every x works.', 'wav.k.point': 'Exactly one solution: the only point at distance 0 from {h} is {h} itself.', 'wav.k.allbut': 'Every x except {h}: all points are a positive distance from {h}, except {h} itself.', 'wc.title': 'Unit converter', 'wc.predict': 'Before you convert: will the number get bigger or smaller? (Hint: smaller units mean more of them.)', 'wc.length': 'Length', 'wc.mass': 'Mass', 'wc.volume': 'Volume', 'wc.time': 'Time', 'wc.data': 'Data', 'wc.currency': 'Currency', 'wc.temp': 'Temperature', 'wc.value': 'Value', 'wc.from': 'From unit', 'wc.to': 'To unit', 'wc.cancel': 'The {a} on top and bottom cancel, leaving the new unit.', 'wc.size': '1 {a} = {n} {b}', 'wc.tempNote': '°F = 1.8 × °C + 32,   K = °C + 273.15', 'wc.rates': 'Currency rates are examples for learning: the Gulf currencies and the Jordanian dinar are pegged to the US dollar, but euro and pound rates change every day. Check a bank for today\'s rate.', 'wn2.next': 'Next step ›', 'wn2.play': '▶ Play all steps', 'wn2.reset': '↺ Reset', 'wn2.b.title': 'Trap the root of x² − 2 by halving', 'wn2.b.predict': 'How many halvings until the interval is narrower than 0.01?', 'wn2.b.alt': 'Graph of y = x² − 2 with the bisection interval shrinking around √2', 'wn2.b.neg': 'f(m) is negative, so the root is in the right half. New width: {w}', 'wn2.b.pos': 'f(m) is positive, so the root is in the left half. New width: {w}', 'wn2.n.title': 'Slide down the tangents to √2', 'wn2.n.predict': 'Starting at 2.5, how many steps until 4 decimal places are correct?', 'wn2.n.alt': 'Graph of y = x² − 2 with Newton tangent lines converging to √2', 'wn2.n.err': 'Distance from √2: {e}', 'wn2.n.errh': 'error', 'wn2.i.title': 'Estimate the area under sin x from 0 to π', 'wn2.i.predict': 'With the same number of strips, which method do you think is closest to 2?', 'wn2.i.mid': 'Midpoint', 'wn2.i.trap': 'Trapezoid', 'wn2.i.play': '▶ More and more strips', 'wn2.i.n': 'Number of strips n', 'wn2.i.est': 'Estimate', 'wn2.i.exact': 'exact', 'wn2.i.err': 'error', 'wn2.i.alt': 'Area under y = sin x from 0 to pi approximated by strips', 'wn2.e.title': 'Step along the slopes of y′ = y', 'wn2.e.predict': 'Will Euler steps land above or below the true curve? Why?', 'wn2.e.play': '▶ Take the steps', 'wn2.e.res': 'Euler estimate y = {y} (exact at x = 2: e² ≈ {e})', 'wn2.e.alt': 'Euler method steps compared with the exact curve y = e to the x', 'wr2.title': 'Wrap the radius around the circle', 'wr2.predict': 'How many radius-lengths fit around the whole circle? Guess, then press play.', 'wr2.play': '▶ Wrap the radius', 'wr2.angle': 'Angle (degrees)', 'wr2.ruler': 'Arc length measured in radii:', 'wr2.arc': 'The arc is {n} radii long, so the angle is {n} rad.', 'wr2.aria': '{d} degrees equals {r} radians', 'wg.title': 'Draw sin, cos and tan from the circle', 'wg.predict': 'What happens to the wave if you double B? And if you change D?', 'wg.play': '▶ Trace the graph', 'wg.A': 'Amplitude A', 'wg.B': 'Frequency B (period = 360° ÷ B)', 'wg.C': 'Phase shift C', 'wg.D': 'Vertical shift D', 'wg.feats': 'Amplitude {a} · period {p}° · max {max} · min {min}', 'wg.featsTan': 'Period {p}° · no maximum or minimum · vertical asymptotes (red dashes)', 'wg.aria': 'Graph of y = {f} with a unit circle tracing it', 'wa.sweep': '▶ Sweep the angle', 'wa.c.title': 'Angles that add up', 'wa.c.predict': 'If one angle grows, what happens to its partner? Does the total ever change?', 'wa.c.comp': 'Complementary (90°)', 'wa.c.supp': 'Supplementary (180°)', 'wa.c.angle': 'Angle', 'wa.t.title': 'Spin the terminal side', 'wa.t.predict': 'Turn 60°, then one more full turn. Where does the red side end up?', 'wa.t.play': '▶ Spin two extra turns', 'wa.t.angle': 'Angle θ (degrees)', 'wa.t.same': 'Same terminal side:', 'wa.t.turns': '{n} full turn(s) added or removed: the red side ends in the same place.', 'wa.t.aria': 'Angle {d} degrees has the same terminal side as {s} degrees', 'wa.r.title': 'Find the reference angle', 'wa.r.predict': 'As the red side sweeps round, which quadrants give the same reference angle as 30°?', 'wa.r.angle': 'Angle θ (degrees)', 'wa.r.quad': 'Quadrant {q}', 'wa.r.ref': 'Reference angle', 'wa.r.aria': 'Angle {d} degrees has reference angle {r} degrees', 'ls.tip': 'Remember', 'an.play': '▶ Play the story', 'an.replay': '↺ Replay',
     'st.roll.title': 'Watch the wheel roll one full turn', 'st.roll.predict': 'How many diameters long will the red line be after one turn? Guess, then play.',
     'st.roll.alt': 'A bicycle wheel rolls one full turn; the tyre unrolls into a red line about 3.14 diameters long.',
@@ -6344,7 +6360,6 @@ const I18N = {
     'st.fill.alt': 'A tank with a 2 m by 1.5 m base fills with water; the volume rises by 3 cubic metres for every metre of height.',
     'st.fill.cap0': 'Every layer of water has the same base area, 2 × 1.5 = 3 m².', 'st.fill.cap1': 'Full at 2 m: 2 layers of 3 m³ each, so the volume is **base area × height = 6 m³**.',
     'st.fill.height': 'Height', 'st.fill.volume': 'Volume',
-    'ls.refsNote': 'The explanations on this page are written for Understand Math. These sources go deeper; open textbooks (OpenStax, CC BY 4.0) were used as the main references.',
     'wplan.title': 'Build a phone-plan model', 'wplan.fee': 'Fixed monthly fee b', 'wplan.rate': 'Price per minute m', 'wplan.min': 'Minutes used x',
     'wplan.bill': 'Bill', 'wplan.minutes': 'Minutes x', 'wplan.change': 'Change', 'wplan.start': 'b = fixed fee (y-intercept)',
     'wplan.slope': 'slope m = rise ÷ run = {rise} ÷ {run} = {m}',
@@ -6412,6 +6427,7 @@ const I18N = {
     'hist.text': 'تعرّف على العلماء الذين غيّروا فهمنا للعالم.', 'hist.read': 'اقرأ السيرة (MacTutor، بالإنجليزية) ↗',
     'callout.title': 'شاهدها، استكشفها، افهمها.', 'callout.text': 'الرياضيات للجميع، في كل مكان.', 'callout.cta': 'واصل الاستكشاف',
     'footer.text': 'نموذج تعليمي مستقل ثنائي اللغة.',
+    'footer.created': 'أنشأ الموقع', 'footer.contact': 'للتواصل والملاحظات',
     'site.visits': 'زيارات الموقع', 'site.feedback': 'الملاحظات والاقتراحات',
     'site.message': 'رسالتك', 'site.reply': 'بريدك الإلكتروني إذا كنت ترغب في تلقي رد', 'site.send': 'إرسال الملاحظات',
     'dlg.close': 'إغلاق', 'dlg.roadmap': 'خريطة الموضوع', 'dlg.interactive': 'تجربة تفاعلية', 'dlg.planned': 'درس مخطط',
@@ -6419,7 +6435,9 @@ const I18N = {
     'dlg.structure': 'هيكل الدرس المخطط',
     'dlg.structureText': 'السؤال المحوري · الفهم البديهي · الشرح البصري · التجربة · التعريف · لماذا تصح القاعدة · أمثلة محلولة · التطبيقات · التاريخ · الأخطاء الشائعة · التدريب',
     'dlg.ready': 'درس كامل', 'nav.lessons': 'الدروس', 'nav.resources': 'المصادر',
-    'res.eyebrow': 'واصل التعلّم', 'res.title': 'مصادر تعليمية', 'res.text': 'مكتبة مختارة من المواقع الموثوقة والكتب المفتوحة والكتب الورقية للتعمق أكثر، بالعربية والإنجليزية.',
+    'res.filter': 'ابحث في المراجع', 'res.empty': 'لا توجد مراجع مطابقة.',
+    'res.credit': 'استُخدمت كتب OpenStax المفتوحة (بترخيص CC BY 4.0) مراجعَ رئيسية.',
+    'res.eyebrow': 'واصل التعلّم', 'res.title': 'المراجع والمصادر', 'res.text': 'مكتبة مختارة من المواقع الموثوقة والكتب المفتوحة والكتب الورقية للتعمق أكثر، بالعربية والإنجليزية.',
     'lessons.eyebrow': 'ابدأ من هنا', 'lessons.title': 'دروس مكتملة',
     'lessons.text': 'يبدأ كل درس من الفهم البديهي، ويتيح لك التجربة، ثم يتدرج حتى الفكرة الرسمية، مع أمثلة محلولة وأخطاء شائعة وتمارين.',
     'lvl.foundation': 'تأسيسي', 'lvl.beginner': 'مبتدئ', 'lvl.intermediate': 'متوسط', 'lvl.advanced': 'متقدم', 'lvl.university': 'جامعي', 'lvl.expert': 'خبير',
@@ -6428,7 +6446,7 @@ const I18N = {
     'ls.apply': 'الرياضيات في حياتنا', 'ls.history': 'من التاريخ', 'ls.mistake': 'خطأ شائع', 'ls.wrong': '✗ خطأ', 'ls.right': '✓ صواب',
     'ls.practice': 'تدرّب', 'ls.check': 'تحقّق', 'ls.solution': 'اعرض الحل', 'ls.correct': 'إجابة صحيحة.', 'ls.incorrect': 'ليس تماماً.',
     'ls.answerIs': 'الإجابة هي {a}.', 'ls.enter': 'إجابتك', 'ls.summary': 'الخلاصة', 'ls.related': 'دروس ذات صلة',
-    'ls.refs': 'المراجع والقراءات الإضافية', 'ls.prev': '→ الدرس السابق', 'ls.next': 'الدرس التالي ←', 'ls.notfound': 'الدرس غير موجود.',
+    'ls.prev': '→ الدرس السابق', 'ls.next': 'الدرس التالي ←', 'ls.notfound': 'الدرس غير موجود.',
     'ls.minutes': 'تفاعلي · تمارين مع تغذية راجعة', 'ls.model': 'نموذج من الواقع', 'tl.all': 'الكل', 'tl.portrait': 'الصورة', 'tl.noportrait': 'لم تصلنا صورة من ذلك العصر، لذا نعرض رمزاً لهذا العمل بدلاً من وجه متخيَّل.', 'tl.bce': 'ق.م.', 'tl.play': '▶ شغّل الخط الزمني', 'tl.pause': '❚❚ إيقاف مؤقت', 'tl.map': 'خريطة العالم لأماكن ظهور الأفكار الرياضية', 'tl.more': 'اقرأ المزيد (MacTutor، بالإنجليزية) ↗', 'an.speed': 'سرعة الحركة', 'wav.d.title': 'البعد عن الصفر', 'wav.d.predict': 'أيهما أكبر: |−6| أم |4|؟ فكّر في بعد كل عدد عن الصفر.', 'wav.d.zero': 'البعد عن 0', 'wav.d.between': 'المسافة بين a و b', 'wav.d.play': '▶ حرّك a على الخط', 'wav.d.aria': 'خط أعداد عليه a = {a} على بعد {d}، وتحته منحنى القيمة المطلقة', 'wav.d.zeroTxt': 'العدد {a} يبعد {d} وحدة عن الصفر. والمسافة لا تكون سالبة أبداً.', 'wav.d.betweenTxt': 'المسافة بين {a} و {b} تساوي {d} وحدة.', 'wav.d.same': 'المسافة نفسها في الاتجاهين', 'wav.e.title': 'حل |x − h| مقارنةً بـ r', 'wav.e.predict': 'ماذا يحدث عندما تصبح r سالبة؟ هل يمكن أن تكون المسافة −2؟', 'wav.e.play': '▶ حرّك r من −4 إلى 5', 'wav.e.h': 'المركز h', 'wav.e.r': 'المسافة r', 'wav.e.aria': 'خط أعداد ومنحنى يبيّنان حلول {e}', 'wav.or': 'أو', 'wav.e.mean': 'المعنى: المسافة بين x و {h} {w} {r}.', 'wav.w.eq': 'تساوي تماماً', 'wav.w.lt': 'أقل من', 'wav.w.le': 'لا تزيد على', 'wav.w.gt': 'أكبر من', 'wav.w.ge': 'لا تقل عن', 'wav.e.set': 'مجموعة الحل:', 'wav.k.none': 'لا يوجد حل: المسافة لا تكون سالبة أبداً، ولا شيء يبعد أقل من 0 وحدة، فلا تصلح أي نقطة على الخط.', 'wav.k.all': 'جميع الأعداد الحقيقية: كل مسافة تساوي 0 أو أكثر، فكل قيمة لـ x تصلح.', 'wav.k.point': 'حل واحد فقط: النقطة الوحيدة التي تبعد 0 عن {h} هي {h} نفسها.', 'wav.k.allbut': 'كل قيم x ما عدا {h}: كل النقاط تبعد مسافة موجبة عن {h}، إلا {h} نفسها.', 'wc.title': 'محوّل الوحدات', 'wc.predict': 'قبل التحويل: هل سيكبر العدد أم يصغر؟ (تلميح: الوحدات الأصغر تعني عدداً أكبر منها.)', 'wc.length': 'الطول', 'wc.mass': 'الكتلة', 'wc.volume': 'الحجم', 'wc.time': 'الزمن', 'wc.data': 'البيانات', 'wc.currency': 'العملات', 'wc.temp': 'درجة الحرارة', 'wc.value': 'القيمة', 'wc.from': 'من الوحدة', 'wc.to': 'إلى الوحدة', 'wc.cancel': 'الوحدة {a} في البسط والمقام تُختصر، فتبقى الوحدة الجديدة.', 'wc.size': '1 {a} = {n} {b}', 'wc.tempNote': '°F = 1.8 × °C + 32,   K = °C + 273.15', 'wc.rates': 'أسعار العملات أمثلة للتعلّم: عملات الخليج والدينار الأردني مربوطة بالدولار الأمريكي، أما سعرا اليورو والجنيه فيتغيران يومياً. راجع مصرفاً لمعرفة سعر اليوم.', 'wn2.next': 'الخطوة التالية ›', 'wn2.play': '▶ شغّل كل الخطوات', 'wn2.reset': '↺ من البداية', 'wn2.b.title': 'حاصر جذر x² − 2 بالتنصيف', 'wn2.b.predict': 'كم مرة تنصيف حتى يصبح عرض الفترة أقل من 0.01؟', 'wn2.b.alt': 'منحنى y = x² − 2 مع فترة التنصيف تضيق حول √2', 'wn2.b.neg': 'f(m) سالبة، إذن الجذر في النصف الأيمن. العرض الجديد: {w}', 'wn2.b.pos': 'f(m) موجبة، إذن الجذر في النصف الأيسر. العرض الجديد: {w}', 'wn2.n.title': 'انزلق على المماسات نحو √2', 'wn2.n.predict': 'بدءاً من 2.5، كم خطوة حتى تصح أربع منازل عشرية؟', 'wn2.n.alt': 'منحنى y = x² − 2 مع مماسات نيوتن تقترب من √2', 'wn2.n.err': 'البعد عن √2: {e}', 'wn2.n.errh': 'الخطأ', 'wn2.i.title': 'قدّر المساحة تحت sin x من 0 إلى π', 'wn2.i.predict': 'بالعدد نفسه من الشرائح، أي طريقة تظنها الأقرب إلى ٢؟', 'wn2.i.mid': 'النقطة الوسطى', 'wn2.i.trap': 'شبه المنحرف', 'wn2.i.play': '▶ شرائح أكثر فأكثر', 'wn2.i.n': 'عدد الشرائح n', 'wn2.i.est': 'التقدير', 'wn2.i.exact': 'الدقيقة', 'wn2.i.err': 'الخطأ', 'wn2.i.alt': 'المساحة تحت y = sin x من 0 إلى π مقرّبة بشرائح', 'wn2.e.title': 'تقدّم على ميول y′ = y', 'wn2.e.predict': 'هل تقع خطوات أويلر فوق المنحنى الحقيقي أم تحته؟ ولماذا؟', 'wn2.e.play': '▶ خذ الخطوات', 'wn2.e.res': 'تقدير أويلر y = {y} (القيمة الدقيقة عند x = 2: e² ≈ {e})', 'wn2.e.alt': 'خطوات طريقة أويلر مقارنة بالمنحنى الدقيق y = e^x', 'wr2.title': 'لُفّ نصف القطر حول الدائرة', 'wr2.predict': 'كم نصف قطر يتسع حول الدائرة كلها؟ خمّن، ثم اضغط تشغيل.', 'wr2.play': '▶ لُفّ نصف القطر', 'wr2.angle': 'الزاوية (بالدرجات)', 'wr2.ruler': 'طول القوس مقيساً بأنصاف الأقطار:', 'wr2.arc': 'طول القوس {n} نصف قطر، إذن الزاوية {n} راديان.', 'wr2.aria': '{d} درجة تساوي {r} راديان', 'wg.title': 'ارسم الجيب وجيب التمام والظل من الدائرة', 'wg.predict': 'ماذا يحدث للموجة إذا ضاعفت B؟ وإذا غيّرت D؟', 'wg.play': '▶ ارسم المنحنى', 'wg.A': 'السعة A', 'wg.B': 'التردد B (الدور = 360° ÷ B)', 'wg.C': 'الإزاحة الأفقية C', 'wg.D': 'الإزاحة الرأسية D', 'wg.feats': 'السعة {a} · الدور {p}° · العظمى {max} · الصغرى {min}', 'wg.featsTan': 'الدور {p}° · لا قيمة عظمى ولا صغرى · خطوط تقارب رأسية (خطوط حمراء متقطعة)', 'wg.aria': 'منحنى y = {f} مع دائرة وحدة ترسمه', 'wa.sweep': '▶ حرّك الزاوية', 'wa.c.title': 'زوايا مجموعها ثابت', 'wa.c.predict': 'إذا كبرت إحدى الزاويتين، ماذا يحدث لشريكتها؟ وهل يتغير المجموع أبداً؟', 'wa.c.comp': 'متتامتان (90°)', 'wa.c.supp': 'متكاملتان (180°)', 'wa.c.angle': 'الزاوية', 'wa.t.title': 'أدِر الضلع النهائي', 'wa.t.predict': 'أدِر 60° ثم دورة كاملة أخرى. أين ينتهي الضلع الأحمر؟', 'wa.t.play': '▶ أدِر دورتين إضافيتين', 'wa.t.angle': 'الزاوية θ (بالدرجات)', 'wa.t.same': 'الضلع النهائي نفسه:', 'wa.t.turns': 'أضيفت أو حُذفت {n} دورة كاملة: الضلع الأحمر ينتهي في المكان نفسه.', 'wa.t.aria': 'الزاوية {d} درجة لها الضلع النهائي نفسه للزاوية {s} درجة', 'wa.r.title': 'أوجد الزاوية المرجعية', 'wa.r.predict': 'مع دوران الضلع الأحمر، أي الأرباع تعطي الزاوية المرجعية نفسها للزاوية 30°؟', 'wa.r.angle': 'الزاوية θ (بالدرجات)', 'wa.r.quad': 'الربع {q}', 'wa.r.ref': 'الزاوية المرجعية', 'wa.r.aria': 'الزاوية {d} درجة زاويتها المرجعية {r} درجة', 'ls.tip': 'تذكّر', 'an.play': '▶ شغّل القصة', 'an.replay': '↺ أعد التشغيل',
     'st.roll.title': 'شاهد العجلة تدور دورة كاملة', 'st.roll.predict': 'كم قطراً سيكون طول الخط الأحمر بعد دورة واحدة؟ خمّن، ثم شغّل.',
     'st.roll.alt': 'عجلة دراجة تدور دورة كاملة، فيتمدد إطارها خطاً أحمر طوله نحو 3.14 أقطار.',
@@ -6448,7 +6466,6 @@ const I18N = {
     'st.fill.alt': 'خزان قاعدته ٢ م × ١٫٥ م يمتلئ بالماء، ويزداد الحجم ٣ أمتار مكعبة لكل متر من الارتفاع.',
     'st.fill.cap0': 'كل طبقة ماء لها مساحة القاعدة نفسها: ٢ × ١٫٥ = ٣ م².', 'st.fill.cap1': 'يمتلئ عند ٢ م: طبقتان في كل منهما ٣ م³، فالحجم **مساحة القاعدة × الارتفاع = ٦ م³**.',
     'st.fill.height': 'الارتفاع', 'st.fill.volume': 'الحجم',
-    'ls.refsNote': 'الشروح في هذه الصفحة مكتوبة خصيصاً لموقع «افهم الرياضيات». وهذه المصادر تتعمق أكثر، وقد اعتمدنا الكتب المفتوحة (OpenStax، برخصة CC BY 4.0) مراجعَ رئيسية.',
     'wplan.title': 'ابنِ نموذجاً لباقة هاتف', 'wplan.fee': 'الرسم الشهري الثابت b', 'wplan.rate': 'سعر الدقيقة m', 'wplan.min': 'عدد الدقائق x',
     'wplan.bill': 'الفاتورة', 'wplan.minutes': 'الدقائق x', 'wplan.change': 'التغيّر', 'wplan.start': 'b = الرسم الثابت (المقطع الصادي)',
     'wplan.slope': 'الميل m = الارتفاع ÷ الامتداد = {rise} ÷ {run} = {m}',
@@ -7134,11 +7151,53 @@ function parseNumber(raw) {
   return parseFloat(s);
 }
 
-function renderResources() {
-  if (typeof RESOURCES === 'undefined') return;
-  $('resourcegrid').innerHTML = RESOURCES.map(cat => `<h3 class="restitle">${esc(L(cat.title))}</h3><div class="resgrid">${cat.items.map(it =>
-    `<div class="panel resitem">${it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(it.name)}</b> ↗</a>` : `<b>${esc(it.name)}</b>`}<p>${esc(L(it.desc))}</p></div>`).join('')}</div>`).join('');
+function buildResourceCatalog() {
+  const byUrl = new Map();
+  const add = (items, { url, name, desc }) => {
+    const key = url?.replace(/\/$/, '');
+    const existing = key && byUrl.get(key);
+    if (existing) {
+      existing.names.add(name);
+      if (desc) existing.notes.set(JSON.stringify(desc), desc);
+      return;
+    }
+    const item = { url, name, names: new Set([name]), notes: new Map() };
+    if (desc) item.notes.set(JSON.stringify(desc), desc);
+    items.push(item);
+    if (key) byUrl.set(key, item);
+  };
+  const groups = RESOURCES.map(({ title, items }) => {
+    const group = { title, items: [] };
+    items.forEach(item => add(group.items, item));
+    return group;
+  });
+  const references = [];
+  for (const lesson of LESSONS) {
+    for (const reference of lesson.refs) {
+      add(references, { url: reference.url, name: reference.title, desc: reference.note });
+    }
+  }
+  references.sort((a, b) => a.name.localeCompare(b.name, 'en'));
+  return [...groups, { title: T('Books, articles and lesson references', 'الكتب والمقالات ومراجع الدروس'), items: references }];
 }
+
+function renderResources() {
+  const tokens = normalize($('resource-search').value).split(' ').filter(Boolean);
+  const html = RESOURCE_CATALOG.map(({ title, items }) => {
+    const visible = items.filter(it => {
+      const hay = normalize([...it.names, it.url || '', ...Array.from(it.notes.values(), allLangs)].join(' '));
+      return matches(hay, tokens);
+    });
+    if (!visible.length) return '';
+    return `<h3 class="restitle">${esc(L(title))}</h3><div class="resgrid">${visible.map(it => {
+      const notes = [...new Set(Array.from(it.notes.values(), L))];
+      return `<div class="panel resitem">${it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener noreferrer"><b>${esc(it.name)}</b> ↗</a>` : `<b>${esc(it.name)}</b>`}
+        ${notes.map(note => `<p>${rich(note)}</p>`).join('')}</div>`;
+    }).join('')}</div>`;
+  }).join('');
+  $('resourcegrid').innerHTML = html || `<p role="status">${esc(t('res.empty'))}</p>`;
+}
+const RESOURCE_CATALOG = buildResourceCatalog();
 
 function renderLessonGrid() {
   $('lessongrid').innerHTML = LESSONS.slice(0, 10).map(ls => {
@@ -7241,7 +7300,7 @@ function renderLesson(slug, topic) {
     ${ls.blocks.some(b => b.t === 'concept') ? '' : conceptualHTML(slug)}
     ${extraPracticeHTML(slug)}
     ${ls.related.length ? `<h2>${esc(t('ls.related'))}</h2><div class="chiplinks">${ls.related.map(link).join('')}</div>` : ''}
-    <h2 id="refs">${esc(t('ls.refs'))}</h2><div class="refbox"><p class="tag">${esc(t('ls.refsNote'))}</p><ol class="reflist">${ls.refs.map(r => `<li><a class="tag" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer" hreflang="en">${esc(r.title)} ↗</a>${r.note ? ` <span class="tag">— ${rich(L(r.note))}</span>` : ''}</li>`).join('')}</ol></div>
+    <p><a class="chip" href="#resources">${esc(t('res.title'))}</a></p>
     <nav class="lessonnav">${prev ? `<a class="btn outline" href="${lessonHref(prev, activeTopic)}">${esc(t('ls.prev'))}</a>` : '<span></span>'}${next ? `<a class="btn" href="${lessonHref(next, activeTopic)}">${esc(t('ls.next'))}</a>` : ''}</nav>
   </article>`;
   view.querySelectorAll('.labhost').forEach(h => { const lab = $(h.dataset.lab); if (lab) h.appendChild(lab); });
@@ -7441,6 +7500,8 @@ function visualSVG(b, prog = 1) {
     case 'lemonade-pour': return vLemonadePour(P);
     case 'worked-right-triangle': return vWorkedRightTriangle(b, P);
     case 'lake-distance': return vLakeDistance();
+    case 'probability-tree': return probabilityTreeSVG(b, P);
+    case 'shadow-triangles': return vShadowTriangles(P);
     case 'dice-sum': return vDiceSum(P);
     case 'factor-tree': return vFactorTree(P);
     case 'garden-circle': return vGardenCircle(P);
@@ -8838,6 +8899,7 @@ function init() {
   const search = $('search'), results = $('results');
   const closeSearch = () => results.classList.add('hidden');
   search.addEventListener('input', renderSearch);
+  $('resource-search').addEventListener('input', renderResources);
   search.addEventListener('focus', renderSearch);
   search.addEventListener('click', () => { if (results.classList.contains('hidden')) renderSearch(); });
   document.addEventListener('focusin', e => { if (!e.target.closest('.searchbox')) closeSearch(); });
