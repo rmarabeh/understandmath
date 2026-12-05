@@ -1102,7 +1102,7 @@ const LESSONS = [
 
 /* ------------------------------------------------------------------ 8 */
 {
-  slug: 'probability', difficulty: 'beginner', topic: 6, prereq: ['fractions'], related: ['percentages'],
+  slug: 'probability', difficulty: 'beginner', topic: 6, prereq: ['fractions'], related: ['two-way-tables', 'distributions', 'percentages'],
   title: T(`Understanding probability`, `فهم الاحتمالات`),
   question: T(`If a coin is fair, why don't we get exactly half heads?`, `إذا كانت القطعة النقدية منتظمة، فلماذا لا نحصل على الصورة في نصف الرميات بالضبط؟`),
   objectives: [
@@ -1171,7 +1171,7 @@ const LESSONS = [
 
 /* ------------------------------------------------------------------ 9 */
 {
-  slug: 'derivatives', difficulty: 'advanced', topic: 5, prereq: ['quadratic-functions', 'linear-equations'], related: ['integration', 'quadratic-functions'],
+  slug: 'derivatives', difficulty: 'advanced', topic: 5, prereq: ['quadratic-functions', 'linear-equations'], related: ['limits-continuity', 'integration', 'quadratic-functions'],
   title: T(`Introduction to derivatives`, `مدخل إلى المشتقات`),
   question: T(`How fast is something changing at one exact instant?`, `ما سرعة تغيّر شيء ما في لحظة واحدة بعينها؟`),
   objectives: [
@@ -1200,6 +1200,12 @@ const LESSONS = [
       T(`$[[(a + h)² − a²|h]] = [[a² + 2ah + h² − a²|h]] = [[2ah + h²|h]]$.`, `$[[(a + h)² − a²|h]] = [[a² + 2ah + h² − a²|h]] = [[2ah + h²|h]]$.`),
       T(`For $h ≠ 0$ divide by $h$: the secant slope is $2a + h$.`, `عندما $h ≠ 0$ نقسم على $h$، فيكون ميل القاطع $2a + h$.`),
       T(`As $h → 0$ this approaches $2a$. So $f′(a) = 2a$. ∎`, `عندما $h → 0$ يقترب هذا من $2a$، إذن $f′(a) = 2a$. ∎`) ] },
+    { t: 'h', text: T(`The ε–δ definition of the derivative`, `تعريف المشتقة بإبسيلون ودلتا`) },
+    { t: 'def', text: T(`Suppose $f(a)$ is defined and its domain has other points arbitrarily close to $a$. The derivative equals $m$ if **for every** $ε>0$ there is a $δ>0$ such that whenever $0<|h|<δ$ and $a+h$ is in the domain, $|[[f(a+h)−f(a)|h]]−m|<ε$.`,
+      `لنفترض أن $f(a)$ معرّفة وأن في مجال الدالة نقاطاً غير $a$ تقترب منها كما نشاء. المشتقة تساوي $m$ إذا كان **لكل** $ε>0$ عدد $δ>0$ بحيث إنه كلما تحقّق $0<|h|<δ$ وكان $a+h$ في المجال، تحقّق $|[[f(a+h)−f(a)|h]]−m|<ε$.`) },
+    { t: 'p', text: T(`For $f(x)=x²$ at $a=1$, the secant slope at any nonzero step is $2+h$. In the graph below, the horizontal axis is the step $h$ and the vertical axis is the secant slope. The hole at $h=0$ marks the step where the original quotient is undefined. The slope error is $|(2+h)−2|=|h|$, so choosing $δ=ε$ works for every tolerance. This shows that $f′(1)=2$.`,
+      `للدالة $f(x)=x²$ عند $a=1$، ميل القاطع هو $2+h$ لأي خطوة غير صفرية. في الرسم أدناه المحور الأفقي يمثّل الخطوة $h$، والمحور الرأسي يمثّل ميل القاطع. الدائرة المفتوحة عند $h=0$ تشير إلى أن الكسر الأصلي غير معرّف هناك. مقدار الخطأ في الميل هو $|(2+h)−2|=|h|$، لذلك يكفي اختيار $δ=ε$ لأي دقّة مطلوبة. وهذا يبيّن أن $f′(1)=2$.`) },
+    { t: 'widget', w: 'derivativeBands' },
     { t: 'why', text: T(`For positive integer $n$, the same calculation for $xⁿ$ (using the binomial expansion) gives the **power rule**: the derivative of $xⁿ$ is $n xⁿ⁻¹$. Derivatives also add: the derivative of $f + g$ is $f′ + g′$, and constants factor out.`,
                         `عندما يكون $n$ عدداً صحيحاً موجباً، فإن الحساب نفسه مع $xⁿ$ (باستخدام مفكوك ذي الحدين) يعطي **قاعدة القوة**: مشتقة $xⁿ$ هي $n xⁿ⁻¹$. كما أن مشتقة المجموع $f + g$ هي $f′ + g′$، والثوابت تخرج عاملاً مشتركاً.`) },
     { t: 'eq', tex: `(xⁿ)′ = n·xⁿ⁻¹        (f + g)′ = f′ + g′        (k·f)′ = k·f′` },
@@ -1673,7 +1679,7 @@ LESSONS.push(
 },
 
 {
-  slug: 'inequalities', difficulty: 'beginner', topic: 1, prereq: ['linear-equations', 'negative-numbers'], related: ['optimization'],
+  slug: 'inequalities', difficulty: 'beginner', topic: 1, prereq: ['linear-equations', 'negative-numbers'], related: ['absolute-value-inequalities', 'graphing-inequalities', 'quadratic-functions', 'rational-functions', 'optimization'],
   title: T(`Inequalities`, `المتباينات`),
   question: T(`Why does the inequality sign flip when we multiply by a negative number?`, `لماذا تنقلب إشارة المتباينة عند الضرب في عدد سالب؟`),
   objectives: [
@@ -1685,7 +1691,7 @@ LESSONS.push(
     { t: 'h', text: T(`Start with a real situation`, `لنبدأ بموقف من الواقع`) },
     { t: 'model', title: T(`A data allowance`, `حصة البيانات`), text: T(`Your phone plan includes 20 GB per month. You have already used 6 GB and you watch videos that use about 1.5 GB per hour. How many hours can you watch without going over? The answer is not one number but a **range**.`,
       `تتضمن باقة هاتفك ٢٠ غيغابايت شهرياً. استهلكت حتى الآن ٦ غيغابايت، وتشاهد مقاطع فيديو تستهلك نحو ١٫٥ غيغابايت في الساعة. كم ساعة يمكنك المشاهدة دون تجاوز الحصة؟ الإجابة ليست عدداً واحداً بل **مدى**.`) },
-    { t: 'table', head: [T(`Hours $h$`, `الساعات $h$`), `6`, `8`, `9`, `9.33`, `10`], rows: [[T(`Data used $6 + 1.5h$`, `البيانات $6 + 1.5h$`), `15`, `18`, `19.5`, `20`, `21`], [T(`Within 20 GB?`, `ضمن ٢٠ غيغابايت؟`), `✓`, `✓`, `✓`, T(`exactly`, `تماماً`), `✗`]],
+    { t: 'table', head: [T(`Hours $h$`, `الساعات $h$`), `6`, `8`, `9`, `$9[[1|3]]$`, `10`], rows: [[T(`Data used $6 + 1.5h$`, `البيانات $6 + 1.5h$`), `15`, `18`, `19.5`, `20`, `21`], [T(`Within 20 GB?`, `ضمن ٢٠ غيغابايت؟`), `✓`, `✓`, `✓`, T(`exactly`, `تماماً`), `✗`]],
       caption: T(`Every number of hours up to about 9.3 works.`, `كل عدد ساعات حتى نحو ٩٫٣ مقبول.`) },
     { t: 'p', text: T(`The condition is $6 + 1.5h ≤ 20$. Solving it like an equation gives $h ≤ 9.33…$: any viewing time up to about 9 hours 20 minutes keeps you within the plan. Inequalities describe limits, budgets and safety ranges, where many answers are acceptable.`,
                       `الشرط هو $6 + 1.5h ≤ 20$، وحلّه كما نحل المعادلة يعطي $h ≤ 9.33…$: أي وقت مشاهدة حتى نحو ٩ ساعات و٢٠ دقيقة يُبقيك ضمن الباقة. فالمتباينات تصف الحدود والميزانيات ونطاقات السلامة، حيث تُقبل إجابات كثيرة.`) },
@@ -2646,6 +2652,8 @@ LESSONS.push(
         `ثم اختر $δ$ (دلتا). فهو يحدّد مدى اقتراب المدخل من $a$، أي بين $a−δ$ و$a+δ$ مع استبعاد $a$ نفسها.`),
       T(`Every point on the graph with an allowed input must lie inside the output band. Shrinking $ε$ may require shrinking $δ$.`,
         `يجب أن تقع كل نقطة على الرسم لها مدخل مسموح داخل نطاق المخرجات. وقد يتطلّب تصغير $ε$ تصغير $δ$ أيضاً.`) ] },
+    { t: 'def', text: T(`For continuity at $a$, first require that $f(a)$ is defined. Then for every $ε>0$ there must be a $δ>0$ such that every domain input with $|x−a|<δ$ satisfies $|f(x)−f(a)|<ε$. The target is the actual value $f(a)$, and the input $x=a$ is included.`,
+      `للاتصال عند $a$ يجب أولاً أن تكون $f(a)$ معرّفة. ثم يجب أن يوجد لكل $ε>0$ عدد $δ>0$ بحيث إن كل مدخل في المجال يحقّق $|x−a|<δ$ يحقّق أيضاً $|f(x)−f(a)|<ε$. الهدف هو قيمة الدالة نفسها $f(a)$، ويشمل نطاق المدخلات النقطة $x=a$.`) },
     { t: 'p', text: T(`The line is $y=x+2$ near $x=2$. Start with the horizontal $ε$ band. Narrow the vertical $δ$ band until the line inside it fits. Then change the value at $x=2$ and watch what happens to the limit and to continuity.`,
       `المستقيم في الرسم هو $y=x+2$ قرب $x=2$. ابدأ بالنطاق الأفقي $ε$. ضيّق النطاق الرأسي $δ$ حتى يقع الجزء المحصور من المستقيم داخل النطاق الأفقي. ثم غيّر قيمة الدالة عند $x=2$ ولاحظ ما يحدث للنهاية والاتصال.`) },
     { t: 'concept' },
@@ -6378,7 +6386,7 @@ const TOPICS = [
   { sym: 'x', color: '#2563eb', name: { en: 'Algebra', ar: 'الجبر' }, desc: { en: 'Patterns, expressions and equations', ar: 'الأنماط والتعابير والمعادلات' }, lessons: [
     { en: 'Expressions and identities', ar: 'التعابير والمتطابقات', slug: 'expressions-identities' }, { en: 'Linear equations', ar: 'المعادلات الخطية', slug: 'linear-equations' },
     { en: 'Systems of equations', ar: 'أنظمة المعادلات', slug: 'systems-of-equations' }, { en: 'Polynomials', ar: 'كثيرات الحدود', slug: 'polynomials' }, { en: 'Factoring quadratics', ar: 'تحليل العبارات التربيعية', slug: 'factoring-quadratics' },
-    { en: 'Quadratic functions', ar: 'الدوال التربيعية', lab: 'quadratic', slug: 'quadratic-functions', alt: 'parabola quadratic equation roots قطع مكافئ معادلة تربيعية جذور' }, { en: 'Inequalities', ar: 'المتباينات', slug: 'inequalities' }, { en: 'Graphing inequalities in two variables', ar: 'تمثيل المتباينات بمتغيرين', slug: 'graphing-inequalities' }, { en: 'Absolute value', ar: 'القيمة المطلقة', slug: 'absolute-value', alt: 'absolute value modulus distance zero قيمة مطلقة بعد مسافة صفر' }, { en: 'Absolute value equations', ar: 'معادلات القيمة المطلقة', slug: 'absolute-value-equations', alt: 'absolute value equation no solution معادلة قيمة مطلقة لا حل' }, { en: 'Absolute value inequalities', ar: 'متباينات القيمة المطلقة', slug: 'absolute-value-inequalities', alt: 'absolute value inequality all real numbers متباينة قيمة مطلقة جميع الأعداد الحقيقية' }] },
+    { en: 'Quadratic functions', ar: 'الدوال التربيعية', lab: 'quadratic', slug: 'quadratic-functions', alt: 'parabola quadratic equation roots قطع مكافئ معادلة تربيعية جذور' }, { en: 'Inequalities', ar: 'المتباينات', slug: 'inequalities', alt: 'linear compound quadratic rational inequalities متباينات خطية مركبة تربيعية كسرية' }, { en: 'Graphing inequalities in two variables', ar: 'تمثيل المتباينات بمتغيرين', slug: 'graphing-inequalities' }, { en: 'Absolute value', ar: 'القيمة المطلقة', slug: 'absolute-value', alt: 'absolute value modulus distance zero قيمة مطلقة بعد مسافة صفر' }, { en: 'Absolute value equations', ar: 'معادلات القيمة المطلقة', slug: 'absolute-value-equations', alt: 'absolute value equation no solution معادلة قيمة مطلقة لا حل' }, { en: 'Absolute value inequalities', ar: 'متباينات القيمة المطلقة', slug: 'absolute-value-inequalities', alt: 'absolute value inequality all real numbers متباينة قيمة مطلقة جميع الأعداد الحقيقية' }] },
   { sym: '△', color: '#0d9488', name: { en: 'Geometry', ar: 'الهندسة' }, desc: { en: 'Shapes, space and reasoning', ar: 'الأشكال والفضاء والاستدلال' }, lessons: [
     { en: 'Perpendicular lines', ar: 'المستقيمات المتعامدة', slug: 'perpendicular-lines', alt: 'vertical angles right angles linear pair تعامد الزوايا المتقابلة بالرأس زوج خطي' },
     { en: 'Parallel lines and transversals', ar: 'المستقيمات المتوازية والقواطع', slug: 'parallel-lines', alt: 'corresponding alternate interior angles التوازي الزوايا المتناظرة المتبادلة' },
@@ -6398,8 +6406,8 @@ const TOPICS = [
     { en: 'Optimization', ar: 'الأمثلية', slug: 'optimization' }, { en: 'Integrals', ar: 'التكاملات', slug: 'integration' }, { en: 'Differential equations', ar: 'المعادلات التفاضلية', slug: 'differential-equations' }] },
   { sym: '▥', color: '#d97706', name: { en: 'Probability & statistics', ar: 'الاحتمالات والإحصاء' }, desc: { en: 'Data, uncertainty and decisions', ar: 'البيانات وعدم اليقين والقرارات' }, lessons: [
     { en: 'Data visualization', ar: 'تمثيل البيانات', slug: 'data-visualization' }, { en: 'Mean and spread', ar: 'المتوسط والتشتت', slug: 'mean-spread' }, { en: 'Quartiles and box plots', ar: 'الربيعات ومخططات الصندوق', slug: 'box-plots' }, { en: 'Two-way tables and conditional probability', ar: 'الجداول الثنائية والاحتمال الشرطي', slug: 'two-way-tables' },
-    { en: 'Probability', ar: 'الاحتمالات', lab: 'probability', slug: 'probability', alt: 'chance coin toss احتمال عملة' }, { en: 'Distributions', ar: 'التوزيعات', slug: 'distributions' },
-    { en: 'Statistical inference', ar: 'الاستدلال الإحصائي', slug: 'statistical-inference' }] },
+    { en: 'Probability', ar: 'الاحتمالات', lab: 'probability', slug: 'probability', alt: 'chance coin toss independent events replacement احتمال عملة أحداث مستقلة سحب مع الإرجاع' }, { en: 'Distributions', ar: 'التوزيعات', slug: 'distributions', alt: 'expected value القيمة المتوقعة' },
+    { en: 'Statistical inference', ar: 'الاستدلال الإحصائي', slug: 'statistical-inference', alt: 'sampling bias تحيز العينة' }] },
   { sym: '⊂', color: '#475569', name: { en: 'Logic & discrete math', ar: 'المنطق والرياضيات المتقطعة' }, desc: { en: 'Reasoning, sets and networks', ar: 'الاستدلال والمجموعات والشبكات' }, lessons: [
     { en: 'Sets and logic', ar: 'المجموعات والمنطق', slug: 'sets-logic' }, { en: 'Proof techniques', ar: 'طرق البرهان', slug: 'proof-techniques' },
     { en: 'Counting and combinatorics', ar: 'العد والتوافقيات', slug: 'combinatorics' }, { en: 'Graph theory', ar: 'نظرية الرسوم البيانية', slug: 'graph-theory' },
@@ -8719,6 +8727,8 @@ function init() {
 }
 </script>
 <script src="lesson-definitions.js"></script>
+<script src="inequality-types.js"></script>
+<script src="statistics-concepts.js"></script>
 <script src="conceptual.js"></script>
 <script src="limit-bands.js"></script>
 <script src="line-angles.js"></script>
