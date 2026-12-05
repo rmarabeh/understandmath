@@ -155,7 +155,7 @@ function addWorkedExampleFigures() {
     const figures = figureForWorkedExample[slug] || {};
     for (let i = blocks.length - 1; i >= 0; i--) {
       const block = blocks[i];
-      if (block.t !== 'example') continue;
+      if (block.t !== 'example' || block.figure) continue;
       const title = block.title.en;
       if (Object.hasOwn(figures, title)) {
         blocks.splice(i + 1, 0, { t: 'visual', ...figures[title] });
@@ -248,4 +248,29 @@ function vAnglePartition(P) {
     x += width;
   });
   return { h: 120, svg };
+}
+
+function vLakeDistance() {
+  const [cx, cy] = [103, 252], scale = 0.78;
+  const [ax, ay] = ANG.P(cx, cy, 300 * scale, 50);
+  const bx = cx + 400 * scale;
+  const known = 'var(--ink)', unknown = 'var(--primary-text)';
+  return { h: 310, svg: `
+    <path d="M${ax} ${ay} C325 12 449 31 471 98 C491 157 460 219 ${bx} ${cy}
+      C357 257 344 207 315 171 C288 137 264 116 ${ax} ${ay}Z"
+      fill="#0ea5e9" fill-opacity=".16" stroke="#0284c7" stroke-width="2"/>
+    <path d="M${ax} ${ay} L${cx} ${cy} H${bx}" fill="none" stroke="${known}" stroke-width="3"/>
+    <path d="M${ax} ${ay} L${bx} ${cy}" fill="none" stroke="${unknown}" stroke-width="4" stroke-dasharray="9 5"/>
+    <path d="${ANG.arc(cx, cy, 68, 0, 50)}" fill="none" stroke="var(--predict-ink)" stroke-width="3"/>
+    <circle cx="${ax}" cy="${ay}" r="6" fill="${known}"/><circle cx="${bx}" cy="${cy}" r="6" fill="${known}"/>
+    <circle cx="${cx}" cy="${cy}" r="6" fill="${known}"/>
+    ${vText(ax - 19, ay - 9, 'A', known, 23)}
+    ${vText(bx + 15, cy + 22, 'B', known, 23)}
+    ${vText(cx - 15, cy + 22, 'C', known, 23)}
+    ${vText(147, 162, T('300 m', '٣٠٠ م'), known, 24)}
+    ${vText(260, 282, T('400 m', '٤٠٠ م'), known, 24)}
+    ${vText(195, 225, '50°', 'var(--predict-ink)', 22)}
+    ${vText(378, 132, 'AB = ?', unknown, 25)}
+    ${vText(429, 91, T('Lake', 'البحيرة'), unknown, 24)}
+  ` };
 }
