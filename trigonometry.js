@@ -251,3 +251,21 @@ WIDGETS.angleIdentities = {
     el.querySelector('[data-identity-values]').innerHTML = rows.map(row => `<div>${renderMath(row)}</div>`).join('');
   }
 };
+
+function trigRatioTriangle() {
+  const opposite = '#9333ea', adjacent = '#0d9488';
+  const label = (name, symbol) => L(name) + ' · ' + symbol;
+  return {
+    h: 325,
+    svg: `<path d="M88 251 H407 V52 Z" fill="var(--predict-bg)"/>` +
+      trigLine([88, 251], [407, 251], adjacent, 6) +
+      trigLine([407, 251], [407, 52], opposite, 6) +
+      trigLine([88, 251], [407, 52], 'var(--ink)', 4) +
+      '<path d="M383 251 V227 H407" fill="none" stroke="var(--ink)" stroke-width="2"/>' +
+      '<path d="M137 251 A49 49 0 0 0 129.6 225" fill="none" stroke="var(--ink)" stroke-width="2"/>' +
+      vText(157, 244, 'θ', 'var(--ink)', 25) +
+      vText(238, 131, label(T('Hypotenuse', 'الوتر'), 'c'), 'var(--ink)', 25) +
+      vText(500, 158, label(T('Opposite', 'المقابل'), 'a'), 'var(--ink)', 25) +
+      vText(247, 295, label(T('Adjacent', 'المجاور'), 'b'), 'var(--ink)', 25)
+  };
+}

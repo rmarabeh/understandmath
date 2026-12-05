@@ -1034,16 +1034,51 @@ const LESSONS = [
 
 /* ------------------------------------------------------------------ 7 */
 {
-  slug: 'trigonometric-functions', difficulty: 'intermediate', topic: 4, prereq: ['pythagorean-theorem'], related: ['derivatives'],
+  slug: 'trigonometric-functions', difficulty: 'intermediate', topic: 4, prereq: ['pythagorean-theorem'], related: ['right-triangle-ratios', 'trig-identities', 'derivatives'],
   title: T(`Trigonometric functions`, `الدوال المثلثية`),
   question: T(`How can a turning angle produce a wave?`, `كيف يمكن لزاوية تدور أن تولّد موجة؟`),
   objectives: [
-    T(`Define sine and cosine using the unit circle.`, `تعريف الجيب وجيب التمام باستخدام دائرة الوحدة.`),
-    T(`Connect them to right-triangle ratios and to waves.`, `ربطهما بنسب المثلث القائم وبالموجات.`),
+    T(`Define sine, cosine and tangent as ratios in a right triangle.`, `تعريف الجيب وجيب التمام والظل كنسب في مثلث قائم.`),
+    T(`Connect the ratios to coordinates on the unit circle and to waves.`, `ربط النسب بإحداثيات دائرة الوحدة وبالموجات.`),
     T(`Explain $\\sin²θ + \\cos²θ = 1$ and use radians.`, `تفسير العلاقة $\\sin²θ + \\cos²θ = 1$ واستخدام الراديان.`)
   ],
   blocks: [
-    { t: 'h', text: T(`Start with a real situation`, `لنبدأ بموقف من الواقع`) },
+    { t: 'h', text: T(`Read the three ratios in a right triangle`, `اقرأ النسب الثلاث في المثلث القائم`) },
+    { t: 'p', text: T(`Choose an acute angle $θ$. The **opposite** leg is across from $θ$, the **adjacent** leg touches $θ$, and the **hypotenuse** is across from the right angle. In the picture their lengths are $a$, $b$, and $c$.`,
+      `اختر زاوية حادّة $θ$. الضلع **المقابل** يقع أمام $θ$، والضلع **المجاور** يلامسها، و**الوتر** يقابل الزاوية القائمة. في الرسم أطوالها هي $a$ و$b$ و$c$، بالترتيب.`) },
+    { t: 'visual', kind: 'trig-ratio-triangle',
+      caption: T(`The purple side is opposite $θ$, the green side is adjacent to $θ$, and the side across from the right angle is the hypotenuse.`,
+        `الضلع البنفسجي مقابل للزاوية $θ$، والأخضر مجاور لها، والضلع المقابل للزاوية القائمة هو الوتر.`) },
+    { t: 'def', text: T(`For an acute angle, each trigonometric function is a **ratio of two side lengths**. **Sine** is opposite over hypotenuse, **cosine** is adjacent over hypotenuse, and **tangent** is opposite over adjacent.`,
+      `للزاوية الحادّة، كل دالة مثلثية هي **نسبة بين طولَي ضلعين**. **الجيب** هو المقابل على الوتر، و**جيب التمام** هو المجاور على الوتر، و**الظل** هو المقابل على المجاور.`) },
+    { t: 'eq', tex: `sin θ = [[a|c]]        cos θ = [[b|c]]        tan θ = [[a|b]]` },
+    { t: 'p', text: T(`Enlarge the triangle while keeping $θ$ fixed. Every side length is multiplied by the same factor, so the ratios stay the same. For example, $[[3|5]] = [[6|10]]$. That is why each ratio depends on the angle.`,
+      `كبّر المثلث مع تثبيت $θ$. يُضرب طول كل ضلع في العامل نفسه، فتبقى النسب كما هي. مثلاً، $[[3|5]] = [[6|10]]$. لهذا تعتمد كل نسبة على الزاوية.`) },
+    { t: 'h', text: T(`Quick check. Choose the ratio`, `اختبر نفسك واختر النسبة`) },
+    { t: 'mcq', inlinePractice: true, q: T(`Which ratio gives the sine of $θ$?`, `أيّ نسبة تعطي جيب الزاوية $θ$؟`),
+      options: [T(`$[[opposite|hypotenuse]]$`, `$[[المقابل|الوتر]]$`), T(`$[[adjacent|hypotenuse]]$`, `$[[المجاور|الوتر]]$`), T(`$[[opposite|adjacent]]$`, `$[[المقابل|المجاور]]$`)],
+      answer: 0, explain: T(`Sine compares the side across from $θ$ with the hypotenuse, so $sin θ = [[a|c]]$.`,
+        `يقارن الجيب الضلع المقابل لـ $θ$ بالوتر، لذا $sin θ = [[a|c]]$.`) },
+    { t: 'mcq', inlinePractice: true, q: T(`Which ratio gives the cosine of $θ$?`, `أيّ نسبة تعطي جيب تمام الزاوية $θ$؟`),
+      options: [T(`$[[adjacent|hypotenuse]]$`, `$[[المجاور|الوتر]]$`), T(`$[[opposite|hypotenuse]]$`, `$[[المقابل|الوتر]]$`), T(`$[[hypotenuse|adjacent]]$`, `$[[الوتر|المجاور]]$`)],
+      answer: 0, explain: T(`Cosine compares the leg touching $θ$ with the hypotenuse, so $cos θ = [[b|c]]$.`,
+        `يقارن جيب التمام الضلع القائم الملاصق لـ $θ$ بالوتر، لذا $cos θ = [[b|c]]$.`) },
+    { t: 'mcq', inlinePractice: true, q: T(`Which ratio gives the tangent of $θ$?`, `أيّ نسبة تعطي ظل الزاوية $θ$؟`),
+      options: [T(`$[[opposite|adjacent]]$`, `$[[المقابل|المجاور]]$`), T(`$[[adjacent|opposite]]$`, `$[[المجاور|المقابل]]$`), T(`$[[opposite|hypotenuse]]$`, `$[[المقابل|الوتر]]$`)],
+      answer: 0, explain: T(`Tangent compares the two legs, with the opposite leg on top, so $tan θ = [[a|b]]$.`,
+        `يقارن الظل بين الضلعين القائمين، ويكون المقابل في البسط، لذا $tan θ = [[a|b]]$.`) },
+    { t: 'h', text: T(`Why do the two squares add to 1?`, `لماذا يساوي مجموع المربعين ١؟`) },
+    { t: 'proof', title: T(`Pythagoras gives $sin²θ + cos²θ = 1$`, `من فيثاغورس نحصل على $sin²θ + cos²θ = 1$`), steps: [
+      T(`Look at the labeled triangle above. By Pythagoras, the square on the opposite side plus the square on the adjacent side equals the square on the hypotenuse, so $a²+b²=c²$.`,
+        `انظر إلى المثلث المرسوم أعلاه. بحسب فيثاغورس، مجموع مربّعي طولي الضلعين المقابل والمجاور يساوي مربّع طول الوتر، أي $a²+b²=c²$.`),
+      T(`Divide every term by the square of the hypotenuse, $c²$. This gives $([[a|c]])² + ([[b|c]])² = 1$.`,
+        `اقسم كل حد على مربّع طول الوتر $c²$، فتحصل على $([[a|c]])² + ([[b|c]])² = 1$.`),
+      T(`Replace $[[a|c]]$ with $sin θ$ and $[[b|c]]$ with $cos θ$. So $sin²θ + cos²θ = 1$. The square applies to each ratio.`,
+        `عوّض عن $[[a|c]]$ بـ $sin θ$ وعن $[[b|c]]$ بـ $cos θ$، فينتج $sin²θ + cos²θ = 1$. التربيع هنا للنسبة نفسها.`) ] },
+    { t: 'h', text: T(`From the triangle to the unit circle`, `من المثلث إلى دائرة الوحدة`) },
+    { t: 'p', text: T(`Scale the right triangle until its hypotenuse is 1. Place $θ$ at the origin with the adjacent leg on the positive horizontal axis. The endpoint now has coordinates $(cos θ, sin θ)$, because dividing both legs by 1 gives their lengths. Measure a turn from the positive horizontal axis, counterclockwise for positive angles. This extends the same coordinate rule to any angle. Left and below the centre give negative coordinates. Pythagoras still gives $x²+y²=1$ because every point is 1 unit from the centre. Tangent is $[[sin θ|cos θ]]$ wherever $cos θ ≠ 0$.`,
+      `غيّر حجم المثلث القائم حتى يصبح وتره ١. ضع $θ$ عند نقطة الأصل والضلع المجاور على المحور الأفقي الموجب. تصبح إحداثيات الطرف $(cos θ, sin θ)$ لأن قسمة طول كل ضلع على ١ تعطي طوله نفسه. قِس الدوران من المحور الأفقي الموجب. الدوران عكس عقارب الساعة يعطي زاوية موجبة. هكذا تمتدّ قاعدة الإحداثيات لأي زاوية. يكون الإحداثي سالباً إلى يسار المركز أو تحته بحسب المحور. وتبقى علاقة فيثاغورس $x²+y²=1$ صحيحة لأن كل نقطة تبعد وحدة واحدة عن المركز. والظل يساوي $[[sin θ|cos θ]]$ حيث $cos θ ≠ 0$.`) },
+    { t: 'h', text: T(`A real situation. Height on a Ferris wheel`, `موقف من الواقع. الارتفاع على العجلة الدوّارة`) },
     { t: 'model', title: T(`Riding a Ferris wheel`, `ركوب العجلة الدوّارة`), text: T(`A Ferris wheel has radius 10 m and its centre is 12 m above the ground. You start level with the centre, on the right, and the wheel turns anticlockwise. How high are you after the wheel has turned 30°, 90°, 180°, …?`,
       `عجلة دوّارة نصف قطرها ١٠ أمتار، ومركزها على ارتفاع ١٢ متراً عن الأرض. تبدأ في مستوى المركز على الجهة اليمنى، وتدور العجلة عكس اتجاه عقارب الساعة. كم يكون ارتفاعك بعد أن تدور العجلة $30°$ و $90°$ و $180°$ …؟`) },
     { t: 'table', head: [T(`Angle turned`, `زاوية الدوران`), T(`Height above centre`, `الارتفاع فوق المركز`), T(`Height above ground`, `الارتفاع عن الأرض`)],
@@ -1057,13 +1092,6 @@ const LESSONS = [
     { t: 'p', text: T(`Imagine a point moving around a circle of radius 1. Its height above the centre rises and falls, again and again. Plot that height against the angle and you get a wave: the sine curve. Press play and watch.`,
                       `تخيّل نقطة تتحرك على دائرة نصف قطرها ١. يرتفع بعدها عن المركز وينخفض مرة بعد مرة. إذا رسمت هذا الارتفاع مقابل الزاوية حصلت على موجة هي منحنى الجيب. اضغط تشغيل وراقب.`) },
     { t: 'widget', w: 'unitcircle', standardAngles: true },
-    { t: 'def', text: T(`On the unit circle, the point reached by turning an angle $θ$ anticlockwise from the positive x-axis has coordinates $(\\cos θ, \\sin θ)$. Where $\\cos θ ≠ 0$, $\\tan θ = [[\\sin θ|\\cos θ]]$.`,
-                        `على دائرة الوحدة، النقطة التي نصل إليها بالدوران بزاوية $θ$ عكس اتجاه عقارب الساعة بدءاً من الاتجاه الموجب للمحور السيني إحداثياتها $(\\cos θ, \\sin θ)$. وحيث $\\cos θ ≠ 0$ يكون $\\tan θ = [[\\sin θ|\\cos θ]]$.`) },
-    { t: 'p', text: T(`For an acute angle in a right triangle this agrees with the familiar ratios: $\\sin θ = [[opposite|hypotenuse]]$ and $\\cos θ = [[adjacent|hypotenuse]]$. The circle definition extends them to every angle, including angles larger than 90° and negative angles.`,
-                      `في الزاوية الحادة من المثلث القائم يتفق هذا التعريف مع النسب المعروفة: $\\sin θ = [[المقابل|الوتر]]$ و $\\cos θ = [[المجاور|الوتر]]$. أما تعريف الدائرة فيمدّهما إلى كل الزوايا، بما فيها الزوايا الأكبر من $90°$ والزوايا السالبة.`) },
-    { t: 'why', text: T(`The point $(\\cos θ, \\sin θ)$ is at distance 1 from the centre. Its horizontal and vertical distances form a right triangle with hypotenuse 1, so by Pythagoras $\\cos²θ + \\sin²θ = 1$ for every angle.`,
-                        `النقطة $(\\cos θ, \\sin θ)$ تبعد ١ عن المركز، وبُعداها الأفقي والرأسي يكوّنان مثلثاً قائماً وتره ١، لذا وفق نظرية فيثاغورس يكون $\\cos²θ + \\sin²θ = 1$ لكل زاوية.`) },
-    { t: 'eq', tex: `sin²θ + cos²θ = 1        360° = 2π rad` },
     { t: 'p', text: T(`**Radians.** An angle in radians is the length of arc it cuts on the unit circle. A full turn is $2π$, so the sine wave repeats every $2π$: its **period**.`,
                       `**الراديان.** قياس الزاوية بالراديان هو طول القوس الذي تقطعه على دائرة الوحدة. الدورة الكاملة تساوي $2π$، لذا تتكرر موجة الجيب كل $2π$، وهذا هو **دَورها**.`) },
     { t: 'example', title: T(`Why $\\sin 30° = [[1|2]]$`, `لماذا $\\sin 30° = [[1|2]]$`), steps: [
@@ -1089,8 +1117,10 @@ const LESSONS = [
     { t: 'num', q: T(`If $θ$ is acute and $\\sin θ = 0.6$, what is $\\cos θ$?`, `إذا كانت $θ$ حادة و $\\sin θ = 0.6$، فما قيمة $\\cos θ$؟`), answer: 0.8, tol: 0.001,
       solution: T(`$\\cos θ = √(1 − 0.36) = √0.64 = 0.8$ (positive because $θ$ is acute).`, `$\\cos θ = √(1 − 0.36) = √0.64 = 0.8$ (موجب لأن $θ$ حادة).`) },
     { t: 'summary', items: [
+      T(`In a right triangle, sine is opposite over hypotenuse, cosine is adjacent over hypotenuse, and tangent is opposite over adjacent.`,
+        `في المثلث القائم، الجيب هو المقابل على الوتر، وجيب التمام هو المجاور على الوتر، والظل هو المقابل على المجاور.`),
       T(`$(\\cos θ, \\sin θ)$ is the point on the unit circle at angle $θ$.`, `$(\\cos θ, \\sin θ)$ هي النقطة على دائرة الوحدة عند الزاوية $θ$.`),
-      T(`$\\sin²θ + \\cos²θ = 1$ is Pythagoras on the unit circle.`, `العلاقة $\\sin²θ + \\cos²θ = 1$ هي نظرية فيثاغورس على دائرة الوحدة.`),
+      T(`$\\sin²θ + \\cos²θ = 1$ comes from dividing the Pythagorean equation by the square of the hypotenuse.`, `العلاقة $\\sin²θ + \\cos²θ = 1$ تنتج من قسمة معادلة فيثاغورس على مربّع طول الوتر.`),
       T(`Sine and cosine repeat every $2π$ radians (360°), which makes them the language of waves.`, `يتكرر الجيب وجيب التمام كل $2π$ راديان ($360°$)، ولذلك هما لغة الموجات.`) ] }
   ],
   refs: [
@@ -5936,7 +5966,7 @@ addBlocks('right-triangle-ratios', [{ at: 'why', blocks: [
 addBlocks('sine-cosine-rules', [{ at: 'why', blocks: [
   { t: 'visual', kind: 'pythag', a: 3, b: 4, dur: 2600,
     caption: T(`When the angle is 90°, $\\cos 90° = 0$ and the cosine rule $c^2 = a^2 + b^2 − 2ab\\cos C$ becomes Pythagoras. The extra term corrects for angles that are not right.`, `عندما تكون الزاوية 90° يكون $\\cos 90° = 0$ وتصبح قاعدة جيب التمام $c^2 = a^2 + b^2 − 2ab\\cos C$ هي فيثاغورس. والحد الإضافي يصحّح للزوايا غير القائمة.`) } ] }]);
-addBlocks('trigonometric-functions', [{ at: 'def', blocks: [
+addBlocks('trigonometric-functions', [{ at: 'widget', blocks: [
   { t: 'visual', kind: 'fn', xr: [0, 2 * Math.PI], yr: [-1.3, 1.3], xstep: Math.PI / 2, ystep: 0.5, xfmt: 'pi', curves: [{ f: 'sin(x)', color: '#e11d48', label: 'sin x', lx: 1.6 }, { f: 'cos(x)', color: '#0d9488', label: 'cos x', lx: 0.25 }],
     caption: T(`As the point goes round the unit circle, its height traces $\\sin x$ and its horizontal position traces $\\cos x$: the same wave shifted by a quarter turn.`, `بينما تدور النقطة على دائرة الوحدة، يرسم ارتفاعها $\\sin x$ ويرسم موضعها الأفقي $\\cos x$: الموجة نفسها مزاحة بربع دورة.`) } ] }]);
 addBlocks('trig-identities', [{ at: 'why', blocks: [
@@ -7152,7 +7182,7 @@ function renderLesson(slug, topic) {
   let practiceShown = false;
   const blocks = ls.blocks.map((b, k) => {
     let pre = '';
-    if ((b.t === 'mcq' || b.t === 'num') && !practiceShown) { practiceShown = true; pre = `<h2>${esc(t('ls.practice'))}</h2>`; }
+    if ((b.t === 'mcq' || b.t === 'num') && !b.inlinePractice && !practiceShown) { practiceShown = true; pre = `<h2>${esc(t('ls.practice'))}</h2>`; }
     return pre + blockHTML(b, slug + ':' + k);
   }).join('');
   const prev = roadmap[i - 1], next = i >= 0 ? roadmap[i + 1] : undefined;
@@ -7362,6 +7392,7 @@ function visualSVG(b, prog = 1) {
     case 'unit-grid': return vUnitGrid(b, P);
     case 'triangle-match': return vTriangleMatch(b, P);
     case 'fn': return vFn(b, P);
+    case 'trig-ratio-triangle': return trigRatioTriangle();
     case 'orange-groups': return vOrangeGroups(P);
     case 'real-world-scene': return vRealWorldScene(b, P);
     case 'message-tree': return vMessageTree(P);
