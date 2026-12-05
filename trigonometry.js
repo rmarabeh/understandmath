@@ -40,17 +40,20 @@ function trigCircle(cx, cy, radius, angle, projections = false) {
 
 Object.assign(CEX, {
   'right-triangle-ratios': {
-    guide: T('Scale the 3–4–5 triangle. From θ, the vertical side is opposite and the horizontal side is adjacent.',
-      'غيّر حجم المثلث ذي الأضلاع ٣ و٤ و٥. بالنسبة إلى θ، الضلع الرأسي هو المقابل والأفقي هو المجاور.'),
+    guide: T('Read the three side labels from θ. Then change the scale and compare what happens to the lengths and to their ratios.',
+      'اقرأ أسماء الأضلاع الثلاثة بالنسبة إلى θ. ثم غيّر حجم المثلث وقارن ما يحدث للأطوال والنسب بينها.'),
     controls: [[T('Scale factor', 'عامل التكبير'), 0.5, 2, 0.25, 1]],
     draw: ([scale]) => {
       const a = [70, 134], b = [70 + 72 * scale, 134], c = [b[0], 134 - 54 * scale];
       const rightAngle = `<path d="M${b[0] - 8} 134 v-8 h8" fill="none" stroke="currentColor"/>`;
+      const adjacent = `${L(T('Adjacent', 'المجاور'))} · ${4 * scale}`;
+      const opposite = `${L(T('Opposite', 'المقابل'))} · ${3 * scale}`;
+      const hypotenuse = `${L(T('Hypotenuse', 'الوتر'))} · ${5 * scale}`;
       return [
         trigLine(a, b, trigPrimary, 3) + trigLine(b, c, trigAccent, 3) + trigLine(a, c) + rightAngle +
-        trigText([a[0] + 20, 130], 'θ') + trigText([(a[0] + b[0]) / 2, 151], String(4 * scale)) +
-        trigText([b[0] + 18, (b[1] + c[1]) / 2], String(3 * scale)) +
-        trigText([(a[0] + c[0]) / 2, (a[1] + c[1]) / 2 - 9], String(5 * scale)),
+        trigText([a[0] + 17, 131], 'θ') + trigText([(a[0] + b[0]) / 2, 151], adjacent, trigPrimary) +
+        trigText([b[0] + 49, (b[1] + c[1]) / 2 + 4], opposite, trigAccent) +
+        trigText([(a[0] + c[0]) / 2 - 8, (a[1] + c[1]) / 2 - 12], hypotenuse),
         `sin θ = ${3 * scale}/${5 * scale} = 0.6 · cos θ = 0.8 · tan θ = 0.75`
       ];
     }
