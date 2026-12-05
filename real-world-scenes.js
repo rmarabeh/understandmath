@@ -81,11 +81,6 @@ const realWorldScenes = {
     scenePanel('💱', 'Convert to riyals', 'حوّل إلى الريال', '×3.64'),
     scenePanel('🧾', 'Add tax', 'أضف الضريبة', '×1.05')
   ],
-  'right-triangle-ratios': [
-    scenePanel('☀️', 'Same sun angle', 'زاوية الشمس نفسها'),
-    scenePanel('📏', 'Stick and its shadow', 'العصا وظلّها', '1 m → 1.5 m'),
-    scenePanel('🌳', 'Tree and its shadow', 'الشجرة وظلّها', '? m → 12 m')
-  ],
   'trig-identities': [
     scenePanel('🚗', 'Original direction', 'الاتجاه الأصلي', '30°'),
     scenePanel('↻', 'Turn again', 'استدر مرة أخرى', '+45°'),
@@ -370,6 +365,11 @@ const realWorldScenes = {
 };
 
 const illustratedOpenings = {
+  'right-triangle-ratios': {
+    kind: 'shadow-triangles', dur: 2400,
+    caption: T('Both objects stand at right angles to the ground and the sun rays are parallel, so the two triangles have the same shape. Each shadow forms the horizontal leg. The drawings use different scales so the shorter triangle is easy to see.',
+      'العمود والشجرة عموديان على الأرض وأشعة الشمس متوازية، لذلك فالمثلثان متشابهان. ويمثّل الظلّ الضلع الأفقي في كل مثلث. رُسم المثلثان بمقياسين مختلفين كي تظهر تفاصيل المثلث الأصغر.')
+  },
   fractions: {
     kind: 'pizza-sharing', dur: 2600,
     caption: T('Cut each of the three pizzas into four equal slices. Each friend gets one slice from each pizza, making three quarters of a pizza.',
@@ -642,4 +642,32 @@ function vMatchstickSquares(P) {
     svg += vText(cx, 116, 1 + 3 * count, 'var(--ink)', 22) + '</g>';
   }
   return { h: 135, svg };
+}
+
+function vShadowTriangles(P) {
+  const ground = 187, ray = 'var(--predict-ink)', shadow = 'var(--primary-text)';
+  const diagrams = [
+    { x: 85, height: 84, title: T('Pole', 'العمود'), rise: T('1 m', '١ م'), run: T('Shadow · 1.5 m', 'الظل · ١٫٥ م') },
+    { x: 329, height: 130, title: T('Tree', 'الشجرة'), rise: T('? m', '؟ م'), run: T('Shadow · 12 m', 'الظل · ١٢ م'), tree: true }
+  ];
+  const svg = diagrams.map(({ x, height, title, rise, run, tree }) => {
+    const tip = x + 1.5 * height, top = ground - height;
+    const p = vPhase(P, .2, .8);
+    return `<path d="M${x} ${top} V${ground} H${tip} Z" fill="var(--predict-bg)"/>
+      <path d="M${x - 25} ${ground} H${tip + 25}" stroke="var(--muted)" stroke-width="2"/>
+      ${tree ? `<path d="M${x} ${top} Q${x - 50} ${top + 14} ${x - 36} ${top + 55}
+          Q${x} ${top + 76} ${x + 34} ${top + 54} Q${x + 48} ${top + 17} ${x} ${top}Z" fill="#059669" opacity=".35"/>` : ''}
+      <path d="M${x} ${top} V${ground}" stroke="var(--ink)" stroke-width="${tree ? 7 : 4}"/>
+      <path d="M${x} ${ground} H${tip}" stroke="${shadow}" stroke-width="5"/>
+      <path d="M${x} ${top} L${tip} ${ground}" stroke="${ray}" stroke-width="3" pathLength="1"
+        stroke-dasharray="1" stroke-dashoffset="${1 - p}"/>
+      <path d="M${x} ${ground - 13} h13 v13" fill="none" stroke="var(--ink)" stroke-width="2"/>
+      <path d="M${tip - 31} ${ground} A31 31 0 0 1 ${tip - 25.8} ${ground - 17.2}"
+        fill="none" stroke="${ray}" stroke-width="3" opacity="${p}"/>
+      ${vText(tip - 46, ground - 8, 'θ', ray, 21)}
+      ${vText(x, top - 16, title, 'var(--ink)', 23)}
+      ${vText(x - 16, (top + ground) / 2 + 4, rise, 'var(--ink)', 23, 'end')}
+      ${vText((x + tip) / 2, ground + 32, run, shadow, 23)}`;
+  }).join('');
+  return { h: 237, svg };
 }

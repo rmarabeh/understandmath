@@ -229,7 +229,17 @@ LESSONS.push(
       [T('Morning', 'صباحاً'), '12', '8', '20'],
       [T('Afternoon', 'بعد الظهر'), '6', '14', '20'],
       [T('Total', 'المجموع'), '18', '22', '40'] ] },
-    { t: 'example', title: T('Same numerator, different groups', 'البسط نفسه ومجموعتان مختلفتان'), steps: [
+    { t: 'example', title: T('Same numerator, different groups', 'البسط نفسه ومجموعتان مختلفتان'),
+      intro: T('Choose one of the 40 museum visitors at random. Compare the chance of a morning visitor who chose sketching with the chance of sketching given a morning visit.',
+        'اختر زائراً عشوائياً من بين زوار المتحف الأربعين. قارن احتمال اختيار زائر حضر صباحاً واختار الرسم باحتمال اختيار الرسم بشرط الحضور صباحاً.'),
+      figure: { kind: 'probability-tree', start: T('Visitor', 'زائر'), stages: [T('Visit time', 'وقت الزيارة'), T('Activity', 'النشاط')],
+        children: [
+          { label: T('Morning', 'صباحاً'), chance: [20, 40], next: [{ label: T('Sketching', 'الرسم'), chance: [12, 20], highlight: true }, { label: T('Puzzles', 'الألغاز'), chance: [8, 20] }] },
+          { label: T('Afternoon', 'بعد الظهر'), chance: [20, 40], next: [{ label: T('Sketching', 'الرسم'), chance: [6, 20] }, { label: T('Puzzles', 'الألغاز'), chance: [14, 20] }] }
+        ],
+        caption: T('Start at the root for a joint probability. Given a morning visit, start at the morning node and read the sketching branch directly.',
+          'لإيجاد احتمال تحقق الحدثين، ابدأ من أول الشجرة. إذا عرفت أن الزيارة صباحية، فابدأ من عقدة الصباح واقرأ احتمال الرسم على الفرع مباشرة.') },
+      steps: [
       T('Choose from all 40 visitors. The chance of a morning visitor who chose sketching is $[[12|40]]=30%$.',
         'اختر من بين الزوار الأربعين. احتمال اختيار زائر حضر صباحاً واختار الرسم هو $[[12|40]]=30%$.'),
       T('Now choose from only the 20 morning visitors. The chance of sketching is $[[12|20]]=60%$. The condition sets the denominator.',
