@@ -268,6 +268,7 @@ details.proof ol{margin:10px 0 0}
 .wctl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .seg button{border:0;background:var(--card);padding:8px 12px;font-size:14px}
+.wave-angle-picks .seg{flex-wrap:wrap}
 .seg button[aria-pressed=true]{background:var(--btn);color:#fff}
 .steps{font-family:"Cambria Math",Georgia,serif;text-align:center;font-size:18px;line-height:2}
 @media(max-width:700px){.applist,.opts,.wrongright{grid-template-columns:1fr}.lesson p,.lesson li{font-size:16px}}
@@ -1055,7 +1056,7 @@ const LESSONS = [
     { t: 'h', text: T(`A point going round`, `نقطة تدور`) },
     { t: 'p', text: T(`Imagine a point moving around a circle of radius 1. Its height above the centre rises and falls, again and again. Plot that height against the angle and you get a wave: the sine curve. Press play and watch.`,
                       `تخيّل نقطة تتحرك على دائرة نصف قطرها ١. يرتفع بعدها عن المركز وينخفض مرة بعد مرة. إذا رسمت هذا الارتفاع مقابل الزاوية حصلت على موجة هي منحنى الجيب. اضغط تشغيل وراقب.`) },
-    { t: 'widget', w: 'unitcircle' },
+    { t: 'widget', w: 'unitcircle', standardAngles: true },
     { t: 'def', text: T(`On the unit circle, the point reached by turning an angle $θ$ anticlockwise from the positive x-axis has coordinates $(\\cos θ, \\sin θ)$. Where $\\cos θ ≠ 0$, $\\tan θ = [[\\sin θ|\\cos θ]]$.`,
                         `على دائرة الوحدة، النقطة التي نصل إليها بالدوران بزاوية $θ$ عكس اتجاه عقارب الساعة بدءاً من الاتجاه الموجب للمحور السيني إحداثياتها $(\\cos θ, \\sin θ)$. وحيث $\\cos θ ≠ 0$ يكون $\\tan θ = [[\\sin θ|\\cos θ]]$.`) },
     { t: 'p', text: T(`For an acute angle in a right triangle this agrees with the familiar ratios: $\\sin θ = [[opposite|hypotenuse]]$ and $\\cos θ = [[adjacent|hypotenuse]]$. The circle definition extends them to every angle, including angles larger than 90° and negative angles.`,
@@ -7756,8 +7757,9 @@ function mountWidget(el) {
   WSTATE[key] = WSTATE[key] || { ...w.defaults };
   const st = WSTATE[key];
   const uid = key.replace(/[^a-z0-9]/gi, '_');
-  el.innerHTML = `<div class="wspeed">${speedCtl()}</div><h3>${esc(t(w.title))}</h3><div class="predict"><b>${esc(t('predict'))}</b><span>${rich(t(w.predict))}</span></div>` + w.build(st, uid);
-  const redraw = () => w.draw(el, st, uid);
+  const block = lessonForKey(key);
+  el.innerHTML = `<div class="wspeed">${speedCtl()}</div><h3>${esc(t(w.title))}</h3><div class="predict"><b>${esc(t('predict'))}</b><span>${rich(t(w.predict))}</span></div>` + w.build(st, uid, block);
+  const redraw = () => w.draw(el, st, uid, block);
   el.addEventListener('input', e => { const n = e.target.dataset.k; if (n) { st[n] = +e.target.value; redraw(); } });
   el.addEventListener('click', e => { const b = e.target.closest('[data-act]'); if (b) { w.act && w.act(b.dataset.act, b.dataset.v, st, el, redraw); redraw(); } });
   redraw();
@@ -8536,14 +8538,27 @@ const WAVE_MARKERS = [
   { angle: 45, color: '#2563eb', circleLabel: [12, -7], waveLabel: [0, -25] },
   { angle: 69, color: '#b45309', circleLabel: [4, -13], waveLabel: [12, -15] }
 ];
+const STANDARD_WAVE_MARKERS = [
+  0, 30, 45, 60, 90, 120, 135, 150, 180, 210, 225, 240, 270, 300, 315, 330, 360
+].map(angle => {
+  const remainder = angle % 180;
+  const reference = Math.min(remainder, 180 - remainder);
+  const color = { 0: '#db2777', 30: '#0d9488', 45: '#2563eb', 60: '#b45309', 90: '#7c3aed' }[reference];
+  const theta = angle * Math.PI / 180;
+  return {
+    angle, color,
+    circleLabel: [19 * Math.cos(theta), 4 - 19 * Math.sin(theta)],
+    waveLabel: [0, angle > 180 ? 19 : -12]
+  };
+});
 WIDGETS.unitcircle = {
   title: 'wu.title', predict: 'wu.predict', defaults: { deg: 30, playing: false, speed: 1 },
-  build: st => `<svg viewBox="0 0 640 270" role="img" data-svg></svg><div class="steps" data-res aria-live="off"></div>
+  build: (st, uid, { standardAngles }) => `<svg viewBox="0 0 ${standardAngles ? "655 288" : "640 270"}" role="img" data-svg></svg><div class="steps" data-res aria-live="off"></div>
     <div class="wctl"><button type="button" class="btn" data-act="play">${esc(t('wu.play'))}</button>
     <button type="button" class="btn outline" data-act="restart">${esc(t('wu.restart'))}</button>
     <span class="tag">${esc(t('wu.speed'))}</span>${seg('speed', [['0.5', '½×'], ['1', '1×'], ['2', '2×']], st.speed)}</div>
     <p class="tag">${esc(t('wu.markers'))}</p>
-    <div class="wctl">${seg('markedAngle', WAVE_MARKERS.map(({ angle }) => [String(angle), angle + '°']), st.deg)}</div>
+    <div class="wctl${standardAngles ? " wave-angle-picks" : ""}">${seg('markedAngle', (standardAngles ? STANDARD_WAVE_MARKERS : WAVE_MARKERS).map(({ angle }) => [String(angle), angle + '°']), st.deg)}</div>
     ${slider('deg', t('wu.angle'), 0, 360, 1, st.deg)}`,
   act(a, v, st, el, redraw) {
     if (a === 'speed') st.speed = +v;
@@ -8564,7 +8579,7 @@ WIDGETS.unitcircle = {
       }
     }
   },
-  draw(el, st) {
+  draw(el, st, uid, { standardAngles }) {
     const d = st.deg, th = d * Math.PI / 180, cs = Math.cos(th), sn = Math.sin(th);
     const pb = el.querySelector('[data-act="play"]'); pb.textContent = t(st.playing ? 'wu.pause' : 'wu.play');
     setOut(el, 'deg', Math.round(d) + '°'); setSeg(el, 'speed', st.speed);
@@ -8573,7 +8588,7 @@ WIDGETS.unitcircle = {
     const px = cx + R * cs, py = cy - R * sn;
     let s = `<path d="M20 ${cy} H240 M${cx} 25 V245 M260 ${cy} H636" class="g-axis"/>`;
     s += `<circle cx="${cx}" cy="${cy}" r="${R}" fill="none" class="g-axis" stroke-width="1.5"/>`;
-    [90, 180, 270, 360].forEach(k => { s += `<path d="M${W(k)} ${cy - 4} V${cy + 4}" class="g-axis"/><text x="${W(k)}" y="${cy + 18}" font-size="11" text-anchor="middle" class="g-text">${k}°</text>`; });
+    if (!standardAngles) [90, 180, 270, 360].forEach(k => { s += `<path d="M${W(k)} ${cy - 4} V${cy + 4}" class="g-axis"/><text x="${W(k)}" y="${cy + 18}" font-size="11" text-anchor="middle" class="g-text">${k}°</text>`; });
     s += `<text x="${W(0) - 6}" y="${cy - R + 4}" font-size="11" text-anchor="end" class="g-text">1</text><text x="${W(0) - 6}" y="${cy + R + 4}" font-size="11" text-anchor="end" class="g-text">−1</text>`;
     let full = '', part = '';
     for (let k = 0; k <= 360; k += 2) full += `${k ? 'L' : 'M'}${W(k)} ${cy - R * Math.sin(k * Math.PI / 180)} `;
@@ -8587,17 +8602,24 @@ WIDGETS.unitcircle = {
     s += `<line x1="${cx}" y1="${cy}" x2="${px}" y2="${cy}" stroke="#0d9488" stroke-width="4"/>`;     // cosine: horizontal
     s += `<line x1="${px}" y1="${py}" x2="${W(d)}" y2="${py}" stroke="#9333ea" stroke-dasharray="4 4" opacity=".7"/>`;
     s += `<circle cx="${px}" cy="${py}" r="7" fill="none" stroke="#4f46e5" stroke-width="2"/><circle cx="${W(d)}" cy="${py}" r="7" fill="none" stroke="#9333ea" stroke-width="2"/>`;
-    for (const { angle, color, circleLabel, waveLabel } of WAVE_MARKERS) {
+    const markers = standardAngles ? STANDARD_WAVE_MARKERS : WAVE_MARKERS;
+    for (const { angle, color, circleLabel, waveLabel } of markers) {
       const theta = angle * Math.PI / 180;
       const y = cy - R * Math.sin(theta);
-      const labelPoint = (x, [dx, dy], graph) => `<g data-angle="${angle}" data-graph="${graph}">
+      const labelPoint = (x, [dx, dy], graph, label = angle + '°') => `<g data-angle="${angle}" data-graph="${graph}">
         <path d="M${x} ${y} L${x + dx} ${y + dy + (dy < 0 ? 3 : -11)}" stroke="${color}"/>
         <circle cx="${x}" cy="${y}" r="4" fill="${color}" stroke="var(--card)" stroke-width="1.2"/>
-        <text x="${x + dx}" y="${y + dy}" class="g-text" font-size="13" font-weight="bold" text-anchor="middle">${angle}°</text>
+        <text x="${x + dx}" y="${y + dy}" class="g-text" font-size="13" font-weight="bold" text-anchor="middle">${label}</text>
       </g>`;
-      s += labelPoint(cx + R * Math.cos(theta), circleLabel, 'circle') + labelPoint(W(angle), waveLabel, 'wave');
+      // A full turn returns to the same point on the circle but a different point on the wave.
+      if (standardAngles && angle === 0) {
+        s += labelPoint(cx + R, [1, -14], 'circle', '0° / 360°');
+      } else if (!standardAngles || angle !== 360) {
+        s += labelPoint(cx + R * Math.cos(theta), circleLabel, 'circle');
+      }
+      s += labelPoint(W(angle), waveLabel, 'wave');
     }
-    s += `<text x="${cx}" y="262" font-size="12" text-anchor="middle" fill="#0d9488" font-weight="bold">cos θ</text><text x="600" y="30" font-size="12" text-anchor="end" fill="#9333ea" font-weight="bold">y = sin θ</text>`;
+    s += `<text x="${cx}" y="${standardAngles ? 281 : 262}" font-size="12" text-anchor="middle" fill="#0d9488" font-weight="bold">cos θ</text><text x="600" y="30" font-size="12" text-anchor="end" fill="#9333ea" font-weight="bold">y = sin θ</text>`;
     const svg = el.querySelector('[data-svg]'); svg.innerHTML = s; svg.setAttribute('aria-label', t('wu.aria', { d: Math.round(d) }));
     const tan = Math.abs(cs) < 1e-9 ? t('wu.undef') : fmt(sn / cs, 3);
     el.querySelector('[data-res]').innerHTML = renderMath(`θ = ${fmt(d, 1)}° = ${fmt(th, 3)} rad`) + '<br>' +
