@@ -1,0 +1,245 @@
+{
+  "slug": "sequence-series-convergence",
+  "difficulty": "advanced",
+  "topic": 7,
+  "prereq": [
+    "sequences-recursion",
+    "series",
+    "limits-continuity"
+  ],
+  "related": [
+    "real-analysis",
+    "exponential-logarithmic"
+  ],
+  "title": {
+    "en": "Convergence of sequences and series",
+    "ar": "تقارب المتتاليات والمتسلسلات وتباعدها"
+  },
+  "definition": {
+    "en": "A **sequence** is an ordered list of terms. It converges if its terms eventually stay arbitrarily close to one finite number. A **series** adds the terms. It converges if the sequence of its partial sums approaches a finite number. Divergence means there is no finite limit.",
+    "ar": "**المتتالية** قائمة مرتّبة من الحدود. تتقارب إذا ظلت حدودها بعد حدّ معيّن قريبةً بقدر ما نريد من عدد منتهٍ واحد. أما **المتسلسلة** فهي جمع الحدود. تتقارب إذا اقتربت متتالية مجاميعها الجزئية من عدد منتهٍ. ويعني التباعد عدم وجود نهاية منتهية."
+  },
+  "question": {
+    "en": "If each piece you add gets tiny, will your total settle down?",
+    "ar": "إذا صغرت كل قطعة تضيفها، فهل يستقر المجموع؟"
+  },
+  "objectives": [
+    {
+      "en": "Distinguish the sequence of terms from the sequence of partial sums.",
+      "ar": "ميّز متتالية الحدود عن متتالية المجاميع الجزئية."
+    },
+    {
+      "en": "Recognize convergence, unbounded growth and oscillation on a graph.",
+      "ar": "ميّز في الرسم بين التقارب والنمو بلا حدّ والتذبذب."
+    },
+    {
+      "en": "Use the geometric-series rule and explain why the harmonic series diverges.",
+      "ar": "استخدم قاعدة المتسلسلة الهندسية وفسّر تباعد المتسلسلة التوافقية."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Two questions to ask",
+        "ar": "سؤالان مختلفان"
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "Look at the last item to understand a **sequence**. Look at the total so far to understand a **series**. If the terms are $a_1,a_2,…$, the $n$th partial sum is $S_n=a_1+a_2+⋯+a_n$. An infinite series has a sum $S$ when $S_n$ approaches $S$.",
+        "ar": "انظر إلى الحدّ الحالي لفهم **المتتالية**، وإلى المجموع حتى الآن لفهم **المتسلسلة**. إذا كانت الحدود $a_1,a_2,…$ فإن المجموع الجزئي رقم $n$ هو $S_n=a_1+a_2+⋯+a_n$. مجموع المتسلسلة اللانهائية هو $S$ عندما تقترب $S_n$ من $S$."
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Two ways to fill a measuring cup",
+        "ar": "طريقتان لملء كوب مدرّج"
+      },
+      "text": {
+        "en": "Imagine adding half a cup, then a quarter, then an eighth. Now compare that with adding one cup, then half a cup, then one third, and so on into a larger container. The portions in both recipes shrink towards zero. Do both totals settle?",
+        "ar": "تخيّل إضافة نصف كوب، ثم ربعه، ثم ثمنه. قارن ذلك بإضافة كوب، ثم نصف كوب، ثم ثلث كوب، وهكذا في وعاء أكبر. تصغر الإضافات في الحالتين حتى تقترب من الصفر. فهل يستقر المجموعان؟"
+      }
+    },
+    {
+      "t": "widget",
+      "w": "convergencePlot"
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "What makes the difference?",
+        "ar": "ما سبب الاختلاف؟"
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "If the totals approach $S$, then each new piece $a_n=S_n−S_{n−1}$ tends to $S−S=0$. This is a necessary condition. To decide whether a series with terms tending to zero actually converges, you need information about its partial sums or a convergence test.",
+        "ar": "إذا اقتربت المجاميع من $S$، فإن كل إضافة $a_n=S_n−S_{n−1}$ تقترب من $S−S=0$. هذا شرط لازم. وإذا اقتربت الحدود من الصفر، فنحتاج إلى معلومات عن المجاميع الجزئية أو إلى اختبار تقارب لحسم تقارب المتسلسلة."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "A geometric series reaches a limit",
+        "ar": "متسلسلة هندسية تقترب من نهاية"
+      },
+      "steps": [
+        {
+          "en": "For $1/2+1/4+1/8+⋯$, the gap between $S_n$ and 1 is $(1/2)^n$. After three terms, $S_3=7/8$ and the gap is $1/8$.",
+          "ar": "في $1/2+1/4+1/8+⋯$، الفجوة بين $S_n$ والعدد ١ هي $(1/2)^n$. بعد ثلاثة حدود $S_3=7/8$ والفجوة $1/8$."
+        },
+        {
+          "en": "Each step halves the gap, so the sum is 1. In general, $a+ar+ar²+⋯$ sums to $a/(1−r)$ when $|r|<1$. For $a≠0$ and $|r|≥1$, its terms do not tend to zero.",
+          "ar": "تنصّف كل خطوة الفجوة، لذا المجموع ١. عموماً مجموع $a+ar+ar²+⋯$ يساوي $a/(1−r)$ عندما $|r|<1$. أما إذا كان $a≠0$ و$|r|≥1$ فلا تقترب الحدود من الصفر."
+        }
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "The harmonic series keeps accumulating",
+        "ar": "تستمر المتسلسلة التوافقية في الازدياد"
+      },
+      "steps": [
+        {
+          "en": "In $1+1/2+1/3+⋯$, group the terms with denominators 3–4, 5–8, 9–16, and so on. The groups contain 2, 4, 8, … terms.",
+          "ar": "في $1+1/2+1/3+⋯$، جمّع الحدود ذات المقامات ٣–٤، ثم ٥–٨، ثم ٩–١٦، وهكذا. وتضمّ المجموعات ٢ ثم ٤ ثم ٨ حدود وهكذا."
+        },
+        {
+          "en": "Each group contributes at least a half. For example, the four terms with denominators 5 through 8 are each at least $1/8$. Infinitely many such groups make the partial sums unbounded.",
+          "ar": "تضيف كل مجموعة نصفاً على الأقل. فمثلاً، كل حد من الحدود الأربعة ذات المقامات من ٥ إلى ٨ لا يقل عن $1/8$. وعدد المجموعات غير منتهٍ، لذلك لا حدّ علوي للمجاميع الجزئية."
+        }
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Divergence can mean oscillation",
+        "ar": "قد يظهر التباعد على صورة تذبذب"
+      },
+      "steps": [
+        {
+          "en": "The series $1−1+1−1+⋯$ has running totals $1,0,1,0,…$. Two subsequences give different limits.",
+          "ar": "المجاميع الجزئية للمتسلسلة $1−1+1−1+⋯$ هي $1,0,1,0,…$. وتعطي المتتاليتان الجزئيتان نهايتين مختلفتين."
+        },
+        {
+          "en": "The totals remain bounded and still fail to approach one value. This is divergence by oscillation.",
+          "ar": "تبقى المجاميع محدودة لكنها لا تقترب من قيمة واحدة. هذا تباعد بالتذبذب."
+        }
+      ]
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "If $a_n$ approaches zero, the series converges.",
+        "ar": "إذا اقتربت $a_n$ من الصفر فالمتسلسلة متقاربة."
+      },
+      "right": {
+        "en": "A zero term limit is necessary for convergence.",
+        "ar": "نهاية الحدود الصفرية شرط لازم للتقارب."
+      },
+      "why": {
+        "en": "The harmonic series has zero term limit and divergent partial sums.",
+        "ar": "نهاية حدود المتسلسلة التوافقية صفر، ومجاميعها الجزئية متباعدة."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Repeated payments and reduced errors",
+            "ar": "دفعات متكررة وأخطاء متناقصة"
+          },
+          "text": {
+            "en": "If each contribution is a fixed fraction of the previous one, a geometric series can give the total over indefinitely many steps.",
+            "ar": "إذا كانت كل مساهمة جزءاً ثابتاً من سابقتها، يمكن للمتسلسلة الهندسية حساب المجموع على امتداد خطوات غير منتهية."
+          }
+        }
+      ]
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What happens to the terms and totals of $1+1/2+1/3+⋯$?",
+        "ar": "ماذا يحدث للحدود والمجاميع في $1+1/2+1/3+⋯$؟"
+      },
+      "explain": {
+        "en": "Grouping terms shows why each block adds at least a half.",
+        "ar": "يبيّن تجميع الحدود كيف تضيف كل مجموعة نصفاً على الأقل."
+      },
+      "options": [
+        {
+          "en": "The terms tend to zero, but the totals grow without bound.",
+          "ar": "الحدود تقترب من الصفر والمجاميع تزداد بلا حد."
+        },
+        {
+          "en": "Both tend to zero.",
+          "ar": "كلاهما يقترب من الصفر."
+        },
+        {
+          "en": "The totals alternate between zero and one.",
+          "ar": "تتناوب المجاميع بين الصفر والواحد."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find the infinite sum $3+1.5+0.75+⋯$.",
+        "ar": "أوجد مجموع $3+1.5+0.75+⋯$."
+      },
+      "answer": 6,
+      "tol": 0,
+      "solution": {
+        "en": "$3/(1−0.5)=6$.",
+        "ar": "$3/(1−0.5)=6$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "For $1−1+1−1+⋯$, find $S_4$.",
+        "ar": "للمتسلسلة $1−1+1−1+⋯$، أوجد $S_4$."
+      },
+      "answer": 0,
+      "tol": 0,
+      "solution": {
+        "en": "$1−1+1−1=0$.",
+        "ar": "$1−1+1−1=0$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Read the terms for sequence convergence. Read the partial sums for series convergence.",
+          "ar": "اقرأ الحدود لتقارب المتتالية، والمجاميع الجزئية لتقارب المتسلسلة."
+        },
+        {
+          "en": "A sequence can diverge by growing without bound or by oscillating.",
+          "ar": "قد تتباعد المتتالية بالنمو بلا حدّ أو بالتذبذب."
+        },
+        {
+          "en": "Terms approaching zero leave the convergence question open.",
+          "ar": "اقتراب الحدود من الصفر يترك مسألة تقارب المتسلسلة مفتوحة."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax: Sequences",
+      "url": "https://openstax.org/books/calculus-volume-2/pages/5-1-sequences"
+    },
+    {
+      "title": "OpenStax: Infinite Series",
+      "url": "https://openstax.org/books/calculus-volume-2/pages/5-2-infinite-series"
+    }
+  ]
+}

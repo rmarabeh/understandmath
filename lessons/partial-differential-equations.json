@@ -1,0 +1,260 @@
+{
+  "slug": "partial-differential-equations",
+  "difficulty": "university",
+  "topic": 5,
+  "prereq": [
+    "differential-equations",
+    "derivatives"
+  ],
+  "related": [
+    "waves-signals",
+    "dynamical-systems"
+  ],
+  "title": {
+    "en": "Partial differential equations",
+    "ar": "المعادلات التفاضلية الجزئية"
+  },
+  "definition": {
+    "en": "A **partial differential equation (PDE)** relates a function of two or more independent variables to its partial derivatives. A partial derivative measures change in one input while holding the other inputs fixed.",
+    "ar": "تربط **المعادلة التفاضلية الجزئية** دالةً لمتغيّرين مستقلّين أو أكثر بمشتقّاتها الجزئية. وتقيس المشتقة الجزئية التغيّر في مدخل واحد مع تثبيت المدخلات الأخرى."
+  },
+  "question": {
+    "en": "How does heat at one position depend on what is happening nearby?",
+    "ar": "كيف تتأثر حرارة موضع معيّن بما يحدث في المواضع المجاورة؟"
+  },
+  "objectives": [
+    {
+      "en": "Read ordinary and partial derivatives in context.",
+      "ar": "اقرأ المشتقات العادية والجزئية في سياقها."
+    },
+    {
+      "en": "Interpret the heat equation, its initial profile, and its end conditions.",
+      "ar": "فسّر معادلة الحرارة والتوزيع الابتدائي وشروط الطرفين."
+    },
+    {
+      "en": "Verify a candidate heat profile by differentiating it.",
+      "ar": "تحقّق من منحنى حرارة مقترح باشتقاقه."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with the independent variables",
+        "ar": "ابدأ بالمتغيّرات المستقلّة"
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A temperature reading at a single point can be a function $T(t)$ of time alone. Its derivative is ordinary. For an entire rod, $u(x,t)$ assigns a temperature to each position at each time. The notation $∂u/∂t$ means change in time at a fixed position, and $∂u/∂x$ means change along the rod at a fixed time.",
+        "ar": "يمكن تمثيل قراءة الحرارة في نقطة واحدة بدالة $T(t)$ للزمن وحده، ومشتقتها عادية. أما $u(x,t)$ فتعطي حرارة كل موضع من القضيب في كل لحظة. الرمز $∂u/∂t$ يعني التغيّر عبر الزمن عند موضع ثابت، و$∂u/∂x$ يعني التغيّر على طول القضيب عند زمن ثابت."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Question",
+          "ar": "السؤال"
+        },
+        {
+          "en": "Unknown function",
+          "ar": "الدالة المجهولة"
+        },
+        {
+          "en": "Equation type",
+          "ar": "نوع المعادلة"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "How does the temperature at one point change?",
+            "ar": "كيف تتغيّر الحرارة عند نقطة واحدة؟"
+          },
+          "$T(t)$",
+          {
+            "en": "ODE in time",
+            "ar": "معادلة عادية في الزمن"
+          }
+        ],
+        [
+          {
+            "en": "How does the rod’s temperature profile change?",
+            "ar": "كيف يتغيّر توزيع الحرارة على القضيب؟"
+          },
+          "$u(x,t)$",
+          {
+            "en": "PDE in position and time",
+            "ar": "معادلة جزئية في الموضع والزمن"
+          }
+        ]
+      ]
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "A warm rod with cold ends",
+        "ar": "قضيب دافئ وطرفاه باردان"
+      },
+      "text": {
+        "en": "A rod extends from $x=0$ to $x=1$. Its ends are held at temperature zero relative to a reference. It starts warmest in the middle. Move the time and position sliders to compare its temperature profiles.",
+        "ar": "يمتد قضيب من $x=0$ إلى $x=1$. يُثبَّت طرفاه عند درجة صفر بالنسبة إلى قيمة مرجعية. يكون منتصفه الأدفأ في البداية. حرّك مؤشّري الزمن والموضع وقارن منحنيات الحرارة."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "heatRod"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "In the one-dimensional heat equation, $u_t=κu_{xx}$ with $κ>0$. The second spatial derivative $u_{xx}$ measures how the spatial slope changes. At the top of a concave-down temperature hump, $u_{xx}$ is negative, so the temperature there falls.",
+        "ar": "في معادلة الحرارة أحادية البعد، $u_t=κu_{xx}$ حيث $κ>0$. تقيس المشتقة المكانية الثانية $u_{xx}$ كيف يتغيّر الميل على طول القضيب. وعند قمة منحنى مقعّر إلى الأسفل تكون $u_{xx}$ سالبة، فتنخفض الحرارة هناك."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Read the initial and boundary conditions",
+        "ar": "اقرأ الشروط الابتدائية والحدّية"
+      },
+      "steps": [
+        {
+          "en": "The initial condition $u(x,0)=sin(πx)$ describes every point of the rod at time zero. At the midpoint it gives 1.",
+          "ar": "يصف الشرط الابتدائي $u(x,0)=sin(πx)$ حرارة كل نقطة عند الزمن صفر. وعند المنتصف يعطي ١."
+        },
+        {
+          "en": "The boundary conditions $u(0,t)=u(1,t)=0$ describe the ends for every time. They tell the model what the rod is in contact with.",
+          "ar": "تصف الشروط الحدّية $u(0,t)=u(1,t)=0$ حرارة الطرفين في كل لحظة. وهي تخبر النموذج بما يلامس طرفَي القضيب."
+        }
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Check a solution of the heat equation",
+        "ar": "تحقّق من حلّ لمعادلة الحرارة"
+      },
+      "steps": [
+        {
+          "en": "In the interactive example, $κ=1$ and $u(x,t)=e^{−π²t}sin(πx)$. With $x$ fixed, differentiating in $t$ gives $u_t=−π²u$.",
+          "ar": "في المثال التفاعلي $κ=1$ و$u(x,t)=e^{−π²t}sin(πx)$. عند تثبيت $x$ والاشتقاق بالنسبة إلى $t$ نحصل على $u_t=−π²u$."
+        },
+        {
+          "en": "With $t$ fixed, two derivatives in $x$ give $u_{xx}=−π²u$. The equation, the initial profile and both end conditions are satisfied.",
+          "ar": "عند تثبيت $t$ والاشتقاق مرّتين بالنسبة إلى $x$ نحصل على $u_{xx}=−π²u$. وهكذا تتحقّق المعادلة والتوزيع الابتدائي وشرطا الطرفين."
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "For this particular sine-shaped profile, its height multiplier depends only on time. Writing $u(x,t)=a(t)sin(πx)$ gives the ODE $a′=−π²a$. This illustrates how an ODE can describe a single mode of a PDE.",
+        "ar": "لهذا التوزيع الجيبي بالذات، يعتمد معامل ارتفاعه على الزمن وحده. كتابة $u(x,t)=a(t)sin(πx)$ تعطي المعادلة العادية $a′=−π²a$. هكذا قد تصف معادلة عادية نمطاً واحداً من حلّ معادلة جزئية."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Any equation with a second derivative is partial.",
+        "ar": "كل معادلة فيها مشتقّة ثانية تكون جزئية."
+      },
+      "right": {
+        "en": "Look at the independent variables and the kind of differentiation.",
+        "ar": "انظر إلى المتغيّرات المستقلة ونوع الاشتقاق."
+      },
+      "why": {
+        "en": "The equation $y″=−y$ for $y(t)$ is a second-order ODE. The heat equation for $u(x,t)$ uses partial derivatives.",
+        "ar": "المعادلة $y″=−y$ للدالة $y(t)$ عادية من الرتبة الثانية. أما معادلة الحرارة للدالة $u(x,t)$ فتستخدم مشتقات جزئية."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Heat and waves",
+            "ar": "الحرارة والموجات"
+          },
+          "text": {
+            "en": "Heat diffusion and vibrations both depend on position and time. They use different equations because their rules for change differ.",
+            "ar": "يعتمد انتشار الحرارة والاهتزاز على الموضع والزمن. لكن معادلاتهما تختلف لأن قاعدة التغيّر مختلفة."
+          }
+        }
+      ]
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What stays fixed when calculating $∂u/∂t$?",
+        "ar": "ما الذي نثبّته عند حساب $∂u/∂t$؟"
+      },
+      "explain": {
+        "en": "The derivative compares temperatures over time at one position.",
+        "ar": "تقارن المشتقة درجات الحرارة عبر الزمن عند موضع واحد."
+      },
+      "options": [
+        {
+          "en": "Position x",
+          "ar": "الموضع x"
+        },
+        {
+          "en": "Time t",
+          "ar": "الزمن t"
+        },
+        {
+          "en": "Temperature u",
+          "ar": "درجة الحرارة u"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find $u(0.5,0)$ for the rod in the example.",
+        "ar": "أوجد $u(0.5,0)$ للقضيب في المثال."
+      },
+      "answer": 1,
+      "tol": 0,
+      "solution": {
+        "en": "The initial profile gives $sin(π/2)=1$.",
+        "ar": "يعطي التوزيع الابتدائي $sin(π/2)=1$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "The left end is held cold. What is $u(0,0.20)$?",
+        "ar": "يُثبَّت الطرف الأيسر عند درجة الصفر. ما $u(0,0.20)$؟"
+      },
+      "answer": 0,
+      "tol": 0,
+      "solution": {
+        "en": "The boundary condition sets $u(0,t)=0$ for every t.",
+        "ar": "يحدّد الشرط الحدّي $u(0,t)=0$ لكل t."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "An ODE uses one independent variable. A PDE takes partial derivatives of a function with multiple independent variables.",
+          "ar": "تستخدم المعادلة العادية متغيّراً مستقلاً واحداً. وتستخدم الجزئية مشتقات جزئية لدالة ذات عدة متغيّرات مستقلة."
+        },
+        {
+          "en": "Initial conditions describe the starting profile. Boundary conditions describe the ends through time.",
+          "ar": "تصف الشروط الابتدائية التوزيع عند البداية، وتصف الشروط الحدّية الطرفين عبر الزمن."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "J. Lebl: The heat equation",
+      "url": "https://www.jirka.org/diffyqs/html/heateq_section.html"
+    }
+  ]
+}
