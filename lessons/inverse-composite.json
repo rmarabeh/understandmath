@@ -336,6 +336,45 @@
       ]
     },
     {
+      "t": "h",
+      "text": {
+        "en": "Socks and shoes: undo in reverse order",
+        "ar": "الجوارب والحذاء: تراجع بالترتيب المعاكس"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Put on socks and then shoes. To return to the starting state, remove the shoes first. Now run the input through “add 3” and then “double”.",
+        "ar": "البس الجوارب ثم الحذاء. للعودة إلى البداية، اخلع الحذاء أولاً. والآن شغّل آلة الأعداد: أضف ٣ ثم ضاعف."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "reverseMachine"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "To undo $y=2(x+3)$, halve the output and then subtract 3. Each inverse reverses one step, starting with the most recent step.",
+        "ar": "لعكس $y=2(x+3)$، اقسم الناتج على ٢ ثم اطرح ٣. تعكس كل عملية خطوة واحدة بدءاً من الخطوة الأخيرة."
+      }
+    },
+    {
+      "q": {
+        "en": "The machine outputs 20. What was its input?",
+        "ar": "أعطت الآلة ناتجاً يساوي ٢٠. ما مدخلها؟"
+      },
+      "inlinePractice": true,
+      "t": "num",
+      "answer": 7,
+      "tol": 0,
+      "solution": {
+        "en": "Halve 20 to get 10, then subtract 3 to get 7.",
+        "ar": "اقسم ٢٠ على ٢ لتحصل على ١٠، ثم اطرح ٣ لتحصل على ٧."
+      }
+    },
+    {
       "t": "mcq",
       "q": {
         "en": "If $f(x) = x^2$ and $g(x) = x + 3$, what is $f(g(1))$?",
