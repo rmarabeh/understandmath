@@ -26,6 +26,54 @@
   ],
   "blocks": [
     {
+      "t": "h",
+      "text": {
+        "en": "Driving 120 km: two asymptotes",
+        "ar": "رحلة ١٢٠ كم وخطّا التقارب"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "At a constant speed $v$ km/h, the time to travel 120 km is $t=120/v$ hours. Try speeds 120, 60, 10, and 1.",
+        "ar": "عند سرعة ثابتة $v$ كم/س، زمن قطع ١٢٠ كم هو $t=120/v$ ساعة. جرّب السرعات ١٢٠ و٦٠ و١٠ و١."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "driveAsymptotes"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "As $v$ approaches 0 from above, $t$ grows without bound. As $v$ grows without bound, $t$ approaches 0 and stays positive. These are the vertical and horizontal asymptotes.",
+        "ar": "عندما تقترب $v$ من الصفر من جهة القيم الموجبة، يزيد $t$ بلا حدّ. وعندما تزيد $v$ بلا حدّ، يقترب $t$ من الصفر ويبقى موجباً. هذان هما خطّا التقارب الرأسي والأفقي."
+      }
+    },
+    {
+      "q": {
+        "en": "Can the model give zero hours at a finite positive speed?",
+        "ar": "هل يمكن أن يعطي النموذج صفر ساعة عند سرعة موجبة محدودة؟"
+      },
+      "inlinePractice": true,
+      "t": "mcq",
+      "answer": 0,
+      "explain": {
+        "en": "No. Dividing 120 by any finite positive speed gives a positive result.",
+        "ar": "لا. قسمة ١٢٠ على أي سرعة موجبة محدودة تعطي نتيجة موجبة."
+      },
+      "options": [
+        {
+          "en": "No",
+          "ar": "لا"
+        },
+        {
+          "en": "Yes",
+          "ar": "نعم"
+        }
+      ]
+    },
+    {
       "t": "model",
       "title": {
         "en": "Sharing a fixed cost",

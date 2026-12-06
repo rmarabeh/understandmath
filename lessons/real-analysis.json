@@ -461,6 +461,45 @@
       "stepDiagram": true
     },
     {
+      "t": "h",
+      "text": {
+        "en": "Is 0.999… really 1?",
+        "ar": "هل ٠٫٩٩٩… تساوي ١ حقاً؟"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Try to put a real number strictly between $0.999…$ and $1$. Before answering, inspect the gap for finite decimals 0.9, 0.99, and so on.",
+        "ar": "حاول وضع عدد حقيقي بين $0.999…$ و$1$ تماماً. قبل الإجابة، افحص الفجوة للأعداد العشرية المنتهية مثل ٠٫٩ و٠٫٩٩ وهكذا."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "decimalGap"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "After $n$ digits the gap is $10^{−n}$. This tends to zero, so the infinite decimal, defined as the limit of the finite decimals, equals 1.",
+        "ar": "بعد $n$ من الأرقام تكون الفجوة $10^{−n}$. تقترب من الصفر، لذا فإن العدد العشري غير المنتهي، المعرَّف بنهاية الأعداد المنتهية، يساوي ١."
+      }
+    },
+    {
+      "q": {
+        "en": "Since $1/3=0.333…$, multiplying both sides by 3 shows that $0.999…$ equals which number?",
+        "ar": "بما أن $1/3=0.333…$، فضرب الطرفين في ٣ يبيّن أن $0.999…$ يساوي أيّ عدد؟"
+      },
+      "inlinePractice": true,
+      "t": "num",
+      "answer": 1,
+      "tol": 0,
+      "solution": {
+        "en": "$3×(1/3)=1$, and $3×0.333…=0.999…$.",
+        "ar": "$3×(1/3)=1$، و$3×0.333…=0.999…$."
+      }
+    },
+    {
       "t": "mcq",
       "q": {
         "en": "What property guarantees a term above $L−ε$?",

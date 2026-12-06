@@ -734,6 +734,45 @@
       }
     },
     {
+      "t": "h",
+      "text": {
+        "en": "The guessing game: a logarithm counts doublings",
+        "ar": "لعبة التخمين: اللوغاريتم يعدّ المضاعفات"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The game chooses a secret integer from 1 to 1,000. Ask if it is at most the middle value. Each yes-or-no answer rules out roughly half the remaining integers.",
+        "ar": "تختار اللعبة عدداً صحيحاً سرّياً من ١ إلى ١٠٠٠. اسأل هل هو أقل من المنتصف أو يساويه. كل إجابة بنعم أو لا تستبعد نحو نصف الأعداد الباقية."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "guessHalves"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Ten binary answers distinguish up to $2^{10}=1024$ possibilities. A million choices need only 20 in the worst case. Round $log₂ N$ up to get the worst-case question count.",
+        "ar": "تميّز عشر إجابات ثنائية بين ما يصل إلى $2^{10}=1024$ احتمالاً. ومليون احتمال يحتاج إلى ٢٠ سؤالاً في أسوأ الحالات. قرّب $log₂ N$ إلى العدد الصحيح الأعلى لإيجاد عدد الأسئلة في أسوأ الحالات."
+      }
+    },
+    {
+      "q": {
+        "en": "How many yes-or-no questions suffice in the worst case for 64 possibilities?",
+        "ar": "كم سؤالاً بنعم أو لا يكفي في أسوأ الحالات لتمييز ٦٤ احتمالاً؟"
+      },
+      "inlinePractice": true,
+      "t": "num",
+      "answer": 6,
+      "tol": 0,
+      "solution": {
+        "en": "$2^6=64$.",
+        "ar": "$2^6=64$."
+      }
+    },
+    {
       "t": "num",
       "q": {
         "en": "A hypothetical balance of 480 riyals grows by 5% each year. What is it after two years?",

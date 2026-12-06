@@ -25,6 +25,45 @@
   ],
   "blocks": [
     {
+      "t": "h",
+      "text": {
+        "en": "Hair and Earth: the exponent is a size",
+        "ar": "الشعرة والأرض: ماذا يخبرنا الأسّ عن الحجم؟"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "A human hair is about $1×10^{−4}$ m wide. Earth is about $1.3×10^7$ m across. Move through the scales one tenfold step at a time.",
+        "ar": "عرض شعرة الإنسان نحو $1×10^{−4}$ متر، وقطر الأرض نحو $1.3×10^7$ أمتار. تحرّك بين المقاييس، حيث تضرب كل خطوة في ١٠."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "scaleLadder"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "From exponent −4 to 7 is 11 tenfold steps. The powers of ten give the scale, while the leading numbers give a more precise size.",
+        "ar": "من الأس −٤ إلى الأس ٧ هناك ١١ خطوة عشرية. تدل قوى العشرة على المقياس، وتعطي المعاملات قياساً أدق."
+      }
+    },
+    {
+      "q": {
+        "en": "A grain of sand is $5×10^{−4}$ m long and an ant is $5×10^{−3}$ m long. How many times as long is the ant?",
+        "ar": "طول حبّة رمل $5×10^{−4}$ متر وطول نملة $5×10^{−3}$ متر. كم مرة يساوي طول النملة طول الحبة؟"
+      },
+      "inlinePractice": true,
+      "t": "num",
+      "answer": 10,
+      "tol": 0,
+      "solution": {
+        "en": "The coefficients cancel and $10^{−3}/10^{−4}=10$.",
+        "ar": "يُختصر المعاملان، و$10^{−3}/10^{−4}=10$."
+      }
+    },
+    {
       "t": "model",
       "title": {
         "en": "Measuring very small lengths",

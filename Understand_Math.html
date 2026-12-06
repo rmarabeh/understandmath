@@ -271,7 +271,7 @@ details.proof ol{margin:10px 0 0}
 .wctl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .seg button{border:0;background:var(--card);padding:8px 12px;font-size:14px}
-.wave-angle-picks .seg{flex-wrap:wrap}
+.wave-angle-picks .seg,.concept-example-controls .seg{flex-wrap:wrap}
 .seg button[aria-pressed=true]{background:var(--btn);color:#fff}
 .steps{font-family:"Cambria Math",Georgia,serif;text-align:center;font-size:18px;line-height:2}
 @media(max-width:700px){.applist,.opts,.wrongright{grid-template-columns:1fr}.lesson p,.lesson li{font-size:16px}}
@@ -3357,6 +3357,7 @@ function init() {
 <script src="opening-visuals.js"></script>
 <script src="real-world-scenes.js"></script>
 <script src="worked-example-visuals.js"></script>
+<script src="conceptual-examples.js"></script>
 <script>init(); initSiteServices();</script>
 </body>
 </html>

@@ -25,6 +25,45 @@
   ],
   "blocks": [
     {
+      "t": "h",
+      "text": {
+        "en": "Factoring means finding the rectangle",
+        "ar": "التحليل يعني العثور على المستطيل"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Represent $x²+5x+6$ with one $x×x$ square, five $x×1$ strips and six unit squares. Split the strips between two sides and see whether the small squares fill the corner.",
+        "ar": "مثّل $x²+5x+6$ بمربّع $x×x$ وخمسة أشرطة $x×1$ وستة مربّعات وحدة. وزّع الأشرطة بين الضلعين لترى هل تملأ المربّعات الصغيرة الركن."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "factorTiles"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "The strips split into 2 and 3. Their sum is 5 and their corner uses $2×3=6$ squares. The sides are $x+2$ and $x+3$.",
+        "ar": "تنقسم الأشرطة إلى ٢ و٣. مجموعهما ٥ والركن يحتاج $2×3=6$ مربّعات. طولَا الضلعين $x+2$ و$x+3$."
+      }
+    },
+    {
+      "q": {
+        "en": "The tiles for $x²+7x+12$ make a rectangle. What number is added to $x$ on its longer side?",
+        "ar": "تكوّن بطاقات $x²+7x+12$ مستطيلاً. ما العدد المضاف إلى $x$ على ضلعه الأطول؟"
+      },
+      "inlinePractice": true,
+      "t": "num",
+      "answer": 4,
+      "tol": 0,
+      "solution": {
+        "en": "The sides are $x+3$ and $x+4$, since $3+4=7$ and $3×4=12$.",
+        "ar": "الضلعان $x+3$ و$x+4$، لأن $3+4=7$ و$3×4=12$."
+      }
+    },
+    {
       "t": "model",
       "title": {
         "en": "A garden of known area",

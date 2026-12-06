@@ -310,6 +310,45 @@
       ]
     },
     {
+      "t": "h",
+      "text": {
+        "en": "The surprising medical test",
+        "ar": "الفحص الطبي المفاجئ"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "In a hypothetical group of 1,000, ten people have a condition. A test flags 9 of those ten and 89 of the other 990. Select just the positive tests.",
+        "ar": "في مجموعة افتراضية من ١٠٠٠ شخص، لدى عشرة منهم حالة معيّنة. يعطي الفحص نتيجةً إيجابية لـ٩ من العشرة ولـ٨٩ من الـ٩٩٠ الآخرين. اختر أصحاب النتائج الإيجابية فقط."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "positiveTest"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "There are $9+89=98$ positive tests, of which only 9 are from people with the condition. The probability within the positive group is about 9.2%.",
+        "ar": "عدد النتائج الإيجابية $9+89=98$، منها ٩ فقط لأشخاص لديهم الحالة. الاحتمال داخل مجموعة النتائج الإيجابية نحو ٩٫٢٪."
+      }
+    },
+    {
+      "q": {
+        "en": "Suppose 500 of the 1,000 have the condition. At a 90% true-positive rate and 9% false-positive rate, approximately what percentage of the positive results come from people with the condition? Round to a whole percent.",
+        "ar": "افترض أن الحالة موجودة لدى ٥٠٠ من الألف. إذا كان معدّل النتيجة الإيجابية الصحيحة ٩٠٪ والإيجابية الخاطئة ٩٪، فما نسبة من لديهم الحالة بين أصحاب النتائج الإيجابية؟ قرّب إلى أقرب نسبة مئوية صحيحة."
+      },
+      "inlinePractice": true,
+      "t": "num",
+      "answer": 91,
+      "tol": 0,
+      "solution": {
+        "en": "There are 450 true positives out of $450+45=495$ positives, about 91%.",
+        "ar": "هناك ٤٥٠ نتيجة إيجابية صحيحة من مجموع $450+45=495$ نتيجة إيجابية، أي نحو ٩١٪."
+      }
+    },
+    {
       "t": "mcq",
       "q": {
         "en": "Given that a visitor chose puzzles, what fraction came in the afternoon?",
