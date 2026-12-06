@@ -1,0 +1,662 @@
+{
+  "slug": "trig-graphs",
+  "difficulty": "intermediate",
+  "topic": 4,
+  "prereq": [
+    "trigonometric-functions",
+    "reference-angles"
+  ],
+  "related": [
+    "waves-signals",
+    "trig-identities",
+    "coterminal-angles"
+  ],
+  "title": {
+    "en": "Graphs of sine, cosine and tangent",
+    "ar": "منحنيات الجيب وجيب التمام والظل"
+  },
+  "question": {
+    "en": "What do the graphs of sin, cos and tan look like, and how do tides, Ferris wheels and sound waves follow them?",
+    "ar": "كيف تبدو منحنيات الجيب وجيب التمام والظل؟ وكيف يتبعها المد والجزر والعجلة الدوّارة وموجات الصوت؟"
+  },
+  "objectives": [
+    {
+      "en": "Sketch $y = \\sin x$, $y = \\cos x$ and $y = \\tan x$ and describe their key features.",
+      "ar": "رسم $y = \\sin x$ و $y = \\cos x$ و $y = \\tan x$ ووصف خصائصها الأساسية."
+    },
+    {
+      "en": "Explain amplitude, period, phase shift and vertical shift in $y = A \\sin(B(x − C)) + D$.",
+      "ar": "تفسير السعة والدور والإزاحة الأفقية والرأسية في $y = A \\sin(B(x − C)) + D$."
+    },
+    {
+      "en": "Model real periodic situations with sine and cosine, and heights with tangent.",
+      "ar": "نمذجة مواقف دورية حقيقية بالجيب وجيب التمام، والارتفاعات بالظل."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Tides at a harbour",
+        "ar": "المد والجزر في ميناء"
+      },
+      "text": {
+        "en": "At a harbour the water is 2 m deep on average. It rises to 3.5 m at high tide and falls to 0.5 m at low tide, about every 12 hours. Boats need to know when the water is deep enough. Plot the depth over a day and a smooth repeating wave appears: a **sine curve**.",
+        "ar": "في ميناء يبلغ متوسط عمق الماء ٢ م، فيرتفع إلى ٣٫٥ م عند المد وينخفض إلى ٠٫٥ م عند الجزر، كل ١٢ ساعة تقريباً. وتحتاج القوارب إلى معرفة متى يكون الماء عميقاً بما يكفي. ارسم العمق على مدار يوم فتظهر موجة ملساء متكررة: **منحنى جيبي**."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "⛵",
+          "label": {
+            "en": "High tide",
+            "ar": "المدّ"
+          },
+          "value": "3.5 m"
+        },
+        {
+          "icon": "⚓",
+          "label": {
+            "en": "Low tide",
+            "ar": "الجزر"
+          },
+          "value": "0.5 m"
+        },
+        {
+          "icon": "↻",
+          "label": {
+            "en": "Cycle repeats",
+            "ar": "تتكرر الدورة"
+          },
+          "value": "12 h"
+        }
+      ],
+      "caption": {
+        "en": "High tide (3.5 m), Low tide (0.5 m), Cycle repeats (12 h).",
+        "ar": "المدّ (3.5 m)، الجزر (0.5 m)، تتكرر الدورة (12 h)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 3.5,
+      "items": [
+        {
+          "label": {
+            "en": "0 h",
+            "ar": "٠ س"
+          },
+          "value": 2
+        },
+        {
+          "label": {
+            "en": "3 h",
+            "ar": "٣ س"
+          },
+          "value": 3.5,
+          "color": "#2563eb"
+        },
+        {
+          "label": {
+            "en": "6 h",
+            "ar": "٦ س"
+          },
+          "value": 2
+        },
+        {
+          "label": {
+            "en": "9 h",
+            "ar": "٩ س"
+          },
+          "value": 0.5,
+          "color": "#e11d48"
+        },
+        {
+          "label": {
+            "en": "12 h",
+            "ar": "١٢ س"
+          },
+          "value": 2
+        }
+      ],
+      "caption": {
+        "en": "Water depth (m): high tide at 3 h, low tide at 9 h.",
+        "ar": "عمق الماء (م): المد عند ٣ س، والجزر عند ٩ س."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Time (h)",
+          "ar": "الزمن (س)"
+        },
+        "0",
+        "3",
+        "6",
+        "9",
+        "12",
+        "15",
+        "18"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Depth (m)",
+            "ar": "العمق (م)"
+          },
+          "2",
+          "3.5",
+          "2",
+          "0.5",
+          "2",
+          "3.5",
+          "2"
+        ]
+      ],
+      "caption": {
+        "en": "Up, down, up again: the pattern repeats every 12 hours.",
+        "ar": "صعود ثم نزول ثم صعود: النمط يتكرر كل ١٢ ساعة."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The depth swings 1.5 m above and below the middle level of 2 m. In the language of graphs: **amplitude** 1.5, **midline** 2, **period** 12 hours. The model is $d = 2 + 1.5 \\sin(30t)$, with $t$ in hours and the angle in degrees ($30° × 12 = 360°$, one full cycle).",
+        "ar": "يتأرجح العمق ١٫٥ م فوق المستوى الأوسط ٢ م وتحته. وبلغة المنحنيات: **السعة** ١٫٥، و**خط المنتصف** ٢، و**الدور** ١٢ ساعة. والنموذج هو $d = 2 + 1.5 \\sin(30t)$، حيث $t$ بالساعات والزاوية بالدرجات ($30° × 12 = 360°$، دورة كاملة)."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Draw the graphs from the circle",
+        "ar": "ارسم المنحنيات من الدائرة"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Press play and watch a point travel round the unit circle. Its **height** draws the sine graph, its **horizontal position** draws the cosine graph, and the point where its ray meets the vertical line $x = 1$ draws the tangent graph. Then change the sliders to stretch and shift the curve.",
+        "ar": "اضغط تشغيل وراقب نقطة تدور على دائرة الوحدة. **ارتفاعها** يرسم منحنى الجيب، و**موضعها الأفقي** يرسم منحنى جيب التمام، ونقطة التقاء شعاعها بالمستقيم الرأسي $x = 1$ ترسم منحنى الظل. ثم غيّر المؤشرات لتمدّ المنحنى وتزيحه."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "trigraph"
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Feature",
+          "ar": "الخاصية"
+        },
+        "y = sin x",
+        "y = cos x",
+        "y = tan x"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Starts at x = 0",
+            "ar": "البداية عند x = 0"
+          },
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          {
+            "en": "Range",
+            "ar": "المدى"
+          },
+          "−1 to 1",
+          "−1 to 1",
+          {
+            "en": "all real numbers",
+            "ar": "كل الأعداد الحقيقية"
+          }
+        ],
+        [
+          {
+            "en": "Period",
+            "ar": "الدور"
+          },
+          "360°",
+          "360°",
+          "180°"
+        ],
+        [
+          {
+            "en": "Zeros",
+            "ar": "الأصفار"
+          },
+          "0°, 180°, 360°",
+          "90°, 270°",
+          "0°, 180°, 360°"
+        ],
+        [
+          {
+            "en": "Asymptotes",
+            "ar": "خطوط التقارب"
+          },
+          {
+            "en": "none",
+            "ar": "لا يوجد"
+          },
+          {
+            "en": "none",
+            "ar": "لا يوجد"
+          },
+          "90°, 270°, …"
+        ]
+      ],
+      "caption": {
+        "en": "Cosine is the sine graph shifted 90° to the left.",
+        "ar": "منحنى جيب التمام هو منحنى الجيب مُزاحاً 90° إلى اليسار."
+      }
+    },
+    {
+      "t": "key",
+      "text": {
+        "en": "In $y = A \\sin(B(x − C)) + D$: $A$ stretches up and down, $B$ squeezes the waves, $C$ slides sideways, $D$ lifts the midline.",
+        "ar": "في $y = A \\sin(B(x − C)) + D$: يمدّ $A$ المنحنى رأسياً، ويضغط $B$ الموجات، ويزيحه $C$ أفقياً، ويرفع $D$ خط المنتصف."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "For $y = A \\sin(B(x − C)) + D$ (and the same with cos): **amplitude** $= |A|$, **period** $= [[360°|B]]$ (or $[[2π|B]]$ in radians), **phase shift** $= C$, **midline** $y = D$. For $y = \\tan(Bx)$ the period is $[[180°|B]]$ and there are vertical asymptotes where $\\cos(Bx) = 0$.",
+        "ar": "في $y = A \\sin(B(x − C)) + D$ (وكذلك مع جيب التمام): **السعة** $= |A|$، و**الدور** $= [[360°|B]]$ (أو $[[2π|B]]$ بالراديان)، و**الإزاحة الأفقية** $= C$، و**خط المنتصف** $y = D$. وفي $y = \\tan(Bx)$ يكون الدور $[[180°|B]]$، وتوجد خطوط تقارب رأسية حيث $\\cos(Bx) = 0$."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "y = A sin(B(x − C)) + D        amplitude = |A|        period = [[360°|B]]"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Sine and cosine are coordinates of a point going round a circle, so they repeat after every full turn (360°) and never go beyond 1 or −1. Tangent is $[[\\sin|\\cos]]$: when cos is 0 (at 90°, 270°, …) we would divide by zero, so the graph shoots up to infinity and the curve breaks into separate pieces. Because $\\tan(x + 180°) = \\tan x$, its period is only 180°.",
+        "ar": "الجيب وجيب التمام إحداثيا نقطة تدور على دائرة، لذا يتكرران بعد كل دورة كاملة (360°) ولا يتجاوزان ١ أو −١ أبداً. أما الظل فهو $[[\\sin|\\cos]]$: وعندما يكون جيب التمام صفراً (عند 90° و270° …) نقسم على صفر، فيرتفع المنحنى إلى ما لا نهاية وينقسم إلى أجزاء منفصلة. ولأن $\\tan(x + 180°) = \\tan x$ فدوره 180° فقط."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Read the features of $y = 3 \\sin(2x) + 1$",
+        "ar": "اقرأ خصائص $y = 3 \\sin(2x) + 1$"
+      },
+      "steps": [
+        {
+          "en": "Amplitude 3, midline $y = 1$.",
+          "ar": "السعة ٣، وخط المنتصف $y = 1$."
+        },
+        {
+          "en": "Period $[[360°|2]] = 180°$: two full waves in 360°.",
+          "ar": "الدور $[[360°|2]] = 180°$: موجتان كاملتان في 360°."
+        },
+        {
+          "en": "Maximum $1 + 3 = 4$, minimum $1 − 3 = −2$.",
+          "ar": "القيمة العظمى $1 + 3 = 4$، والصغرى $1 − 3 = −2$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Applications",
+        "ar": "تطبيقات"
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "A Ferris wheel",
+        "ar": "العجلة الدوّارة"
+      },
+      "steps": [
+        {
+          "en": "Radius 10 m, centre 12 m high, one turn every 8 minutes, starting at the bottom.",
+          "ar": "نصف القطر ١٠ م، والمركز على ارتفاع ١٢ م، ودورة كل ٨ دقائق، والبداية من القاع."
+        },
+        {
+          "en": "Height $h = 12 − 10 \\cos(45t)$, $t$ in minutes ($45° × 8 = 360°$).",
+          "ar": "الارتفاع $h = 12 − 10 \\cos(45t)$، حيث $t$ بالدقائق ($45° × 8 = 360°$)."
+        },
+        {
+          "en": "At $t = 4$: $h = 12 − 10 \\cos 180° = 22$ m, the top.",
+          "ar": "عند $t = 4$: $h = 12 − 10 \\cos 180° = 22$ م، أي القمة."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 17,
+      "items": [
+        {
+          "label": {
+            "en": "Dec",
+            "ar": "ديسمبر"
+          },
+          "value": 8,
+          "color": "#2563eb"
+        },
+        {
+          "label": {
+            "en": "Mar",
+            "ar": "مارس"
+          },
+          "value": 12
+        },
+        {
+          "label": {
+            "en": "Jun",
+            "ar": "يونيو"
+          },
+          "value": 16.5,
+          "color": "#f59e0b"
+        },
+        {
+          "label": {
+            "en": "Sep",
+            "ar": "سبتمبر"
+          },
+          "value": 12
+        },
+        {
+          "label": {
+            "en": "Dec",
+            "ar": "ديسمبر"
+          },
+          "value": 8,
+          "color": "#2563eb"
+        }
+      ],
+      "caption": {
+        "en": "Hours of daylight in a city about 50° north (approximate): a sine wave with a period of one year. Near the equator the amplitude is much smaller.",
+        "ar": "ساعات النهار في مدينة على خط عرض نحو 50° شمالاً (تقريباً): موجة جيبية دورها سنة. وقرب خط الاستواء تكون السعة أصغر بكثير."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "A musical note",
+        "ar": "نغمة موسيقية"
+      },
+      "steps": [
+        {
+          "en": "The note A vibrates 440 times per second: $y = \\sin(360° × 440t)$.",
+          "ar": "النغمة «لا» تهتز ٤٤٠ مرة في الثانية: $y = \\sin(360° × 440t)$."
+        },
+        {
+          "en": "Period $[[1|440]]$ s ≈ 2.3 ms. A louder note has a bigger amplitude, a higher note a shorter period.",
+          "ar": "الدور $[[1|440]]$ ثانية ≈ ٢٫٣ ملّي ثانية. النغمة الأعلى صوتاً سعتها أكبر، والأعلى حدةً دورها أقصر."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Tangent: how tall is the building?",
+        "ar": "الظل: ما ارتفاع المبنى؟"
+      },
+      "steps": [
+        {
+          "en": "Standing 50 m from a building, the angle up to the top is 60°.",
+          "ar": "تقف على بعد ٥٠ م من مبنى، والزاوية إلى قمته 60°."
+        },
+        {
+          "en": "$h = 50 × \\tan 60° ≈ 50 × 1.732 ≈ 86.6$ m.",
+          "ar": "$h = 50 × \\tan 60° ≈ 50 × 1.732 ≈ 86.6$ م."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 290,
+      "items": [
+        {
+          "label": "10°",
+          "value": 8.8
+        },
+        {
+          "label": "30°",
+          "value": 28.9
+        },
+        {
+          "label": "45°",
+          "value": 50
+        },
+        {
+          "label": "60°",
+          "value": 86.6
+        },
+        {
+          "label": "80°",
+          "value": 283.6,
+          "color": "#e11d48"
+        }
+      ],
+      "caption": {
+        "en": "Height seen at different angles from 50 m away: $50 \\tan θ$ grows slowly, then explodes near 90°, just like the tangent graph.",
+        "ar": "الارتفاع المرئي بزوايا مختلفة من مسافة ٥٠ م: $50 \\tan θ$ يزداد ببطء ثم ينفجر قرب 90°، تماماً مثل منحنى الظل."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "The period of $y = \\sin(2x)$ is 720°.",
+        "ar": "دور $y = \\sin(2x)$ يساوي 720°."
+      },
+      "right": {
+        "en": "It is $[[360°|2]] = 180°$: the waves are squeezed, not stretched.",
+        "ar": "إنه $[[360°|2]] = 180°$: الموجات تنضغط ولا تتمدد."
+      },
+      "why": {
+        "en": "$2x$ reaches 360° when $x$ is only 180°, so one full wave fits into 180°.",
+        "ar": "$2x$ يبلغ 360° عندما تكون $x$ مساوية 180° فقط، لذا تتسع موجة كاملة في 180°."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "tan 90° is a very large number.",
+        "ar": "ظل 90° عدد كبير جداً."
+      },
+      "right": {
+        "en": "tan 90° is undefined: the graph has a vertical asymptote there.",
+        "ar": "ظل 90° غير معرّف: للمنحنى خط تقارب رأسي هناك."
+      },
+      "why": {
+        "en": "$\\cos 90° = 0$, and you cannot divide by zero.",
+        "ar": "$\\cos 90° = 0$، ولا يمكن القسمة على صفر."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Electricity",
+            "ar": "الكهرباء"
+          },
+          "text": {
+            "en": "Mains voltage is a sine wave with a period of 1/50 or 1/60 of a second.",
+            "ar": "جهد الكهرباء المنزلية موجة جيبية دورها ١/٥٠ أو ١/٦٠ من الثانية."
+          }
+        },
+        {
+          "title": {
+            "en": "Biology and health",
+            "ar": "الأحياء والصحة"
+          },
+          "text": {
+            "en": "Breathing, heartbeats and daily body temperature follow roughly periodic patterns.",
+            "ar": "التنفس ونبضات القلب ودرجة حرارة الجسم اليومية تتبع أنماطاً دورية تقريباً."
+          }
+        },
+        {
+          "title": {
+            "en": "Engineering",
+            "ar": "الهندسة"
+          },
+          "text": {
+            "en": "Vibrations of bridges and buildings are analysed with sine and cosine.",
+            "ar": "تُحلَّل اهتزازات الجسور والمباني بالجيب وجيب التمام."
+          }
+        }
+      ]
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What is the amplitude and period of $y = 4 \\cos(3x)$?",
+        "ar": "ما سعة $y = 4 \\cos(3x)$ ودورها؟"
+      },
+      "options": [
+        {
+          "en": "4 and 120°",
+          "ar": "٤ و120°"
+        },
+        {
+          "en": "3 and 120°",
+          "ar": "٣ و120°"
+        },
+        {
+          "en": "4 and 1080°",
+          "ar": "٤ و1080°"
+        },
+        {
+          "en": "12 and 360°",
+          "ar": "١٢ و360°"
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Amplitude $|A| = 4$; period $[[360°|3]] = 120°$.",
+        "ar": "السعة $|A| = 4$، والدور $[[360°|3]] = 120°$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "The tide model is $d = 2 + 1.5 \\sin(30t)$. What is the greatest depth (m)?",
+        "ar": "نموذج المد هو $d = 2 + 1.5 \\sin(30t)$. ما أكبر عمق (م)؟"
+      },
+      "answer": 3.5,
+      "tol": 0.001,
+      "solution": {
+        "en": "Midline 2 plus amplitude 1.5: $3.5$ m.",
+        "ar": "خط المنتصف ٢ زائد السعة ١٫٥: $3.5$ م."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "What is the period (degrees) of $y = \\tan(2x)$?",
+        "ar": "ما دور $y = \\tan(2x)$ (بالدرجات)؟"
+      },
+      "answer": 90,
+      "tol": 0,
+      "solution": {
+        "en": "$[[180°|2]] = 90°$.",
+        "ar": "$[[180°|2]] = 90°$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "sin and cos: smooth waves between −1 and 1, period 360°; cos is sin shifted 90°.",
+          "ar": "الجيب وجيب التمام: موجات ملساء بين −١ و١ دورها 360°، وجيب التمام هو الجيب مُزاحاً 90°."
+        },
+        {
+          "en": "tan: period 180°, all real values, asymptotes where cos = 0.",
+          "ar": "الظل: دوره 180°، ويأخذ كل القيم الحقيقية، وله خطوط تقارب حيث جيب التمام = ٠."
+        },
+        {
+          "en": "$y = A \\sin(B(x − C)) + D$ models tides, wheels, sound and seasons.",
+          "ar": "$y = A \\sin(B(x − C)) + D$ ينمذج المد والعجلات والصوت والفصول."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "GeoGebra: Graphs of sine, cosine, tangent",
+      "url": "https://www.geogebra.org/m/vucyy9ep",
+      "note": {
+        "en": "compare the three graphs",
+        "ar": "قارن المنحنيات الثلاثة"
+      }
+    },
+    {
+      "title": "GeoGebra: Unit Circle to Sine and Cosine Functions",
+      "url": "https://www.geogebra.org/m/ybtky8gf",
+      "note": {
+        "en": "watch the circle trace the waves",
+        "ar": "شاهد الدائرة ترسم الموجات"
+      }
+    },
+    {
+      "title": "GeoGebra: Transformations of Sine, Cosine, and Tangent",
+      "url": "https://www.geogebra.org/m/mBTVd3k5",
+      "note": {
+        "en": "sliders for A, B, C and D",
+        "ar": "مؤشرات لـ A و B و C و D"
+      }
+    },
+    {
+      "title": "OpenStax, Algebra and Trigonometry 2e, Section 8.1: Graphs of the Sine and Cosine Functions",
+      "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/8-1-graphs-of-the-sine-and-cosine-functions",
+      "note": {
+        "en": "amplitude, period, shifts and modelling",
+        "ar": "السعة والدور والإزاحات والنمذجة"
+      }
+    },
+    {
+      "title": "OpenStax, Algebra and Trigonometry 2e, Section 8.2: Graphs of the Other Trigonometric Functions",
+      "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/8-2-graphs-of-the-other-trigonometric-functions",
+      "note": {
+        "en": "the tangent graph and its asymptotes",
+        "ar": "منحنى الظل وخطوط تقاربه"
+      }
+    },
+    {
+      "title": "Math is Fun: Sine, Cosine and Tangent graphs",
+      "url": "https://www.mathsisfun.com/algebra/trig-sin-cos-tan-graphs.html",
+      "note": {
+        "en": "simple pictures of the three graphs",
+        "ar": "صور بسيطة للمنحنيات الثلاثة"
+      }
+    },
+    {
+      "title": "Desmos graphing calculator",
+      "url": "https://www.desmos.com/",
+      "note": {
+        "en": "graph your own models",
+        "ar": "ارسم نماذجك بنفسك"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A trigonometric graph pairs each allowed angle with its trigonometric value. The period tells how far the graph shifts horizontally before the same pattern repeats.",
+    "ar": "الرسم المثلثي يربط كل زاوية مسموح بها بقيمتها المثلثية. والدورة هي أصغر مسافة أفقية يتكرّر بعدها النمط نفسه."
+  }
+}

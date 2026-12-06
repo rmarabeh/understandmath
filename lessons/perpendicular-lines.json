@@ -1,0 +1,238 @@
+{
+  "slug": "perpendicular-lines",
+  "difficulty": "foundation",
+  "topic": 2,
+  "prereq": [],
+  "related": [
+    "parallel-lines",
+    "complementary-supplementary"
+  ],
+  "title": {
+    "en": "Perpendicular lines and angles at a crossing",
+    "ar": "المستقيمات المتعامدة والزوايا عند التقاطع"
+  },
+  "question": {
+    "en": "If one angle at a crossing is 90°, why must all four be right angles?",
+    "ar": "إذا كانت إحدى الزوايا عند التقاطع ٩٠°، فلماذا تكون الزوايا الأربع قائمة؟"
+  },
+  "objectives": [
+    {
+      "en": "Use a half-turn to explain vertically opposite and adjacent angles.",
+      "ar": "تفسير الزوايا المتقابلة بالرأس والمتجاورة باستخدام نصف دورة."
+    },
+    {
+      "en": "Recognise perpendicular lines from one right angle.",
+      "ar": "تمييز المستقيمات المتعامدة من زاوية قائمة واحدة."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "model",
+      "title": {
+        "en": "Tilt a crossbar",
+        "ar": "أمِل عارضة عند تقاطع مستقيمين"
+      },
+      "text": {
+        "en": "Picture two straight strips pinned at a crossing. Tilt one strip. When one opening gets wider, which opening grows with it? Predict before moving the slider in the discovery activity.",
+        "ar": "تخيّل شريطين مستقيمين مثبّتين عند نقطة تقاطعهما. أمِل أحدهما. إذا اتّسعت إحدى الزوايا، فأيّ زاوية تتّسع معها؟ توقّع قبل تحريك المنزلق في نشاط الاكتشاف."
+      }
+    },
+    {
+      "t": "concept"
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "Two lines are **perpendicular** when they meet at a right angle, a quarter-turn of 90°. The symbol is $⊥$.",
+        "ar": "يكون المستقيمان **متعامدين** إذا التقيا بزاوية قائمة، أي ربع دورة يساوي ٩٠°. ورمز التعامد هو $⊥$."
+      }
+    },
+    {
+      "t": "proof",
+      "title": {
+        "en": "Why one right angle forces four",
+        "ar": "لماذا تكفي زاوية قائمة واحدة لإثبات أن الأربع قائمة؟"
+      },
+      "steps": [
+        {
+          "en": "A half-turn about the crossing maps each ray to its opposite ray. It sends one angle onto the angle across from it and preserves its size, so **vertically opposite angles are equal**.",
+          "ar": "يدير نصف دورة حول نقطة التقاطع كل شعاع إلى الشعاع المقابل له. فتنتقل الزاوية إلى الزاوية المقابلة لها مع بقاء قياسها، لذا فإن **الزوايا المتقابلة بالرأس متساوية**."
+        },
+        {
+          "en": "Two adjacent angles whose outside sides form a straight line make a **linear pair**. Together they measure 180°.",
+          "ar": "تكوّن زاويتان متجاورتان **زوجاً خطياً** إذا كان ضلعاهما الخارجيان على استقامة واحدة. ومجموع قياسيهما ١٨٠°."
+        },
+        {
+          "en": "If one angle is 90°, its neighbour is $180° − 90° = 90°$. Their vertical opposites are also 90°.",
+          "ar": "إذا كانت إحدى الزوايا ٩٠° فإن قياس الزاوية المجاورة لها هو $180° − 90° = 90°$. وكذلك الزاويتان المقابلتان لهما بالرأس."
+        }
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "One measurement determines the other three",
+        "ar": "قياس واحد يحدّد القياسات الثلاثة الأخرى"
+      },
+      "steps": [
+        {
+          "en": "If one opening is 64°, the opening straight across is 64° by the vertical-angle theorem.",
+          "ar": "إذا كان قياس إحدى الزوايا ٦٤°، فإن قياس الزاوية المقابلة لها بالرأس ٦٤° أيضاً."
+        },
+        {
+          "en": "Each neighbouring opening is $180° − 64° = 116°$ by the linear-pair rule.",
+          "ar": "قياس كل زاوية مجاورة هو $180° − 64° = 116°$ وفق قاعدة الزوج الخطي."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Adjacent angles at a straight line sum to 180°. If one is 90°, its neighbour is 90° too, and a half-turn matches them to the other two.",
+        "ar": "مجموع زاويتين متجاورتين على مستقيم ١٨٠°. إذا كانت إحداهما ٩٠° فالأخرى ٩٠° أيضاً، وتطابقهما نصف دورة مع الزاويتين الباقيتين."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Check a tilted bracket",
+        "ar": "تحقّق من دعامة مائلة"
+      },
+      "steps": [
+        {
+          "en": "One angle is 88°. Its opposite is 88° and each neighbour is 92°.",
+          "ar": "قياس زاوية واحدة ٨٨°. المقابلة لها ٨٨° وكل مجاورة ٩٢°."
+        },
+        {
+          "en": "No angle is 90°, so the bracket is tilted from a right angle.",
+          "ar": "لا توجد زاوية قياسها ٩٠°، إذن الدعامة مائلة عن الوضع القائم."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Lines are perpendicular whenever two opposite angles are equal.",
+        "ar": "يتعامد المستقيمان كلما تساوت زاويتان متقابلتان."
+      },
+      "right": {
+        "en": "Opposite angles always agree at a crossing. A right angle is the test for perpendicularity.",
+        "ar": "الزاويتان المتقابلتان تتساويان دائماً عند التقاطع. علامة التعامد هي وجود زاوية قائمة."
+      },
+      "why": {
+        "en": "Adjacent angles at a straight line sum to 180°. If one is 90°, its neighbour is 90° too, and a half-turn matches them to the other two.",
+        "ar": "مجموع زاويتين متجاورتين على مستقيم ١٨٠°. إذا كانت إحداهما ٩٠° فالأخرى ٩٠° أيضاً، وتطابقهما نصف دورة مع الزاويتين الباقيتين."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Fit a shelf to a wall",
+            "ar": "ركّب رفّاً على الحائط"
+          },
+          "text": {
+            "en": "A right-angle bracket checks that the shelf and vertical wall meet at 90°.",
+            "ar": "تتحقّق زاوية التثبيت القائمة من أن الرف والجدار الرأسي يلتقيان عند ٩٠°."
+          }
+        }
+      ]
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Two intersecting lines make an angle of 73°. What is the adjacent angle in the linear pair, in degrees?",
+        "ar": "كوّن مستقيمان متقاطعان زاوية قياسها ٧٣°. ما قياس الزاوية المجاورة لها في الزوج الخطي بالدرجات؟"
+      },
+      "answer": 107,
+      "tol": 0,
+      "solution": {
+        "en": "Together they make a half-turn: $180 − 73 = 107$ degrees.",
+        "ar": "تكوّن الزاويتان نصف دورة: $180 − 73 = 107$ درجات."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "All four angles at a crossing are equal. What must each angle be?",
+        "ar": "الزوايا الأربع عند التقاطع متساوية. ما قياس كل زاوية؟"
+      },
+      "options": [
+        "90°",
+        "45°",
+        "60°",
+        "180°"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "The four angles share the full turn equally: $360° ÷ 4 = 90°$.",
+        "ar": "تقسم الزوايا الأربع الدورة الكاملة بالتساوي: $360° ÷ 4 = 90°$."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Why does one right angle force the other three?",
+        "ar": "لماذا تكفي زاوية قائمة واحدة لتحديد الثلاث الباقية؟"
+      },
+      "explain": {
+        "en": "Use adjacent angles summing to 180° and equality of opposite angles.",
+        "ar": "استخدم مجموع المتجاورتين ١٨٠° وتساوي المتقابلتين."
+      },
+      "options": [
+        {
+          "en": "Adjacent angles sum to 180° and opposite angles match.",
+          "ar": "مجموع المتجاورتين ١٨٠° والمتقابلتان متساويتان."
+        },
+        {
+          "en": "Every intersection makes four equal angles.",
+          "ar": "كل تقاطع يصنع أربع زوايا متساوية."
+        },
+        {
+          "en": "A line makes no angle.",
+          "ar": "المستقيم لا يصنع زاوية."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "If an angle at a crossing is 97°, find its neighbour.",
+        "ar": "قياس زاوية عند تقاطع ٩٧°. أوجد قياس الزاوية المجاورة."
+      },
+      "answer": 83,
+      "solution": {
+        "en": "$180−97=83$.",
+        "ar": "$180−97=83$."
+      },
+      "tol": 0
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Adjacent angles at a straight line sum to 180°. If one is 90°, its neighbour is 90° too, and a half-turn matches them to the other two.",
+          "ar": "مجموع زاويتين متجاورتين على مستقيم ١٨٠°. إذا كانت إحداهما ٩٠° فالأخرى ٩٠° أيضاً، وتطابقهما نصف دورة مع الزاويتين الباقيتين."
+        },
+        {
+          "en": "Opposite angles always agree at a crossing. A right angle is the test for perpendicularity.",
+          "ar": "الزاويتان المتقابلتان تتساويان دائماً عند التقاطع. علامة التعامد هي وجود زاوية قائمة."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax: Properties of Angles and Triangles",
+      "url": "https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem"
+    }
+  ],
+  "definition": {
+    "en": "Two lines are perpendicular when they meet at a right angle of 90°.",
+    "ar": "يتعامد مستقيمان إذا التقيا بزاوية قائمة قياسها ٩٠°."
+  }
+}

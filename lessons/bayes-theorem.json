@@ -1,0 +1,290 @@
+{
+  "slug": "bayes-theorem",
+  "topic": 6,
+  "title": {
+    "en": "Conditional probability and Bayes",
+    "ar": "الاحتمال الشرطي وقاعدة بايز"
+  },
+  "question": {
+    "en": "How does a new clue change what you should expect?",
+    "ar": "كيف تغيّر معلومة جديدة ما تتوقّعه؟"
+  },
+  "prereq": [
+    "probability",
+    "two-way-tables"
+  ],
+  "difficulty": "advanced",
+  "related": [
+    "probability",
+    "two-way-tables"
+  ],
+  "objectives": [
+    {
+      "en": "Conditional probability restricts the sample to outcomes matching the evidence. Bayes’ rule finds the probability of a cause after observing that evidence.",
+      "ar": "يحصر الاحتمال الشرطي العيّنة في النتائج التي توافق المعلومة الجديدة. وتحسب قاعدة بايز احتمال سبب بعد ملاحظة تلك المعلومة."
+    },
+    {
+      "en": "When reviewing flagged items, combine the flag rates with each workshop’s production share.",
+      "ar": "عند مراجعة القطع المعلّمة اجمع بين نسب ظهور العلامة وحصّة الإنتاج لكل ورشة."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "model",
+      "title": {
+        "en": "Which workshop made the item?",
+        "ar": "أيّ ورشة صنعت القطعة؟"
+      },
+      "text": {
+        "en": "Workshop A makes 80 of 100 items and flags 4 of its items. Workshop B makes 20 and flags 6. An item is chosen uniformly at random from the flagged items. Where did it come from?",
+        "ar": "تصنع الورشة أ ٨٠ قطعة من أصل ١٠٠ وتضع علامة على ٤ من قطعها. وتصنع الورشة ب ٢٠ وتضع علامة على ٦. اختيرت قطعة عشوائياً من القطع المعلّمة. من أيّ ورشة جاءت؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "probability-tree",
+      "start": {
+        "en": "Item",
+        "ar": "قطعة"
+      },
+      "stages": [
+        {
+          "en": "Workshop",
+          "ar": "الورشة"
+        },
+        {
+          "en": "Flag",
+          "ar": "العلامة"
+        }
+      ],
+      "children": [
+        {
+          "label": "A",
+          "chance": [
+            80,
+            100
+          ],
+          "next": [
+            {
+              "label": {
+                "en": "Flagged",
+                "ar": "معلّمة"
+              },
+              "chance": [
+                4,
+                80
+              ]
+            },
+            {
+              "label": {
+                "en": "Unflagged",
+                "ar": "بلا علامة"
+              },
+              "chance": [
+                76,
+                80
+              ]
+            }
+          ]
+        },
+        {
+          "label": "B",
+          "chance": [
+            20,
+            100
+          ],
+          "next": [
+            {
+              "label": {
+                "en": "Flagged",
+                "ar": "معلّمة"
+              },
+              "chance": [
+                6,
+                20
+              ],
+              "highlight": true
+            },
+            {
+              "label": {
+                "en": "Unflagged",
+                "ar": "بلا علامة"
+              },
+              "chance": [
+                14,
+                20
+              ]
+            }
+          ]
+        }
+      ],
+      "caption": {
+        "en": "Both workshops contribute flagged items. Restrict the final sample to those two leaves.",
+        "ar": "تساهم الورشتان بقطع معلّمة. احصر العيّنة النهائية في هذين الفرعين."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "Conditional probability restricts the sample to outcomes matching the evidence. Bayes’ rule finds the probability of a cause after observing that evidence.",
+        "ar": "يحصر الاحتمال الشرطي العيّنة في النتائج التي توافق المعلومة الجديدة. وتحسب قاعدة بايز احتمال سبب بعد ملاحظة تلك المعلومة."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "The numerator is one joint path. The denominator is the total probability of the evidence, obtained by adding all disjoint paths that produce it.",
+        "ar": "البسط احتمال مسار مشترك واحد. والمقام احتمال المعلومة الجديدة، ويُحسب بجمع احتمالات كل المسارات المنفصلة التي تؤدّي إليها."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "P(B∣F) = [[P(B)P(F∣B)|P(F)]]"
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "A flagged item from B",
+        "ar": "قطعة معلّمة من ب"
+      },
+      "steps": [
+        {
+          "en": "There are $4+6=10$ flagged items.",
+          "ar": "توجد $4+6=10$ قطع معلّمة."
+        },
+        {
+          "en": "Six are from B, so the updated probability is $6/10=60%$.",
+          "ar": "ستّ منها من ب، إذن الاحتمال بعد معرفة العلامة $6/10=60%$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "An unflagged item from B",
+        "ar": "قطعة بلا علامة من ب"
+      },
+      "steps": [
+        {
+          "en": "There are 90 unflagged items, including 14 from B.",
+          "ar": "توجد ٩٠ قطعة بلا علامة، بينها ١٤ من ب."
+        },
+        {
+          "en": "The conditional probability is $14/90$, about 15.6%.",
+          "ar": "الاحتمال الشرطي $14/90$، أي نحو ١٥٫٦٪."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "“From B given flagged” equals “flagged given B”.",
+        "ar": "«من ب بشرط العلامة» يساوي «معلّمة بشرط أنها من ب»."
+      },
+      "right": {
+        "en": "The first divides by 10 flagged items. The second divides by 20 B items.",
+        "ar": "الأول يقسم على ١٠ قطع معلّمة. والثاني يقسم على ٢٠ قطعة من ب."
+      },
+      "why": {
+        "en": "The numerator is one joint path. The denominator is the total probability of the evidence, obtained by adding all disjoint paths that produce it.",
+        "ar": "البسط احتمال مسار مشترك واحد. والمقام احتمال المعلومة الجديدة، ويُحسب بجمع احتمالات كل المسارات المنفصلة التي تؤدّي إليها."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Quality control",
+            "ar": "ضبط الجودة"
+          },
+          "text": {
+            "en": "When reviewing flagged items, combine the flag rates with each workshop’s production share.",
+            "ar": "عند مراجعة القطع المعلّمة اجمع بين نسب ظهور العلامة وحصّة الإنتاج لكل ورشة."
+          }
+        }
+      ]
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Among flagged items, what percent came from A?",
+        "ar": "كم في المئة من القطع المعلّمة جاءت من أ؟"
+      },
+      "answer": 40,
+      "solution": {
+        "en": "$4/10=40%$.",
+        "ar": "$4/10=40%$."
+      },
+      "tol": 0
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Among items made by B, what percent were flagged?",
+        "ar": "كم في المئة من قطع الورشة ب كانت معلّمة؟"
+      },
+      "answer": 30,
+      "solution": {
+        "en": "$6/20=30%$.",
+        "ar": "$6/20=30%$."
+      },
+      "tol": 0
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Which paths make up the denominator for an item known to be flagged?",
+        "ar": "أيّ مسارات تكوّن المقام لقطعة نعرف أنها معلّمة؟"
+      },
+      "explain": {
+        "en": "Include flagged items from every workshop.",
+        "ar": "أدرج القطع المعلّمة من كل الورش."
+      },
+      "options": [
+        {
+          "en": "Both flagged paths",
+          "ar": "مسارا القطع المعلّمة"
+        },
+        {
+          "en": "All paths from B",
+          "ar": "كل مسارات ب"
+        },
+        {
+          "en": "Only the highlighted path",
+          "ar": "المسار الملوّن وحده"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Conditional probability restricts the sample to outcomes matching the evidence. Bayes’ rule finds the probability of a cause after observing that evidence.",
+          "ar": "يحصر الاحتمال الشرطي العيّنة في النتائج التي توافق المعلومة الجديدة. وتحسب قاعدة بايز احتمال سبب بعد ملاحظة تلك المعلومة."
+        },
+        {
+          "en": "The first divides by 10 flagged items. The second divides by 20 B items.",
+          "ar": "الأول يقسم على ١٠ قطع معلّمة. والثاني يقسم على ٢٠ قطعة من ب."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "Math is Fun: Conditional Probability",
+      "url": "https://www.mathsisfun.com/data/probability-events-conditional.html"
+    },
+    {
+      "title": "OpenStax: Two Basic Rules of Probability",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-3-two-basic-rules-of-probability"
+    }
+  ],
+  "definition": {
+    "en": "Conditional probability restricts the sample to outcomes matching the evidence. Bayes’ rule finds the probability of a cause after observing that evidence.",
+    "ar": "يحصر الاحتمال الشرطي العيّنة في النتائج التي توافق المعلومة الجديدة. وتحسب قاعدة بايز احتمال سبب بعد ملاحظة تلك المعلومة."
+  }
+}

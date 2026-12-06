@@ -1,47 +1,42 @@
-# Understand Math — Conceptual learning update
+# Understand Math · افهم الرياضيات
 
-Open Understand_Math.html after extracting the entire ZIP. Keep conceptual.js and conceptual.css alongside it. No installation, CDN, or backend is required. All pre-existing lesson content and the original backup remain included.
+A bilingual, interactive mathematics site with 99 lessons. Open `Understand_Math.html` with its sibling JavaScript and CSS files to use the site locally. The interactive site works without a server. Browser storage keeps quiz results, completed lessons, and written responses on the current device.
 
-## Changes
-- All 80 existing lessons now open with a topic-specific bilingual discovery question, a prediction field, a revealable explanation, and a transfer challenge with a reasoning field.
-- Ten new interactive SVG experiments: fractions, linear equations, domain and range, logarithms, derivatives, eigenvectors, cooling, statistical spread, signed integration and complex-number rotation. These include worked transfer explanations.
-- New CSS and activities are modular, use no added dependencies, and render only the active lesson. No continuous animation loops were added.
-- Clarified the rational-number definition and positive-integer scope of the binomial power-rule derivation in the original lessons.
-- The existing website layout, lesson catalog, previous diagrams, quizzes, themes, resources and language switching are retained.
+## Edit a lesson
 
-## Editing
-The original lessons are defined in Understand_Math.html. In conceptual.js, concept(...) adds bilingual questions, explanations and transfer challenges by lesson slug; CEX configures the interactive experiments; TRANSFER_SOLUTIONS contains optional worked transfer answers. Styles are in conceptual.css. Prediction/transfer answers and slider state are stored in memory for the current session only.
+Each file in `lessons/` holds one lesson. Edit the `en` and `ar` versions together. The `blocks` list controls what students see and in what order. In text, use dollar signs around mathematics, `[[a|b]]` for a fraction within mathematics, and paired asterisks for bold. Keep source references in the lesson file. The site collects them in one references catalogue.
 
-## Validation and limitations
-JavaScript syntax checked with Node. Chromium/Playwright tested a locally injected copy of the HTML and supporting code (direct file/localhost navigation was blocked by the environment), rendering every lesson in English and Arabic, checking the presence of all 80 discovery sections, adjusting all 10 new explorers and switching to RTL. No page errors reported in these tests. Full browser/device regression, external links, all existing interactive components, accessibility and independent mathematical review have not been exhaustively tested. The new activities are a first improvement pass, not a complete rewrite of every lesson; 70 new discovery sections do not have a new dedicated explorer. Free-text responses are not automatically graded. The website still has no production accounts, database or authoring workflow. Math rendering and the original application remain as before; a comprehensive architecture migration is a separate project.
+For a new lesson, add its slug to `lessons/order.json`. Give it a level and topic and list any prerequisites by their lesson slugs. Run `npm run build` and commit the updated `lesson-data.js` bundle with the edited lesson files. The bundle lets the interactive site open from disk.
 
-## Practical-first revision
-Open Understand_Math.html with all sibling files retained. The new practical.js and practical.css add four bilingual mapping examples, an editable favourite-colours relation, and two interactive ladder illustrations (length and complementary angles). The existing discovery section now follows the original lesson blocks instead of preceding them. Other lesson explanations remain substantially unchanged; further topic-by-topic illustration and rewriting are still needed. No account backend is included in this archive.
+### Publication checklist
+
+- State a central question and a plain-language definition.
+- Orient the student with a real situation and a diagram where it helps.
+- Explain why the method works and include at least two worked examples.
+- Include a common mistake, an application, and a concise summary.
+- Provide at least three graded checks with explanations, plus an opportunity for written reasoning.
+- Verify the Arabic and English wording, arithmetic, links and phone layout.
+
+The catalogue labels lessons with a short structure so a teacher can identify them. The pathways show prerequisites and recommended sequences across topics.
+
+## Web build
+
+Run `npm run build` and publish the contents of `dist/` on a static host. The build includes the original entry point plus `index.html`, a lesson index, and full lesson pages at `en/lessons/<slug>.html` and `ar/lessons/<slug>.html`. Each page has its own title and an introduction readable without JavaScript. For a sitemap, set `SITE_URL` to the public base URL when building.
+
+## Checks
+
+Run `npm ci`, then `npx playwright install chromium` and `npm test`. The suite checks the generated lesson bundle, renders every lesson at desktop and phone widths in both languages, validates answer records and internal lesson links, and exercises progress, quiz feedback and direct pages in Chromium.
+
+Run `npm run check:links` with curl installed to check external URLs. A timeout, login challenge or rate-limit response needs a follow-up check.
 
 ## Shared visit count and feedback
 
-The footer can display a shared **visit count** and send feedback directly through
-Google Apps Script. Each new tab session normally adds one visit. Reloading and
-opening lessons in the same tab do not add more. The count measures visits,
-and a person can make several visits. Feedback is emailed as plain text with
-an optional reply-to address. The recipient is stored in Google Apps Script.
+The feedback form opens an email draft to the author until a shared Google Apps Script endpoint is configured. To enable direct delivery and a shared visit count:
 
-1. Create a [Google Apps Script project](https://script.google.com/) and copy in the
-   contents of `apps-script/Code.gs`.
-2. In **Project Settings → Script properties**, set `FEEDBACK_RECIPIENT` to the
-   inbox that should receive the messages.
-3. Choose **Deploy → New deployment → Web app**. Set **Execute as** to **Me** and
-   **Who has access** to **Anyone** so visitors can use the service without signing
-   in. Approve the Google permission to send mail from the deployment account.
-4. Copy the deployment URL ending in `/exec` into the `data-endpoint` attribute
-   on `#site-services` in `Understand_Math.html`. Publish or upload the updated
-   HTML with `site-services.js` alongside the other site files.
-5. On the live HTTPS site, visit from a new browser tab, verify the count increments
-   once, and send a feedback message to check delivery in the recipient inbox.
+1. Create a [Google Apps Script project](https://script.google.com/) and copy in `apps-script/Code.gs`.
+2. In **Project Settings → Script properties**, set `FEEDBACK_RECIPIENT` to the receiving inbox.
+3. Choose **Deploy → New deployment → Web app**. Select **Execute as → Me** and **Who has access → Anyone**. Approve the permission to send mail from the deployment account.
+4. Set the deployment URL ending in `/exec` as the `data-endpoint` on `#site-services` in `Understand_Math.html`. Rebuild and publish.
+5. On the live HTTPS site, visit from a new tab to verify the count and send a test message to confirm receipt.
 
-While the endpoint is unset, the site displays a setup status and keeps the
-online form hidden. The count starts at zero when the service is deployed. It is
-stored in a script property, and random visit tokens are cached briefly to reduce
-duplicate counting from retries. No visitor identifiers or message contents are
-stored in script properties. Feedback is capped at 30 emails per UTC day and is
-also subject to the Google account’s mail quota.
+The shared count measures visits, typically one per tab session. Feedback is sent as plain text with an optional reply-to address. The script caps submissions at 30 emails per UTC day.

@@ -1,0 +1,509 @@
+{
+  "slug": "reference-angles",
+  "difficulty": "intermediate",
+  "topic": 4,
+  "prereq": [
+    "coterminal-angles",
+    "trigonometric-functions"
+  ],
+  "related": [
+    "trig-identities",
+    "right-triangle-ratios"
+  ],
+  "title": {
+    "en": "Reference angles",
+    "ar": "الزوايا المرجعية"
+  },
+  "question": {
+    "en": "How can you find sin 150° or cos 225° using only the angles you already know between 0° and 90°?",
+    "ar": "كيف تجد جيب 150° أو جيب تمام 225° باستخدام الزوايا التي تعرفها بين 0° و90° فقط؟"
+  },
+  "objectives": [
+    {
+      "en": "Find the reference angle of any angle.",
+      "ar": "إيجاد الزاوية المرجعية لأي زاوية."
+    },
+    {
+      "en": "Use the quadrant to decide the sign of sine and cosine.",
+      "ar": "استخدام الربع لتحديد إشارة الجيب وجيب التمام."
+    },
+    {
+      "en": "Evaluate trigonometric functions of any angle from acute ones.",
+      "ar": "حساب الدوال المثلثية لأي زاوية من الزوايا الحادة."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "A lighthouse beam",
+        "ar": "شعاع منارة"
+      },
+      "text": {
+        "en": "A lighthouse beam turns round and round. When it points 30° above the east direction, its height on a distant cliff is the same as when it points 150° (30° above west), only on the other side. The angle the beam makes with the **nearest horizontal line**, here 30°, is called the **reference angle**.",
+        "ar": "يدور شعاع منارة باستمرار. عندما يشير 30° فوق اتجاه الشرق يكون ارتفاعه على جرف بعيد هو نفسه عندما يشير 150° (30° فوق الغرب)، لكن في الجهة الأخرى. والزاوية التي يصنعها الشعاع مع **أقرب خط أفقي**، وهي هنا 30°، تُسمى **الزاوية المرجعية**."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🔦",
+          "label": {
+            "en": "Beam to the east",
+            "ar": "الشعاع شرقاً"
+          },
+          "value": "30°"
+        },
+        {
+          "icon": "🔦",
+          "label": {
+            "en": "Beam to the west",
+            "ar": "الشعاع غرباً"
+          },
+          "value": "150°"
+        },
+        {
+          "icon": "↕",
+          "label": {
+            "en": "Same reference angle",
+            "ar": "الزاوية المرجعية نفسها"
+          },
+          "value": "30°"
+        }
+      ],
+      "caption": {
+        "en": "Beam to the east (30°), Beam to the west (150°), Same reference angle (30°).",
+        "ar": "الشعاع شرقاً (30°)، الشعاع غرباً (150°)، الزاوية المرجعية نفسها (30°)."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "refwidget"
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Angle θ",
+          "ar": "الزاوية θ"
+        },
+        "30°",
+        "150°",
+        "210°",
+        "330°"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Quadrant",
+            "ar": "الربع"
+          },
+          "I",
+          "II",
+          "III",
+          "IV"
+        ],
+        [
+          {
+            "en": "Reference angle",
+            "ar": "الزاوية المرجعية"
+          },
+          "30°",
+          "30°",
+          "30°",
+          "30°"
+        ],
+        [
+          "sin θ",
+          "+0.5",
+          "+0.5",
+          "−0.5",
+          "−0.5"
+        ],
+        [
+          "cos θ",
+          "+0.866",
+          "−0.866",
+          "−0.866",
+          "+0.866"
+        ]
+      ],
+      "caption": {
+        "en": "Same reference angle, same size of sine and cosine; only the signs change with the quadrant.",
+        "ar": "الزاوية المرجعية نفسها، فقيم الجيب وجيب التمام بالحجم نفسه، وإنما تتغير الإشارات بحسب الربع."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The four angles look like mirror images of one another across the axes. Their sine and cosine have the same **size** as $\\sin 30°$ and $\\cos 30°$; only the **signs** depend on which quadrant the terminal side lands in. Sweep the angle below and watch the green reference angle, its calculation in degrees and radians, and the signs change.",
+        "ar": "الزوايا الأربع تبدو صوراً متعاكسة بعضها لبعض حول المحاور. قيم جيوبها وجيوب تمامها لها **مقدار** $\\sin 30°$ و $\\cos 30°$ نفسه، وإنما تعتمد **الإشارات** على الربع الذي يقع فيه الضلع النهائي. حرّك الزاوية أدناه وراقب الزاوية المرجعية الخضراء وطريقة حسابها بالدرجات والراديان وتغيّر الإشارات."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 90,
+      "items": [
+        {
+          "label": "30°",
+          "value": 30,
+          "color": "#0d9488"
+        },
+        {
+          "label": "150°",
+          "value": 30,
+          "color": "#0d9488"
+        },
+        {
+          "label": "210°",
+          "value": 30,
+          "color": "#0d9488"
+        },
+        {
+          "label": "330°",
+          "value": 30,
+          "color": "#0d9488"
+        },
+        {
+          "label": "100°",
+          "value": 80,
+          "color": "#f59e0b"
+        },
+        {
+          "label": "260°",
+          "value": 80,
+          "color": "#f59e0b"
+        }
+      ],
+      "caption": {
+        "en": "Reference angles: four angles share 30°, and 100° and 260° share 80°.",
+        "ar": "الزوايا المرجعية: أربع زوايا مرجعيتها 30°، والزاويتان 100° و260° مرجعيتهما 80°."
+      }
+    },
+    {
+      "t": "key",
+      "text": {
+        "en": "Reference angle = the acute angle between the terminal side and the x-axis.",
+        "ar": "الزاوية المرجعية = الزاوية الحادة بين الضلع النهائي ومحور السينات."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "For an angle θ in standard position (between 0° and 360°), the **reference angle** is: θ in quadrant I; $180° − θ$ in quadrant II; $θ − 180°$ in quadrant III; $360° − θ$ in quadrant IV. For larger or negative angles, first reduce to a coterminal angle between 0° and 360°.",
+        "ar": "للزاوية θ في الوضع القياسي (بين 0° و360°) تكون **الزاوية المرجعية**: θ في الربع الأول، و $180° − θ$ في الربع الثاني، و $θ − 180°$ في الربع الثالث، و $360° − θ$ في الربع الرابع. وللزوايا الأكبر أو السالبة اختزلها أولاً إلى زاوية مشتركة بين 0° و360°."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Quadrant",
+          "ar": "الربع"
+        },
+        {
+          "en": "Reference angle",
+          "ar": "الزاوية المرجعية"
+        },
+        "sin",
+        "cos",
+        "tan"
+      ],
+      "rows": [
+        [
+          "I (0°–90°)",
+          "θ",
+          "+",
+          "+",
+          "+"
+        ],
+        [
+          "II (90°–180°)",
+          "180° − θ",
+          "+",
+          "−",
+          "−"
+        ],
+        [
+          "III (180°–270°)",
+          "θ − 180°",
+          "−",
+          "−",
+          "+"
+        ],
+        [
+          "IV (270°–360°)",
+          "360° − θ",
+          "−",
+          "+",
+          "−"
+        ]
+      ],
+      "caption": {
+        "en": "Memory aid \"All Students Take Calculus\": All positive in I, Sine in II, Tangent in III, Cosine in IV.",
+        "ar": "للتذكّر: في الربع الأول كلها موجبة، وفي الثاني الجيب، وفي الثالث الظل، وفي الرابع جيب التمام."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "On the unit circle, the point for θ is $(\\cos θ, \\sin θ)$. Reflecting the quadrant-I point across the y-axis, the origin or the x-axis gives the points for $180° − θ$, $180° + θ$ and $360° − θ$. Reflection keeps distances, so the coordinates keep their size and only change sign.",
+        "ar": "على دائرة الوحدة تكون النقطة المقابلة للزاوية θ هي $(\\cos θ, \\sin θ)$. وعكس نقطة الربع الأول حول محور الصادات أو نقطة الأصل أو محور السينات يعطي النقاط المقابلة لـ $180° − θ$ و $180° + θ$ و $360° − θ$. والانعكاس يحافظ على المسافات، لذا تحافظ الإحداثيات على مقدارها وتتغير إشارتها فقط."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Find $\\cos 225°$",
+        "ar": "أوجد $\\cos 225°$"
+      },
+      "steps": [
+        {
+          "en": "225° is in quadrant III; reference angle $225° − 180° = 45°$.",
+          "ar": "225° في الربع الثالث، وزاويتها المرجعية $225° − 180° = 45°$."
+        },
+        {
+          "en": "Cosine is negative in quadrant III: $\\cos 225° = −\\cos 45° = −[[√2|2]] ≈ −0.707$.",
+          "ar": "جيب التمام سالب في الربع الثالث: $\\cos 225° = −\\cos 45° = −[[√2|2]] ≈ −0.707$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Find $\\sin 840°$",
+        "ar": "أوجد $\\sin 840°$"
+      },
+      "steps": [
+        {
+          "en": "Reduce: $840° − 2 × 360° = 120°$ (quadrant II).",
+          "ar": "اختزل: $840° − 2 × 360° = 120°$ (الربع الثاني)."
+        },
+        {
+          "en": "Reference angle $180° − 120° = 60°$; sine is positive in II: $\\sin 840° = \\sin 60° = [[√3|2]] ≈ 0.866$.",
+          "ar": "الزاوية المرجعية $180° − 120° = 60°$، والجيب موجب في الربع الثاني: $\\sin 840° = \\sin 60° = [[√3|2]] ≈ 0.866$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        6.283185307179586
+      ],
+      "yr": [
+        -1.3,
+        1.3
+      ],
+      "xstep": 0.7853981633974483,
+      "ystep": 0.5,
+      "xfmt": "pi",
+      "curves": [
+        {
+          "f": "sin(x)",
+          "color": "#e11d48",
+          "label": "sin x",
+          "lx": 2.4
+        }
+      ],
+      "points": [
+        {
+          "x": 0.5235987755982988,
+          "y": 0.5,
+          "label": "30°"
+        },
+        {
+          "x": 2.6179938779914944,
+          "y": 0.5,
+          "label": "150°"
+        },
+        {
+          "x": 3.665191429188092,
+          "y": -0.5,
+          "label": "210°",
+          "dy": 20
+        },
+        {
+          "x": 5.759586531581287,
+          "y": -0.5,
+          "label": "330°",
+          "dy": 20
+        }
+      ],
+      "caption": {
+        "en": "30°, 150°, 210° and 330° share the reference angle 30°: the sine has the same size 0.5 each time; only the sign changes.",
+        "ar": "الزوايا 30° و150° و210° و330° لها الزاوية المرجعية نفسها 30°: الجيب بالحجم نفسه 0.5 في كل مرة، وتتغير الإشارة فقط."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "The reference angle of 150° is 150° − 90° = 60°.",
+        "ar": "الزاوية المرجعية لـ 150° هي 150° − 90° = 60°."
+      },
+      "right": {
+        "en": "Measure to the **x-axis**: $180° − 150° = 30°$.",
+        "ar": "قِس إلى **محور السينات**: $180° − 150° = 30°$."
+      },
+      "why": {
+        "en": "Reference angles are always measured to the horizontal axis, never the vertical one.",
+        "ar": "تُقاس الزوايا المرجعية دائماً إلى المحور الأفقي، لا الرأسي أبداً."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Physics",
+            "ar": "الفيزياء"
+          },
+          "text": {
+            "en": "Forces at 150° or 210° are split into components using the reference angle and the right signs.",
+            "ar": "القوى المائلة بزاوية 150° أو 210° تُحلَّل إلى مركبات باستخدام الزاوية المرجعية والإشارات الصحيحة."
+          }
+        },
+        {
+          "title": {
+            "en": "Navigation",
+            "ar": "الملاحة"
+          },
+          "text": {
+            "en": "Bearings in any direction are converted to east–west and north–south distances the same way.",
+            "ar": "الاتجاهات في أي جهة تُحوّل إلى مسافات شرقية–غربية وشمالية–جنوبية بالطريقة نفسها."
+          }
+        },
+        {
+          "title": {
+            "en": "Electrical engineering",
+            "ar": "الهندسة الكهربائية"
+          },
+          "text": {
+            "en": "AC signals at any phase angle are evaluated with reference angles.",
+            "ar": "إشارات التيار المتردد عند أي زاوية طور تُحسب بالزوايا المرجعية."
+          }
+        }
+      ]
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What is the reference angle of 300°?",
+        "ar": "ما الزاوية المرجعية للزاوية 300°؟"
+      },
+      "options": [
+        "60°",
+        "30°",
+        "120°",
+        "300°"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Quadrant IV: $360° − 300° = 60°$.",
+        "ar": "الربع الرابع: $360° − 300° = 60°$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Give $\\sin 210°$ as a decimal.",
+        "ar": "اكتب $\\sin 210°$ على صورة عدد عشري."
+      },
+      "answer": -0.5,
+      "tol": 0.001,
+      "solution": {
+        "en": "Quadrant III, reference 30°, sine negative: $−\\sin 30° = −0.5$.",
+        "ar": "الربع الثالث، المرجعية 30°، والجيب سالب: $−\\sin 30° = −0.5$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find the reference angle of 135° in degrees.",
+        "ar": "أوجد الزاوية المرجعية لـ ١٣٥° بالدرجات."
+      },
+      "answer": 45,
+      "tol": 0,
+      "solution": {
+        "en": "In quadrant II, subtract from 180°.",
+        "ar": "في الربع الثاني نطرح من ١٨٠°."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Reference angle: the acute angle to the x-axis.",
+          "ar": "الزاوية المرجعية: الزاوية الحادة إلى محور السينات."
+        },
+        {
+          "en": "Size of sin/cos comes from the reference angle; the sign comes from the quadrant.",
+          "ar": "مقدار الجيب وجيب التمام من الزاوية المرجعية، والإشارة من الربع."
+        },
+        {
+          "en": "Reduce big or negative angles with coterminal angles first.",
+          "ar": "اختزل الزوايا الكبيرة أو السالبة بالزوايا المشتركة أولاً."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "GeoGebra: Investigating Reference Angles",
+      "url": "https://www.geogebra.org/m/qdsmkt3s",
+      "note": {
+        "en": "move the terminal side and see the reference angle",
+        "ar": "حرّك الضلع النهائي وشاهد الزاوية المرجعية"
+      }
+    },
+    {
+      "title": "GeoGebra: Reference Angles",
+      "url": "https://www.geogebra.org/m/gwA7MKXK",
+      "note": {
+        "en": "reference angles in every quadrant",
+        "ar": "الزوايا المرجعية في كل ربع"
+      }
+    },
+    {
+      "title": "GeoGebra: Coterminal and Reference Angles",
+      "url": "https://www.geogebra.org/m/mUG9HNYn",
+      "note": {
+        "en": "both ideas together",
+        "ar": "الفكرتان معاً"
+      }
+    },
+    {
+      "title": "OpenStax, Algebra and Trigonometry 2e, Section 7.3: Unit Circle",
+      "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-3-unit-circle",
+      "note": {
+        "en": "reference angles and signs in each quadrant",
+        "ar": "الزوايا المرجعية والإشارات في كل ربع"
+      }
+    },
+    {
+      "title": "Math is Fun: Unit Circle",
+      "url": "https://www.mathsisfun.com/geometry/unit-circle.html",
+      "note": {
+        "en": "interactive unit circle",
+        "ar": "دائرة وحدة تفاعلية"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A reference angle measures the smallest angle between the terminal ray and the horizontal axis. For a ray off both axes, it is acute.",
+    "ar": "الزاوية المرجعية هي أصغر زاوية بين ضلع النهاية والمحور الأفقي. وإذا كان ضلع النهاية خارج المحورين، فهي زاوية حادّة."
+  }
+}

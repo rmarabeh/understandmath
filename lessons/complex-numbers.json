@@ -1,0 +1,433 @@
+{
+  "slug": "complex-numbers",
+  "difficulty": "advanced",
+  "topic": 11,
+  "prereq": [
+    "quadratic-functions",
+    "trigonometric-functions"
+  ],
+  "related": [
+    "vectors",
+    "eigenvalues"
+  ],
+  "title": {
+    "en": "Complex numbers",
+    "ar": "الأعداد المركبة"
+  },
+  "question": {
+    "en": "What could the square root of −1 possibly mean, and why is it so useful?",
+    "ar": "ماذا يمكن أن يعني الجذر التربيعي للعدد −١؟ ولماذا هو مفيد إلى هذا الحد؟"
+  },
+  "objectives": [
+    {
+      "en": "Calculate with $a + bi$.",
+      "ar": "الحساب بالأعداد على الصورة $a + bi$."
+    },
+    {
+      "en": "Picture complex numbers as points and arrows in a plane.",
+      "ar": "تصوّر الأعداد المركبة نقاطاً وأسهماً في مستوى."
+    },
+    {
+      "en": "See multiplication by $i$ as a 90° rotation.",
+      "ar": "رؤية الضرب في $i$ دوراناً بزاوية $90°$."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Turning by quarter turns",
+        "ar": "الدوران بأرباع الدورة"
+      },
+      "text": {
+        "en": "Stand facing east. \"Multiply by −1\" means turn around to face west. What instruction, done twice, makes you turn around? A **quarter turn** to the left. Call that instruction $i$: doing it twice is a half turn, so $i × i = −1$.",
+        "ar": "قف متجهاً نحو الشرق. «الضرب في −١» يعني أن تستدير لتواجه الغرب. فما التعليمة التي إذا نُفّذت مرتين جعلتك تستدير؟ **ربع دورة** إلى اليسار. لنسمِّ هذه التعليمة $i$: تنفيذها مرتين نصف دورة، إذن $i × i = −1$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "→",
+          "label": {
+            "en": "Face east",
+            "ar": "اتّجه شرقاً"
+          },
+          "value": ""
+        },
+        {
+          "icon": "↑",
+          "label": {
+            "en": "Quarter turn left",
+            "ar": "ربع دورة يساراً"
+          },
+          "value": "× i"
+        },
+        {
+          "icon": "←",
+          "label": {
+            "en": "Another quarter turn",
+            "ar": "ربع دورة آخر"
+          },
+          "value": "× i"
+        }
+      ],
+      "caption": {
+        "en": "Face east, Quarter turn left (× i), Another quarter turn (× i).",
+        "ar": "اتّجه شرقاً، ربع دورة يساراً (× i)، ربع دورة آخر (× i)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "pies",
+      "items": [
+        {
+          "n": 4,
+          "k": 1,
+          "label": "i"
+        },
+        {
+          "n": 4,
+          "k": 2,
+          "label": "i² = −1"
+        },
+        {
+          "n": 4,
+          "k": 3,
+          "label": "i³ = −i"
+        },
+        {
+          "n": 4,
+          "k": 4,
+          "label": "i⁴ = 1"
+        }
+      ],
+      "caption": {
+        "en": "Each multiplication by $i$ adds a quarter turn.",
+        "ar": "كل ضرب في $i$ يضيف ربع دورة."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Instruction",
+          "ar": "التعليمة"
+        },
+        "$1$",
+        "$i$",
+        "$i^2$",
+        "$i^3$",
+        "$i^4$"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Facing",
+            "ar": "الاتجاه"
+          },
+          {
+            "en": "east",
+            "ar": "شرق"
+          },
+          {
+            "en": "north",
+            "ar": "شمال"
+          },
+          {
+            "en": "west",
+            "ar": "غرب"
+          },
+          {
+            "en": "south",
+            "ar": "جنوب"
+          },
+          {
+            "en": "east again",
+            "ar": "شرق مجدداً"
+          }
+        ],
+        [
+          {
+            "en": "Value",
+            "ar": "القيمة"
+          },
+          "1",
+          "$i$",
+          "$−1$",
+          "$−i$",
+          "1"
+        ]
+      ],
+      "caption": {
+        "en": "Powers of $i$ cycle every four quarter turns.",
+        "ar": "قوى $i$ تتكرر كل أربعة أرباع دورة."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "So $i$ is not \"imaginary\" at all: it is a rotation. Numbers $a + bi$ live in a plane, and multiplying them rotates and scales. That is why engineers use them for anything that turns or oscillates: alternating current, sound and radio waves.",
+        "ar": "إذن $i$ ليس «تخيلياً» أبداً: إنه دوران. والأعداد $a + bi$ تعيش في مستوى، وضربها يدير ويكبّر. ولهذا يستخدمها المهندسون لكل ما يدور أو يتذبذب: التيار المتردد وموجات الصوت والراديو."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "A new direction for numbers",
+        "ar": "اتجاه جديد للأعداد"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Multiplying by −1 turns a number around, a 180° turn on the number line. What number, done twice, gives that half-turn? A quarter-turn of 90°. That quarter-turn is $i$, and it lifts numbers off the line into a **plane**. Nothing imaginary about it: it is rotation.",
+        "ar": "الضرب في −١ يعكس اتجاه العدد، أي يدير خط الأعداد نصف دورة ($180°$). فما العدد الذي إذا طُبّق مرتين أعطى نصف الدورة هذه؟ ربع دورة بزاوية $90°$. ربع الدورة هذا هو $i$، وهو يرفع الأعداد من الخط إلى **مستوى**. لا شيء خيالي في ذلك: إنه دوران."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "$i$ is a number with $i^2 = −1$. A complex number is $z = a + bi$ with real $a$ (real part) and $b$ (imaginary part). It is plotted at the point $(a, b)$; its modulus is $|z| = √(a^2 + b^2)$.",
+        "ar": "$i$ عدد يحقق $i^2 = −1$. والعدد المركب $z = a + bi$ حيث $a$ (الجزء الحقيقي) و $b$ (الجزء التخيلي) عددان حقيقيان. ويُمثَّل بالنقطة $(a, b)$، ومقياسه $|z| = √(a^2 + b^2)$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "vec",
+      "range": [
+        -3,
+        4
+      ],
+      "vecs": [
+        {
+          "v": [
+            3,
+            2
+          ],
+          "color": "#6366f1",
+          "label": "3 + 2i"
+        },
+        {
+          "v": [
+            -2,
+            3
+          ],
+          "color": "#e11d48",
+          "label": "i(3 + 2i) = −2 + 3i"
+        }
+      ],
+      "dur": 2200,
+      "note": {
+        "en": "× i = turn 90°",
+        "ar": "× i = دوران 90°"
+      },
+      "caption": {
+        "en": "Complex numbers are points (arrows) in a plane. Multiplying by $i$ turns the arrow a quarter turn anticlockwise.",
+        "ar": "الأعداد المركبة نقاط (أسهم) في مستوى. والضرب في $i$ يدير السهم ربع دورة عكس عقارب الساعة."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "(a + bi)(c + di) = (ac − bd) + (ad + bc)i        i · (a + bi) = −b + ai"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Multiplying $(a, b)$ by $i$ gives $(−b, a)$: exactly a 90° turn about the origin. In general, multiplying complex numbers multiplies their lengths and **adds their angles**. That is why they describe rotations and waves so naturally.",
+        "ar": "ضرب $(a, b)$ في $i$ يعطي $(−b, a)$: وهذا دوران بزاوية $90°$ حول نقطة الأصل تماماً. وعموماً يضرب ضربُ الأعداد المركبة أطوالَها و**يجمع زواياها**، ولهذا تصف الدورانات والموجات بطبيعية شديدة."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Solve $x^2 + 4 = 0$",
+        "ar": "حل المعادلة $x^2 + 4 = 0$"
+      },
+      "steps": [
+        {
+          "en": "$x^2 = −4$, so $x = ±2i$ (check: $(2i)^2 = 4i^2 = −4$).",
+          "ar": "$x^2 = −4$، إذن $x = ±2i$ (تحقّق: $(2i)^2 = 4i^2 = −4$)."
+        },
+        {
+          "en": "With complex numbers, every quadratic has two roots (counting repeats).",
+          "ar": "مع الأعداد المركبة، لكل معادلة تربيعية جذران (مع احتساب التكرار)."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$√(−4) × √(−9) = √36 = 6$",
+        "ar": "$√(−4) × √(−9) = √36 = 6$"
+      },
+      "right": {
+        "en": "$2i × 3i = 6i^2 = −6$",
+        "ar": "$2i × 3i = 6i^2 = −6$"
+      },
+      "why": {
+        "en": "The rule $√a √b = √(ab)$ holds only for non-negative $a, b$.",
+        "ar": "القاعدة $√a √b = √(ab)$ تصح فقط عندما يكون $a$ و $b$ غير سالبين."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Electrical engineering",
+            "ar": "الهندسة الكهربائية"
+          },
+          "text": {
+            "en": "AC circuits are analysed with complex numbers that combine size and phase.",
+            "ar": "تُحلَّل دوائر التيار المتردد بأعداد مركبة تجمع المقدار والطور."
+          }
+        },
+        {
+          "title": {
+            "en": "Signal processing",
+            "ar": "معالجة الإشارات"
+          },
+          "text": {
+            "en": "The Fourier transform, behind audio compression and MRI scans, is built on complex numbers.",
+            "ar": "تحويل فورييه، الذي تقوم عليه ضغط الصوت والتصوير بالرنين المغناطيسي، مبني على الأعداد المركبة."
+          }
+        },
+        {
+          "title": {
+            "en": "Quantum physics",
+            "ar": "فيزياء الكم"
+          },
+          "text": {
+            "en": "The basic equations of quantum mechanics use complex numbers.",
+            "ar": "المعادلات الأساسية لميكانيكا الكم تستخدم الأعداد المركبة."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Gerolamo Cardano (1545) met square roots of negative numbers while solving cubic equations, and Rafael Bombelli (1572) gave rules for calculating with them. Caspar Wessel (1799) and Jean-Robert Argand (1806) pictured them as points in a plane.",
+        "ar": "صادف جيرولامو كاردانو (١٥٤٥) جذوراً تربيعية لأعداد سالبة أثناء حل المعادلات التكعيبية، ووضع رافائيل بومبيلي (١٥٧٢) قواعد للحساب بها. ومثّلها كاسبار فيسل (١٧٩٩) وجان روبير أرغان (١٨٠٦) نقاطاً في مستوى."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "$i^3 = ?$",
+        "ar": "$i^3 = ?$"
+      },
+      "options": [
+        "$−i$",
+        "$i$",
+        "$1$",
+        "$−1$"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "$i^3 = i^2 · i = −i$ (three quarter-turns).",
+        "ar": "$i^3 = i^2 · i = −i$ (ثلاثة أرباع دورة)."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find $|3 + 4i|$.",
+        "ar": "أوجد $|3 + 4i|$."
+      },
+      "answer": 5,
+      "tol": 0,
+      "solution": {
+        "en": "$√(9 + 16) = 5$.",
+        "ar": "$√(9 + 16) = 5$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "What is $(3+2i)(3−2i)$?",
+        "ar": "ما قيمة $(3+2i)(3−2i)$؟"
+      },
+      "answer": 13,
+      "tol": 0,
+      "solution": {
+        "en": "The imaginary terms cancel and $9−4i²=13$.",
+        "ar": "تُلغى الحدود التخيلية ونحصل على $9−4i²=13$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "$i^2 = −1$; complex numbers $a + bi$ live in a plane.",
+          "ar": "$i^2 = −1$، والأعداد المركبة $a + bi$ تعيش في مستوى."
+        },
+        {
+          "en": "Multiplying by $i$ rotates by 90°.",
+          "ar": "الضرب في $i$ دوران بزاوية $90°$."
+        },
+        {
+          "en": "Essential in electricity, signals and quantum physics.",
+          "ar": "أساسية في الكهرباء والإشارات وفيزياء الكم."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Algebra and Trigonometry 2e, Section 2.4: Complex Numbers",
+      "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/2-4-complex-numbers",
+      "note": {
+        "en": "arithmetic with complex numbers",
+        "ar": "الحساب بالأعداد المركبة"
+      }
+    },
+    {
+      "title": "Math is Fun: Complex Numbers",
+      "url": "https://www.mathsisfun.com/numbers/complex-numbers.html",
+      "note": {
+        "en": "friendly introduction with the complex plane",
+        "ar": "مدخل ميسّر مع المستوى المركب"
+      }
+    },
+    {
+      "title": "Visual Complex Analysis (Tristan Needham)",
+      "url": "https://www.visualcomplexanalysis.com/",
+      "note": {
+        "en": "geometric intuition for complex numbers",
+        "ar": "حدس هندسي للأعداد المركبة"
+      }
+    },
+    {
+      "title": "BetterExplained",
+      "url": "https://betterexplained.com/",
+      "note": {
+        "en": "intuitive articles, including imaginary numbers as rotation",
+        "ar": "مقالات حدسية، منها الأعداد التخيلية بوصفها دوراناً"
+      }
+    },
+    {
+      "title": "3Blue1Brown",
+      "url": "https://www.3blue1brown.com/",
+      "note": {
+        "en": "visual videos on calculus, linear algebra and probability",
+        "ar": "فيديوهات بصرية في التفاضل والجبر الخطي والاحتمالات"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A complex number has the form $a+bi$, with real numbers $a$ and $b$ and a unit $i$ satisfying $i²=−1$.",
+    "ar": "العدد المركّب على الصورة $a+bi$، حيث $a$ و$b$ عددان حقيقيان و$i$ وحدة تحقق $i²=−1$."
+  }
+}

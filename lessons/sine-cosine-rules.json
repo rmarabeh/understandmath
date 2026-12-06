@@ -1,0 +1,403 @@
+{
+  "slug": "sine-cosine-rules",
+  "difficulty": "intermediate",
+  "topic": 4,
+  "prereq": [
+    "right-triangle-ratios"
+  ],
+  "related": [
+    "pythagorean-theorem",
+    "vectors"
+  ],
+  "title": {
+    "en": "The sine and cosine rules",
+    "ar": "قانونا الجيب وجيب التمام"
+  },
+  "question": {
+    "en": "How do we solve a triangle that has no right angle?",
+    "ar": "كيف نحل مثلثاً ليس فيه زاوية قائمة؟"
+  },
+  "objectives": [
+    {
+      "en": "Use the sine rule to find sides or angles.",
+      "ar": "استخدام قانون الجيب لإيجاد الأضلاع أو الزوايا."
+    },
+    {
+      "en": "Use the cosine rule as an extended Pythagoras.",
+      "ar": "استخدام قانون جيب التمام تعميماً لنظرية فيثاغورس."
+    },
+    {
+      "en": "Choose the right rule for the information given.",
+      "ar": "اختيار القانون المناسب للمعطيات."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Measuring across a lake",
+        "ar": "القياس عبر بحيرة"
+      },
+      "text": {
+        "en": "A surveyor knows the distances from one point on the shore to two points across the lake from each other (300 m and 400 m). The angle between those directions is 50°. Can the surveyor find the straight-line distance between the two points?",
+        "ar": "لا تستطيع المشي عبر بحيرة، لكن من نقطة على الشاطئ يمكنك قياس المسافة إلى كل طرف (٣٠٠ م و٤٠٠ م) والزاوية بين الاتجاهين ($50°$). تكوّن النقاط الثلاث مثلثاً **ليس** قائم الزاوية. هل يكفي ذلك لإيجاد عرض البحيرة؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🌊",
+          "label": {
+            "en": "Across the lake",
+            "ar": "عبر البحيرة"
+          },
+          "value": "? m"
+        },
+        {
+          "icon": "📏",
+          "label": {
+            "en": "Measured from shore",
+            "ar": "مسافتان من الشاطئ"
+          },
+          "value": "300 m, 400 m"
+        },
+        {
+          "icon": "∠",
+          "label": {
+            "en": "Angle between directions",
+            "ar": "الزاوية بين الاتجاهين"
+          },
+          "value": "50°"
+        }
+      ],
+      "caption": {
+        "en": "Across the lake (? m), Measured from shore (300 m, 400 m), Angle between directions (50°).",
+        "ar": "عبر البحيرة (? m)، مسافتان من الشاطئ (300 m, 400 m)، الزاوية بين الاتجاهين (50°)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 608,
+      "items": [
+        {
+          "label": "30°",
+          "value": 205
+        },
+        {
+          "label": "50°",
+          "value": 309
+        },
+        {
+          "label": "90°",
+          "value": 500
+        },
+        {
+          "label": "120°",
+          "value": 608
+        }
+      ],
+      "caption": {
+        "en": "Third side (m) for sides 300 m and 400 m: the wider the angle, the longer the side.",
+        "ar": "الضلع الثالث (م) للضلعين ٣٠٠ م و٤٠٠ م: كلما اتسعت الزاوية طال الضلع."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Angle between the sides",
+          "ar": "الزاوية بين الضلعين"
+        },
+        "30°",
+        "50°",
+        "90°",
+        "120°"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Third side (m)",
+            "ar": "الضلع الثالث (م)"
+          },
+          "205",
+          "309",
+          "500",
+          "608"
+        ]
+      ],
+      "caption": {
+        "en": "Sides 300 m and 400 m: as the angle opens, the third side grows; at 90° it is Pythagoras (500).",
+        "ar": "الضلعان ٣٠٠ م و٤٠٠ م: كلما اتسعت الزاوية طال الضلع الثالث، وعند $90°$ نحصل على فيثاغورس (٥٠٠)."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Two sides and the angle between them fix the triangle completely, like a hinge locked at one angle. The **cosine rule** computes the third side for any angle, and reduces to Pythagoras at 90°. The **sine rule** handles cases where you know a side and the angle opposite it.",
+        "ar": "ضلعان والزاوية المحصورة بينهما تحدد المثلث تماماً، مثل مفصلة مثبتة على زاوية واحدة. و**قانون جيب التمام** يحسب الضلع الثالث لأي زاوية، ويصبح نظرية فيثاغورس عند $90°$. أما **قانون الجيب** فيعالج الحالات التي تعرف فيها ضلعاً والزاوية المقابلة له."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Beyond right triangles",
+        "ar": "ما بعد المثلث القائم"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "A ship sees a lighthouse at one angle, sails 5 km and sees it at another angle. The triangle formed has no right angle, so SOH-CAH-TOA alone does not help. Two rules handle **every** triangle.",
+        "ar": "ترى سفينة منارة بزاوية معينة، ثم تبحر ٥ كيلومترات فتراها بزاوية أخرى. المثلث الناتج ليس قائماً، فلا تكفي النسب المثلثية البسيطة وحدها. لكن قانونين يحلّان **أي** مثلث."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "[[a|sin A]] = [[b|sin B]] = [[c|sin C]]        c² = a² + b² − 2ab cos C"
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "In any triangle with sides $a, b, c$ opposite angles $A, B, C$: the **sine rule** links each side to the sine of its opposite angle; the **cosine rule** finds a side from the two others and the angle between them.",
+        "ar": "في أي مثلث أضلاعه $a$ و $b$ و $c$ تقابل الزوايا $A$ و $B$ و $C$: **قانون الجيب** يربط كل ضلع بجيب الزاوية المقابلة له، و**قانون جيب التمام** يعطي ضلعاً من الضلعين الآخرين والزاوية المحصورة بينهما."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "The cosine rule is Pythagoras with a correction: if $C = 90°$ then $\\cos C = 0$ and it becomes $c^2 = a^2 + b^2$. When $C$ is wider than 90°, $\\cos C$ is negative and $c$ gets longer, exactly as you would expect when you open a hinge.",
+        "ar": "قانون جيب التمام هو نظرية فيثاغورس مع تصحيح: إذا كانت $C = 90°$ فإن $\\cos C = 0$ ويصبح $c^2 = a^2 + b^2$. وعندما تكون $C$ أوسع من $90°$ يكون $\\cos C$ سالباً فيطول $c$، تماماً كما تتوقع عند فتح مفصلة."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "pythag",
+      "a": 3,
+      "b": 4,
+      "dur": 2600,
+      "caption": {
+        "en": "When the angle is 90°, $\\cos 90° = 0$ and the cosine rule $c^2 = a^2 + b^2 − 2ab\\cos C$ becomes Pythagoras. The extra term corrects for angles that are not right.",
+        "ar": "عندما تكون الزاوية 90° يكون $\\cos 90° = 0$ وتصبح قاعدة جيب التمام $c^2 = a^2 + b^2 − 2ab\\cos C$ هي فيثاغورس. والحد الإضافي يصحّح للزوايا غير القائمة."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Distance across a lake",
+        "ar": "المسافة عبر بحيرة"
+      },
+      "intro": {
+        "en": "A surveyor stands at point $C$ on the shore. Points $A$ and $B$ are on opposite sides of the lake. The surveyor knows that $CA=300$ m and $CB=400$ m and measures the angle between those directions, $∠ACB=50°$. What is the straight-line distance $AB$ across the water?",
+        "ar": "يقف مسّاح عند النقطة $C$ على الشاطئ. تقع النقطتان $A$ و$B$ على ضفّتين متقابلتين. يعرف المسّاح أن المسافة $CA$ تساوي ٣٠٠ متر وأن المسافة $CB$ تساوي ٤٠٠ متر، ويقيس الزاوية بين الاتجاهين فيجد أن $∠ACB=50°$. ما المسافة المستقيمة $AB$ عبر الماء؟"
+      },
+      "figure": {
+        "kind": "lake-distance",
+        "caption": {
+          "en": "The 50° angle is at $C$, between the measured sides. The dashed segment $AB$ is the distance we want.",
+          "ar": "تقع زاوية ٥٠° عند النقطة $C$ بين الضلعين المعلومين. والقطعة المتقطّعة $AB$ هي المسافة المطلوبة."
+        }
+      },
+      "steps": [
+        {
+          "en": "**Choose the cosine rule.** We know two side lengths and the angle between them. The unknown side $AB$ is opposite the 50° angle.",
+          "ar": "**اختر قانون جيب التمام.** نعرف طولَي ضلعين والزاوية المحصورة بينهما. والضلع المجهول $AB$ يقابل زاوية ٥٠°."
+        },
+        {
+          "en": "**Substitute the measurements.** The squares add to $300²+400²=250 000$. The cosine correction is $2(300)(400)\\cos(50°)$, about $154 269.03$. Subtract it to get $AB²≈95 730.97$ square metres.",
+          "ar": "**عوّض بالقياسات.** مجموع المربّعين $300²+400²=250 000$. وحدّ التصحيح بجيب التمام هو $2(300)(400)\\cos(50°)$، أي نحو $154 269.03$. بطرحه نحصل على $AB²≈95 730.97$ متراً مربعاً."
+        },
+        {
+          "en": "**Take the positive square root.** $AB≈√(95 730.97)≈309.4$ m. The straight-line distance between the two points is **about 309 metres**.",
+          "ar": "**خذ الجذر التربيعي الموجب.** $AB≈√(95 730.97)≈309.4$ م. المسافة المستقيمة بين النقطتين **نحو ٣٠٩ أمتار**."
+        }
+      ]
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Using the sine rule with two sides and the angle between them.",
+        "ar": "استخدام قانون الجيب مع ضلعين والزاوية المحصورة بينهما."
+      },
+      "right": {
+        "en": "Use the cosine rule for that case.",
+        "ar": "استخدم قانون جيب التمام في هذه الحالة."
+      },
+      "why": {
+        "en": "The sine rule needs a side with its opposite angle as a known pair.",
+        "ar": "قانون الجيب يحتاج إلى ضلع وزاويته المقابلة زوجاً معلوماً."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Navigation",
+            "ar": "الملاحة"
+          },
+          "text": {
+            "en": "Ships and planes compute distances to landmarks from bearings.",
+            "ar": "تحسب السفن والطائرات المسافات إلى المعالم من الاتجاهات."
+          }
+        },
+        {
+          "title": {
+            "en": "Forces",
+            "ar": "القوى"
+          },
+          "text": {
+            "en": "The resultant of two forces at an angle is found with the cosine rule.",
+            "ar": "محصلة قوتين بينهما زاوية تُحسب بقانون جيب التمام."
+          }
+        },
+        {
+          "title": {
+            "en": "Surveying land",
+            "ar": "مساحة الأراضي"
+          },
+          "text": {
+            "en": "Plots of land are divided into triangles and measured.",
+            "ar": "تُقسم قطع الأراضي إلى مثلثات وتُقاس."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "The law of sines for plane and spherical triangles was stated and proved by mathematicians of the Islamic world such as Abu al-Wafa and Nasir al-Din al-Tusi, who used it in astronomy. Jamshid al-Kashi gave the cosine rule in a form suited to computation; in French it is still called \"théorème d'Al-Kashi\".",
+        "ar": "صاغ رياضيو العالم الإسلامي مثل أبي الوفاء البوزجاني ونصير الدين الطوسي قانون الجيب للمثلثات المستوية والكروية وبرهنوه، واستخدموه في الفلك. وقدّم جمشيد الكاشي قانون جيب التمام بصيغة مناسبة للحساب، ولا يزال يُسمى بالفرنسية «مبرهنة الكاشي»."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "You know two sides and the angle between them. Which rule finds the third side?",
+        "ar": "تعرف ضلعين والزاوية المحصورة بينهما. أي قانون يعطي الضلع الثالث؟"
+      },
+      "options": [
+        {
+          "en": "Cosine rule",
+          "ar": "قانون جيب التمام"
+        },
+        {
+          "en": "Sine rule",
+          "ar": "قانون الجيب"
+        },
+        {
+          "en": "Pythagoras only",
+          "ar": "فيثاغورس فقط"
+        },
+        {
+          "en": "Area formula",
+          "ar": "صيغة المساحة"
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "\"Two sides and the included angle\" is exactly the cosine rule's input.",
+        "ar": "«ضلعان والزاوية المحصورة» هي بالضبط مدخلات قانون جيب التمام."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Sides 5 and 8 with 60° between them. Find the third side.",
+        "ar": "ضلعان طولاهما ٥ و٨ والزاوية بينهما $60°$. أوجد الضلع الثالث."
+      },
+      "answer": 7,
+      "tol": 0.001,
+      "solution": {
+        "en": "$c^2 = 25 + 64 − 80 × 0.5 = 49$, so $c = 7$.",
+        "ar": "$c^2 = 25 + 64 − 80 × 0.5 = 49$، إذن $c = 7$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Two sides measure 3 and 4. Their included angle is 90°. Find the third side.",
+        "ar": "طولا ضلعين ٣ و٤ والزاوية بينهما ٩٠°. أوجد طول الضلع الثالث."
+      },
+      "answer": 5,
+      "tol": 0,
+      "solution": {
+        "en": "The cosine term vanishes. The length is $√(9+16)=5$.",
+        "ar": "يختفي حد جيب التمام. الطول $√(9+16)=5$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Sine rule: $a/\\sin A = b/\\sin B = c/\\sin C$.",
+          "ar": "قانون الجيب: $a/\\sin A = b/\\sin B = c/\\sin C$."
+        },
+        {
+          "en": "Cosine rule: Pythagoras plus a correction term.",
+          "ar": "قانون جيب التمام: فيثاغورس مع حد تصحيحي."
+        },
+        {
+          "en": "Together they solve any triangle.",
+          "ar": "معاً يحلان أي مثلث."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Algebra and Trigonometry 2e, Section 10.1: Non-right Triangles: Law of Sines",
+      "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/10-1-non-right-triangles-law-of-sines",
+      "note": {
+        "en": "the sine rule with navigation examples",
+        "ar": "قانون الجيب مع أمثلة ملاحية"
+      }
+    },
+    {
+      "title": "OpenStax, Algebra and Trigonometry 2e, Section 10.2: Non-right Triangles: Law of Cosines",
+      "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/10-2-non-right-triangles-law-of-cosines",
+      "note": {
+        "en": "the cosine rule and Heron's formula",
+        "ar": "قانون جيب التمام وصيغة هيرون"
+      }
+    },
+    {
+      "title": "Math is Fun: The Law of Cosines",
+      "url": "https://www.mathsisfun.com/algebra/trig-cosine-law.html",
+      "note": {
+        "en": "short explanation with examples",
+        "ar": "شرح قصير مع أمثلة"
+      }
+    },
+    {
+      "title": "MacTutor: Abu al-Wafa",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Abul-Wafa/",
+      "note": {
+        "en": "the law of sines in Islamic astronomy",
+        "ar": "قانون الجيب في الفلك الإسلامي"
+      }
+    },
+    {
+      "title": "GeoGebra Materials (also in Arabic)",
+      "url": "https://www.geogebra.org/materials",
+      "note": {
+        "en": "interactive geometry applets",
+        "ar": "تطبيقات هندسية تفاعلية"
+      }
+    }
+  ],
+  "definition": {
+    "en": "The sine and cosine rules connect side lengths and angles in any triangle. The sine rule pairs each side with its opposite angle, and the cosine rule relates two sides and their included angle to the third side.",
+    "ar": "يربط قانونا الجيب وجيب التمام بين الأضلاع والزوايا في أي مثلث. قانون الجيب يربط كل ضلع بزاويته المقابلة، وقانون جيب التمام يربط ضلعين والزاوية المحصورة بينهما بالضلع الثالث."
+  }
+}

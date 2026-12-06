@@ -1,0 +1,430 @@
+{
+  "slug": "inverse-composite",
+  "difficulty": "intermediate",
+  "topic": 3,
+  "prereq": [
+    "domain-range"
+  ],
+  "related": [
+    "exponential-logarithmic"
+  ],
+  "title": {
+    "en": "Inverse and composite functions",
+    "ar": "الدوال العكسية والمركبة"
+  },
+  "question": {
+    "en": "How do we chain two functions together, and how do we run a function backwards?",
+    "ar": "كيف نربط دالتين معاً؟ وكيف نشغّل الدالة بالعكس؟"
+  },
+  "objectives": [
+    {
+      "en": "Compose functions and read $f(g(x))$.",
+      "ar": "تركيب الدوال وقراءة $f(g(x))$."
+    },
+    {
+      "en": "Find the inverse of a simple function.",
+      "ar": "إيجاد الدالة العكسية لدالة بسيطة."
+    },
+    {
+      "en": "Know when an inverse exists.",
+      "ar": "معرفة متى توجد الدالة العكسية."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Buying online from abroad",
+        "ar": "الشراء من الخارج عبر الإنترنت"
+      },
+      "text": {
+        "en": "A jacket costs 50 dollars. Step 1 converts dollars to riyals (× 3.64). Step 2 adds 5% tax (× 1.05). Doing one step after the other is a **composite** function. If you only know the final price, you can work back by undoing each step in reverse order: an **inverse** function.",
+        "ar": "سعر سترة ٥٠ دولاراً. الخطوة الأولى تحوّل الدولار إلى ريال (× ٣٫٦٤)، والخطوة الثانية تضيف ضريبة ٥٪ (× ١٫٠٥). تنفيذ خطوة بعد أخرى **دالة مركبة**. وإذا عرفت السعر النهائي فقط، يمكنك الرجوع بإلغاء كل خطوة بترتيب معكوس: وهذه **دالة عكسية**."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🧥",
+          "label": {
+            "en": "Jacket price",
+            "ar": "سعر السترة"
+          },
+          "value": "50 USD"
+        },
+        {
+          "icon": "💱",
+          "label": {
+            "en": "Convert to riyals",
+            "ar": "حوّل إلى الريال"
+          },
+          "value": "×3.64"
+        },
+        {
+          "icon": "🧾",
+          "label": {
+            "en": "Add tax",
+            "ar": "أضف الضريبة"
+          },
+          "value": "×1.05"
+        }
+      ],
+      "caption": {
+        "en": "Jacket price (50 USD), Convert to riyals (×3.64), Add tax (×1.05).",
+        "ar": "سعر السترة (50 USD)، حوّل إلى الريال (×3.64)، أضف الضريبة (×1.05)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 200,
+      "items": [
+        {
+          "label": {
+            "en": "50 dollars",
+            "ar": "٥٠ دولاراً"
+          },
+          "value": 50
+        },
+        {
+          "label": {
+            "en": "× 3.64 → riyals",
+            "ar": "× ٣٫٦٤ ← ريال"
+          },
+          "value": 182
+        },
+        {
+          "label": {
+            "en": "× 1.05 → with tax",
+            "ar": "× ١٫٠٥ ← مع الضريبة"
+          },
+          "value": 191.1
+        }
+      ],
+      "caption": {
+        "en": "Forward: two steps. Backward: undo them in the opposite order.",
+        "ar": "إلى الأمام: خطوتان. وإلى الخلف: نلغيهما بالترتيب المعاكس."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Direction",
+          "ar": "الاتجاه"
+        },
+        {
+          "en": "Step 1",
+          "ar": "الخطوة ١"
+        },
+        {
+          "en": "Step 2",
+          "ar": "الخطوة ٢"
+        },
+        {
+          "en": "Result",
+          "ar": "الناتج"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "forward",
+            "ar": "إلى الأمام"
+          },
+          "50 × 3.64 = 182",
+          "182 × 1.05 = 191.10",
+          "191.10"
+        ],
+        [
+          {
+            "en": "backward",
+            "ar": "إلى الخلف"
+          },
+          "191.10 ÷ 1.05 = 182",
+          "182 ÷ 3.64 = 50",
+          "50"
+        ]
+      ],
+      "caption": {
+        "en": "To undo, reverse both the order and the operations.",
+        "ar": "للإلغاء نعكس الترتيب والعمليات معاً."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Like putting on socks then shoes, and taking off shoes then socks: composing applies steps in order, and the inverse peels them off in the opposite order.",
+        "ar": "مثل لبس الجوارب ثم الحذاء، ثم خلع الحذاء ثم الجوارب: التركيب يطبّق الخطوات بالترتيب، والعكس ينزعها بالترتيب المعاكس."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Steps in a recipe",
+        "ar": "خطوات في وصفة"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "To convert a price in dollars to riyals and then add tax, you apply one rule after another: that is a **composite** function. To get back from the final price to the original, you undo each step in reverse order: remove the tax, then convert back. That is the **inverse**.",
+        "ar": "لتحويل سعر بالدولار إلى ريال ثم إضافة الضريبة، تطبّق قاعدة بعد أخرى: هذه **دالة مركبة**. وللعودة من السعر النهائي إلى الأصلي تعكس كل خطوة بترتيب معكوس: تحذف الضريبة ثم تحوّل العملة رجوعاً. وهذه هي **الدالة العكسية**."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "The composite $f ∘ g$ is $(f ∘ g)(x) = f(g(x))$: apply $g$ first, then $f$. The inverse $f^{−1}$ undoes $f$: $f^{−1}(f(x)) = x$.",
+        "ar": "الدالة المركبة $f ∘ g$ هي $(f ∘ g)(x) = f(g(x))$: نطبّق $g$ أولاً ثم $f$. والدالة العكسية $f^{−1}$ تلغي أثر $f$: $f^{−1}(f(x)) = x$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        -3,
+        6
+      ],
+      "yr": [
+        -3,
+        6
+      ],
+      "xstep": 1,
+      "ystep": 1,
+      "curves": [
+        {
+          "f": "2*x+1",
+          "color": "#6366f1",
+          "label": "f(x) = 2x + 1",
+          "lx": 1.6
+        },
+        {
+          "f": "(x-1)/2",
+          "color": "#e11d48",
+          "label": "f⁻¹(x) = (x − 1)/2",
+          "lx": 4.4
+        },
+        {
+          "f": "x",
+          "color": "#94a3b8",
+          "label": "y = x",
+          "lx": 5.2,
+          "dash": true
+        }
+      ],
+      "points": [
+        {
+          "x": 1,
+          "y": 3,
+          "label": "(1, 3)"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "label": "(3, 1)",
+          "color": "#e11d48",
+          "dy": 18
+        }
+      ],
+      "caption": {
+        "en": "An inverse undoes the function, so its graph is the mirror image in the line $y = x$: the point (1, 3) becomes (3, 1).",
+        "ar": "الدالة العكسية تلغي عمل الدالة، لذا منحناها صورة مرآة في الخط $y = x$: النقطة (1, 3) تصبح (3, 1)."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "f(x) = 2x + 3   ⇒   f⁻¹(x) = [[x − 3|2]]"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "$f$ says \"multiply by 2, then add 3\". To undo it, reverse the steps and the operations: \"subtract 3, then divide by 2\". An inverse exists only if no two inputs give the same output (the function is one-to-one); otherwise we would not know which input to return.",
+        "ar": "$f$ تقول: «اضرب في ٢ ثم أضف ٣». ولإلغاء ذلك نعكس الخطوات والعمليات: «اطرح ٣ ثم اقسم على ٢». ولا توجد دالة عكسية إلا إذا لم يعطِ مدخلان المخرج نفسه (أي الدالة متباينة)، وإلا فلن نعرف أي المدخلين نعيد."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Temperature",
+        "ar": "درجة الحرارة"
+      },
+      "steps": [
+        {
+          "en": "$F(C) = 1.8C + 32$ converts Celsius to Fahrenheit.",
+          "ar": "$F(C) = 1.8C + 32$ تحوّل المئوية إلى فهرنهايت."
+        },
+        {
+          "en": "Inverse: $C = [[F − 32|1.8]]$. For 212 °F: $C = 100$ °C.",
+          "ar": "العكسية: $C = [[F − 32|1.8]]$. لـ ٢١٢ فهرنهايت: $C = 100$ مئوية."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$f^{−1}(x) = [[1|f(x)]]$",
+        "ar": "$f^{−1}(x) = [[1|f(x)]]$"
+      },
+      "right": {
+        "en": "$f^{−1}$ is the function that undoes $f$, not its reciprocal.",
+        "ar": "$f^{−1}$ هي الدالة التي تلغي أثر $f$، وليست مقلوبها."
+      },
+      "why": {
+        "en": "For $f(x) = 2x + 3$: $f^{−1}(x) = [[x − 3|2]]$, but $[[1|2x + 3]]$ is something else.",
+        "ar": "للدالة $f(x) = 2x + 3$: $f^{−1}(x) = [[x − 3|2]]$، أما $[[1|2x + 3]]$ فشيء آخر."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$f(g(x)) = g(f(x))$ always.",
+        "ar": "$f(g(x)) = g(f(x))$ دائماً."
+      },
+      "right": {
+        "en": "Order matters: with $f(x) = x + 1$, $g(x) = 2x$, $f(g(x)) = 2x + 1$ but $g(f(x)) = 2x + 2$.",
+        "ar": "الترتيب مهم: مع $f(x) = x + 1$ و $g(x) = 2x$ يكون $f(g(x)) = 2x + 1$ بينما $g(f(x)) = 2x + 2$."
+      },
+      "why": {
+        "en": "Putting on socks then shoes is not the same as shoes then socks.",
+        "ar": "لبس الجوارب ثم الحذاء يختلف عن لبس الحذاء ثم الجوارب."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Encryption",
+            "ar": "التشفير"
+          },
+          "text": {
+            "en": "Encrypting is a function; decrypting is its inverse.",
+            "ar": "التشفير دالة، وفك التشفير دالتها العكسية."
+          }
+        },
+        {
+          "title": {
+            "en": "Currency",
+            "ar": "العملات"
+          },
+          "text": {
+            "en": "Converting there and back again should return the original amount (ignoring fees).",
+            "ar": "التحويل ذهاباً وإياباً يعيد المبلغ الأصلي (بإهمال الرسوم)."
+          }
+        },
+        {
+          "title": {
+            "en": "Programming",
+            "ar": "البرمجة"
+          },
+          "text": {
+            "en": "Programs are built by composing small functions.",
+            "ar": "تُبنى البرامج بتركيب دوال صغيرة."
+          }
+        }
+      ]
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "If $f(x) = x^2$ and $g(x) = x + 3$, what is $f(g(1))$?",
+        "ar": "إذا كانت $f(x) = x^2$ و $g(x) = x + 3$، فما قيمة $f(g(1))$؟"
+      },
+      "options": [
+        "16",
+        "4",
+        "10",
+        "7"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "$g(1) = 4$, then $f(4) = 16$.",
+        "ar": "$g(1) = 4$ ثم $f(4) = 16$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "If $f(x) = 5x − 2$, find $f^{−1}(13)$.",
+        "ar": "إذا كانت $f(x) = 5x − 2$، فأوجد $f^{−1}(13)$."
+      },
+      "answer": 3,
+      "tol": 0,
+      "solution": {
+        "en": "Solve $5x − 2 = 13$: $x = 3$.",
+        "ar": "نحل $5x − 2 = 13$: $x = 3$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "If $f(x)=x²$ and $g(x)=x+3$, what is $g(f(2))$?",
+        "ar": "إذا كانت $f(x)=x²$ و$g(x)=x+3$، فما $g(f(2))$؟"
+      },
+      "answer": 7,
+      "tol": 0,
+      "solution": {
+        "en": "Apply f first to get 4, then add 3.",
+        "ar": "طبّق f أولاً فتعطي ٤، ثم أضف ٣."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "$f(g(x))$: do $g$ first, then $f$; order matters.",
+          "ar": "$f(g(x))$: نطبّق $g$ أولاً ثم $f$، والترتيب مهم."
+        },
+        {
+          "en": "The inverse reverses the steps in reverse order.",
+          "ar": "الدالة العكسية تعكس الخطوات بترتيب معكوس."
+        },
+        {
+          "en": "Only one-to-one functions have inverses.",
+          "ar": "الدوال المتباينة فقط لها دوال عكسية."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, College Algebra 2e, Section 3.4: Composition of Functions",
+      "url": "https://openstax.org/books/college-algebra-2e/pages/3-4-composition-of-functions",
+      "note": {
+        "en": "combining functions step by step",
+        "ar": "تركيب الدوال خطوة بخطوة"
+      }
+    },
+    {
+      "title": "OpenStax, College Algebra 2e, Section 3.7: Inverse Functions",
+      "url": "https://openstax.org/books/college-algebra-2e/pages/3-7-inverse-functions",
+      "note": {
+        "en": "finding and checking inverses",
+        "ar": "إيجاد الدوال العكسية والتحقق منها"
+      }
+    },
+    {
+      "title": "Desmos graphing calculator",
+      "url": "https://www.desmos.com/",
+      "note": {
+        "en": "graph the functions yourself and move the sliders",
+        "ar": "ارسم الدوال بنفسك وحرّك المؤشرات"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A composition feeds the output of one function into another. An inverse function undoes the original function on a domain where each output comes from exactly one input.",
+    "ar": "تركيب الدوال يجعل ناتج إحدى الدوال مدخلاً لدالة أخرى. والدالة العكسية تعيد الناتج إلى مدخله الأصلي عندما يكون لكل ناتج مدخل واحد فقط."
+  }
+}

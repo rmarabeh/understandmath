@@ -1,0 +1,425 @@
+{
+  "slug": "sets-logic",
+  "difficulty": "beginner",
+  "topic": 7,
+  "prereq": [],
+  "related": [
+    "proof-techniques",
+    "probability"
+  ],
+  "title": {
+    "en": "Sets and logic",
+    "ar": "المجموعات والمنطق"
+  },
+  "question": {
+    "en": "How do search engines, databases and arguments all use the same three words: AND, OR, NOT?",
+    "ar": "كيف تستخدم محركات البحث وقواعد البيانات والحجج المنطقية الكلمات الثلاث نفسها: و، أو، ليس؟"
+  },
+  "objectives": [
+    {
+      "en": "Describe sets and use union, intersection and complement.",
+      "ar": "وصف المجموعات واستخدام الاتحاد والتقاطع والمتممة."
+    },
+    {
+      "en": "Evaluate statements with AND, OR, NOT and \"if … then\".",
+      "ar": "تقييم العبارات باستخدام «و» و«أو» و«ليس» و«إذا … فإن»."
+    },
+    {
+      "en": "Draw and read Venn diagrams.",
+      "ar": "رسم أشكال فن وقراءتها."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Planning a school trip",
+        "ar": "التخطيط لرحلة مدرسية"
+      },
+      "text": {
+        "en": "A teacher asks 30 students two questions: \"Can you swim?\" and \"Can you ride a bike?\". 18 can swim, 15 can ride, and 7 can do both. How many students can do at least one? How many can do neither?",
+        "ar": "يسأل معلم ٣٠ طالباً سؤالين: «هل تجيد السباحة؟» و«هل تجيد ركوب الدراجة؟». ١٨ يجيدون السباحة، و١٥ يجيدون ركوب الدراجة، و٧ يجيدون الاثنين. كم طالباً يجيد واحدة على الأقل؟ وكم لا يجيد أياً منهما؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🏊",
+          "label": {
+            "en": "Can swim",
+            "ar": "يجيدون السباحة"
+          },
+          "value": "18"
+        },
+        {
+          "icon": "🚲",
+          "label": {
+            "en": "Can ride a bike",
+            "ar": "يجيدون ركوب الدراجة"
+          },
+          "value": "15"
+        },
+        {
+          "icon": "🏊🚲",
+          "label": {
+            "en": "Can do both",
+            "ar": "يجيدون النشاطين"
+          },
+          "value": "7"
+        }
+      ],
+      "caption": {
+        "en": "Can swim (18), Can ride a bike (15), Can do both (7).",
+        "ar": "يجيدون السباحة (18)، يجيدون ركوب الدراجة (15)، يجيدون النشاطين (7)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 11,
+      "items": [
+        {
+          "label": {
+            "en": "swim only",
+            "ar": "السباحة فقط"
+          },
+          "value": 11,
+          "color": "#2563eb"
+        },
+        {
+          "label": {
+            "en": "both",
+            "ar": "الاثنتان"
+          },
+          "value": 7,
+          "color": "#9333ea"
+        },
+        {
+          "label": {
+            "en": "ride only",
+            "ar": "الدراجة فقط"
+          },
+          "value": 8,
+          "color": "#db2777"
+        },
+        {
+          "label": {
+            "en": "neither",
+            "ar": "لا شيء"
+          },
+          "value": 4,
+          "color": "#94a3b8"
+        }
+      ],
+      "caption": {
+        "en": "11 + 7 + 8 + 4 = 30 students: each student counted exactly once.",
+        "ar": "١١ + ٧ + ٨ + ٤ = ٣٠ طالباً: كل طالب محسوب مرة واحدة فقط."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Group",
+          "ar": "المجموعة"
+        },
+        {
+          "en": "Students",
+          "ar": "الطلاب"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "swim only",
+            "ar": "السباحة فقط"
+          },
+          "18 − 7 = 11"
+        ],
+        [
+          {
+            "en": "ride only",
+            "ar": "الدراجة فقط"
+          },
+          "15 − 7 = 8"
+        ],
+        [
+          {
+            "en": "both",
+            "ar": "الاثنتان"
+          },
+          "7"
+        ],
+        [
+          {
+            "en": "at least one",
+            "ar": "واحدة على الأقل"
+          },
+          "11 + 8 + 7 = 26"
+        ],
+        [
+          {
+            "en": "neither",
+            "ar": "لا شيء"
+          },
+          "30 − 26 = 4"
+        ]
+      ],
+      "caption": {
+        "en": "Counting the overlap only once is the key; a Venn diagram makes it visible.",
+        "ar": "المفتاح هو عدّ المنطقة المشتركة مرة واحدة فقط، وشكل فن يوضّح ذلك."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Each question defines a **set** of students. \"Swim AND ride\" is the overlap (intersection), \"swim OR ride\" is everyone in either circle (union), and \"NOT either\" is outside both circles (complement). The same three words drive search engines, databases and computer chips.",
+        "ar": "كل سؤال يحدد **مجموعة** من الطلاب. «السباحة و الدراجة» هي المنطقة المشتركة (التقاطع)، و«السباحة أو الدراجة» كل من في أي من الدائرتين (الاتحاد)، و«ليس أياً منهما» خارج الدائرتين (المتممة). والكلمات الثلاث نفسها تُشغّل محركات البحث وقواعد البيانات ورقائق الحاسوب."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Grouping things",
+        "ar": "تجميع الأشياء"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "A **set** is just a collection: the students in a class, the even numbers, the songs in a playlist. Searching for \"cheap AND nearby\" restaurants keeps only those in both groups; \"pizza OR burgers\" accepts either. Logic is the arithmetic of true and false, and sets are its pictures.",
+        "ar": "**المجموعة** مجرد تجمّع: طلاب صف، أو الأعداد الزوجية، أو أغاني قائمة تشغيل. البحث عن مطاعم «رخيصة و قريبة» يُبقي فقط ما ينتمي إلى المجموعتين معاً، أما «بيتزا أو برغر» فيقبل أياً منهما. المنطق حساب الصواب والخطأ، والمجموعات صوره."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "$A ∪ B$ (union): in $A$ **or** $B$ (or both). $A ∩ B$ (intersection): in $A$ **and** $B$. $A′$ (complement): **not** in $A$. \"If $P$ then $Q$\" is false only when $P$ is true and $Q$ is false.",
+        "ar": "$A ∪ B$ (الاتحاد): في $A$ **أو** $B$ (أو كليهما). $A ∩ B$ (التقاطع): في $A$ **و** $B$ معاً. $A′$ (المتممة): **ليس** في $A$. والعبارة «إذا $P$ فإن $Q$» تكون خاطئة فقط عندما تكون $P$ صحيحة و $Q$ خاطئة."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "venn",
+      "a": 12,
+      "b": 8,
+      "both": 5,
+      "la": {
+        "en": "play football",
+        "ar": "يلعبون كرة القدم"
+      },
+      "lb": {
+        "en": "play chess",
+        "ar": "يلعبون الشطرنج"
+      },
+      "lboth": {
+        "en": "in both sets: the intersection",
+        "ar": "في المجموعتين: التقاطع"
+      },
+      "dur": 2600,
+      "caption": {
+        "en": "When two groups overlap, the students who do both are counted once, in the middle: $|A ∪ B| = 12 + 5 + 8 = 25$, not $17 + 13 = 30$.",
+        "ar": "عندما تتداخل مجموعتان، يُعدّ الطلاب الذين يمارسون النشاطين مرة واحدة في الوسط: $|A ∪ B| = 12 + 5 + 8 = 25$، لا $17 + 13 = 30$."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "|A ∪ B| = |A| + |B| − |A ∩ B|"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "When counting a union, items in both sets are counted twice, once in $A$ and once in $B$, so we subtract the overlap once. A Venn diagram makes this visible: the middle region belongs to both circles.",
+        "ar": "عند عدّ عناصر الاتحاد تُحسب العناصر المشتركة مرتين، مرة في $A$ ومرة في $B$، لذا نطرح التقاطع مرة واحدة. وشكل فن يوضح ذلك: المنطقة الوسطى تنتمي إلى الدائرتين معاً."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Languages in a class",
+        "ar": "اللغات في صف"
+      },
+      "steps": [
+        {
+          "en": "In a class of 30, 18 speak Arabic, 15 speak French, and 7 speak both.",
+          "ar": "في صف من ٣٠ طالباً، يتحدث ١٨ العربية و١٥ الفرنسية و٧ كلتيهما."
+        },
+        {
+          "en": "Speaking at least one: $18 + 15 − 7 = 26$.",
+          "ar": "من يتحدث واحدة على الأقل: $18 + 15 − 7 = 26$."
+        },
+        {
+          "en": "Speaking neither: $30 − 26 = 4$.",
+          "ar": "من لا يتحدث أياً منهما: $30 − 26 = 4$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "\"If it rains, the ground is wet\" means \"if the ground is wet, it rained\".",
+        "ar": "«إذا أمطرت فإن الأرض مبتلة» تعني «إذا كانت الأرض مبتلة فقد أمطرت»."
+      },
+      "right": {
+        "en": "The converse is a different statement; a sprinkler can wet the ground too.",
+        "ar": "العكس عبارة مختلفة؛ فقد تبلّ الرشاشات الأرض أيضاً."
+      },
+      "why": {
+        "en": "\"If $P$ then $Q$\" does not mean \"if $Q$ then $P$\".",
+        "ar": "«إذا $P$ فإن $Q$» لا تعني «إذا $Q$ فإن $P$»."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Search engines",
+            "ar": "محركات البحث"
+          },
+          "text": {
+            "en": "Advanced search uses AND, OR and NOT to filter results.",
+            "ar": "البحث المتقدم يستخدم «و» و«أو» و«ليس» لتصفية النتائج."
+          }
+        },
+        {
+          "title": {
+            "en": "Databases",
+            "ar": "قواعد البيانات"
+          },
+          "text": {
+            "en": "Queries combine conditions exactly like set operations.",
+            "ar": "الاستعلامات تجمع الشروط تماماً مثل عمليات المجموعات."
+          }
+        },
+        {
+          "title": {
+            "en": "Computer chips",
+            "ar": "رقائق الحاسوب"
+          },
+          "text": {
+            "en": "Processors are built from billions of AND, OR and NOT gates.",
+            "ar": "تُبنى المعالجات من مليارات البوابات المنطقية «و» و«أو» و«ليس»."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "George Boole's The Laws of Thought (1854) turned logic into algebra with true/false values. In 1937 Claude Shannon showed that Boole's algebra describes electrical switching circuits, laying the foundation of digital computers. Georg Cantor founded set theory in the 1870s.",
+        "ar": "حوّل جورج بول المنطق إلى جبر بقيم الصواب والخطأ في كتابه «قوانين الفكر» (١٨٥٤). وفي عام ١٩٣٧ بيّن كلود شانون أن جبر بول يصف دوائر التبديل الكهربائية، فوضع أساس الحواسيب الرقمية. وأسس جورج كانتور نظرية المجموعات في سبعينيات القرن التاسع عشر."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "$A = \\{1, 2, 3, 4\\}$, $B = \\{3, 4, 5\\}$. What is $A ∩ B$?",
+        "ar": "$A = \\{1, 2, 3, 4\\}$ و $B = \\{3, 4, 5\\}$. ما $A ∩ B$؟"
+      },
+      "options": [
+        "$\\{3, 4\\}$",
+        "$\\{1, 2, 3, 4, 5\\}$",
+        "$\\{1, 2\\}$",
+        "$\\{5\\}$"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "The intersection keeps elements in both sets: 3 and 4.",
+        "ar": "التقاطع يُبقي العناصر المشتركة بين المجموعتين: ٣ و٤."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "40 people: 25 like tea, 20 like coffee, 10 like both. How many like neither?",
+        "ar": "٤٠ شخصاً: ٢٥ يحبون الشاي و٢٠ يحبون القهوة و١٠ يحبون كليهما. كم شخصاً لا يحب أياً منهما؟"
+      },
+      "answer": 5,
+      "tol": 0,
+      "solution": {
+        "en": "At least one: $25 + 20 − 10 = 35$; neither: $40 − 35 = 5$.",
+        "ar": "واحد على الأقل: $25 + 20 − 10 = 35$؛ لا شيء: $40 − 35 = 5$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "If A has 4 members, B has 5 members, and their intersection has 3, how many are in their union?",
+        "ar": "إذا كان في أ ٤ عناصر وفي ب ٥، وفي التقاطع ٣، فكم عنصراً في الاتحاد؟"
+      },
+      "answer": 6,
+      "tol": 0,
+      "solution": {
+        "en": "Subtract the double count: $4+5−3=6$.",
+        "ar": "اطرح العناصر التي عُدّت مرتين: $4+5−3=6$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Union = OR, intersection = AND, complement = NOT.",
+          "ar": "الاتحاد = أو، التقاطع = و، المتممة = ليس."
+        },
+        {
+          "en": "Subtract the overlap once when counting a union.",
+          "ar": "اطرح التقاطع مرة واحدة عند عدّ الاتحاد."
+        },
+        {
+          "en": "\"If P then Q\" is not the same as \"if Q then P\".",
+          "ar": "«إذا P فإن Q» ليست «إذا Q فإن P»."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Contemporary Mathematics, Section 1.1: Basic Set Concepts",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/1-1-basic-set-concepts",
+      "note": {
+        "en": "sets, elements and Venn diagrams",
+        "ar": "المجموعات والعناصر وأشكال فن"
+      }
+    },
+    {
+      "title": "OpenStax, Contemporary Mathematics, Section 2.1: Statements and Quantifiers",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/2-1-statements-and-quantifiers",
+      "note": {
+        "en": "logical statements and negation",
+        "ar": "العبارات المنطقية والنفي"
+      }
+    },
+    {
+      "title": "Math is Fun: Sets",
+      "url": "https://www.mathsisfun.com/sets/sets-introduction.html",
+      "note": {
+        "en": "friendly introduction",
+        "ar": "مدخل ميسّر"
+      }
+    },
+    {
+      "title": "MacTutor: George Boole",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Boole/",
+      "note": {
+        "en": "the algebra of logic",
+        "ar": "جبر المنطق"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A set is a collection of distinct objects. Logic studies how statements combine and when a conclusion follows from assumptions.",
+    "ar": "المجموعة تجمّع من عناصر متميّزة. ويدرس المنطق كيف ترتبط العبارات ومتى تترتّب نتيجة على افتراضات معيّنة."
+  }
+}

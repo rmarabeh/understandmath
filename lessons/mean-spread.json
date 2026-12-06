@@ -1,0 +1,711 @@
+{
+  "slug": "mean-spread",
+  "difficulty": "beginner",
+  "topic": 6,
+  "prereq": [
+    "data-visualization"
+  ],
+  "related": [
+    "distributions",
+    "data-visualization",
+    "probability"
+  ],
+  "title": {
+    "en": "Mean, median and spread",
+    "ar": "المتوسط والوسيط والتشتت"
+  },
+  "question": {
+    "en": "What is a \"typical\" value, and why is the average salary often misleading?",
+    "ar": "ما القيمة «النموذجية»؟ ولماذا يكون متوسط الرواتب مضللاً في كثير من الأحيان؟"
+  },
+  "objectives": [
+    {
+      "en": "Read a frequency table and compute mean, median and mode.",
+      "ar": "قراءة جدول التكرار وحساب المتوسط الحسابي والوسيط والمنوال."
+    },
+    {
+      "en": "Measure spread with range and standard deviation.",
+      "ar": "قياس التشتت بالمدى والانحراف المعياري."
+    },
+    {
+      "en": "Choose the right summary for the data.",
+      "ar": "اختيار المقياس المناسب للبيانات."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Two basketball players",
+        "ar": "لاعبا كرة سلة"
+      },
+      "text": {
+        "en": "Over five games, Ali scores 10, 11, 9, 10, 10 points and Hassan scores 2, 20, 4, 18, 6. A coach needs someone reliable. Who is better?",
+        "ar": "في خمس مباريات سجّل علي ١٠ و١١ و٩ و١٠ و١٠ نقاط، وسجّل حسن ٢ و٢٠ و٤ و١٨ و٦. يحتاج المدرب إلى لاعب يمكن الاعتماد عليه. أيهما أفضل؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🏀",
+          "label": {
+            "en": "Ali: five games",
+            "ar": "علي: خمس مباريات"
+          },
+          "value": "10, 11, 9, 10, 10"
+        },
+        {
+          "icon": "🏀",
+          "label": {
+            "en": "Hassan: five games",
+            "ar": "حسن: خمس مباريات"
+          },
+          "value": "2, 20, 4, 18, 6"
+        }
+      ],
+      "caption": {
+        "en": "Ali: five games (10, 11, 9, 10, 10), Hassan: five games (2, 20, 4, 18, 6).",
+        "ar": "علي: خمس مباريات (10, 11, 9, 10, 10)، حسن: خمس مباريات (2, 20, 4, 18, 6)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 20,
+      "items": [
+        {
+          "label": {
+            "en": "Ali, lowest",
+            "ar": "علي، الأدنى"
+          },
+          "value": 9,
+          "color": "#0d9488"
+        },
+        {
+          "label": {
+            "en": "Ali, highest",
+            "ar": "علي، الأعلى"
+          },
+          "value": 11,
+          "color": "#0d9488"
+        },
+        {
+          "label": {
+            "en": "Hassan, lowest",
+            "ar": "حسن، الأدنى"
+          },
+          "value": 2,
+          "color": "#e11d48"
+        },
+        {
+          "label": {
+            "en": "Hassan, highest",
+            "ar": "حسن، الأعلى"
+          },
+          "value": 20,
+          "color": "#e11d48"
+        }
+      ],
+      "caption": {
+        "en": "Same average (10), very different spread.",
+        "ar": "المتوسط نفسه (١٠)، والتشتت مختلف جداً."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Player",
+          "ar": "اللاعب"
+        },
+        {
+          "en": "Mean",
+          "ar": "المتوسط"
+        },
+        {
+          "en": "Median",
+          "ar": "الوسيط"
+        },
+        {
+          "en": "Range",
+          "ar": "المدى"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Ali",
+            "ar": "علي"
+          },
+          "10",
+          "10",
+          "2"
+        ],
+        [
+          {
+            "en": "Hassan",
+            "ar": "حسن"
+          },
+          "10",
+          "6",
+          "18"
+        ]
+      ],
+      "caption": {
+        "en": "Same mean, very different consistency.",
+        "ar": "المتوسط نفسه، لكن الثبات مختلف جداً."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Both average 10 points, so the **mean** alone cannot tell them apart. The **median** shows Hassan's typical game is only 6, and the **range** shows how much his scores swing. To describe data we need a centre **and** a spread.",
+        "ar": "متوسط كل منهما ١٠ نقاط، لذا لا يميّز **المتوسط** وحده بينهما. ويبيّن **الوسيط** أن مباراة حسن النموذجية ٦ نقاط فقط، ويبيّن **المدى** مقدار تذبذب نتائجه. ولوصف البيانات نحتاج إلى مقياس للمركز **و**مقياس للتشتت."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with the basics",
+        "ar": "أساسيات الإحصاء الوصفي"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Suppose six students record how many books they read last month: 6, 2, 10, 4, 2, 6. Each student's count is an **observation**. The number of books read is the **variable**. The **frequency** of a value is how many times it occurs.",
+        "ar": "سجّل ستة طلاب عدد الكتب التي قرؤوها الشهر الماضي: ٦، ٢، ١٠، ٤، ٢، ٦. عدد كتب كل طالب هو **مشاهدة**. وعدد الكتب المقروءة هو **المتغير**. أما **تكرار** القيمة فهو عدد مرات ظهورها."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Books read",
+          "ar": "عدد الكتب المقروءة"
+        },
+        "2",
+        "4",
+        "6",
+        "10"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Frequency",
+            "ar": "التكرار"
+          },
+          "2",
+          "1",
+          "2",
+          "1"
+        ]
+      ],
+      "caption": {
+        "en": "The frequencies add up to six observations.",
+        "ar": "مجموع التكرارات يساوي ست مشاهدات."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Four ways to summarise the same data",
+        "ar": "أربع طرق لتلخيص البيانات نفسها"
+      },
+      "steps": [
+        {
+          "en": "**Mean:** Add all six counts and divide by six: $[[6+2+10+4+2+6|6]]=5$ books.",
+          "ar": "**المتوسط الحسابي:** اجمع القيم الست واقسم على ستة: $[[6+2+10+4+2+6|6]]=5$ كتب."
+        },
+        {
+          "en": "**Median:** Sort the counts: $2, 2, 4, 6, 6, 10$. Average the middle two, 4 and 6: $[[4+6|2]]=5$ books. With an odd number of observations, use the single middle value.",
+          "ar": "**الوسيط:** رتّب القيم: $2, 2, 4, 6, 6, 10$. احسب متوسط القيمتين الوسطيتين ٤ و٦: $[[4+6|2]]=5$ كتب. إذا كان عدد المشاهدات فردياً، خذ القيمة الوسطى وحدها."
+        },
+        {
+          "en": "**Mode:** Both 2 and 6 occur twice, more often than any other count. Both are modes. If every value occurs once, there is no mode.",
+          "ar": "**المنوال:** يظهر كل من ٢ و٦ مرتين، أي أكثر من بقية القيم، فكلاهما منوال. إذا ظهرت كل قيمة مرة واحدة فلا منوال."
+        },
+        {
+          "en": "**Range:** Subtract the smallest count from the largest: $10-2=8$ books.",
+          "ar": "**المدى:** اطرح أصغر قيمة من أكبر قيمة: $10-2=8$ كتب."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "numberline",
+      "min": 0,
+      "max": 10,
+      "step": 1,
+      "points": [
+        {
+          "v": 2
+        },
+        {
+          "v": 4,
+          "label": "4"
+        },
+        {
+          "v": 5,
+          "label": {
+            "en": "Median",
+            "ar": "الوسيط"
+          },
+          "color": "#e11d48"
+        },
+        {
+          "v": 6,
+          "label": "6"
+        },
+        {
+          "v": 10
+        }
+      ],
+      "caption": {
+        "en": "The median of the six book counts lies halfway between the two middle counts, 4 and 6. The line marks each distinct count once. Use the frequency table to see repeated values.",
+        "ar": "يقع وسيط الأعداد الستة في منتصف المسافة بين القيمتين الوسطيتين ٤ و٦. يمثّل الخط كل قيمة مختلفة بنقطة واحدة. راجع جدول التكرار لمعرفة القيم المكررة."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Suppose the largest book count were 22 instead of 10. The mean would rise from 5 to 7, and the range from 8 to 20. The middle pair would still be 4 and 6, so the median would stay at 5.",
+        "ar": "إذا كانت أكبر قيمة ٢٢ بدلاً من ١٠، لارتفع المتوسط من ٥ إلى ٧، وارتفع المدى من ٨ إلى ٢٠. تبقى القيمتان الوسطيتان ٤ و٦، فيظل الوسيط ٥."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "One number for a whole group",
+        "ar": "عدد واحد لمجموعة كاملة"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Nine friends earn about 3000 each. A tenth friend earns 100000. The mean salary jumps to 12700, which describes nobody in the group. The **median**, the middle value, stays at 3000. Choosing the right \"average\" matters.",
+        "ar": "تسعة أصدقاء يتقاضى كل منهم نحو ٣٠٠٠، وصديق عاشر يتقاضى ١٠٠٠٠٠. يقفز متوسط الراتب إلى ١٢٧٠٠، وهو رقم لا يصف أحداً في المجموعة. أما **الوسيط**، أي القيمة الوسطى، فيبقى ٣٠٠٠. اختيار «المتوسط» المناسب أمر مهم."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "**Mean**: sum ÷ count. **Median**: the middle value when sorted, or the mean of the two middle values if the count is even. **Mode**: the most common value. **Range**: largest − smallest. **Standard deviation**: a typical distance of the data from the mean.",
+        "ar": "**المتوسط الحسابي**: المجموع ÷ العدد. **الوسيط**: القيمة الوسطى بعد الترتيب، أو متوسط القيمتين الوسطيتين إذا كان عدد القيم زوجياً. **المنوال**: القيمة الأكثر تكراراً. **المدى**: الأكبر − الأصغر. **الانحراف المعياري**: البعد النموذجي للبيانات عن المتوسط."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "numberline",
+      "min": 0,
+      "max": 10,
+      "step": 1,
+      "points": [
+        {
+          "v": 2,
+          "label": "2",
+          "color": "#6366f1"
+        },
+        {
+          "v": 4,
+          "label": "4",
+          "color": "#6366f1"
+        },
+        {
+          "v": 9,
+          "label": "9",
+          "color": "#6366f1"
+        },
+        {
+          "v": 5,
+          "label": {
+            "en": "mean 5",
+            "ar": "المتوسط 5"
+          },
+          "color": "#e11d48"
+        }
+      ],
+      "jumps": [
+        {
+          "from": 5,
+          "to": 2,
+          "label": "−3"
+        },
+        {
+          "from": 5,
+          "to": 4,
+          "label": "−1"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "label": "+4"
+        }
+      ],
+      "caption": {
+        "en": "The mean is the balance point: the distances below it (−3, −1) and above it (+4) add up to 0.",
+        "ar": "المتوسط نقطة التوازن: المسافات تحته (−3، −1) وفوقه (+4) مجموعها 0."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "x̄ = [[x₁ + x₂ + … + xₙ|n]]        σ = √([[Σ(xᵢ − x̄)²|n]])"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "The mean is the balance point: if the data were weights on a ruler, it would balance there. A single extreme value pulls the balance point a long way, but it moves the median very little. Two classes can share a mean of 70 while one has scores from 68 to 72 and the other from 40 to 100; spread tells them apart.",
+        "ar": "المتوسط هو نقطة التوازن: لو كانت البيانات أثقالاً على مسطرة لتوازنت عنده. والقيمة المتطرفة الواحدة تسحب نقطة التوازن مسافة كبيرة، لكنها تحرك الوسيط قليلاً جداً. وقد يكون لصفين المتوسط نفسه ٧٠، لكن درجات أحدهما بين ٦٨ و٧٢ والآخر بين ٤٠ و١٠٠، والتشتت هو ما يميز بينهما."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Data: 2, 4, 4, 5, 10",
+        "ar": "البيانات: ٢، ٤، ٤، ٥، ١٠"
+      },
+      "steps": [
+        {
+          "en": "Mean $= [[25|5]] = 5$. Median = 4. Mode = 4. Range = 8.",
+          "ar": "المتوسط $= [[25|5]] = 5$. الوسيط = ٤. المنوال = ٤. المدى = ٨."
+        },
+        {
+          "en": "Deviations from 5: −3, −1, −1, 0, 5; squares sum to 36; $σ = √(36/5) ≈ 2.68$.",
+          "ar": "الانحرافات عن ٥: −٣، −١، −١، ٠، ٥، ومجموع مربعاتها ٣٦؛ $σ = √(36/5) ≈ 2.68$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "The median of 7, 1, 5 is 1 (the middle one written).",
+        "ar": "وسيط ٧، ١، ٥ هو ١ (العدد المكتوب في الوسط)."
+      },
+      "right": {
+        "en": "Sort first: 1, 5, 7, so the median is 5.",
+        "ar": "رتّب أولاً: ١، ٥، ٧، فيكون الوسيط ٥."
+      },
+      "why": {
+        "en": "The median is the middle of the **sorted** data.",
+        "ar": "الوسيط هو منتصف البيانات **المرتبة**."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Income and house prices",
+            "ar": "الدخل وأسعار المنازل"
+          },
+          "text": {
+            "en": "Official statistics usually report the median because a few huge values distort the mean.",
+            "ar": "تنشر الإحصاءات الرسمية عادةً الوسيط لأن قيماً ضخمة قليلة تشوّه المتوسط."
+          }
+        },
+        {
+          "title": {
+            "en": "Manufacturing",
+            "ar": "التصنيع"
+          },
+          "text": {
+            "en": "A small standard deviation in product size means consistent quality.",
+            "ar": "الانحراف المعياري الصغير في مقاس المنتج يعني جودة متسقة."
+          }
+        },
+        {
+          "title": {
+            "en": "Weather",
+            "ar": "الطقس"
+          },
+          "text": {
+            "en": "Average temperature plus spread tells you what to pack.",
+            "ar": "متوسط درجة الحرارة مع تشتتها يخبرك بما يجب أن تحمله معك."
+          }
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Weather and climate",
+        "ar": "الطقس والمناخ"
+      },
+      "searchText": {
+        "en": "Forecasts are statistics: averages, ranges, graphs and probabilities.",
+        "ar": "التنبؤات الجوية إحصاء: متوسطات ومديات ورسوم واحتمالات."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "A week of noon temperatures: 31, 33, 34, 30, 28, 29, 32 °C. A chart shows the pattern at a glance, the **mean** gives a typical day, and the **range** shows how much it varied.",
+        "ar": "درجات الحرارة عند الظهر خلال أسبوع: ٣١، ٣٣، ٣٤، ٣٠، ٢٨، ٢٩، ٣٢ درجة مئوية. الرسم يُظهر النمط بنظرة، و**المتوسط** يعطي يوماً نموذجياً، و**المدى** يبيّن مقدار التفاوت."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 34,
+      "items": [
+        {
+          "label": {
+            "en": "Mon",
+            "ar": "الاثنين"
+          },
+          "value": 31
+        },
+        {
+          "label": {
+            "en": "Tue",
+            "ar": "الثلاثاء"
+          },
+          "value": 33
+        },
+        {
+          "label": {
+            "en": "Wed",
+            "ar": "الأربعاء"
+          },
+          "value": 34,
+          "color": "#e11d48"
+        },
+        {
+          "label": {
+            "en": "Thu",
+            "ar": "الخميس"
+          },
+          "value": 30
+        },
+        {
+          "label": {
+            "en": "Fri",
+            "ar": "الجمعة"
+          },
+          "value": 28,
+          "color": "#2563eb"
+        },
+        {
+          "label": {
+            "en": "Sat",
+            "ar": "السبت"
+          },
+          "value": 29
+        },
+        {
+          "label": {
+            "en": "Sun",
+            "ar": "الأحد"
+          },
+          "value": 32
+        }
+      ],
+      "caption": {
+        "en": "Hottest day in red, coolest in blue.",
+        "ar": "أحرّ يوم بالأحمر، وأبرده بالأزرق."
+      }
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "Mean, median and range summarise the data.",
+          "ar": "المتوسط والوسيط والمدى تلخّص البيانات."
+        },
+        {
+          "en": "\"70% chance of rain\" is a probability based on many similar past days.",
+          "ar": "«احتمال المطر ٧٠٪» احتمال مبني على أيام سابقة مشابهة كثيرة."
+        }
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Mean and range of the week",
+        "ar": "متوسط الأسبوع ومداه"
+      },
+      "steps": [
+        {
+          "en": "Sum: $31 + 33 + 34 + 30 + 28 + 29 + 32 = 217$.",
+          "ar": "المجموع: $31 + 33 + 34 + 30 + 28 + 29 + 32 = 217$."
+        },
+        {
+          "en": "Mean: $217 ÷ 7 = 31$ °C. Range: $34 − 28 = 6$ °C.",
+          "ar": "المتوسط: $217 ÷ 7 = 31$ °م. المدى: $34 − 28 = 6$ °م."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "The median of 3, 7, 9, 13, 20, 24 averages the middle pair. What is it?",
+        "ar": "وسيط الأعداد ٣، ٧، ٩، ١٣، ٢٠، ٢٤ هو متوسط القيمتين الوسطيتين. كم يساوي؟"
+      },
+      "answer": 11,
+      "solution": {
+        "en": "There are six observations. Use the third and fourth: $[[9+13|2]]=11$.",
+        "ar": "هناك ست مشاهدات. استخدم الثالثة والرابعة: $[[9+13|2]]=11$."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "House prices in a street: most around 300000, one mansion at 5 million. Which best describes a typical house?",
+        "ar": "أسعار المنازل في شارع: معظمها نحو ٣٠٠٠٠٠ وقصر واحد بخمسة ملايين. أي مقياس يصف المنزل النموذجي بأفضل صورة؟"
+      },
+      "options": [
+        {
+          "en": "Median",
+          "ar": "الوسيط"
+        },
+        {
+          "en": "Mean",
+          "ar": "المتوسط الحسابي"
+        },
+        {
+          "en": "Range",
+          "ar": "المدى"
+        },
+        {
+          "en": "Maximum",
+          "ar": "القيمة العظمى"
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "The median ignores how extreme the mansion is; the mean is pulled up by it.",
+        "ar": "الوسيط لا يتأثر بمدى تطرف سعر القصر، أما المتوسط فيرتفع بسببه."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find the mean of 3, 7, 8, 10, 12.",
+        "ar": "أوجد المتوسط الحسابي للأعداد ٣، ٧، ٨، ١٠، ١٢."
+      },
+      "answer": 8,
+      "tol": 0,
+      "solution": {
+        "en": "$[[40|5]] = 8$.",
+        "ar": "$[[40|5]] = 8$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find the median of 12, 3, 9, 4.",
+        "ar": "أوجد وسيط الأعداد ١٢، ٣، ٩، ٤."
+      },
+      "answer": 6.5,
+      "tol": 0,
+      "solution": {
+        "en": "Sort the data: 3, 4, 9, 12. The median is $[[4+9|2]]=6.5$.",
+        "ar": "رتّب البيانات: $3, 4, 9, 12$. الوسيط هو $[[4+9|2]]=6.5$."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Which measure identifies the most popular colour in a class survey?",
+        "ar": "أي مقياس يحدد اللون الأكثر شيوعاً في استطلاع للصف؟"
+      },
+      "options": [
+        {
+          "en": "Mode",
+          "ar": "المنوال"
+        },
+        {
+          "en": "Median",
+          "ar": "الوسيط"
+        },
+        {
+          "en": "Mean",
+          "ar": "المتوسط الحسابي"
+        },
+        {
+          "en": "Range",
+          "ar": "المدى"
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "The mode is the category chosen most frequently.",
+        "ar": "المنوال هو الفئة التي تكرر اختيارها أكثر من غيرها."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Mean = balance point; median = middle; mode = most common.",
+          "ar": "المتوسط = نقطة التوازن؛ الوسيط = المنتصف؛ المنوال = الأكثر تكراراً."
+        },
+        {
+          "en": "Use the median when there are extreme values.",
+          "ar": "استخدم الوسيط عند وجود قيم متطرفة."
+        },
+        {
+          "en": "Spread (range, standard deviation) is as important as the centre.",
+          "ar": "التشتت (المدى، الانحراف المعياري) مهم بقدر أهمية المركز."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Introductory Statistics 2e, Section 2.5: Measures of the Center of the Data",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-5-measures-of-the-center-of-the-data",
+      "note": {
+        "en": "mean, median and mode",
+        "ar": "المتوسط والوسيط والمنوال"
+      }
+    },
+    {
+      "title": "OpenStax, Introductory Statistics 2e, Section 2.7: Measures of the Spread of the Data",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-7-measures-of-the-spread-of-the-data",
+      "note": {
+        "en": "standard deviation explained",
+        "ar": "شرح الانحراف المعياري"
+      }
+    },
+    {
+      "title": "Math Is Fun: Median Value",
+      "url": "https://www.mathsisfun.com/median.html",
+      "note": {
+        "en": "worked examples and practice questions",
+        "ar": "أمثلة محلولة وأسئلة تدريبية"
+      }
+    },
+    {
+      "title": "Math is Fun: Standard Deviation",
+      "url": "https://www.mathsisfun.com/data/standard-deviation.html",
+      "note": {
+        "en": "step-by-step example",
+        "ar": "مثال خطوة بخطوة"
+      }
+    },
+    {
+      "title": "Seeing Theory (Brown University)",
+      "url": "https://seeing-theory.brown.edu/basic-probability/",
+      "note": {
+        "en": "visual probability experiments",
+        "ar": "تجارب بصرية في الاحتمالات"
+      }
+    }
+  ],
+  "definition": {
+    "en": "The mean is the total divided by the number of values. The median is the middle value after sorting, or the average of the two middle values. Spread describes how far apart the values are.",
+    "ar": "المتوسط الحسابي هو مجموع القيم مقسوماً على عددها. والوسيط هو القيمة الوسطى بعد الترتيب، أو متوسط القيمتين الوسطيتين. والتشتّت يصف مدى تباعد القيم."
+  }
+}

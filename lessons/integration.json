@@ -1,0 +1,558 @@
+{
+  "slug": "integration",
+  "difficulty": "advanced",
+  "topic": 5,
+  "prereq": [
+    "derivatives"
+  ],
+  "related": [
+    "probability"
+  ],
+  "title": {
+    "en": "Introduction to integration",
+    "ar": "مدخل إلى التكامل"
+  },
+  "question": {
+    "en": "How can we find the area of a curved region by adding up rectangles?",
+    "ar": "كيف نجد مساحة منطقة منحنية بجمع مستطيلات؟"
+  },
+  "objectives": [
+    {
+      "en": "Approximate an area with Riemann sums and see the limit.",
+      "ar": "تقريب المساحة بمجاميع ريمان ورؤية النهاية."
+    },
+    {
+      "en": "Interpret the definite integral as area and accumulation.",
+      "ar": "تفسير التكامل المحدد على أنه مساحة وتراكم."
+    },
+    {
+      "en": "Use the Fundamental Theorem of Calculus to evaluate integrals.",
+      "ar": "استخدام المبرهنة الأساسية في التفاضل والتكامل لحساب التكاملات."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "How far did the car travel?",
+        "ar": "كم المسافة التي قطعتها السيارة؟"
+      },
+      "text": {
+        "en": "If a car drives at a constant 20 m/s for 3 seconds, it covers $20 × 3 = 60$ m. On a speed–time graph that is the **area of a rectangle** of height 20 and width 3. But real cars speed up. If the speed is $v = 3t²$ m/s, how far does the car go in the first 2 seconds?",
+        "ar": "إذا سارت سيارة بسرعة ثابتة ٢٠ م/ث لمدة ٣ ثوانٍ فإنها تقطع $20 × 3 = 60$ متراً. وعلى رسم السرعة مقابل الزمن هذه هي **مساحة مستطيل** ارتفاعه ٢٠ وعرضه ٣. لكن السيارات الحقيقية تتسارع. فإذا كانت السرعة $v = 3t²$ م/ث، فكم تقطع السيارة في أول ثانيتين؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🚗",
+          "label": {
+            "en": "Constant speed",
+            "ar": "سرعة ثابتة"
+          },
+          "value": "20 m/s"
+        },
+        {
+          "icon": "⏱️",
+          "label": {
+            "en": "Time on the road",
+            "ar": "الزمن على الطريق"
+          },
+          "value": "3 s"
+        },
+        {
+          "icon": "📏",
+          "label": {
+            "en": "Distance travelled",
+            "ar": "المسافة المقطوعة"
+          },
+          "value": "60 m"
+        }
+      ],
+      "caption": {
+        "en": "Constant speed (20 m/s), Time on the road (3 s), Distance travelled (60 m).",
+        "ar": "سرعة ثابتة (20 m/s)، الزمن على الطريق (3 s)، المسافة المقطوعة (60 m)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 8,
+      "items": [
+        {
+          "label": {
+            "en": "2 strips",
+            "ar": "شريحتان"
+          },
+          "value": 3
+        },
+        {
+          "label": {
+            "en": "4 strips",
+            "ar": "٤ شرائح"
+          },
+          "value": 5.25
+        },
+        {
+          "label": {
+            "en": "10 strips",
+            "ar": "١٠ شرائح"
+          },
+          "value": 6.84
+        },
+        {
+          "label": {
+            "en": "100 strips",
+            "ar": "١٠٠ شريحة"
+          },
+          "value": 7.88
+        },
+        {
+          "label": {
+            "en": "exact",
+            "ar": "الدقيقة"
+          },
+          "value": 8,
+          "color": "#e11d48"
+        }
+      ],
+      "caption": {
+        "en": "Distance estimates (m) creep up towards the exact 8 m as the strips get thinner.",
+        "ar": "تقديرات المسافة (م) تقترب من ٨ م الدقيقة كلما رقّت الشرائح."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Strips",
+          "ar": "الشرائح"
+        },
+        {
+          "en": "Width of each",
+          "ar": "عرض كل منها"
+        },
+        {
+          "en": "Estimate (speed at start of each strip × width)",
+          "ar": "التقدير (السرعة في بداية كل شريحة × العرض)"
+        },
+        {
+          "en": "Distance estimate (m)",
+          "ar": "تقدير المسافة (م)"
+        }
+      ],
+      "rows": [
+        [
+          "2",
+          "1",
+          "$0 × 1 + 3 × 1$",
+          "3"
+        ],
+        [
+          "4",
+          "0.5",
+          "$(0 + 0.75 + 3 + 6.75) × 0.5$",
+          "5.25"
+        ],
+        [
+          "10",
+          "0.2",
+          "…",
+          "6.84"
+        ],
+        [
+          "100",
+          "0.02",
+          "…",
+          "7.88"
+        ]
+      ],
+      "caption": {
+        "en": "More, thinner strips give estimates that close in on 8 m.",
+        "ar": "الشرائح الأكثر والأرفع تعطي تقديرات تقترب من ٨ أمتار."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Within a thin strip the speed hardly changes, so \"speed × time\" is almost right for that strip. Adding up all the strips gives the distance, and making the strips thinner removes the error. The exact answer, 8 m, is the **area under the speed curve**, and finding such areas is called **integration**.",
+        "ar": "داخل الشريحة الرفيعة لا تكاد السرعة تتغير، لذا يكون «السرعة × الزمن» صحيحاً تقريباً لتلك الشريحة. وجمع كل الشرائح يعطي المسافة، وتنحيف الشرائح يزيل الخطأ. والإجابة الدقيقة، ٨ أمتار، هي **المساحة تحت منحنى السرعة**، وإيجاد مثل هذه المساحات يُسمى **التكامل**."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Slice it into rectangles",
+        "ar": "قسّمها إلى مستطيلات"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "We know how to find the area of a rectangle, but not of a region with a curved edge. So we fill the region with thin rectangles and add their areas. Increase the number of rectangles and watch the total approach one exact value.",
+        "ar": "نعرف كيف نحسب مساحة المستطيل، لكن ليس مساحة منطقة حافتها منحنية. لذا نملأ المنطقة بمستطيلات رفيعة ونجمع مساحاتها. زِد عدد المستطيلات وراقب كيف يقترب المجموع من قيمة واحدة محددة."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "riemann"
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "Split $[a, b]$ into $n$ strips of width $Δx = [[b − a|n]]$ and choose a point $x_i$ in each. The **definite integral** is the limit of the Riemann sums: $∫_a^b f(x)\\,dx = \\lim_{n→∞} Σ f(x_i)\\,Δx$.",
+        "ar": "نقسم الفترة $[a, b]$ إلى $n$ من الشرائح عرض كل منها $Δx = [[b − a|n]]$ ونختار نقطة $x_i$ في كل شريحة. **التكامل المحدد** هو نهاية مجاميع ريمان: $∫_a^b f(x)\\,dx = \\lim_{n→∞} Σ f(x_i)\\,Δx$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        2.5
+      ],
+      "yr": [
+        0,
+        5
+      ],
+      "xstep": 0.5,
+      "ystep": 1,
+      "curves": [
+        {
+          "f": "x*x",
+          "color": "#6366f1",
+          "label": "y = x²",
+          "lx": 2.1
+        }
+      ],
+      "fill": {
+        "f": "x*x",
+        "from": 0,
+        "to": 2,
+        "color": "#6366f1"
+      },
+      "vlines": [
+        {
+          "x": 2,
+          "label": "x = 2"
+        }
+      ],
+      "caption": {
+        "en": "The integral $∫₀² x^2 dx = [[8|3]]$ is the shaded area under the curve: the total of infinitely many thin rectangles.",
+        "ar": "التكامل من 0 إلى 2 لـ $x^2$ يساوي $[[8|3]]$، وهو المساحة المظللة تحت المنحنى: مجموع عدد لا نهائي من المستطيلات الرفيعة."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "∫ₐᵇ f(x) dx = lim (n → ∞)  Σ f(xᵢ) Δx"
+    },
+    {
+      "t": "proof",
+      "title": {
+        "en": "The area under $y = x²$ from 0 to 2 is $[[8|3]]$",
+        "ar": "المساحة تحت $y = x²$ من ٠ إلى ٢ تساوي $[[8|3]]$"
+      },
+      "steps": [
+        {
+          "en": "Use $n$ strips of width $[[2|n]]$ and right endpoints $x_i = [[2i|n]]$.",
+          "ar": "نستخدم $n$ من الشرائح عرض كل منها $[[2|n]]$ والأطراف اليمنى $x_i = [[2i|n]]$."
+        },
+        {
+          "en": "Sum: $Σ ([[2i|n]])² · [[2|n]] = [[8|n³]] Σ i² = [[8|n³]] · [[n(n + 1)(2n + 1)|6]]$.",
+          "ar": "المجموع: $Σ ([[2i|n]])² · [[2|n]] = [[8|n³]] Σ i² = [[8|n³]] · [[n(n + 1)(2n + 1)|6]]$."
+        },
+        {
+          "en": "This equals $[[4|3]](1 + [[1|n]])(2 + [[1|n]])$, which approaches $[[4|3]] · 2 = [[8|3]]$ as $n → ∞$. ∎",
+          "ar": "وهذا يساوي $[[4|3]](1 + [[1|n]])(2 + [[1|n]])$، الذي يقترب من $[[4|3]] · 2 = [[8|3]]$ عندما $n → ∞$. ∎"
+        }
+      ]
+    },
+    {
+      "t": "thm",
+      "title": {
+        "en": "Fundamental Theorem of Calculus",
+        "ar": "المبرهنة الأساسية في التفاضل والتكامل"
+      },
+      "text": {
+        "en": "If $f$ is continuous on $[a, b]$ and $F′ = f$, then $∫_a^b f(x)\\,dx = F(b) − F(a)$.",
+        "ar": "إذا كانت $f$ متصلة على $[a, b]$ وكانت $F′ = f$، فإن $∫_a^b f(x)\\,dx = F(b) − F(a)$."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Let $A(x)$ be the area from $a$ up to $x$. Widening by a tiny $h$ adds a thin strip of area about $f(x) · h$, so $[[A(x + h) − A(x)|h]] ≈ f(x)$ and, in the limit, $A′(x) = f(x)$. The area function is an antiderivative: integration undoes differentiation.",
+        "ar": "لتكن $A(x)$ المساحة من $a$ حتى $x$. زيادة العرض بمقدار صغير $h$ تضيف شريحة رفيعة مساحتها نحو $f(x) · h$، لذا $[[A(x + h) − A(x)|h]] ≈ f(x)$، وفي النهاية $A′(x) = f(x)$. فدالة المساحة دالة أصلية، والتكامل عملية عكسية للاشتقاق."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "$∫_0^2 x²\\,dx$ with the theorem",
+        "ar": "حساب $∫_0^2 x²\\,dx$ بالمبرهنة"
+      },
+      "steps": [
+        {
+          "en": "An antiderivative of $x²$ is $F(x) = [[x³|3]]$, since $F′(x) = x²$.",
+          "ar": "الدالة الأصلية لـ $x²$ هي $F(x) = [[x³|3]]$، لأن $F′(x) = x²$."
+        },
+        {
+          "en": "$F(2) − F(0) = [[8|3]] − 0 = [[8|3]] ≈ 2.667$, matching the rectangles.",
+          "ar": "$F(2) − F(0) = [[8|3]] − 0 = [[8|3]] ≈ 2.667$، وهذا يطابق نتيجة المستطيلات."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Distance from velocity",
+        "ar": "المسافة من السرعة"
+      },
+      "steps": [
+        {
+          "en": "A car's velocity is $v(t) = 3t²$ m/s. How far does it travel from $t = 0$ to $t = 2$?",
+          "ar": "سرعة سيارة $v(t) = 3t²$ م/ث. ما المسافة التي تقطعها من $t = 0$ إلى $t = 2$؟"
+        },
+        {
+          "en": "$∫_0^2 3t²\\,dt = [t³]_0^2 = 8$ m.",
+          "ar": "$∫_0^2 3t²\\,dt = [t³]_0^2 = 8$ أمتار."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$∫_{−1}^{1} x\\,dx$ is the total shaded area, 1.",
+        "ar": "$∫_{−1}^{1} x\\,dx$ هو مجموع المساحة المظللة، أي ١."
+      },
+      "right": {
+        "en": "$∫_{−1}^{1} x\\,dx = 0$",
+        "ar": "$∫_{−1}^{1} x\\,dx = 0$"
+      },
+      "why": {
+        "en": "Area below the x-axis counts as negative in a definite integral. The two triangles cancel.",
+        "ar": "المساحة تحت المحور السيني تُحسب سالبة في التكامل المحدد، فيلغي المثلثان أحدهما الآخر."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$∫ x²\\,dx = [[x³|3]]$",
+        "ar": "$∫ x²\\,dx = [[x³|3]]$"
+      },
+      "right": {
+        "en": "$∫ x²\\,dx = [[x³|3]] + C$",
+        "ar": "$∫ x²\\,dx = [[x³|3]] + C$"
+      },
+      "why": {
+        "en": "Any constant has derivative 0, so an indefinite integral is a whole family of functions.",
+        "ar": "مشتقة أي ثابت صفر، لذا فالتكامل غير المحدد عائلة كاملة من الدوال."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Physics",
+            "ar": "الفيزياء"
+          },
+          "text": {
+            "en": "Distance is the integral of velocity; work is the integral of force over distance.",
+            "ar": "المسافة تكامل السرعة، والشغل تكامل القوة على المسافة."
+          }
+        },
+        {
+          "title": {
+            "en": "Statistics",
+            "ar": "الإحصاء"
+          },
+          "text": {
+            "en": "Probabilities for continuous quantities are areas under a density curve.",
+            "ar": "احتمالات الكميات المتصلة مساحات تحت منحنى الكثافة."
+          }
+        },
+        {
+          "title": {
+            "en": "Engineering",
+            "ar": "الهندسة"
+          },
+          "text": {
+            "en": "Volumes of tanks and the amount of material in curved parts are computed by integration.",
+            "ar": "تُحسب أحجام الخزانات وكمية المواد في الأجزاء المنحنية بالتكامل."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Archimedes (3rd century BCE) used the method of exhaustion to show that a parabolic segment has $[[4|3]]$ the area of a certain inscribed triangle. Ibn al-Haytham (about 1000 CE) found a formula for sums of fourth powers and used it to compute the volume of a paraboloid. Newton and Leibniz connected area to derivatives through the Fundamental Theorem, and Bernhard Riemann gave a rigorous definition of the integral in 1854.",
+        "ar": "استخدم أرخميدس (القرن الثالث ق.م.) طريقة الاستنفاد ليبيّن أن مساحة القطعة المكافئة تساوي $[[4|3]]$ مساحة مثلث معيّن مرسوم داخلها. ووجد ابن الهيثم (نحو ١٠٠٠م) صيغة لمجموع القوى الرابعة واستخدمها لحساب حجم مجسم مكافئ. وربط نيوتن ولايبنتز المساحة بالمشتقات عبر المبرهنة الأساسية، وقدّم برنهارد ريمان تعريفاً دقيقاً للتكامل عام ١٨٥٤."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A flow rate rises linearly from 2 to 4 litres per minute over 3 minutes. How many litres flow in total?",
+        "ar": "يرتفع معدل التدفق خطياً من ٢ إلى ٤ لترات في الدقيقة خلال ٣ دقائق. كم لتراً يتدفق إجمالاً؟"
+      },
+      "answer": 9,
+      "solution": {
+        "en": "The area under the straight line is a trapezoid. Its mean height is $[[2+4|2]]=3$, so its area is $3×3=9$ litres.",
+        "ar": "المساحة تحت المستقيم شبه منحرف. متوسط ارتفاعه $[[2+4|2]]=3$، فمساحته $3×3=9$ لترات."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "$∫_0^3 2x\\,dx = ?$",
+        "ar": "$∫_0^3 2x\\,dx = ?$"
+      },
+      "options": [
+        "9",
+        "6",
+        "3",
+        "18"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "An antiderivative of $2x$ is $x²$: $3² − 0² = 9$. (It is also the area of a triangle with base 3 and height 6.)",
+        "ar": "الدالة الأصلية لـ $2x$ هي $x²$: $3² − 0² = 9$. (وهو أيضاً مساحة مثلث قاعدته ٣ وارتفاعه ٦.)"
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Evaluate $∫_0^1 x²\\,dx$ (as a decimal, 3 places).",
+        "ar": "احسب $∫_0^1 x²\\,dx$ (على صورة عدد عشري بثلاث منازل)."
+      },
+      "answer": 0.3333333333333333,
+      "tol": 0.002,
+      "solution": {
+        "en": "$[[1³|3]] − 0 = [[1|3]] ≈ 0.333$.",
+        "ar": "$[[1³|3]] − 0 = [[1|3]] ≈ 0.333$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Velocity $v(t) = 2t$ m/s. How far does the object travel from $t = 0$ to $t = 5$ (metres)?",
+        "ar": "السرعة $v(t) = 2t$ م/ث. ما المسافة المقطوعة من $t = 0$ إلى $t = 5$ (بالأمتار)؟"
+      },
+      "answer": 25,
+      "tol": 0,
+      "solution": {
+        "en": "$∫_0^5 2t\\,dt = [t²]_0^5 = 25$ m.",
+        "ar": "$∫_0^5 2t\\,dt = [t²]_0^5 = 25$ متراً."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "The definite integral is the limit of sums of thin rectangles.",
+          "ar": "التكامل المحدد هو نهاية مجاميع مستطيلات رفيعة."
+        },
+        {
+          "en": "It measures signed area and total accumulation.",
+          "ar": "يقيس المساحة بإشارتها والتراكم الكلي."
+        },
+        {
+          "en": "Fundamental Theorem: $∫_a^b f = F(b) − F(a)$ when $F′ = f$.",
+          "ar": "المبرهنة الأساسية: $∫_a^b f = F(b) − F(a)$ عندما $F′ = f$."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Calculus Volume 1, Section 5.1: Approximating Areas",
+      "url": "https://openstax.org/books/calculus-volume-1/pages/5-1-approximating-areas",
+      "note": {
+        "en": "Riemann sums with left, right and midpoint rectangles",
+        "ar": "مجاميع ريمان بالمستطيلات اليسرى واليمنى والمتوسطة"
+      }
+    },
+    {
+      "title": "Math is Fun: Introduction to Integration",
+      "url": "https://www.mathsisfun.com/calculus/integration-introduction.html",
+      "note": {
+        "en": "area and accumulation explained simply",
+        "ar": "المساحة والتراكم بشرح مبسّط"
+      }
+    },
+    {
+      "title": "Khan Academy: Calculus 1",
+      "url": "https://www.khanacademy.org/math/calculus-1",
+      "note": {
+        "en": "videos and practice",
+        "ar": "فيديوهات وتمارين"
+      }
+    },
+    {
+      "title": "MacTutor: Archimedes of Syracuse",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/",
+      "note": {
+        "en": "the method of exhaustion",
+        "ar": "طريقة الاستنفاد"
+      }
+    },
+    {
+      "title": "MacTutor: Ibn al-Haytham",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Haytham/",
+      "note": {
+        "en": "sums of powers and volumes",
+        "ar": "مجاميع القوى والأحجام"
+      }
+    },
+    {
+      "title": "MacTutor: Bernhard Riemann",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Riemann/",
+      "note": {
+        "en": "the rigorous definition of the integral",
+        "ar": "التعريف الدقيق للتكامل"
+      }
+    },
+    {
+      "title": "Active Calculus (open textbook)",
+      "url": "https://activecalculus.org/",
+      "note": {
+        "en": "discovery-oriented calculus activities",
+        "ar": "أنشطة تفاضل وتكامل قائمة على الاكتشاف"
+      }
+    },
+    {
+      "title": "Silvanus P. Thompson, Calculus Made Easy (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/33283",
+      "note": {
+        "en": "a classic, friendly introduction (public domain)",
+        "ar": "مقدمة كلاسيكية ميسّرة (ملكية عامة)"
+      }
+    },
+    {
+      "title": "3Blue1Brown",
+      "url": "https://www.3blue1brown.com/",
+      "note": {
+        "en": "visual videos on calculus, linear algebra and probability",
+        "ar": "فيديوهات بصرية في التفاضل والجبر الخطي والاحتمالات"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A definite integral adds up tiny contributions across an interval. On a graph it gives signed area, with areas above the axis counted positively and areas below counted negatively.",
+    "ar": "التكامل المحدّد يجمع مساهمات صغيرة جداً على فترة. وعلى الرسم يعطي المساحة بإشارتها، فنحسب ما فوق المحور بالموجب وما تحته بالسالب."
+  }
+}

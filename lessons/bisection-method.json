@@ -1,0 +1,357 @@
+{
+  "slug": "bisection-method",
+  "difficulty": "intermediate",
+  "topic": 12,
+  "prereq": [
+    "linear-equations",
+    "limits-continuity"
+  ],
+  "related": [
+    "newton-method",
+    "numerical-methods"
+  ],
+  "title": {
+    "en": "The bisection method",
+    "ar": "طريقة التنصيف"
+  },
+  "question": {
+    "en": "How can a computer find the solution of an equation it cannot solve with algebra, just by halving an interval again and again?",
+    "ar": "كيف يجد الحاسوب حل معادلة لا يستطيع حلها جبرياً، بمجرد تنصيف فترة مرة بعد مرة؟"
+  },
+  "objectives": [
+    {
+      "en": "Use a sign change to know a root lies in an interval.",
+      "ar": "استخدام تغيّر الإشارة لمعرفة أن جذراً يقع في فترة."
+    },
+    {
+      "en": "Carry out bisection steps and track the shrinking interval.",
+      "ar": "تنفيذ خطوات التنصيف وتتبّع الفترة المتقلصة."
+    },
+    {
+      "en": "Predict how many steps give a required accuracy.",
+      "ar": "توقّع عدد الخطوات التي تعطي الدقة المطلوبة."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "The guessing game",
+        "ar": "لعبة التخمين"
+      },
+      "text": {
+        "en": "A friend thinks of a whole number from 1 to 1000 and answers only \"higher\" or \"lower\". The smart strategy is to guess the **middle** every time: 500, then 250 or 750, and so on. Each answer throws away half of the possibilities.",
+        "ar": "يفكّر صديقك في عدد صحيح من ١ إلى ١٠٠٠ ولا يجيب إلا بـ«أكبر» أو «أصغر». والاستراتيجية الذكية أن تخمّن **المنتصف** في كل مرة: ٥٠٠، ثم ٢٥٠ أو ٧٥٠، وهكذا. كل إجابة تستبعد نصف الاحتمالات."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🔢",
+          "label": {
+            "en": "Possible numbers",
+            "ar": "الأعداد الممكنة"
+          },
+          "value": "1–1000"
+        },
+        {
+          "icon": "🎯",
+          "label": {
+            "en": "First guess",
+            "ar": "التخمين الأول"
+          },
+          "value": "500"
+        },
+        {
+          "icon": "↔",
+          "label": {
+            "en": "Keep the indicated half",
+            "ar": "أبقِ النصف الذي يشير إليه الجواب"
+          },
+          "value": ""
+        }
+      ],
+      "caption": {
+        "en": "Possible numbers (1–1000), First guess (500), Keep the indicated half.",
+        "ar": "الأعداد الممكنة (1–1000)، التخمين الأول (500)، أبقِ النصف الذي يشير إليه الجواب."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "bisectwidget"
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Guesses",
+          "ar": "التخمينات"
+        },
+        "0",
+        "1",
+        "2",
+        "3",
+        "5",
+        "10"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Numbers still possible",
+            "ar": "الأعداد الممكنة المتبقية"
+          },
+          "1000",
+          "500",
+          "250",
+          "125",
+          "≈ 31",
+          "≈ 1"
+        ]
+      ],
+      "caption": {
+        "en": "Halving 10 times shrinks 1000 possibilities to about 1.",
+        "ar": "التنصيف ١٠ مرات يقلّص ١٠٠٠ احتمال إلى نحو احتمال واحد."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The **bisection method** plays the same game with an equation. To solve $x^2 − 2 = 0$ (that is, find $√2$), note that $f(1) = −1$ is negative and $f(2) = 2$ is positive. A smooth graph that goes from below to above the axis must cross it somewhere in between. Test the middle, keep the half where the sign changes, repeat.",
+        "ar": "**طريقة التنصيف** تلعب اللعبة نفسها مع معادلة. لحل $x^2 − 2 = 0$ (أي إيجاد $√2$)، لاحظ أن $f(1) = −1$ سالب و $f(2) = 2$ موجب. والمنحنى المتصل الذي ينتقل من تحت المحور إلى فوقه لا بد أن يقطعه في مكان ما بينهما. اختبر المنتصف، واحتفظ بالنصف الذي تتغير فيه الإشارة، وكرّر."
+      }
+    },
+    {
+      "t": "key",
+      "text": {
+        "en": "Sign change on [a, b] → a root inside. Halve, keep the half with the sign change, repeat.",
+        "ar": "تغيّر الإشارة على [a, b] ← جذر بينهما. نصّف، واحتفظ بالنصف الذي تتغير فيه الإشارة، وكرّر."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "If $f$ is continuous and $f(a)$, $f(b)$ have opposite signs, compute $m = [[a + b|2]]$. If $f(a)$ and $f(m)$ have opposite signs, the new interval is $[a, m]$; otherwise it is $[m, b]$. After $n$ steps the interval has width $[[b − a|2^n]]$.",
+        "ar": "إذا كانت $f$ متصلة وكان $f(a)$ و $f(b)$ مختلفتين في الإشارة، احسب $m = [[a + b|2]]$. فإذا اختلفت إشارتا $f(a)$ و $f(m)$ تكون الفترة الجديدة $[a, m]$، وإلا فهي $[m, b]$. وبعد $n$ خطوة يصبح عرض الفترة $[[b − a|2^n]]$."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "m = [[a + b|2]]        width after n steps = [[b − a|2ⁿ]]"
+    },
+    {
+      "t": "visual",
+      "kind": "bars",
+      "rows": [
+        {
+          "n": 1,
+          "k": 1,
+          "label": "1",
+          "color": "#f59e0b"
+        },
+        {
+          "n": 2,
+          "k": 1,
+          "label": "1/2",
+          "color": "#f59e0b"
+        },
+        {
+          "n": 4,
+          "k": 1,
+          "label": "1/4",
+          "color": "#f59e0b"
+        },
+        {
+          "n": 8,
+          "k": 1,
+          "label": "1/8",
+          "color": "#f59e0b"
+        },
+        {
+          "n": 16,
+          "k": 1,
+          "label": "1/16",
+          "color": "#f59e0b"
+        }
+      ],
+      "caption": {
+        "en": "The interval that must contain the root halves at every step.",
+        "ar": "الفترة التي يجب أن تحتوي الجذر تنصّف في كل خطوة."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "This is guaranteed by the **intermediate value theorem**: a continuous function cannot jump from negative to positive without passing through zero. Each step keeps a sign change, so the root is always trapped, and the trap shrinks by half every time. Slow, but it never fails.",
+        "ar": "هذا مضمون بـ**مبرهنة القيمة الوسطى**: الدالة المتصلة لا يمكن أن تقفز من سالب إلى موجب دون أن تمر بالصفر. كل خطوة تحافظ على تغيّر الإشارة، فيبقى الجذر محاصراً دائماً، والمصيدة تصغر إلى النصف في كل مرة. بطيئة لكنها لا تفشل أبداً."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "How many steps for 3 decimal places?",
+        "ar": "كم خطوة لثلاث منازل عشرية؟"
+      },
+      "steps": [
+        {
+          "en": "Start with width 1 on [1, 2]. We need width below 0.001.",
+          "ar": "نبدأ بعرض ١ على [1, 2]، ونحتاج إلى عرض أقل من 0.001."
+        },
+        {
+          "en": "$[[1|2^n]] < 0.001$ means $2^n > 1000$, so $n = 10$ steps ($2^{10} = 1024$).",
+          "ar": "$[[1|2^n]] < 0.001$ تعني $2^n > 1000$، إذن $n = 10$ خطوات ($2^{10} = 1024$)."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Bisection works on any interval.",
+        "ar": "التنصيف يعمل على أي فترة."
+      },
+      "right": {
+        "en": "It needs $f(a)$ and $f(b)$ with opposite signs (and a continuous $f$).",
+        "ar": "يحتاج إلى أن تكون $f(a)$ و $f(b)$ مختلفتين في الإشارة (وأن تكون $f$ متصلة)."
+      },
+      "why": {
+        "en": "$f(x) = x^2 + 1$ on $[−1, 1]$ is positive at both ends and has no real root at all.",
+        "ar": "الدالة $f(x) = x^2 + 1$ على $[−1, 1]$ موجبة عند الطرفين وليس لها جذر حقيقي أصلاً."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Engineering",
+            "ar": "الهندسة"
+          },
+          "text": {
+            "en": "Finding the load at which a beam starts to bend too much.",
+            "ar": "إيجاد الحمل الذي يبدأ عنده عارض في الانحناء أكثر من اللازم."
+          }
+        },
+        {
+          "title": {
+            "en": "Finance",
+            "ar": "المال"
+          },
+          "text": {
+            "en": "Finding the interest rate that makes an investment worth a target amount.",
+            "ar": "إيجاد سعر الفائدة الذي يجعل استثماراً يبلغ قيمة مستهدفة."
+          }
+        },
+        {
+          "title": {
+            "en": "Debugging",
+            "ar": "تتبّع الأخطاء"
+          },
+          "text": {
+            "en": "Programmers halve a list of changes to find the one that broke the code (\"git bisect\").",
+            "ar": "ينصّف المبرمجون قائمة التعديلات لإيجاد التعديل الذي أفسد البرنامج («git bisect»)."
+          }
+        }
+      ]
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "$f(2) = −3$ and $f(4) = 5$. What is the next interval if $f(3) = 1$?",
+        "ar": "$f(2) = −3$ و $f(4) = 5$. ما الفترة التالية إذا كان $f(3) = 1$؟"
+      },
+      "options": [
+        "[2, 3]",
+        "[3, 4]",
+        "[2, 4]",
+        "[1, 3]"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "The sign changes between 2 (negative) and 3 (positive).",
+        "ar": "الإشارة تتغير بين ٢ (سالب) و٣ (موجب)."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Starting with an interval of width 8, how wide is it after 5 bisection steps?",
+        "ar": "بدءاً من فترة عرضها ٨، كم يصبح عرضها بعد ٥ خطوات تنصيف؟"
+      },
+      "answer": 0.25,
+      "tol": 0.0001,
+      "solution": {
+        "en": "$[[8|2^5]] = [[8|32]] = 0.25$.",
+        "ar": "$[[8|2^5]] = [[8|32]] = 0.25$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "After identifying [2,3] as the sign-changing half, what point should bisection test next?",
+        "ar": "بعد تحديد [2,3] نصف الفترة الذي تتغيّر فيه الإشارة، ما النقطة التالية التي نختبرها بالتنصيف؟"
+      },
+      "answer": 2.5,
+      "tol": 0,
+      "solution": {
+        "en": "Use the midpoint $(2+3)/2=2.5$.",
+        "ar": "استخدم نقطة المنتصف $(2+3)/2=2.5$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "A sign change on a continuous graph traps a root.",
+          "ar": "تغيّر الإشارة على منحنى متصل يحاصر جذراً."
+        },
+        {
+          "en": "Each step halves the interval: width $[[b − a|2^n]]$.",
+          "ar": "كل خطوة تنصّف الفترة: العرض $[[b − a|2^n]]$."
+        },
+        {
+          "en": "Reliable but slow: about 3.3 steps per extra decimal digit.",
+          "ar": "موثوقة لكنها بطيئة: نحو ٣٫٣ خطوات لكل منزلة عشرية إضافية."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "GeoGebra: Bisection Method",
+      "url": "https://www.geogebra.org/m/pvgg3ag7",
+      "note": {
+        "en": "step through bisection on a graph",
+        "ar": "تتبّع التنصيف خطوة بخطوة على منحنى"
+      }
+    },
+    {
+      "title": "OpenStax, Calculus Volume 1, Section 2.4: Continuity",
+      "url": "https://openstax.org/books/calculus-volume-1/pages/2-4-continuity",
+      "note": {
+        "en": "the intermediate value theorem behind bisection",
+        "ar": "مبرهنة القيمة الوسطى التي يقوم عليها التنصيف"
+      }
+    },
+    {
+      "title": "Math Insight",
+      "url": "https://mathinsight.org/",
+      "note": {
+        "en": "interactive calculus applets",
+        "ar": "تطبيقات تفاعلية في التفاضل"
+      }
+    }
+  ],
+  "definition": {
+    "en": "Bisection approximates a root by repeatedly halving an interval for a continuous function and keeping the half whose endpoints have opposite signs, unless the midpoint is already a root.",
+    "ar": "التنصيف يقرّب جذراً لدالة متصلة بتقسيم الفترة إلى نصفين مراراً والاحتفاظ بالنصف الذي تختلف فيه إشارتا الدالة عند الطرفين، إلا إذا كانت نقطة المنتصف جذراً بالفعل."
+  }
+}

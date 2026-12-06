@@ -1,0 +1,727 @@
+{
+  "slug": "percentages",
+  "difficulty": "beginner",
+  "topic": 0,
+  "prereq": [
+    "fractions"
+  ],
+  "related": [
+    "probability",
+    "fractions"
+  ],
+  "title": {
+    "en": "Understanding percentages",
+    "ar": "فهم النسب المئوية"
+  },
+  "question": {
+    "en": "What does \"per cent\" mean, and why does a 50% rise followed by a 50% fall not bring you back to where you started?",
+    "ar": "ماذا تعني «في المئة»؟ ولماذا لا تعيدك زيادة بنسبة ٥٠٪ يليها انخفاض بنسبة ٥٠٪ إلى نقطة البداية؟"
+  },
+  "objectives": [
+    {
+      "en": "Read a percentage as a fraction out of 100.",
+      "ar": "قراءة النسبة المئوية على أنها كسر مقامه ١٠٠."
+    },
+    {
+      "en": "Find a percentage of an amount and a percentage change.",
+      "ar": "إيجاد نسبة مئوية من كمية، وإيجاد نسبة التغيّر."
+    },
+    {
+      "en": "Explain why successive percentage changes multiply.",
+      "ar": "تفسير سبب تضاعف نسب التغيّر المتتالية بالضرب."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Which class did better?",
+        "ar": "أي الصفين كان أفضل؟"
+      },
+      "text": {
+        "en": "In class A, 18 of 24 students passed a test. In class B, 21 of 30 passed. Class B has more passes, but it is also bigger. To compare fairly we ask: **how many out of every 100** students passed?",
+        "ar": "في الصف (أ) نجح ١٨ طالباً من ٢٤ في اختبار، وفي الصف (ب) نجح ٢١ من ٣٠. عدد الناجحين في (ب) أكبر، لكنه صف أكبر أيضاً. وللمقارنة بعدل نسأل: **كم طالباً نجح من كل ١٠٠ طالب؟**"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "📝",
+          "label": {
+            "en": "Class A: passed",
+            "ar": "الصف أ: الناجحون"
+          },
+          "value": "18 / 24"
+        },
+        {
+          "icon": "📝",
+          "label": {
+            "en": "Class B: passed",
+            "ar": "الصف ب: الناجحون"
+          },
+          "value": "21 / 30"
+        },
+        {
+          "icon": "⚖️",
+          "label": {
+            "en": "Compare out of 100",
+            "ar": "قارن من أصل ١٠٠"
+          },
+          "value": "%"
+        }
+      ],
+      "caption": {
+        "en": "Class A: passed (18 / 24), Class B: passed (21 / 30), Compare out of 100 (%).",
+        "ar": "الصف أ: الناجحون (18 / 24)، الصف ب: الناجحون (21 / 30)، قارن من أصل ١٠٠ (%)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "grid",
+      "items": [
+        {
+          "p": 1
+        },
+        {
+          "p": 25
+        },
+        {
+          "p": 50
+        },
+        {
+          "p": 75
+        }
+      ],
+      "caption": {
+        "en": "Each grid has 100 small squares. 1% is one square; 50% is half the grid.",
+        "ar": "في كل شبكة ١٠٠ مربع صغير. ١٪ مربع واحد، و٥٠٪ نصف الشبكة."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Class",
+          "ar": "الصف"
+        },
+        {
+          "en": "Passed",
+          "ar": "الناجحون"
+        },
+        {
+          "en": "Fraction",
+          "ar": "الكسر"
+        },
+        {
+          "en": "Out of 100",
+          "ar": "من كل ١٠٠"
+        },
+        {
+          "en": "Percentage",
+          "ar": "النسبة المئوية"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "A",
+            "ar": "أ"
+          },
+          "18 / 24",
+          "$[[18|24]] = 0.75$",
+          "75",
+          "75%"
+        ],
+        [
+          {
+            "en": "B",
+            "ar": "ب"
+          },
+          "21 / 30",
+          "$[[21|30]] = 0.70$",
+          "70",
+          "70%"
+        ]
+      ],
+      "caption": {
+        "en": "Scaling both to \"out of 100\" makes the comparison fair.",
+        "ar": "تحويل الصفين إلى «من كل ١٠٠» يجعل المقارنة عادلة."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "So class A did better (75% against 70%), even though fewer students passed. That is the whole point of percentages: they turn every fraction into the **same denominator, 100**, so different groups can be compared at a glance.",
+        "ar": "إذن كان الصف (أ) أفضل (٧٥٪ مقابل ٧٠٪) مع أن عدد الناجحين فيه أقل. وهذه هي الفكرة كلها من النسب المئوية: إنها تحوّل كل كسر إلى **المقام نفسه، أي ١٠٠**، فنستطيع مقارنة مجموعات مختلفة بنظرة واحدة."
+      }
+    },
+    {
+      "t": "key",
+      "text": {
+        "en": "\"Percent\" means \"per 100\": 25% is 25 out of every 100.",
+        "ar": "«بالمئة» تعني «من كل ١٠٠»: ٢٥٪ تعني ٢٥ من كل ١٠٠."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 100,
+      "items": [
+        {
+          "label": {
+            "en": "Class A",
+            "ar": "الصف أ"
+          },
+          "value": 75,
+          "text": "75%"
+        },
+        {
+          "label": {
+            "en": "Class B",
+            "ar": "الصف ب"
+          },
+          "value": 70,
+          "text": "70%"
+        }
+      ],
+      "caption": {
+        "en": "As percentages, the two classes can be compared directly.",
+        "ar": "بالنسب المئوية يمكن مقارنة الصفين مباشرة."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Out of a hundred",
+        "ar": "من كل مئة"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "\"Per cent\" comes from Latin *per centum*, \"for each hundred\". 35% means 35 out of every 100. Using the same denominator, 100, makes different quantities easy to compare.",
+        "ar": "كلمة «بالمئة» تعني «من كل مئة». فـ ٣٥٪ تعني ٣٥ من كل ١٠٠. واستخدام المقام نفسه، أي ١٠٠، يسهّل المقارنة بين كميات مختلفة."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "percent"
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "$p\\%$ means the fraction $[[p|100]]$. So $p\\%$ of a quantity $N$ is $[[p|100]] × N$.",
+        "ar": "$p\\%$ تعني الكسر $[[p|100]]$. لذا فإن $p\\%$ من كمية $N$ تساوي $[[p|100]] × N$."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "p% of N = [[p|100]] × N        percentage change = [[new − old|old]] × 100%"
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Find 25% of 80 with a bar",
+        "ar": "أوجد ٢٥٪ من ٨٠ بشريط"
+      },
+      "steps": [
+        {
+          "en": "25% is one quarter, so cut the bar of 80 into 4 equal parts.",
+          "ar": "٢٥٪ تساوي ربعاً، لذا اقسم الشريط الذي يمثّل ٨٠ إلى ٤ أجزاء متساوية."
+        },
+        {
+          "en": "Each part is $80 ÷ 4 = 20$, so 25% of 80 is 20.",
+          "ar": "كل جزء $80 ÷ 4 = 20$، إذن ٢٥٪ من ٨٠ تساوي ٢٠."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "barmodel",
+      "total": 80,
+      "parts": 4,
+      "shade": 1,
+      "totalLabel": "80 = 100%",
+      "shadeLabel": "25% = 20",
+      "color": "#6366f1"
+    },
+    {
+      "t": "visual",
+      "kind": "barmodel",
+      "total": 80,
+      "parts": 10,
+      "shade": 1,
+      "totalLabel": "80 = 100%",
+      "shadeLabel": "10% = 8",
+      "color": "#0d9488",
+      "caption": {
+        "en": "For 15%: 10% of 80 is 8, half of that (5%) is 4, so 15% is $8 + 4 = 12$.",
+        "ar": "لإيجاد ١٥٪: ١٠٪ من ٨٠ تساوي ٨، ونصفها (٥٪) يساوي ٤، إذن ١٥٪ تساوي $8 + 4 = 12$."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Find 15% of 80",
+        "ar": "أوجد ١٥٪ من ٨٠"
+      },
+      "steps": [
+        {
+          "en": "$15\\% = [[15|100]] = 0.15$.",
+          "ar": "$15\\% = [[15|100]] = 0.15$."
+        },
+        {
+          "en": "$0.15 × 80 = 12$.",
+          "ar": "$0.15 × 80 = 12$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Up 50%, then down 50%",
+        "ar": "زيادة ٥٠٪ ثم انخفاض ٥٠٪"
+      },
+      "steps": [
+        {
+          "en": "A price of 200 rises by 50%: $200 × 1.5 = 300$.",
+          "ar": "سعر مقداره ٢٠٠ يرتفع بنسبة ٥٠٪: $200 × 1.5 = 300$."
+        },
+        {
+          "en": "It then falls by 50% of the **new** price: $300 × 0.5 = 150$.",
+          "ar": "ثم ينخفض بنسبة ٥٠٪ من السعر **الجديد**: $300 × 0.5 = 150$."
+        },
+        {
+          "en": "Overall: $1.5 × 0.5 = 0.75$, a 25% fall.",
+          "ar": "المحصلة: $1.5 × 0.5 = 0.75$، أي انخفاض بنسبة ٢٥٪."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 300,
+      "items": [
+        {
+          "label": {
+            "en": "Start",
+            "ar": "البداية"
+          },
+          "value": 200,
+          "color": "#2563eb"
+        },
+        {
+          "label": {
+            "en": "+50%",
+            "ar": "+٥٠٪"
+          },
+          "value": 300,
+          "color": "#059669"
+        },
+        {
+          "label": {
+            "en": "then −50%",
+            "ar": "ثم −٥٠٪"
+          },
+          "value": 150,
+          "color": "#e11d48"
+        }
+      ],
+      "caption": {
+        "en": "The fall is half of 300, not half of 200, so you end below where you started.",
+        "ar": "الانخفاض نصف ٣٠٠ لا نصف ٢٠٠، لذا تنتهي دون نقطة البداية."
+      }
+    },
+    {
+      "t": "tip",
+      "text": {
+        "en": "Always ask: a percentage **of what**? The same 50% is a different amount when the base changes.",
+        "ar": "اسأل دائماً: نسبة مئوية **من ماذا**؟ فالـ ٥٠٪ نفسها مقدار مختلف عندما يتغير الأساس."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "A percentage is always a percentage **of something**. After the rise, the base is 300, not 200, so 50% of it is a larger amount. Each change multiplies by a factor ($1 + [[p|100]]$ for a rise, $1 − [[p|100]]$ for a fall), and factors multiply rather than add.",
+        "ar": "النسبة المئوية هي دائماً نسبة **من شيء ما**. بعد الزيادة يصبح الأساس ٣٠٠ لا ٢٠٠، فتكون ٥٠٪ منه مقداراً أكبر. كل تغيّر يعني الضرب في عامل ($1 + [[p|100]]$ للزيادة، و $1 − [[p|100]]$ للانخفاض)، والعوامل تُضرب ولا تُجمع."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Percentage change from 40 to 50",
+        "ar": "نسبة التغيّر من ٤٠ إلى ٥٠"
+      },
+      "steps": [
+        {
+          "en": "Change: $50 − 40 = 10$.",
+          "ar": "مقدار التغيّر: $50 − 40 = 10$."
+        },
+        {
+          "en": "Relative to the old value: $[[10|40]] = 0.25 = 25\\%$ increase.",
+          "ar": "بالنسبة إلى القيمة القديمة: $[[10|40]] = 0.25 = 25\\%$ زيادة."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 50,
+      "items": [
+        {
+          "label": {
+            "en": "Original",
+            "ar": "الأصلي"
+          },
+          "value": 40
+        },
+        {
+          "label": {
+            "en": "New",
+            "ar": "الجديد"
+          },
+          "value": 50
+        }
+      ],
+      "caption": {
+        "en": "The extra 10 is one quarter of the original 40. The increase is 25%.",
+        "ar": "الزيادة ١٠ تساوي ربع القيمة الأصلية ٤٠. أي أن الزيادة ٢٥٪."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        200
+      ],
+      "yr": [
+        0,
+        60
+      ],
+      "xstep": 25,
+      "ystep": 10,
+      "curves": [
+        {
+          "f": "0.25*x",
+          "color": "#d97706",
+          "label": "25%",
+          "lx": 180
+        },
+        {
+          "f": "0.1*x",
+          "color": "#0d9488",
+          "label": "10%",
+          "lx": 180
+        }
+      ],
+      "points": [
+        {
+          "x": 120,
+          "y": 30,
+          "label": {
+            "en": "25% of 120 = 30",
+            "ar": "25% من 120 = 30"
+          }
+        },
+        {
+          "x": 120,
+          "y": 12,
+          "label": {
+            "en": "10% of 120 = 12",
+            "ar": "10% من 120 = 12"
+          },
+          "color": "#0d9488",
+          "dy": 18
+        }
+      ],
+      "caption": {
+        "en": "A percentage of an amount grows in proportion to the amount: each percentage is a straight line through 0.",
+        "ar": "النسبة المئوية من مقدار تنمو بتناسب مع المقدار: كل نسبة مئوية خط مستقيم يمر بالصفر."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "A 10% rise and then a 10% fall cancel out.",
+        "ar": "زيادة ١٠٪ ثم انخفاض ١٠٪ يلغي أحدهما الآخر."
+      },
+      "right": {
+        "en": "$1.1 × 0.9 = 0.99$: a 1% fall overall.",
+        "ar": "$1.1 × 0.9 = 0.99$: انخفاض إجمالي بنسبة ١٪."
+      },
+      "why": {
+        "en": "The fall is taken from a bigger base than the rise.",
+        "ar": "يُحسب الانخفاض من أساس أكبر من الأساس الذي حُسبت منه الزيادة."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "An interest rate going from 4% to 5% is a 1% increase.",
+        "ar": "ارتفاع سعر الفائدة من ٤٪ إلى ٥٪ زيادة بنسبة ١٪."
+      },
+      "right": {
+        "en": "It is a rise of 1 **percentage point**, which is a 25% increase in the rate.",
+        "ar": "إنه ارتفاع بمقدار **نقطة مئوية** واحدة، وهو زيادة في السعر بنسبة ٢٥٪."
+      },
+      "why": {
+        "en": "\"Percentage points\" measure the difference between two percentages; \"per cent\" measures relative change.",
+        "ar": "«النقاط المئوية» تقيس الفرق بين نسبتين، أما «النسبة المئوية» فتقيس التغيّر النسبي."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Shopping",
+            "ar": "التسوق"
+          },
+          "text": {
+            "en": "A 20% discount means you pay 80% of the price.",
+            "ar": "خصم ٢٠٪ يعني أنك تدفع ٨٠٪ من السعر."
+          }
+        },
+        {
+          "title": {
+            "en": "Savings",
+            "ar": "الادخار"
+          },
+          "text": {
+            "en": "5% yearly interest multiplies savings by 1.05 each year.",
+            "ar": "فائدة سنوية بنسبة ٥٪ تضرب المدّخرات في ١٫٠٥ كل عام."
+          }
+        },
+        {
+          "title": {
+            "en": "Health",
+            "ar": "الصحة"
+          },
+          "text": {
+            "en": "Food labels give nutrients as a percentage of a recommended daily amount.",
+            "ar": "تعرض ملصقات الأغذية العناصر الغذائية نسبةً مئوية من الكمية اليومية الموصى بها."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Calculating in hundredths is old: the Roman emperor Augustus introduced a tax of one hundredth on goods sold at auction (the *centesima rerum venalium*). The % sign developed gradually from abbreviations of \"per cento\" in Italian commercial manuscripts from the 15th century onward.",
+        "ar": "الحساب بأجزاء من مئة قديم؛ فقد فرض الإمبراطور الروماني أغسطس ضريبة مقدارها جزء من مئة على السلع المبيعة في المزادات. وتطوّر الرمز ٪ تدريجياً من اختصارات عبارة «per cento» في المخطوطات التجارية الإيطالية منذ القرن الخامس عشر."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Shopping and discounts",
+        "ar": "التسوق والتخفيضات"
+      },
+      "searchText": {
+        "en": "How much do you really pay in a sale? Percentages and fractions tell you in seconds.",
+        "ar": "كم تدفع فعلاً في التخفيضات؟ النسب المئوية والكسور تخبرك في ثوانٍ."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "A jacket costs 250 and the shop offers **20% off**. Instead of working out the discount and subtracting it, notice that you pay the remaining **80%** of the price.",
+        "ar": "سعر سترة ٢٥٠ والمتجر يقدّم **خصماً بنسبة ٢٠٪**. بدلاً من حساب الخصم وطرحه، لاحظ أنك تدفع **٨٠٪** المتبقية من السعر."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "barmodel",
+      "total": 250,
+      "parts": 5,
+      "shade": 4,
+      "partLabel": "50",
+      "totalLabel": {
+        "en": "250 = 100%",
+        "ar": "250 = 100%"
+      },
+      "shadeLabel": {
+        "en": "you pay 80% = 200",
+        "ar": "تدفع 80% = 200"
+      },
+      "color": "#e11d48"
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "20% means 20 out of every 100, or one fifth.",
+          "ar": "٢٠٪ تعني ٢٠ من كل ١٠٠، أي الخُمس."
+        },
+        {
+          "en": "A discount of p% means paying $(100 − p)\\%$: multiply by $1 − [[p|100]]$.",
+          "ar": "خصم بنسبة p٪ يعني دفع $(100 − p)\\%$: أي الضرب في $1 − [[p|100]]$."
+        },
+        {
+          "en": "Two discounts in a row multiply; they do not add.",
+          "ar": "الخصمان المتتاليان يُضربان ولا يُجمعان."
+        }
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "30% off a 60 book",
+        "ar": "خصم ٣٠٪ على كتاب سعره ٦٠"
+      },
+      "steps": [
+        {
+          "en": "You pay 70%: $0.7 × 60 = 42$.",
+          "ar": "تدفع ٧٠٪: $0.7 × 60 = 42$."
+        },
+        {
+          "en": "You save $60 − 42 = 18$, which is $0.3 × 60$ ✓.",
+          "ar": "توفّر $60 − 42 = 18$، وهو $0.3 × 60$ ✓."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "barmodel",
+      "total": 60,
+      "parts": 10,
+      "shade": 7,
+      "partLabel": "6",
+      "totalLabel": {
+        "en": "Original price: 60",
+        "ar": "السعر الأصلي: ٦٠"
+      },
+      "shadeLabel": {
+        "en": "You pay 42",
+        "ar": "تدفع ٤٢"
+      },
+      "caption": {
+        "en": "The ten segments are worth 6 each. Remove three segments for the discount and pay for the remaining seven.",
+        "ar": "قيمة كل جزء من الأجزاء العشرة ٦. احذف ثلاثة أجزاء للخصم، وادفع ثمن الأجزاء السبعة الباقية."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A 125-riyal ticket is discounted 20%, then the new price is discounted another 10%. What is the final price?",
+        "ar": "سعر تذكرة ١٢٥ ريالاً. خُفِّض ٢٠٪ ثم خُفِّض السعر الجديد ١٠٪ أخرى. ما السعر النهائي؟"
+      },
+      "answer": 90,
+      "solution": {
+        "en": "Pay 80% of 125, then 90% of the resulting 100: $125×0.8×0.9=90$. The discounts use different starting amounts.",
+        "ar": "ادفع ٨٠٪ من ١٢٥، ثم ٩٠٪ من السعر الناتج ١٠٠: $125×0.8×0.9=90$. يُحسب كل خصم من مبلغ ابتدائي مختلف."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "After a 25% discount a shirt costs 60. What was the original price?",
+        "ar": "بعد خصم ٢٥٪ أصبح سعر قميص ٦٠. ما سعره الأصلي؟"
+      },
+      "options": [
+        "80",
+        "75",
+        "85",
+        "48"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "60 is 75% of the original: $original = 60 ÷ 0.75 = 80$. Adding 25% of 60 (giving 75) uses the wrong base.",
+        "ar": "٦٠ تمثل ٧٥٪ من السعر الأصلي: $60 ÷ 0.75 = 80$. أما إضافة ٢٥٪ من ٦٠ (فيصبح ٧٥) فتستخدم أساساً خاطئاً."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "What is 30% of 250?",
+        "ar": "كم تساوي ٣٠٪ من ٢٥٠؟"
+      },
+      "answer": 75,
+      "tol": 0,
+      "solution": {
+        "en": "$0.3 × 250 = 75$.",
+        "ar": "$0.3 × 250 = 75$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A value falls from 80 to 60. By what percentage did it decrease?",
+        "ar": "انخفضت قيمة من ٨٠ إلى ٦٠. ما نسبة الانخفاض المئوية؟"
+      },
+      "answer": 25,
+      "tol": 0.01,
+      "solution": {
+        "en": "$[[80 − 60|80]] = [[20|80]] = 0.25$, so a 25% decrease.",
+        "ar": "$[[80 − 60|80]] = [[20|80]] = 0.25$، أي انخفاض بنسبة ٢٥٪."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "$p\\% = [[p|100]]$.",
+          "ar": "$p\\% = [[p|100]]$."
+        },
+        {
+          "en": "Always ask: a percentage of what?",
+          "ar": "اسأل دائماً: نسبة مئوية من ماذا؟"
+        },
+        {
+          "en": "Successive changes multiply: a rise of p% means multiplying by $1 + [[p|100]]$.",
+          "ar": "التغيّرات المتتالية تُضرب: الزيادة بنسبة p٪ تعني الضرب في $1 + [[p|100]]$."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Prealgebra 2e, Section 6.1: Understand Percent",
+      "url": "https://openstax.org/books/prealgebra-2e/pages/6-1-understand-percent",
+      "note": {
+        "en": "percent as \"per hundred\", converting to fractions and decimals",
+        "ar": "النسبة المئوية بمعنى «من كل مئة»، والتحويل إلى كسور وأعداد عشرية"
+      }
+    },
+    {
+      "title": "Math is Fun: Percentages",
+      "url": "https://www.mathsisfun.com/percentage.html",
+      "note": {
+        "en": "quick explanations and examples",
+        "ar": "شروح وأمثلة سريعة"
+      }
+    },
+    {
+      "title": "Khan Academy: Pre-algebra (percents)",
+      "url": "https://www.khanacademy.org/math/pre-algebra",
+      "note": {
+        "en": "videos and practice",
+        "ar": "فيديوهات وتمارين"
+      }
+    },
+    {
+      "title": "Khan Academy Arabic",
+      "url": "https://ar.khanacademy.org/math",
+      "note": {
+        "en": "Arabic explanations and practice",
+        "ar": "شروح وتمارين بالعربية"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A percentage expresses a quantity per hundred. For example, $25%$ means 25 out of every 100.",
+    "ar": "النسبة المئوية تعبّر عن مقدار من كل مئة. مثلاً، ٢٥٪ تعني ٢٥ من كل ١٠٠."
+  }
+}

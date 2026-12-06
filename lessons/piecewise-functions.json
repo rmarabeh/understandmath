@@ -1,0 +1,343 @@
+{
+  "slug": "piecewise-functions",
+  "difficulty": "intermediate",
+  "topic": 3,
+  "prereq": [
+    "domain-range",
+    "linear-functions"
+  ],
+  "related": [
+    "limits-continuity"
+  ],
+  "title": {
+    "en": "Piecewise functions",
+    "ar": "الدوال المعرّفة على أجزاء"
+  },
+  "question": {
+    "en": "What happens when a price rule changes at a boundary?",
+    "ar": "ماذا يحدث عندما تتغير قاعدة السعر عند حدّ معين؟"
+  },
+  "objectives": [
+    {
+      "en": "Choose the formula that belongs to the input and read open and filled endpoints.",
+      "ar": "اختر الصيغة التي تنطبق على المدخل واقرأ النهايات المفتوحة والمغلقة."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "model",
+      "title": {
+        "en": "Two rental prices",
+        "ar": "سعران للاستئجار"
+      },
+      "text": {
+        "en": "A room costs 6 riyals for a booking of up to 2 hours. For a booking longer than 2 hours, the total is 10 riyals. The total depends on which condition the booking meets.",
+        "ar": "استئجار قاعة لمدة لا تتجاوز ساعتين يكلف ٦ ريالات. وإذا تجاوز الحجز ساعتين فالتكلفة الإجمالية ١٠ ريالات. يتوقف السعر على الشرط الذي ينطبق على مدة الحجز."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🚪",
+          "label": {
+            "en": "Room booking",
+            "ar": "حجز قاعة"
+          },
+          "value": ""
+        },
+        {
+          "icon": "⏱️",
+          "label": {
+            "en": "Up to two hours",
+            "ar": "حتى ساعتين"
+          },
+          "value": "6 QAR"
+        },
+        {
+          "icon": "⏱️",
+          "label": {
+            "en": "More than two hours",
+            "ar": "أكثر من ساعتين"
+          },
+          "value": "10 QAR"
+        }
+      ],
+      "caption": {
+        "en": "Room booking, Up to two hours (6 QAR), More than two hours (10 QAR).",
+        "ar": "حجز قاعة، حتى ساعتين (6 QAR)، أكثر من ساعتين (10 QAR)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        4
+      ],
+      "yr": [
+        0,
+        12
+      ],
+      "xstep": 1,
+      "ystep": 2,
+      "curves": [
+        {
+          "f": "x>0 && x<=2 ? 6 : NaN"
+        },
+        {
+          "f": "x>2 ? 10 : NaN",
+          "color": "#0d9488"
+        }
+      ],
+      "points": [
+        {
+          "x": 0,
+          "y": 6,
+          "open": true,
+          "color": "#6366f1"
+        },
+        {
+          "x": 2,
+          "y": 6,
+          "color": "#6366f1"
+        },
+        {
+          "x": 2,
+          "y": 10,
+          "open": true,
+          "color": "#0d9488"
+        }
+      ],
+      "caption": {
+        "en": "The filled point at (2, 6) includes bookings of exactly 2 hours. The open point at (2, 10) excludes them from that rule.",
+        "ar": "تشمل النقطة المملوءة (2, 6) الحجز لساعتين بالضبط. وتستبعد النقطة المفتوحة (2, 10) هذا الحجز من القاعدة الثانية."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Time in hours",
+          "ar": "الزمن بالساعات"
+        },
+        {
+          "en": "Cost in riyals",
+          "ar": "التكلفة بالريال"
+        }
+      ],
+      "rows": [
+        [
+          "$0<x≤2$",
+          "6"
+        ],
+        [
+          "$x>2$",
+          "10"
+        ]
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Check the boundary first",
+        "ar": "تحقّق من الحد أولاً"
+      },
+      "steps": [
+        {
+          "en": "At $x=2$, only the first condition holds, so the cost is 6. At $x=2.1$, the second condition holds, so the cost is 10.",
+          "ar": "عند $x=2$ يتحقق الشرط الأول فقط، فالتكلفة ٦. وعند $x=2.1$ يتحقق الشرط الثاني، فالتكلفة ١٠."
+        },
+        {
+          "en": "Each allowed input has one output, even at the point where the rule changes.",
+          "ar": "لكل مدخل مسموح مخرج واحد، حتى عند النقطة التي تتغيّر عندها القاعدة."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        4
+      ],
+      "yr": [
+        0,
+        12
+      ],
+      "xstep": 1,
+      "ystep": 2,
+      "curves": [
+        {
+          "f": "x>0 && x<=2 ? 6 : NaN"
+        },
+        {
+          "f": "x>2 ? 10 : NaN",
+          "color": "#0d9488"
+        }
+      ],
+      "points": [
+        {
+          "x": 0,
+          "y": 6,
+          "open": true
+        },
+        {
+          "x": 2,
+          "y": 6,
+          "label": "(2, 6)"
+        },
+        {
+          "x": 2,
+          "y": 10,
+          "open": true,
+          "color": "#0d9488"
+        },
+        {
+          "x": 2.1,
+          "y": 10,
+          "label": "(2.1, 10)",
+          "dx": 14
+        }
+      ],
+      "caption": {
+        "en": "Exactly 2 hours uses the lower price. Just beyond 2 hours, the booking jumps to the higher price.",
+        "ar": "الحجز لساعتين بالضبط له السعر الأدنى. وبعد تجاوز الساعتين مباشرة ينتقل الحجز إلى السعر الأعلى."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Each rule applies only on its own domain. At a boundary, the inequality sign decides which formula supplies the actual output.",
+        "ar": "تُطبّق كل قاعدة على مجالها. وعند الحد تحدّد إشارة المتباينة أيّ قاعدة تعطي الناتج الفعلي."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Compare packages near 2 kg",
+        "ar": "قارن طردين قريبين من ٢ كغ"
+      },
+      "steps": [
+        {
+          "en": "Exactly 2 kg meets $x≤2$ and costs 8 riyals.",
+          "ar": "الطرد البالغ ٢ كغ يحقّق $x≤2$ ويكلّف ٨ ريالات."
+        },
+        {
+          "en": "At 2.01 kg the second rule applies and the cost is 13 riyals.",
+          "ar": "عند ٢٫٠١ كغ تُطبّق القاعدة الثانية وتبلغ التكلفة ١٣ ريالاً."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "At the boundary, average the two prices.",
+        "ar": "عند الحد احسب متوسط السعرين."
+      },
+      "right": {
+        "en": "Read which interval includes equality and use that interval’s rule.",
+        "ar": "اقرأ أيّ فترة تشمل المساواة ثم استخدم قاعدتها."
+      },
+      "why": {
+        "en": "Each rule applies only on its own domain. At a boundary, the inequality sign decides which formula supplies the actual output.",
+        "ar": "تُطبّق كل قاعدة على مجالها. وعند الحد تحدّد إشارة المتباينة أيّ قاعدة تعطي الناتج الفعلي."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "A parcel tariff",
+            "ar": "تعرفة الطرود"
+          },
+          "text": {
+            "en": "At most 2 kg costs 8 riyals. A heavier parcel costs 13 riyals.",
+            "ar": "تكلفة الطرد حتى ٢ كغ هي ٨ ريالات، وتكلفة الطرد الأثقل ١٣ ريالاً."
+          }
+        }
+      ]
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A pass costs 8 for ages under 12 and 11 for ages 12 or older. What does a 12-year-old pay?",
+        "ar": "سعر التذكرة ٨ لمن هم دون ١٢ عاماً، و١١ لمن بلغوا ١٢ عاماً فأكثر. كم يدفع طفل عمره ١٢ عاماً؟"
+      },
+      "answer": 11,
+      "solution": {
+        "en": "The second rule includes age 12.",
+        "ar": "تشمل القاعدة الثانية عمر ١٢ عاماً."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What does a filled point at $(2,8)$ mean?",
+        "ar": "ماذا تعني نقطة مملوءة عند $(2,8)$؟"
+      },
+      "explain": {
+        "en": "The value at input 2 is 8.",
+        "ar": "قيمة الدالة عند المدخل ٢ هي ٨."
+      },
+      "options": [
+        {
+          "en": "The first rule includes input 2.",
+          "ar": "القاعدة الأولى تشمل المدخل ٢."
+        },
+        {
+          "en": "The output is the average price.",
+          "ar": "الناتج هو متوسط السعر."
+        },
+        {
+          "en": "Every input gives 8.",
+          "ar": "كل مدخل يعطي ٨."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Under the tariff above, what does a 2.01 kg parcel cost?",
+        "ar": "وفق التعرفة أعلاه، كم يكلف طرد وزنه ٢٫٠١ كغ؟"
+      },
+      "answer": 13,
+      "solution": {
+        "en": "The parcel passes the 2 kg boundary.",
+        "ar": "وزن الطرد يتجاوز حد ٢ كغ."
+      },
+      "tol": 0
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Each rule applies only on its own domain. At a boundary, the inequality sign decides which formula supplies the actual output.",
+          "ar": "تُطبّق كل قاعدة على مجالها. وعند الحد تحدّد إشارة المتباينة أيّ قاعدة تعطي الناتج الفعلي."
+        },
+        {
+          "en": "Read which interval includes equality and use that interval’s rule.",
+          "ar": "اقرأ أيّ فترة تشمل المساواة ثم استخدم قاعدتها."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "IXL Math",
+      "url": "https://www.ixl.com/math/algebra-1/graph-piecewise-defined-functions",
+      "note": {
+        "en": "Graph piecewise functions",
+        "ar": "رسم الدوال المعرّفة على أجزاء"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A piecewise function uses different formulas on different parts of its domain, with one output for each allowed input.",
+    "ar": "الدالة المعرّفة على أجزاء تستخدم قواعد مختلفة في أجزاء مختلفة من مجالها، وتعطي ناتجاً واحداً لكل مُدخل مسموح."
+  }
+}

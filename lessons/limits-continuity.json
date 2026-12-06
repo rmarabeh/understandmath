@@ -1,0 +1,568 @@
+{
+  "slug": "limits-continuity",
+  "difficulty": "advanced",
+  "topic": 5,
+  "prereq": [
+    "domain-range"
+  ],
+  "related": [
+    "derivatives",
+    "real-analysis"
+  ],
+  "title": {
+    "en": "Limits and continuity",
+    "ar": "النهايات والاتصال"
+  },
+  "question": {
+    "en": "How can we talk about a value a function approaches, even if it never reaches it?",
+    "ar": "كيف نتحدث عن قيمة تقترب منها الدالة حتى لو لم تبلغها أبداً؟"
+  },
+  "objectives": [
+    {
+      "en": "Understand a limit as the value a function approaches.",
+      "ar": "فهم النهاية على أنها القيمة التي تقترب منها الدالة."
+    },
+    {
+      "en": "Evaluate simple limits, including $[[0|0]]$ forms.",
+      "ar": "حساب نهايات بسيطة، بما فيها صيغة $[[0|0]]$."
+    },
+    {
+      "en": "Recognise continuous and discontinuous functions.",
+      "ar": "تمييز الدوال المتصلة وغير المتصلة."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Zooming in on a speed",
+        "ar": "تكبير الصورة على السرعة"
+      },
+      "text": {
+        "en": "A camera films a sprinter. Between 2.0 s and 2.1 s she covers 1.02 m; between 2.0 and 2.01 s, 0.1001 m; between 2.0 and 2.001 s, 0.010001 m. Each average speed is distance ÷ time. Where are these averages heading?",
+        "ar": "تصوّر كاميرا عدّاءة. بين ٢٫٠ و٢٫١ ثانية تقطع ١٫٠٢ م، وبين ٢٫٠ و٢٫٠١ ثانية تقطع ٠٫١٠٠١ م، وبين ٢٫٠ و٢٫٠٠١ ثانية تقطع ٠٫٠١٠٠٠١ م. كل سرعة متوسطة هي المسافة ÷ الزمن. إلى أين تتجه هذه المتوسطات؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🏃",
+          "label": {
+            "en": "Sprint filmed at",
+            "ar": "تصوير العدّاءة عند"
+          },
+          "value": "2.0 s"
+        },
+        {
+          "icon": "🎥",
+          "label": {
+            "en": "Zoom into shorter times",
+            "ar": "قرّب الصورة إلى فترات أقصر"
+          },
+          "value": "0.1 s → 0.01 s"
+        },
+        {
+          "icon": "⏱️",
+          "label": {
+            "en": "Speed approaches",
+            "ar": "تقترب السرعة من"
+          },
+          "value": "10 m/s"
+        }
+      ],
+      "caption": {
+        "en": "Sprint filmed at (2.0 s), Zoom into shorter times (0.1 s → 0.01 s), Speed approaches (10 m/s).",
+        "ar": "تصوير العدّاءة عند (2.0 s)، قرّب الصورة إلى فترات أقصر (0.1 s → 0.01 s)، تقترب السرعة من (10 m/s)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "numberline",
+      "min": 9.9,
+      "max": 10.3,
+      "step": 0.1,
+      "jumps": [
+        {
+          "from": 10.2,
+          "to": 10.01,
+          "label": ""
+        },
+        {
+          "from": 10.01,
+          "to": 10.001,
+          "label": ""
+        }
+      ],
+      "points": [
+        {
+          "v": 10.2,
+          "label": "10.2"
+        },
+        {
+          "v": 10,
+          "label": {
+            "en": "limit 10",
+            "ar": "النهاية ١٠"
+          },
+          "color": "#e11d48"
+        }
+      ],
+      "caption": {
+        "en": "The average speeds 10.2, 10.01, 10.001… close in on 10 m/s.",
+        "ar": "السرعات المتوسطة ١٠٫٢، ١٠٫٠١، ١٠٫٠٠١… تقترب من ١٠ م/ث."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Time interval (s)",
+          "ar": "الفترة الزمنية (ث)"
+        },
+        "0.1",
+        "0.01",
+        "0.001",
+        "→ 0"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Average speed (m/s)",
+            "ar": "السرعة المتوسطة (م/ث)"
+          },
+          "10.2",
+          "10.01",
+          "10.001",
+          "→ 10"
+        ]
+      ],
+      "caption": {
+        "en": "We never use an interval of 0 (that would be 0 ÷ 0); we watch what the values approach.",
+        "ar": "لا نستخدم أبداً فترة طولها صفر (فذلك يعني ٠ ÷ ٠)، بل نراقب ما تقترب منه القيم."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The averages approach **10 m/s**: that is the sprinter's speed at the instant 2 s. The value a quantity approaches, even if we cannot plug in the point itself, is called a **limit**. Limits are the foundation of all of calculus.",
+        "ar": "المتوسطات تقترب من **١٠ م/ث**: وهي سرعة العدّاءة في اللحظة ٢ ثانية. والقيمة التي تقترب منها كمية ما، حتى لو لم نستطع التعويض بالنقطة نفسها، تُسمى **النهاية**. والنهايات أساس حساب التفاضل والتكامل كله."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Getting closer and closer",
+        "ar": "الاقتراب أكثر فأكثر"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Walk halfway to a wall, then half the remaining distance, then half again… You get as close as you like to the wall. The **limit** describes where you are heading. Calculus is built on this idea: derivatives and integrals are both limits.",
+        "ar": "امشِ نصف المسافة إلى جدار، ثم نصف المسافة المتبقية، ثم نصفها مجدداً… ستقترب من الجدار بالقدر الذي تريده. و**النهاية** تصف الوجهة التي تتجه إليها. وعلى هذه الفكرة بُني حساب التفاضل والتكامل: فالمشتقات والتكاملات كلاهما نهايات."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "tangent"
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "$\\lim_{x→a} f(x) = L$ means $f(x)$ can be made as close to $L$ as we like by taking $x$ close enough to $a$ (but not equal to $a$). $f$ is **continuous** at $a$ if $\\lim_{x→a} f(x) = f(a)$: no jumps, holes or breaks.",
+        "ar": "$\\lim_{x→a} f(x) = L$ تعني أنه يمكن جعل $f(x)$ قريبة من $L$ بالقدر الذي نريده بأخذ $x$ قريبة بما يكفي من $a$ (دون أن تساويها). وتكون $f$ **متصلة** عند $a$ إذا كان $\\lim_{x→a} f(x) = f(a)$: لا قفزات ولا ثقوب ولا انقطاعات."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        -10,
+        10
+      ],
+      "yr": [
+        -0.4,
+        1.2
+      ],
+      "xstep": 2,
+      "ystep": 0.2,
+      "curves": [
+        {
+          "f": "x==0?NaN:sin(x)/x",
+          "color": "#6366f1",
+          "label": "sin x / x",
+          "lx": 4
+        }
+      ],
+      "points": [
+        {
+          "x": 0,
+          "y": 1,
+          "open": true,
+          "label": {
+            "en": "approaches 1, but undefined at 0",
+            "ar": "يقترب من 1، لكنه غير معرّف عند 0"
+          },
+          "color": "#e11d48"
+        }
+      ],
+      "caption": {
+        "en": "$[[\\sin x|x]]$ cannot be calculated at $x = 0$, yet the graph heads to height 1 from both sides: the limit is 1.",
+        "ar": "لا يمكن حساب $[[\\sin x|x]]$ عند $x = 0$، لكن المنحنى يتجه إلى الارتفاع 1 من الجهتين: النهاية تساوي 1."
+      }
+    },
+    {
+      "t": "deeper",
+      "title": {
+        "en": "The ε–δ definition, one distance at a time",
+        "ar": "تعريف إبسيلون–دلتا خطوة بخطوة"
+      },
+      "blocks": [
+        {
+          "t": "def",
+          "text": {
+            "en": "Suppose there are domain points arbitrarily close to $a$ other than $a$ itself. We write $\\lim_{x→a} f(x) = L$ if **for every** $ε > 0$ there is a $δ > 0$ such that **every** $x$ in the domain satisfying $0 < |x − a| < δ$ also satisfies $|f(x) − L| < ε$.",
+            "ar": "لنفترض أن في مجال الدالة نقاطاً غير $a$ تقترب من $a$ بالقدر الذي نريده. نكتب $\\lim_{x→a} f(x) = L$ إذا كان **لكل** $ε > 0$ عدد $δ > 0$ بحيث إن **كل** $x$ في مجال الدالة تحقق $0 < |x − a| < δ$ تحقق أيضاً $|f(x) − L| < ε$."
+          }
+        },
+        {
+          "t": "list",
+          "items": [
+            {
+              "en": "First choose $ε$ (epsilon). It sets how far the output may be from $L$: between $L−ε$ and $L+ε$.",
+              "ar": "اختر أولاً $ε$ (إبسيلون). فهو يحدّد المسافة المسموح بها بين قيمة الدالة و$L$، أي بين $L−ε$ و$L+ε$."
+            },
+            {
+              "en": "Then choose $δ$ (delta). It sets how close the input must be to $a$: between $a−δ$ and $a+δ$, excluding $a$ itself.",
+              "ar": "ثم اختر $δ$ (دلتا). فهو يحدّد مدى اقتراب المدخل من $a$، أي بين $a−δ$ و$a+δ$ مع استبعاد $a$ نفسها."
+            },
+            {
+              "en": "Every point on the graph with an allowed input must lie inside the output band. Shrinking $ε$ may require shrinking $δ$.",
+              "ar": "يجب أن تقع كل نقطة على الرسم لها مدخل مسموح داخل نطاق المخرجات. وقد يتطلّب تصغير $ε$ تصغير $δ$ أيضاً."
+            }
+          ]
+        },
+        {
+          "t": "def",
+          "text": {
+            "en": "For continuity at $a$, first require that $f(a)$ is defined. Then for every $ε>0$ there must be a $δ>0$ such that every domain input with $|x−a|<δ$ satisfies $|f(x)−f(a)|<ε$. The target is the actual value $f(a)$, and the input $x=a$ is included.",
+            "ar": "للاتصال عند $a$ يجب أولاً أن تكون $f(a)$ معرّفة. ثم يجب أن يوجد لكل $ε>0$ عدد $δ>0$ بحيث إن كل مدخل في المجال يحقّق $|x−a|<δ$ يحقّق أيضاً $|f(x)−f(a)|<ε$. الهدف هو قيمة الدالة نفسها $f(a)$، ويشمل نطاق المدخلات النقطة $x=a$."
+          }
+        },
+        {
+          "t": "p",
+          "text": {
+            "en": "The line is $y=x+2$ near $x=2$. Start with the horizontal $ε$ band. Narrow the vertical $δ$ band until the line inside it fits. Then change the value at $x=2$ and watch what happens to the limit and to continuity.",
+            "ar": "المستقيم في الرسم هو $y=x+2$ قرب $x=2$. ابدأ بالنطاق الأفقي $ε$. ضيّق النطاق الرأسي $δ$ حتى يقع الجزء المحصور من المستقيم داخل النطاق الأفقي. ثم غيّر قيمة الدالة عند $x=2$ ولاحظ ما يحدث للنهاية والاتصال."
+          }
+        },
+        {
+          "t": "concept"
+        },
+        {
+          "t": "example",
+          "title": {
+            "en": "Choose δ for a line",
+            "ar": "اختيار دلتا لدالة خطية"
+          },
+          "steps": [
+            {
+              "en": "For $f(x)=3x+1$ near $a=2$, the proposed limit is $L=7$. The output error is $|f(x)−7| = |3x−6| = 3|x−2|$.",
+              "ar": "للدالة $f(x)=3x+1$ قرب $a=2$، النهاية المقترحة هي $L=7$. وبُعد المخرج عن النهاية هو $|f(x)−7| = |3x−6| = 3|x−2|$."
+            },
+            {
+              "en": "Given any $ε>0$, choose $δ = [[ε|3]]$. Then $0 < |x−2| < δ$ gives $|f(x)−7| < 3δ = ε$. For example, $ε=0.3$ works with $δ=0.1$.",
+              "ar": "لكل $ε>0$ اختر $δ = [[ε|3]]$. عندئذٍ ينتج من $0 < |x−2| < δ$ أن $|f(x)−7| < 3δ = ε$. مثلاً إذا كان $ε=0.3$ فيكفي اختيار $δ=0.1$."
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "text": {
+            "en": "Continuity includes the point",
+            "ar": "الاتصال يشمل النقطة نفسها"
+          }
+        },
+        {
+          "t": "def",
+          "text": {
+            "en": "For continuity at $a$, the value $f(a)$ must be defined. For every $ε>0$, there must be a $δ>0$ such that every $x$ in the domain with $|x−a|<δ$ satisfies $|f(x)−f(a)|<ε$. In other words, the nearby values approach the actual value at $a$.",
+            "ar": "لكي تكون الدالة متصلة عند $a$، يجب أن تكون $f(a)$ معرّفة. ولكل $ε>0$ يجب أن يوجد $δ>0$ بحيث إن كل $x$ في المجال تحقق $|x−a|<δ$ تحقق أيضاً $|f(x)−f(a)|<ε$. أي إن القيم القريبة تقترب من قيمة الدالة الفعلية عند $a$."
+          }
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        4
+      ],
+      "yr": [
+        0,
+        6
+      ],
+      "xstep": 1,
+      "ystep": 1,
+      "curves": [
+        {
+          "f": "x < 2 ? 3 : NaN",
+          "color": "#0d9488"
+        },
+        {
+          "f": "x >= 2 ? 5 : NaN",
+          "color": "#6366f1"
+        }
+      ],
+      "points": [
+        {
+          "x": 2,
+          "y": 3,
+          "color": "#0d9488",
+          "open": true
+        },
+        {
+          "x": 2,
+          "y": 5,
+          "color": "#6366f1"
+        }
+      ],
+      "caption": {
+        "en": "A jump at x = 2. Points to the left stay at 3 and points to the right stay at 5. An output band with ε = 0.5 is only 1 unit tall and cannot contain both, however narrow the input band becomes. The two-sided limit does not exist.",
+        "ar": "قفزة عند x = 2. تبقى القيم يسار النقطة عند ٣، ويمينها عند ٥. عرض نطاق المخرجات عند ε = 0.5 يساوي وحدة واحدة فقط، فلا يمكنه احتواء القيمتين مهما ضيّقنا نطاق المدخلات. لذا لا توجد نهاية من الجهتين."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "lim (x → 2) [[x² − 4|x − 2]] = lim (x → 2) (x + 2) = 4"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "At $x = 2$ the fraction $[[x^2 − 4|x − 2]]$ is $[[0|0]]$, which has no value. But for every other $x$ it equals $x + 2$ (cancel the factor $x − 2$). The limit only cares about values **near** 2, and near 2 the function is near 4.",
+        "ar": "عند $x = 2$ يصبح الكسر $[[x^2 − 4|x − 2]]$ مساوياً لـ $[[0|0]]$، وهذا لا قيمة له. لكنه لكل $x$ أخرى يساوي $x + 2$ (بعد اختصار العامل $x − 2$). والنهاية لا تهتم إلا بالقيم **القريبة** من ٢، وقرب ٢ تقترب الدالة من ٤."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "A table of values",
+        "ar": "جدول قيم"
+      },
+      "steps": [
+        {
+          "en": "For $f(x) = [[\\sin x|x]]$ (radians): $x = 0.1$ gives 0.9983, $x = 0.01$ gives 0.99998.",
+          "ar": "للدالة $f(x) = [[\\sin x|x]]$ (بالراديان): $x = 0.1$ تعطي 0.9983، و $x = 0.01$ تعطي 0.99998."
+        },
+        {
+          "en": "The values approach 1, so $\\lim_{x→0} [[\\sin x|x]] = 1$, though $f(0)$ is undefined.",
+          "ar": "القيم تقترب من ١، إذن $\\lim_{x→0} [[\\sin x|x]] = 1$، مع أن $f(0)$ غير معرّفة."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "If $f(a)$ is undefined, the limit at $a$ does not exist.",
+        "ar": "إذا كانت $f(a)$ غير معرّفة فالنهاية عند $a$ غير موجودة."
+      },
+      "right": {
+        "en": "The limit can exist even when $f(a)$ does not, as in the examples above.",
+        "ar": "قد توجد النهاية حتى لو لم تكن $f(a)$ معرّفة، كما في الأمثلة السابقة."
+      },
+      "why": {
+        "en": "A limit is about the approach, not the arrival.",
+        "ar": "النهاية تتعلق بالاقتراب لا بالوصول."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Speedometers",
+            "ar": "عدّادات السرعة"
+          },
+          "text": {
+            "en": "Instantaneous speed is a limit of average speeds over shorter and shorter times.",
+            "ar": "السرعة اللحظية نهاية للسرعات المتوسطة على فترات تقصر أكثر فأكثر."
+          }
+        },
+        {
+          "title": {
+            "en": "Finance",
+            "ar": "المال"
+          },
+          "text": {
+            "en": "Compounding interest more and more often approaches a limit involving the number $e ≈ 2.718$.",
+            "ar": "تكرار حساب الفائدة المركبة بفترات أقصر يقترب من نهاية تتضمن العدد $e ≈ 2.718$."
+          }
+        },
+        {
+          "title": {
+            "en": "Computing",
+            "ar": "الحوسبة"
+          },
+          "text": {
+            "en": "Numerical methods stop when successive approximations get close enough to a limit.",
+            "ar": "تتوقف الطرق العددية عندما تقترب التقريبات المتتالية بما يكفي من نهاية."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Newton and Leibniz used \"vanishing quantities\" without a precise definition, and George Berkeley criticised this in 1734. Augustin-Louis Cauchy and later Karl Weierstrass made limits rigorous in the 19th century with the ε–δ definition used today.",
+        "ar": "استخدم نيوتن ولايبنتز «كميات متلاشية» دون تعريف دقيق، وانتقد جورج بيركلي ذلك عام ١٧٣٤. ثم جعل أوغستين لوي كوشي ولاحقاً كارل فايرشتراس النهايات دقيقة في القرن التاسع عشر بتعريف إبسيلون–دلتا المستخدم اليوم."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A function equals $2x+2$ near 1 but has the value 9 at exactly 1. What is its limit at 1?",
+        "ar": "تساوي دالة $2x+2$ قرب ١، لكن قيمتها عند ١ بالضبط هي ٩. ما نهايتها عند ١؟"
+      },
+      "answer": 4,
+      "solution": {
+        "en": "Nearby outputs tend to $2×1+2=4$. Changing one point changes continuity, while the limit remains 4.",
+        "ar": "تقترب المخرجات القريبة من $2×1+2=4$. يغيّر تعديل نقطة واحدة الاتصال، وتبقى النهاية ٤."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "$\\lim_{x→3} [[x^2 − 9|x − 3]] = ?$",
+        "ar": "$\\lim_{x→3} [[x^2 − 9|x − 3]] = ?$"
+      },
+      "options": [
+        "6",
+        "0",
+        {
+          "en": "does not exist",
+          "ar": "غير موجودة"
+        },
+        "3"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Factor: $[[(x − 3)(x + 3)|x − 3]] = x + 3 → 6$.",
+        "ar": "بالتحليل: $[[(x − 3)(x + 3)|x − 3]] = x + 3 → 6$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find $\\lim_{x→1} (3x^2 + 2)$.",
+        "ar": "أوجد $\\lim_{x→1} (3x^2 + 2)$."
+      },
+      "answer": 5,
+      "tol": 0,
+      "solution": {
+        "en": "Polynomials are continuous, so substitute: $3 + 2 = 5$.",
+        "ar": "كثيرات الحدود متصلة، فنعوّض مباشرة: $3 + 2 = 5$."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "For $f(x)=3x+1$ near $x=2$, which δ guarantees an output error below ε = 0.6?",
+        "ar": "للدالة $f(x)=3x+1$ قرب $x=2$، أي قيمة لـ δ تضمن أن يكون خطأ المخرج أقل من ε = 0.6؟"
+      },
+      "options": [
+        "0.2",
+        "0.3",
+        "0.6",
+        "1.8"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "The output error is three times the input error. Choose $δ = [[0.6|3]] = 0.2$.",
+        "ar": "خطأ المخرج يساوي ثلاثة أضعاف خطأ المدخل. اختر $δ = [[0.6|3]] = 0.2$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "A limit is the value a function approaches near a point.",
+          "ar": "النهاية هي القيمة التي تقترب منها الدالة قرب نقطة."
+        },
+        {
+          "en": "$[[0|0]]$ forms often simplify by cancelling a common factor.",
+          "ar": "صيغ $[[0|0]]$ تُبسّط غالباً باختصار عامل مشترك."
+        },
+        {
+          "en": "Continuous = the limit equals the actual value: no breaks.",
+          "ar": "الاتصال = النهاية تساوي القيمة الفعلية: لا انقطاع."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Calculus Volume 1, Section 2.2: The Limit of a Function",
+      "url": "https://openstax.org/books/calculus-volume-1/pages/2-2-the-limit-of-a-function",
+      "note": {
+        "en": "limits from tables and graphs",
+        "ar": "النهايات من الجداول والرسوم"
+      }
+    },
+    {
+      "title": "OpenStax, Calculus Volume 1, Section 2.4: Continuity",
+      "url": "https://openstax.org/books/calculus-volume-1/pages/2-4-continuity",
+      "note": {
+        "en": "types of discontinuity",
+        "ar": "أنواع عدم الاتصال"
+      }
+    },
+    {
+      "title": "Math is Fun: Limits (An Introduction)",
+      "url": "https://www.mathsisfun.com/calculus/limits.html",
+      "note": {
+        "en": "friendly first look",
+        "ar": "نظرة أولى ميسّرة"
+      }
+    },
+    {
+      "title": "MacTutor: Augustin-Louis Cauchy",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Cauchy/",
+      "note": {
+        "en": "making limits rigorous",
+        "ar": "جعل النهايات دقيقة"
+      }
+    },
+    {
+      "title": "Active Calculus (open textbook)",
+      "url": "https://activecalculus.org/",
+      "note": {
+        "en": "discovery-oriented calculus activities",
+        "ar": "أنشطة تفاضل وتكامل قائمة على الاكتشاف"
+      }
+    },
+    {
+      "title": "3Blue1Brown",
+      "url": "https://www.3blue1brown.com/",
+      "note": {
+        "en": "visual videos on calculus, linear algebra and probability",
+        "ar": "فيديوهات بصرية في التفاضل والجبر الخطي والاحتمالات"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A limit is the value a function approaches as its input gets close to a point. A function is continuous there if the limit exists and equals its value at that point.",
+    "ar": "النهاية هي القيمة التي تقترب منها الدالة عندما يقترب المدخل من نقطة. وتكون الدالة متصلة عند تلك النقطة إذا كانت النهاية موجودة وتساوي قيمة الدالة عندها."
+  }
+}

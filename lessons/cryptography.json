@@ -1,0 +1,485 @@
+{
+  "slug": "cryptography",
+  "difficulty": "intermediate",
+  "topic": 10,
+  "prereq": [
+    "modular-arithmetic",
+    "prime-numbers"
+  ],
+  "related": [
+    "combinatorics",
+    "prime-numbers",
+    "modular-arithmetic"
+  ],
+  "title": {
+    "en": "Cryptography",
+    "ar": "التشفير"
+  },
+  "question": {
+    "en": "How can two strangers share a secret over a channel everyone can listen to?",
+    "ar": "كيف يمكن لشخصين غريبين أن يتبادلا سراً عبر قناة يستطيع الجميع الاستماع إليها؟"
+  },
+  "objectives": [
+    {
+      "en": "Encrypt and decrypt with a shift cipher.",
+      "ar": "التشفير وفك التشفير بشيفرة الإزاحة."
+    },
+    {
+      "en": "Understand why frequency analysis breaks simple ciphers.",
+      "ar": "فهم لماذا يكسر تحليل التكرار الشيفرات البسيطة."
+    },
+    {
+      "en": "Grasp the idea of public-key cryptography.",
+      "ar": "استيعاب فكرة التشفير بالمفتاح العام."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Online shopping",
+        "ar": "التسوق عبر الإنترنت"
+      },
+      "text": {
+        "en": "When you pay online, your card number travels through many computers you do not control. Anyone could copy the data on the way. So your browser and the shop agree on a secret code, even though they have never met and every message between them can be seen.",
+        "ar": "عندما تدفع عبر الإنترنت، يمر رقم بطاقتك عبر حواسيب كثيرة لا تتحكم فيها، ويمكن لأي أحد نسخ البيانات في الطريق. لذلك يتفق متصفحك والمتجر على رمز سري، مع أنهما لم يلتقيا قط وكل رسالة بينهما يمكن رؤيتها."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "💳",
+          "label": {
+            "en": "Shopping online",
+            "ar": "التسوّق عبر الإنترنت"
+          },
+          "value": ""
+        },
+        {
+          "icon": "🔒",
+          "label": {
+            "en": "Protect the message",
+            "ar": "احمِ الرسالة"
+          },
+          "value": ""
+        },
+        {
+          "icon": "🛍️",
+          "label": {
+            "en": "The shop receives it",
+            "ar": "يستلمها المتجر"
+          },
+          "value": ""
+        }
+      ],
+      "caption": {
+        "en": "Shopping online, Protect the message, The shop receives it.",
+        "ar": "التسوّق عبر الإنترنت، احمِ الرسالة، يستلمها المتجر."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "opening-flow",
+      "stages": [
+        {
+          "en": "61 and 53",
+          "ar": "٦١ و٥٣"
+        },
+        {
+          "en": "Multiply",
+          "ar": "نضرب"
+        },
+        {
+          "en": "3233",
+          "ar": "٣٢٣٣"
+        }
+      ],
+      "caption": {
+        "en": "Multiplying two known numbers is straightforward. Reversing the arrow means recovering the factors of 3233. This small example illustrates the factoring problem behind RSA.",
+        "ar": "ضرب عددين معلومين سهل. وعكس السهم يعني استرجاع عوامل العدد ٣٢٣٣. يوضّح هذا المثال الصغير مسألة التحليل إلى عوامل التي يقوم عليها RSA."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Task",
+          "ar": "المهمة"
+        },
+        {
+          "en": "Easy or hard?",
+          "ar": "سهلة أم صعبة؟"
+        }
+      ],
+      "rows": [
+        [
+          "$61 × 53 = ?$",
+          {
+            "en": "easy: 3233",
+            "ar": "سهلة: ٣٢٣٣"
+          }
+        ],
+        [
+          "$3233 = ? × ?$",
+          {
+            "en": "much harder: try divisors",
+            "ar": "أصعب بكثير: جرّب القواسم"
+          }
+        ],
+        [
+          {
+            "en": "multiply two 300-digit primes",
+            "ar": "ضرب عددين أوليين من ٣٠٠ رقم"
+          },
+          {
+            "en": "easy for a computer",
+            "ar": "سهل للحاسوب"
+          }
+        ],
+        [
+          {
+            "en": "split that product back",
+            "ar": "تحليل الناتج رجوعاً"
+          },
+          {
+            "en": "practically impossible",
+            "ar": "مستحيل عملياً"
+          }
+        ]
+      ],
+      "caption": {
+        "en": "Multiplying is easy, un-multiplying is hard: a mathematical one-way street.",
+        "ar": "الضرب سهل، أما عكسه فصعب: طريق رياضي باتجاه واحد."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Modern **cryptography** is built on such one-way problems. The shop publishes a key based on a huge product of two primes; anyone can lock a message with it, but only the shop, which knows the primes, can unlock it.",
+        "ar": "يقوم **التشفير** الحديث على مثل هذه المسائل ذات الاتجاه الواحد. ينشر المتجر مفتاحاً مبنياً على حاصل ضرب ضخم لعددين أوليين، فيستطيع أي شخص قفل رسالة به، لكن المتجر وحده، الذي يعرف العددين الأوليين، يستطيع فتحها."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Hiding messages",
+        "ar": "إخفاء الرسائل"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Shift every letter 3 places along the alphabet and \"CAT\" becomes \"FDW\". It looks scrambled, but anyone who tries all 26 shifts will crack it in minutes. Modern cryptography is built on mathematical problems that would take even the fastest computers longer than the age of the universe to reverse.",
+        "ar": "أزِح كل حرف ٣ مواضع في الأبجدية فتصبح \"CAT\" هي \"FDW\". تبدو الرسالة مشوشة، لكن من يجرّب الإزاحات الـ ٢٦ كلها سيكسرها في دقائق. أما التشفير الحديث فمبني على مسائل رياضية يحتاج عكسها، حتى بأسرع الحواسيب، إلى وقت أطول من عمر الكون."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A **shift (Caesar) cipher** with key $k$ maps letter number $x$ to $(x + k) \\bmod 26$. In **public-key** cryptography such as RSA, anyone can encrypt with a public key, but only the holder of the private key can decrypt.",
+        "ar": "**شيفرة الإزاحة (قيصر)** بمفتاح $k$ تحوّل الحرف ذا الرقم $x$ إلى $(x + k) \\bmod 26$. وفي التشفير **بالمفتاح العام** مثل RSA يستطيع أي شخص التشفير بمفتاح عام، لكن صاحب المفتاح الخاص وحده يستطيع فك التشفير."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "numberline",
+      "min": 0,
+      "max": 7,
+      "step": 1,
+      "labels": {
+        "0": "A",
+        "1": "B",
+        "2": "C",
+        "3": "D",
+        "4": "E",
+        "5": "F",
+        "6": "G",
+        "7": "H"
+      },
+      "jumps": [
+        {
+          "from": 0,
+          "to": 3,
+          "label": "+3"
+        },
+        {
+          "from": 1,
+          "to": 4,
+          "label": "+3"
+        },
+        {
+          "from": 2,
+          "to": 5,
+          "label": "+3"
+        }
+      ],
+      "caption": {
+        "en": "A Caesar cipher shifts every letter by the same amount: A → D, B → E, C → F. Shifting back by 3 decodes the message.",
+        "ar": "شيفرة قيصر تزيح كل حرف بالمقدار نفسه: A ← D و B ← E و C ← F. والإزاحة 3 إلى الخلف تفك الرسالة."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "encrypt: E(x) = (x + k) mod 26        decrypt: D(y) = (y − k) mod 26"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "RSA relies on a one-way street: multiplying two large primes is easy, but recovering them from the product is extremely hard. The public key contains the product; the private key depends on knowing the primes. Modular arithmetic makes the encryption reversible only with that secret knowledge.",
+        "ar": "يعتمد RSA على طريق باتجاه واحد: ضرب عددين أوليين كبيرين سهل، لكن استرجاعهما من حاصل الضرب صعب للغاية. المفتاح العام يحتوي على حاصل الضرب، والمفتاح الخاص يعتمد على معرفة العددين الأوليين. والحساب المعياري يجعل التشفير قابلاً للعكس فقط بتلك المعرفة السرية."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Encrypt \"MATH\" with shift 3",
+        "ar": "شفّر \"MATH\" بإزاحة ٣"
+      },
+      "steps": [
+        {
+          "en": "M→P, A→D, T→W, H→K.",
+          "ar": "M←P، A←D، T←W، H←K."
+        },
+        {
+          "en": "Ciphertext: \"PDWK\". Decrypt by shifting back 3.",
+          "ar": "النص المشفر: \"PDWK\". ولفك التشفير نزيح ٣ إلى الوراء."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Keeping the method secret makes a cipher secure.",
+        "ar": "إبقاء الطريقة سرية يجعل الشيفرة آمنة."
+      },
+      "right": {
+        "en": "Good systems stay secure even when the method is public; only the key must be secret.",
+        "ar": "الأنظمة الجيدة تبقى آمنة حتى لو كانت الطريقة معلنة، والسر الوحيد هو المفتاح."
+      },
+      "why": {
+        "en": "Methods leak; keys can be changed. This is Kerckhoffs's principle.",
+        "ar": "الطرق تتسرب، أما المفاتيح فيمكن تغييرها. وهذا مبدأ كيركهوفس."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Web browsing",
+            "ar": "تصفح الويب"
+          },
+          "text": {
+            "en": "The padlock in your browser means public-key cryptography protected the connection.",
+            "ar": "القفل في متصفحك يعني أن التشفير بالمفتاح العام حمى الاتصال."
+          }
+        },
+        {
+          "title": {
+            "en": "Messaging",
+            "ar": "المراسلة"
+          },
+          "text": {
+            "en": "End-to-end encrypted apps let only the sender and receiver read messages.",
+            "ar": "تطبيقات التشفير من طرف إلى طرف تجعل المرسل والمستقبل فقط قادرَين على قراءة الرسائل."
+          }
+        },
+        {
+          "title": {
+            "en": "Banking",
+            "ar": "المصارف"
+          },
+          "text": {
+            "en": "Card payments and online banking rely on cryptographic protocols.",
+            "ar": "تعتمد مدفوعات البطاقات والخدمات المصرفية الإلكترونية على بروتوكولات التشفير."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "In the 9th century the scholar al-Kindi wrote the earliest known description of frequency analysis: in a long text the most common symbols probably stand for the most common letters. Public-key cryptography was published by Diffie and Hellman in 1976, and RSA by Rivest, Shamir and Adleman in 1977.",
+        "ar": "في القرن التاسع كتب العالم الكندي أقدم وصف معروف لتحليل التكرار: في نص طويل تمثّل الرموز الأكثر شيوعاً على الأرجح الحروف الأكثر شيوعاً. ونُشر التشفير بالمفتاح العام على يد ديفي وهيلمان عام ١٩٧٦، وخوارزمية RSA على يد ريفست وشامير وأدلمان عام ١٩٧٧."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Internet security",
+        "ar": "أمن الإنترنت"
+      },
+      "searchText": {
+        "en": "Every padlock in your browser is protected by prime numbers.",
+        "ar": "كل قفل في متصفحك محمي بالأعداد الأولية."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "When you pay online, your browser and the shop agree on a secret key in public. It works because **multiplying** two large primes is easy, but **un-multiplying** the result is practically impossible.",
+        "ar": "عندما تدفع عبر الإنترنت يتفق متصفحك والمتجر على مفتاح سري علناً. وينجح ذلك لأن **ضرب** عددين أوليين كبيرين سهل، أما **تحليل** الناتج رجوعاً فمستحيل عملياً."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "numberline",
+      "min": 0,
+      "max": 25,
+      "step": 1,
+      "labels": {
+        "0": "A",
+        "5": "F",
+        "10": "K",
+        "12": "M",
+        "15": "P",
+        "20": "U",
+        "25": "Z"
+      },
+      "jumps": [
+        {
+          "from": 12,
+          "to": 15,
+          "label": "+3"
+        }
+      ],
+      "caption": {
+        "en": "An old idea: shift every letter by 3 (M → P). Modern codes use far bigger, cleverer \"shifts\" built on primes.",
+        "ar": "فكرة قديمة: أزِح كل حرف ٣ مواضع (M ← P). أما الشيفرات الحديثة فتستخدم «إزاحات» أكبر وأذكى بكثير مبنية على الأعداد الأولية."
+      }
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "Prime numbers and factorisation.",
+          "ar": "الأعداد الأولية والتحليل إلى العوامل."
+        },
+        {
+          "en": "Modular (clock) arithmetic keeps huge numbers manageable.",
+          "ar": "الحساب المعياري (حساب الساعة) يجعل الأعداد الضخمة قابلة للتعامل."
+        }
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Easy one way, hard the other",
+        "ar": "سهل باتجاه وصعب بالعكس"
+      },
+      "steps": [
+        {
+          "en": "$61 × 53 = 3233$: a few seconds.",
+          "ar": "$61 × 53 = 3233$: بضع ثوانٍ."
+        },
+        {
+          "en": "Given only 3233, finding 61 and 53 means trying divisor after divisor; with 600-digit numbers, no computer can do it in time.",
+          "ar": "إذا أُعطيت ٣٢٣٣ فقط، فإيجاد ٦١ و٥٣ يعني تجريب قاسم بعد قاسم، ومع أعداد من ٦٠٠ رقم لا يستطيع أي حاسوب فعل ذلك في وقت معقول."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Decrypt \"KHOOR\" (shift 3).",
+        "ar": "فك تشفير \"KHOOR\" (إزاحة ٣)."
+      },
+      "options": [
+        "HELLO",
+        "JELLY",
+        "NKRRU",
+        "HOLLA"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Shift each letter back 3: K→H, H→E, O→L, O→L, R→O.",
+        "ar": "أزِح كل حرف ٣ إلى الوراء: K←H، H←E، O←L، O←L، R←O."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "With letters numbered A = 0 … Z = 25, encrypt Y (24) with shift 5. What number do you get?",
+        "ar": "بترقيم الحروف A = 0 … Z = 25، شفّر الحرف Y (٢٤) بإزاحة ٥. ما الرقم الناتج؟"
+      },
+      "answer": 3,
+      "tol": 0,
+      "solution": {
+        "en": "$(24 + 5) \\bmod 26 = 29 − 26 = 3$, which is D.",
+        "ar": "$(24 + 5) \\bmod 26 = 29 − 26 = 3$، وهو الحرف D."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "In a Caesar shift of 3 with A numbered 0, the ciphertext number is 0. What plaintext number was encoded?",
+        "ar": "في إزاحة قيصر بمقدار ٣ مع ترقيم A بالصفر، رقم الرمز المشفّر ٠. ما رقم الرمز الأصلي؟"
+      },
+      "answer": 23,
+      "tol": 0,
+      "solution": {
+        "en": "Undo the shift: $0−3=−3$ is equivalent to 23 modulo 26.",
+        "ar": "اعكس الإزاحة: $0−3=−3$ يكافئ ٢٣ بترديد ٢٦."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Simple ciphers fall to brute force or frequency analysis.",
+          "ar": "الشيفرات البسيطة تنكسر بالتجربة الشاملة أو بتحليل التكرار."
+        },
+        {
+          "en": "Public-key systems use easy-one-way, hard-backwards mathematics.",
+          "ar": "أنظمة المفتاح العام تستخدم رياضيات سهلة باتجاه وصعبة بالعكس."
+        },
+        {
+          "en": "Security rests on secret keys, not secret methods.",
+          "ar": "الأمن يقوم على سرية المفاتيح لا سرية الطرق."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "MacTutor: Al-Kindi",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Kindi/",
+      "note": {
+        "en": "the first description of frequency analysis",
+        "ar": "أول وصف لتحليل التكرار"
+      }
+    },
+    {
+      "title": "Muslim Heritage",
+      "url": "https://muslimheritage.com/",
+      "note": {
+        "en": "articles on al-Kindi and the history of cryptology",
+        "ar": "مقالات عن الكندي وتاريخ علم التعمية"
+      }
+    },
+    {
+      "title": "Wikipedia: Modular arithmetic",
+      "url": "https://en.wikipedia.org/wiki/Modular_arithmetic",
+      "note": {
+        "en": "the arithmetic behind RSA",
+        "ar": "الحساب الذي يقوم عليه RSA"
+      }
+    }
+  ],
+  "definition": {
+    "en": "Cryptography uses mathematical rules and keys to protect information, for example by making a message unreadable without the appropriate key.",
+    "ar": "التشفير يستخدم قواعد رياضية ومفاتيح لحماية المعلومات، مثل تحويل رسالة إلى صيغة لا تُقرأ دون المفتاح المناسب."
+  }
+}

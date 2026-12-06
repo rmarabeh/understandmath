@@ -1,0 +1,290 @@
+{
+  "slug": "scientific-notation",
+  "difficulty": "beginner",
+  "topic": 0,
+  "prereq": [
+    "place-value",
+    "powers-roots"
+  ],
+  "related": [
+    "estimation"
+  ],
+  "title": {
+    "en": "Scientific notation",
+    "ar": "الصيغة العلمية"
+  },
+  "question": {
+    "en": "How can one short expression describe a huge distance or a tiny width?",
+    "ar": "كيف تصف عبارة قصيرة مسافة هائلة أو عرضاً بالغ الصغر؟"
+  },
+  "objectives": [
+    {
+      "en": "Use powers of ten as scale factors and compare quantities written in scientific notation.",
+      "ar": "استخدم قوى العشرة معاملاتٍ للقياس وقارن كميات مكتوبة بالصيغة العلمية."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "model",
+      "title": {
+        "en": "Measuring very small lengths",
+        "ar": "قياس أطوال صغيرة جداً"
+      },
+      "text": {
+        "en": "A sensor records lengths as a number times a power of ten, so 0.00042 m becomes $4.2×10^{−4}$ m.",
+        "ar": "يسجّل المستشعر الأطوال على هيئة عدد مضروب في قوة للعدد عشرة، فيصبح ٠٫٠٠٠٤٢ م على الصورة $4.2×10^{−4}$ م."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "📏",
+          "label": {
+            "en": "First sensor",
+            "ar": "المستشعر الأول"
+          },
+          "value": "9 × 10⁻⁴ m"
+        },
+        {
+          "icon": "📏",
+          "label": {
+            "en": "Second sensor",
+            "ar": "المستشعر الثاني"
+          },
+          "value": "2 × 10⁻³ m"
+        },
+        {
+          "icon": "🔍",
+          "label": {
+            "en": "Use the same scale",
+            "ar": "استخدم المقياس نفسه"
+          },
+          "value": "9 vs 20"
+        }
+      ],
+      "caption": {
+        "en": "First sensor (9 × 10⁻⁴ m), Second sensor (2 × 10⁻³ m), Use the same scale (9 vs 20).",
+        "ar": "المستشعر الأول (9 × 10⁻⁴ m)، المستشعر الثاني (2 × 10⁻³ m)، استخدم المقياس نفسه (9 vs 20)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 20,
+      "items": [
+        {
+          "label": "9 × 10⁻⁴",
+          "value": 9
+        },
+        {
+          "label": "2 × 10⁻³",
+          "value": 20
+        }
+      ],
+      "caption": {
+        "en": "Use units of 10⁻⁴ m on both bars. The first reading takes 9 of these units and the second takes 20.",
+        "ar": "استخدم وحدات مقدار كلٍّ منها 10⁻⁴ م في العمودين. القراءة الأولى تساوي ٩ من هذه الوحدات، والثانية تساوي ٢٠."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "Scientific notation writes a nonzero number as $a×10^n$, with $1≤|a|<10$ and integer exponent $n$. Each step up in the exponent multiplies the scale by 10.",
+        "ar": "تكتب الصيغة العلمية عدداً غير صفري على الصورة $a×10^n$ حيث $1≤|a|<10$ و$n$ عدد صحيح. كل زيادة بمقدار واحد في الأس تضرب المقياس في ١٠."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Scale factor",
+          "ar": "معامل القياس"
+        },
+        {
+          "en": "Value",
+          "ar": "القيمة"
+        },
+        {
+          "en": "Apply it to 4.8",
+          "ar": "طبّقه على ٤٫٨"
+        }
+      ],
+      "rows": [
+        [
+          "$10^3$",
+          "1,000",
+          "4,800"
+        ],
+        [
+          "$10^0$",
+          "1",
+          "4.8"
+        ],
+        [
+          "$10^{−3}$",
+          "0.001",
+          "0.0048"
+        ]
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Compare two sensor measurements",
+        "ar": "قارن قياسين من مستشعرين"
+      },
+      "steps": [
+        {
+          "en": "One reading is $9×10^{−4}$ m. Another is $2×10^{−3}$ m. Put them on the same scale: $2×10^{−3}=20×10^{−4}$.",
+          "ar": "قراءة مقدارها $9×10^{−4}$ م، وأخرى $2×10^{−3}$ م. اكتب القراءتين بالمقياس نفسه: $2×10^{−3}=20×10^{−4}$."
+        },
+        {
+          "en": "Now compare 9 and 20. The second reading is larger.",
+          "ar": "قارن الآن ٩ و٢٠. القراءة الثانية أكبر."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Moving one decimal place changes the coefficient by a factor of 10. To preserve the value, adjust the power of ten in the opposite direction.",
+        "ar": "نقل الفاصلة منزلة يغيّر المعامل بعامل ١٠. وللحفاظ على القيمة نعدّل قوة العدد عشرة في الاتجاه المعاكس."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Rewrite 720,000",
+        "ar": "أعد كتابة ٧٢٠٬٠٠٠"
+      },
+      "steps": [
+        {
+          "en": "Moving the decimal five places left gives 7.2.",
+          "ar": "نقل الفاصلة خمس منازل يساراً يعطي ٧٫٢."
+        },
+        {
+          "en": "To preserve the number, multiply by $10^5$, giving $7.2×10^5$.",
+          "ar": "نضرب في $10^5$ لاسترجاع القيمة، فتصبح $7.2×10^5$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$42×10^{−5}$ is standard scientific notation.",
+        "ar": "$42×10^{−5}$ صيغة علمية معيارية."
+      },
+      "right": {
+        "en": "The value is correct and its standard form is $4.2×10^{−4}$. The absolute coefficient must be at least 1 and less than 10.",
+        "ar": "القيمة صحيحة وصيغتها المعيارية $4.2×10^{−4}$. يجب أن تكون القيمة المطلقة للمعامل من ١ إلى أقل من ١٠."
+      },
+      "why": {
+        "en": "Moving one decimal place changes the coefficient by a factor of 10. To preserve the value, adjust the power of ten in the opposite direction.",
+        "ar": "نقل الفاصلة منزلة يغيّر المعامل بعامل ١٠. وللحفاظ على القيمة نعدّل قوة العدد عشرة في الاتجاه المعاكس."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Measuring very small lengths",
+            "ar": "قياس أطوال صغيرة جداً"
+          },
+          "text": {
+            "en": "A sensor records lengths as a number times a power of ten, so 0.00042 m becomes $4.2×10^{−4}$ m.",
+            "ar": "يسجّل المستشعر الأطوال على هيئة عدد مضروب في قوة للعدد عشرة، فيصبح ٠٫٠٠٠٤٢ م على الصورة $4.2×10^{−4}$ م."
+          }
+        }
+      ]
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Which expression equals 0.00072 in scientific notation?",
+        "ar": "أي عبارة تساوي ٠٫٠٠٠٧٢ بالصيغة العلمية؟"
+      },
+      "options": [
+        "$7.2×10^{−4}$",
+        "$7.2×10^4$",
+        "$72×10^{−4}$",
+        "$0.72×10^{−4}$"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "One ten-thousandth is 0.0001. Multiply it by 7.2 to get 0.00072.",
+        "ar": "جزء من عشرة آلاف يساوي ٠٫٠٠٠١. اضربه في ٧٫٢ لتحصل على ٠٫٠٠٠٧٢."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Why is the exponent in $4.2×10^{−4}$ negative?",
+        "ar": "لماذا الأس في $4.2×10^{−4}$ سالب؟"
+      },
+      "explain": {
+        "en": "The power must reduce 4.2 to a smaller magnitude.",
+        "ar": "يجب أن تصغّر القوة مقدار ٤٫٢."
+      },
+      "options": [
+        {
+          "en": "Multiplying by $10^{−4}$ divides by 10,000.",
+          "ar": "الضرب في $10^{−4}$ يعادل القسمة على ١٠٬٠٠٠."
+        },
+        {
+          "en": "The original number is negative.",
+          "ar": "العدد الأصلي سالب."
+        },
+        {
+          "en": "Every decimal needs a negative exponent.",
+          "ar": "كل عدد عشري يحتاج أساً سالباً."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "What is the exponent in the standard form of 0.0072?",
+        "ar": "ما الأس في الصيغة العلمية المعيارية للعدد ٠٫٠٠٧٢؟"
+      },
+      "answer": -3,
+      "solution": {
+        "en": "$0.0072=7.2×10^{−3}$.",
+        "ar": "$0.0072=7.2×10^{−3}$."
+      },
+      "tol": 0
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Moving one decimal place changes the coefficient by a factor of 10. To preserve the value, adjust the power of ten in the opposite direction.",
+          "ar": "نقل الفاصلة منزلة يغيّر المعامل بعامل ١٠. وللحفاظ على القيمة نعدّل قوة العدد عشرة في الاتجاه المعاكس."
+        },
+        {
+          "en": "The value is correct and its standard form is $4.2×10^{−4}$. The absolute coefficient must be at least 1 and less than 10.",
+          "ar": "القيمة صحيحة وصيغتها المعيارية $4.2×10^{−4}$. يجب أن تكون القيمة المطلقة للمعامل من ١ إلى أقل من ١٠."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "IXL Math",
+      "url": "https://www.ixl.com/math/grade-8/convert-between-standard-and-scientific-notation",
+      "note": {
+        "en": "Convert between decimal and scientific notation",
+        "ar": "التحويل بين الصيغة العشرية والعلمية"
+      }
+    }
+  ],
+  "definition": {
+    "en": "Scientific notation writes a nonzero number as a number whose absolute value is at least 1 and less than 10, multiplied by a power of 10.",
+    "ar": "الصيغة العلمية تكتب العدد غير الصفري على هيئة عدد قيمته المطلقة من ١ إلى أقل من ١٠، مضروباً في قوة للعدد ١٠."
+  }
+}

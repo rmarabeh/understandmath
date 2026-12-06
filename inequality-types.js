@@ -104,21 +104,3 @@ WIDGETS.inequalityTypes = {
     el.querySelector('[data-numberline]').innerHTML = svg;
   }
 };
-
-addBlocks('inequalities', [{ at: 'mcq', before: true, blocks: [
-  { t: 'h', text: T('Types of inequalities and how to read their solutions', 'أنواع المتباينات وكيف نقرأ حلولها') },
-  { t: 'p', text: T('The **solution set** contains every allowed input that makes the comparison true. Start by marking where the two sides are equal or where an expression is undefined. A filled point belongs to the solution, and an open point is excluded. For continuous expressions, their order stays the same between these boundaries, so one test value tells you which intervals to keep.',
-    '**مجموعة الحل** تضمّ كل مدخل مسموح يجعل المقارنة صحيحة. حدّد أولاً أين يتساوى الطرفان وأين يصبح أحد التعبيرين غير معرّف. النقطة المملوءة ضمن الحل، والمفتوحة خارجه. عندما يكون التعبيران متصلين بين حدّين يبقى ترتيبهما ثابتاً، فتستطيع اختبار قيمة واحدة لمعرفة هل الفترة كلها ضمن الحل.') },
-  { t: 'widget', w: 'inequalityTypes' },
-  { t: 'p', text: T('With **two variables**, a solution is a pair $(x,y)$. For $x+y≤4$, the pair $(1,2)$ works because its sum is 3. The boundary $x+y=4$ is included. If several inequalities must hold at once, keep the overlap of their shaded regions.',
-    'مع **متغيّرين** يكون الحل زوجاً $(x,y)$. مثلاً، يحقّق الزوج $(1,2)$ المتباينة $x+y≤4$ لأن مجموعه ٣. والحدّ $x+y=4$ ضمن الحل. وإذا كان المطلوب تحقيق عدة متباينات في الوقت نفسه، نحتفظ بالجزء المشترك من مناطقها المظلّلة.') },
-  { t: 'visual', kind: 'fn', xr: [0, 5], yr: [0, 5], xstep: 1, ystep: 1,
-    curves: [{ f: '4-x', label: 'x + y = 4', lx: 2.7 }],
-    fill: { f: '4-x', from: 0, to: 4, color: '#0d9488' },
-    points: [{ x: 1, y: 2, label: '(1, 2)', color: '#0f766e' }, { x: 3, y: 3, label: '(3, 3)', color: '#be123c' }],
-    caption: T('Shown in the first quadrant. The shaded points and the boundary satisfy $x+y≤4$. The point $(3,3)$ is outside because its sum is 6.',
-      'يعرض الرسم الربع الأول. تحقّق النقاط المظلّلة ونقاط الحد المتباينة $x+y≤4$. تقع النقطة $(3,3)$ خارج المنطقة لأن مجموع إحداثيّيها ٦.') },
-  { t: 'mcq', q: T('Why is −2 excluded from the solutions of $[[(x − 1)|(x + 2)]] ≥ 0$?', 'لماذا تُستثنى −٢ من حلول المتباينة $[[(x − 1)|(x + 2)]] ≥ 0$؟'),
-    options: [T('The denominator equals zero.', 'المقام يساوي صفراً.'), T('The numerator equals zero.', 'البسط يساوي صفراً.'), T('All negative inputs are excluded.', 'تُستثنى كل المدخلات السالبة.')], answer: 0,
-    explain: T('The quotient is undefined at −2. At 1 it is defined and equals zero, so 1 is included.', 'الكسر غير معرّف عند −٢. وعند ١ يكون معرّفاً ويساوي صفراً، لذا فإن ١ ضمن الحل.') }
-] }]);

@@ -1,0 +1,581 @@
+{
+  "slug": "real-analysis",
+  "difficulty": "university",
+  "topic": 11,
+  "prereq": [
+    "limits-continuity",
+    "proof-techniques"
+  ],
+  "related": [
+    "topology"
+  ],
+  "title": {
+    "en": "Real analysis",
+    "ar": "التحليل الحقيقي"
+  },
+  "question": {
+    "en": "Is 0.999… really equal to 1? How do we make \"infinitely close\" precise?",
+    "ar": "هل يساوي العدد ٠٫٩٩٩… العدد ١ حقاً؟ وكيف نجعل عبارة «قريب لا نهائياً» دقيقة؟"
+  },
+  "objectives": [
+    {
+      "en": "Understand convergence of sequences and series.",
+      "ar": "فهم تقارب المتتاليات والمتسلسلات."
+    },
+    {
+      "en": "Read the ε (epsilon) idea behind limits.",
+      "ar": "فهم فكرة إبسيلون (ε) وراء النهايات."
+    },
+    {
+      "en": "Appreciate the completeness of the real numbers.",
+      "ar": "إدراك خاصية الاكتمال في الأعداد الحقيقية."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Walking to the wall",
+        "ar": "المشي نحو الجدار"
+      },
+      "text": {
+        "en": "You stand 1 m from a wall. You walk half the distance, then half of what is left, then half again, forever. You take infinitely many steps. Do you travel an infinite distance?",
+        "ar": "تقف على بعد ١ م من جدار. تمشي نصف المسافة، ثم نصف ما تبقى، ثم نصفه مجدداً، إلى الأبد. تخطو عدداً لا نهائياً من الخطوات. فهل تقطع مسافة لا نهائية؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🚶",
+          "label": {
+            "en": "Start 1 m from the wall",
+            "ar": "ابدأ على بُعد متر من الجدار"
+          },
+          "value": ""
+        },
+        {
+          "icon": "→",
+          "label": {
+            "en": "Walk half the gap",
+            "ar": "اقطع نصف المسافة المتبقية"
+          },
+          "value": "½ m"
+        },
+        {
+          "icon": "▉",
+          "label": {
+            "en": "Keep halving the gap",
+            "ar": "واصل تنصيف المسافة"
+          },
+          "value": "¼ m, ⅛ m, …"
+        }
+      ],
+      "caption": {
+        "en": "Start 1 m from the wall, Walk half the gap (½ m), Keep halving the gap (¼ m, ⅛ m, …).",
+        "ar": "ابدأ على بُعد متر من الجدار، اقطع نصف المسافة المتبقية (½ m)، واصل تنصيف المسافة (¼ m, ⅛ m, …)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "bars",
+      "rows": [
+        {
+          "n": 2,
+          "k": 1,
+          "label": "1/2"
+        },
+        {
+          "n": 4,
+          "k": 3,
+          "label": "3/4"
+        },
+        {
+          "n": 8,
+          "k": 7,
+          "label": "7/8"
+        },
+        {
+          "n": 16,
+          "k": 15,
+          "label": "15/16"
+        }
+      ],
+      "caption": {
+        "en": "Each step covers half of what is left: the total gets as close to 1 as you like.",
+        "ar": "كل خطوة تغطي نصف ما تبقى: المجموع يقترب من ١ بالقدر الذي تريده."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Steps",
+          "ar": "الخطوات"
+        },
+        "1",
+        "2",
+        "3",
+        "10",
+        "20"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Total distance (m)",
+            "ar": "المسافة الكلية (م)"
+          },
+          "0.5",
+          "0.75",
+          "0.875",
+          "0.99902",
+          "0.999999"
+        ],
+        [
+          {
+            "en": "Left to the wall",
+            "ar": "المتبقي حتى الجدار"
+          },
+          "0.5",
+          "0.25",
+          "0.125",
+          "0.00098",
+          "0.000001"
+        ]
+      ],
+      "caption": {
+        "en": "The total gets as close to 1 as you like, so the infinite sum equals exactly 1.",
+        "ar": "المجموع يقترب من ١ بالقدر الذي تريده، لذا فالمجموع اللانهائي يساوي ١ تماماً."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Infinitely many pieces can add up to a finite amount. Making \"gets as close as you like\" precise is the job of **real analysis**. It answers questions like whether 0.999… equals 1 (it does) and when an infinite sum has a value at all.",
+        "ar": "يمكن لعدد لا نهائي من الأجزاء أن يكون مجموعها مقداراً منتهياً. وجعل عبارة «يقترب بالقدر الذي تريده» دقيقة هو مهمة **التحليل الحقيقي**. فهو يجيب عن أسئلة مثل: هل ٠٫٩٩٩… يساوي ١ (نعم)، ومتى يكون لمجموع لا نهائي قيمة أصلاً."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Making intuition rigorous",
+        "ar": "جعل الحدس دقيقاً"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Calculus works brilliantly, but its early versions relied on vague ideas like \"infinitely small\". Real analysis rebuilds calculus on exact definitions, so that we can answer questions like whether an infinite sum has a value and be certain of the answer.",
+        "ar": "يعمل حساب التفاضل والتكامل ببراعة، لكن صوره الأولى اعتمدت على أفكار غامضة مثل «الصغير لا نهائياً». والتحليل الحقيقي يعيد بناءه على تعريفات دقيقة، لنتمكن من الإجابة عن أسئلة مثل: هل لمجموع لا نهائي قيمة؟ ونكون واثقين من الإجابة."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A sequence $a_n$ **converges** to $L$ if, for every tolerance $ε > 0$, all terms from some point on are within $ε$ of $L$. An infinite series converges if its partial sums converge.",
+        "ar": "**تتقارب** المتتالية $a_n$ إلى $L$ إذا كانت، لكل هامش تسامح $ε > 0$، جميع الحدود ابتداءً من موضع ما تبعد عن $L$ أقل من $ε$. وتتقارب المتسلسلة اللانهائية إذا تقاربت مجاميعها الجزئية."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        20
+      ],
+      "yr": [
+        -0.2,
+        1.1
+      ],
+      "xstep": 2,
+      "ystep": 0.2,
+      "curves": [
+        {
+          "f": "0.1",
+          "color": "#e11d48",
+          "label": "ε = 0.1",
+          "lx": 18,
+          "dash": true
+        },
+        {
+          "f": "-0.1",
+          "color": "#e11d48",
+          "dash": true
+        }
+      ],
+      "points": [
+        {
+          "x": 1,
+          "y": 1,
+          "label": "1/n",
+          "color": "#6366f1"
+        },
+        {
+          "x": 2,
+          "y": 0.5,
+          "label": "",
+          "color": "#6366f1"
+        },
+        {
+          "x": 3,
+          "y": 0.3333333333333333,
+          "label": "",
+          "color": "#6366f1"
+        },
+        {
+          "x": 4,
+          "y": 0.25,
+          "label": "",
+          "color": "#6366f1"
+        },
+        {
+          "x": 5,
+          "y": 0.2,
+          "label": "",
+          "color": "#6366f1"
+        },
+        {
+          "x": 6,
+          "y": 0.16666666666666666,
+          "label": "",
+          "color": "#6366f1"
+        },
+        {
+          "x": 7,
+          "y": 0.14285714285714285,
+          "label": "",
+          "color": "#6366f1"
+        },
+        {
+          "x": 8,
+          "y": 0.125,
+          "label": "",
+          "color": "#6366f1"
+        },
+        {
+          "x": 9,
+          "y": 0.1111111111111111,
+          "label": "",
+          "color": "#6366f1"
+        },
+        {
+          "x": 10,
+          "y": 0.1,
+          "label": "",
+          "color": "#6366f1"
+        },
+        {
+          "x": 11,
+          "y": 0.09090909090909091,
+          "label": "",
+          "color": "#059669"
+        },
+        {
+          "x": 12,
+          "y": 0.08333333333333333,
+          "label": "",
+          "color": "#059669"
+        },
+        {
+          "x": 13,
+          "y": 0.07692307692307693,
+          "label": "",
+          "color": "#059669"
+        },
+        {
+          "x": 14,
+          "y": 0.07142857142857142,
+          "label": "",
+          "color": "#059669"
+        },
+        {
+          "x": 15,
+          "y": 0.06666666666666667,
+          "label": "",
+          "color": "#059669"
+        },
+        {
+          "x": 16,
+          "y": 0.0625,
+          "label": "",
+          "color": "#059669"
+        },
+        {
+          "x": 17,
+          "y": 0.058823529411764705,
+          "label": "",
+          "color": "#059669"
+        },
+        {
+          "x": 18,
+          "y": 0.05555555555555555,
+          "label": "",
+          "color": "#059669"
+        },
+        {
+          "x": 19,
+          "y": 0.05263157894736842,
+          "label": "",
+          "color": "#059669"
+        },
+        {
+          "x": 20,
+          "y": 0.05,
+          "label": "",
+          "color": "#059669"
+        }
+      ],
+      "caption": {
+        "en": "The sequence $[[1|n]]$ tends to 0: however thin the band around 0 (here ε = 0.1), after some point (n > 10) every term stays inside it.",
+        "ar": "المتتالية $[[1|n]]$ تؤول إلى 0: مهما كان الشريط حول 0 رفيعاً (هنا ε = 0.1)، فبعد نقطة ما (n > 10) تبقى كل الحدود داخله."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "0.999… = [[9|10]] + [[9|100]] + [[9|1000]] + ⋯ = [[9/10|1 − 1/10]] = 1"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "The ε definition turns \"gets close\" into a challenge-and-response game: you name any tolerance, however small, and I must show the sequence eventually stays within it. For 0.999…, the partial sums are $1 − 10^{−n}$, which beat any tolerance. There is no gap between 0.999… and 1, so they are the same number.",
+        "ar": "تعريف إبسيلون يحوّل عبارة «يقترب» إلى لعبة تحدٍّ واستجابة: تختار أنت أي هامش تسامح مهما صغر، وعليّ أن أبيّن أن المتتالية تبقى ضمنه في النهاية. وفي ٠٫٩٩٩… تكون المجاميع الجزئية $1 − 10^{−n}$، وهي تتغلب على أي هامش. لا فجوة بين ٠٫٩٩٩… و١، فهما العدد نفسه."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "A series that does not converge",
+        "ar": "متسلسلة لا تتقارب"
+      },
+      "steps": [
+        {
+          "en": "The harmonic series $1 + [[1|2]] + [[1|3]] + [[1|4]] + ⋯$ has terms shrinking to 0.",
+          "ar": "المتسلسلة التوافقية $1 + [[1|2]] + [[1|3]] + [[1|4]] + ⋯$ تتناقص حدودها إلى الصفر."
+        },
+        {
+          "en": "But group them: $[[1|3]] + [[1|4]] > [[1|2]]$, $[[1|5]] + ⋯ + [[1|8]] > [[1|2]]$, and so on.",
+          "ar": "لكن جمّعها: $[[1|3]] + [[1|4]] > [[1|2]]$ و $[[1|5]] + ⋯ + [[1|8]] > [[1|2]]$، وهكذا."
+        },
+        {
+          "en": "Infinitely many halves: the sum grows without bound.",
+          "ar": "أنصاف لا نهائية العدد: المجموع ينمو بلا حدود."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "If the terms go to 0, the series must converge.",
+        "ar": "إذا اقتربت الحدود من الصفر فلا بد أن تتقارب المتسلسلة."
+      },
+      "right": {
+        "en": "Terms going to 0 is necessary but not sufficient, as the harmonic series shows.",
+        "ar": "اقتراب الحدود من الصفر شرط ضروري لكنه غير كافٍ، كما تبيّن المتسلسلة التوافقية."
+      },
+      "why": {
+        "en": "Small terms can still add up to infinity if they shrink too slowly.",
+        "ar": "الحدود الصغيرة قد تجتمع إلى ما لا نهاية إذا تناقصت ببطء شديد."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Reliable computation",
+            "ar": "حساب موثوق"
+          },
+          "text": {
+            "en": "Analysis tells numerical methods when an approximation is guaranteed to converge.",
+            "ar": "يخبر التحليل الطرق العددية متى يكون التقريب مضموناً التقارب."
+          }
+        },
+        {
+          "title": {
+            "en": "Physics and engineering",
+            "ar": "الفيزياء والهندسة"
+          },
+          "text": {
+            "en": "Series expansions used in modelling are only trustworthy where they converge.",
+            "ar": "مفكوكات المتسلسلات المستخدمة في النمذجة لا يوثق بها إلا حيث تتقارب."
+          }
+        },
+        {
+          "title": {
+            "en": "Probability",
+            "ar": "الاحتمالات"
+          },
+          "text": {
+            "en": "Modern probability theory is built on analysis (measure theory).",
+            "ar": "نظرية الاحتمالات الحديثة مبنية على التحليل (نظرية القياس)."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Cauchy (1820s) and Weierstrass (1860s) put limits on a rigorous footing, and Dedekind (1872) and Cantor constructed the real numbers precisely. The divergence of the harmonic series was shown by Nicole Oresme in the 14th century.",
+        "ar": "وضع كوشي (عشرينيات القرن التاسع عشر) وفايرشتراس (ستينياته) النهايات على أساس دقيق، وبنى ديدكند (١٨٧٢) وكانتور الأعداد الحقيقية بدقة. أما تباعد المتسلسلة التوافقية فقد بيّنه نيكول أوريسم في القرن الرابع عشر."
+      }
+    },
+    {
+      "t": "proof",
+      "title": {
+        "en": "A bounded increasing sequence converges",
+        "ar": "متتالية متزايدة ومحدودة تتقارب"
+      },
+      "steps": [
+        {
+          "en": "Let L be the least upper bound of the terms. For $ε>0$, some term must exceed $L−ε$. All later terms stay above that term by monotonicity and at most L by the upper bound. This proves convergence.",
+          "ar": "ليكن L أصغر حد علوي للحدود. لكل $ε>0$ يوجد حد يفوق $L−ε$. تبقى جميع الحدود اللاحقة فوقه بسبب التزايد، ولا تتجاوز L بسبب الحد العلوي. هذا يثبت التقارب."
+        }
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Show a sequence stays in the ε band",
+        "ar": "أثبت بقاء المتتالية داخل نطاق ε"
+      },
+      "steps": [
+        {
+          "en": "For $a_n=1−1/n$, the distance from 1 is $1/n$.",
+          "ar": "للمتتالية $a_n=1−1/n$، البعد عن ١ هو $1/n$."
+        },
+        {
+          "en": "Choose an integer $N>1/ε$. Every $n≥N$ then gives $1/n<ε$.",
+          "ar": "اختر عدداً صحيحاً $N>1/ε$. عندها يحقق كل $n≥N$ الشرط $1/n<ε$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What property guarantees a term above $L−ε$?",
+        "ar": "ما الخاصية التي تضمن وجود حد فوق $L−ε$؟"
+      },
+      "explain": {
+        "en": "If all terms were at most $L−ε$, L would not be the least upper bound.",
+        "ar": "لو لم يتجاوز أي حد $L−ε$، لما كان L أصغر حد علوي."
+      },
+      "options": [
+        {
+          "en": "L is the least upper bound",
+          "ar": "L أصغر حد علوي"
+        },
+        {
+          "en": "L must be one of the terms",
+          "ar": "L أحد الحدود حتماً"
+        },
+        {
+          "en": "The sequence starts at zero",
+          "ar": "المتتالية تبدأ بالصفر"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "What is the smallest positive integer N with $1/N<0.05$?",
+        "ar": "ما أصغر عدد صحيح موجب N يحقق $1/N<0.05$؟"
+      },
+      "answer": 21,
+      "solution": {
+        "en": "At 20 there is equality. 21 makes the inequality strict.",
+        "ar": "عند ٢٠ تتحقّق المساواة. وعند ٢١ تصبح المتباينة صارمة."
+      },
+      "tol": 0
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What is $[[1|2]] + [[1|4]] + [[1|8]] + ⋯$?",
+        "ar": "ما قيمة $[[1|2]] + [[1|4]] + [[1|8]] + ⋯$؟"
+      },
+      "options": [
+        "1",
+        "∞",
+        "$[[3|4]]$",
+        "2"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Geometric series: $[[1/2|1 − 1/2]] = 1$. Each step covers half of the remaining gap to 1.",
+        "ar": "متسلسلة هندسية: $[[1/2|1 − 1/2]] = 1$. كل خطوة تقطع نصف الفجوة المتبقية حتى ١."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find the sum of $3 + 1 + [[1|3]] + [[1|9]] + ⋯$.",
+        "ar": "أوجد مجموع $3 + 1 + [[1|3]] + [[1|9]] + ⋯$."
+      },
+      "answer": 4.5,
+      "tol": 0.001,
+      "solution": {
+        "en": "$[[3|1 − 1/3]] = 4.5$.",
+        "ar": "$[[3|1 − 1/3]] = 4.5$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Analysis makes limits precise with ε.",
+          "ar": "التحليل يجعل النهايات دقيقة باستخدام ε."
+        },
+        {
+          "en": "0.999… = 1 exactly.",
+          "ar": "٠٫٩٩٩… = ١ تماماً."
+        },
+        {
+          "en": "Terms → 0 does not guarantee a finite sum.",
+          "ar": "اقتراب الحدود من الصفر لا يضمن مجموعاً منتهياً."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Calculus Volume 2, Section 5.2: Infinite Series",
+      "url": "https://openstax.org/books/calculus-volume-2/pages/5-2-infinite-series",
+      "note": {
+        "en": "convergence, geometric and harmonic series",
+        "ar": "التقارب والمتسلسلات الهندسية والتوافقية"
+      }
+    },
+    {
+      "title": "Math3ma",
+      "url": "https://www.math3ma.com/",
+      "note": {
+        "en": "intuitive articles on advanced mathematics",
+        "ar": "مقالات حدسية في الرياضيات المتقدمة"
+      }
+    },
+    {
+      "title": "MacTutor: Augustin-Louis Cauchy",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Cauchy/",
+      "note": {
+        "en": "rigorous limits",
+        "ar": "النهايات الدقيقة"
+      }
+    }
+  ],
+  "definition": {
+    "en": "Real analysis studies real numbers and makes ideas like limits, continuity and convergence precise.",
+    "ar": "التحليل الحقيقي يدرس الأعداد الحقيقية ويحدّد بدقّة مفاهيم مثل النهاية والاتصال والتقارب."
+  }
+}

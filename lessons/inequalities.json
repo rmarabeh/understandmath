@@ -1,0 +1,481 @@
+{
+  "slug": "inequalities",
+  "difficulty": "beginner",
+  "topic": 1,
+  "prereq": [
+    "linear-equations",
+    "negative-numbers"
+  ],
+  "related": [
+    "absolute-value-inequalities",
+    "graphing-inequalities",
+    "quadratic-functions",
+    "rational-functions",
+    "optimization"
+  ],
+  "title": {
+    "en": "Inequalities",
+    "ar": "المتباينات"
+  },
+  "question": {
+    "en": "Why does the inequality sign flip when we multiply by a negative number?",
+    "ar": "لماذا تنقلب إشارة المتباينة عند الضرب في عدد سالب؟"
+  },
+  "objectives": [
+    {
+      "en": "Read and write inequalities and show solutions on a number line.",
+      "ar": "قراءة المتباينات وكتابتها وتمثيل حلولها على خط الأعداد."
+    },
+    {
+      "en": "Solve linear inequalities.",
+      "ar": "حل المتباينات الخطية."
+    },
+    {
+      "en": "Explain the sign-flip rule.",
+      "ar": "تفسير قاعدة انقلاب الإشارة."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "A data allowance",
+        "ar": "حصة البيانات"
+      },
+      "text": {
+        "en": "Your phone plan includes 20 GB per month. You have already used 6 GB and you watch videos that use about 1.5 GB per hour. How many hours can you watch without going over? The answer is not one number but a **range**.",
+        "ar": "تتضمن باقة هاتفك ٢٠ غيغابايت شهرياً. استهلكت حتى الآن ٦ غيغابايت، وتشاهد مقاطع فيديو تستهلك نحو ١٫٥ غيغابايت في الساعة. كم ساعة يمكنك المشاهدة دون تجاوز الحصة؟ الإجابة ليست عدداً واحداً بل **مدى**."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "📱",
+          "label": {
+            "en": "Monthly allowance",
+            "ar": "الباقة الشهرية"
+          },
+          "value": "20 GB"
+        },
+        {
+          "icon": "📶",
+          "label": {
+            "en": "Already used",
+            "ar": "الاستهلاك السابق"
+          },
+          "value": "6 GB"
+        },
+        {
+          "icon": "▶",
+          "label": {
+            "en": "Video per hour",
+            "ar": "الفيديو لكل ساعة"
+          },
+          "value": "1.5 GB"
+        }
+      ],
+      "caption": {
+        "en": "Monthly allowance (20 GB), Already used (6 GB), Video per hour (1.5 GB).",
+        "ar": "الباقة الشهرية (20 GB)، الاستهلاك السابق (6 GB)، الفيديو لكل ساعة (1.5 GB)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "numberline",
+      "min": 0,
+      "max": 12,
+      "step": 1,
+      "jumps": [
+        {
+          "from": 0,
+          "to": 9.33,
+          "label": {
+            "en": "OK: up to 9.3 h",
+            "ar": "مقبول: حتى ٩٫٣ ساعة"
+          },
+          "color": "#059669"
+        }
+      ],
+      "points": [
+        {
+          "v": 9.33,
+          "color": "#e11d48"
+        }
+      ],
+      "caption": {
+        "en": "Every value from 0 up to about 9.3 hours keeps you within 20 GB.",
+        "ar": "كل قيمة من ٠ حتى نحو ٩٫٣ ساعة تُبقيك ضمن ٢٠ غيغابايت."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Hours $h$",
+          "ar": "الساعات $h$"
+        },
+        "6",
+        "8",
+        "9",
+        "$9[[1|3]]$",
+        "10"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Data used $6 + 1.5h$",
+            "ar": "البيانات $6 + 1.5h$"
+          },
+          "15",
+          "18",
+          "19.5",
+          "20",
+          "21"
+        ],
+        [
+          {
+            "en": "Within 20 GB?",
+            "ar": "ضمن ٢٠ غيغابايت؟"
+          },
+          "✓",
+          "✓",
+          "✓",
+          {
+            "en": "exactly",
+            "ar": "تماماً"
+          },
+          "✗"
+        ]
+      ],
+      "caption": {
+        "en": "Every number of hours up to about 9.3 works.",
+        "ar": "كل عدد ساعات حتى نحو ٩٫٣ مقبول."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The condition is $6 + 1.5h ≤ 20$. Solving it like an equation gives $h ≤ 9.33…$: any viewing time up to about 9 hours 20 minutes keeps you within the plan. Inequalities describe limits, budgets and safety ranges, where many answers are acceptable.",
+        "ar": "الشرط هو $6 + 1.5h ≤ 20$، وحلّه كما نحل المعادلة يعطي $h ≤ 9.33…$: أي وقت مشاهدة حتى نحو ٩ ساعات و٢٠ دقيقة يُبقيك ضمن الباقة. فالمتباينات تصف الحدود والميزانيات ونطاقات السلامة، حيث تُقبل إجابات كثيرة."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Not one answer, but many",
+        "ar": "ليست إجابة واحدة بل إجابات كثيرة"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "\"You must be at least 12 years old\" does not name one age; it describes a whole range: $a ≥ 12$. Inequalities describe ranges of values, and their solutions are usually intervals on the number line.",
+        "ar": "عبارة «يجب ألا يقل عمرك عن ١٢ سنة» لا تحدد عمراً واحداً، بل تصف مدى كاملاً: $a ≥ 12$. فالمتباينات تصف مدى من القيم، وحلولها عادةً فترات على خط الأعداد."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "numberline"
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "$a < b$ means $a$ lies to the left of $b$ on the number line. Solving an inequality means finding every value that makes it true.",
+        "ar": "$a < b$ تعني أن $a$ يقع يسار $b$ على خط الأعداد. وحل المتباينة يعني إيجاد كل القيم التي تجعلها صحيحة."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Adding the same number to both sides shifts both points equally, so their order stays. Multiplying by a negative number reflects every point across 0: $2 < 5$, but $−2 > −5$. The reflection reverses left and right, so the sign must flip.",
+        "ar": "إضافة العدد نفسه إلى الطرفين تزيح النقطتين بالمقدار نفسه فيبقى ترتيبهما. أما الضرب في عدد سالب فيعكس كل نقطة حول الصفر: $2 < 5$ لكن $−2 > −5$. والانعكاس يبدّل اليمين واليسار، لذا يجب أن تنقلب الإشارة."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "numberline",
+      "min": -6,
+      "max": 6,
+      "step": 1,
+      "jumps": [
+        {
+          "from": 2,
+          "to": -2,
+          "label": "× (−1)",
+          "color": "#6366f1"
+        },
+        {
+          "from": 5,
+          "to": -5,
+          "label": "× (−1)",
+          "color": "#e11d48"
+        }
+      ],
+      "points": [
+        {
+          "v": 2,
+          "label": "2",
+          "color": "#6366f1"
+        },
+        {
+          "v": 5,
+          "label": "5",
+          "color": "#e11d48"
+        }
+      ],
+      "caption": {
+        "en": "$2 < 5$, but after multiplying by $−1$ the points swap sides of 0: $−2 > −5$. Multiplying by a negative mirrors the line, so the order flips.",
+        "ar": "$2 < 5$، لكن بعد الضرب في $−1$ تنتقل النقطتان إلى الجهة الأخرى من الصفر: $−2 > −5$. الضرب في عدد سالب يعكس الخط، فينقلب الترتيب."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "a < b  ⇒  a + c < b + c        a < b,  k < 0  ⇒  ka > kb"
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Solve $5 − 2x ≤ 11$",
+        "ar": "حل المتباينة $5 − 2x ≤ 11$"
+      },
+      "steps": [
+        {
+          "en": "Subtract 5: $−2x ≤ 6$.",
+          "ar": "اطرح ٥: $−2x ≤ 6$."
+        },
+        {
+          "en": "Divide by −2 and flip the sign: $x ≥ −3$.",
+          "ar": "اقسم على −٢ واقلب الإشارة: $x ≥ −3$."
+        },
+        {
+          "en": "Check $x = 0$: $5 ≤ 11$ ✓. Check $x = −4$: $13 ≤ 11$ ✗, as expected.",
+          "ar": "تحقّق بـ $x = 0$: $5 ≤ 11$ ✓. وبـ $x = −4$: $13 ≤ 11$ ✗، كما هو متوقع."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$−3x > 9 ⇒ x > −3$",
+        "ar": "$−3x > 9 ⇒ x > −3$"
+      },
+      "right": {
+        "en": "$x < −3$",
+        "ar": "$x < −3$"
+      },
+      "why": {
+        "en": "Dividing by −3 reverses the order. Test $x = 0$: $0 > 9$ is false, so $x > −3$ cannot be right.",
+        "ar": "القسمة على −٣ تعكس الترتيب. جرّب $x = 0$: $0 > 9$ خطأ، إذن $x > −3$ لا يمكن أن يكون صحيحاً."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Budgets",
+            "ar": "الميزانية"
+          },
+          "text": {
+            "en": "With 50 to spend at 8 per item: $8n ≤ 50$, so at most 6 items.",
+            "ar": "معك ٥٠ وسعر القطعة ٨: $8n ≤ 50$، إذن ٦ قطع على الأكثر."
+          }
+        },
+        {
+          "title": {
+            "en": "Safety limits",
+            "ar": "حدود السلامة"
+          },
+          "text": {
+            "en": "Engineering specifications are inequalities: load ≤ maximum load.",
+            "ar": "مواصفات الهندسة متباينات: الحمل ≤ الحمل الأقصى."
+          }
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Types of inequalities and how to read their solutions",
+        "ar": "أنواع المتباينات وكيف نقرأ حلولها"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The **solution set** contains every allowed input that makes the comparison true. Start by marking where the two sides are equal or where an expression is undefined. A filled point belongs to the solution, and an open point is excluded. For continuous expressions, their order stays the same between these boundaries, so one test value tells you which intervals to keep.",
+        "ar": "**مجموعة الحل** تضمّ كل مدخل مسموح يجعل المقارنة صحيحة. حدّد أولاً أين يتساوى الطرفان وأين يصبح أحد التعبيرين غير معرّف. النقطة المملوءة ضمن الحل، والمفتوحة خارجه. عندما يكون التعبيران متصلين بين حدّين يبقى ترتيبهما ثابتاً، فتستطيع اختبار قيمة واحدة لمعرفة هل الفترة كلها ضمن الحل."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "inequalityTypes"
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "With **two variables**, a solution is a pair $(x,y)$. For $x+y≤4$, the pair $(1,2)$ works because its sum is 3. The boundary $x+y=4$ is included. If several inequalities must hold at once, keep the overlap of their shaded regions.",
+        "ar": "مع **متغيّرين** يكون الحل زوجاً $(x,y)$. مثلاً، يحقّق الزوج $(1,2)$ المتباينة $x+y≤4$ لأن مجموعه ٣. والحدّ $x+y=4$ ضمن الحل. وإذا كان المطلوب تحقيق عدة متباينات في الوقت نفسه، نحتفظ بالجزء المشترك من مناطقها المظلّلة."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        5
+      ],
+      "yr": [
+        0,
+        5
+      ],
+      "xstep": 1,
+      "ystep": 1,
+      "curves": [
+        {
+          "f": "4-x",
+          "label": "x + y = 4",
+          "lx": 2.7
+        }
+      ],
+      "fill": {
+        "f": "4-x",
+        "from": 0,
+        "to": 4,
+        "color": "#0d9488"
+      },
+      "points": [
+        {
+          "x": 1,
+          "y": 2,
+          "label": "(1, 2)",
+          "color": "#0f766e"
+        },
+        {
+          "x": 3,
+          "y": 3,
+          "label": "(3, 3)",
+          "color": "#be123c"
+        }
+      ],
+      "caption": {
+        "en": "Shown in the first quadrant. The shaded points and the boundary satisfy $x+y≤4$. The point $(3,3)$ is outside because its sum is 6.",
+        "ar": "يعرض الرسم الربع الأول. تحقّق النقاط المظلّلة ونقاط الحد المتباينة $x+y≤4$. تقع النقطة $(3,3)$ خارج المنطقة لأن مجموع إحداثيّيها ٦."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Why is −2 excluded from the solutions of $[[(x − 1)|(x + 2)]] ≥ 0$?",
+        "ar": "لماذا تُستثنى −٢ من حلول المتباينة $[[(x − 1)|(x + 2)]] ≥ 0$؟"
+      },
+      "options": [
+        {
+          "en": "The denominator equals zero.",
+          "ar": "المقام يساوي صفراً."
+        },
+        {
+          "en": "The numerator equals zero.",
+          "ar": "البسط يساوي صفراً."
+        },
+        {
+          "en": "All negative inputs are excluded.",
+          "ar": "تُستثنى كل المدخلات السالبة."
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "The quotient is undefined at −2. At 1 it is defined and equals zero, so 1 is included.",
+        "ar": "الكسر غير معرّف عند −٢. وعند ١ يكون معرّفاً ويساوي صفراً، لذا فإن ١ ضمن الحل."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Solve $4 − x > 1$.",
+        "ar": "حل المتباينة $4 − x > 1$."
+      },
+      "options": [
+        "$x < 3$",
+        "$x > 3$",
+        "$x < −3$",
+        "$x > −3$"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "$−x > −3$; multiply by −1 and flip: $x < 3$.",
+        "ar": "$−x > −3$؛ نضرب في −١ ونقلب الإشارة: $x < 3$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Tickets cost 12 each and you have 100. What is the largest number of tickets you can buy?",
+        "ar": "ثمن التذكرة ١٢ ومعك ١٠٠. ما أكبر عدد من التذاكر يمكنك شراؤه؟"
+      },
+      "answer": 8,
+      "tol": 0,
+      "solution": {
+        "en": "$12n ≤ 100 ⇒ n ≤ 8.33…$, and $n$ must be whole, so 8.",
+        "ar": "$12n ≤ 100 ⇒ n ≤ 8.33…$، و $n$ عدد صحيح، إذن ٨."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Inequalities describe ranges of values.",
+          "ar": "المتباينات تصف مدى من القيم."
+        },
+        {
+          "en": "Add, subtract, or multiply by a positive number: the sign stays.",
+          "ar": "الجمع أو الطرح أو الضرب في عدد موجب: تبقى الإشارة."
+        },
+        {
+          "en": "Multiply or divide by a negative number: the sign flips.",
+          "ar": "الضرب أو القسمة على عدد سالب: تنقلب الإشارة."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Elementary Algebra 2e, Section 2.7: Solve Linear Inequalities",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/2-7-solve-linear-inequalities",
+      "note": {
+        "en": "graphing on a number line and the sign-flip rule",
+        "ar": "التمثيل على خط الأعداد وقاعدة انقلاب الإشارة"
+      }
+    },
+    {
+      "title": "Math is Fun: Inequality",
+      "url": "https://www.mathsisfun.com/algebra/inequality.html",
+      "note": {
+        "en": "symbols and simple examples",
+        "ar": "الرموز وأمثلة بسيطة"
+      }
+    },
+    {
+      "title": "Khan Academy Arabic",
+      "url": "https://ar.khanacademy.org/math",
+      "note": {
+        "en": "Arabic explanations and practice",
+        "ar": "شروح وتمارين بالعربية"
+      }
+    }
+  ],
+  "definition": {
+    "en": "An inequality compares two expressions using a symbol such as $<$ or $≥$. Its solutions are all allowed values that make the comparison true.",
+    "ar": "المتباينة تقارن بين تعبيرين برمز مثل $<$ أو $≥$. وحلولها هي كل القيم المسموح بها التي تجعل المقارنة صحيحة."
+  }
+}

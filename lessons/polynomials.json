@@ -1,0 +1,597 @@
+{
+  "slug": "polynomials",
+  "difficulty": "intermediate",
+  "topic": 1,
+  "prereq": [
+    "expressions-identities"
+  ],
+  "related": [
+    "quadratic-functions"
+  ],
+  "title": {
+    "en": "Polynomials",
+    "ar": "كثيرات الحدود"
+  },
+  "question": {
+    "en": "What do the roots of a polynomial tell us about its factors?",
+    "ar": "ماذا تخبرنا جذور كثيرة الحدود عن عواملها؟"
+  },
+  "objectives": [
+    {
+      "en": "Identify the degree and coefficients of a polynomial.",
+      "ar": "تحديد درجة كثيرة الحدود ومعاملاتها."
+    },
+    {
+      "en": "Add, multiply and factor simple polynomials.",
+      "ar": "جمع كثيرات حدود بسيطة وضربها وتحليلها."
+    },
+    {
+      "en": "Use the factor theorem.",
+      "ar": "استخدام مبرهنة العوامل."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Making an open box",
+        "ar": "صنع صندوق مفتوح"
+      },
+      "text": {
+        "en": "From a 20 cm × 20 cm sheet of card, cut a square of side $x$ from each corner and fold up the sides. The box has base $(20 − 2x)$ by $(20 − 2x)$ and height $x$, so its volume is $V = x(20 − 2x)^2$. Expanded, that is $4x^3 − 80x^2 + 400x$: a **polynomial**.",
+        "ar": "من ورقة مقوّاة مقاسها ٢٠ سم × ٢٠ سم، اقطع مربعاً طول ضلعه $x$ من كل زاوية واطوِ الجوانب إلى الأعلى. قاعدة الصندوق $(20 − 2x)$ في $(20 − 2x)$ وارتفاعه $x$، فحجمه $V = x(20 − 2x)^2$. وبعد الفك يصبح $4x^3 − 80x^2 + 400x$: وهذه **كثيرة حدود**."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "▧",
+          "label": {
+            "en": "Card sheet",
+            "ar": "ورقة مقوّاة"
+          },
+          "value": "20 × 20 cm"
+        },
+        {
+          "icon": "✂️",
+          "label": {
+            "en": "Cut each corner",
+            "ar": "اقطع الأركان الأربعة"
+          },
+          "value": "x × x"
+        },
+        {
+          "icon": "📦",
+          "label": {
+            "en": "Fold up the sides",
+            "ar": "اطوِ الجوانب"
+          },
+          "value": "(20 − 2x)² × x"
+        }
+      ],
+      "caption": {
+        "en": "Card sheet (20 × 20 cm), Cut each corner (x × x), Fold up the sides ((20 − 2x)² × x).",
+        "ar": "ورقة مقوّاة (20 × 20 cm)، اقطع الأركان الأربعة (x × x)، اطوِ الجوانب ((20 − 2x)² × x)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 600,
+      "items": [
+        {
+          "label": "x = 2",
+          "value": 512
+        },
+        {
+          "label": "x = 3",
+          "value": 588
+        },
+        {
+          "label": "x = 4",
+          "value": 576
+        },
+        {
+          "label": "x = 6",
+          "value": 384
+        },
+        {
+          "label": "x = 8",
+          "value": 128
+        }
+      ],
+      "caption": {
+        "en": "Box volume (cm³) for different cuts: it rises, peaks near $x = 3$, then falls.",
+        "ar": "حجم الصندوق (سم³) لقطوع مختلفة: يزداد، ويبلغ ذروته قرب $x = 3$، ثم يتناقص."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Cut $x$ (cm)",
+          "ar": "القطع $x$ (سم)"
+        },
+        "0",
+        "2",
+        "3",
+        "4",
+        "6",
+        "10"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Volume (cm³)",
+            "ar": "الحجم (سم³)"
+          },
+          "0",
+          "512",
+          "588",
+          "576",
+          "384",
+          "0"
+        ]
+      ],
+      "caption": {
+        "en": "The volume is 0 when $x = 0$ or $x = 10$: these are roots, and they show up as factors $x$ and $(20 − 2x)$.",
+        "ar": "الحجم صفر عندما $x = 0$ أو $x = 10$: وهذان جذران، ويظهران عاملَين $x$ و $(20 − 2x)$."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Polynomials appear whenever lengths are multiplied together. Notice the link between the **factored** form and the **roots**: the volume is zero exactly when one of the factors is zero. That link, the factor theorem, is the key idea of this lesson.",
+        "ar": "تظهر كثيرات الحدود كلما ضُربت أطوال في بعضها. ولاحظ الصلة بين الصورة **المحللة** و**الجذور**: الحجم صفر تماماً عندما يكون أحد العوامل صفراً. وهذه الصلة، أي مبرهنة العوامل، هي الفكرة الأساسية في هذا الدرس."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        10
+      ],
+      "yr": [
+        0,
+        650
+      ],
+      "xstep": 1,
+      "ystep": 100,
+      "curves": [
+        {
+          "f": "x*(20-2*x)**2",
+          "color": "#6366f1",
+          "label": "V = x(20 − 2x)²",
+          "lx": 7
+        }
+      ],
+      "points": [
+        {
+          "x": 3.33,
+          "y": 592.6,
+          "label": {
+            "en": "largest box, x ≈ 3.3",
+            "ar": "أكبر صندوق، x ≈ 3.3"
+          }
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "label": "0",
+          "color": "#0d9488"
+        },
+        {
+          "x": 10,
+          "y": 0,
+          "label": "0",
+          "color": "#0d9488",
+          "dx": -18
+        }
+      ],
+      "caption": {
+        "en": "The same polynomial as a graph: zero at the roots $x = 0$ and $x = 10$, with the biggest volume in between.",
+        "ar": "كثيرة الحدود نفسها رسماً: صفر عند الجذرين $x = 0$ و $x = 10$، وأكبر حجم بينهما."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Building blocks of curves",
+        "ar": "لبنات بناء المنحنيات"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Lines ($2x + 1$) and parabolas ($x^2 − 3x$) belong to one family: sums of powers of $x$ with number coefficients. These **polynomials** are easy to compute, so they are used everywhere, from computer graphics to approximating other functions.",
+        "ar": "المستقيمات ($2x + 1$) والقطوع المكافئة ($x^2 − 3x$) تنتمي إلى عائلة واحدة: مجاميع قوى $x$ مع معاملات عددية. و**كثيرات الحدود** هذه سهلة الحساب، لذا تُستخدم في كل مكان، من رسوميات الحاسوب إلى تقريب الدوال الأخرى."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A **polynomial** in $x$ is an expression $a_n x^n + … + a_1 x + a_0$ with constant coefficients and whole-number powers. If $a_n ≠ 0$, its **degree** is $n$.",
+        "ar": "**كثيرة الحدود** في $x$ تعبير على الصورة $a_n x^n + … + a_1 x + a_0$ معاملاته ثابتة وأسسه أعداد صحيحة غير سالبة. وإذا كان $a_n ≠ 0$ فإن **درجتها** $n$."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Adding and subtracting: group like terms",
+        "ar": "الجمع والطرح: جمّع الحدود المتشابهة"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Each power of $x$ is a different kind of object, like squares, sticks and small cubes. To add two polynomials, pour them into one box and group the same kinds: $x^2$ with $x^2$, $x$ with $x$, numbers with numbers.",
+        "ar": "كل قوة من قوى $x$ نوع مختلف من الأشياء، مثل المربعات والعصيّ والمكعبات الصغيرة. لجمع كثيرتي حدود، ضعهما في صندوق واحد وجمّع الأنواع المتماثلة: $x^2$ مع $x^2$، و $x$ مع $x$، والأعداد مع الأعداد."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "sort",
+      "dur": 3400,
+      "kinds": {
+        "x2": {
+          "shape": "sq",
+          "label": "x²",
+          "color": "#6366f1"
+        },
+        "x": {
+          "shape": "bar",
+          "label": "x",
+          "color": "#0d9488"
+        },
+        "u": {
+          "shape": "unit",
+          "label": "1",
+          "color": "#f59e0b"
+        }
+      },
+      "items": "x2 x2 x x x -u x2 -x u u u u",
+      "result": "(2x² + 3x − 1) + (x² − x + 4) = 3x² + 2x + 3",
+      "caption": {
+        "en": "Big squares are $x^2$, bars are $x$, small squares are 1. Dashed red tiles are negative; a positive and a negative tile of the same kind cancel.",
+        "ar": "المربعات الكبيرة $x^2$، والأعمدة $x$، والمربعات الصغيرة 1. والبلاطات الحمراء المتقطعة سالبة، وتلغي البلاطةُ الموجبة البلاطةَ السالبة من النوع نفسه."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Subtracting a polynomial means taking away **every** term, so each sign in the second bracket flips: $(3x^2 + 2x) − (x^2 − x + 2) = 3x^2 + 2x − x^2 + x − 2$.",
+        "ar": "طرح كثيرة حدود يعني إزالة **كل** حدودها، لذا تنقلب كل إشارة في القوس الثاني: $(3x^2 + 2x) − (x^2 − x + 2) = 3x^2 + 2x − x^2 + x − 2$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "sort",
+      "dur": 3400,
+      "kinds": {
+        "x2": {
+          "shape": "sq",
+          "label": "x²",
+          "color": "#6366f1"
+        },
+        "x": {
+          "shape": "bar",
+          "label": "x",
+          "color": "#0d9488"
+        },
+        "u": {
+          "shape": "unit",
+          "label": "1",
+          "color": "#f59e0b"
+        }
+      },
+      "items": "x2 x2 x2 x x -x2 x -u -u",
+      "result": "3x² + 2x − x² + x − 2 = 2x² + 3x − 2",
+      "caption": {
+        "en": "After flipping the signs, group and cancel exactly as in addition.",
+        "ar": "بعد قلب الإشارات، جمّع وألغِ تماماً كما في الجمع."
+      }
+    },
+    {
+      "t": "thm",
+      "title": {
+        "en": "Factor theorem",
+        "ar": "مبرهنة العوامل"
+      },
+      "text": {
+        "en": "For a polynomial $p(x)$, the number $r$ is a root ($p(r) = 0$) exactly when $(x − r)$ is a factor of $p(x)$.",
+        "ar": "لكثيرة الحدود $p(x)$ يكون العدد $r$ جذراً ($p(r) = 0$) إذا وفقط إذا كان $(x − r)$ عاملاً من عوامل $p(x)$."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Dividing $p(x)$ by $(x − r)$ gives $p(x) = (x − r)q(x) + R$ with a constant remainder $R$. Put $x = r$: $p(r) = R$. So the remainder is zero exactly when $p(r) = 0$.",
+        "ar": "قسمة $p(x)$ على $(x − r)$ تعطي $p(x) = (x − r)q(x) + R$ حيث الباقي $R$ ثابت. نعوّض $x = r$ فنحصل على $p(r) = R$. إذن يكون الباقي صفراً تماماً عندما $p(r) = 0$."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Factor $p(x) = x^3 − 6x^2 + 11x − 6$",
+        "ar": "حلّل $p(x) = x^3 − 6x^2 + 11x − 6$"
+      },
+      "steps": [
+        {
+          "en": "Try small divisors of 6: $p(1) = 1 − 6 + 11 − 6 = 0$, so $(x − 1)$ is a factor.",
+          "ar": "جرّب قواسم ٦ الصغيرة: $p(1) = 1 − 6 + 11 − 6 = 0$، إذن $(x − 1)$ عامل."
+        },
+        {
+          "en": "Divide: $p(x) = (x − 1)(x^2 − 5x + 6)$.",
+          "ar": "بالقسمة: $p(x) = (x − 1)(x^2 − 5x + 6)$."
+        },
+        {
+          "en": "Factor the quadratic: $p(x) = (x − 1)(x − 2)(x − 3)$. Roots 1, 2, 3.",
+          "ar": "حلّل العامل التربيعي: $p(x) = (x − 1)(x − 2)(x − 3)$. الجذور ١ و٢ و٣."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        4
+      ],
+      "yr": [
+        -2.5,
+        2.5
+      ],
+      "xstep": 0.5,
+      "ystep": 1,
+      "curves": [
+        {
+          "f": "(x-1)*(x-2)*(x-3)",
+          "color": "#6366f1",
+          "label": "p(x)",
+          "lx": 3.6
+        }
+      ],
+      "points": [
+        {
+          "x": 1,
+          "y": 0,
+          "label": "x = 1",
+          "dy": 20
+        },
+        {
+          "x": 2,
+          "y": 0,
+          "label": "x = 2",
+          "dy": -12
+        },
+        {
+          "x": 3,
+          "y": 0,
+          "label": "x = 3",
+          "dy": 20
+        }
+      ],
+      "caption": {
+        "en": "The graph of $p(x) = (x − 1)(x − 2)(x − 3)$ crosses the x-axis exactly at the roots 1, 2 and 3: one root for each factor.",
+        "ar": "منحنى $p(x) = (x − 1)(x − 2)(x − 3)$ يقطع محور x عند الجذور 1 و2 و3 تماماً: جذر لكل عامل."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Multiplying: think of area",
+        "ar": "الضرب: فكّر في المساحة"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "area",
+      "mode": "prod",
+      "a": 4,
+      "b": 1.8,
+      "c": 2.6,
+      "la": "x",
+      "lb": "2",
+      "lc": "3",
+      "dur": 3200,
+      "caption": {
+        "en": "$(x + 2)(x + 3)$ is the area of a rectangle with sides $x + 2$ and $x + 3$. It splits into four pieces: $x^2$, $2x$, $3x$ and $6$.",
+        "ar": "$(x + 2)(x + 3)$ هي مساحة مستطيل ضلعاه $x + 2$ و $x + 3$. وتنقسم إلى أربع قطع: $x^2$ و $2x$ و $3x$ و $6$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "area",
+      "mode": "sq",
+      "a": 4,
+      "b": 1.6,
+      "la": "x",
+      "lb": "2",
+      "dur": 3000,
+      "caption": {
+        "en": "$(x + 2)^2 = x^2 + 4x + 4$: the square has two equal rectangles $2x$.",
+        "ar": "$(x + 2)^2 = x^2 + 4x + 4$: في المربع مستطيلان متساويان مساحة كل منهما $2x$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "area",
+      "mode": "diff",
+      "a": 4,
+      "b": 1.2,
+      "la": "x",
+      "lb": "2",
+      "dur": 3600,
+      "caption": {
+        "en": "$(x − 2)^2 = x^2 − 4x + 4$: cut two strips $2x$ off $x^2$, then add back the corner 4 that was cut twice.",
+        "ar": "$(x − 2)^2 = x^2 − 4x + 4$: اقطع شريطين $2x$ من $x^2$، ثم أعد الركن 4 الذي قُطع مرتين."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$(x + 2)(x + 3) = x^2 + 6$",
+        "ar": "$(x + 2)(x + 3) = x^2 + 6$"
+      },
+      "right": {
+        "en": "$x^2 + 5x + 6$",
+        "ar": "$x^2 + 5x + 6$"
+      },
+      "why": {
+        "en": "Each term of the first bracket multiplies each term of the second: four products.",
+        "ar": "كل حد في القوس الأول يُضرب في كل حد في القوس الثاني: أربعة نواتج ضرب."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Graphics",
+            "ar": "الرسوميات"
+          },
+          "text": {
+            "en": "Smooth curves in fonts and design software are made of cubic polynomial pieces.",
+            "ar": "المنحنيات الملساء في الخطوط وبرامج التصميم مكوّنة من قطع كثيرات حدود تكعيبية."
+          }
+        },
+        {
+          "title": {
+            "en": "Approximation",
+            "ar": "التقريب"
+          },
+          "text": {
+            "en": "Calculators approximate functions like $\\sin x$ with polynomials.",
+            "ar": "تقرّب الآلات الحاسبة دوالَّ مثل $\\sin x$ بكثيرات حدود."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Al-Karaji (about 1000 CE) developed the arithmetic of polynomials, and al-Samaw'al (12th century) extended it, including division. Omar Khayyam classified cubic equations and solved them geometrically with intersecting conic sections.",
+        "ar": "طوّر الكرجي (نحو ١٠٠٠م) حساب كثيرات الحدود، ووسّعه السموأل المغربي (القرن الثاني عشر) بما في ذلك القسمة. وصنّف عمر الخيام المعادلات التكعيبية وحلّها هندسياً بتقاطع القطوع المخروطية."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What is the degree of $4x^3 − x^5 + 2$?",
+        "ar": "ما درجة $4x^3 − x^5 + 2$؟"
+      },
+      "options": [
+        "5",
+        "3",
+        "4",
+        "2"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "The highest power with a non-zero coefficient is $x^5$.",
+        "ar": "أعلى قوة معاملها غير صفري هي $x^5$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find the remainder when $x^3 + 2x − 5$ is divided by $(x − 2)$.",
+        "ar": "أوجد الباقي عند قسمة $x^3 + 2x − 5$ على $(x − 2)$."
+      },
+      "answer": 7,
+      "tol": 0,
+      "solution": {
+        "en": "Remainder $= p(2) = 8 + 4 − 5 = 7$.",
+        "ar": "الباقي $= p(2) = 8 + 4 − 5 = 7$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find the remainder when $x^2−9$ is divided by $x+3$.",
+        "ar": "أوجد الباقي عند قسمة $x^2−9$ على $x+3$."
+      },
+      "answer": 0,
+      "tol": 0,
+      "solution": {
+        "en": "Evaluate at $x=−3$, the root of the divisor. The result is 0.",
+        "ar": "عوّض بـ $x=−3$، جذر المقسوم عليه، فتحصل على صفر."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Polynomials are sums of whole-number powers of $x$ with coefficients.",
+          "ar": "كثيرات الحدود مجاميع قوى صحيحة لـ $x$ مع معاملات."
+        },
+        {
+          "en": "$r$ is a root ⇔ $(x − r)$ is a factor.",
+          "ar": "$r$ جذر ⇔ $(x − r)$ عامل."
+        },
+        {
+          "en": "The remainder on division by $(x − r)$ is $p(r)$.",
+          "ar": "باقي القسمة على $(x − r)$ يساوي $p(r)$."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Elementary Algebra 2e, Section 6.1: Add and Subtract Polynomials",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/6-1-add-and-subtract-polynomials",
+      "note": {
+        "en": "terms, degree and basic operations",
+        "ar": "الحدود والدرجة والعمليات الأساسية"
+      }
+    },
+    {
+      "title": "OpenStax, College Algebra 2e, Section 5.5: Zeros of Polynomial Functions",
+      "url": "https://openstax.org/books/college-algebra-2e/pages/5-5-zeros-of-polynomial-functions",
+      "note": {
+        "en": "the factor theorem and finding roots",
+        "ar": "مبرهنة العوامل وإيجاد الجذور"
+      }
+    },
+    {
+      "title": "Math is Fun: Polynomials",
+      "url": "https://www.mathsisfun.com/algebra/polynomials.html",
+      "note": {
+        "en": "simple introduction",
+        "ar": "مدخل مبسّط"
+      }
+    },
+    {
+      "title": "MacTutor: Al-Karaji",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Karaji/",
+      "note": {
+        "en": "early algebra of polynomials",
+        "ar": "جبر كثيرات الحدود المبكر"
+      }
+    },
+    {
+      "title": "Desmos graphing calculator",
+      "url": "https://www.desmos.com/",
+      "note": {
+        "en": "graph the functions yourself and move the sliders",
+        "ar": "ارسم الدوال بنفسك وحرّك المؤشرات"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A polynomial is a sum of terms formed from numbers and variables raised to nonnegative whole-number powers.",
+    "ar": "كثيرة الحدود مجموع حدود تتكوّن من أعداد ومتغيّرات مرفوعة إلى أُسس صحيحة غير سالبة."
+  }
+}

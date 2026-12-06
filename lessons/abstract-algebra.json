@@ -1,0 +1,499 @@
+{
+  "slug": "abstract-algebra",
+  "difficulty": "university",
+  "topic": 11,
+  "prereq": [
+    "transformations-symmetry",
+    "modular-arithmetic"
+  ],
+  "related": [
+    "topology"
+  ],
+  "title": {
+    "en": "Abstract algebra: groups",
+    "ar": "الجبر المجرد: الزمر"
+  },
+  "question": {
+    "en": "What do the symmetries of a square, clock arithmetic and the Rubik's cube have in common?",
+    "ar": "ما القاسم المشترك بين تماثلات المربع وحساب الساعة ومكعب روبيك؟"
+  },
+  "objectives": [
+    {
+      "en": "Define a group by its four rules.",
+      "ar": "تعريف الزمرة بقواعدها الأربع."
+    },
+    {
+      "en": "Recognise groups in symmetry and arithmetic.",
+      "ar": "تمييز الزمر في التماثل والحساب."
+    },
+    {
+      "en": "See why studying structure pays off.",
+      "ar": "فهم لماذا تفيد دراسة البنية."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Turning a square tile",
+        "ar": "تدوير بلاطة مربعة"
+      },
+      "text": {
+        "en": "A square tile fits back into its hole after a quarter turn, a half turn, a three-quarter turn or no turn at all. Doing two of these moves in a row always gives another one of them, every move can be undone, and \"do nothing\" is one of the moves.",
+        "ar": "البلاطة المربعة تعود إلى مكانها بعد ربع دورة أو نصف دورة أو ثلاثة أرباع دورة أو دون أي دوران. وتنفيذ حركتين متتاليتين منها يعطي دائماً حركة أخرى منها، وكل حركة يمكن التراجع عنها، و«لا تفعل شيئاً» إحدى الحركات."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "▣",
+          "label": {
+            "en": "Square tile in its frame",
+            "ar": "بلاطة مربعة في إطارها"
+          },
+          "value": ""
+        },
+        {
+          "icon": "↻",
+          "label": {
+            "en": "Quarter turns still fit",
+            "ar": "ربع الدورة يبقيها منطبقة"
+          },
+          "value": "90°, 180°, 270°"
+        },
+        {
+          "icon": "▣",
+          "label": {
+            "en": "Full turn returns it",
+            "ar": "دورة كاملة تعيدها"
+          },
+          "value": "360°"
+        }
+      ],
+      "caption": {
+        "en": "Square tile in its frame, Quarter turns still fit (90°, 180°, 270°), Full turn returns it (360°).",
+        "ar": "بلاطة مربعة في إطارها، ربع الدورة يبقيها منطبقة (90°, 180°, 270°)، دورة كاملة تعيدها (360°)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "pies",
+      "items": [
+        {
+          "n": 4,
+          "k": 1,
+          "label": "90°"
+        },
+        {
+          "n": 4,
+          "k": 2,
+          "label": "180°"
+        },
+        {
+          "n": 4,
+          "k": 3,
+          "label": "270°"
+        },
+        {
+          "n": 4,
+          "k": 4,
+          "label": {
+            "en": "360° = 0°",
+            "ar": "360° = 0°"
+          }
+        }
+      ],
+      "caption": {
+        "en": "The four turns of a square tile; combining any two gives another one.",
+        "ar": "دورانات البلاطة المربعة الأربعة؛ وتركيب أي اثنين منها يعطي واحداً آخر."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "then →",
+          "ar": "ثم ←"
+        },
+        "0°",
+        "90°",
+        "180°",
+        "270°"
+      ],
+      "rows": [
+        [
+          "0°",
+          "0°",
+          "90°",
+          "180°",
+          "270°"
+        ],
+        [
+          "90°",
+          "90°",
+          "180°",
+          "270°",
+          "0°"
+        ],
+        [
+          "180°",
+          "180°",
+          "270°",
+          "0°",
+          "90°"
+        ],
+        [
+          "270°",
+          "270°",
+          "0°",
+          "90°",
+          "180°"
+        ]
+      ],
+      "caption": {
+        "en": "Combining turns works exactly like adding hours on a 4-hour clock.",
+        "ar": "تركيب الدورانات يعمل تماماً مثل جمع الساعات على ساعة من ٤ ساعات."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The turn table and the clock table have the same structure. Mathematicians call any collection of moves with these properties (combine, undo, do nothing) a **group**. Studying the structure once answers questions about tiles, clocks, molecules and Rubik's cubes all at once.",
+        "ar": "جدول الدورانات وجدول الساعة لهما البنية نفسها. ويسمي الرياضيون أي مجموعة من الحركات لها هذه الخصائص (التركيب، والتراجع، وعدم الفعل) **زمرة**. ودراسة البنية مرة واحدة تجيب عن أسئلة عن البلاط والساعات والجزيئات ومكعبات روبيك معاً."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Same rules, different objects",
+        "ar": "القواعد نفسها، أشياء مختلفة"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Rotating a square, adding hours on a clock, and twisting a Rubik's cube look unrelated. Yet each involves actions you can combine, undo, and that include \"do nothing\". Abstract algebra studies these shared **structures**, so one theorem can answer questions about all of them at once.",
+        "ar": "تدوير مربع، وجمع الساعات على ساعة الحائط، ولفّ مكعب روبيك أمور تبدو غير مترابطة. لكن كلاً منها يتضمن أفعالاً يمكن تركيبها وعكسها، ومن بينها «لا تفعل شيئاً». والجبر المجرد يدرس هذه **البنى** المشتركة، فتجيب مبرهنة واحدة عن أسئلة تخصها جميعاً في آن واحد."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A **group** is a set with an operation $∗$ that is (1) closed, (2) associative: $(a ∗ b) ∗ c = a ∗ (b ∗ c)$, (3) has an identity $e$ with $a ∗ e = a$, (4) gives every element an inverse $a^{−1}$ with $a ∗ a^{−1} = e$.",
+        "ar": "**الزمرة** مجموعة مع عملية $∗$ تكون (١) مغلقة، (٢) تجميعية: $(a ∗ b) ∗ c = a ∗ (b ∗ c)$، (٣) لها عنصر محايد $e$ يحقق $a ∗ e = a$، (٤) لكل عنصر معكوس $a^{−1}$ يحقق $a ∗ a^{−1} = e$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "vec",
+      "range": [
+        -2,
+        2
+      ],
+      "matrix": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "vecs": [
+        {
+          "v": [
+            1,
+            0
+          ],
+          "color": "#e11d48",
+          "label": "i"
+        },
+        {
+          "v": [
+            0,
+            1
+          ],
+          "color": "#0d9488",
+          "label": "j"
+        },
+        {
+          "v": [
+            1.5,
+            0.5
+          ],
+          "color": "#6366f1"
+        }
+      ],
+      "dur": 2600,
+      "note": {
+        "en": "rotate 90°",
+        "ar": "دوران 90°"
+      },
+      "note2": {
+        "en": "4 turns = back to start",
+        "ar": "4 دورات = العودة إلى البداية"
+      },
+      "caption": {
+        "en": "Symmetries combine like numbers: four quarter turns give the identity (do nothing). Groups study exactly these rules.",
+        "ar": "التماثلات تتركب مثل الأعداد: أربع أرباع دورة تعطي التحويل المحايد (لا شيء). والزمر تدرس هذه القواعد بالضبط."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "examples:  (ℤ, +)      clock hours mod 12      symmetries of a square (8 elements)"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Once you know something is a group, every theorem about groups applies. For example, Lagrange's theorem says the size of any subgroup divides the size of the group. So the 8 symmetries of a square can only contain subgroups of size 1, 2, 4 or 8, without checking anything by hand.",
+        "ar": "بمجرد أن تعرف أن شيئاً ما زمرة، تنطبق عليه كل مبرهنات الزمر. فمثلاً تنص مبرهنة لاغرانج على أن رتبة أي زمرة جزئية تقسم رتبة الزمرة. لذا فإن تماثلات المربع الثمانية لا يمكن أن تحتوي إلا على زمر جزئية رتبتها ١ أو ٢ أو ٤ أو ٨، دون أي فحص يدوي."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Clock arithmetic is a group",
+        "ar": "حساب الساعة زمرة"
+      },
+      "steps": [
+        {
+          "en": "Set {0, 1, …, 11} with addition mod 12.",
+          "ar": "المجموعة {٠، ١، …، ١١} مع الجمع بمقياس ١٢."
+        },
+        {
+          "en": "Identity: 0. Inverse of 5: 7, because $5 + 7 ≡ 0$.",
+          "ar": "العنصر المحايد: ٠. معكوس ٥ هو ٧، لأن $5 + 7 ≡ 0$."
+        },
+        {
+          "en": "Addition is closed and associative, so all four rules hold.",
+          "ar": "الجمع مغلق وتجميعي، فتتحقق القواعد الأربع."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "In every group $a ∗ b = b ∗ a$.",
+        "ar": "في كل زمرة $a ∗ b = b ∗ a$."
+      },
+      "right": {
+        "en": "Not necessarily: for square symmetries, rotate-then-reflect ≠ reflect-then-rotate.",
+        "ar": "ليس بالضرورة: في تماثلات المربع، التدوير ثم الانعكاس ≠ الانعكاس ثم التدوير."
+      },
+      "why": {
+        "en": "Groups where order never matters are called abelian; many important groups are not.",
+        "ar": "الزمر التي لا يهم فيها الترتيب أبداً تُسمى إبدالية، وكثير من الزمر المهمة ليست كذلك."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Chemistry",
+            "ar": "الكيمياء"
+          },
+          "text": {
+            "en": "Symmetry groups of molecules predict which light they absorb.",
+            "ar": "زمر تماثل الجزيئات تتنبأ بالضوء الذي تمتصه."
+          }
+        },
+        {
+          "title": {
+            "en": "Cryptography",
+            "ar": "التشفير"
+          },
+          "text": {
+            "en": "Elliptic-curve encryption on phones is based on a group of points on a curve.",
+            "ar": "تشفير المنحنيات الإهليلجية في الهواتف مبني على زمرة من النقاط على منحنى."
+          }
+        },
+        {
+          "title": {
+            "en": "Puzzles",
+            "ar": "الألغاز"
+          },
+          "text": {
+            "en": "The Rubik's cube positions form a group with about $4.3 × 10^{19}$ elements.",
+            "ar": "أوضاع مكعب روبيك تكوّن زمرة فيها نحو $4.3 × 10^{19}$ عنصراً."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Évariste Galois (1811–1832) used groups of permutations of roots to show why there is no general formula with radicals for polynomial equations of degree five. Emmy Noether later reshaped algebra around abstract structures and linked symmetries to conservation laws in physics (Noether's theorem, 1918).",
+        "ar": "استخدم إيفاريست غالوا (١٨١١–١٨٣٢) زمر تباديل الجذور ليبيّن لماذا لا توجد صيغة عامة بالجذور لحل معادلات كثيرات الحدود من الدرجة الخامسة. ثم أعادت إيمي نوثر لاحقاً تشكيل الجبر حول البنى المجردة، وربطت التماثلات بقوانين الحفظ في الفيزياء (مبرهنة نوثر، ١٩١٨)."
+      }
+    },
+    {
+      "t": "proof",
+      "title": {
+        "en": "Why an inverse is unique",
+        "ar": "لماذا لكل عنصر معكوس واحد؟"
+      },
+      "steps": [
+        {
+          "en": "If b and c are both inverses of a in a group, write $b=be=b(ac)=(ba)c=ec=c$. Associativity and the identity are the only extra facts needed.",
+          "ar": "إذا كان b وc معكوسين لـ a في زمرة فاكتب $b=be=b(ac)=(ba)c=ec=c$. نستخدم التجميعية والعنصر المحايد."
+        }
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "An inverse on a clock",
+        "ar": "المعكوس على الساعة"
+      },
+      "steps": [
+        {
+          "en": "In addition modulo 12, the identity is 0.",
+          "ar": "في الجمع بترديد ١٢، العنصر المحايد ٠."
+        },
+        {
+          "en": "The inverse of 5 is 7 because $5+7≡0$ modulo 12.",
+          "ar": "معكوس ٥ هو ٧ لأن $5+7≡0$ بترديد ١٢."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Which rule lets us move parentheses in $b(ac)=(ba)c$?",
+        "ar": "ما القاعدة التي تسمح بنقل الأقواس في $b(ac)=(ba)c$؟"
+      },
+      "explain": {
+        "en": "The factors keep their order while their grouping changes.",
+        "ar": "يبقى ترتيب العوامل بينما يتغيّر تجميعها."
+      },
+      "options": [
+        {
+          "en": "Associativity",
+          "ar": "التجميعية"
+        },
+        {
+          "en": "Commutativity",
+          "ar": "الإبدالية"
+        },
+        {
+          "en": "Distributivity",
+          "ar": "التوزيعية"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Give the additive inverse of 8 modulo 12 between 0 and 11.",
+        "ar": "أعطِ المعكوس الجمعي للعدد ٨ بترديد ١٢ بين ٠ و١١."
+      },
+      "answer": 4,
+      "solution": {
+        "en": "$8+4=12≡0$.",
+        "ar": "$8+4=12≡0$."
+      },
+      "tol": 0
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "In addition mod 10, what is the inverse of 3?",
+        "ar": "في الجمع بمقياس ١٠، ما معكوس العدد ٣؟"
+      },
+      "options": [
+        "7",
+        "3",
+        "0",
+        "13"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "$3 + 7 = 10 ≡ 0$, the identity.",
+        "ar": "$3 + 7 = 10 ≡ 0$، وهو العنصر المحايد."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "How many symmetries (rotations and reflections) does an equilateral triangle have?",
+        "ar": "كم تماثلاً (دورانات وانعكاسات) للمثلث المتساوي الأضلاع؟"
+      },
+      "answer": 6,
+      "tol": 0,
+      "solution": {
+        "en": "3 rotations (0°, 120°, 240°) and 3 reflections.",
+        "ar": "٣ دورانات ($0°$ و $120°$ و $240°$) و٣ انعكاسات."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "A group: combine, identity, inverses, associativity.",
+          "ar": "الزمرة: تركيب، وعنصر محايد، ومعكوسات، وتجميعية."
+        },
+        {
+          "en": "Symmetries and modular arithmetic are groups.",
+          "ar": "التماثلات والحساب المعياري زمر."
+        },
+        {
+          "en": "Studying structure lets one theorem solve many problems.",
+          "ar": "دراسة البنية تمكّن مبرهنة واحدة من حل مسائل كثيرة."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "Wikipedia: Group (mathematics)",
+      "url": "https://en.wikipedia.org/wiki/Group_(mathematics)",
+      "note": {
+        "en": "definition, examples and history",
+        "ar": "التعريف والأمثلة والتاريخ"
+      }
+    },
+    {
+      "title": "Math3ma",
+      "url": "https://www.math3ma.com/",
+      "note": {
+        "en": "intuitive articles on algebra and beyond",
+        "ar": "مقالات حدسية في الجبر وما بعده"
+      }
+    },
+    {
+      "title": "MacTutor: Évariste Galois",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Galois/",
+      "note": {
+        "en": "the origin of group theory",
+        "ar": "نشأة نظرية الزمر"
+      }
+    },
+    {
+      "title": "MacTutor: Emmy Noether",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Noether_Emmy/",
+      "note": {
+        "en": "modern abstract algebra",
+        "ar": "الجبر المجرد الحديث"
+      }
+    }
+  ],
+  "definition": {
+    "en": "Abstract algebra studies sets equipped with operations and the rules those operations obey. A group is one example of such a structure.",
+    "ar": "الجبر المجرّد يدرس المجموعات المزوّدة بعمليات والقواعد التي تخضع لها هذه العمليات. والزمرة مثال على هذه البنى."
+  }
+}

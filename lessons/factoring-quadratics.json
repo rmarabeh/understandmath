@@ -1,0 +1,244 @@
+{
+  "slug": "factoring-quadratics",
+  "difficulty": "intermediate",
+  "topic": 1,
+  "prereq": [
+    "expressions-identities",
+    "polynomials"
+  ],
+  "related": [
+    "quadratic-functions"
+  ],
+  "title": {
+    "en": "Factoring quadratics",
+    "ar": "تحليل العبارات التربيعية"
+  },
+  "question": {
+    "en": "How can the pieces of a rectangle tell you its side lengths?",
+    "ar": "كيف تكشف قطع المستطيل عن طولي ضلعيه؟"
+  },
+  "objectives": [
+    {
+      "en": "Reverse the distributive law and connect factors to roots.",
+      "ar": "اعكس قانون التوزيع واربط العوامل بالجذور."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "model",
+      "title": {
+        "en": "A garden of known area",
+        "ar": "حديقة معلومة المساحة"
+      },
+      "text": {
+        "en": "A rectangular garden has width $x$ and length $x+3$. Its area is 40 square metres. Which value of $x$ makes that true?",
+        "ar": "عرض حديقة مستطيلة $x$ وطولها $x+3$، ومساحتها ٤٠ متراً مربعاً. فما قيمة $x$؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "▦",
+          "label": {
+            "en": "Put the area pieces together",
+            "ar": "ركّب قطع المساحة"
+          },
+          "value": "x² + 5x + 6"
+        },
+        {
+          "icon": "▭",
+          "label": {
+            "en": "Read both side lengths",
+            "ar": "اقرأ طولي الضلعين"
+          },
+          "value": "(x + 2)(x + 3)"
+        }
+      ],
+      "caption": {
+        "en": "Put the area pieces together (x² + 5x + 6), Read both side lengths ((x + 2)(x + 3)).",
+        "ar": "ركّب قطع المساحة (x² + 5x + 6)، اقرأ طولي الضلعين ((x + 2)(x + 3))."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "area",
+      "mode": "prod",
+      "a": 4,
+      "b": 3,
+      "c": 2,
+      "la": "x",
+      "lb": "3",
+      "lc": "2",
+      "caption": {
+        "en": "The pieces have areas $x^2$, $3x$, $2x$ and 6. Read the side lengths to see $(x+3)(x+2)$.",
+        "ar": "مساحات القطع هي $x^2$ و$3x$ و$2x$ و٦. اقرأ طولي الضلعين لترى $(x+3)(x+2)$."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "Factoring reverses expanding. For $x^2+bx+c$, look for two numbers whose sum is $b$ and whose product is $c$. The area model explains where each number goes.",
+        "ar": "التحليل عكس فك الأقواس. في $x^2+bx+c$ ابحث عن عددين مجموعهما $b$ وحاصل ضربهما $c$. يوضح نموذج المساحة دور كل عدد."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Read roots from the factors",
+        "ar": "اقرأ الجذور من العوامل"
+      },
+      "steps": [
+        {
+          "en": "For $x^2+5x+6$, choose 2 and 3. Thus $x^2+5x+6=(x+2)(x+3)$.",
+          "ar": "في $x^2+5x+6$ اختر ٢ و٣. إذن $x^2+5x+6=(x+2)(x+3)$."
+        },
+        {
+          "en": "For the product to equal zero, at least one factor must be zero. So the roots are $x=−2$ and $x=−3$.",
+          "ar": "لكي يكون حاصل الضرب صفراً، يجب أن يساوي أحد العاملين صفراً على الأقل. إذن الجذران $x=−2$ و$x=−3$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Expanding $(x+m)(x+n)$ gives $x²+(m+n)x+mn$. The middle coefficient is the sum and the constant is the product.",
+        "ar": "بتوسيع $(x+m)(x+n)$ نحصل على $x²+(m+n)x+mn$. المعامل الأوسط هو المجموع والحد الثابت هو حاصل الضرب."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Find the garden width",
+        "ar": "أوجد عرض الحديقة"
+      },
+      "steps": [
+        {
+          "en": "From $x(x+3)=40$ get $x²+3x−40=0$.",
+          "ar": "من $x(x+3)=40$ نحصل على $x²+3x−40=0$."
+        },
+        {
+          "en": "The factors $(x+8)(x−5)$ give roots −8 and 5. A width is positive, so it is 5 m.",
+          "ar": "يعطي العاملان $(x+8)(x−5)$ الجذرين −٨ و٥. العرض موجب، إذن هو ٥ أمتار."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Set each factor to zero even when their product is 40.",
+        "ar": "ساوِ كل عامل بالصفر حتى لو كان حاصل ضربهما ٤٠."
+      },
+      "right": {
+        "en": "Apply the zero-product rule once the equation is written with zero on one side.",
+        "ar": "طبّق قاعدة حاصل الضرب الصفري بعد كتابة المعادلة وصفر في أحد طرفيها."
+      },
+      "why": {
+        "en": "Expanding $(x+m)(x+n)$ gives $x²+(m+n)x+mn$. The middle coefficient is the sum and the constant is the product.",
+        "ar": "بتوسيع $(x+m)(x+n)$ نحصل على $x²+(m+n)x+mn$. المعامل الأوسط هو المجموع والحد الثابت هو حاصل الضرب."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "A garden of known area",
+            "ar": "حديقة معلومة المساحة"
+          },
+          "text": {
+            "en": "A rectangular garden has width $x$ and length $x+3$. Its area is 40 square metres. Which value of $x$ makes that true?",
+            "ar": "عرض حديقة مستطيلة $x$ وطولها $x+3$، ومساحتها ٤٠ متراً مربعاً. فما قيمة $x$؟"
+          }
+        }
+      ]
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Which is a factor of $x^2−x−12$?",
+        "ar": "أيٌّ مما يلي عامل للعبارة $x^2−x−12$؟"
+      },
+      "options": [
+        "$x−4$",
+        "$x+4$",
+        "$x−3$",
+        "$x+6$"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "The two numbers are −4 and +3, so the factors are $(x−4)(x+3)$.",
+        "ar": "العددان هما −٤ و+٣، لذا فالعاملان هما $(x−4)(x+3)$."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Why does $x=5$ solve $(x−5)(x+8)=0$?",
+        "ar": "لماذا تحقّق $x=5$ المعادلة $(x−5)(x+8)=0$؟"
+      },
+      "explain": {
+        "en": "One zero factor makes the whole product zero.",
+        "ar": "يكفي عامل صفري واحد ليصبح الناتج كله صفراً."
+      },
+      "options": [
+        {
+          "en": "The first factor becomes zero.",
+          "ar": "يصبح العامل الأول صفراً."
+        },
+        {
+          "en": "Both factors become zero.",
+          "ar": "يصبح العاملان صفراً."
+        },
+        {
+          "en": "The factors have the same value.",
+          "ar": "للعاملين القيمة نفسها."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find the positive root of $x²+x−6=0$.",
+        "ar": "أوجد الجذر الموجب للمعادلة $x²+x−6=0$."
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Factor as $(x+3)(x−2)$.",
+        "ar": "نحلّل إلى $(x+3)(x−2)$."
+      },
+      "tol": 0
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Expanding $(x+m)(x+n)$ gives $x²+(m+n)x+mn$. The middle coefficient is the sum and the constant is the product.",
+          "ar": "بتوسيع $(x+m)(x+n)$ نحصل على $x²+(m+n)x+mn$. المعامل الأوسط هو المجموع والحد الثابت هو حاصل الضرب."
+        },
+        {
+          "en": "Apply the zero-product rule once the equation is written with zero on one side.",
+          "ar": "طبّق قاعدة حاصل الضرب الصفري بعد كتابة المعادلة وصفر في أحد طرفيها."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "IXL Math",
+      "url": "https://www.ixl.com/math/algebra-1/factor-quadratics-with-leading-coefficient-1",
+      "note": {
+        "en": "Practice factoring monic quadratics",
+        "ar": "التدرّب على تحليل العبارات التربيعية ذات المعامل الرئيس ١"
+      }
+    }
+  ],
+  "definition": {
+    "en": "Factoring a quadratic means writing it as a product of simpler expressions when possible. The product is zero exactly when at least one factor is zero.",
+    "ar": "تحليل التعبير التربيعي يعني كتابته على صورة حاصل ضرب تعبيرات أبسط حين يمكن ذلك. ويساوي حاصل الضرب صفراً إذا وفقط إذا كان أحد العوامل على الأقل صفراً."
+  }
+}

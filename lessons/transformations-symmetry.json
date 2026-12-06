@@ -1,0 +1,530 @@
+{
+  "slug": "transformations-symmetry",
+  "difficulty": "beginner",
+  "topic": 2,
+  "prereq": [
+    "angles-triangles",
+    "coordinate-geometry"
+  ],
+  "related": [
+    "linear-transformations",
+    "abstract-algebra",
+    "angles-triangles"
+  ],
+  "title": {
+    "en": "Transformations and symmetry",
+    "ar": "التحويلات الهندسية والتماثل"
+  },
+  "question": {
+    "en": "What does it mean for a shape to be symmetric, and how do repeating patterns fill a plane?",
+    "ar": "ماذا يعني أن يكون الشكل متماثلاً؟ وكيف تملأ الأنماط المتكررة المستوى؟"
+  },
+  "objectives": [
+    {
+      "en": "Describe translations, reflections, rotations and enlargements.",
+      "ar": "وصف الانسحاب والانعكاس والدوران والتكبير."
+    },
+    {
+      "en": "Find lines and orders of symmetry.",
+      "ar": "إيجاد محاور التماثل ورتبة التماثل الدوراني."
+    },
+    {
+      "en": "Use coordinates to apply transformations.",
+      "ar": "استخدام الإحداثيات لتطبيق التحويلات."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Designing a tiled floor",
+        "ar": "تصميم أرضية من البلاط"
+      },
+      "text": {
+        "en": "A designer has one decorated tile and wants to cover a floor with a repeating pattern. She can **slide** copies along, **flip** them like a mirror image, or **turn** them around a corner. Every pattern she makes is a combination of these three moves, plus resizing if she wants larger tiles.",
+        "ar": "لدى مصممة بلاطة مزخرفة واحدة وتريد تغطية أرضية بنمط متكرر. يمكنها **إزاحة** النسخ، أو **قلبها** مثل صورة في مرآة، أو **تدويرها** حول زاوية. وكل نمط تصنعه تركيب من هذه الحركات الثلاث، إضافة إلى تغيير الحجم إن أرادت بلاطاً أكبر."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "▧",
+          "label": {
+            "en": "Slide the tile",
+            "ar": "أزِح البلاطة"
+          },
+          "value": "→"
+        },
+        {
+          "icon": "▧",
+          "label": {
+            "en": "Flip the tile",
+            "ar": "اعكس البلاطة"
+          },
+          "value": "↔"
+        },
+        {
+          "icon": "▨",
+          "label": {
+            "en": "Turn the tile",
+            "ar": "أدِر البلاطة"
+          },
+          "value": "↻"
+        }
+      ],
+      "caption": {
+        "en": "Slide the tile (→), Flip the tile (↔), Turn the tile (↻).",
+        "ar": "أزِح البلاطة (→)، اعكس البلاطة (↔)، أدِر البلاطة (↻)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "numberline",
+      "min": -4,
+      "max": 4,
+      "step": 1,
+      "jumps": [
+        {
+          "from": 2,
+          "to": -2,
+          "label": {
+            "en": "flip",
+            "ar": "انعكاس"
+          }
+        }
+      ],
+      "points": [
+        {
+          "v": 2,
+          "label": "2"
+        },
+        {
+          "v": -2,
+          "label": "−2"
+        }
+      ],
+      "caption": {
+        "en": "A reflection in the y-axis sends 2 to −2: same distance, other side.",
+        "ar": "الانعكاس حول محور الصادات يرسل ٢ إلى −٢: المسافة نفسها في الجهة الأخرى."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Move",
+          "ar": "الحركة"
+        },
+        {
+          "en": "What it does to point (2, 1)",
+          "ar": "ما تفعله بالنقطة (2, 1)"
+        },
+        {
+          "en": "Size and shape",
+          "ar": "الحجم والشكل"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "slide 3 right",
+            "ar": "إزاحة ٣ يميناً"
+          },
+          "(5, 1)",
+          {
+            "en": "kept",
+            "ar": "يبقيان"
+          }
+        ],
+        [
+          {
+            "en": "flip in the y-axis",
+            "ar": "قلب حول محور الصادات"
+          },
+          "(−2, 1)",
+          {
+            "en": "kept",
+            "ar": "يبقيان"
+          }
+        ],
+        [
+          {
+            "en": "turn 90° about (0, 0)",
+            "ar": "تدوير $90°$ حول (0, 0)"
+          },
+          "(−1, 2)",
+          {
+            "en": "kept",
+            "ar": "يبقيان"
+          }
+        ],
+        [
+          {
+            "en": "enlarge ×2 from (0, 0)",
+            "ar": "تكبير ×٢ من (0, 0)"
+          },
+          "(4, 2)",
+          {
+            "en": "shape kept, size doubled",
+            "ar": "الشكل يبقى والحجم يتضاعف"
+          }
+        ]
+      ],
+      "caption": {
+        "en": "Coordinates turn each move into a simple rule.",
+        "ar": "الإحداثيات تحوّل كل حركة إلى قاعدة بسيطة."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "These moves are **transformations**. When a move leaves a shape looking exactly as before, the shape has **symmetry**: a square looks the same after a quarter turn. Symmetry is what makes patterns, crystals and many designs pleasing and efficient.",
+        "ar": "هذه الحركات **تحويلات هندسية**. وعندما تترك حركة ما الشكل كما كان تماماً يكون للشكل **تماثل**: فالمربع يبدو كما هو بعد ربع دورة. والتماثل هو ما يجعل الأنماط والبلورات وكثيراً من التصاميم جميلة وفعّالة."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Moves that keep a shape",
+        "ar": "حركات تحافظ على الشكل"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Slide a tile, flip it, or turn it: its size and shape stay the same. These moves are **rigid transformations**. A shape is **symmetric** when one of these moves lands it exactly on itself, like a square turned by 90°.",
+        "ar": "حرّك بلاطة أو اقلبها أو أدِرها: يبقى حجمها وشكلها كما هما. هذه الحركات هي **التحويلات القياسية**. ويكون الشكل **متماثلاً** عندما تعيده إحدى هذه الحركات إلى نفسه تماماً، مثل المربع عند تدويره بزاوية $90°$."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "Translation slides every point by the same vector. Reflection flips across a line. Rotation turns about a centre by an angle. Enlargement by scale factor $k$ multiplies distances from a centre by $k$ (it changes size but not shape).",
+        "ar": "الانسحاب يحرّك كل نقطة بالمتجه نفسه. والانعكاس يقلب الشكل حول مستقيم. والدوران يدير الشكل حول مركز بزاوية معينة. والتكبير بمعامل $k$ يضرب المسافات عن المركز في $k$ (يغيّر الحجم لا الشكل)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        -4,
+        5
+      ],
+      "yr": [
+        -2,
+        7
+      ],
+      "xstep": 1,
+      "ystep": 1,
+      "curves": [
+        {
+          "f": "x*x",
+          "color": "#6366f1",
+          "label": "y = x²",
+          "lx": -2.2
+        },
+        {
+          "f": "(x-2)**2+1",
+          "color": "#e11d48",
+          "label": {
+            "en": "moved 2 right, 1 up",
+            "ar": "نُقل 2 يميناً و1 لأعلى"
+          },
+          "lx": 3.9,
+          "dash": true
+        }
+      ],
+      "points": [
+        {
+          "x": 0,
+          "y": 0,
+          "label": "(0, 0)",
+          "dy": 18
+        },
+        {
+          "x": 2,
+          "y": 1,
+          "label": "(2, 1)",
+          "color": "#e11d48",
+          "dy": 18
+        }
+      ],
+      "caption": {
+        "en": "A translation slides every point by the same amount: the shape and size stay the same, only the position changes.",
+        "ar": "الانسحاب يحرّك كل نقطة بالمقدار نفسه: يبقى الشكل والحجم كما هما، ويتغير الموضع فقط."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "reflect in y-axis: (x, y) → (−x, y)      rotate 90° about O: (x, y) → (−y, x)"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "A 90° anticlockwise turn about the origin takes the point $(1, 0)$ to $(0, 1)$ and $(0, 1)$ to $(−1, 0)$. Every point is a combination of these two, so $(x, y)$ goes to $x(0, 1) + y(−1, 0) = (−y, x)$.",
+        "ar": "الدوران بزاوية $90°$ عكس عقارب الساعة حول نقطة الأصل ينقل النقطة $(1, 0)$ إلى $(0, 1)$، والنقطة $(0, 1)$ إلى $(−1, 0)$. وكل نقطة تركيب من هاتين، لذا تنتقل $(x, y)$ إلى $x(0, 1) + y(−1, 0) = (−y, x)$."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Symmetries of a square",
+        "ar": "تماثلات المربع"
+      },
+      "steps": [
+        {
+          "en": "4 lines of reflection symmetry (2 diagonals, 2 midlines).",
+          "ar": "٤ محاور تماثل انعكاسي (قطران ومستقيمان يمران بمنتصفات الأضلاع)."
+        },
+        {
+          "en": "Rotational symmetry of order 4 (turns of 90°, 180°, 270°, 360°).",
+          "ar": "تماثل دوراني من الرتبة ٤ (دورات $90°$ و $180°$ و $270°$ و $360°$)."
+        },
+        {
+          "en": "8 symmetries in total.",
+          "ar": "المجموع ٨ تماثلات."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "A parallelogram has two lines of symmetry along its diagonals.",
+        "ar": "لمتوازي الأضلاع محورا تماثل على قطريه."
+      },
+      "right": {
+        "en": "A general parallelogram has no lines of symmetry, only rotational symmetry of order 2.",
+        "ar": "متوازي الأضلاع العام ليس له محاور تماثل، بل تماثل دوراني من الرتبة ٢ فقط."
+      },
+      "why": {
+        "en": "Folding along a diagonal does not match the two halves unless it is a rhombus.",
+        "ar": "الطي على القطر لا يطابق النصفين إلا إذا كان معيناً."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Alhambra mosaics",
+            "ar": "فسيفساء قصر الحمراء"
+          },
+          "text": {
+            "en": "Mosaics in places like the Alhambra combine rotations and reflections into intricate repeating patterns.",
+            "ar": "تجمع الفسيفساء في أماكن مثل قصر الحمراء بين الدوران والانعكاس في أنماط متكررة معقدة."
+          }
+        },
+        {
+          "title": {
+            "en": "Computer graphics",
+            "ar": "رسوميات الحاسوب"
+          },
+          "text": {
+            "en": "Games move and rotate objects with transformation formulas many times a second.",
+            "ar": "تحرّك الألعاب الأجسام وتديرها بصيغ التحويل مرات كثيرة في الثانية."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Mathematicians proved in the 19th century that there are exactly 17 types of repeating wallpaper pattern in the plane. Many types can be found in historic Islamic architecture, though historians debate whether all 17 appear in the Alhambra.",
+        "ar": "برهن الرياضيون في القرن التاسع عشر أن هناك ١٧ نوعاً فقط من أنماط ورق الجدران المتكررة في المستوى. ويمكن العثور على كثير منها في العمارة الإسلامية التاريخية، وإن كان المؤرخون يختلفون في ظهور الأنواع السبعة عشر كلها في قصر الحمراء."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Islamic geometric art",
+        "ar": "الفن الهندسي الإسلامي"
+      },
+      "searchText": {
+        "en": "Stars and tilings in mosques and palaces are built from rotations and reflections.",
+        "ar": "النجوم والزخارف في المساجد والقصور مبنية من الدوران والانعكاس."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Many patterns in Islamic architecture are based on an **8-pointed star**. Turn it by one eighth of a full turn and it looks exactly the same. Repeat that turn 8 times and you are back where you started.",
+        "ar": "تقوم أنماط كثيرة في العمارة الإسلامية على **النجمة الثمانية**. أدِرها ثُمن دورة كاملة فتبدو كما هي تماماً، وكرّر ذلك ٨ مرات فتعود إلى حيث بدأت."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "pies",
+      "items": [
+        {
+          "n": 8,
+          "k": 1,
+          "label": "45°"
+        },
+        {
+          "n": 8,
+          "k": 2,
+          "label": "90°"
+        },
+        {
+          "n": 8,
+          "k": 4,
+          "label": "180°"
+        },
+        {
+          "n": 8,
+          "k": 8,
+          "label": "360°"
+        }
+      ],
+      "caption": {
+        "en": "Turns of the 8-pointed star: each step is $360° ÷ 8 = 45°$.",
+        "ar": "دورانات النجمة الثمانية: كل خطوة $360° ÷ 8 = 45°$."
+      }
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "Rotational symmetry of order 8: the angle of turn is $360° ÷ 8$.",
+          "ar": "تماثل دوراني من الرتبة ٨: زاوية الدوران $360° ÷ 8$."
+        },
+        {
+          "en": "Reflections and rotations combine into a symmetry group.",
+          "ar": "الانعكاسات والدورانات تتركب في زمرة تماثل."
+        },
+        {
+          "en": "Repeating a tile without gaps is a tessellation.",
+          "ar": "تكرار بلاطة دون فراغات يُسمى تبليطاً."
+        }
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "A 12-pointed star",
+        "ar": "نجمة ذات ١٢ رأساً"
+      },
+      "steps": [
+        {
+          "en": "Smallest turn: $360° ÷ 12 = 30°$.",
+          "ar": "أصغر دوران: $360° ÷ 12 = 30°$."
+        },
+        {
+          "en": "It has 12 rotations (including no turn) and, if regular, 12 lines of reflection.",
+          "ar": "لها ١٢ دوراناً (بما فيها عدم الدوران)، وإذا كانت منتظمة فلها ١٢ محور انعكاس."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Reflect $(3, −2)$ in the x-axis.",
+        "ar": "اعكس النقطة $(3, −2)$ حول المحور السيني."
+      },
+      "options": [
+        "$(3, 2)$",
+        "$(−3, −2)$",
+        "$(−3, 2)$",
+        "$(2, 3)$"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Reflecting in the x-axis keeps $x$ and changes the sign of $y$.",
+        "ar": "الانعكاس حول المحور السيني يُبقي $x$ ويغيّر إشارة $y$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "What is the order of rotational symmetry of a regular hexagon?",
+        "ar": "ما رتبة التماثل الدوراني للسداسي المنتظم؟"
+      },
+      "answer": 6,
+      "tol": 0,
+      "solution": {
+        "en": "It matches itself after turns of 60°, 120°, …, 360°: six positions.",
+        "ar": "ينطبق على نفسه بعد دورات $60°$ و $120°$ و… و $360°$: ستة أوضاع."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Reflect $(4,1)$ across the y-axis. What is the new x-coordinate?",
+        "ar": "اعكس النقطة $(4,1)$ حول محور الصادات. ما الإحداثي السيني الجديد؟"
+      },
+      "answer": -4,
+      "tol": 0,
+      "solution": {
+        "en": "The y-coordinate stays at 1 and the x-coordinate reverses sign.",
+        "ar": "يبقى الإحداثي الصادي ١ وتنعكس إشارة الإحداثي السيني."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Translations, reflections and rotations keep size and shape.",
+          "ar": "الانسحاب والانعكاس والدوران تحافظ على الحجم والشكل."
+        },
+        {
+          "en": "Symmetry = a transformation that maps a shape onto itself.",
+          "ar": "التماثل = تحويل يطابق الشكل على نفسه."
+        },
+        {
+          "en": "Coordinates turn transformations into simple formulas.",
+          "ar": "الإحداثيات تحوّل التحويلات إلى صيغ بسيطة."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "Math is Fun: Transformations",
+      "url": "https://www.mathsisfun.com/geometry/transformations.html",
+      "note": {
+        "en": "translation, reflection, rotation and resizing",
+        "ar": "الانسحاب والانعكاس والدوران وتغيير الحجم"
+      }
+    },
+    {
+      "title": "Math is Fun: Symmetry",
+      "url": "https://www.mathsisfun.com/geometry/symmetry.html",
+      "note": {
+        "en": "reflection and rotational symmetry",
+        "ar": "التماثل الانعكاسي والدوراني"
+      }
+    },
+    {
+      "title": "Khan Academy: Geometry",
+      "url": "https://www.khanacademy.org/math/geometry",
+      "note": {
+        "en": "transformations practice",
+        "ar": "تمارين على التحويلات"
+      }
+    },
+    {
+      "title": "GeoGebra Materials (also in Arabic)",
+      "url": "https://www.geogebra.org/materials",
+      "note": {
+        "en": "interactive geometry applets",
+        "ar": "تطبيقات هندسية تفاعلية"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A transformation sends each point of a shape to a new position according to a rule. A shape has symmetry when a transformation maps it onto itself.",
+    "ar": "التحويل ينقل كل نقطة من الشكل وفق قاعدة معيّنة. ويكون للشكل تماثل إذا أعاده تحويل إلى الشكل نفسه وفي الموضع نفسه."
+  }
+}

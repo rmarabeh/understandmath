@@ -1,0 +1,488 @@
+{
+  "slug": "systems-of-equations",
+  "difficulty": "intermediate",
+  "topic": 1,
+  "prereq": [
+    "linear-equations",
+    "linear-functions"
+  ],
+  "related": [
+    "matrices"
+  ],
+  "title": {
+    "en": "Systems of equations",
+    "ar": "أنظمة المعادلات"
+  },
+  "question": {
+    "en": "How can two clues pin down two unknown numbers?",
+    "ar": "كيف يمكن لمعلومتين أن تحددا عددين مجهولين؟"
+  },
+  "objectives": [
+    {
+      "en": "Solve two linear equations by substitution and elimination.",
+      "ar": "حل معادلتين خطيتين بالتعويض والحذف."
+    },
+    {
+      "en": "Interpret the solution as the intersection of two lines.",
+      "ar": "تفسير الحل نقطةَ تقاطع مستقيمين."
+    },
+    {
+      "en": "Recognise systems with no solution or infinitely many.",
+      "ar": "تمييز الأنظمة التي لا حل لها أو لها عدد لا نهائي من الحلول."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Two phone plans",
+        "ar": "باقتا هاتف"
+      },
+      "text": {
+        "en": "Plan A costs 15 per month plus 0.25 per minute. Plan B has no monthly fee but costs 0.40 per minute. For how many minutes do they cost the same? Each plan is a linear model; we need the minutes and the bill that satisfy **both** at once.",
+        "ar": "الباقة (أ) تكلف ١٥ شهرياً و٠٫٢٥ للدقيقة، والباقة (ب) بلا رسم شهري لكنها تكلف ٠٫٤٠ للدقيقة. عند أي عدد من الدقائق تتساوى التكلفتان؟ كل باقة نموذج خطي، ونحتاج إلى عدد الدقائق والفاتورة اللذين يحققان النموذجين **معاً**."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "📱",
+          "label": {
+            "en": "Plan A",
+            "ar": "الباقة أ"
+          },
+          "value": "15 + 0.25x"
+        },
+        {
+          "icon": "📱",
+          "label": {
+            "en": "Plan B",
+            "ar": "الباقة ب"
+          },
+          "value": "0.40x"
+        },
+        {
+          "icon": "🧾",
+          "label": {
+            "en": "Same cost at?",
+            "ar": "متى تتساوى التكلفة؟"
+          },
+          "value": "? min"
+        }
+      ],
+      "caption": {
+        "en": "Plan A (15 + 0.25x), Plan B (0.40x), Same cost at? (? min).",
+        "ar": "الباقة أ (15 + 0.25x)، الباقة ب (0.40x)، متى تتساوى التكلفة؟ (? min)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 60,
+      "items": [
+        {
+          "label": {
+            "en": "A, 50 min",
+            "ar": "أ، ٥٠ دقيقة"
+          },
+          "value": 27.5,
+          "color": "#2563eb"
+        },
+        {
+          "label": {
+            "en": "B, 50 min",
+            "ar": "ب، ٥٠ دقيقة"
+          },
+          "value": 20,
+          "color": "#f59e0b"
+        },
+        {
+          "label": {
+            "en": "A, 100 min",
+            "ar": "أ، ١٠٠ دقيقة"
+          },
+          "value": 40,
+          "color": "#2563eb"
+        },
+        {
+          "label": {
+            "en": "B, 100 min",
+            "ar": "ب، ١٠٠ دقيقة"
+          },
+          "value": 40,
+          "color": "#f59e0b"
+        },
+        {
+          "label": {
+            "en": "A, 150 min",
+            "ar": "أ، ١٥٠ دقيقة"
+          },
+          "value": 52.5,
+          "color": "#2563eb"
+        },
+        {
+          "label": {
+            "en": "B, 150 min",
+            "ar": "ب، ١٥٠ دقيقة"
+          },
+          "value": 60,
+          "color": "#f59e0b"
+        }
+      ],
+      "caption": {
+        "en": "B is cheaper at first, they tie at 100 minutes, then A is cheaper.",
+        "ar": "ب أرخص في البداية، ويتساويان عند ١٠٠ دقيقة، ثم تصبح أ أرخص."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Minutes",
+          "ar": "الدقائق"
+        },
+        "0",
+        "50",
+        "100",
+        "150"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Plan A: $15 + 0.25x$",
+            "ar": "الباقة أ: $15 + 0.25x$"
+          },
+          "15",
+          "27.5",
+          "40",
+          "52.5"
+        ],
+        [
+          {
+            "en": "Plan B: $0.40x$",
+            "ar": "الباقة ب: $0.40x$"
+          },
+          "0",
+          "20",
+          "40",
+          "60"
+        ]
+      ],
+      "caption": {
+        "en": "At 100 minutes both bills are 40: that pair (100, 40) solves the system.",
+        "ar": "عند ١٠٠ دقيقة تكون الفاتورتان ٤٠: والزوج (١٠٠، ٤٠) هو حل النظام."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The two equations $y = 15 + 0.25x$ and $y = 0.40x$ form a **system**. On a graph they are two lines, and the solution is the point where they cross. Before it, plan B is cheaper; after it, plan A is cheaper. Algebra finds that point exactly without drawing.",
+        "ar": "المعادلتان $y = 15 + 0.25x$ و $y = 0.40x$ تكوّنان **نظاماً**. وعلى الرسم هما مستقيمان، والحل هو نقطة تقاطعهما. قبلها تكون الباقة (ب) أرخص، وبعدها تكون (أ) أرخص. والجبر يجد هذه النقطة بدقة دون رسم."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        200
+      ],
+      "yr": [
+        0,
+        80
+      ],
+      "xstep": 25,
+      "ystep": 10,
+      "curves": [
+        {
+          "f": "15+0.25*x",
+          "color": "#2563eb",
+          "label": {
+            "en": "Plan A",
+            "ar": "الباقة أ"
+          },
+          "lx": 185
+        },
+        {
+          "f": "0.4*x",
+          "color": "#f59e0b",
+          "label": {
+            "en": "Plan B",
+            "ar": "الباقة ب"
+          },
+          "lx": 170
+        }
+      ],
+      "points": [
+        {
+          "x": 100,
+          "y": 40,
+          "label": {
+            "en": "(100, 40) solves both",
+            "ar": "(100, 40) تحقق الاثنتين"
+          },
+          "dy": 22
+        }
+      ],
+      "caption": {
+        "en": "Each equation is a line; the solution of the system is the point that lies on **both** lines.",
+        "ar": "كل معادلة خط مستقيم، وحل النظام هو النقطة الواقعة على **الخطين** معاً."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Two clues",
+        "ar": "معلومتان"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Two pens and one notebook cost 7; one pen and one notebook cost 5. Taking away the second purchase from the first leaves exactly one pen, so a pen costs 2 and a notebook 3. That subtraction is the heart of the **elimination** method.",
+        "ar": "قلمان ودفتر ثمنها ٧، وقلم ودفتر ثمنهما ٥. إذا طرحنا المشتريات الثانية من الأولى يبقى قلم واحد بالضبط، فثمن القلم ٢ وثمن الدفتر ٣. وهذا الطرح هو جوهر طريقة **الحذف**."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A **system of linear equations** is a set of equations that must all be true at once. A solution is a set of values satisfying every equation. For two unknowns, each equation is a line, and solutions are points on both lines.",
+        "ar": "**نظام المعادلات الخطية** مجموعة معادلات يجب أن تتحقق جميعها في آن واحد. والحل مجموعة قيم تحقق كل المعادلات. وفي حالة مجهولين تمثّل كل معادلة مستقيماً، والحلول نقاط تقع على المستقيمين معاً."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "2p + n = 7,   p + n = 5   ⇒   p = 2,   n = 3"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "If two equations are true, then their sum or difference is also true, and multiplying an equation by a non-zero number keeps it true. Elimination uses these facts to cancel one unknown. Geometrically, two different non-parallel lines cross at exactly one point; parallel lines never meet (no solution); identical lines meet everywhere (infinitely many).",
+        "ar": "إذا صحت معادلتان فإن مجموعهما أو الفرق بينهما صحيح أيضاً، وضرب معادلة في عدد غير صفري يُبقيها صحيحة. وطريقة الحذف تستخدم ذلك لإلغاء أحد المجهولين. وهندسياً يتقاطع مستقيمان مختلفان غير متوازيين في نقطة واحدة تماماً، والمستقيمان المتوازيان لا يلتقيان (لا حل)، والمستقيمان المتطابقان يلتقيان في كل نقاطهما (عدد لا نهائي من الحلول)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "balance",
+      "dur": 2600,
+      "left": [
+        "p",
+        "p!",
+        "n!"
+      ],
+      "right": [
+        "1",
+        "1",
+        "1!",
+        "1!",
+        "1!",
+        "1!",
+        "1!"
+      ],
+      "l1": {
+        "en": "2 pens + 1 notebook",
+        "ar": "قلمان + دفتر"
+      },
+      "r1": "7",
+      "l2": {
+        "en": "1 pen",
+        "ar": "قلم واحد"
+      },
+      "r2": "2",
+      "result": "(2p + n) − (p + n) = 7 − 5  →  p = 2",
+      "caption": {
+        "en": "Elimination: take away the second purchase (1 pen + 1 notebook = 5) from both sides. One pen balances 2.",
+        "ar": "الحذف: أزل الشراء الثاني (قلم + دفتر = 5) من الطرفين. فيوازن القلم الواحد 2."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Solve $x + 2y = 8$ and $3x − y = 3$",
+        "ar": "حل النظام $x + 2y = 8$ و $3x − y = 3$"
+      },
+      "steps": [
+        {
+          "en": "Multiply the second equation by 2: $6x − 2y = 6$.",
+          "ar": "اضرب المعادلة الثانية في ٢: $6x − 2y = 6$."
+        },
+        {
+          "en": "Add to the first: $7x = 14$, so $x = 2$.",
+          "ar": "اجمعها مع الأولى: $7x = 14$، إذن $x = 2$."
+        },
+        {
+          "en": "Substitute: $2 + 2y = 8$, so $y = 3$. Check: $3(2) − 3 = 3$ ✓.",
+          "ar": "عوّض: $2 + 2y = 8$، إذن $y = 3$. تحقّق: $3(2) − 3 = 3$ ✓."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Stopping after finding $x$.",
+        "ar": "التوقف بعد إيجاد $x$."
+      },
+      "right": {
+        "en": "A solution needs a value for every unknown, checked in **both** equations.",
+        "ar": "الحل يحتاج إلى قيمة لكل مجهول، مع التحقق في **المعادلتين** معاً."
+      },
+      "why": {
+        "en": "A pair that satisfies one equation may fail the other.",
+        "ar": "قد يحقق زوج من القيم معادلة ويفشل في الأخرى."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Business",
+            "ar": "الأعمال"
+          },
+          "text": {
+            "en": "The break-even point is where the cost line meets the revenue line.",
+            "ar": "نقطة التعادل هي تقاطع مستقيم التكلفة مع مستقيم الإيراد."
+          }
+        },
+        {
+          "title": {
+            "en": "Chemistry",
+            "ar": "الكيمياء"
+          },
+          "text": {
+            "en": "Balancing chemical equations leads to systems of linear equations.",
+            "ar": "موازنة المعادلات الكيميائية تقود إلى أنظمة معادلات خطية."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Chapter 8 of the Chinese Nine Chapters on the Mathematical Art solves systems of linear equations with a method on a counting board that is essentially what we now call Gaussian elimination.",
+        "ar": "يحل الفصل الثامن من الكتاب الصيني «الفصول التسعة في فن الرياضيات» أنظمة معادلات خطية بطريقة على لوح العدّ هي في جوهرها ما نسميه اليوم حذف غاوس."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A stall sells 8 tickets for 34 riyals. Adult tickets cost 5 and child tickets cost 3. How many child tickets were sold?",
+        "ar": "باع كشك ٨ تذاكر مقابل ٣٤ ريالاً. سعر تذكرة البالغ ٥ وسعر تذكرة الطفل ٣. كم تذكرة طفل بيعت؟"
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Eight adult tickets would cost 40. Each child ticket lowers that total by 2, so $6÷2=3$ child tickets.",
+        "ar": "ثماني تذاكر للبالغين تكلف ٤٠. تخفض كل تذكرة طفل المجموع بمقدار ٢، لذا بيع $6÷2=3$ تذاكر أطفال."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "How many solutions does $y = 2x + 1$, $y = 2x − 3$ have?",
+        "ar": "كم حلاً للنظام $y = 2x + 1$ و $y = 2x − 3$؟"
+      },
+      "options": [
+        {
+          "en": "None",
+          "ar": "لا حل"
+        },
+        {
+          "en": "Exactly one",
+          "ar": "حل واحد"
+        },
+        {
+          "en": "Two",
+          "ar": "حلان"
+        },
+        {
+          "en": "Infinitely many",
+          "ar": "عدد لا نهائي"
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Both lines have slope 2 but different intercepts: they are parallel and never meet.",
+        "ar": "للمستقيمين الميل نفسه ٢ ومقطعان مختلفان، فهما متوازيان لا يلتقيان."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Solve $x + y = 10$, $x − y = 4$. What is $x$?",
+        "ar": "حل النظام $x + y = 10$ و $x − y = 4$. ما قيمة $x$؟"
+      },
+      "answer": 7,
+      "tol": 0,
+      "solution": {
+        "en": "Adding gives $2x = 14$, so $x = 7$ (and $y = 3$).",
+        "ar": "بالجمع: $2x = 14$، إذن $x = 7$ (و $y = 3$)."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "A solution satisfies every equation at once.",
+          "ar": "الحل يحقق كل المعادلات في آن واحد."
+        },
+        {
+          "en": "Elimination adds or subtracts equations to cancel an unknown.",
+          "ar": "الحذف يجمع المعادلات أو يطرحها لإلغاء مجهول."
+        },
+        {
+          "en": "Two lines: one, none or infinitely many intersection points.",
+          "ar": "مستقيمان: نقطة تقاطع واحدة، أو لا شيء، أو عدد لا نهائي."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Elementary Algebra 2e, Section 5.1: Solve Systems of Equations by Graphing",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/5-1-solve-systems-of-equations-by-graphing",
+      "note": {
+        "en": "intersection of two lines",
+        "ar": "تقاطع مستقيمين"
+      }
+    },
+    {
+      "title": "OpenStax, Elementary Algebra 2e, Section 5.3: Solve Systems of Equations by Elimination",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/5-3-solve-systems-of-equations-by-elimination",
+      "note": {
+        "en": "the elimination method step by step",
+        "ar": "طريقة الحذف خطوة بخطوة"
+      }
+    },
+    {
+      "title": "Math is Fun: Systems of Linear Equations",
+      "url": "https://www.mathsisfun.com/algebra/systems-linear-equations.html",
+      "note": {
+        "en": "graphs and simple examples",
+        "ar": "رسوم وأمثلة بسيطة"
+      }
+    },
+    {
+      "title": "Desmos graphing calculator",
+      "url": "https://www.desmos.com/",
+      "note": {
+        "en": "graph the functions yourself and move the sliders",
+        "ar": "ارسم الدوال بنفسك وحرّك المؤشرات"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A system asks us to satisfy several equations at once. With two variables, a solution is a pair $(x,y)$ that lies on every equation’s graph.",
+    "ar": "نظام المعادلات يطلب قيماً تحقّق عدّة معادلات في الوقت نفسه. عند وجود متغيّرين، الحل زوج $(x,y)$ يقع على رسوم جميع المعادلات."
+  }
+}

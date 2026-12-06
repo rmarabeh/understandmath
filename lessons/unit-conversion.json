@@ -1,0 +1,409 @@
+{
+  "slug": "unit-conversion",
+  "difficulty": "foundation",
+  "topic": 13,
+  "prereq": [
+    "fractions",
+    "ratio-proportion"
+  ],
+  "related": [
+    "length-mass-volume",
+    "currency-conversion",
+    "bits-bytes",
+    "speed-distance-time"
+  ],
+  "title": {
+    "en": "Converting units: the big idea",
+    "ar": "تحويل الوحدات: الفكرة الكبرى"
+  },
+  "question": {
+    "en": "How can 5 km, 5000 m and 500 000 cm all be the same distance, and how do you switch between them without mistakes?",
+    "ar": "كيف تكون ٥ كم و٥٠٠٠ م و٥٠٠٠٠٠ سم المسافة نفسها؟ وكيف تتحول بينها دون أخطاء؟"
+  },
+  "objectives": [
+    {
+      "en": "Understand that converting changes the unit, not the amount.",
+      "ar": "فهم أن التحويل يغيّر الوحدة لا المقدار."
+    },
+    {
+      "en": "Multiply by a conversion factor equal to 1 and cancel units.",
+      "ar": "الضرب في معامل تحويل يساوي ١ واختصار الوحدات."
+    },
+    {
+      "en": "Chain several conversions and handle temperature, which needs a formula.",
+      "ar": "ربط عدة تحويلات متتالية، والتعامل مع درجة الحرارة التي تحتاج إلى صيغة."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "A running race",
+        "ar": "سباق جري"
+      },
+      "text": {
+        "en": "A charity run is **5 km** long. The organisers mark the track every 100 m, a fitness watch counts metres, and a visiting runner from the USA thinks in miles. It is the same distance every time; only the **unit** used to measure it changes.",
+        "ar": "طول سباق جري خيري **٥ كم**. يضع المنظمون علامة كل ١٠٠ م، وتعدّ ساعة اللياقة بالأمتار، ويفكر عدّاء زائر من الولايات المتحدة بالأميال. المسافة هي نفسها في كل مرة، وإنما تتغير **الوحدة** المستخدمة لقياسها."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🏃",
+          "label": {
+            "en": "Race sign",
+            "ar": "لافتة السباق"
+          },
+          "value": "5 km"
+        },
+        {
+          "icon": "📏",
+          "label": {
+            "en": "Same distance in metres",
+            "ar": "المسافة نفسها بالمتر"
+          },
+          "value": "5000 m"
+        },
+        {
+          "icon": "⌚",
+          "label": {
+            "en": "A different unit",
+            "ar": "وحدة أخرى"
+          },
+          "value": "≈3.1 mi"
+        }
+      ],
+      "caption": {
+        "en": "Race sign (5 km), Same distance in metres (5000 m), A different unit (≈3.1 mi).",
+        "ar": "لافتة السباق (5 km)، المسافة نفسها بالمتر (5000 m)، وحدة أخرى (≈3.1 mi)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 5000,
+      "items": [
+        {
+          "label": {
+            "en": "in km",
+            "ar": "بالكيلومتر"
+          },
+          "value": 5,
+          "text": "5"
+        },
+        {
+          "label": {
+            "en": "in m",
+            "ar": "بالمتر"
+          },
+          "value": 5000,
+          "text": "5000"
+        }
+      ],
+      "caption": {
+        "en": "Same race, very different numbers: the unit makes the difference.",
+        "ar": "السباق نفسه بأعداد مختلفة جداً: الوحدة هي الفرق."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Unit",
+          "ar": "الوحدة"
+        },
+        {
+          "en": "How long is the race?",
+          "ar": "كم طول السباق؟"
+        },
+        {
+          "en": "Size of one unit",
+          "ar": "حجم الوحدة الواحدة"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "kilometres",
+            "ar": "كيلومترات"
+          },
+          "5",
+          "1000 m"
+        ],
+        [
+          {
+            "en": "metres",
+            "ar": "أمتار"
+          },
+          "5000",
+          "1 m"
+        ],
+        [
+          {
+            "en": "centimetres",
+            "ar": "سنتيمترات"
+          },
+          "500 000",
+          "0.01 m"
+        ],
+        [
+          {
+            "en": "miles",
+            "ar": "أميال"
+          },
+          "≈ 3.11",
+          "≈ 1609 m"
+        ]
+      ],
+      "caption": {
+        "en": "Smaller units → bigger numbers. Bigger units → smaller numbers.",
+        "ar": "وحدات أصغر ← أعداد أكبر. وحدات أكبر ← أعداد أصغر."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Think of paying 5 riyals with coins: you need 5 one-riyal coins, but 20 quarter-riyal coins. The amount of money is the same; smaller coins just mean more of them. Units work exactly like that.",
+        "ar": "فكّر في دفع ٥ ريالات بالعملات المعدنية: تحتاج إلى ٥ قطع من فئة الريال، لكنك تحتاج إلى ٢٠ قطعة من فئة الربع ريال. المبلغ هو نفسه، والقطع الأصغر تعني عدداً أكبر منها فقط. والوحدات تعمل بالطريقة نفسها تماماً."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "convwidget"
+    },
+    {
+      "t": "key",
+      "text": {
+        "en": "Multiply by a fraction that equals 1, such as $[[1000 \\text{ m}|1 \\text{ km}]]$, and let the units cancel.",
+        "ar": "اضرب في كسر يساوي ١، مثل $[[1000 \\text{ m}|1 \\text{ km}]]$، ودع الوحدات تُختصر."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A **conversion factor** is a fraction whose top and bottom are equal amounts in different units, so it equals 1. Multiplying by it changes the unit but not the quantity. Choose it so the unit you **have** is on the bottom and the unit you **want** is on top.",
+        "ar": "**معامل التحويل** كسر بسطه ومقامه مقداران متساويان بوحدتين مختلفتين، لذا يساوي ١. والضرب فيه يغيّر الوحدة لا الكمية. اختره بحيث تكون الوحدة التي **معك** في المقام، والوحدة التي **تريدها** في البسط."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "5 km × [[1000 m|1 km]] = 5000 m        5000 m × [[1 mi|1609 m]] ≈ 3.11 mi"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Multiplying any number by 1 leaves it unchanged, and $[[1000 \\text{ m}|1 \\text{ km}]]$ is 1 because 1000 m and 1 km are the same length. Units behave like algebra symbols: \"km\" on top and \"km\" on the bottom cancel, just like $[[x|x]] = 1$. If the units do not cancel, you have the factor upside down.",
+        "ar": "ضرب أي عدد في ١ لا يغيّره، و $[[1000 \\text{ m}|1 \\text{ km}]]$ يساوي ١ لأن ١٠٠٠ م و١ كم الطول نفسه. والوحدات تتصرف مثل رموز الجبر: «km» في البسط و«km» في المقام تُختصران، تماماً مثل $[[x|x]] = 1$. وإذا لم تُختصر الوحدات فالمعامل مقلوب."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "A chain: how many seconds in a day?",
+        "ar": "سلسلة: كم ثانية في اليوم؟"
+      },
+      "steps": [
+        {
+          "en": "$1 \\text{ day} × [[24 \\text{ h}|1 \\text{ day}]] × [[60 \\text{ min}|1 \\text{ h}]] × [[60 \\text{ s}|1 \\text{ min}]]$.",
+          "ar": "$1 \\text{ day} × [[24 \\text{ h}|1 \\text{ day}]] × [[60 \\text{ min}|1 \\text{ h}]] × [[60 \\text{ s}|1 \\text{ min}]]$."
+        },
+        {
+          "en": "Days, hours and minutes cancel: $24 × 60 × 60 = 86\\,400$ s.",
+          "ar": "تُختصر الأيام والساعات والدقائق: $24 × 60 × 60 = 86\\,400$ ثانية."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Temperature is different",
+        "ar": "درجة الحرارة مختلفة"
+      },
+      "steps": [
+        {
+          "en": "0 °C is not 0 °F, so temperature needs a formula, not just a factor: $°F = 1.8 × °C + 32$.",
+          "ar": "٠ مئوية ليست ٠ فهرنهايت، لذا تحتاج درجة الحرارة إلى صيغة لا إلى معامل فقط: $°F = 1.8 × °C + 32$."
+        },
+        {
+          "en": "A summer day of 40 °C: $1.8 × 40 + 32 = 104$ °F.",
+          "ar": "يوم صيفي حرارته ٤٠ مئوية: $1.8 × 40 + 32 = 104$ فهرنهايت."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "tip",
+      "text": {
+        "en": "Before calculating, predict: converting to a **smaller** unit should give a **bigger** number. If not, check the factor.",
+        "ar": "قبل الحساب توقّع: التحويل إلى وحدة **أصغر** يجب أن يعطي عدداً **أكبر**. وإن لم يحدث ذلك فراجع المعامل."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$5 \\text{ km} = 5 ÷ 1000 = 0.005$ m",
+        "ar": "$5 \\text{ km} = 5 ÷ 1000 = 0.005$ م"
+      },
+      "right": {
+        "en": "$5 \\text{ km} = 5 × 1000 = 5000$ m",
+        "ar": "$5 \\text{ km} = 5 × 1000 = 5000$ م"
+      },
+      "why": {
+        "en": "Metres are smaller than kilometres, so there must be more of them. Writing the units in the factor shows which way round it goes.",
+        "ar": "الأمتار أصغر من الكيلومترات، لذا يجب أن يكون عددها أكبر. وكتابة الوحدات في المعامل تبيّن اتجاهه الصحيح."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Space travel",
+            "ar": "السفر الفضائي"
+          },
+          "text": {
+            "en": "In 1999 NASA lost the Mars Climate Orbiter because one team used imperial units and another used metric units.",
+            "ar": "في عام ١٩٩٩ فقدت ناسا مسبار «مارس كلايمت أوربيتر» لأن فريقاً استخدم الوحدات الإمبراطورية وآخر استخدم الوحدات المترية."
+          }
+        },
+        {
+          "title": {
+            "en": "Medicine",
+            "ar": "الطب"
+          },
+          "text": {
+            "en": "Doses are converted between mg, g and mL; a mistake of a factor of 1000 can be dangerous.",
+            "ar": "تُحوَّل الجرعات بين الملغ والغرام والمليلتر، وخطأ بمعامل ١٠٠٠ قد يكون خطيراً."
+          }
+        },
+        {
+          "title": {
+            "en": "Cooking and travel",
+            "ar": "الطبخ والسفر"
+          },
+          "text": {
+            "en": "Recipes in cups, speed limits in miles per hour, prices in other currencies: all need conversion.",
+            "ar": "الوصفات بالأكواب، وحدود السرعة بالأميال في الساعة، والأسعار بعملات أخرى: كلها تحتاج إلى تحويل."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "The metric system was introduced in France in the 1790s to replace hundreds of local units with one decimal system. Today the metre is defined using the speed of light (1983) and the kilogram using the Planck constant (2019), so they no longer depend on physical objects.",
+        "ar": "أُدخل النظام المتري في فرنسا في تسعينيات القرن الثامن عشر ليحل محل مئات الوحدات المحلية بنظام عشري واحد. واليوم يُعرَّف المتر باستخدام سرعة الضوء (١٩٨٣) والكيلوغرام باستخدام ثابت بلانك (٢٠١٩)، فلم يعودا يعتمدان على أجسام مادية."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Which conversion factor turns hours into minutes?",
+        "ar": "أي معامل تحويل يحوّل الساعات إلى دقائق؟"
+      },
+      "options": [
+        "$[[60 \\text{ min}|1 \\text{ h}]]$",
+        "$[[1 \\text{ h}|60 \\text{ min}]]$",
+        "$[[60 \\text{ h}|1 \\text{ min}]]$",
+        "$[[1 \\text{ min}|60 \\text{ s}]]$"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Hours must be on the bottom to cancel, minutes on top.",
+        "ar": "يجب أن تكون الساعات في المقام لتُختصر، والدقائق في البسط."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "How many centimetres are in 3.5 m?",
+        "ar": "كم سنتيمتراً في ٣٫٥ م؟"
+      },
+      "answer": 350,
+      "tol": 0,
+      "solution": {
+        "en": "$3.5 \\text{ m} × [[100 \\text{ cm}|1 \\text{ m}]] = 350$ cm.",
+        "ar": "$3.5 \\text{ m} × [[100 \\text{ cm}|1 \\text{ m}]] = 350$ سم."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "How many minutes are in 2.5 hours?",
+        "ar": "كم دقيقة في ساعتين ونصف؟"
+      },
+      "answer": 150,
+      "tol": 0,
+      "solution": {
+        "en": "Each hour contains 60 minutes, so multiply by 60.",
+        "ar": "كل ساعة ٦٠ دقيقة، فاضرب في ٦٠."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Converting changes the unit, never the amount.",
+          "ar": "التحويل يغيّر الوحدة لا المقدار أبداً."
+        },
+        {
+          "en": "Multiply by a factor equal to 1; units you have go on the bottom.",
+          "ar": "اضرب في معامل يساوي ١، والوحدة التي معك في المقام."
+        },
+        {
+          "en": "Smaller unit → bigger number. Temperature needs a formula.",
+          "ar": "وحدة أصغر ← عدد أكبر. ودرجة الحرارة تحتاج إلى صيغة."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Prealgebra 2e, Section 7.5: Systems of Measurement",
+      "url": "https://openstax.org/books/prealgebra-2e/pages/7-5-systems-of-measurement",
+      "note": {
+        "en": "US and metric units with unit conversion",
+        "ar": "الوحدات الأمريكية والمترية مع تحويل الوحدات"
+      }
+    },
+    {
+      "title": "Math is Fun: Measurement",
+      "url": "https://www.mathsisfun.com/measure/index.html",
+      "note": {
+        "en": "friendly pages on units and converting them",
+        "ar": "صفحات ميسّرة عن الوحدات وتحويلها"
+      }
+    },
+    {
+      "title": "BIPM: The International System of Units (SI)",
+      "url": "https://www.bipm.org/en/measurement-units",
+      "note": {
+        "en": "official definitions of the units",
+        "ar": "التعريفات الرسمية للوحدات"
+      }
+    },
+    {
+      "title": "Khan Academy Arabic",
+      "url": "https://ar.khanacademy.org/math",
+      "note": {
+        "en": "Arabic explanations and practice",
+        "ar": "شروح وتمارين بالعربية"
+      }
+    }
+  ],
+  "definition": {
+    "en": "Unit conversion expresses the same measurement in a different unit using a known relationship between the units.",
+    "ar": "تحويل الوحدات يعبّر عن القياس نفسه بوحدة مختلفة باستخدام علاقة معروفة بين الوحدتين."
+  }
+}

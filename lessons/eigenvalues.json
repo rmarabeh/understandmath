@@ -1,0 +1,526 @@
+{
+  "slug": "eigenvalues",
+  "difficulty": "university",
+  "topic": 8,
+  "prereq": [
+    "linear-transformations"
+  ],
+  "related": [
+    "dynamical-systems",
+    "mathematics-of-ai"
+  ],
+  "title": {
+    "en": "Eigenvalues and eigenvectors",
+    "ar": "القيم والمتجهات الذاتية"
+  },
+  "question": {
+    "en": "Which directions does a transformation leave pointing the same way?",
+    "ar": "ما الاتجاهات التي يتركها التحويل دون أن يغيّر وجهتها؟"
+  },
+  "objectives": [
+    {
+      "en": "Understand an eigenvector as a direction that is only stretched.",
+      "ar": "فهم المتجه الذاتي اتجاهاً يُمدّ فقط."
+    },
+    {
+      "en": "Find eigenvalues of a 2 × 2 matrix.",
+      "ar": "إيجاد القيم الذاتية لمصفوفة ٢ × ٢."
+    },
+    {
+      "en": "See why eigenvectors reveal long-term behaviour.",
+      "ar": "فهم لماذا تكشف المتجهات الذاتية السلوك على المدى الطويل."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "City and suburbs",
+        "ar": "المدينة والضواحي"
+      },
+      "text": {
+        "en": "Each year 10% of city residents move to the suburbs and 5% of suburban residents move to the city. Start with 600 000 in the city and 400 000 in the suburbs and apply the same rule year after year. Does the split keep changing forever?",
+        "ar": "كل عام ينتقل ١٠٪ من سكان المدينة إلى الضواحي، و٥٪ من سكان الضواحي إلى المدينة. ابدأ بـ ٦٠٠٠٠٠ في المدينة و٤٠٠٠٠٠ في الضواحي، وطبّق القاعدة نفسها عاماً بعد عام. هل يستمر التوزيع في التغير إلى الأبد؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🏙️",
+          "label": {
+            "en": "City residents",
+            "ar": "سكان المدينة"
+          },
+          "value": "600,000"
+        },
+        {
+          "icon": "⇄",
+          "label": {
+            "en": "Each year",
+            "ar": "كل سنة"
+          },
+          "value": "10% / 5%"
+        },
+        {
+          "icon": "🏘️",
+          "label": {
+            "en": "Suburb residents",
+            "ar": "سكان الضواحي"
+          },
+          "value": "400,000"
+        }
+      ],
+      "caption": {
+        "en": "City residents (600,000), Each year (10% / 5%), Suburb residents (400,000).",
+        "ar": "سكان المدينة (600,000)، كل سنة (10% / 5%)، سكان الضواحي (400,000)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 600,
+      "items": [
+        {
+          "label": {
+            "en": "year 0",
+            "ar": "العام ٠"
+          },
+          "value": 600
+        },
+        {
+          "label": {
+            "en": "year 1",
+            "ar": "العام ١"
+          },
+          "value": 560
+        },
+        {
+          "label": {
+            "en": "year 2",
+            "ar": "العام ٢"
+          },
+          "value": 526
+        },
+        {
+          "label": {
+            "en": "year 5",
+            "ar": "العام ٥"
+          },
+          "value": 452
+        },
+        {
+          "label": {
+            "en": "year 20",
+            "ar": "العام ٢٠"
+          },
+          "value": 344
+        },
+        {
+          "label": {
+            "en": "long run",
+            "ar": "على المدى الطويل"
+          },
+          "value": 333,
+          "color": "#e11d48"
+        }
+      ],
+      "caption": {
+        "en": "City population (thousands) settling down to a steady 333.",
+        "ar": "سكان المدينة (بالآلاف) يستقرون عند ٣٣٣."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Year",
+          "ar": "العام"
+        },
+        "0",
+        "1",
+        "2",
+        "5",
+        "20",
+        "∞"
+      ],
+      "rows": [
+        [
+          {
+            "en": "City (thousands)",
+            "ar": "المدينة (بالآلاف)"
+          },
+          "600",
+          "560",
+          "526",
+          "452",
+          "344",
+          "333"
+        ],
+        [
+          {
+            "en": "Suburbs (thousands)",
+            "ar": "الضواحي (بالآلاف)"
+          },
+          "400",
+          "440",
+          "474",
+          "548",
+          "656",
+          "667"
+        ]
+      ],
+      "caption": {
+        "en": "The split settles at 1 : 2, a direction the rule leaves unchanged.",
+        "ar": "يستقر التوزيع عند ١ : ٢، وهو اتجاه لا تغيّره القاعدة."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The yearly rule is a matrix. The final split (333 000 : 667 000) is special: applying the rule to it gives the same numbers back. A vector that a matrix only stretches (here by a factor of 1) is an **eigenvector**, and the stretch factor is its **eigenvalue**. Eigenvectors reveal where repeated processes end up.",
+        "ar": "القاعدة السنوية مصفوفة. والتوزيع النهائي (٣٣٣٠٠٠ : ٦٦٧٠٠٠) مميز: تطبيق القاعدة عليه يعيد الأعداد نفسها. والمتجه الذي تمدّه المصفوفة فقط (هنا بمعامل ١) **متجه ذاتي**، ومعامل المدّ هو **قيمته الذاتية**. والمتجهات الذاتية تكشف أين تنتهي العمليات المتكررة."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "The special directions",
+        "ar": "الاتجاهات الخاصة"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Stretch a rubber sheet sideways. Most arrows drawn on it change direction, but arrows pointing exactly sideways or exactly up stay on their own lines; they just get longer or shorter. Those special directions are **eigenvectors**, and the stretch factors are **eigenvalues** (\"eigen\" is German for \"own\").",
+        "ar": "اسحب لوحاً مطاطياً جانبياً. معظم الأسهم المرسومة عليه تتغير وجهتها، لكن الأسهم المتجهة جانبياً تماماً أو إلى الأعلى تماماً تبقى على خطوطها، فقط تطول أو تقصر. هذه الاتجاهات الخاصة **متجهات ذاتية**، ومعاملات المدّ **قيم ذاتية** (كلمة eigen الألمانية تعني «خاص بذاته»)."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A non-zero vector $\\mathbf{v}$ is an eigenvector of $A$ with eigenvalue $λ$ if $A\\mathbf{v} = λ\\mathbf{v}$. The eigenvalues solve $\\det(A − λI) = 0$.",
+        "ar": "المتجه غير الصفري $\\mathbf{v}$ متجه ذاتي للمصفوفة $A$ بقيمة ذاتية $λ$ إذا كان $A\\mathbf{v} = λ\\mathbf{v}$. والقيم الذاتية حلول المعادلة $\\det(A − λI) = 0$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "vec",
+      "range": [
+        -1,
+        4
+      ],
+      "matrix": [
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "vecs": [
+        {
+          "v": [
+            1,
+            0
+          ],
+          "color": "#e11d48",
+          "label": {
+            "en": "stays on its line, ×2",
+            "ar": "يبقى على خطه، ×2"
+          }
+        },
+        {
+          "v": [
+            0,
+            1.5
+          ],
+          "color": "#0d9488",
+          "label": {
+            "en": "stays, ×1",
+            "ar": "يبقى، ×1"
+          }
+        },
+        {
+          "v": [
+            1,
+            1
+          ],
+          "color": "#6366f1",
+          "label": {
+            "en": "turns",
+            "ar": "يدور"
+          }
+        }
+      ],
+      "dur": 3000,
+      "note": {
+        "en": "stretch x by 2",
+        "ar": "مدّ x بمعامل 2"
+      },
+      "note2": {
+        "en": "eigenvectors keep their direction",
+        "ar": "المتجهات الذاتية تحافظ على اتجاهها"
+      },
+      "caption": {
+        "en": "Most vectors change direction, but eigenvectors only get longer or shorter. The stretch factor is the eigenvalue.",
+        "ar": "معظم المتجهات يتغير اتجاهها، أما المتجهات الذاتية فتطول أو تقصر فقط. ومعامل المدّ هو القيمة الذاتية."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "A v = λ v        det(A − λI) = 0"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "$A\\mathbf{v} = λ\\mathbf{v}$ means $(A − λI)\\mathbf{v} = \\mathbf{0}$ for a non-zero $\\mathbf{v}$. A matrix can only send a non-zero vector to zero if it squashes space flat, which happens exactly when its determinant is 0. Applying $A$ again and again, the direction with the largest eigenvalue grows fastest and takes over.",
+        "ar": "$A\\mathbf{v} = λ\\mathbf{v}$ تعني $(A − λI)\\mathbf{v} = \\mathbf{0}$ لمتجه غير صفري $\\mathbf{v}$. ولا ترسل المصفوفة متجهاً غير صفري إلى الصفر إلا إذا سحقت الفضاء وجعلته مسطحاً، وهذا يحدث تماماً عندما يكون محددها صفراً. وعند تطبيق $A$ مرة بعد مرة ينمو الاتجاه ذو القيمة الذاتية الأكبر أسرع من غيره ويطغى."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "$A = (2\\ 1;\\ 1\\ 2)$",
+        "ar": "$A = (2\\ 1;\\ 1\\ 2)$"
+      },
+      "steps": [
+        {
+          "en": "$\\det(A − λI) = (2 − λ)^2 − 1 = 0$, so $λ = 3$ or $λ = 1$.",
+          "ar": "$\\det(A − λI) = (2 − λ)^2 − 1 = 0$، إذن $λ = 3$ أو $λ = 1$."
+        },
+        {
+          "en": "$λ = 3$: $\\mathbf{v} = (1, 1)$, since $A(1, 1) = (3, 3)$.",
+          "ar": "$λ = 3$: $\\mathbf{v} = (1, 1)$، لأن $A(1, 1) = (3, 3)$."
+        },
+        {
+          "en": "$λ = 1$: $\\mathbf{v} = (1, −1)$, which is unchanged.",
+          "ar": "$λ = 1$: $\\mathbf{v} = (1, −1)$، ولا يتغير."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "The zero vector is an eigenvector of every matrix.",
+        "ar": "المتجه الصفري متجه ذاتي لكل مصفوفة."
+      },
+      "right": {
+        "en": "Eigenvectors must be non-zero by definition.",
+        "ar": "يجب أن تكون المتجهات الذاتية غير صفرية بحكم التعريف."
+      },
+      "why": {
+        "en": "$A\\mathbf{0} = λ\\mathbf{0}$ for every $λ$, so it would tell us nothing.",
+        "ar": "$A\\mathbf{0} = λ\\mathbf{0}$ لكل $λ$، فلن يخبرنا بشيء."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Web search",
+            "ar": "البحث في الويب"
+          },
+          "text": {
+            "en": "PageRank, used to rank web pages, is the main eigenvector of the web's link matrix.",
+            "ar": "خوارزمية PageRank لترتيب صفحات الويب هي المتجه الذاتي الرئيسي لمصفوفة روابط الويب."
+          }
+        },
+        {
+          "title": {
+            "en": "Engineering",
+            "ar": "الهندسة"
+          },
+          "text": {
+            "en": "Eigenvalues give the natural vibration frequencies of bridges and buildings.",
+            "ar": "القيم الذاتية تعطي ترددات الاهتزاز الطبيعية للجسور والمباني."
+          }
+        },
+        {
+          "title": {
+            "en": "Data science",
+            "ar": "علم البيانات"
+          },
+          "text": {
+            "en": "Principal component analysis uses eigenvectors to find the most important directions in data.",
+            "ar": "تحليل المكونات الرئيسية يستخدم المتجهات الذاتية لإيجاد أهم الاتجاهات في البيانات."
+          }
+        }
+      ]
+    },
+    {
+      "t": "proof",
+      "title": {
+        "en": "What repeated stretching does",
+        "ar": "أثر التمدّد المتكرّر"
+      },
+      "steps": [
+        {
+          "en": "If $Av=λv$, linearity gives $A(λv)=λAv=λ²v$. Repeating this argument proves $A^nv=λ^nv$ by induction. Eigenvectors reveal exactly what repeated applications do on their lines.",
+          "ar": "إذا كان $Av=λv$ فالخطية تعطي $A(λv)=λAv=λ²v$. وبتكرار الحجة نثبت $A^nv=λ^nv$ بالاستقراء. وتكشف المتجهات الذاتية أثر التطبيقات المتكرّرة على مستقيماتها."
+        }
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Two directions, two futures",
+        "ar": "اتجاهان وسلوكان مختلفان"
+      },
+      "steps": [
+        {
+          "en": "The diagonal matrix with entries 2 and 1/2 sends each coordinate axis to itself.",
+          "ar": "ترسل المصفوفة القطرية ذات العنصرين ٢ و١/٢ كل محور إحداثي إلى نفسه."
+        },
+        {
+          "en": "After three applications, $(1,1)$ becomes $(8,1/8)$. One component expands and the other shrinks.",
+          "ar": "بعد ثلاثة تطبيقات يصبح $(1,1)$ هو $(8,1/8)$. تتمدّد مركّبة وتتقلّص الأخرى."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What does a negative eigenvalue reverse?",
+        "ar": "ماذا تعكس قيمة ذاتية سالبة؟"
+      },
+      "explain": {
+        "en": "Multiplication by a negative scalar reverses orientation along the same line.",
+        "ar": "الضرب في معامل سالب يعكس الاتجاه على المستقيم نفسه."
+      },
+      "options": [
+        {
+          "en": "The direction along the original line",
+          "ar": "الاتجاه على المستقيم نفسه"
+        },
+        {
+          "en": "The dimension of the vector space",
+          "ar": "بُعد الفضاء المتجهي"
+        },
+        {
+          "en": "Every other eigenvalue",
+          "ar": "كل قيمة ذاتية أخرى"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "With eigenvalue −2, what is the scale factor after three applications?",
+        "ar": "إذا كانت القيمة الذاتية −٢، فما عامل التحجيم بعد ثلاثة تطبيقات؟"
+      },
+      "answer": -8,
+      "solution": {
+        "en": "Use $(−2)^3=−8$.",
+        "ar": "استخدم $(−2)^3=−8$."
+      },
+      "tol": 0
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "For $A = (4\\ 0;\\ 0\\ 7)$, what are the eigenvalues?",
+        "ar": "ما القيم الذاتية للمصفوفة $A = (4\\ 0;\\ 0\\ 7)$؟"
+      },
+      "options": [
+        {
+          "en": "4 and 7",
+          "ar": "٤ و٧"
+        },
+        {
+          "en": "0 and 11",
+          "ar": "٠ و١١"
+        },
+        "28",
+        "11"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "A diagonal matrix stretches the axes by its diagonal entries.",
+        "ar": "المصفوفة القطرية تمدّ المحورين بعناصر قطرها."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "If $A\\mathbf{v} = 5\\mathbf{v}$, what is $A^2\\mathbf{v}$ in terms of $\\mathbf{v}$? Give the factor.",
+        "ar": "إذا كان $A\\mathbf{v} = 5\\mathbf{v}$، فما $A^2\\mathbf{v}$ بدلالة $\\mathbf{v}$؟ اكتب المعامل."
+      },
+      "answer": 25,
+      "tol": 0,
+      "solution": {
+        "en": "$A^2\\mathbf{v} = A(5\\mathbf{v}) = 25\\mathbf{v}$.",
+        "ar": "$A^2\\mathbf{v} = A(5\\mathbf{v}) = 25\\mathbf{v}$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Eigenvectors keep their direction; eigenvalues are their stretch factors.",
+          "ar": "المتجهات الذاتية تحافظ على اتجاهها، والقيم الذاتية معاملات مدّها."
+        },
+        {
+          "en": "Find eigenvalues from $\\det(A − λI) = 0$.",
+          "ar": "نجد القيم الذاتية من $\\det(A − λI) = 0$."
+        },
+        {
+          "en": "They describe long-term behaviour, vibrations and key patterns in data.",
+          "ar": "تصف السلوك على المدى الطويل والاهتزازات والأنماط الأساسية في البيانات."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "MIT OpenCourseWare 18.06, Linear Algebra (Gilbert Strang)",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+      "note": {
+        "en": "eigenvalues lecture and problems",
+        "ar": "محاضرة القيم الذاتية ومسائلها"
+      }
+    },
+    {
+      "title": "Math is Fun: Eigenvector and Eigenvalue",
+      "url": "https://www.mathsisfun.com/algebra/eigenvalue.html",
+      "note": {
+        "en": "a gentle worked example",
+        "ar": "مثال محلول ميسّر"
+      }
+    },
+    {
+      "title": "Immersive Linear Algebra",
+      "url": "https://immersivemath.com/",
+      "note": {
+        "en": "interactive eigenvector diagrams",
+        "ar": "رسوم تفاعلية للمتجهات الذاتية"
+      }
+    },
+    {
+      "title": "3Blue1Brown: Essence of linear algebra",
+      "url": "https://www.3blue1brown.com/",
+      "note": {
+        "en": "eigenvectors explained visually",
+        "ar": "المتجهات الذاتية بشرح بصري"
+      }
+    }
+  ],
+  "definition": {
+    "en": "An eigenvector is a nonzero vector that a linear transformation sends to a multiple of itself. The eigenvalue is that multiplying factor.",
+    "ar": "المتّجه الذاتي متّجه غير صفري يرسله التحويل الخطي إلى مضاعف عددي لنفسه. وهذا العامل العددي هو القيمة الذاتية."
+  }
+}

@@ -1,0 +1,433 @@
+{
+  "slug": "bits-bytes",
+  "difficulty": "beginner",
+  "topic": 13,
+  "prereq": [
+    "powers-roots",
+    "unit-conversion"
+  ],
+  "related": [
+    "place-value",
+    "cryptography"
+  ],
+  "title": {
+    "en": "Bits and bytes",
+    "ar": "البتات والبايتات"
+  },
+  "question": {
+    "en": "How big is a photo, a song or a film in computer terms, and why does a \"100 Mbps\" connection not download 100 MB per second?",
+    "ar": "ما حجم الصورة أو الأغنية أو الفيلم بلغة الحاسوب؟ ولماذا لا يحمّل اتصال «١٠٠ ميغابت في الثانية» ١٠٠ ميغابايت في الثانية؟"
+  },
+  "objectives": [
+    {
+      "en": "Know that 1 byte = 8 bits, and the prefixes kilo, mega, giga, tera.",
+      "ar": "معرفة أن البايت = ٨ بتات، والبادئات كيلو وميغا وغيغا وتيرا."
+    },
+    {
+      "en": "Tell bits (b) from bytes (B) and KB (1000) from KiB (1024).",
+      "ar": "التمييز بين البت (b) والبايت (B)، وبين KB (١٠٠٠) و KiB (١٠٢٤)."
+    },
+    {
+      "en": "Estimate storage needs and download times.",
+      "ar": "تقدير الحاجة إلى التخزين وأوقات التحميل."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Filling up a phone",
+        "ar": "امتلاء الهاتف"
+      },
+      "text": {
+        "en": "A phone has 128 GB of storage. A photo is about 3 MB, a song about 5 MB and an HD film about 4 GB. How many of each could it hold? And at an internet speed of 100 megabits per second, how long does the film take to download?",
+        "ar": "هاتف سعة تخزينه ١٢٨ غيغابايت. الصورة نحو ٣ ميغابايت، والأغنية نحو ٥ ميغابايت، والفيلم عالي الدقة نحو ٤ غيغابايت. كم يتسع الهاتف من كل منها؟ وبسرعة إنترنت ١٠٠ ميغابت في الثانية، كم يستغرق تحميل الفيلم؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "📱",
+          "label": {
+            "en": "Phone capacity",
+            "ar": "سعة الهاتف"
+          },
+          "value": "128 GB"
+        },
+        {
+          "icon": "📷",
+          "label": {
+            "en": "One photo",
+            "ar": "صورة واحدة"
+          },
+          "value": "3 MB"
+        },
+        {
+          "icon": "🎬",
+          "label": {
+            "en": "One film",
+            "ar": "فيلم واحد"
+          },
+          "value": "4 GB"
+        }
+      ],
+      "caption": {
+        "en": "Phone capacity (128 GB), One photo (3 MB), One film (4 GB).",
+        "ar": "سعة الهاتف (128 GB)، صورة واحدة (3 MB)، فيلم واحد (4 GB)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "bars",
+      "rows": [
+        {
+          "n": 8,
+          "k": 1,
+          "label": {
+            "en": "1 bit",
+            "ar": "1 بت"
+          },
+          "color": "#9333ea"
+        },
+        {
+          "n": 8,
+          "k": 8,
+          "label": {
+            "en": "1 byte",
+            "ar": "1 بايت"
+          },
+          "color": "#9333ea"
+        }
+      ],
+      "caption": {
+        "en": "One byte is a row of 8 bits, each 0 or 1: that gives $2^8 = 256$ possible patterns.",
+        "ar": "البايت صف من ٨ بتات، كل منها ٠ أو ١: وهذا يعطي $2^8 = 256$ نمطاً ممكناً."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Item",
+          "ar": "العنصر"
+        },
+        {
+          "en": "Typical size",
+          "ar": "الحجم المعتاد"
+        },
+        {
+          "en": "How many fit in 128 GB",
+          "ar": "كم يتسع منها في ١٢٨ غيغابايت"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "photo",
+            "ar": "صورة"
+          },
+          "3 MB",
+          "≈ 42 000"
+        ],
+        [
+          {
+            "en": "song",
+            "ar": "أغنية"
+          },
+          "5 MB",
+          "≈ 25 000"
+        ],
+        [
+          {
+            "en": "HD film",
+            "ar": "فيلم عالي الدقة"
+          },
+          "4 GB",
+          "32"
+        ]
+      ],
+      "caption": {
+        "en": "1 GB = 1000 MB, so 128 GB = 128 000 MB.",
+        "ar": "١ غيغابايت = ١٠٠٠ ميغابايت، إذن ١٢٨ غيغابايت = ١٢٨٠٠٠ ميغابايت."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Every piece of digital data is stored as **bits**: 0s and 1s. Eight bits make a **byte**, enough for one simple character like \"A\". Then the metric prefixes take over: kilo (thousand), mega (million), giga (billion), tera (trillion) bytes. But internet speeds are measured in **bits** per second, and that small b-versus-B difference is a factor of 8.",
+        "ar": "كل جزء من البيانات الرقمية يُخزَّن على صورة **بتات**: أصفار وآحاد. وثمانية بتات تكوّن **بايتاً**، يكفي لحرف بسيط مثل «A». ثم تتولى البادئات المترية الأمر: كيلو (ألف) وميغا (مليون) وغيغا (مليار) وتيرا (تريليون) بايت. لكن سرعات الإنترنت تُقاس بـ**البتات** في الثانية، وهذا الفرق الصغير بين b و B معامله ٨."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "convwidget"
+    },
+    {
+      "t": "key",
+      "text": {
+        "en": "1 byte (B) = 8 bits (b). Storage uses bytes; internet speed uses bits.",
+        "ar": "البايت (B) = ٨ بتات (b). التخزين يُقاس بالبايت، وسرعة الإنترنت بالبت."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A **bit** is one binary digit (0 or 1). A **byte** is 8 bits. In the SI (decimal) system 1 KB = 1000 B, 1 MB = $10^6$ B, 1 GB = $10^9$ B, 1 TB = $10^{12}$ B. Computers also use binary units: 1 KiB = 1024 B, 1 MiB = $1024^2$ B, 1 GiB = $1024^3$ B.",
+        "ar": "**البت** رقم ثنائي واحد (٠ أو ١). و**البايت** ٨ بتات. وفي النظام الدولي (العشري) يكون KB = ١٠٠٠ بايت، و MB = $10^6$ بايت، و GB = $10^9$ بايت، و TB = $10^{12}$ بايت. وتستخدم الحواسيب أيضاً وحدات ثنائية: KiB = ١٠٢٤ بايت، و MiB = $1024^2$ بايت، و GiB = $1024^3$ بايت."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "download time = [[file size (in bits)|speed (bits per second)]]        4 GB = 32 000 Mb"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Computers count in powers of 2 because each bit doubles the number of patterns: 1 bit gives 2, 8 bits give $2^8 = 256$, 10 bits give $2^{10} = 1024$. Since 1024 is close to 1000, engineers borrowed \"kilo\" for 1024, which caused confusion; the separate names KiB, MiB and GiB were introduced to keep the two apart.",
+        "ar": "تعدّ الحواسيب بقوى العدد ٢ لأن كل بت يضاعف عدد الأنماط: بت واحد يعطي ٢، و٨ بتات تعطي $2^8 = 256$، و١٠ بتات تعطي $2^{10} = 1024$. ولأن ١٠٢٤ قريب من ١٠٠٠ استعار المهندسون «كيلو» للدلالة على ١٠٢٤، مما سبّب لبساً، فأُدخلت الأسماء المنفصلة KiB و MiB و GiB للتمييز بينهما."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Downloading the 4 GB film at 100 Mbps",
+        "ar": "تحميل فيلم حجمه ٤ غيغابايت بسرعة ١٠٠ ميغابت/ثانية"
+      },
+      "steps": [
+        {
+          "en": "Convert to bits: $4 \\text{ GB} = 4000 \\text{ MB} = 4000 × 8 = 32\\,000$ Mb.",
+          "ar": "حوّل إلى بتات: $4 \\text{ GB} = 4000 \\text{ MB} = 4000 × 8 = 32\\,000$ ميغابت."
+        },
+        {
+          "en": "Time $= 32\\,000 ÷ 100 = 320$ s, about 5⅓ minutes (in practice a bit longer).",
+          "ar": "الزمن $= 32\\,000 ÷ 100 = 320$ ثانية، أي نحو ٥ دقائق وثلث (وعملياً أطول قليلاً)."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 320,
+      "items": [
+        {
+          "label": {
+            "en": "photo 3 MB",
+            "ar": "صورة 3 MB"
+          },
+          "value": 0.24,
+          "text": "0.24 s"
+        },
+        {
+          "label": {
+            "en": "song 5 MB",
+            "ar": "أغنية 5 MB"
+          },
+          "value": 0.4,
+          "text": "0.4 s"
+        },
+        {
+          "label": {
+            "en": "app 200 MB",
+            "ar": "تطبيق 200 MB"
+          },
+          "value": 16,
+          "text": "16 s"
+        },
+        {
+          "label": {
+            "en": "film 4 GB",
+            "ar": "فيلم 4 GB"
+          },
+          "value": 320,
+          "text": "320 s",
+          "color": "#e11d48"
+        }
+      ],
+      "caption": {
+        "en": "Download times at 100 Mbps (ideal): size in bits ÷ speed.",
+        "ar": "أوقات التحميل بسرعة ١٠٠ ميغابت/ثانية (مثالياً): الحجم بالبت ÷ السرعة."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "A 100 Mbps connection downloads 100 MB every second.",
+        "ar": "اتصال ١٠٠ ميغابت/ثانية يحمّل ١٠٠ ميغابايت كل ثانية."
+      },
+      "right": {
+        "en": "100 Mbps = 12.5 MB per second (divide by 8).",
+        "ar": "١٠٠ ميغابت/ثانية = ١٢٫٥ ميغابايت في الثانية (اقسم على ٨)."
+      },
+      "why": {
+        "en": "Lowercase b = bits, uppercase B = bytes, and a byte is 8 bits.",
+        "ar": "الحرف الصغير b يعني البتات، والكبير B يعني البايتات، والبايت ٨ بتات."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "My new 1 TB drive shows only 931 GB, so I was cheated.",
+        "ar": "قرصي الجديد ١ تيرابايت يُظهر ٩٣١ غيغابايت فقط، إذن خُدعت."
+      },
+      "right": {
+        "en": "$10^{12}$ bytes ÷ $1024^3$ ≈ 931 GiB: the same bytes, counted in binary units.",
+        "ar": "$10^{12}$ بايت ÷ $1024^3$ ≈ ٩٣١ GiB: البايتات نفسها، معدودة بالوحدات الثنائية."
+      },
+      "why": {
+        "en": "Manufacturers use decimal units; some operating systems display binary units.",
+        "ar": "يستخدم المصنّعون الوحدات العشرية، وتعرض بعض أنظمة التشغيل الوحدات الثنائية."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Choosing a phone or plan",
+            "ar": "اختيار هاتف أو باقة"
+          },
+          "text": {
+            "en": "Estimate how many photos, apps and videos you need to store, or how much data you use per month.",
+            "ar": "قدّر عدد الصور والتطبيقات ومقاطع الفيديو التي تحتاج إلى تخزينها، أو كمية البيانات التي تستهلكها شهرياً."
+          }
+        },
+        {
+          "title": {
+            "en": "Streaming",
+            "ar": "البث"
+          },
+          "text": {
+            "en": "An HD stream uses about 5 Mbps: one hour is $5 × 3600 ÷ 8 = 2250$ MB ≈ 2.25 GB.",
+            "ar": "البث عالي الدقة يستهلك نحو ٥ ميغابت/ثانية: الساعة الواحدة $5 × 3600 ÷ 8 = 2250$ ميغابايت ≈ ٢٫٢٥ غيغابايت."
+          }
+        },
+        {
+          "title": {
+            "en": "Science",
+            "ar": "العلوم"
+          },
+          "text": {
+            "en": "Telescopes and genome projects produce petabytes ($10^{15}$ bytes) of data.",
+            "ar": "التلسكوبات ومشاريع الجينوم تنتج بيتابايتات ($10^{15}$ بايت) من البيانات."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Claude Shannon used the word \"bit\" (binary digit) in his 1948 paper on information theory, crediting John Tukey for it. The word \"byte\" was coined by Werner Buchholz at IBM in 1956. The binary prefixes kibi, mebi and gibi were introduced by the International Electrotechnical Commission in 1998.",
+        "ar": "استخدم كلود شانون كلمة «بت» (رقم ثنائي) في بحثه عن نظرية المعلومات عام ١٩٤٨، ونسبها إلى جون توكي. وصاغ فيرنر بوخهولز كلمة «بايت» في شركة IBM عام ١٩٥٦. وأدخلت اللجنة الكهروتقنية الدولية البادئات الثنائية كيبي وميبي وغيبي عام ١٩٩٨."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "How many bits are in 3 bytes?",
+        "ar": "كم بتاً في ٣ بايتات؟"
+      },
+      "options": [
+        "24",
+        "3",
+        "11",
+        "38"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "$3 × 8 = 24$ bits.",
+        "ar": "$3 × 8 = 24$ بتاً."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "At 50 Mbps, how many seconds to download a 500 MB file (ideal)?",
+        "ar": "بسرعة ٥٠ ميغابت/ثانية، كم ثانية لتحميل ملف حجمه ٥٠٠ ميغابايت (مثالياً)؟"
+      },
+      "answer": 80,
+      "tol": 0,
+      "solution": {
+        "en": "$500 × 8 = 4000$ Mb; $4000 ÷ 50 = 80$ s.",
+        "ar": "$500 × 8 = 4000$ ميغابت؛ $4000 ÷ 50 = 80$ ثانية."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "What is the maximum number of different patterns made with four bits?",
+        "ar": "ما أكبر عدد من الأنماط المختلفة التي يمكن تكوينها بأربع بتات؟"
+      },
+      "answer": 16,
+      "tol": 0,
+      "solution": {
+        "en": "Each bit has two choices. Multiply four factors of 2.",
+        "ar": "لكل بت خياران. اضرب أربعة عوامل يساوي كلّ منها ٢."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "1 byte = 8 bits; storage in bytes, speed in bits per second.",
+          "ar": "البايت = ٨ بتات؛ التخزين بالبايت والسرعة بالبت في الثانية."
+        },
+        {
+          "en": "KB, MB, GB, TB go up by 1000; KiB, MiB, GiB by 1024.",
+          "ar": "KB و MB و GB و TB تزداد بمعامل ١٠٠٠؛ و KiB و MiB و GiB بمعامل ١٠٢٤."
+        },
+        {
+          "en": "Download time = size in bits ÷ speed.",
+          "ar": "زمن التحميل = الحجم بالبت ÷ السرعة."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "Math is Fun: Bits and Bytes",
+      "url": "https://www.mathsisfun.com/binary-digits.html",
+      "note": {
+        "en": "binary digits explained simply",
+        "ar": "الأرقام الثنائية بشرح مبسّط"
+      }
+    },
+    {
+      "title": "BIPM: The International System of Units (SI)",
+      "url": "https://www.bipm.org/en/measurement-units",
+      "note": {
+        "en": "the official decimal prefixes",
+        "ar": "البادئات العشرية الرسمية"
+      }
+    },
+    {
+      "title": "Khan Academy: Computing",
+      "url": "https://www.khanacademy.org/computing",
+      "note": {
+        "en": "how computers store information",
+        "ar": "كيف تخزّن الحواسيب المعلومات"
+      }
+    },
+    {
+      "title": "OpenStax, Elementary Algebra 2e, Section 6.2: Use Multiplication Properties of Exponents",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/6-2-use-multiplication-properties-of-exponents",
+      "note": {
+        "en": "powers of 2 and 10",
+        "ar": "قوى العددين ٢ و١٠"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A bit can hold one of two values, 0 or 1. A byte is a group of 8 bits.",
+    "ar": "البِتّ يحمل إحدى قيمتين، ٠ أو ١. والبايت مجموعة من ٨ بِتّات."
+  }
+}

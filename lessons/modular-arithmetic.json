@@ -1,0 +1,456 @@
+{
+  "slug": "modular-arithmetic",
+  "difficulty": "intermediate",
+  "topic": 10,
+  "prereq": [
+    "divisibility"
+  ],
+  "related": [
+    "cryptography"
+  ],
+  "title": {
+    "en": "Modular arithmetic",
+    "ar": "الحساب المعياري"
+  },
+  "question": {
+    "en": "Why is 10 o'clock plus 5 hours equal to 3 o'clock?",
+    "ar": "لماذا تساوي الساعة العاشرة مضافاً إليها ٥ ساعات الساعةَ الثالثة؟"
+  },
+  "objectives": [
+    {
+      "en": "Calculate with remainders (\"clock arithmetic\").",
+      "ar": "الحساب بالبواقي («حساب الساعة»)."
+    },
+    {
+      "en": "Use congruence notation.",
+      "ar": "استخدام رمز التطابق."
+    },
+    {
+      "en": "Apply modular arithmetic to days, codes and patterns.",
+      "ar": "تطبيق الحساب المعياري على الأيام والرموز والأنماط."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Which day will it be?",
+        "ar": "أي يوم سيكون؟"
+      },
+      "text": {
+        "en": "Today is Monday. Your exam is in 100 days. Which day of the week will it be? You do not need a calendar: the days repeat every 7, so only the **remainder** after dividing by 7 matters.",
+        "ar": "اليوم الاثنين، واختبارك بعد ١٠٠ يوم. أي يوم من أيام الأسبوع سيكون؟ لا تحتاج إلى تقويم: الأيام تتكرر كل ٧، لذا فالمهم فقط هو **الباقي** بعد القسمة على ٧."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🗓️",
+          "label": {
+            "en": "Today is Monday",
+            "ar": "اليوم الاثنين"
+          },
+          "value": ""
+        },
+        {
+          "icon": "↻",
+          "label": {
+            "en": "Weeks repeat",
+            "ar": "يتكرر الأسبوع"
+          },
+          "value": "7 days"
+        },
+        {
+          "icon": "📝",
+          "label": {
+            "en": "Exam after 100 days",
+            "ar": "الاختبار بعد ١٠٠ يوم"
+          },
+          "value": "?"
+        }
+      ],
+      "caption": {
+        "en": "Today is Monday, Weeks repeat (7 days), Exam after 100 days (?).",
+        "ar": "اليوم الاثنين، يتكرر الأسبوع (7 days)، الاختبار بعد ١٠٠ يوم (?)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "numberline",
+      "min": 0,
+      "max": 16,
+      "step": 1,
+      "labels": {
+        "0": {
+          "en": "Mon",
+          "ar": "الاثنين"
+        },
+        "7": {
+          "en": "Mon",
+          "ar": "الاثنين"
+        },
+        "14": {
+          "en": "Mon",
+          "ar": "الاثنين"
+        },
+        "16": {
+          "en": "Wed",
+          "ar": "الأربعاء"
+        }
+      },
+      "jumps": [
+        {
+          "from": 0,
+          "to": 7,
+          "label": "+7"
+        },
+        {
+          "from": 7,
+          "to": 14,
+          "label": "+7"
+        },
+        {
+          "from": 14,
+          "to": 16,
+          "label": "+2"
+        }
+      ],
+      "caption": {
+        "en": "Every 7 days it is Monday again; only the remainder matters.",
+        "ar": "كل ٧ أيام يعود الاثنين، والمهم فقط هو الباقي."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Days from now",
+          "ar": "الأيام من الآن"
+        },
+        "0",
+        "7",
+        "14",
+        "98",
+        "100"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Remainder ÷ 7",
+            "ar": "الباقي ÷ ٧"
+          },
+          "0",
+          "0",
+          "0",
+          "0",
+          "2"
+        ],
+        [
+          {
+            "en": "Day",
+            "ar": "اليوم"
+          },
+          {
+            "en": "Monday",
+            "ar": "الاثنين"
+          },
+          {
+            "en": "Monday",
+            "ar": "الاثنين"
+          },
+          {
+            "en": "Monday",
+            "ar": "الاثنين"
+          },
+          {
+            "en": "Monday",
+            "ar": "الاثنين"
+          },
+          {
+            "en": "Wednesday",
+            "ar": "الأربعاء"
+          }
+        ]
+      ],
+      "caption": {
+        "en": "100 = 14 × 7 + 2, so 100 days ahead is 2 days after Monday.",
+        "ar": "١٠٠ = ١٤ × ٧ + ٢، لذا بعد ١٠٠ يوم نصل إلى يومين بعد الاثنين."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Arithmetic that \"wraps around\" like days of the week or a clock is **modular arithmetic**. It keeps numbers small, which is why computers use it for check digits, calendars and encryption.",
+        "ar": "الحساب الذي «يلتف» مثل أيام الأسبوع أو الساعة هو **الحساب المعياري**. وهو يُبقي الأعداد صغيرة، ولهذا تستخدمه الحواسيب في أرقام التحقق والتقاويم والتشفير."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Arithmetic that wraps around",
+        "ar": "حساب يلتف حول نفسه"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "On a 12-hour clock, numbers wrap around: after 12 comes 1 again. So $10 + 5$ lands on 3. Only the **remainder** after dividing by 12 matters. Days of the week work the same way with 7.",
+        "ar": "على ساعة من ١٢ ساعة تلتف الأعداد: بعد ١٢ يأتي ١ مجدداً. لذا فإن $10 + 5$ يصل إلى ٣. المهم فقط **الباقي** بعد القسمة على ١٢. وأيام الأسبوع تعمل بالطريقة نفسها مع ٧."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "$a ≡ b \\pmod{n}$ (\"$a$ is congruent to $b$ modulo $n$\") means $a$ and $b$ leave the same remainder when divided by $n$, i.e. $n$ divides $a − b$.",
+        "ar": "$a ≡ b \\pmod{n}$ (أي «$a$ يطابق $b$ بمقياس $n$») تعني أن $a$ و $b$ يتركان الباقي نفسه عند القسمة على $n$، أي أن $n$ يقسم $a − b$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        36
+      ],
+      "yr": [
+        0,
+        13
+      ],
+      "xstep": 6,
+      "ystep": 3,
+      "curves": [
+        {
+          "f": "x%12",
+          "color": "#b45309",
+          "label": {
+            "en": "hour on the clock",
+            "ar": "الساعة على المينا"
+          },
+          "lx": 30
+        }
+      ],
+      "points": [
+        {
+          "x": 15,
+          "y": 3,
+          "label": "15 ≡ 3 (mod 12)"
+        },
+        {
+          "x": 27,
+          "y": 3,
+          "label": "27 ≡ 3",
+          "dy": 18
+        }
+      ],
+      "caption": {
+        "en": "Counting hours forever, the clock only shows 0 to 11: every 12 it wraps back to 0. Numbers with the same remainder land on the same hour.",
+        "ar": "مهما عددنا الساعات، تُظهر الساعة من 0 إلى 11 فقط: كل 12 تعود إلى 0. والأعداد ذات الباقي نفسه تقع على الساعة نفسها."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "15 ≡ 3 (mod 12)        if a ≡ b and c ≡ d (mod n), then a + c ≡ b + d and ac ≡ bd"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Write $a = b + kn$. Adding or multiplying only adds more multiples of $n$, which do not change the remainder. So we may reduce numbers at any stage of a calculation, which keeps them small. That is how computers handle enormous numbers in cryptography.",
+        "ar": "نكتب $a = b + kn$. الجمع أو الضرب يضيف فقط مضاعفات أخرى للعدد $n$، وهي لا تغيّر الباقي. لذا يمكننا اختصار الأعداد في أي مرحلة من الحساب فتبقى صغيرة. وهكذا تتعامل الحواسيب مع أعداد ضخمة في التشفير."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "What day is it in 100 days?",
+        "ar": "ما اليوم بعد ١٠٠ يوم؟"
+      },
+      "steps": [
+        {
+          "en": "Today is Monday. $100 = 14 × 7 + 2$, so $100 ≡ 2 \\pmod{7}$.",
+          "ar": "اليوم الاثنين. $100 = 14 × 7 + 2$، إذن $100 ≡ 2 \\pmod{7}$."
+        },
+        {
+          "en": "Two days after Monday: Wednesday.",
+          "ar": "بعد الاثنين بيومين: الأربعاء."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Last digit of $7^{20}$",
+        "ar": "آحاد العدد $7^{20}$"
+      },
+      "steps": [
+        {
+          "en": "Work mod 10: $7, 49 ≡ 9, 63 ≡ 3, 21 ≡ 1$, then the pattern repeats every 4.",
+          "ar": "نعمل بمقياس ١٠: $7$ و $49 ≡ 9$ و $63 ≡ 3$ و $21 ≡ 1$، ثم يتكرر النمط كل ٤."
+        },
+        {
+          "en": "$20$ is a multiple of 4, so $7^{20} ≡ 1$: the last digit is 1.",
+          "ar": "$20$ مضاعف للعدد ٤، إذن $7^{20} ≡ 1$: رقم الآحاد ١."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "You can always divide in modular arithmetic: $2x ≡ 2 \\pmod{4}$ means $x ≡ 1$.",
+        "ar": "يمكن القسمة دائماً في الحساب المعياري: $2x ≡ 2 \\pmod{4}$ تعني $x ≡ 1$."
+      },
+      "right": {
+        "en": "$x = 3$ also works: $6 ≡ 2 \\pmod{4}$.",
+        "ar": "$x = 3$ تحقق المعادلة أيضاً: $6 ≡ 2 \\pmod{4}$."
+      },
+      "why": {
+        "en": "Division is only safe by numbers that share no factor with the modulus.",
+        "ar": "القسمة آمنة فقط على أعداد ليس بينها وبين المقياس عامل مشترك."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Calendars",
+            "ar": "التقاويم"
+          },
+          "text": {
+            "en": "Day-of-the-week calculations use arithmetic mod 7.",
+            "ar": "حسابات أيام الأسبوع تستخدم الحساب بمقياس ٧."
+          }
+        },
+        {
+          "title": {
+            "en": "ISBN and IBAN",
+            "ar": "أرقام الكتب والحسابات المصرفية"
+          },
+          "text": {
+            "en": "Check digits are computed mod 11 or mod 97 to detect typing mistakes.",
+            "ar": "تُحسب أرقام التحقق بمقياس ١١ أو ٩٧ لاكتشاف أخطاء الإدخال."
+          }
+        },
+        {
+          "title": {
+            "en": "Security",
+            "ar": "الأمن"
+          },
+          "text": {
+            "en": "Internet encryption performs huge modular calculations.",
+            "ar": "تشفير الإنترنت يجري حسابات معيارية ضخمة."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Carl Friedrich Gauss introduced the congruence notation in his Disquisitiones Arithmeticae (1801), turning remainder arithmetic into a systematic theory.",
+        "ar": "أدخل كارل فريدريش غاوس رمز التطابق في كتابه «بحوث حسابية» (١٨٠١)، فحوّل حساب البواقي إلى نظرية منهجية."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "$17 \\bmod 5 = ?$",
+        "ar": "$17 \\bmod 5 = ?$"
+      },
+      "options": [
+        "2",
+        "3",
+        "5",
+        "12"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "$17 = 3 × 5 + 2$.",
+        "ar": "$17 = 3 × 5 + 2$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "It is 9:00 now. What hour (1–12) will a 12-hour clock show after 50 hours?",
+        "ar": "الساعة الآن ٩:٠٠. ما الساعة (١–١٢) التي ستظهر على ساعة من ١٢ ساعة بعد ٥٠ ساعة؟"
+      },
+      "answer": 11,
+      "tol": 0,
+      "solution": {
+        "en": "$9 + 50 = 59 = 4 × 12 + 11$, so 11 o'clock.",
+        "ar": "$9 + 50 = 59 = 4 × 12 + 11$، إذن الساعة ١١."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find the least nonnegative remainder of −7 modulo 4.",
+        "ar": "أوجد أصغر باقٍ غير سالب للعدد −٧ بترديد ٤."
+      },
+      "answer": 1,
+      "tol": 0,
+      "solution": {
+        "en": "Adding 8 gives 1 without changing the residue class.",
+        "ar": "إضافة ٨ تعطي ١ مع بقاء فئة الباقي."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Modular arithmetic keeps only remainders.",
+          "ar": "الحساب المعياري يحتفظ بالبواقي فقط."
+        },
+        {
+          "en": "You can add and multiply, reducing at any step.",
+          "ar": "يمكنك الجمع والضرب مع الاختصار في أي خطوة."
+        },
+        {
+          "en": "Used in calendars, check digits and encryption.",
+          "ar": "يُستخدم في التقاويم وأرقام التحقق والتشفير."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "Wikipedia: Modular arithmetic",
+      "url": "https://en.wikipedia.org/wiki/Modular_arithmetic",
+      "note": {
+        "en": "definitions, properties and applications",
+        "ar": "التعريفات والخصائص والتطبيقات"
+      }
+    },
+    {
+      "title": "MacTutor: Carl Friedrich Gauss",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/",
+      "note": {
+        "en": "congruence notation",
+        "ar": "رمز التطابق"
+      }
+    },
+    {
+      "title": "NRICH (University of Cambridge)",
+      "url": "https://nrich.maths.org/",
+      "note": {
+        "en": "number theory puzzles",
+        "ar": "ألغاز في نظرية الأعداد"
+      }
+    }
+  ],
+  "definition": {
+    "en": "Modular arithmetic groups integers by the remainder they leave when divided by a fixed positive integer.",
+    "ar": "الحساب بترديد عدد يجمع الأعداد الصحيحة التي تعطي الباقي نفسه عند قسمتها على عدد صحيح موجب ثابت."
+  }
+}

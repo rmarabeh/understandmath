@@ -1,0 +1,435 @@
+{
+  "slug": "place-value",
+  "difficulty": "foundation",
+  "topic": 0,
+  "prereq": [],
+  "related": [
+    "fractions",
+    "powers-roots"
+  ],
+  "title": {
+    "en": "Counting and place value",
+    "ar": "العد والقيمة المنزلية"
+  },
+  "question": {
+    "en": "How can just ten digits write every whole number there is?",
+    "ar": "كيف تكفي عشرة أرقام فقط لكتابة كل عدد صحيح؟"
+  },
+  "objectives": [
+    {
+      "en": "Explain what each position in a number is worth.",
+      "ar": "تفسير قيمة كل منزلة في العدد."
+    },
+    {
+      "en": "Write a number in expanded form.",
+      "ar": "كتابة العدد بالصورة الموسّعة."
+    },
+    {
+      "en": "Understand the role of zero as a placeholder.",
+      "ar": "فهم دور الصفر حافظاً للمنزلة."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Packing oranges",
+        "ar": "تعبئة البرتقال"
+      },
+      "text": {
+        "en": "A farm packs oranges into bags of 10, and every 10 bags go into a crate. Today they picked 347 oranges. Instead of counting 347 single fruits, the packers count **3 crates, 4 bags and 7 loose oranges**.",
+        "ar": "تعبّئ مزرعة البرتقال في أكياس سعة كل منها ١٠، وكل ١٠ أكياس توضع في صندوق. قطفوا اليوم ٣٤٧ برتقالة. وبدلاً من عدّ ٣٤٧ ثمرة منفردة يعدّ العمال **٣ صناديق و٤ أكياس و٧ برتقالات منفردة**."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "orange-groups",
+      "dur": 1800,
+      "caption": {
+        "en": "The same 347 oranges, grouped as 3 crates of 100, 4 bags of 10, and 7 loose oranges.",
+        "ar": "البرتقالات الـ٣٤٧ نفسها، مجمّعة في ٣ صناديق من مئة، و٤ أكياس من عشرة، و٧ برتقالات منفردة."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Unit",
+          "ar": "الوحدة"
+        },
+        {
+          "en": "Oranges in one",
+          "ar": "عدد البرتقال فيها"
+        },
+        {
+          "en": "How many",
+          "ar": "كم منها"
+        },
+        {
+          "en": "Oranges",
+          "ar": "البرتقال"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "crate (hundreds)",
+            "ar": "صندوق (مئات)"
+          },
+          "100",
+          "3",
+          "300"
+        ],
+        [
+          {
+            "en": "bag (tens)",
+            "ar": "كيس (عشرات)"
+          },
+          "10",
+          "4",
+          "40"
+        ],
+        [
+          {
+            "en": "loose (ones)",
+            "ar": "منفردة (آحاد)"
+          },
+          "1",
+          "7",
+          "7"
+        ],
+        [
+          {
+            "en": "total",
+            "ar": "المجموع"
+          },
+          "",
+          "",
+          "347"
+        ]
+      ],
+      "caption": {
+        "en": "The digits 3, 4, 7 are simply the counts of crates, bags and loose oranges.",
+        "ar": "الأرقام ٣ و٤ و٧ هي ببساطة أعداد الصناديق والأكياس والبرتقالات المنفردة."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Writing 347 is a short way of saying \"3 hundreds, 4 tens, 7 ones\". The **position** of each digit tells you the size of the group it counts. This is why we only need ten symbols.",
+        "ar": "كتابة ٣٤٧ طريقة مختصرة لقول «٣ مئات و٤ عشرات و٧ آحاد». و**موضع** كل رقم يخبرك بحجم المجموعة التي يعدّها، ولهذا نحتاج إلى عشرة رموز فقط."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 300,
+      "items": [
+        {
+          "label": {
+            "en": "3 crates",
+            "ar": "٣ صناديق"
+          },
+          "value": 300
+        },
+        {
+          "label": {
+            "en": "4 bags",
+            "ar": "٤ أكياس"
+          },
+          "value": 40
+        },
+        {
+          "label": {
+            "en": "7 loose",
+            "ar": "٧ منفردة"
+          },
+          "value": 7
+        }
+      ],
+      "caption": {
+        "en": "3 hundreds + 4 tens + 7 ones = 347.",
+        "ar": "٣ مئات + ٤ عشرات + ٧ آحاد = ٣٤٧."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Bundling in tens",
+        "ar": "التجميع في عشرات"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Count sticks one by one and the pile soon becomes hard to read. Instead, tie every 10 sticks into a bundle, and every 10 bundles into a big bundle. Now 347 sticks are simply 3 big bundles, 4 bundles and 7 single sticks. Our number system does exactly this: **the position of a digit tells you the size of the bundle**.",
+        "ar": "إذا عددت أعواداً واحداً واحداً صار من الصعب قراءة الكومة. بدلاً من ذلك اربط كل ١٠ أعواد في حزمة، وكل ١٠ حزم في حزمة كبيرة. عندها يصبح ٣٤٧ عوداً ببساطة ٣ حزم كبيرة و٤ حزم و٧ أعواد منفردة. ونظامنا العددي يفعل ذلك تماماً: **منزلة الرقم تخبرك بحجم الحزمة**."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "matchstick-bundles",
+      "dur": 3700,
+      "caption": {
+        "en": "First, 27 loose matchsticks become two bundles of ten and seven ones. Next, ten bundles of ten become one bundle of a hundred.",
+        "ar": "أولاً تتحوّل ٢٧ عودَ كبريت منفرداً إلى حزمتين من عشرة و٧ آحاد. ثم تتجمّع عشر حزم من عشرة في حزمة واحدة من مئة."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "In the base-10 place-value system each position is worth 10 times the position to its right: ones, tens, hundreds, thousands and so on. A digit's value is the digit multiplied by the value of its place.",
+        "ar": "في نظام القيمة المنزلية العشري تساوي كل منزلة ١٠ أضعاف المنزلة التي على يمينها: آحاد، عشرات، مئات، آلاف، وهكذا. وقيمة الرقم تساوي الرقم مضروباً في قيمة منزلته."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "array",
+      "rows": 10,
+      "cols": 4,
+      "groups": 1,
+      "color": "#6366f1",
+      "label": {
+        "en": "4 rods of ten = 40",
+        "ar": "4 أعمدة من العشرات = 40"
+      },
+      "dur": 2200,
+      "caption": {
+        "en": "Bundling: ten ones make one rod of ten. The digit 4 in 47 counts rods, not single dots.",
+        "ar": "التجميع: عشر آحاد تكوّن عموداً واحداً من العشرات. والرقم 4 في 47 يعدّ الأعمدة لا النقاط المفردة."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "347 = 3 × 100 + 4 × 10 + 7 × 1"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Because each place is a power of 10, every whole number has exactly one way to be written: keep bundling until fewer than 10 of a size are left. **Zero** matters because it holds an empty place: 307 has no tens, and without the 0 it would read as 37.",
+        "ar": "لأن كل منزلة قوة من قوى العدد ١٠، فلكل عدد صحيح طريقة واحدة فقط لكتابته: نستمر في التجميع حتى يبقى أقل من ١٠ من كل حجم. و**الصفر** مهم لأنه يحفظ المنزلة الفارغة: العدد ٣٠٧ لا عشرات فيه، ودون الصفر سيُقرأ ٣٧."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Write 5,208 in expanded form",
+        "ar": "اكتب العدد ٥٢٠٨ بالصورة الموسّعة"
+      },
+      "steps": [
+        {
+          "en": "5 thousands, 2 hundreds, 0 tens, 8 ones.",
+          "ar": "٥ آلاف، و٢ مئات، و٠ عشرات، و٨ آحاد."
+        },
+        {
+          "en": "$5208 = 5 × 1000 + 2 × 100 + 0 × 10 + 8 × 1$.",
+          "ar": "$5208 = 5 × 1000 + 2 × 100 + 0 × 10 + 8 × 1$."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "▦",
+          "label": {
+            "en": "Thousands",
+            "ar": "الآلاف"
+          },
+          "value": "5 × 1000"
+        },
+        {
+          "icon": "▣",
+          "label": {
+            "en": "Hundreds",
+            "ar": "المئات"
+          },
+          "value": "2 × 100"
+        },
+        {
+          "icon": "▯",
+          "label": {
+            "en": "Tens",
+            "ar": "العشرات"
+          },
+          "value": "0 × 10"
+        },
+        {
+          "icon": "●",
+          "label": {
+            "en": "Ones",
+            "ar": "الآحاد"
+          },
+          "value": "8 × 1"
+        }
+      ],
+      "caption": {
+        "en": "Each digit counts groups of its own size. The zero holds the tens place in 5,208.",
+        "ar": "يعدّ كل رقم مجموعات بحجم منزلته. يحفظ الصفر منزلة العشرات في ٥٢٠٨."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "\"Three hundred and five\" is written 3005.",
+        "ar": "«ثلاثمئة وخمسة» تُكتب ٣٠٠٥."
+      },
+      "right": {
+        "en": "It is 305: 3 hundreds, 0 tens, 5 ones.",
+        "ar": "تُكتب ٣٠٥: ٣ مئات، و٠ عشرات، و٥ آحاد."
+      },
+      "why": {
+        "en": "Write the digit for each place, not the words one after another.",
+        "ar": "اكتب رقماً واحداً لكل منزلة، لا الكلمات متتابعة."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Money",
+            "ar": "النقود"
+          },
+          "text": {
+            "en": "Notes of 1, 10 and 100 follow the same bundling idea.",
+            "ar": "أوراق النقد من فئة ١ و١٠ و١٠٠ تتبع فكرة التجميع نفسها."
+          }
+        },
+        {
+          "title": {
+            "en": "Computers",
+            "ar": "الحاسوب"
+          },
+          "text": {
+            "en": "Computers use base 2: each place is worth twice the one to its right.",
+            "ar": "يستخدم الحاسوب النظام الثنائي: كل منزلة تساوي ضعف التي على يمينها."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "The decimal place-value system with a symbol for zero developed in India; Brahmagupta (628 CE) treated zero as a number. Al-Khwarizmi's book on Hindu numerals (9th century) carried the system to the Arabic-speaking world, and Fibonacci's Liber Abaci (1202) promoted it in Europe, which is why the digits are often called Hindu–Arabic numerals.",
+        "ar": "نشأ نظام القيمة المنزلية العشري مع رمز للصفر في الهند، وعامل براهماغوبتا (٦٢٨م) الصفر عدداً. ونقل كتاب الخوارزمي في الحساب الهندي (القرن التاسع) هذا النظام إلى العالم الناطق بالعربية، وروّج له كتاب «ليبر أباتشي» لفيبوناتشي (١٢٠٢م) في أوروبا، ولذلك تُسمى الأرقام غالباً بالأرقام الهندية العربية."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What is the value of the digit 6 in 4,682?",
+        "ar": "ما قيمة الرقم ٦ في العدد ٤٦٨٢؟"
+      },
+      "options": [
+        "600",
+        "6",
+        "60",
+        "6000"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "6 is in the hundreds place, so it is worth $6 × 100 = 600$.",
+        "ar": "الرقم ٦ في منزلة المئات، فقيمته $6 × 100 = 600$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Write the number with 7 thousands, 0 hundreds, 4 tens and 9 ones.",
+        "ar": "اكتب العدد المكوّن من ٧ آلاف و٠ مئات و٤ عشرات و٩ آحاد."
+      },
+      "answer": 7049,
+      "tol": 0,
+      "solution": {
+        "en": "$7000 + 40 + 9 = 7049$.",
+        "ar": "$7000 + 40 + 9 = 7049$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Move the 6 in 682 one place left by multiplying the number by 10. What is the value of 6 now?",
+        "ar": "اضرب ٦٨٢ في ١٠ لينتقل الرقم ٦ منزلة إلى اليسار. ما قيمته الآن؟"
+      },
+      "answer": 6000,
+      "tol": 0,
+      "solution": {
+        "en": "It moves from the hundreds place to the thousands place.",
+        "ar": "انتقل من منزلة المئات إلى منزلة الآلاف."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Each place is worth 10 times the place to its right.",
+          "ar": "كل منزلة تساوي ١٠ أضعاف المنزلة التي على يمينها."
+        },
+        {
+          "en": "A digit's value = digit × place value.",
+          "ar": "قيمة الرقم = الرقم × قيمة المنزلة."
+        },
+        {
+          "en": "Zero keeps empty places so the other digits stay in position.",
+          "ar": "الصفر يحفظ المنازل الفارغة فتبقى الأرقام الأخرى في مواضعها."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Prealgebra 2e, Section 1.1: Introduction to Whole Numbers",
+      "url": "https://openstax.org/books/prealgebra-2e/pages/1-1-introduction-to-whole-numbers",
+      "note": {
+        "en": "place value charts and rounding",
+        "ar": "جداول القيمة المنزلية والتقريب"
+      }
+    },
+    {
+      "title": "Math is Fun: Place Value",
+      "url": "https://www.mathsisfun.com/place-value.html",
+      "note": {
+        "en": "simple pictures of each place",
+        "ar": "صور بسيطة لكل منزلة"
+      }
+    },
+    {
+      "title": "MacTutor: Indian numerals",
+      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Indian_numerals/",
+      "note": {
+        "en": "how our digits developed",
+        "ar": "كيف تطورت أرقامنا"
+      }
+    },
+    {
+      "title": "Estimation 180",
+      "url": "https://estimation180.com/",
+      "note": {
+        "en": "daily estimation challenges for number sense",
+        "ar": "تحديات تقدير يومية لتنمية الحس العددي"
+      }
+    },
+    {
+      "title": "Mathigon Polypad",
+      "url": "https://polypad.amplify.com/",
+      "note": {
+        "en": "virtual manipulatives for fractions and numbers",
+        "ar": "أدوات افتراضية للكسور والأعداد"
+      }
+    }
+  ],
+  "definition": {
+    "en": "Place value tells what a digit is worth from its position. In base ten, a place is worth ten times the place immediately to its right.",
+    "ar": "القيمة المنزلية هي قيمة الرقم بحسب موقعه. في النظام العشري، قيمة كل منزلة تساوي عشرة أمثال قيمة المنزلة التي على يمينها مباشرة."
+  }
+}

@@ -1,0 +1,537 @@
+{
+  "slug": "series",
+  "difficulty": "intermediate",
+  "topic": 7,
+  "prereq": [
+    "sequences-recursion"
+  ],
+  "related": [
+    "real-analysis",
+    "visual-proofs",
+    "exponential-logarithmic"
+  ],
+  "title": {
+    "en": "Series: adding up a sequence",
+    "ar": "المتسلسلات: جمع حدود المتتالية"
+  },
+  "question": {
+    "en": "How can you add 1 + 2 + 3 + … + 100 in seconds, and can infinitely many numbers add up to something finite?",
+    "ar": "كيف تجمع ١ + ٢ + ٣ + … + ١٠٠ في ثوانٍ؟ وهل يمكن لعدد لا نهائي من الأعداد أن يكون مجموعها منتهياً؟"
+  },
+  "objectives": [
+    {
+      "en": "Tell a sequence (a list) from a series (a sum).",
+      "ar": "التمييز بين المتتالية (قائمة) والمتسلسلة (مجموع)."
+    },
+    {
+      "en": "Sum arithmetic and geometric series with formulas.",
+      "ar": "جمع المتسلسلات الحسابية والهندسية بالصيغ."
+    },
+    {
+      "en": "Understand when an infinite geometric series has a finite sum.",
+      "ar": "فهم متى يكون للمتسلسلة الهندسية اللانهائية مجموع منتهٍ."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Saving a little more each week",
+        "ar": "ادخار مبلغ أكبر قليلاً كل أسبوع"
+      },
+      "text": {
+        "en": "You save 10 in week 1, 20 in week 2, 30 in week 3, and so on, adding 10 more each week. The amounts form a **sequence**. The question \"how much have I saved after 12 weeks?\" asks for their **sum**: a **series**.",
+        "ar": "تدّخر ١٠ في الأسبوع الأول، و٢٠ في الثاني، و٣٠ في الثالث، وهكذا، بزيادة ١٠ كل أسبوع. المبالغ تكوّن **متتالية**. أما سؤال «كم ادّخرت بعد ١٢ أسبوعاً؟» فيطلب **مجموعها**: أي **متسلسلة**."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "💰",
+          "label": {
+            "en": "Week 1",
+            "ar": "الأسبوع الأول"
+          },
+          "value": "10"
+        },
+        {
+          "icon": "💰",
+          "label": {
+            "en": "Week 2",
+            "ar": "الأسبوع الثاني"
+          },
+          "value": "20"
+        },
+        {
+          "icon": "💰",
+          "label": {
+            "en": "Week 3",
+            "ar": "الأسبوع الثالث"
+          },
+          "value": "30"
+        }
+      ],
+      "caption": {
+        "en": "Week 1 (10), Week 2 (20), Week 3 (30).",
+        "ar": "الأسبوع الأول (10)، الأسبوع الثاني (20)، الأسبوع الثالث (30)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 780,
+      "items": [
+        {
+          "label": {
+            "en": "week 1",
+            "ar": "الأسبوع ١"
+          },
+          "value": 10
+        },
+        {
+          "label": {
+            "en": "week 3",
+            "ar": "الأسبوع ٣"
+          },
+          "value": 60
+        },
+        {
+          "label": {
+            "en": "week 6",
+            "ar": "الأسبوع ٦"
+          },
+          "value": 210
+        },
+        {
+          "label": {
+            "en": "week 9",
+            "ar": "الأسبوع ٩"
+          },
+          "value": 450
+        },
+        {
+          "label": {
+            "en": "week 12",
+            "ar": "الأسبوع ١٢"
+          },
+          "value": 780,
+          "color": "#e11d48"
+        }
+      ],
+      "caption": {
+        "en": "The running total grows faster and faster because each week's amount grows.",
+        "ar": "المجموع التراكمي يزداد بسرعة متزايدة لأن مبلغ كل أسبوع يزداد."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Week",
+          "ar": "الأسبوع"
+        },
+        "1",
+        "2",
+        "3",
+        "4",
+        "…",
+        "12"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Saved this week",
+            "ar": "المدّخر هذا الأسبوع"
+          },
+          "10",
+          "20",
+          "30",
+          "40",
+          "…",
+          "120"
+        ],
+        [
+          {
+            "en": "Total so far",
+            "ar": "المجموع حتى الآن"
+          },
+          "10",
+          "30",
+          "60",
+          "100",
+          "…",
+          "780"
+        ]
+      ],
+      "caption": {
+        "en": "The second row is the sequence; the last row is the running series.",
+        "ar": "الصف الثاني هو المتتالية، والصف الأخير هو المتسلسلة التراكمية."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Adding 12 numbers one by one is fine; adding 1000 is not. The trick: pair the first and last weeks (10 + 120 = 130), the second and second-to-last (20 + 110 = 130), and so on. There are 6 such pairs, so the total is $6 × 130 = 780$.",
+        "ar": "جمع ١٢ عدداً واحداً تلو الآخر ممكن، لكن جمع ١٠٠٠ عدد ليس كذلك. والحيلة: اجمع الأسبوع الأول مع الأخير (١٠ + ١٢٠ = ١٣٠)، والثاني مع ما قبل الأخير (٢٠ + ١١٠ = ١٣٠)، وهكذا. هناك ٦ أزواج من هذا النوع، فالمجموع $6 × 130 = 780$."
+      }
+    },
+    {
+      "t": "key",
+      "text": {
+        "en": "A sequence is a list; a series is what you get when you add the list up.",
+        "ar": "المتتالية قائمة، والمتسلسلة هي ما تحصل عليه عندما تجمع حدود القائمة."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "**Arithmetic series** (add a constant each time): $S_n = [[n(a_1 + a_n)|2]]$. **Geometric series** (multiply by $r$ each time): $S_n = a_1 [[1 − r^n|1 − r]]$. If $|r| < 1$, the infinite geometric series adds up to $S = [[a_1|1 − r]]$.",
+        "ar": "**المتسلسلة الحسابية** (نضيف ثابتاً كل مرة): $S_n = [[n(a_1 + a_n)|2]]$. **المتسلسلة الهندسية** (نضرب في $r$ كل مرة): $S_n = a_1 [[1 − r^n|1 − r]]$. وإذا كان $|r| < 1$ فإن مجموع المتسلسلة الهندسية اللانهائية $S = [[a_1|1 − r]]$."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "1 + 2 + ⋯ + n = [[n(n + 1)|2]]        [[1|2]] + [[1|4]] + [[1|8]] + ⋯ = 1"
+    },
+    {
+      "t": "visual",
+      "kind": "bars",
+      "rows": [
+        {
+          "n": 2,
+          "k": 1,
+          "label": "1/2"
+        },
+        {
+          "n": 4,
+          "k": 3,
+          "label": "3/4"
+        },
+        {
+          "n": 8,
+          "k": 7,
+          "label": "7/8"
+        },
+        {
+          "n": 16,
+          "k": 15,
+          "label": "15/16"
+        }
+      ],
+      "caption": {
+        "en": "$[[1|2]] + [[1|4]] + [[1|8]] + ⋯$: each new piece fills half of the gap that is left, so the total creeps up to exactly 1.",
+        "ar": "$[[1|2]] + [[1|4]] + [[1|8]] + ⋯$: كل جزء جديد يملأ نصف الفجوة المتبقية، فيقترب المجموع من ١ تماماً."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "For a geometric series, write $S = a + ar + ar^2 + ⋯ + ar^{n−1}$ and multiply by $r$: $rS = ar + ar^2 + ⋯ + ar^n$. Subtract: almost everything cancels, leaving $S − rS = a − ar^n$. When $|r| < 1$, $r^n$ shrinks towards 0, so the infinite sum is $[[a|1 − r]]$.",
+        "ar": "في المتسلسلة الهندسية اكتب $S = a + ar + ar^2 + ⋯ + ar^{n−1}$ واضرب في $r$: $rS = ar + ar^2 + ⋯ + ar^n$. اطرح: يُلغى كل شيء تقريباً، فيبقى $S − rS = a − ar^n$. وعندما يكون $|r| < 1$ يتناقص $r^n$ نحو الصفر، فيكون المجموع اللانهائي $[[a|1 − r]]$."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "$1 + 2 + 3 + ⋯ + 100$",
+        "ar": "$1 + 2 + 3 + ⋯ + 100$"
+      },
+      "steps": [
+        {
+          "en": "Pair the ends: $1 + 100 = 2 + 99 = ⋯ = 101$.",
+          "ar": "اجمع الطرفين: $1 + 100 = 2 + 99 = ⋯ = 101$."
+        },
+        {
+          "en": "There are 50 pairs: $50 × 101 = 5050$, which matches $[[100 × 101|2]]$.",
+          "ar": "هناك ٥٠ زوجاً: $50 × 101 = 5050$، وهذا يطابق $[[100 × 101|2]]$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "A bouncing ball",
+        "ar": "كرة ترتد"
+      },
+      "steps": [
+        {
+          "en": "A ball dropped from 10 m bounces back to half its height each time.",
+          "ar": "كرة تسقط من ارتفاع ١٠ م وترتد إلى نصف ارتفاعها في كل مرة."
+        },
+        {
+          "en": "Total distance $= 10 + 2 × (5 + 2.5 + 1.25 + ⋯) = 10 + 2 × [[5|1 − 0.5]] = 10 + 20 = 30$ m.",
+          "ar": "المسافة الكلية $= 10 + 2 × (5 + 2.5 + 1.25 + ⋯) = 10 + 2 × [[5|1 − 0.5]] = 10 + 20 = 30$ م."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "tip",
+      "text": {
+        "en": "An infinite series has a finite sum only if its terms shrink fast enough. Shrinking to 0 is not always enough: $1 + [[1|2]] + [[1|3]] + ⋯$ grows forever.",
+        "ar": "للمتسلسلة اللانهائية مجموع منتهٍ فقط إذا تناقصت حدودها بسرعة كافية. والتناقص نحو الصفر لا يكفي دائماً: $1 + [[1|2]] + [[1|3]] + ⋯$ تنمو بلا نهاية."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        8
+      ],
+      "yr": [
+        0,
+        1.2
+      ],
+      "xstep": 1,
+      "ystep": 0.25,
+      "curves": [
+        {
+          "f": "1",
+          "color": "#94a3b8",
+          "label": {
+            "en": "limit 1",
+            "ar": "النهاية 1"
+          },
+          "lx": 7,
+          "dash": true
+        },
+        {
+          "f": "1-0.5**floor(x)",
+          "color": "#6366f1"
+        }
+      ],
+      "points": [
+        {
+          "x": 1,
+          "y": 0.5,
+          "label": "0.5",
+          "dy": 18
+        },
+        {
+          "x": 2,
+          "y": 0.75,
+          "label": "0.75",
+          "dy": 18
+        },
+        {
+          "x": 3,
+          "y": 0.875,
+          "label": "0.875",
+          "dy": 18
+        },
+        {
+          "x": 4,
+          "y": 0.9375,
+          "label": "",
+          "dy": 18
+        },
+        {
+          "x": 5,
+          "y": 0.96875,
+          "label": "",
+          "dy": 18
+        },
+        {
+          "x": 6,
+          "y": 0.984375,
+          "label": "",
+          "dy": 18
+        },
+        {
+          "x": 7,
+          "y": 0.9921875,
+          "label": "",
+          "dy": 18
+        }
+      ],
+      "caption": {
+        "en": "$[[1|2]] + [[1|4]] + [[1|8]] + …$: each new term covers half of the gap that is left, so the sums climb towards 1 but never pass it.",
+        "ar": "$[[1|2]] + [[1|4]] + [[1|8]] + …$: كل حد جديد يغطي نصف الفجوة المتبقية، لذا تقترب المجاميع من 1 دون أن تتجاوزه."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$1 + 2 + ⋯ + 100 = 100 × 100 ÷ 2 = 5000$.",
+        "ar": "$1 + 2 + ⋯ + 100 = 100 × 100 ÷ 2 = 5000$."
+      },
+      "right": {
+        "en": "$[[100 × 101|2]] = 5050$.",
+        "ar": "$[[100 × 101|2]] = 5050$."
+      },
+      "why": {
+        "en": "Each pair adds to first + last = 101, not 100.",
+        "ar": "كل زوج مجموعه الأول + الأخير = ١٠١ لا ١٠٠."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Loans and savings",
+            "ar": "القروض والادخار"
+          },
+          "text": {
+            "en": "Regular payments with interest are geometric series; banks use the formula every day.",
+            "ar": "الدفعات المنتظمة مع الفائدة متسلسلات هندسية، وتستخدم المصارف الصيغة يومياً."
+          }
+        },
+        {
+          "title": {
+            "en": "Medicine",
+            "ar": "الطب"
+          },
+          "text": {
+            "en": "Repeated doses of a drug that decays build up to a level given by a geometric series.",
+            "ar": "الجرعات المتكررة من دواء يتحلل تتراكم إلى مستوى تعطيه متسلسلة هندسية."
+          }
+        },
+        {
+          "title": {
+            "en": "Computing",
+            "ar": "الحوسبة"
+          },
+          "text": {
+            "en": "Calculators evaluate functions like $\\sin x$ with series.",
+            "ar": "تحسب الآلات الحاسبة دوالَّ مثل $\\sin x$ بالمتسلسلات."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "legend",
+      "text": {
+        "en": "A famous story says the young Carl Friedrich Gauss added 1 to 100 instantly in school by pairing the numbers. The story is told in many versions and the details are uncertain, but the pairing method itself is much older.",
+        "ar": "تقول قصة شهيرة إن كارل فريدريش غاوس جمع الأعداد من ١ إلى ١٠٠ فوراً في المدرسة وهو صغير بتزويج الأعداد. وتُروى القصة بصيغ كثيرة وتفاصيلها غير مؤكدة، لكن طريقة التزويج نفسها أقدم بكثير."
+      }
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Archimedes summed a geometric series to find the area of a parabolic segment, and Indian mathematicians of the Kerala school (14th–16th centuries) found infinite series for π and trigonometric functions.",
+        "ar": "جمع أرخميدس متسلسلة هندسية لإيجاد مساحة القطعة المكافئة، ووجد رياضيو مدرسة كيرالا الهندية (القرون ١٤–١٦) متسلسلات لانهائية للعدد π والدوال المثلثية."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What is $3 + 6 + 12 + 24 + 48$?",
+        "ar": "ما قيمة $3 + 6 + 12 + 24 + 48$؟"
+      },
+      "options": [
+        "93",
+        "96",
+        "90",
+        "48"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Geometric with $a = 3$, $r = 2$, $n = 5$: $3 × [[2^5 − 1|2 − 1]] = 3 × 31 = 93$.",
+        "ar": "هندسية فيها $a = 3$ و $r = 2$ و $n = 5$: $3 × [[2^5 − 1|2 − 1]] = 3 × 31 = 93$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find $6 + 2 + [[2|3]] + [[2|9]] + ⋯$ (forever).",
+        "ar": "أوجد $6 + 2 + [[2|3]] + [[2|9]] + ⋯$ (إلى ما لا نهاية)."
+      },
+      "answer": 9,
+      "tol": 0.001,
+      "solution": {
+        "en": "$a = 6$, $r = [[1|3]]$: $S = [[6|1 − 1/3]] = 9$.",
+        "ar": "$a = 6$ و $r = [[1|3]]$: $S = [[6|1 − 1/3]] = 9$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find $8+4+2+1+…$ to infinity.",
+        "ar": "أوجد مجموع $8+4+2+1+…$ إلى ما لا نهاية."
+      },
+      "answer": 16,
+      "tol": 0,
+      "solution": {
+        "en": "The geometric ratio is $1/2$, so the infinite sum is $8/(1−1/2)=16$.",
+        "ar": "النسبة الهندسية $1/2$، لذا المجموع $8/(1−1/2)=16$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Series = the sum of a sequence's terms.",
+          "ar": "المتسلسلة = مجموع حدود المتتالية."
+        },
+        {
+          "en": "Arithmetic: pair the ends, $[[n(a_1 + a_n)|2]]$. Geometric: $a_1 [[1 − r^n|1 − r]]$.",
+          "ar": "الحسابية: زوّج الطرفين، $[[n(a_1 + a_n)|2]]$. الهندسية: $a_1 [[1 − r^n|1 − r]]$."
+        },
+        {
+          "en": "If $|r| < 1$ the infinite geometric series equals $[[a_1|1 − r]]$.",
+          "ar": "إذا كان $|r| < 1$ فالمتسلسلة الهندسية اللانهائية تساوي $[[a_1|1 − r]]$."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, College Algebra 2e, Section 9.4: Series and Their Notations",
+      "url": "https://openstax.org/books/college-algebra-2e/pages/9-4-series-and-their-notations",
+      "note": {
+        "en": "sigma notation, arithmetic and geometric series",
+        "ar": "رمز سيغما والمتسلسلات الحسابية والهندسية"
+      }
+    },
+    {
+      "title": "Math is Fun: Arithmetic Sequences and Sums",
+      "url": "https://www.mathsisfun.com/algebra/sequences-sums-arithmetic.html",
+      "note": {
+        "en": "the pairing idea with pictures",
+        "ar": "فكرة التزويج بالصور"
+      }
+    },
+    {
+      "title": "Math is Fun: Geometric Sequences and Sums",
+      "url": "https://www.mathsisfun.com/algebra/sequences-sums-geometric.html",
+      "note": {
+        "en": "including infinite sums",
+        "ar": "بما في ذلك المجاميع اللانهائية"
+      }
+    },
+    {
+      "title": "OpenStax, Calculus Volume 2, Section 5.2: Infinite Series",
+      "url": "https://openstax.org/books/calculus-volume-2/pages/5-2-infinite-series",
+      "note": {
+        "en": "convergence for the curious",
+        "ar": "التقارب لمن يريد التعمق"
+      }
+    },
+    {
+      "title": "MacTutor: Carl Friedrich Gauss",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Gauss/",
+      "note": {
+        "en": "life and the famous anecdote",
+        "ar": "السيرة والقصة الشهيرة"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A series is a sum of terms of a sequence. An infinite series has a finite sum when the totals of its first terms approach a finite limit.",
+    "ar": "المتسلسلة مجموع حدود متتالية. ويكون للمتسلسلة اللانهائية مجموع منتهٍ إذا اقتربت مجاميع حدودها الأولى من نهاية منتهية."
+  }
+}

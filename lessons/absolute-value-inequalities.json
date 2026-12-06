@@ -1,0 +1,578 @@
+{
+  "slug": "absolute-value-inequalities",
+  "difficulty": "intermediate",
+  "topic": 1,
+  "prereq": [
+    "absolute-value-equations",
+    "inequalities"
+  ],
+  "related": [
+    "absolute-value",
+    "inequalities",
+    "optimization"
+  ],
+  "title": {
+    "en": "Absolute value inequalities",
+    "ar": "متباينات القيمة المطلقة"
+  },
+  "question": {
+    "en": "Which numbers are less than 3 units from 2, and which are more than 3 units away? When is the answer \"nothing at all\" or \"every number\"?",
+    "ar": "ما الأعداد التي تبعد أقل من 3 وحدات عن 2، وما التي تبعد أكثر من 3؟ ومتى يكون الجواب «لا شيء» أو «كل الأعداد»؟"
+  },
+  "objectives": [
+    {
+      "en": "Read |x − h| < r as \"within r of h\" and |x − h| > r as \"further than r from h\".",
+      "ar": "قراءة |x − h| < r على أنها «ضمن r من h»، و |x − h| > r على أنها «أبعد من r عن h»."
+    },
+    {
+      "en": "Write the solution as one interval (between) or two rays (outside).",
+      "ar": "كتابة الحل فترةً واحدة (بين) أو شعاعين (خارج)."
+    },
+    {
+      "en": "Explain the special cases: no solution and all real numbers.",
+      "ar": "تفسير الحالات الخاصة: لا حل، وجميع الأعداد الحقيقية."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Making bolts that fit",
+        "ar": "صناعة براغٍ مناسبة"
+      },
+      "text": {
+        "en": "A factory makes bolts that should be **50 mm** long. A bolt is accepted if it is within **0.2 mm** of 50 mm: $|L − 50| ≤ 0.2$. That means every length from 49.8 mm to 50.2 mm passes. A bolt is rejected if $|L − 50| > 0.2$: shorter than 49.8 or longer than 50.2. \"Within\" gives one block in the middle; \"further than\" gives two pieces at the ends.",
+        "ar": "يصنع مصنع براغي يجب أن يكون طولها **50 مم**. يُقبل البرغي إذا كان ضمن **0.2 مم** من 50 مم: $|L − 50| ≤ 0.2$. أي أن كل طول من 49.8 مم إلى 50.2 مم مقبول. ويُرفض البرغي إذا كان $|L − 50| > 0.2$: أقصر من 49.8 أو أطول من 50.2. «ضمن» تعطي قطعة واحدة في الوسط، و«أبعد من» تعطي قطعتين عند الطرفين."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🔩",
+          "label": {
+            "en": "Shortest accepted",
+            "ar": "أقصر طول مقبول"
+          },
+          "value": "49.8 mm"
+        },
+        {
+          "icon": "📏",
+          "label": {
+            "en": "Target length",
+            "ar": "الطول المستهدف"
+          },
+          "value": "50 mm"
+        },
+        {
+          "icon": "🔩",
+          "label": {
+            "en": "Longest accepted",
+            "ar": "أطول طول مقبول"
+          },
+          "value": "50.2 mm"
+        }
+      ],
+      "caption": {
+        "en": "Shortest accepted (49.8 mm), Target length (50 mm), Longest accepted (50.2 mm).",
+        "ar": "أقصر طول مقبول (49.8 mm)، الطول المستهدف (50 mm)، أطول طول مقبول (50.2 mm)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "numberline",
+      "min": -3,
+      "max": 7,
+      "step": 1,
+      "jumps": [
+        {
+          "from": 2,
+          "to": -1,
+          "label": {
+            "en": "within 3",
+            "ar": "ضمن 3"
+          },
+          "color": "#16a34a"
+        },
+        {
+          "from": 2,
+          "to": 5,
+          "label": {
+            "en": "within 3",
+            "ar": "ضمن 3"
+          },
+          "color": "#16a34a"
+        }
+      ],
+      "points": [
+        {
+          "v": 2,
+          "label": "h = 2",
+          "color": "#4f46e5"
+        }
+      ],
+      "caption": {
+        "en": "$|x − 2| < 3$: everything strictly between −1 and 5. $|x − 2| > 3$: everything beyond them.",
+        "ar": "$|x − 2| < 3$: كل ما يقع بين −1 و5 تماماً. $|x − 2| > 3$: كل ما يقع خارجهما."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Length L (mm)",
+          "ar": "الطول L (مم)"
+        },
+        "49.7",
+        "49.8",
+        "50.0",
+        "50.1",
+        "50.2",
+        "50.3"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Distance from 50",
+            "ar": "البعد عن 50"
+          },
+          "0.3",
+          "0.2",
+          "0",
+          "0.1",
+          "0.2",
+          "0.3"
+        ],
+        [
+          {
+            "en": "Accepted?",
+            "ar": "مقبول؟"
+          },
+          "✗",
+          "✓",
+          "✓",
+          "✓",
+          "✓",
+          "✗"
+        ]
+      ],
+      "caption": {
+        "en": "Accepted bolts form one interval around the target.",
+        "ar": "البراغي المقبولة تكوّن فترة واحدة حول القيمة المستهدفة."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "absineq"
+    },
+    {
+      "t": "key",
+      "text": {
+        "en": "Less than → **between** (one interval). Greater than → **outside** (two rays joined by \"or\").",
+        "ar": "أقل من ← **بين** (فترة واحدة). أكبر من ← **خارج** (شعاعان يربطهما «أو»)."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "For $r > 0$: $|A| < r$ means $−r < A < r$, and $|A| > r$ means $A < −r$ **or** $A > r$. The same holds with ≤ and ≥, including the endpoints. If $r ≤ 0$, look at the meaning first: some inequalities then have **no solution** and some are true for **all real numbers**.",
+        "ar": "عندما $r > 0$: $|A| < r$ تعني $−r < A < r$، و $|A| > r$ تعني $A < −r$ **أو** $A > r$. والأمر نفسه مع ≤ و ≥ مع شمول الطرفين. وإذا كان $r ≤ 0$ فانظر إلى المعنى أولاً: بعض المتباينات عندئذ **ليس لها حل**، وبعضها صحيح لـ**جميع الأعداد الحقيقية**."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "|x − 2| < 3  ⟺  −1 < x < 5          |x − 2| ≥ 3  ⟺  x ≤ −1  or  x ≥ 5"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "\"Less than 3 units from 2\" is a walk of up to 3 steps in either direction from 2, which fills the gap between −1 and 5: one connected piece. \"More than 3 units\" means you walked past −1 on the left or past 5 on the right; you cannot do both at once, so the two pieces are joined by **or**, never \"and\". On the graph, $|x − 2| < 3$ is where the V lies **below** the line $y = 3$, and $|x − 2| > 3$ is where it lies **above**.",
+        "ar": "«أقل من 3 وحدات عن 2» تعني السير حتى 3 خطوات في أي اتجاه من 2، وهذا يملأ الفجوة بين −1 و5: قطعة واحدة متصلة. و«أكثر من 3 وحدات» تعني أنك تجاوزت −1 يساراً أو تجاوزت 5 يميناً، ولا يمكن الأمران معاً، لذا تُربط القطعتان بـ**أو** لا بـ«و». وعلى المنحنى، $|x − 2| < 3$ حيث يقع V **تحت** الخط $y = 3$، و $|x − 2| > 3$ حيث يقع **فوقه**."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "When the answer is \"nothing\" or \"everything\"",
+        "ar": "عندما يكون الجواب «لا شيء» أو «كل شيء»"
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Inequality",
+          "ar": "المتباينة"
+        },
+        {
+          "en": "Meaning",
+          "ar": "المعنى"
+        },
+        {
+          "en": "Solution",
+          "ar": "الحل"
+        }
+      ],
+      "rows": [
+        [
+          "|x| < −2",
+          {
+            "en": "distance less than −2",
+            "ar": "مسافة أقل من −2"
+          },
+          {
+            "en": "no solution (∅)",
+            "ar": "لا حل (∅)"
+          }
+        ],
+        [
+          "|x| < 0",
+          {
+            "en": "distance less than 0",
+            "ar": "مسافة أقل من 0"
+          },
+          {
+            "en": "no solution (∅)",
+            "ar": "لا حل (∅)"
+          }
+        ],
+        [
+          "|x| ≤ 0",
+          {
+            "en": "distance at most 0",
+            "ar": "مسافة لا تزيد على 0"
+          },
+          {
+            "en": "only x = 0",
+            "ar": "x = 0 فقط"
+          }
+        ],
+        [
+          "|x| > −1",
+          {
+            "en": "distance more than −1",
+            "ar": "مسافة أكبر من −1"
+          },
+          {
+            "en": "all real numbers",
+            "ar": "جميع الأعداد الحقيقية"
+          }
+        ],
+        [
+          "|x| ≥ 0",
+          {
+            "en": "distance at least 0",
+            "ar": "مسافة لا تقل عن 0"
+          },
+          {
+            "en": "all real numbers",
+            "ar": "جميع الأعداد الحقيقية"
+          }
+        ],
+        [
+          "|x| > 0",
+          {
+            "en": "distance more than 0",
+            "ar": "مسافة أكبر من 0"
+          },
+          {
+            "en": "every x except 0",
+            "ar": "كل x ما عدا 0"
+          }
+        ]
+      ],
+      "caption": {
+        "en": "Every case follows from one fact: a distance is always 0 or more.",
+        "ar": "كل حالة تنتج من حقيقة واحدة: المسافة دائماً 0 أو أكثر."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Why? A distance can never be below 0, so asking for a distance **less than** a negative number (or less than 0) asks for the impossible: **no solution**. On the other hand, every distance is already 0 or more, so it is automatically **greater than** any negative number: the inequality is true for **all real numbers**. On the graph, the V never goes below the x-axis: a horizontal line $y = −2$ lies completely under it, so the V is never below the line (no solution) and always above it (all real numbers).",
+        "ar": "لماذا؟ المسافة لا تكون أقل من 0 أبداً، لذا فطلب مسافة **أقل من** عدد سالب (أو أقل من 0) طلب للمستحيل: **لا حل**. ومن جهة أخرى، كل مسافة هي أصلاً 0 أو أكثر، فهي تلقائياً **أكبر من** أي عدد سالب: المتباينة صحيحة لـ**جميع الأعداد الحقيقية**. وعلى المنحنى، لا ينزل V تحت محور x أبداً: الخط الأفقي $y = −2$ يقع كله تحته، فلا يكون V تحت الخط أبداً (لا حل) ويكون فوقه دائماً (جميع الأعداد الحقيقية)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 3,
+      "items": [
+        {
+          "label": "|x| < −2",
+          "value": 0,
+          "text": "∅",
+          "color": "#e11d48"
+        },
+        {
+          "label": "|x| ≤ 0",
+          "value": 1,
+          "text": "{0}",
+          "color": "#d97706"
+        },
+        {
+          "label": "|x| > 0",
+          "value": 2.6,
+          "text": {
+            "en": "all but 0",
+            "ar": "الكل ما عدا 0"
+          },
+          "color": "#0d9488"
+        },
+        {
+          "label": "|x| > −1",
+          "value": 3,
+          "text": "ℝ",
+          "color": "#16a34a"
+        }
+      ],
+      "caption": {
+        "en": "From nothing to everything: compare the right side with 0.",
+        "ar": "من لا شيء إلى كل شيء: قارن الطرف الأيمن بالصفر."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Between: $|2x − 1| ≤ 5$",
+        "ar": "بين: $|2x − 1| ≤ 5$"
+      },
+      "steps": [
+        {
+          "en": "Write as a double inequality: $−5 ≤ 2x − 1 ≤ 5$.",
+          "ar": "اكتبها متباينة مزدوجة: $−5 ≤ 2x − 1 ≤ 5$."
+        },
+        {
+          "en": "Add 1 to all three parts: $−4 ≤ 2x ≤ 6$. Divide by 2: $−2 ≤ x ≤ 3$, the interval $[−2, 3]$.",
+          "ar": "أضف 1 إلى الأجزاء الثلاثة: $−4 ≤ 2x ≤ 6$. اقسم على 2: $−2 ≤ x ≤ 3$، أي الفترة $[−2, 3]$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Outside: $|x + 4| > 2$",
+        "ar": "خارج: $|x + 4| > 2$"
+      },
+      "steps": [
+        {
+          "en": "The distance from $x$ to −4 is more than 2: $x + 4 < −2$ or $x + 4 > 2$.",
+          "ar": "البعد بين $x$ و −4 أكبر من 2: $x + 4 < −2$ أو $x + 4 > 2$."
+        },
+        {
+          "en": "$x < −6$ or $x > −2$, that is $(−∞, −6) ∪ (−2, ∞)$.",
+          "ar": "$x < −6$ أو $x > −2$، أي $(−∞, −6) ∪ (−2, ∞)$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Isolate first: $|x − 1| + 7 < 4$",
+        "ar": "اعزل أولاً: $|x − 1| + 7 < 4$"
+      },
+      "steps": [
+        {
+          "en": "Subtract 7: $|x − 1| < −3$.",
+          "ar": "اطرح 7: $|x − 1| < −3$."
+        },
+        {
+          "en": "A distance cannot be less than −3: **no solution**. (If it were $|x − 1| + 7 > 4$, it would become $|x − 1| > −3$: **all real numbers**.)",
+          "ar": "المسافة لا يمكن أن تكون أقل من −3: **لا حل**. (ولو كانت $|x − 1| + 7 > 4$ لأصبحت $|x − 1| > −3$: **جميع الأعداد الحقيقية**.)"
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$|x| > 3$ means $−3 > x > 3$.",
+        "ar": "$|x| > 3$ تعني $−3 > x > 3$."
+      },
+      "right": {
+        "en": "$x < −3$ **or** $x > 3$.",
+        "ar": "$x < −3$ **أو** $x > 3$."
+      },
+      "why": {
+        "en": "No number is both less than −3 and greater than 3. \"Outside\" answers are two separate pieces joined by \"or\".",
+        "ar": "لا يوجد عدد أصغر من −3 وأكبر من 3 معاً. وحلول «الخارج» قطعتان منفصلتان يربطهما «أو»."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$|x| > −1$, so $x < 1$ or $x > −1$... then solve as usual.",
+        "ar": "$|x| > −1$، إذن $x < 1$ أو $x > −1$... ثم الحل كالمعتاد."
+      },
+      "right": {
+        "en": "Stop and think: any distance is more than −1, so the answer is all real numbers.",
+        "ar": "توقف وفكّر: كل مسافة أكبر من −1، إذن الحل جميع الأعداد الحقيقية."
+      },
+      "why": {
+        "en": "The splitting rules are for $r > 0$. When the right side is 0 or negative, use the meaning (distance ≥ 0) instead.",
+        "ar": "قواعد التقسيم مخصصة لحالة $r > 0$. وعندما يكون الطرف الأيمن صفراً أو سالباً، استخدم المعنى (المسافة ≥ 0) بدلاً منها."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Manufacturing tolerance",
+            "ar": "السماحية في التصنيع"
+          },
+          "text": {
+            "en": "$|L − 50| ≤ 0.2$ describes every acceptable part in one line.",
+            "ar": "$|L − 50| ≤ 0.2$ تصف كل قطعة مقبولة في سطر واحد."
+          }
+        },
+        {
+          "title": {
+            "en": "Health",
+            "ar": "الصحة"
+          },
+          "text": {
+            "en": "Normal body temperature is roughly $|T − 37| ≤ 0.5$ °C; outside that range may be a sign of fever or cold.",
+            "ar": "درجة حرارة الجسم الطبيعية تقريباً $|T − 37| ≤ 0.5$ مئوية، وما خارج هذا النطاق قد يدل على حمّى أو برد."
+          }
+        },
+        {
+          "title": {
+            "en": "Polls and statistics",
+            "ar": "استطلاعات الرأي والإحصاء"
+          },
+          "text": {
+            "en": "\"52% with a margin of error of 3%\" means the true value p satisfies $|p − 52| ≤ 3$.",
+            "ar": "«52% بهامش خطأ 3%» تعني أن القيمة الحقيقية p تحقق $|p − 52| ≤ 3$."
+          }
+        }
+      ]
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What is the solution of $|x − 4| < 0$?",
+        "ar": "ما حل $|x − 4| < 0$؟"
+      },
+      "options": [
+        {
+          "en": "no solution",
+          "ar": "لا حل"
+        },
+        {
+          "en": "x = 4",
+          "ar": "x = 4"
+        },
+        {
+          "en": "all real numbers",
+          "ar": "جميع الأعداد الحقيقية"
+        },
+        {
+          "en": "x < 4",
+          "ar": "x < 4"
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "A distance can never be less than 0. (With ≤ the answer would be x = 4.)",
+        "ar": "المسافة لا يمكن أن تكون أقل من 0. (ومع ≤ يكون الحل x = 4.)"
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Which inequality is true for all real numbers?",
+        "ar": "أي متباينة صحيحة لجميع الأعداد الحقيقية؟"
+      },
+      "options": [
+        "$|x + 2| ≥ −5$",
+        "$|x + 2| ≤ −5$",
+        "$|x + 2| > 0$",
+        "$|x + 2| < 5$"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Every distance is at least 0, so it is certainly at least −5. ($|x + 2| > 0$ fails at $x = −2$.)",
+        "ar": "كل مسافة لا تقل عن 0، فهي بالتأكيد لا تقل عن −5. ($|x + 2| > 0$ لا تتحقق عند $x = −2$.)"
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "How many integers satisfy $|x − 1| ≤ 3$?",
+        "ar": "كم عدداً صحيحاً يحقق $|x − 1| ≤ 3$؟"
+      },
+      "answer": 7,
+      "tol": 0,
+      "solution": {
+        "en": "$−3 ≤ x − 1 ≤ 3$ gives $−2 ≤ x ≤ 4$: the integers −2, −1, 0, 1, 2, 3, 4.",
+        "ar": "$−3 ≤ x − 1 ≤ 3$ تعطي $−2 ≤ x ≤ 4$: الأعداد الصحيحة −2، −1، 0، 1، 2، 3، 4."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "$|x − h| < r$: within $r$ of $h$, one interval $(h − r, h + r)$.",
+          "ar": "$|x − h| < r$: ضمن $r$ من $h$، فترة واحدة $(h − r, h + r)$."
+        },
+        {
+          "en": "$|x − h| > r$: further than $r$, two rays joined by \"or\".",
+          "ar": "$|x − h| > r$: أبعد من $r$، شعاعان يربطهما «أو»."
+        },
+        {
+          "en": "Negative right side: \"less than\" → no solution; \"greater than\" → all real numbers.",
+          "ar": "طرف أيمن سالب: «أقل من» ← لا حل؛ «أكبر من» ← جميع الأعداد الحقيقية."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Intermediate Algebra 2e, Section 2.7: Solve Absolute Value Inequalities",
+      "url": "https://openstax.org/books/intermediate-algebra-2e/pages/2-7-solve-absolute-value-inequalities",
+      "note": {
+        "en": "\"less than\" and \"greater than\" cases, with number lines",
+        "ar": "حالتا «أقل من» و«أكبر من» مع خطوط الأعداد"
+      }
+    },
+    {
+      "title": "OpenStax, College Algebra 2e, Section 2.7: Linear Inequalities and Absolute Value Inequalities",
+      "url": "https://openstax.org/books/college-algebra-2e/pages/2-7-linear-inequalities-and-absolute-value-inequalities",
+      "note": {
+        "en": "interval notation and graphical solutions",
+        "ar": "رموز الفترات والحلول البيانية"
+      }
+    },
+    {
+      "title": "Math is Fun: Absolute Value in Algebra",
+      "url": "https://www.mathsisfun.com/algebra/absolute-value-solving.html",
+      "note": {
+        "en": "solving with the distance idea",
+        "ar": "الحل باستخدام فكرة المسافة"
+      }
+    },
+    {
+      "title": "GeoGebra Graphing Calculator",
+      "url": "https://www.geogebra.org/graphing",
+      "note": {
+        "en": "plot y = abs(x − 2) and y = 3; the V below the line is the solution of |x − 2| < 3",
+        "ar": "ارسم y = abs(x − 2) و y = 3؛ الجزء من V تحت الخط هو حل |x − 2| < 3"
+      }
+    }
+  ],
+  "definition": {
+    "en": "An absolute-value inequality compares a distance with a bound. For example, $|x-a|<r$ asks which numbers are less than distance $r$ from $a$.",
+    "ar": "متباينة القيمة المطلقة تقارن مسافة بحدّ معيّن. فمثلاً، $|x-a|<r$ تسأل عن الأعداد التي تبعد عن $a$ مسافة أقل من $r$."
+  }
+}

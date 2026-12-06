@@ -1,0 +1,660 @@
+{
+  "slug": "ratio-proportion",
+  "difficulty": "beginner",
+  "topic": 0,
+  "prereq": [
+    "fractions",
+    "percentages"
+  ],
+  "related": [
+    "linear-functions",
+    "right-triangle-ratios"
+  ],
+  "title": {
+    "en": "Ratio and proportion",
+    "ar": "النسبة والتناسب"
+  },
+  "question": {
+    "en": "How do you scale a recipe, read a map or mix paint so that it always comes out the same?",
+    "ar": "كيف تكبّر وصفة أو تقرأ خريطة أو تمزج طلاءً بحيث تأتي النتيجة دائماً كما هي؟"
+  },
+  "objectives": [
+    {
+      "en": "Read and simplify ratios like 2 : 3.",
+      "ar": "قراءة النسب مثل ٢ : ٣ وتبسيطها."
+    },
+    {
+      "en": "Solve proportions by scaling or cross-multiplying.",
+      "ar": "حل التناسبات بالتكبير أو بالضرب التبادلي."
+    },
+    {
+      "en": "Distinguish direct and inverse proportion using a constant quotient or product.",
+      "ar": "تمييز التناسب الطردي والعكسي بمقارنة خارج القسمة أو حاصل الضرب."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Making lemonade",
+        "ar": "صنع عصير الليمون"
+      },
+      "text": {
+        "en": "A lemonade recipe uses **2 cups of lemon juice for every 3 cups of water**. Make a bigger jug and you must keep the same **ratio**, 2 : 3, or it will taste too sour or too watery.",
+        "ar": "تستخدم وصفة عصير الليمون **كوبين من عصير الليمون لكل ٣ أكواب من الماء**. وإذا صنعت إبريقاً أكبر يجب أن تحافظ على **النسبة** نفسها، ٢ : ٣، وإلا صار حامضاً جداً أو مائياً جداً."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "lemonade-pour",
+      "dur": 3400,
+      "caption": {
+        "en": "Two cups of lemon juice and three cups of water fill the small pitcher. The larger pitcher uses four cups of juice and six of water. Both recipes have the ratio 2 : 3.",
+        "ar": "نملأ الإبريق الصغير بكوبين من عصير الليمون وثلاثة أكواب من الماء. وللإبريق الأكبر نستخدم أربعة أكواب من العصير وستة من الماء. النسبة في الوصفتين هي ٢ : ٣."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "bars",
+      "rows": [
+        {
+          "n": 5,
+          "k": 2,
+          "label": "2 : 3",
+          "color": "#f59e0b"
+        },
+        {
+          "n": 10,
+          "k": 4,
+          "label": "4 : 6",
+          "color": "#f59e0b"
+        },
+        {
+          "n": 15,
+          "k": 6,
+          "label": "6 : 9",
+          "color": "#f59e0b"
+        }
+      ],
+      "caption": {
+        "en": "Lemon (yellow) is always 2 parts out of every 5: the jugs look the same, only the pieces are smaller.",
+        "ar": "الليمون (بالأصفر) دائماً جزآن من كل ٥ أجزاء: الأباريق تبدو متشابهة، وإنما الأجزاء أصغر."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Jugs",
+          "ar": "الأباريق"
+        },
+        {
+          "en": "Lemon juice (cups)",
+          "ar": "عصير الليمون (أكواب)"
+        },
+        {
+          "en": "Water (cups)",
+          "ar": "الماء (أكواب)"
+        },
+        {
+          "en": "Ratio",
+          "ar": "النسبة"
+        }
+      ],
+      "rows": [
+        [
+          "1",
+          "2",
+          "3",
+          "2 : 3"
+        ],
+        [
+          "2",
+          "4",
+          "6",
+          "4 : 6 = 2 : 3"
+        ],
+        [
+          "3",
+          "6",
+          "9",
+          "6 : 9 = 2 : 3"
+        ],
+        [
+          "5",
+          "10",
+          "15",
+          "10 : 15 = 2 : 3"
+        ]
+      ],
+      "caption": {
+        "en": "Multiply both parts by the same number and the taste stays the same.",
+        "ar": "اضرب الجزأين في العدد نفسه فيبقى الطعم كما هو."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Every row is the same mixture, just more of it. Two equal ratios form a **proportion**: $[[2|3]] = [[6|9]]$. If you know three of the numbers, you can always find the fourth.",
+        "ar": "كل صف هو الخليط نفسه، لكن بكمية أكبر. والنسبتان المتساويتان تكوّنان **تناسباً**: $[[2|3]] = [[6|9]]$. وإذا عرفت ثلاثة من الأعداد يمكنك دائماً إيجاد الرابع."
+      }
+    },
+    {
+      "t": "key",
+      "text": {
+        "en": "A ratio compares parts. Equal ratios describe the same mixture.",
+        "ar": "النسبة تقارن بين أجزاء، والنسب المتساوية تصف الخليط نفسه."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "The **ratio** $a : b$ compares two quantities. A **proportion** is an equation $[[a|b]] = [[c|d]]$ between two ratios. Two quantities are in **direct proportion** if $y = kx$ for a constant $k$: doubling $x$ doubles $y$.",
+        "ar": "**النسبة** $a : b$ تقارن بين كميتين. و**التناسب** معادلة $[[a|b]] = [[c|d]]$ بين نسبتين. وتكون الكميتان في **تناسب طردي** إذا كان $y = kx$ لثابت $k$: مضاعفة $x$ تضاعف $y$."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "[[a|b]] = [[c|d]]   ⇔   a × d = b × c"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "A ratio is really a fraction, and equivalent fractions come from multiplying top and bottom by the same number. Cross-multiplying is a shortcut: multiply both sides of $[[a|b]] = [[c|d]]$ by $b × d$ and you get $a × d = b × c$.",
+        "ar": "النسبة في الحقيقة كسر، والكسور المتكافئة تنتج من ضرب البسط والمقام في العدد نفسه. والضرب التبادلي اختصار: اضرب طرفي $[[a|b]] = [[c|d]]$ في $b × d$ فتحصل على $a × d = b × c$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        8
+      ],
+      "yr": [
+        0,
+        12
+      ],
+      "xstep": 1,
+      "ystep": 2,
+      "curves": [
+        {
+          "f": "1.5*x",
+          "color": "#6366f1",
+          "label": "y = 1.5x",
+          "lx": 6.6
+        }
+      ],
+      "points": [
+        {
+          "x": 2,
+          "y": 3,
+          "label": "(2, 3)"
+        },
+        {
+          "x": 4,
+          "y": 6,
+          "label": "(4, 6)"
+        },
+        {
+          "x": 6,
+          "y": 9,
+          "label": "(6, 9)"
+        }
+      ],
+      "caption": {
+        "en": "Proportional quantities lie on a straight line through 0: double one and the other doubles. Every point has the same ratio $y : x = 3 : 2$.",
+        "ar": "الكميات المتناسبة تقع على خط مستقيم يمر بالصفر: ضاعف إحداهما تتضاعف الأخرى. وكل نقطة لها النسبة نفسها $y : x = 3 : 2$."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Lemonade for a party: 21 cups of water",
+        "ar": "عصير لحفلة: ٢١ كوب ماء"
+      },
+      "steps": [
+        {
+          "en": "$[[2|3]] = [[x|21]]$.",
+          "ar": "$[[2|3]] = [[x|21]]$."
+        },
+        {
+          "en": "21 is $3 × 7$, so multiply the lemon too: $x = 2 × 7 = 14$ cups.",
+          "ar": "٢١ تساوي $3 × 7$، فنضرب الليمون أيضاً: $x = 2 × 7 = 14$ كوباً."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "bars",
+      "rows": [
+        {
+          "n": 5,
+          "k": 2,
+          "label": "2 : 3"
+        },
+        {
+          "n": 35,
+          "k": 14,
+          "label": "14 : 21"
+        }
+      ],
+      "caption": {
+        "en": "Multiply both amounts by seven. The shaded share stays two fifths of the whole pitcher.",
+        "ar": "اضرب الكميتين في سبعة. يبقى الجزء المظلّل خُمسَي الإبريق كله."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Reading a map",
+        "ar": "قراءة خريطة"
+      },
+      "steps": [
+        {
+          "en": "The scale is 1 : 50 000: 1 cm on the map is 50 000 cm = 500 m in reality.",
+          "ar": "المقياس ١ : ٥٠٠٠٠: كل ١ سم على الخريطة يساوي ٥٠٠٠٠ سم = ٥٠٠ م في الواقع."
+        },
+        {
+          "en": "Two towns 6 cm apart on the map are $6 × 500 = 3000$ m = 3 km apart.",
+          "ar": "بلدتان بينهما ٦ سم على الخريطة تفصلهما $6 × 500 = 3000$ م = ٣ كم."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "visual",
+      "kind": "barmodel",
+      "total": 35,
+      "parts": 5,
+      "shade": 2,
+      "partLabel": "7",
+      "totalLabel": {
+        "en": "35 cups in total",
+        "ar": "٣٥ كوباً في المجموع"
+      },
+      "shadeLabel": {
+        "en": "lemon: 2 parts = 14",
+        "ar": "الليمون: جزآن = ١٤"
+      },
+      "color": "#f59e0b",
+      "caption": {
+        "en": "Split 35 cups in the ratio 2 : 3: each of the 5 parts is 7 cups.",
+        "ar": "قسّم ٣٥ كوباً بنسبة ٢ : ٣: كل جزء من الأجزاء الخمسة ٧ أكواب."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Direct and inverse proportion",
+        "ar": "التناسب الطردي والعكسي"
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Relationship",
+          "ar": "العلاقة"
+        },
+        {
+          "en": "What stays constant?",
+          "ar": "ما الذي يبقى ثابتاً؟"
+        },
+        {
+          "en": "If x doubles",
+          "ar": "إذا تضاعف x"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Direct: $y = kx$",
+            "ar": "طردي: $y = kx$"
+          },
+          {
+            "en": "Quotient $[[y|x]] = k$",
+            "ar": "خارج القسمة $[[y|x]] = k$"
+          },
+          {
+            "en": "y doubles",
+            "ar": "يتضاعف y"
+          }
+        ],
+        [
+          {
+            "en": "Inverse: $y = [[k|x]]$",
+            "ar": "عكسي: $y = [[k|x]]$"
+          },
+          {
+            "en": "Product $xy = k$",
+            "ar": "حاصل الضرب $xy = k$"
+          },
+          {
+            "en": "y halves",
+            "ar": "يصبح y نصف قيمته"
+          }
+        ]
+      ],
+      "caption": {
+        "en": "Compare the two rules for positive quantities.",
+        "ar": "مقارنة بين نوعَي التناسب عندما تكون الكميتان موجبتين."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Direct proportion: buying oranges",
+        "ar": "تناسب طردي: شراء البرتقال"
+      },
+      "steps": [
+        {
+          "en": "At a fixed price per kilogram, 3 kg of oranges cost 18 riyals. What do 5 kg cost?",
+          "ar": "إذا كان سعر الكيلوغرام ثابتاً وكان ثمن ٣ كغ من البرتقال ١٨ ريالاً، فكم ثمن ٥ كغ؟"
+        },
+        {
+          "en": "Divide the cost by the weight to find the constant price: $18 ÷ 3 = 6$ riyals per kilogram.",
+          "ar": "اقسم الثمن على الوزن لإيجاد السعر الثابت: $18 ÷ 3 = 6$ ريالات لكل كيلوغرام."
+        },
+        {
+          "en": "Multiply the unit price by 5: $5 × 6 = 30$ riyals.",
+          "ar": "اضرب سعر الكيلوغرام في ٥: $5 × 6 = 30$ ريالاً."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        6
+      ],
+      "yr": [
+        0,
+        36
+      ],
+      "xstep": 1,
+      "ystep": 6,
+      "curves": [
+        {
+          "f": "6*x"
+        }
+      ],
+      "points": [
+        {
+          "x": 3,
+          "y": 18,
+          "label": "(3, 18)"
+        },
+        {
+          "x": 5,
+          "y": 30,
+          "label": "(5, 30)"
+        }
+      ],
+      "caption": {
+        "en": "The horizontal axis measures kilograms and the vertical axis measures riyals. Adding one kilogram adds six riyals.",
+        "ar": "يقيس المحور الأفقي الكيلوغرامات، والرأسي الريالات. كل كيلوغرام إضافي يزيد السعر ستة ريالات."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Inverse proportion: speed and travel time",
+        "ar": "تناسب عكسي: السرعة وزمن الرحلة"
+      },
+      "steps": [
+        {
+          "en": "A driver covers 240 km in 4 hours at 60 km/h. How long would the same trip take at 80 km/h?",
+          "ar": "قطع سائق ٢٤٠ كم في ٤ ساعات بسرعة ٦٠ كم/ساعة. كم تستغرق الرحلة نفسها بسرعة ٨٠ كم/ساعة؟"
+        },
+        {
+          "en": "Speed × time equals the fixed distance. Write $60 × 4 = 80 × t$.",
+          "ar": "حاصل ضرب السرعة في الزمن يساوي المسافة الثابتة. نكتب $60 × 4 = 80 × t$."
+        },
+        {
+          "en": "Divide the distance by the new speed: $t = 240 ÷ 80 = 3$ hours.",
+          "ar": "اقسم المسافة على السرعة الجديدة: $t = 240 ÷ 80 = 3$ ساعات."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 4,
+      "items": [
+        {
+          "label": "60 km/h",
+          "value": 4,
+          "text": "4 h"
+        },
+        {
+          "label": "80 km/h",
+          "value": 3,
+          "text": "3 h"
+        }
+      ],
+      "caption": {
+        "en": "Both trips are 240 km. The faster trip has the shorter time bar.",
+        "ar": "طول الرحلتين ٢٤٠ كم. شريط الزمن أقصر للرحلة ذات السرعة الأكبر."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Inverse proportion: sharing a fixed amount",
+        "ar": "تناسب عكسي: تقسيم كمية ثابتة"
+      },
+      "steps": [
+        {
+          "en": "Share 24 dates equally among 4 people. Each receives $24 ÷ 4 = 6$ dates.",
+          "ar": "وزّع ٢٤ تمرة بالتساوي على ٤ أشخاص. يحصل كل شخص على $24 ÷ 4 = 6$ تمرات."
+        },
+        {
+          "en": "Double the group to 8 people. Each receives $24 ÷ 8 = 3$ dates, half as many as before.",
+          "ar": "ضاعف عدد الأشخاص إلى ٨. يحصل كل شخص على $24 ÷ 8 = 3$ تمرات، أي نصف نصيبه السابق."
+        },
+        {
+          "en": "In both cases, people × dates per person = 24.",
+          "ar": "في الحالتين، حاصل ضرب عدد الأشخاص في نصيب كل شخص يساوي ٢٤."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "One quantity falling as the other rises is a clue. Check the product to confirm inverse proportion. For example, $x = 1, 2, 3$ and $y = 5, 4, 3$ give products 5, 8 and 9, so the relationship fails that test.",
+        "ar": "انخفاض إحدى الكميتين عند زيادة الأخرى مجرد مؤشر. للتحقق من التناسب العكسي، احسب حاصل الضرب. مثلاً إذا كانت قيم $x$ هي ١، ٢، ٣ وقيم $y$ المناظرة هي ٥، ٤، ٣، فإن نواتج الضرب هي ٥، ٨، ٩. ولأنها غير ثابتة، فالعلاقة ليست تناسباً عكسياً."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "To keep 2 : 3 when adding 2 cups of lemon, add 2 cups of water too (4 : 5).",
+        "ar": "للحفاظ على ٢ : ٣ عند إضافة كوبين من الليمون، أضف كوبين من الماء أيضاً (٤ : ٥)."
+      },
+      "right": {
+        "en": "Multiply, don't add: 4 cups of lemon need 6 cups of water.",
+        "ar": "اضرب ولا تجمع: ٤ أكواب ليمون تحتاج إلى ٦ أكواب ماء."
+      },
+      "why": {
+        "en": "4 : 5 is a different mixture ($[[4|5]] ≠ [[2|3]]$); proportion means scaling both parts by the same factor.",
+        "ar": "٤ : ٥ خليط مختلف ($[[4|5]] ≠ [[2|3]]$)؛ والتناسب يعني تكبير الجزأين بالعامل نفسه."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Maps and models",
+            "ar": "الخرائط والمجسمات"
+          },
+          "text": {
+            "en": "Scales like 1 : 100 turn drawings into real sizes.",
+            "ar": "مقاييس مثل ١ : ١٠٠ تحوّل الرسوم إلى أحجام حقيقية."
+          }
+        },
+        {
+          "title": {
+            "en": "Currency",
+            "ar": "العملات"
+          },
+          "text": {
+            "en": "Exchange rates are ratios: if 1 dollar = 3.64 riyals, 50 dollars = 182 riyals.",
+            "ar": "أسعار الصرف نسب: إذا كان الدولار = ٣٫٦٤ ريال، فإن ٥٠ دولاراً = ١٨٢ ريالاً."
+          }
+        },
+        {
+          "title": {
+            "en": "Medicine",
+            "ar": "الطب"
+          },
+          "text": {
+            "en": "Children's doses are often proportional to body weight.",
+            "ar": "جرعات الأطفال كثيراً ما تتناسب مع وزن الجسم."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Euclid's Elements Book V, based on the work of Eudoxus (4th century BCE), gives a careful theory of ratio and proportion. Mathematicians of the Islamic world, such as Omar Khayyam, later wrote commentaries extending the theory of ratios.",
+        "ar": "يقدّم كتاب «العناصر» لإقليدس في مقالته الخامسة، المبنية على أعمال أودوكسوس (القرن الرابع ق.م.)، نظرية دقيقة في النسبة والتناسب. وكتب رياضيو العالم الإسلامي، مثل عمر الخيام، شروحاً لاحقة وسّعت نظرية النسب."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Six identical pumps empty a tank in five hours. How many hours would four take at the same rate per pump?",
+        "ar": "تُفرغ ست مضخات متماثلة خزاناً في خمس ساعات. كم ساعة تحتاج أربع مضخات بالمعدل نفسه لكل مضخة؟"
+      },
+      "answer": 7.5,
+      "solution": {
+        "en": "The work is 30 pump-hours in either case. Divide 30 by 4 to get 7.5 hours.",
+        "ar": "يتطلب العمل ٣٠ ساعة-مضخة في الحالتين. اقسم ٣٠ على ٤ لتحصل على ٧٫٥ ساعات."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Which ratio is equal to 3 : 4?",
+        "ar": "أي نسبة تساوي ٣ : ٤؟"
+      },
+      "options": [
+        "9 : 12",
+        "4 : 5",
+        "6 : 7",
+        "3 : 8"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Multiply both parts by 3: $9 : 12$.",
+        "ar": "اضرب الجزأين في ٣: $9 : 12$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "5 notebooks cost 30. How much do 8 notebooks cost?",
+        "ar": "٥ دفاتر ثمنها ٣٠. كم ثمن ٨ دفاتر؟"
+      },
+      "answer": 48,
+      "tol": 0,
+      "solution": {
+        "en": "One costs $30 ÷ 5 = 6$, so 8 cost $8 × 6 = 48$.",
+        "ar": "الدفتر الواحد $30 ÷ 5 = 6$، إذن ٨ دفاتر $8 × 6 = 48$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Three identical taps fill a tank in 12 minutes. How many minutes would four take if all taps run at the same steady rate?",
+        "ar": "تملأ ٣ صنابير متماثلة خزاناً في ١٢ دقيقة. كم دقيقة تستغرق ٤ صنابير إذا كان معدل تدفّق كل صنبور ثابتاً ومساوياً للآخر؟"
+      },
+      "answer": 9,
+      "tol": 0,
+      "solution": {
+        "en": "For the same tank, taps × minutes stays constant. Solve $3 × 12 = 4t$ to get $t = 9$ minutes.",
+        "ar": "للخزان نفسه، يبقى حاصل ضرب عدد الصنابير في الزمن ثابتاً. بحل $3 × 12 = 4t$ نحصل على $t = 9$ دقائق."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "A ratio $a : b$ compares quantities; equal ratios mean the same mix.",
+          "ar": "النسبة $a : b$ تقارن بين كميات، والنسب المتساوية تعني الخليط نفسه."
+        },
+        {
+          "en": "Solve proportions by scaling or cross-multiplying: $a × d = b × c$.",
+          "ar": "حل التناسبات بالتكبير أو الضرب التبادلي: $a × d = b × c$."
+        },
+        {
+          "en": "Direct proportion: $y = kx$, a straight line through 0.",
+          "ar": "التناسب الطردي: $y = kx$، خط مستقيم يمر بالصفر."
+        },
+        {
+          "en": "Inverse proportion: $xy = k$; multiplying one quantity by a factor divides the other by that factor.",
+          "ar": "التناسب العكسي: $xy = k$؛ إذا ضربت إحدى الكميتين في عامل، تُقسم الأخرى على العامل نفسه."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Prealgebra 2e, Section 6.5: Solve Proportions and their Applications",
+      "url": "https://openstax.org/books/prealgebra-2e/pages/6-5-solve-proportions-and-their-applications",
+      "note": {
+        "en": "proportions, unit rates and applications",
+        "ar": "التناسبات ومعدلات الوحدة والتطبيقات"
+      }
+    },
+    {
+      "title": "Math is Fun: Ratios",
+      "url": "https://www.mathsisfun.com/numbers/ratio.html",
+      "note": {
+        "en": "friendly pictures of ratios",
+        "ar": "صور ميسّرة للنسب"
+      }
+    },
+    {
+      "title": "Math is Fun: Proportions",
+      "url": "https://www.mathsisfun.com/algebra/proportions.html",
+      "note": {
+        "en": "solving proportions step by step",
+        "ar": "حل التناسبات خطوة بخطوة"
+      }
+    },
+    {
+      "title": "Khan Academy Arabic",
+      "url": "https://ar.khanacademy.org/math",
+      "note": {
+        "en": "Arabic explanations and practice",
+        "ar": "شروح وتمارين بالعربية"
+      }
+    },
+    {
+      "title": "MacTutor: Euclid of Alexandria",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/",
+      "note": {
+        "en": "Book V and the theory of proportion",
+        "ar": "المقالة الخامسة ونظرية التناسب"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A ratio compares two quantities by division. A proportion says two ratios are equal. In direct proportion the ratio is constant, and in inverse proportion the product is constant.",
+    "ar": "النسبة تقارن مقدارين بالقسمة، والتناسب يعبّر عن تساوي نسبتين. في التناسب الطردي تثبت النسبة بين المقدارين، وفي التناسب العكسي يثبت حاصل ضربهما."
+  }
+}

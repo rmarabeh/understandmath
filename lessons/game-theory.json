@@ -1,0 +1,428 @@
+{
+  "slug": "game-theory",
+  "difficulty": "intermediate",
+  "topic": 9,
+  "prereq": [
+    "probability"
+  ],
+  "related": [
+    "mathematical-modelling",
+    "optimization"
+  ],
+  "title": {
+    "en": "Game theory and cooperation",
+    "ar": "نظرية الألعاب والتعاون"
+  },
+  "question": {
+    "en": "When should you trust someone, and how can mathematics explain why people cooperate or betray each other?",
+    "ar": "متى يجب أن تثق بشخص ما؟ وكيف تفسّر الرياضيات لماذا يتعاون الناس أو يخون بعضهم بعضاً؟"
+  },
+  "objectives": [
+    {
+      "en": "Describe a game with players, choices and payoffs.",
+      "ar": "وصف اللعبة باللاعبين والاختيارات والعوائد."
+    },
+    {
+      "en": "Analyse the prisoner's dilemma with a payoff table.",
+      "ar": "تحليل معضلة السجين بجدول العوائد."
+    },
+    {
+      "en": "Understand why repeated games can reward cooperation.",
+      "ar": "فهم لماذا يمكن للألعاب المتكررة أن تكافئ التعاون."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Two shops and a price war",
+        "ar": "متجران وحرب أسعار"
+      },
+      "text": {
+        "en": "Two shops on the same street sell the same phone. Each can keep a fair price or cut the price to steal customers. If both keep the price, both earn well. If one cuts, it steals customers and the other loses. If both cut, both earn little. What will they do?",
+        "ar": "متجران في الشارع نفسه يبيعان الهاتف نفسه. يمكن لكل منهما إبقاء سعر عادل أو خفض السعر لجذب الزبائن. إذا أبقى كلاهما السعر ربح كلاهما جيداً. وإذا خفّض أحدهما جذب الزبائن وخسر الآخر. وإذا خفّض كلاهما ربح كلاهما قليلاً. ماذا سيفعلان؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🏪",
+          "label": {
+            "en": "First shop chooses a price",
+            "ar": "المتجر الأول يختار سعراً"
+          },
+          "value": ""
+        },
+        {
+          "icon": "🏪",
+          "label": {
+            "en": "Second shop chooses",
+            "ar": "المتجر الثاني يختار"
+          },
+          "value": ""
+        },
+        {
+          "icon": "📱",
+          "label": {
+            "en": "Both sell the same phone",
+            "ar": "كلاهما يبيع الهاتف نفسه"
+          },
+          "value": ""
+        }
+      ],
+      "caption": {
+        "en": "First shop chooses a price, Second shop chooses, Both sell the same phone.",
+        "ar": "المتجر الأول يختار سعراً، المتجر الثاني يختار، كلاهما يبيع الهاتف نفسه."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 30,
+      "items": [
+        {
+          "label": {
+            "en": "tit for tat (vs always cut)",
+            "ar": "واحدة بواحدة (ضد التخفيض الدائم)"
+          },
+          "value": 9
+        },
+        {
+          "label": {
+            "en": "always cut",
+            "ar": "التخفيض الدائم"
+          },
+          "value": 14,
+          "color": "#e11d48"
+        },
+        {
+          "label": {
+            "en": "two cooperators, each",
+            "ar": "متعاونان، لكل منهما"
+          },
+          "value": 30,
+          "color": "#059669"
+        }
+      ],
+      "caption": {
+        "en": "Totals after 10 rounds: cooperation pays the most.",
+        "ar": "المجموع بعد ١٠ جولات: التعاون يربح أكثر."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Shop A \\ Shop B",
+          "ar": "المتجر أ \\ المتجر ب"
+        },
+        {
+          "en": "B keeps price",
+          "ar": "ب يُبقي السعر"
+        },
+        {
+          "en": "B cuts price",
+          "ar": "ب يخفّض السعر"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "A keeps price",
+            "ar": "أ يُبقي السعر"
+          },
+          "A 3, B 3",
+          "A 0, B 5"
+        ],
+        [
+          {
+            "en": "A cuts price",
+            "ar": "أ يخفّض السعر"
+          },
+          "A 5, B 0",
+          "A 1, B 1"
+        ]
+      ],
+      "caption": {
+        "en": "Profits (in thousands). Whatever B does, A earns more by cutting, and the same for B.",
+        "ar": "الأرباح (بالآلاف). مهما فعل ب، يربح أ أكثر بالتخفيض، والأمر نفسه لـ ب."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Look at the table from A's point of view. If B keeps the price, cutting gives 5 instead of 3. If B cuts, cutting gives 1 instead of 0. So cutting is always better **for A alone**, and the same holds for B. Both cut, and both end up with 1 instead of the 3 they could have had by cooperating. This trap is the famous **prisoner's dilemma**.",
+        "ar": "انظر إلى الجدول من وجهة نظر أ. إذا أبقى ب السعر فالتخفيض يعطي ٥ بدلاً من ٣، وإذا خفّض ب فالتخفيض يعطي ١ بدلاً من ٠. إذن التخفيض أفضل دائماً **لـ أ وحده**، والأمر نفسه يصح لـ ب. فيخفّض كلاهما، وينتهي كل منهما بربح ١ بدلاً من ٣ كان يمكن أن يحصل عليها بالتعاون. وهذا الفخ هو **معضلة السجين** الشهيرة."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A **game** has players, possible choices (strategies) and payoffs for every combination of choices. A **Nash equilibrium** is a combination where no player can do better by changing only their own choice.",
+        "ar": "**اللعبة** لها لاعبون واختيارات ممكنة (استراتيجيات) وعوائد لكل تركيب من الاختيارات. و**توازن ناش** تركيب لا يستطيع فيه أي لاعب تحسين وضعه بتغيير اختياره وحده."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "In a one-off game, \"both cut\" is the equilibrium: neither shop gains by changing alone. But shops meet every day. In a **repeated** game, a strategy like \"tit for tat\" (start fair, then copy what the other did last time) rewards cooperation and punishes betrayal. In famous computer tournaments run by Robert Axelrod around 1980, this simple strategy did remarkably well.",
+        "ar": "في اللعبة التي تُلعب مرة واحدة يكون «كلاهما يخفّض» هو التوازن: لا يربح أي متجر بتغيير اختياره وحده. لكن المتجرين يلتقيان كل يوم. وفي اللعبة **المتكررة** تكافئ استراتيجية مثل «واحدة بواحدة» (ابدأ بعدل، ثم قلّد ما فعله الآخر في المرة السابقة) التعاونَ وتعاقب الخيانة. وفي بطولات حاسوبية شهيرة نظّمها روبرت أكسلرود نحو عام ١٩٨٠ أبلت هذه الاستراتيجية البسيطة بلاءً حسناً لافتاً."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Ten rounds of \"tit for tat\" against \"always cut\"",
+        "ar": "عشر جولات بين «واحدة بواحدة» و«التخفيض دائماً»"
+      },
+      "steps": [
+        {
+          "en": "Round 1: tit for tat keeps the price (0), always-cut cuts (5).",
+          "ar": "الجولة ١: «واحدة بواحدة» يُبقي السعر (٠)، و«التخفيض دائماً» يخفّض (٥)."
+        },
+        {
+          "en": "Rounds 2–10: both cut, 1 each per round.",
+          "ar": "الجولات ٢–١٠: كلاهما يخفّض، ١ لكل منهما في كل جولة."
+        },
+        {
+          "en": "Totals: 9 against 14. But two tit-for-tat players earn 3 × 10 = 30 each, far more than either.",
+          "ar": "المجموع: ٩ مقابل ١٤. لكن لاعبين يتبعان «واحدة بواحدة» يربح كل منهما ٣ × ١٠ = ٣٠، أي أكثر بكثير من كليهما."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 10,
+      "items": [
+        {
+          "label": {
+            "en": "both stay silent",
+            "ar": "يصمت الاثنان"
+          },
+          "value": 1,
+          "text": {
+            "en": "1 year each",
+            "ar": "سنة لكل منهما"
+          },
+          "color": "#059669"
+        },
+        {
+          "label": {
+            "en": "both betray",
+            "ar": "يخون الاثنان"
+          },
+          "value": 5,
+          "text": {
+            "en": "5 years each",
+            "ar": "5 سنوات لكل منهما"
+          },
+          "color": "#d97706"
+        },
+        {
+          "label": {
+            "en": "one betrays",
+            "ar": "يخون أحدهما"
+          },
+          "value": 10,
+          "text": {
+            "en": "0 and 10 years",
+            "ar": "0 و10 سنوات"
+          },
+          "color": "#e11d48"
+        }
+      ],
+      "caption": {
+        "en": "Prisoner's dilemma: betraying looks safer for each player alone, yet both end up worse off than if they had cooperated.",
+        "ar": "معضلة السجينين: الخيانة تبدو أكثر أماناً لكل لاعب وحده، لكن الاثنين ينتهيان إلى وضع أسوأ مما لو تعاونا."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Game theory says people should always be selfish.",
+        "ar": "نظرية الألعاب تقول إن على الناس أن يكونوا أنانيين دائماً."
+      },
+      "right": {
+        "en": "It analyses what happens under given payoffs; in repeated games cooperation often wins.",
+        "ar": "إنها تحلل ما يحدث في ظل عوائد معيّنة، وفي الألعاب المتكررة كثيراً ما ينتصر التعاون."
+      },
+      "why": {
+        "en": "Changing the rules (repetition, trust, contracts) changes the best strategy.",
+        "ar": "تغيير القواعد (التكرار، الثقة، العقود) يغيّر أفضل استراتيجية."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Economics",
+            "ar": "الاقتصاد"
+          },
+          "text": {
+            "en": "Pricing, auctions and competition between companies are analysed as games.",
+            "ar": "يُحلَّل التسعير والمزادات والتنافس بين الشركات على أنها ألعاب."
+          }
+        },
+        {
+          "title": {
+            "en": "Environment",
+            "ar": "البيئة"
+          },
+          "text": {
+            "en": "Climate agreements face a dilemma: each country gains by polluting, all lose if everyone does.",
+            "ar": "تواجه اتفاقيات المناخ معضلة: كل دولة تربح بالتلويث، والجميع يخسر إذا فعل الجميع ذلك."
+          }
+        },
+        {
+          "title": {
+            "en": "Biology",
+            "ar": "الأحياء"
+          },
+          "text": {
+            "en": "Evolutionary game theory explains cooperation between animals.",
+            "ar": "نظرية الألعاب التطورية تفسّر التعاون بين الحيوانات."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "John von Neumann and Oskar Morgenstern founded game theory with their 1944 book Theory of Games and Economic Behavior. John Nash defined his equilibrium in 1950 and later shared the 1994 Nobel Memorial Prize in Economics. The prisoner's dilemma was formulated around 1950 at the RAND Corporation.",
+        "ar": "أسس جون فون نيومان وأوسكار مورغنسترن نظرية الألعاب بكتابهما «نظرية الألعاب والسلوك الاقتصادي» عام ١٩٤٤. وعرّف جون ناش توازنه عام ١٩٥٠، وتقاسم لاحقاً جائزة نوبل التذكارية في الاقتصاد عام ١٩٩٤. وصيغت معضلة السجين نحو عام ١٩٥٠ في مؤسسة راند."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "In the shop table, which combination is the Nash equilibrium?",
+        "ar": "في جدول المتجرين، أي تركيب هو توازن ناش؟"
+      },
+      "options": [
+        {
+          "en": "Both cut",
+          "ar": "كلاهما يخفّض"
+        },
+        {
+          "en": "Both keep the price",
+          "ar": "كلاهما يُبقي السعر"
+        },
+        {
+          "en": "A keeps, B cuts",
+          "ar": "أ يُبقي، ب يخفّض"
+        },
+        {
+          "en": "A cuts, B keeps",
+          "ar": "أ يخفّض، ب يُبقي"
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "From \"both cut\", either shop that switches to keeping the price drops from 1 to 0, so neither wants to change alone.",
+        "ar": "من «كلاهما يخفّض»، أي متجر يتحول إلى إبقاء السعر ينخفض ربحه من ١ إلى ٠، لذا لا يرغب أي منهما في التغيير وحده."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Two cooperating shops play 20 rounds earning 3 each per round. What is each shop's total?",
+        "ar": "متجران متعاونان يلعبان ٢٠ جولة ويربح كل منهما ٣ في كل جولة. ما مجموع ربح كل متجر؟"
+      },
+      "answer": 60,
+      "tol": 0,
+      "solution": {
+        "en": "$3 × 20 = 60$, compared with $1 × 20 = 20$ if both always cut.",
+        "ar": "$3 × 20 = 60$، مقارنةً بـ $1 × 20 = 20$ إذا خفّض كلاهما دائماً."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "If holding your action earns 2 and switching alone earns 5 with the other player unchanged, what payoff gain does switching give?",
+        "ar": "إذا أعطاك البقاء على خيارك ٢ وأعطاك التبديل بمفردك ٥ مع ثبات خيار الطرف الآخر، فكم تكسب من التبديل؟"
+      },
+      "answer": 3,
+      "tol": 0,
+      "solution": {
+        "en": "The unilateral gain is $5−2=3$.",
+        "ar": "الربح من تغيير طرف واحد هو $5−2=3$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "A game: players, choices and payoffs.",
+          "ar": "اللعبة: لاعبون واختيارات وعوائد."
+        },
+        {
+          "en": "In the prisoner's dilemma, individual logic leads both players to a worse result.",
+          "ar": "في معضلة السجين يقود المنطق الفردي اللاعبين معاً إلى نتيجة أسوأ."
+        },
+        {
+          "en": "Repetition can make cooperation the winning strategy.",
+          "ar": "التكرار قد يجعل التعاون هو الاستراتيجية الرابحة."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "The Evolution of Trust (Nicky Case)",
+      "url": "https://ncase.me/trust/",
+      "note": {
+        "en": "an interactive story about the repeated prisoner's dilemma",
+        "ar": "قصة تفاعلية عن معضلة السجين المتكررة"
+      }
+    },
+    {
+      "title": "OpenStax, Contemporary Mathematics",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/1-1-basic-set-concepts",
+      "note": {
+        "en": "open textbook covering logic, sets and decision-making",
+        "ar": "كتاب مفتوح في المنطق والمجموعات واتخاذ القرار"
+      }
+    },
+    {
+      "title": "MacTutor: John von Neumann",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Von_Neumann/",
+      "note": {
+        "en": "founder of game theory",
+        "ar": "مؤسس نظرية الألعاب"
+      }
+    },
+    {
+      "title": "MacTutor: John Nash",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Nash/",
+      "note": {
+        "en": "the Nash equilibrium",
+        "ar": "توازن ناش"
+      }
+    },
+    {
+      "title": "Plus Magazine",
+      "url": "https://plus.maths.org/",
+      "note": {
+        "en": "accessible articles on game theory",
+        "ar": "مقالات ميسّرة عن نظرية الألعاب"
+      }
+    }
+  ],
+  "definition": {
+    "en": "Game theory studies decisions where each participant’s result depends on their own choices and on those of others.",
+    "ar": "نظرية الألعاب تدرس القرارات التي تعتمد فيها نتيجة كل مشارك على اختياراته واختيارات الآخرين معاً."
+  }
+}

@@ -1,0 +1,534 @@
+{
+  "slug": "odd-even",
+  "difficulty": "foundation",
+  "topic": 0,
+  "prereq": [
+    "place-value"
+  ],
+  "related": [
+    "prime-numbers",
+    "proof-techniques",
+    "visual-proofs"
+  ],
+  "title": {
+    "en": "Odd and even numbers",
+    "ar": "الأعداد الفردية والزوجية"
+  },
+  "question": {
+    "en": "Which can you share equally between two baskets: 14 apples or 15 apples?",
+    "ar": "أيّهما يمكنك توزيعه بالتساوي على سلّتين: ١٤ تفاحة أم ١٥ تفاحة؟"
+  },
+  "objectives": [
+    {
+      "en": "Recognise odd and even numbers by pairing.",
+      "ar": "تمييز الأعداد الفردية والزوجية بالتزويج."
+    },
+    {
+      "en": "Explain the rules for adding and multiplying odd and even numbers.",
+      "ar": "تفسير قواعد جمع الأعداد الفردية والزوجية وضربها."
+    },
+    {
+      "en": "Write even numbers as $2k$ and odd numbers as $2k + 1$.",
+      "ar": "كتابة العدد الزوجي على الصورة $2k$ والفردي على الصورة $2k + 1$."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Can two baskets hold equal shares?",
+        "ar": "هل نوزّع التفاح بالتساوي على سلّتين؟"
+      },
+      "steps": [
+        {
+          "en": "Put one apple in each basket at a time. With 14 apples, you make 7 pairs. Each basket gets 7 and none are left over, so 14 is **even**.",
+          "ar": "ضع تفاحة في كل سلّة في كل مرة. من ١٤ تفاحة تكوّن ٧ أزواج. تحصل كل سلّة على ٧ ولا يتبقّى شيء، فالعدد ١٤ **زوجي**."
+        },
+        {
+          "en": "Start with 15 instead. After 7 pairs, one apple is left. Giving it to either basket would make the shares unequal, so 15 is **odd**.",
+          "ar": "ابدأ بـ١٥ تفاحة. بعد توزيع ٧ أزواج تبقى تفاحة واحدة. إذا وضعتها في أي سلّة تصبح الحصّتان غير متساويتين، فالعدد ١٥ **فردي**."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "even-shares",
+      "dur": 2700,
+      "caption": {
+        "en": "Fourteen splits into 7 and 7. Fifteen splits into two equal groups of 7 with one left over.",
+        "ar": "ينقسم العدد ١٤ إلى مجموعتين من ٧. ويعطي العدد ١٥ مجموعتين متساويتين من ٧ مع تفاحة واحدة متبقّية."
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Pairing up for a dance",
+        "ar": "التزاوج في حلقة رقص"
+      },
+      "text": {
+        "en": "A teacher asks the class to stand in pairs. With 14 students everyone has a partner. With 15 students, one student is left over. Numbers that split into pairs with nobody left over are **even**; numbers that leave one over are **odd**.",
+        "ar": "يطلب معلم من الطلاب الوقوف أزواجاً. مع ١٤ طالباً يجد كل طالب شريكاً، ومع ١٥ طالباً يبقى طالب واحد دون شريك. الأعداد التي تنقسم إلى أزواج دون أن يبقى أحد **زوجية**، والتي يبقى فيها واحد **فردية**."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "👥",
+          "label": {
+            "en": "Fourteen students",
+            "ar": "أربعة عشر طالباً"
+          },
+          "value": "7 × 2"
+        },
+        {
+          "icon": "👤",
+          "label": {
+            "en": "Fifteen students",
+            "ar": "خمسة عشر طالباً"
+          },
+          "value": "7 × 2 + 1"
+        }
+      ],
+      "caption": {
+        "en": "Fourteen students (7 × 2), Fifteen students (7 × 2 + 1).",
+        "ar": "أربعة عشر طالباً (7 × 2)، خمسة عشر طالباً (7 × 2 + 1)."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Students",
+          "ar": "الطلاب"
+        },
+        {
+          "en": "Pairs",
+          "ar": "الأزواج"
+        },
+        {
+          "en": "Left over",
+          "ar": "الباقي"
+        },
+        {
+          "en": "Type",
+          "ar": "النوع"
+        }
+      ],
+      "rows": [
+        [
+          "12",
+          "6",
+          "0",
+          {
+            "en": "even",
+            "ar": "زوجي"
+          }
+        ],
+        [
+          "13",
+          "6",
+          "1",
+          {
+            "en": "odd",
+            "ar": "فردي"
+          }
+        ],
+        [
+          "14",
+          "7",
+          "0",
+          {
+            "en": "even",
+            "ar": "زوجي"
+          }
+        ],
+        [
+          "15",
+          "7",
+          "1",
+          {
+            "en": "odd",
+            "ar": "فردي"
+          }
+        ]
+      ],
+      "caption": {
+        "en": "Even: remainder 0 when divided by 2. Odd: remainder 1.",
+        "ar": "الزوجي: الباقي ٠ عند القسمة على ٢. الفردي: الباقي ١."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Only the **last digit** matters, because every ten splits into five pairs. So 3 458 is even (it ends in 8) and 1 000 001 is odd (it ends in 1), no matter how big the number is.",
+        "ar": "المهم هو **رقم الآحاد** فقط، لأن كل عشرة تنقسم إلى خمسة أزواج. لذا فإن ٣٤٥٨ زوجي (ينتهي بـ ٨) و١٠٠٠٠٠١ فردي (ينتهي بـ ١) مهما كان العدد كبيراً."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "numberline",
+      "min": 0,
+      "max": 10,
+      "step": 1,
+      "jumps": [
+        {
+          "from": 0,
+          "to": 2,
+          "label": "+2"
+        },
+        {
+          "from": 2,
+          "to": 4,
+          "label": "+2"
+        },
+        {
+          "from": 4,
+          "to": 6,
+          "label": "+2"
+        },
+        {
+          "from": 6,
+          "to": 8,
+          "label": "+2"
+        },
+        {
+          "from": 8,
+          "to": 10,
+          "label": "+2"
+        }
+      ],
+      "caption": {
+        "en": "Jumping by 2 from 0 lands only on even numbers; the odd numbers sit in between.",
+        "ar": "القفز بمقدار ٢ من الصفر يقع على الأعداد الزوجية فقط، والأعداد الفردية تقع بينها."
+      }
+    },
+    {
+      "t": "key",
+      "text": {
+        "en": "Even numbers end in 0, 2, 4, 6 or 8. Odd numbers end in 1, 3, 5, 7 or 9.",
+        "ar": "الأعداد الزوجية تنتهي بـ ٠ أو ٢ أو ٤ أو ٦ أو ٨، والفردية تنتهي بـ ١ أو ٣ أو ٥ أو ٧ أو ٩."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A whole number is **even** if it can be written as $2k$ for a whole number $k$, and **odd** if it can be written as $2k + 1$.",
+        "ar": "يكون العدد الصحيح **زوجياً** إذا أمكن كتابته على الصورة $2k$ لعدد صحيح $k$، و**فردياً** إذا أمكن كتابته على الصورة $2k + 1$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "array",
+      "rows": 2,
+      "cols": 4,
+      "color": "#0d9488",
+      "label": {
+        "en": "8 = 4 pairs: even",
+        "ar": "8 = 4 أزواج: زوجي"
+      },
+      "dur": 1800,
+      "caption": {
+        "en": "Even numbers can be arranged in pairs (two equal rows) with nothing left over.",
+        "ar": "الأعداد الزوجية يمكن ترتيبها أزواجاً (صفين متساويين) دون أن يتبقى شيء."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "array",
+      "rows": 2,
+      "cols": 4,
+      "count": 7,
+      "color": "#e11d48",
+      "label": {
+        "en": "7 = 3 pairs + 1 left over: odd",
+        "ar": "7 = 3 أزواج + 1 متبقٍ: فردي"
+      },
+      "dur": 1800,
+      "caption": {
+        "en": "An odd number always has one dot without a partner.",
+        "ar": "العدد الفردي فيه دائماً نقطة واحدة بلا شريك."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Operation",
+          "ar": "العملية"
+        },
+        {
+          "en": "Result",
+          "ar": "الناتج"
+        },
+        {
+          "en": "Example",
+          "ar": "مثال"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "even + even",
+            "ar": "زوجي + زوجي"
+          },
+          {
+            "en": "even",
+            "ar": "زوجي"
+          },
+          "4 + 6 = 10"
+        ],
+        [
+          {
+            "en": "odd + odd",
+            "ar": "فردي + فردي"
+          },
+          {
+            "en": "even",
+            "ar": "زوجي"
+          },
+          "3 + 5 = 8"
+        ],
+        [
+          {
+            "en": "even + odd",
+            "ar": "زوجي + فردي"
+          },
+          {
+            "en": "odd",
+            "ar": "فردي"
+          },
+          "4 + 5 = 9"
+        ],
+        [
+          {
+            "en": "odd × odd",
+            "ar": "فردي × فردي"
+          },
+          {
+            "en": "odd",
+            "ar": "فردي"
+          },
+          "3 × 5 = 15"
+        ],
+        [
+          {
+            "en": "even × anything",
+            "ar": "زوجي × أي عدد"
+          },
+          {
+            "en": "even",
+            "ar": "زوجي"
+          },
+          "4 × 7 = 28"
+        ]
+      ],
+      "caption": {
+        "en": "The parity rules: they hold for every number, not just these examples.",
+        "ar": "قواعد الزوجية: تصح لكل الأعداد، لا لهذه الأمثلة فقط."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Picture each odd number as pairs plus one lonely dot. Put two odd numbers together and the two lonely dots make a new pair, so nothing is left over: the sum is even. In algebra: $(2a + 1) + (2b + 1) = 2(a + b + 1)$, which is a multiple of 2.",
+        "ar": "تخيّل كل عدد فردي أزواجاً مع نقطة وحيدة. ضع عددين فرديين معاً فتكوّن النقطتان الوحيدتان زوجاً جديداً، فلا يبقى شيء: المجموع زوجي. وجبرياً: $(2a + 1) + (2b + 1) = 2(a + b + 1)$، وهو مضاعف للعدد ٢."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Is $37 × 52 + 15$ odd or even?",
+        "ar": "هل $37 × 52 + 15$ فردي أم زوجي؟"
+      },
+      "steps": [
+        {
+          "en": "$37 × 52$: odd × even = even.",
+          "ar": "$37 × 52$: فردي × زوجي = زوجي."
+        },
+        {
+          "en": "even + 15 (odd) = odd. No calculation needed!",
+          "ar": "زوجي + ١٥ (فردي) = فردي. دون أي حساب!"
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "tip",
+      "text": {
+        "en": "0 is even: it splits into zero pairs with nothing left over.",
+        "ar": "الصفر عدد زوجي: ينقسم إلى صفر من الأزواج دون باقٍ."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Odd + odd = odd.",
+        "ar": "فردي + فردي = فردي."
+      },
+      "right": {
+        "en": "Odd + odd = even, e.g. $7 + 9 = 16$.",
+        "ar": "فردي + فردي = زوجي، مثل $7 + 9 = 16$."
+      },
+      "why": {
+        "en": "The two \"leftover\" ones join into a pair.",
+        "ar": "«الواحدان» الباقيان يكوّنان زوجاً."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Sharing fairly",
+            "ar": "التقسيم بالعدل"
+          },
+          "text": {
+            "en": "An even number of sweets can be split equally between two children.",
+            "ar": "العدد الزوجي من الحلوى يمكن تقسيمه بالتساوي بين طفلين."
+          }
+        },
+        {
+          "title": {
+            "en": "House numbers",
+            "ar": "أرقام المنازل"
+          },
+          "text": {
+            "en": "Many streets put odd numbers on one side and even numbers on the other.",
+            "ar": "كثير من الشوارع تضع الأرقام الفردية في جهة والزوجية في الجهة الأخرى."
+          }
+        },
+        {
+          "title": {
+            "en": "Error checking",
+            "ar": "اكتشاف الأخطاء"
+          },
+          "text": {
+            "en": "Computers add a \"parity bit\" so a data error that flips one bit can be detected.",
+            "ar": "تضيف الحواسيب «بت الزوجية» لاكتشاف الخطأ الذي يقلب بتاً واحداً في البيانات."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Greek mathematicians treated odd and even numbers as a basic division of the numbers; Euclid's Elements (Book IX, Propositions 21–34) proves rules such as \"an even number added to an even number is even\".",
+        "ar": "عامل الرياضيون الإغريق الأعداد الفردية والزوجية تقسيماً أساسياً للأعداد، ويبرهن كتاب «العناصر» لإقليدس (المقالة التاسعة، القضايا ٢١–٣٤) قواعد مثل «العدد الزوجي المضاف إلى عدد زوجي زوجي»."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "You put as many of the 15 apples as you can into two baskets with equal shares. How many are left over?",
+        "ar": "لديك ١٥ تفاحة. إذا وضعت أكبر عدد ممكن منها في سلّتين بحصّتين متساويتين، فكم تفاحة تتبقّى؟"
+      },
+      "options": [
+        "1",
+        "0",
+        "2",
+        "7"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Put seven apples in each basket. One apple remains, so 15 is odd.",
+        "ar": "ضع سبع تفاحات في كل سلّة. تبقى تفاحة واحدة، لذا فالعدد ١٥ فردي."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Which is odd?",
+        "ar": "أيّها فردي؟"
+      },
+      "options": [
+        "$9 × 7$",
+        "$8 × 7$",
+        "$9 + 7$",
+        "$5 + 5$"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Odd × odd = odd: $63$. The others are even.",
+        "ar": "فردي × فردي = فردي: $63$. أما البقية فزوجية."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "How many even numbers are there from 1 to 50?",
+        "ar": "كم عدداً زوجياً يوجد من ١ إلى ٥٠؟"
+      },
+      "answer": 25,
+      "tol": 0,
+      "solution": {
+        "en": "2, 4, …, 50: that is $50 ÷ 2 = 25$ numbers.",
+        "ar": "٢، ٤، …، ٥٠: أي $50 ÷ 2 = 25$ عدداً."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Even = pairs with nothing left ($2k$); odd = one left over ($2k + 1$).",
+          "ar": "الزوجي = أزواج دون باقٍ ($2k$)، والفردي = يبقى واحد ($2k + 1$)."
+        },
+        {
+          "en": "Look only at the last digit.",
+          "ar": "انظر إلى رقم الآحاد فقط."
+        },
+        {
+          "en": "odd + odd = even, odd × odd = odd, even × anything = even.",
+          "ar": "فردي + فردي = زوجي، فردي × فردي = فردي، زوجي × أي عدد = زوجي."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Prealgebra 2e, Section 2.4: Find Multiples and Factors",
+      "url": "https://openstax.org/books/prealgebra-2e/pages/2-4-find-multiples-and-factors",
+      "note": {
+        "en": "divisibility by 2 and other tests",
+        "ar": "قابلية القسمة على ٢ واختبارات أخرى"
+      }
+    },
+    {
+      "title": "Math is Fun: Even and Odd Numbers",
+      "url": "https://www.mathsisfun.com/numbers/even-odd.html",
+      "note": {
+        "en": "pictures and quick rules",
+        "ar": "صور وقواعد سريعة"
+      }
+    },
+    {
+      "title": "Khan Academy Arabic",
+      "url": "https://ar.khanacademy.org/math",
+      "note": {
+        "en": "Arabic explanations and practice",
+        "ar": "شروح وتمارين بالعربية"
+      }
+    },
+    {
+      "title": "MacTutor: Euclid of Alexandria",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/",
+      "note": {
+        "en": "odd and even numbers in the Elements",
+        "ar": "الأعداد الفردية والزوجية في «العناصر»"
+      }
+    }
+  ],
+  "definition": {
+    "en": "An integer is even if it is divisible by 2. When a whole number of objects is split equally into two groups, an odd count leaves one object over.",
+    "ar": "العدد الصحيح زوجي إذا قبل القسمة على ٢. وعند توزيع الأشياء بالتساوي على مجموعتين، يكون العدد فردياً إذا بقي شيء واحد."
+  }
+}

@@ -1,0 +1,515 @@
+{
+  "slug": "radians-degrees",
+  "difficulty": "intermediate",
+  "topic": 4,
+  "prereq": [
+    "circles",
+    "coterminal-angles"
+  ],
+  "related": [
+    "trigonometric-functions",
+    "trig-graphs",
+    "derivatives"
+  ],
+  "title": {
+    "en": "Radians and degrees",
+    "ar": "الراديان والدرجات"
+  },
+  "question": {
+    "en": "What is a radian, why do mathematicians prefer it, and how do you switch between radians and degrees?",
+    "ar": "ما الراديان؟ ولماذا يفضّله الرياضيون؟ وكيف تتحول بين الراديان والدرجات؟"
+  },
+  "objectives": [
+    {
+      "en": "Explain a radian as the angle whose arc equals the radius.",
+      "ar": "تفسير الراديان بأنه الزاوية التي يساوي قوسها نصف القطر."
+    },
+    {
+      "en": "Understand why $2π$ radians = 360°.",
+      "ar": "فهم لماذا $2π$ راديان = 360°."
+    },
+    {
+      "en": "Convert angles from degrees to radians and back, and use arc length $s = rθ$.",
+      "ar": "تحويل الزوايا من الدرجات إلى الراديان والعكس، واستخدام طول القوس $s = rθ$."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Measuring a bend with a piece of string",
+        "ar": "قياس منعطف بقطعة خيط"
+      },
+      "text": {
+        "en": "Take a round plate, cut a piece of string exactly as long as its **radius**, and lay the string along the rim. The angle it makes at the centre is **1 radian**. Keep laying string after string: 3 pieces go about halfway round, and a little more than 6 pieces go all the way round.",
+        "ar": "خذ صحناً دائرياً، واقطع خيطاً طوله يساوي **نصف قطره** تماماً، وضعه على حافته. الزاوية التي يصنعها عند المركز هي **راديان واحد**. استمر في وضع الخيوط واحداً بعد آخر: ٣ خيوط تغطي نصف الدائرة تقريباً، وأكثر بقليل من ٦ خيوط تغطيها كاملة."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "◯",
+          "label": {
+            "en": "Start with a round plate",
+            "ar": "ابدأ بطبق دائري"
+          },
+          "value": ""
+        },
+        {
+          "icon": "📏",
+          "label": {
+            "en": "String as long as radius",
+            "ar": "خيط بطول نصف القطر"
+          },
+          "value": "r"
+        },
+        {
+          "icon": "⌒",
+          "label": {
+            "en": "Lay it on the rim",
+            "ar": "ضع الخيط على المحيط"
+          },
+          "value": "1 rad"
+        }
+      ],
+      "caption": {
+        "en": "Start with a round plate, String as long as radius (r), Lay it on the rim (1 rad).",
+        "ar": "ابدأ بطبق دائري، خيط بطول نصف القطر (r)، ضع الخيط على المحيط (1 rad)."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "radwidget"
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Pieces of string (radii)",
+          "ar": "الخيوط (أنصاف أقطار)"
+        },
+        "1",
+        "2",
+        "3",
+        "π ≈ 3.14",
+        "6",
+        "2π ≈ 6.28"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Angle at the centre",
+            "ar": "الزاوية عند المركز"
+          },
+          "≈ 57.3°",
+          "≈ 114.6°",
+          "≈ 171.9°",
+          "180°",
+          "≈ 343.8°",
+          "360°"
+        ]
+      ],
+      "caption": {
+        "en": "Half a circle is exactly π radii long, so π radians = 180°.",
+        "ar": "نصف الدائرة طوله π نصف قطر تماماً، إذن π راديان = 180°."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Why \"a little more than 6\"? The whole circumference is $2πr$, which is $2π ≈ 6.28$ radii. So a full turn is $2π$ radians. Degrees split a turn into 360 parts (a choice made long ago by Babylonian astronomers); radians measure the angle by **how many radii fit along the arc**, which is the circle's own natural unit.",
+        "ar": "لماذا «أكثر بقليل من ٦»؟ المحيط كله $2πr$، أي $2π ≈ 6.28$ أنصاف أقطار. لذا فالدورة الكاملة $2π$ راديان. الدرجات تقسم الدورة إلى ٣٦٠ جزءاً (وهو اختيار قديم من الفلكيين البابليين)، أما الراديان فيقيس الزاوية بـ**عدد أنصاف الأقطار التي تتسع على القوس**، وهي الوحدة الطبيعية للدائرة نفسها."
+      }
+    },
+    {
+      "t": "key",
+      "text": {
+        "en": "π radians = 180°. That one fact is all you need to convert.",
+        "ar": "π راديان = 180°. هذه الحقيقة وحدها كل ما تحتاج إليه للتحويل."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "An angle of **1 radian** at the centre of a circle cuts off an arc equal in length to the radius. In general, the angle in radians is $θ = [[s|r]]$ (arc length ÷ radius). Since a full circle has arc $2πr$, a full turn is $2π$ radians $= 360°$.",
+        "ar": "الزاوية التي قياسها **راديان واحد** عند مركز الدائرة تقطع قوساً طوله يساوي نصف القطر. وعموماً قياس الزاوية بالراديان $θ = [[s|r]]$ (طول القوس ÷ نصف القطر). ولأن قوس الدائرة الكاملة $2πr$، فالدورة الكاملة $2π$ راديان $= 360°$."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "degrees → radians:  × [[π|180°]]        radians → degrees:  × [[180°|π]]        1 rad ≈ 57.3°"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "From $π \\text{ rad} = 180°$, divide both sides by 180 to get $1° = [[π|180]]$ rad, or by π to get $1 \\text{ rad} = [[180°|π]] ≈ 57.3°$. Converting is just multiplying by a fraction equal to 1, like changing metres to centimetres: the unit you want goes on top, the unit you have goes on the bottom.",
+        "ar": "من $π$ راديان $= 180°$، اقسم الطرفين على ١٨٠ فتحصل على $1° = [[π|180]]$ راديان، أو على π فتحصل على $1$ راديان $= [[180°|π]] ≈ 57.3°$. فالتحويل مجرد ضرب في كسر يساوي ١، مثل تحويل الأمتار إلى سنتيمترات: الوحدة التي تريدها في البسط، والوحدة التي معك في المقام."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "pies",
+      "items": [
+        {
+          "n": 12,
+          "k": 1,
+          "label": "π/6"
+        },
+        {
+          "n": 8,
+          "k": 1,
+          "label": "π/4"
+        },
+        {
+          "n": 4,
+          "k": 1,
+          "label": "π/2"
+        },
+        {
+          "n": 2,
+          "k": 1,
+          "label": "π"
+        }
+      ],
+      "caption": {
+        "en": "30° = π/6, 45° = π/4, 90° = π/2, 180° = π: fractions of a half turn.",
+        "ar": "30° = π/6، و45° = π/4، و90° = π/2، و180° = π: كسور من نصف الدورة."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Degrees",
+          "ar": "الدرجات"
+        },
+        "0°",
+        "30°",
+        "45°",
+        "60°",
+        "90°",
+        "180°",
+        "270°",
+        "360°"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Radians",
+            "ar": "الراديان"
+          },
+          "0",
+          "π/6",
+          "π/4",
+          "π/3",
+          "π/2",
+          "π",
+          "3π/2",
+          "2π"
+        ]
+      ],
+      "caption": {
+        "en": "The common angles: worth knowing by heart.",
+        "ar": "الزوايا الشائعة: تستحق الحفظ."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Degrees to radians: 135°",
+        "ar": "من الدرجات إلى الراديان: 135°"
+      },
+      "steps": [
+        {
+          "en": "$135° × [[π|180°]] = [[135π|180]]$.",
+          "ar": "$135° × [[π|180°]] = [[135π|180]]$."
+        },
+        {
+          "en": "Simplify by 45: $[[3π|4]] ≈ 2.36$ rad.",
+          "ar": "بسّط بالقسمة على ٤٥: $[[3π|4]] ≈ 2.36$ راديان."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Radians to degrees: $[[5π|6]]$ and 2 rad",
+        "ar": "من الراديان إلى الدرجات: $[[5π|6]]$ و٢ راديان"
+      },
+      "steps": [
+        {
+          "en": "$[[5π|6]] × [[180°|π]] = [[5 × 180°|6]] = 150°$ (the π cancels).",
+          "ar": "$[[5π|6]] × [[180°|π]] = [[5 × 180°|6]] = 150°$ (تُختصر π)."
+        },
+        {
+          "en": "$2 × [[180°|π]] ≈ 114.6°$: no π here, so the answer is a decimal.",
+          "ar": "$2 × [[180°|π]] ≈ 114.6°$: لا توجد π هنا، لذا تكون الإجابة عدداً عشرياً."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Why mathematicians love radians",
+        "ar": "لماذا يحب الرياضيون الراديان"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "With radians, the arc length is simply $s = rθ$ and the sector area is $A = ½r²θ$, with no awkward 360s. In calculus, the derivative of $\\sin x$ is exactly $\\cos x$ **only** when $x$ is in radians. That is why calculators have a RAD mode and why science and engineering formulas use radians.",
+        "ar": "مع الراديان يكون طول القوس ببساطة $s = rθ$ ومساحة القطاع $A = ½r²θ$، دون أعداد ٣٦٠ المزعجة. وفي التفاضل تكون مشتقة $\\sin x$ هي $\\cos x$ تماماً **فقط** عندما تكون $x$ بالراديان. ولهذا تحتوي الآلات الحاسبة على وضع RAD، وتستخدم صيغ العلوم والهندسة الراديان."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "A pizza slice",
+        "ar": "شريحة بيتزا"
+      },
+      "steps": [
+        {
+          "en": "A pizza of radius 15 cm is cut into 8 equal slices: each angle is $[[2π|8]] = [[π|4]]$ rad.",
+          "ar": "بيتزا نصف قطرها ١٥ سم مقسومة إلى ٨ شرائح متساوية: زاوية كل منها $[[2π|8]] = [[π|4]]$ راديان."
+        },
+        {
+          "en": "Crust length of one slice: $s = rθ = 15 × [[π|4]] ≈ 11.8$ cm.",
+          "ar": "طول حافة الشريحة: $s = rθ = 15 × [[π|4]] ≈ 11.8$ سم."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 360,
+      "items": [
+        {
+          "label": "1 rad",
+          "value": 57.3,
+          "color": "#e11d48"
+        },
+        {
+          "label": "π/2 rad",
+          "value": 90
+        },
+        {
+          "label": "2 rad",
+          "value": 114.6,
+          "color": "#f59e0b"
+        },
+        {
+          "label": "π rad",
+          "value": 180
+        },
+        {
+          "label": "2π rad",
+          "value": 360
+        }
+      ],
+      "caption": {
+        "en": "The same angles in degrees: 1 rad is a bit less than 60°.",
+        "ar": "الزوايا نفسها بالدرجات: الراديان الواحد أقل قليلاً من 60°."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$\\sin 30 = 0.5$ on a calculator in RAD mode.",
+        "ar": "$\\sin 30 = 0.5$ على آلة حاسبة في وضع RAD."
+      },
+      "right": {
+        "en": "In RAD mode, $\\sin 30 ≈ −0.988$ (30 radians!). Use DEG mode or $\\sin [[π|6]] = 0.5$.",
+        "ar": "في وضع RAD يكون $\\sin 30 ≈ −0.988$ (٣٠ راديان!). استخدم وضع DEG أو $\\sin [[π|6]] = 0.5$."
+      },
+      "why": {
+        "en": "Always check which unit the calculator expects.",
+        "ar": "تأكد دائماً من الوحدة التي تتوقعها الآلة الحاسبة."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "π = 180.",
+        "ar": "π = 180."
+      },
+      "right": {
+        "en": "π **radians** = 180 **degrees**; the number π is still about 3.14.",
+        "ar": "π **راديان** = 180 **درجة**، أما العدد π فما زال نحو 3.14."
+      },
+      "why": {
+        "en": "Units matter: \"π rad = 180°\" is like \"1 m = 100 cm\", not \"1 = 100\".",
+        "ar": "الوحدات مهمة: «π راديان = 180°» مثل «١ م = ١٠٠ سم»، لا «١ = ١٠٠»."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Wheels and engines",
+            "ar": "العجلات والمحركات"
+          },
+          "text": {
+            "en": "Rotation speed in radians per second converts directly to speed: $v = rω$.",
+            "ar": "سرعة الدوران بالراديان في الثانية تتحول مباشرة إلى سرعة: $v = rω$."
+          }
+        },
+        {
+          "title": {
+            "en": "Clocks",
+            "ar": "الساعات"
+          },
+          "text": {
+            "en": "The minute hand turns $2π$ radians per hour, about 0.105 radians per minute.",
+            "ar": "يدور عقرب الدقائق $2π$ راديان في الساعة، أي نحو 0.105 راديان في الدقيقة."
+          }
+        },
+        {
+          "title": {
+            "en": "Satellites and maps",
+            "ar": "الأقمار الصناعية والخرائط"
+          },
+          "text": {
+            "en": "Distances along the Earth's surface use $s = rθ$ with the Earth's radius.",
+            "ar": "تُحسب المسافات على سطح الأرض بالصيغة $s = rθ$ باستخدام نصف قطر الأرض."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "The 360-degree circle goes back to Babylonian astronomy, which counted in base 60. The idea of measuring angles by arc length was used by Roger Cotes in the early 18th century, and the word \"radian\" first appeared in print in 1873, in exam questions by James Thomson.",
+        "ar": "تعود الدائرة ذات ٣٦٠ درجة إلى الفلك البابلي الذي كان يعدّ بالنظام الستيني. واستخدم روجر كوتس فكرة قياس الزوايا بطول القوس في أوائل القرن الثامن عشر، وظهرت كلمة «راديان» مطبوعة لأول مرة عام ١٨٧٣ في أسئلة امتحان كتبها جيمس طومسون."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What is 60° in radians?",
+        "ar": "كم تساوي 60° بالراديان؟"
+      },
+      "options": [
+        "$[[π|3]]$",
+        "$[[π|6]]$",
+        "$[[2π|3]]$",
+        "$60π$"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "$60 × [[π|180]] = [[π|3]]$.",
+        "ar": "$60 × [[π|180]] = [[π|3]]$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Convert $[[7π|4]]$ radians to degrees.",
+        "ar": "حوّل $[[7π|4]]$ راديان إلى درجات."
+      },
+      "answer": 315,
+      "tol": 0,
+      "solution": {
+        "en": "$[[7π|4]] × [[180°|π]] = [[7 × 180°|4]] = 315°$.",
+        "ar": "$[[7π|4]] × [[180°|π]] = [[7 × 180°|4]] = 315°$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A circle has radius 10 cm. How long is the arc cut off by an angle of 1.5 rad (cm)?",
+        "ar": "دائرة نصف قطرها ١٠ سم. ما طول القوس الذي تقطعه زاوية قياسها ١٫٥ راديان (سم)؟"
+      },
+      "answer": 15,
+      "tol": 0,
+      "solution": {
+        "en": "$s = rθ = 10 × 1.5 = 15$ cm.",
+        "ar": "$s = rθ = 10 × 1.5 = 15$ سم."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "1 radian: the angle whose arc equals the radius (≈ 57.3°).",
+          "ar": "الراديان الواحد: الزاوية التي يساوي قوسها نصف القطر (≈ 57.3°)."
+        },
+        {
+          "en": "π rad = 180°: multiply by $[[π|180°]]$ or $[[180°|π]]$ to convert.",
+          "ar": "π راديان = 180°: اضرب في $[[π|180°]]$ أو $[[180°|π]]$ للتحويل."
+        },
+        {
+          "en": "Radians make $s = rθ$ and calculus formulas simple.",
+          "ar": "الراديان يجعل $s = rθ$ وصيغ التفاضل بسيطة."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "GeoGebra: Introduction to Radian Measure",
+      "url": "https://www.geogebra.org/m/YCyVv39s",
+      "note": {
+        "en": "see the radius wrap around the circle",
+        "ar": "شاهد نصف القطر يلتف حول الدائرة"
+      }
+    },
+    {
+      "title": "GeoGebra: Radian Measure - Definition",
+      "url": "https://www.geogebra.org/m/a2tztkgh",
+      "note": {
+        "en": "the definition, interactively",
+        "ar": "التعريف بشكل تفاعلي"
+      }
+    },
+    {
+      "title": "GeoGebra: Guess the Radian Measure",
+      "url": "https://www.geogebra.org/m/aruc9arr",
+      "note": {
+        "en": "practise estimating angles in radians",
+        "ar": "تدرّب على تقدير الزوايا بالراديان"
+      }
+    },
+    {
+      "title": "OpenStax, Algebra and Trigonometry 2e, Section 7.1: Angles",
+      "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-1-angles",
+      "note": {
+        "en": "radian measure, conversion and arc length",
+        "ar": "القياس بالراديان والتحويل وطول القوس"
+      }
+    },
+    {
+      "title": "Khan Academy: Trigonometry",
+      "url": "https://www.khanacademy.org/math/trigonometry",
+      "note": {
+        "en": "videos and practice on radians",
+        "ar": "فيديوهات وتمارين على الراديان"
+      }
+    },
+    {
+      "title": "MacTutor: Roger Cotes",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Cotes/",
+      "note": {
+        "en": "early use of radian measure",
+        "ar": "استخدام مبكر للقياس بالراديان"
+      }
+    }
+  ],
+  "definition": {
+    "en": "Degrees divide a full turn into 360 equal parts. Radians measure an angle by dividing the length of its arc by the circle’s radius.",
+    "ar": "تقسم الدرجات الدورة الكاملة إلى ٣٦٠ جزءاً متساوياً. ويقيس الراديان الزاوية بقسمة طول القوس المقابل لها على نصف قطر الدائرة."
+  }
+}

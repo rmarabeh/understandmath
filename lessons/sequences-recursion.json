@@ -1,0 +1,731 @@
+{
+  "slug": "sequences-recursion",
+  "difficulty": "intermediate",
+  "topic": 7,
+  "prereq": [
+    "linear-functions",
+    "exponential-logarithmic"
+  ],
+  "related": [
+    "proof-techniques",
+    "dynamical-systems",
+    "exponential-logarithmic"
+  ],
+  "title": {
+    "en": "Sequences and recursion",
+    "ar": "المتتاليات والاستدعاء الذاتي"
+  },
+  "question": {
+    "en": "How can each step of a pattern be built from the steps before it?",
+    "ar": "كيف يمكن بناء كل خطوة في نمط من الخطوات التي سبقتها؟"
+  },
+  "objectives": [
+    {
+      "en": "Recognise arithmetic and geometric sequences.",
+      "ar": "تمييز المتتاليات الحسابية والهندسية."
+    },
+    {
+      "en": "Write explicit and recursive formulas.",
+      "ar": "كتابة الصيغ الصريحة والصيغ الاستدعائية."
+    },
+    {
+      "en": "Sum arithmetic and geometric series.",
+      "ar": "جمع المتسلسلات الحسابية والهندسية."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Building with matchsticks",
+        "ar": "البناء بأعواد الثقاب"
+      },
+      "text": {
+        "en": "Make a row of squares from matchsticks. One square needs 4 sticks, two squares in a row need 7, three need 10. Each new square shares a side with the previous one.",
+        "ar": "اصنع صفاً من المربعات بأعواد الثقاب. المربع الواحد يحتاج إلى ٤ أعواد، والمربعان المتجاوران إلى ٧، والثلاثة إلى ١٠. كل مربع جديد يشترك في ضلع مع المربع الذي قبله."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "matchstick-squares",
+      "caption": {
+        "en": "The first square uses four matches. Each next square shares a side, so only three new matches are needed.",
+        "ar": "يحتاج المربع الأول إلى أربعة أعواد. ويشترك كل مربع جديد في ضلع مع سابقه، فتحتاج إلى ثلاثة أعواد إضافية فقط."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 13,
+      "items": [
+        {
+          "label": {
+            "en": "1 square",
+            "ar": "مربع"
+          },
+          "value": 4
+        },
+        {
+          "label": {
+            "en": "2 squares",
+            "ar": "مربعان"
+          },
+          "value": 7
+        },
+        {
+          "label": {
+            "en": "3 squares",
+            "ar": "٣ مربعات"
+          },
+          "value": 10
+        },
+        {
+          "label": {
+            "en": "4 squares",
+            "ar": "٤ مربعات"
+          },
+          "value": 13
+        }
+      ],
+      "caption": {
+        "en": "Matchsticks needed: +3 for each new square.",
+        "ar": "الأعواد المطلوبة: +٣ لكل مربع جديد."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Squares $n$",
+          "ar": "المربعات $n$"
+        },
+        "1",
+        "2",
+        "3",
+        "4",
+        "10",
+        "$n$"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Sticks",
+            "ar": "الأعواد"
+          },
+          "4",
+          "7",
+          "10",
+          "13",
+          "31",
+          "$3n + 1$"
+        ]
+      ],
+      "caption": {
+        "en": "Recursive view: add 3 each time. Explicit view: $3n + 1$.",
+        "ar": "النظرة الاستدعائية: نضيف ٣ في كل مرة. النظرة الصريحة: $3n + 1$."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "There are two ways to describe the pattern. **Recursively**: start at 4 and add 3 for each new square. **Explicitly**: the $n$th term is $3n + 1$, which jumps straight to any term. Recursive rules are natural for computers and for growth that builds on itself; explicit formulas are faster for far-away terms.",
+        "ar": "هناك طريقتان لوصف النمط. **استدعائياً**: نبدأ من ٤ ونضيف ٣ لكل مربع جديد. **صراحةً**: الحد النوني $3n + 1$، وهو يقفز مباشرة إلى أي حد. القواعد الاستدعائية طبيعية للحواسيب وللنمو الذي يبني على نفسه، والصيغ الصريحة أسرع للحدود البعيدة."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Next term, please",
+        "ar": "الحد التالي من فضلك"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "2, 5, 8, 11… add 3 each time. 3, 6, 12, 24… double each time. 1, 1, 2, 3, 5, 8… add the previous two. Each rule says how to get the **next** term from earlier ones; that is **recursion**, the same idea computers use to repeat a step.",
+        "ar": "٢، ٥، ٨، ١١… أضف ٣ في كل مرة. ٣، ٦، ١٢، ٢٤… ضاعف في كل مرة. ١، ١، ٢، ٣، ٥، ٨… اجمع الحدين السابقين. كل قاعدة تقول كيف نحصل على الحد **التالي** من الحدود السابقة، وهذا هو **الاستدعاء الذاتي**، الفكرة نفسها التي تستخدمها الحواسيب لتكرار خطوة."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "**Arithmetic** sequence: add a constant $d$, so $a_n = a_1 + (n − 1)d$. **Geometric** sequence: multiply by a constant $r$, so $a_n = a_1 r^{n−1}$. A **recursive** formula gives $a_{n+1}$ in terms of earlier terms.",
+        "ar": "المتتالية **الحسابية**: نضيف ثابتاً $d$، فيكون $a_n = a_1 + (n − 1)d$. المتتالية **الهندسية**: نضرب في ثابت $r$، فيكون $a_n = a_1 r^{n−1}$. والصيغة **الاستدعائية** تعطي $a_{n+1}$ بدلالة الحدود السابقة."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        6
+      ],
+      "yr": [
+        0,
+        25
+      ],
+      "xstep": 1,
+      "ystep": 5,
+      "curves": [
+        {
+          "f": "2+3*x",
+          "color": "#0d9488",
+          "label": {
+            "en": "add 3 each step",
+            "ar": "أضف 3 كل خطوة"
+          },
+          "lx": 5.3
+        },
+        {
+          "f": "2*1.5**x",
+          "color": "#e11d48",
+          "label": {
+            "en": "multiply by 1.5",
+            "ar": "اضرب في 1.5"
+          },
+          "lx": 5.8
+        }
+      ],
+      "points": [
+        {
+          "x": 0,
+          "y": 2,
+          "label": "",
+          "color": "#0d9488"
+        },
+        {
+          "x": 1,
+          "y": 5,
+          "label": "",
+          "color": "#0d9488"
+        },
+        {
+          "x": 2,
+          "y": 8,
+          "label": "",
+          "color": "#0d9488"
+        },
+        {
+          "x": 3,
+          "y": 11,
+          "label": "",
+          "color": "#0d9488"
+        },
+        {
+          "x": 4,
+          "y": 14,
+          "label": "",
+          "color": "#0d9488"
+        },
+        {
+          "x": 5,
+          "y": 17,
+          "label": "",
+          "color": "#0d9488"
+        },
+        {
+          "x": 6,
+          "y": 20,
+          "label": "",
+          "color": "#0d9488"
+        },
+        {
+          "x": 0,
+          "y": 2,
+          "label": "",
+          "color": "#e11d48"
+        },
+        {
+          "x": 1,
+          "y": 3,
+          "label": "",
+          "color": "#e11d48"
+        },
+        {
+          "x": 2,
+          "y": 4.5,
+          "label": "",
+          "color": "#e11d48"
+        },
+        {
+          "x": 3,
+          "y": 6.75,
+          "label": "",
+          "color": "#e11d48"
+        },
+        {
+          "x": 4,
+          "y": 10.125,
+          "label": "",
+          "color": "#e11d48"
+        },
+        {
+          "x": 5,
+          "y": 15.1875,
+          "label": "",
+          "color": "#e11d48"
+        },
+        {
+          "x": 6,
+          "y": 22.78125,
+          "label": "",
+          "color": "#e11d48"
+        }
+      ],
+      "caption": {
+        "en": "An arithmetic sequence grows by equal steps (a straight line of dots); a geometric sequence grows by equal factors and eventually overtakes it.",
+        "ar": "المتتالية الحسابية تنمو بخطوات متساوية (نقاط على خط مستقيم)، والمتتالية الهندسية تنمو بعوامل متساوية وتتجاوزها في النهاية."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Arithmetic sequences: add the same amount",
+        "ar": "المتتاليات الحسابية: أضف المقدار نفسه"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Start with 2 counters and add 2 each round. The counts are **2, 4, 6, 8, 10**. Subtract each term from the next. The answer is always 2, so the **common difference** is $d=2$. On the graph, every step of one term to the right adds the same height.",
+        "ar": "ابدأ بقطعتين وأضف قطعتين في كل جولة. الأعداد هي **٢، ٤، ٦، ٨، ١٠**. اطرح كل حد من الحد الذي يليه. الناتج دائماً ٢، لذا فإن **الفرق المشترك** هو $d=2$. في الرسم، يقابل الانتقال خطوة واحدة يميناً الارتفاع نفسه في كل مرة."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "sequence",
+      "values": [
+        2,
+        4,
+        6,
+        8,
+        10
+      ],
+      "stepLabel": "+2",
+      "caption": {
+        "en": "Arithmetic growth. The points line up because the vertical change is +2 at every step. Each point shows (term number, term value).",
+        "ar": "النمو الحسابي. تقع النقاط على مستقيم لأن التغيّر الرأسي +٢ في كل خطوة. تمثّل كل نقطة (رقم الحد، قيمة الحد)."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Find the 10th arithmetic term without listing all the terms",
+        "ar": "أوجد الحد الحسابي العاشر دون كتابة كل الحدود"
+      },
+      "steps": [
+        {
+          "en": "From term 1 to term 10 there are nine steps. Start at 2 and add 2 nine times: $a_{10}=2+9×2=20$.",
+          "ar": "من الحد الأول إلى الحد العاشر تسع خطوات. ابدأ من ٢ وأضف ٢ تسع مرات: $a_{10}=2+9×2=20$."
+        },
+        {
+          "en": "For term $n$, use $a_n=a_1+(n−1)d$. The difference can also be negative. In 12, 9, 6, 3, …, each step adds $−3$.",
+          "ar": "لإيجاد الحد رقم $n$، استخدم $a_n=a_1+(n−1)d$. وقد يكون الفرق سالباً. في ١٢، ٩، ٦، ٣، … نضيف $−3$ في كل خطوة."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Geometric sequences: multiply by the same factor",
+        "ar": "المتتاليات الهندسية: اضرب في العامل نفسه"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Start with 2 counters and double the whole collection each round. The counts are **2, 4, 8, 16, 32**. Divide each term by the one before it. The answer is always 2, so the **common ratio** is $r=2$. The collection gets bigger, so doubling it adds more counters each time.",
+        "ar": "ابدأ بقطعتين وضاعف المجموعة كلها في كل جولة. الأعداد هي **٢، ٤، ٨، ١٦، ٣٢**. اقسم كل حد على الحد الذي قبله. الناتج دائماً ٢، لذا فإن **النسبة المشتركة** هي $r=2$. تكبر المجموعة، فتضيف مضاعفتها عدداً أكبر من القطع في كل مرة."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "sequence",
+      "values": [
+        2,
+        4,
+        8,
+        16,
+        32
+      ],
+      "stepLabel": "×2",
+      "caption": {
+        "en": "Geometric growth, on the same axes as the previous graph. Each point is twice as high as the previous one. The increases are 2, 4, 8 and 16.",
+        "ar": "النمو الهندسي على مقياس الرسم السابق نفسه. ارتفاع كل نقطة ضعف ارتفاع سابقتها. الزيادات هي ٢، ٤، ٨، ١٦."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Find the 6th geometric term",
+        "ar": "أوجد الحد الهندسي السادس"
+      },
+      "steps": [
+        {
+          "en": "From term 1 to term 6 there are five steps. Double five times: $a_6=2×2^5=64$. In general, $a_n=a_1×r^{n−1}$.",
+          "ar": "من الحد الأول إلى الحد السادس خمس خطوات. ضاعف خمس مرات: $a_6=2×2^5=64$. وبصورة عامة، $a_n=a_1×r^{n−1}$."
+        },
+        {
+          "en": "A factor between 0 and 1 shrinks positive terms. For example, 48, 24, 12, 6, … uses $r=[[1|2]]$. Each step halves the previous term.",
+          "ar": "إذا كان العامل بين ٠ و١، تصغر الحدود الموجبة. مثلاً، في ٤٨، ٢٤، ١٢، ٦، … تكون $r=[[1|2]]$. كل حد نصف الحد السابق."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 64,
+      "items": [
+        {
+          "label": "1",
+          "value": 2
+        },
+        {
+          "label": "2",
+          "value": 4
+        },
+        {
+          "label": "3",
+          "value": 8
+        },
+        {
+          "label": "4",
+          "value": 16
+        },
+        {
+          "label": "5",
+          "value": 32
+        },
+        {
+          "label": "6",
+          "value": 64
+        }
+      ],
+      "caption": {
+        "en": "Each bar is double the preceding one. There are five doublings between term 1 and term 6.",
+        "ar": "كل عمود ضعف العمود السابق. بين الحد الأول والحد السادس خمس مضاعفات."
+      }
+    },
+    {
+      "t": "key",
+      "text": {
+        "en": "Both examples start 2, 4. Those two terms fit both rules. Compare the third term: adding 2 gives 6, while doubling gives 8. Each graph marks whole-number term positions only.",
+        "ar": "يبدأ المثالان بالحدّين ٢، ٤، وهما يوافقان القاعدتين. قارن الحد الثالث: إضافة ٢ تعطي ٦، والمضاعفة تعطي ٨. يعرض كل رسم نقاطاً عند أرقام الحدود الصحيحة فقط."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "From sequences to sums",
+        "ar": "من المتتاليات إلى المجاميع"
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "Sₙ = [[n(a₁ + aₙ)|2]]  (arithmetic)        Sₙ = a₁ [[1 − rⁿ|1 − r]]  (geometric, r ≠ 1)"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "For an arithmetic sum, write it forwards and backwards and add: each pair of terms gives the same total $a_1 + a_n$, and there are $n$ pairs counting each term twice, so divide by 2. For a geometric sum $S$, the trick is that $S − rS$ cancels almost every term.",
+        "ar": "في المجموع الحسابي، اكتبه من البداية ومن النهاية واجمع: كل زوج من الحدود يعطي المجموع نفسه $a_1 + a_n$، وهناك $n$ من الأزواج يُحسب فيها كل حد مرتين، فنقسم على ٢. وفي المجموع الهندسي $S$ تكمن الحيلة في أن $S − rS$ تلغي معظم الحدود."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Saving each month",
+        "ar": "الادخار شهرياً"
+      },
+      "steps": [
+        {
+          "en": "You save 100 in month 1, 120 in month 2, 140 in month 3… ($d = 20$).",
+          "ar": "تدّخر ١٠٠ في الشهر الأول، و١٢٠ في الثاني، و١٤٠ في الثالث… ($d = 20$)."
+        },
+        {
+          "en": "Month 12: $a_{12} = 100 + 11 × 20 = 320$.",
+          "ar": "الشهر الثاني عشر: $a_{12} = 100 + 11 × 20 = 320$."
+        },
+        {
+          "en": "Total: $S_{12} = [[12(100 + 320)|2]] = 2520$.",
+          "ar": "المجموع: $S_{12} = [[12(100 + 320)|2]] = 2520$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "The 10th term of 5, 8, 11, … is $5 + 10 × 3 = 35$.",
+        "ar": "الحد العاشر في ٥، ٨، ١١، … هو $5 + 10 × 3 = 35$."
+      },
+      "right": {
+        "en": "$5 + 9 × 3 = 32$.",
+        "ar": "$5 + 9 × 3 = 32$."
+      },
+      "why": {
+        "en": "From the 1st term to the 10th there are only 9 steps.",
+        "ar": "من الحد الأول إلى العاشر ٩ خطوات فقط."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Loans",
+            "ar": "القروض"
+          },
+          "text": {
+            "en": "Monthly balances follow a recursive rule: new balance = old × (1 + rate) − payment.",
+            "ar": "يتبع الرصيد الشهري قاعدة استدعائية: الرصيد الجديد = القديم × (١ + الفائدة) − القسط."
+          }
+        },
+        {
+          "title": {
+            "en": "Nature",
+            "ar": "الطبيعة"
+          },
+          "text": {
+            "en": "Fibonacci numbers appear in the spiral counts of many sunflower heads and pine cones.",
+            "ar": "تظهر أعداد فيبوناتشي في أعداد الحلزونات في كثير من أزهار عباد الشمس والأكواز الصنوبرية."
+          }
+        },
+        {
+          "title": {
+            "en": "Programming",
+            "ar": "البرمجة"
+          },
+          "text": {
+            "en": "Recursive functions solve big problems by calling themselves on smaller ones.",
+            "ar": "الدوال الاستدعائية تحل المسائل الكبيرة باستدعاء نفسها على مسائل أصغر."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Fibonacci's Liber Abaci (1202) posed a puzzle about breeding rabbits whose answer is the sequence 1, 1, 2, 3, 5, 8, … The sequence had appeared earlier in Indian work on the rhythms of Sanskrit poetry.",
+        "ar": "طرح كتاب «ليبر أباتشي» لفيبوناتشي (١٢٠٢م) لغزاً عن تكاثر الأرانب جوابه المتتالية ١، ١، ٢، ٣، ٥، ٨، … وكانت هذه المتتالية قد ظهرت قبل ذلك في أعمال هندية عن أوزان الشعر السنسكريتي."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Nature and growth",
+        "ar": "الطبيعة والنمو"
+      },
+      "searchText": {
+        "en": "Sunflowers, pine cones and shells hide number patterns.",
+        "ar": "عباد الشمس والأكواز الصنوبرية والأصداف تخفي أنماطاً عددية."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Count the spirals in the head of many sunflowers and you often find neighbouring **Fibonacci numbers**, such as 34 and 55. Each Fibonacci number is the sum of the two before it.",
+        "ar": "اعدد الحلزونات في رأس كثير من أزهار عباد الشمس فتجد غالباً **عددين متتاليين من أعداد فيبوناتشي**، مثل ٣٤ و٥٥. وكل عدد من أعداد فيبوناتشي مجموع العددين اللذين قبله."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 21,
+      "items": [
+        {
+          "label": "1",
+          "value": 1
+        },
+        {
+          "label": "1",
+          "value": 1
+        },
+        {
+          "label": "2",
+          "value": 2
+        },
+        {
+          "label": "3",
+          "value": 3
+        },
+        {
+          "label": "5",
+          "value": 5
+        },
+        {
+          "label": "8",
+          "value": 8
+        },
+        {
+          "label": "13",
+          "value": 13
+        },
+        {
+          "label": "21",
+          "value": 21
+        }
+      ],
+      "caption": {
+        "en": "Each bar is the sum of the two above it.",
+        "ar": "كل عمود مجموع العمودين اللذين فوقه."
+      }
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "A recursive sequence: $F_{n+1} = F_n + F_{n−1}$.",
+          "ar": "متتالية استدعائية: $F_{n+1} = F_n + F_{n−1}$."
+        },
+        {
+          "en": "Ratios of neighbours approach the golden ratio ≈ 1.618.",
+          "ar": "نسبة كل عدد إلى الذي قبله تقترب من النسبة الذهبية ≈ 1.618."
+        }
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Next numbers and the ratio",
+        "ar": "الأعداد التالية والنسبة"
+      },
+      "steps": [
+        {
+          "en": "After 13, 21 come $34$ and $55$.",
+          "ar": "بعد ١٣ و٢١ يأتي $34$ و $55$."
+        },
+        {
+          "en": "$[[55|34]] ≈ 1.618$: very close to the golden ratio.",
+          "ar": "$[[55|34]] ≈ 1.618$: قريبة جداً من النسبة الذهبية."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A pattern starts 3, 9, 27, … with a common ratio. Find the fourth term.",
+        "ar": "يبدأ نمط بـ٣، ٩، ٢٧، … وله نسبة مشتركة. أوجد الحد الرابع."
+      },
+      "answer": 81,
+      "solution": {
+        "en": "Each step triples the previous term. The fourth is $27×3=81$.",
+        "ar": "في كل خطوة نضرب الحد السابق في ٣. الحد الرابع $27×3=81$."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Both patterns begin 2, 4. Which third term gives an arithmetic sequence?",
+        "ar": "يبدأ النمطان بـ٢، ٤. أيُّ حد ثالث يعطي متتالية حسابية؟"
+      },
+      "options": [
+        "6",
+        "8",
+        "10",
+        "4"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "The first difference is $4−2=2$. Add that same difference to 4 to get 6.",
+        "ar": "الفرق الأول هو $4−2=2$. أضف الفرق نفسه إلى ٤ لتحصل على ٦."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What is the next term of 2, 6, 18, 54, …?",
+        "ar": "ما الحد التالي في ٢، ٦، ١٨، ٥٤، …؟"
+      },
+      "options": [
+        "162",
+        "108",
+        "72",
+        "90"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Geometric with ratio 3: $54 × 3 = 162$.",
+        "ar": "متتالية هندسية أساسها ٣: $54 × 3 = 162$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find $1 + 2 + 4 + 8 + ⋯ + 512$ (10 terms).",
+        "ar": "أوجد $1 + 2 + 4 + 8 + ⋯ + 512$ (١٠ حدود)."
+      },
+      "answer": 1023,
+      "tol": 0,
+      "solution": {
+        "en": "$[[2^{10} − 1|2 − 1]] = 1023$.",
+        "ar": "$[[2^{10} − 1|2 − 1]] = 1023$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Arithmetic: add a constant; geometric: multiply by a constant.",
+          "ar": "الحسابية: نضيف ثابتاً؛ الهندسية: نضرب في ثابت."
+        },
+        {
+          "en": "Recursion defines each term from earlier terms.",
+          "ar": "الاستدعاء الذاتي يعرّف كل حد بدلالة الحدود السابقة."
+        },
+        {
+          "en": "Pairing and cancelling tricks give quick sum formulas.",
+          "ar": "حيل الاقتران والحذف تعطي صيغ جمع سريعة."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, College Algebra 2e, Section 9.2: Arithmetic Sequences",
+      "url": "https://openstax.org/books/college-algebra-2e/pages/9-2-arithmetic-sequences",
+      "note": {
+        "en": "recursive and explicit formulas",
+        "ar": "الصيغ الاستدعائية والصريحة"
+      }
+    },
+    {
+      "title": "OpenStax, College Algebra 2e, Section 9.3: Geometric Sequences",
+      "url": "https://openstax.org/books/college-algebra-2e/pages/9-3-geometric-sequences",
+      "note": {
+        "en": "growth by a constant ratio",
+        "ar": "النمو بنسبة ثابتة"
+      }
+    },
+    {
+      "title": "Math is Fun: Sequences",
+      "url": "https://www.mathsisfun.com/algebra/sequences-series.html",
+      "note": {
+        "en": "friendly introduction",
+        "ar": "مدخل ميسّر"
+      }
+    },
+    {
+      "title": "Khan Academy Arabic",
+      "url": "https://ar.khanacademy.org/math",
+      "note": {
+        "en": "Arabic explanations and practice",
+        "ar": "شروح وتمارين بالعربية"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A sequence is an ordered list of terms. A recursive rule gives new terms from earlier ones. An arithmetic sequence adds a fixed amount each step, and a geometric sequence multiplies by a fixed factor.",
+    "ar": "المتتالية قائمة مرتّبة من الحدود. والقاعدة التكرارية تعطي حدوداً جديدة باستخدام حدود سابقة. في المتتالية الحسابية نضيف مقداراً ثابتاً، وفي الهندسية نضرب في عامل ثابت."
+  }
+}

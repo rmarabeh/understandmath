@@ -1,0 +1,217 @@
+{
+  "slug": "product-quotient-rules",
+  "topic": 5,
+  "title": {
+    "en": "Product and quotient rules",
+    "ar": "قاعدتا الضرب والقسمة"
+  },
+  "question": {
+    "en": "What changes when both factors change?",
+    "ar": "ماذا يحدث عندما يتغيّر العاملان معاً؟"
+  },
+  "prereq": [
+    "derivatives"
+  ],
+  "difficulty": "advanced",
+  "related": [
+    "derivatives"
+  ],
+  "objectives": [
+    {
+      "en": "The product rule adds the contribution of each changing factor. The quotient rule combines a changing numerator and denominator and requires a nonzero denominator.",
+      "ar": "تجمع قاعدة الضرب مساهمة كل عامل متغيّر. تجمع قاعدة القسمة أثر تغيّر البسط والمقام وتتطلّب مقاماً غير صفري."
+    },
+    {
+      "en": "A change in revenue can come from price changes and changes in how many units are sold.",
+      "ar": "قد يتغيّر الإيراد بفعل تغيّر السعر أو عدد الوحدات المباعة."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "model",
+      "title": {
+        "en": "A changing rectangle",
+        "ar": "مستطيل يتغيّر"
+      },
+      "text": {
+        "en": "A rectangle has length 4 and width 3. Both grow. Imagine a thin strip added along each side.",
+        "ar": "طول مستطيل ٤ وعرضه ٣، وكلاهما يزداد. تخيّل شريطاً رفيعاً يُضاف إلى كل جانب."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        5
+      ],
+      "yr": [
+        0,
+        40
+      ],
+      "xstep": 1,
+      "ystep": 10,
+      "curves": [
+        {
+          "f": "x*(x+3)",
+          "label": "x(x+3)",
+          "lx": 4
+        }
+      ],
+      "caption": {
+        "en": "For a rectangle with sides x and x + 3, both side lengths change with x.",
+        "ar": "في مستطيل ضلعاه x وx + 3 يتغيّر الطولان مع x."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "The product rule adds the contribution of each changing factor. The quotient rule combines a changing numerator and denominator and requires a nonzero denominator.",
+        "ar": "تجمع قاعدة الضرب مساهمة كل عامل متغيّر. تجمع قاعدة القسمة أثر تغيّر البسط والمقام وتتطلّب مقاماً غير صفري."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "For a small step, the product gains two strips and a tiny corner. Each strip contributes a first-order term. The corner is a product of two small changes, so it vanishes after dividing by the step and taking the limit. For the quotient, write $f=(f/g)g$ and solve the product rule for $(f/g)′$.",
+        "ar": "عند خطوة صغيرة يزداد حاصل الضرب بشريطين وزاوية صغيرة. لكل شريط مساهمة من الرتبة الأولى. أما الزاوية فحاصل ضرب تغيّرين صغيرين، فتختفي عند القسمة على الخطوة ثم أخذ النهاية. وللقسمة اكتب $f=(f/g)g$، ثم اعزل $(f/g)′$ من قاعدة الضرب."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "(fg)′ = f′g + fg′       (f/g)′ = [[f′g − fg′|g²]]"
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Differentiate $x(x+3)$",
+        "ar": "اشتق $x(x+3)$"
+      },
+      "steps": [
+        {
+          "en": "The first strip contributes $1·(x+3)$.",
+          "ar": "يساهم الشريط الأول بـ $1·(x+3)$."
+        },
+        {
+          "en": "The second contributes $x·1$. The derivative is $2x+3$.",
+          "ar": "يساهم الثاني بـ $x·1$. إذن المشتقة $2x+3$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Differentiate $x/(x+1)$",
+        "ar": "اشتق $x/(x+1)$"
+      },
+      "steps": [
+        {
+          "en": "The numerator of the derivative is $(x+1)−x=1$.",
+          "ar": "بسط المشتقة $(x+1)−x=1$."
+        },
+        {
+          "en": "The result is $1/(x+1)^2$ for $x≠−1$.",
+          "ar": "الناتج $1/(x+1)^2$ عندما $x≠−1$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Differentiate both factors and multiply.",
+        "ar": "اشتق العاملين ثم اضربهما."
+      },
+      "right": {
+        "en": "Differentiate one factor at a time and add both contributions.",
+        "ar": "اشتق عاملاً واحداً في كل حد ثم اجمع المساهمتين."
+      },
+      "why": {
+        "en": "For a small step, the product gains two strips and a tiny corner. Each strip contributes a first-order term. The corner is a product of two small changes, so it vanishes after dividing by the step and taking the limit. For the quotient, write $f=(f/g)g$ and solve the product rule for $(f/g)′$.",
+        "ar": "عند خطوة صغيرة يزداد حاصل الضرب بشريطين وزاوية صغيرة. لكل شريط مساهمة من الرتبة الأولى. أما الزاوية فحاصل ضرب تغيّرين صغيرين، فتختفي عند القسمة على الخطوة ثم أخذ النهاية. وللقسمة اكتب $f=(f/g)g$، ثم اعزل $(f/g)′$ من قاعدة الضرب."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Revenue",
+            "ar": "الإيراد"
+          },
+          "text": {
+            "en": "A change in revenue can come from price changes and changes in how many units are sold.",
+            "ar": "قد يتغيّر الإيراد بفعل تغيّر السعر أو عدد الوحدات المباعة."
+          }
+        }
+      ]
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find the derivative of $x(x+3)$ at 2.",
+        "ar": "أوجد مشتقة $x(x+3)$ عند ٢."
+      },
+      "answer": 7,
+      "solution": {
+        "en": "$2×2+3=7$.",
+        "ar": "$2×2+3=7$."
+      },
+      "tol": 0
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find the derivative of $x/(x+1)$ at 1.",
+        "ar": "أوجد مشتقة $x/(x+1)$ عند ١."
+      },
+      "answer": 0.25,
+      "solution": {
+        "en": "$1/(1+1)^2=1/4$.",
+        "ar": "$1/(1+1)^2=1/4$."
+      },
+      "tol": 0
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Which denominator appears in the quotient rule?",
+        "ar": "أيّ مقام يظهر في قاعدة القسمة؟"
+      },
+      "explain": {
+        "en": "Isolating the derivative after the product rule gives $g²$.",
+        "ar": "يعطي عزل المشتقة بعد تطبيق قاعدة الضرب $g²$."
+      },
+      "options": [
+        "$g²$",
+        "$g$",
+        "$g′$"
+      ],
+      "answer": 0
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "The product rule adds the contribution of each changing factor. The quotient rule combines a changing numerator and denominator and requires a nonzero denominator.",
+          "ar": "تجمع قاعدة الضرب مساهمة كل عامل متغيّر. تجمع قاعدة القسمة أثر تغيّر البسط والمقام وتتطلّب مقاماً غير صفري."
+        },
+        {
+          "en": "Differentiate one factor at a time and add both contributions.",
+          "ar": "اشتق عاملاً واحداً في كل حد ثم اجمع المساهمتين."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax: Differentiation Rules",
+      "url": "https://openstax.org/books/calculus-volume-1/pages/3-3-differentiation-rules"
+    }
+  ],
+  "definition": {
+    "en": "The product rule adds the contribution of each changing factor. The quotient rule combines a changing numerator and denominator and requires a nonzero denominator.",
+    "ar": "تجمع قاعدة الضرب مساهمة كل عامل متغيّر. تجمع قاعدة القسمة أثر تغيّر البسط والمقام وتتطلّب مقاماً غير صفري."
+  }
+}

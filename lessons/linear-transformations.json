@@ -1,0 +1,422 @@
+{
+  "slug": "linear-transformations",
+  "difficulty": "advanced",
+  "topic": 8,
+  "prereq": [
+    "matrices",
+    "transformations-symmetry"
+  ],
+  "related": [
+    "eigenvalues"
+  ],
+  "title": {
+    "en": "Linear transformations",
+    "ar": "التحويلات الخطية"
+  },
+  "question": {
+    "en": "What does a matrix actually do to space?",
+    "ar": "ماذا تفعل المصفوفة بالفضاء فعلاً؟"
+  },
+  "objectives": [
+    {
+      "en": "See a matrix as a transformation of the plane.",
+      "ar": "رؤية المصفوفة تحويلاً للمستوى."
+    },
+    {
+      "en": "Read the transformation from where the basis vectors go.",
+      "ar": "قراءة التحويل من مواضع متجهات الأساس الجديدة."
+    },
+    {
+      "en": "Interpret the determinant as an area scale factor.",
+      "ar": "تفسير المحدد معاملاً لتغير المساحة."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Editing a photo",
+        "ar": "تحرير صورة"
+      },
+      "text": {
+        "en": "In a photo app you can rotate, flip, stretch or slant (\"shear\") a picture. Each tool moves every pixel by the same rule, keeps straight lines straight and keeps the centre fixed. Every one of these tools is a 2 × 2 matrix.",
+        "ar": "في تطبيق الصور يمكنك تدوير الصورة أو قلبها أو مدّها أو إمالتها (القص). كل أداة تحرّك كل بكسل بالقاعدة نفسها، وتُبقي الخطوط المستقيمة مستقيمة والمركز ثابتاً. وكل واحدة من هذه الأدوات مصفوفة ٢ × ٢."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🖼️",
+          "label": {
+            "en": "Original photo",
+            "ar": "الصورة الأصلية"
+          },
+          "value": ""
+        },
+        {
+          "icon": "↔",
+          "label": {
+            "en": "Stretch horizontally",
+            "ar": "مدّد أفقياً"
+          },
+          "value": "×2"
+        },
+        {
+          "icon": "▭",
+          "label": {
+            "en": "Pixels follow one rule",
+            "ar": "تتحرك البكسلات بقاعدة واحدة"
+          },
+          "value": ""
+        }
+      ],
+      "caption": {
+        "en": "Original photo, Stretch horizontally (×2), Pixels follow one rule.",
+        "ar": "الصورة الأصلية، مدّد أفقياً (×2)، تتحرك البكسلات بقاعدة واحدة."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "bars",
+      "rows": [
+        {
+          "n": 2,
+          "k": 1,
+          "label": "×1",
+          "color": "#94a3b8"
+        },
+        {
+          "n": 2,
+          "k": 2,
+          "label": "×2",
+          "color": "#2563eb"
+        }
+      ],
+      "caption": {
+        "en": "Stretching sideways by 2 doubles every area: the determinant is 2.",
+        "ar": "المدّ الأفقي بمعامل ٢ يضاعف كل مساحة: المحدد يساوي ٢."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Tool",
+          "ar": "الأداة"
+        },
+        {
+          "en": "(1, 0) goes to",
+          "ar": "(1, 0) تذهب إلى"
+        },
+        {
+          "en": "(0, 1) goes to",
+          "ar": "(0, 1) تذهب إلى"
+        },
+        {
+          "en": "Area ×",
+          "ar": "المساحة ×"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "rotate 90°",
+            "ar": "تدوير $90°$"
+          },
+          "(0, 1)",
+          "(−1, 0)",
+          "1"
+        ],
+        [
+          {
+            "en": "flip left–right",
+            "ar": "قلب أفقي"
+          },
+          "(−1, 0)",
+          "(0, 1)",
+          "1"
+        ],
+        [
+          {
+            "en": "stretch ×2 sideways",
+            "ar": "مدّ أفقي ×٢"
+          },
+          "(2, 0)",
+          "(0, 1)",
+          "2"
+        ],
+        [
+          {
+            "en": "shear",
+            "ar": "قص"
+          },
+          "(1, 0)",
+          "(1, 1)",
+          "1"
+        ]
+      ],
+      "caption": {
+        "en": "Knowing where the two basic arrows go tells you everything; those images are the matrix columns.",
+        "ar": "معرفة أين يذهب السهمان الأساسيان تخبرك بكل شيء، وصورتاهما هما عمودا المصفوفة."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Moving the whole grid",
+        "ar": "تحريك الشبكة كلها"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Imagine the plane as a sheet of graph paper. A **linear transformation** stretches, rotates, reflects or shears the whole sheet, keeping grid lines straight, parallel and evenly spaced, with the origin fixed. Every such transformation is described by a matrix, and every matrix is such a transformation.",
+        "ar": "تخيّل المستوى ورقة رسم بياني. **التحويل الخطي** يمدّ الورقة كلها أو يديرها أو يعكسها أو يقصّها، مع بقاء خطوط الشبكة مستقيمة ومتوازية ومتساوية التباعد، وبقاء نقطة الأصل ثابتة. وكل تحويل من هذا النوع تصفه مصفوفة، وكل مصفوفة تحويل من هذا النوع."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A transformation $T$ is linear if $T(\\mathbf{u} + \\mathbf{v}) = T(\\mathbf{u}) + T(\\mathbf{v})$ and $T(k\\mathbf{v}) = kT(\\mathbf{v})$. Its matrix has as columns the images of $(1, 0)$ and $(0, 1)$.",
+        "ar": "يكون التحويل $T$ خطياً إذا كان $T(\\mathbf{u} + \\mathbf{v}) = T(\\mathbf{u}) + T(\\mathbf{v})$ و $T(k\\mathbf{v}) = kT(\\mathbf{v})$. وأعمدة مصفوفته هي صورتا $(1, 0)$ و $(0, 1)$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "vec",
+      "range": [
+        -1,
+        4
+      ],
+      "matrix": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "vecs": [
+        {
+          "v": [
+            1,
+            0
+          ],
+          "color": "#e11d48",
+          "label": "i"
+        },
+        {
+          "v": [
+            0,
+            1
+          ],
+          "color": "#0d9488",
+          "label": "j"
+        },
+        {
+          "v": [
+            2,
+            1
+          ],
+          "color": "#6366f1",
+          "label": "(2, 1)"
+        }
+      ],
+      "dur": 3000,
+      "note": {
+        "en": "Shear matrix",
+        "ar": "مصفوفة القص"
+      },
+      "showMatrix": true,
+      "note2": {
+        "en": "grid lines stay straight and parallel",
+        "ar": "خطوط الشبكة تبقى مستقيمة ومتوازية"
+      },
+      "caption": {
+        "en": "A linear transformation moves the whole grid at once. Watch where $i$ and $j$ land: that is all you need to know, because every other vector follows them.",
+        "ar": "التحويل الخطي يحرّك الشبكة كلها دفعة واحدة. لاحظ أين يقع $i$ و $j$: هذا كل ما تحتاج إليه، لأن كل متجه آخر يتبعهما."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "rotation by θ:  (cos θ  −sin θ;  sin θ  cos θ)        area scale factor = |det|"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Every vector is $x(1, 0) + y(0, 1)$. By linearity, its image is $x · T(1, 0) + y · T(0, 1)$. So once you know where the two basis vectors land, you know where everything lands: that is why their images form the matrix. The unit square becomes a parallelogram whose area is $|\\det|$.",
+        "ar": "كل متجه هو $x(1, 0) + y(0, 1)$. وبالخطية تكون صورته $x · T(1, 0) + y · T(0, 1)$. لذا بمجرد أن تعرف أين يقع متجها الأساس تعرف أين يقع كل شيء، ولهذا تكوّن صورتاهما المصفوفة. ويتحول مربع الوحدة إلى متوازي أضلاع مساحته $|\\det|$."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "A shear",
+        "ar": "القص"
+      },
+      "steps": [
+        {
+          "en": "$(1\\ 1;\\ 0\\ 1)$ keeps $(1, 0)$ and sends $(0, 1)$ to $(1, 1)$.",
+          "ar": "المصفوفة $(1\\ 1;\\ 0\\ 1)$ تُبقي $(1, 0)$ وترسل $(0, 1)$ إلى $(1, 1)$."
+        },
+        {
+          "en": "Squares lean into parallelograms; $\\det = 1$, so areas are unchanged.",
+          "ar": "تميل المربعات فتصبح متوازيات أضلاع، و $\\det = 1$ فلا تتغير المساحات."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Moving every point 2 units right is a linear transformation.",
+        "ar": "تحريك كل نقطة وحدتين إلى اليمين تحويل خطي."
+      },
+      "right": {
+        "en": "A translation moves the origin, so it is not linear.",
+        "ar": "الانسحاب يحرّك نقطة الأصل، لذا فهو ليس خطياً."
+      },
+      "why": {
+        "en": "Linear maps always send $(0, 0)$ to $(0, 0)$.",
+        "ar": "التحويلات الخطية ترسل دائماً $(0, 0)$ إلى $(0, 0)$."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "3D graphics",
+            "ar": "الرسوميات ثلاثية الأبعاد"
+          },
+          "text": {
+            "en": "Every frame of a video game rotates and projects millions of points with matrices.",
+            "ar": "كل إطار في لعبة فيديو يدير ملايين النقاط ويسقطها باستخدام المصفوفات."
+          }
+        },
+        {
+          "title": {
+            "en": "Robotics",
+            "ar": "الروبوتات"
+          },
+          "text": {
+            "en": "Robot arms combine rotation matrices to place their hands precisely.",
+            "ar": "تجمع أذرع الروبوتات مصفوفات الدوران لوضع أيديها بدقة."
+          }
+        },
+        {
+          "title": {
+            "en": "Image editing",
+            "ar": "تحرير الصور"
+          },
+          "text": {
+            "en": "Rotate, flip and skew tools apply linear transformations to pixels.",
+            "ar": "أدوات التدوير والقلب والإمالة تطبّق تحويلات خطية على البكسلات."
+          }
+        }
+      ]
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Which matrix reflects points in the x-axis?",
+        "ar": "أي مصفوفة تعكس النقاط حول المحور السيني؟"
+      },
+      "options": [
+        "$(1\\ 0;\\ 0\\ −1)$",
+        "$(−1\\ 0;\\ 0\\ 1)$",
+        "$(0\\ 1;\\ 1\\ 0)$",
+        "$(1\\ 0;\\ 0\\ 1)$"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "$(1, 0)$ stays, $(0, 1)$ goes to $(0, −1)$: those are the columns.",
+        "ar": "يبقى $(1, 0)$، ويذهب $(0, 1)$ إلى $(0, −1)$: وهذان هما العمودان."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A transformation has matrix $(3\\ 0;\\ 0\\ 2)$. By what factor does it multiply areas?",
+        "ar": "لتحويل المصفوفة $(3\\ 0;\\ 0\\ 2)$. بأي معامل يضرب المساحات؟"
+      },
+      "answer": 6,
+      "tol": 0,
+      "solution": {
+        "en": "$\\det = 3 × 2 − 0 = 6$.",
+        "ar": "$\\det = 3 × 2 − 0 = 6$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A shear maps $(x,y)$ to $(x+y,y)$. What is the new first coordinate of $(2,3)$?",
+        "ar": "يحوّل القص $(x,y)$ إلى $(x+y,y)$. ما الإحداثي الأول الجديد للنقطة $(2,3)$؟"
+      },
+      "answer": 5,
+      "tol": 0,
+      "solution": {
+        "en": "Add the coordinates to obtain the first coordinate $2+3=5$.",
+        "ar": "اجمع الإحداثيين لتحصل على الإحداثي الأول $2+3=5$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "A matrix is a transformation that keeps grid lines straight and the origin fixed.",
+          "ar": "المصفوفة تحويل يُبقي خطوط الشبكة مستقيمة ونقطة الأصل ثابتة."
+        },
+        {
+          "en": "Its columns are where the basis vectors go.",
+          "ar": "أعمدتها هي مواضع متجهات الأساس الجديدة."
+        },
+        {
+          "en": "$|\\det|$ is the area scale factor.",
+          "ar": "$|\\det|$ هو معامل تغير المساحة."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "Immersive Linear Algebra",
+      "url": "https://immersivemath.com/",
+      "note": {
+        "en": "interactive transformations of the plane",
+        "ar": "تحويلات تفاعلية للمستوى"
+      }
+    },
+    {
+      "title": "3Blue1Brown: Essence of linear algebra",
+      "url": "https://www.3blue1brown.com/",
+      "note": {
+        "en": "matrices as transformations, visually",
+        "ar": "المصفوفات تحويلاتٍ بصرياً"
+      }
+    },
+    {
+      "title": "MIT OpenCourseWare 18.06, Linear Algebra",
+      "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+      "note": {
+        "en": "university lectures by Gilbert Strang",
+        "ar": "محاضرات جامعية لجيلبرت سترانغ"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A linear transformation maps vectors to vectors while preserving addition and multiplication by a number.",
+    "ar": "التحويل الخطي يحوّل المتّجهات إلى متّجهات مع الحفاظ على جمعها وضربها في عدد."
+  }
+}

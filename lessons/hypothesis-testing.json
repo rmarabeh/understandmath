@@ -1,0 +1,248 @@
+{
+  "slug": "hypothesis-testing",
+  "topic": 6,
+  "title": {
+    "en": "Hypothesis testing",
+    "ar": "اختبار الفرضيات"
+  },
+  "question": {
+    "en": "How unusual is a result if the starting model is true?",
+    "ar": "إلى أي مدى تكون النتيجة غير معتادة إذا صحّ النموذج المفترض؟"
+  },
+  "prereq": [
+    "probability",
+    "distributions",
+    "statistical-inference"
+  ],
+  "difficulty": "advanced",
+  "related": [
+    "probability",
+    "distributions",
+    "statistical-inference"
+  ],
+  "objectives": [
+    {
+      "en": "A hypothesis test compares a statistic with its distribution under a null hypothesis. The p-value is the probability under that model of a result at least as extreme in the direction specified by the alternative.",
+      "ar": "يقارن اختبار الفرضيات إحصاءً بتوزيعه في ظل فرضية العدم. والقيمة الاحتمالية هي احتمال نتيجة بهذه الدرجة من التطرّف أو أكثر في الاتجاه الذي تحدّده الفرضية البديلة وفق ذلك النموذج."
+    },
+    {
+      "en": "Choose the statistic and alternative first when comparing two randomized versions of a page.",
+      "ar": "حدّد الإحصاء والفرضية البديلة مسبقاً عند مقارنة نسختين من صفحة بتوزيع عشوائي."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "model",
+      "title": {
+        "en": "Five coin tosses",
+        "ar": "خمس رميات لقطعة نقدية"
+      },
+      "text": {
+        "en": "A new coin lands heads five times in five tosses. Could a fair coin produce such a high count?",
+        "ar": "ظهرت الصورة خمس مرات في خمس رميات لقطعة جديدة. هل يمكن لقطعة عادلة أن تعطي هذا العدد المرتفع؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 10,
+      "items": [
+        {
+          "label": "0",
+          "value": 1,
+          "text": "1/32",
+          "color": "#6366f1"
+        },
+        {
+          "label": "1",
+          "value": 5,
+          "text": "5/32",
+          "color": "#6366f1"
+        },
+        {
+          "label": "2",
+          "value": 10,
+          "text": "10/32",
+          "color": "#6366f1"
+        },
+        {
+          "label": "3",
+          "value": 10,
+          "text": "10/32",
+          "color": "#6366f1"
+        },
+        {
+          "label": "4",
+          "value": 5,
+          "text": "5/32",
+          "color": "#6366f1"
+        },
+        {
+          "label": "5",
+          "value": 1,
+          "text": "1/32",
+          "color": "#0d9488"
+        }
+      ],
+      "caption": {
+        "en": "For five fair tosses, the bars show the number of heads and its probability. A test for excess heads uses the upper tail.",
+        "ar": "لخمس رميات عادلة تبيّن الأعمدة عدد مرات ظهور الصورة واحتماله. ويستخدم اختبار زيادة الصورة الذيل العلوي."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A hypothesis test compares a statistic with its distribution under a null hypothesis. The p-value is the probability under that model of a result at least as extreme in the direction specified by the alternative.",
+        "ar": "يقارن اختبار الفرضيات إحصاءً بتوزيعه في ظل فرضية العدم. والقيمة الاحتمالية هي احتمال نتيجة بهذه الدرجة من التطرّف أو أكثر في الاتجاه الذي تحدّده الفرضية البديلة وفق ذلك النموذج."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Specify the alternative before seeing the data. A one-sided test counts the tail named by the alternative. A two-sided test accounts for departures in either direction.",
+        "ar": "حدّد الفرضية البديلة قبل رؤية البيانات. يعدّ الاختبار أحادي الطرف النتائج في الذيل الذي تسمّيه البديلة. ويراعي الاختبار ثنائي الطرف الانحرافات في الاتجاهين."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "A one-sided test",
+        "ar": "اختبار أحادي الطرف"
+      },
+      "steps": [
+        {
+          "en": "For excess heads, the only outcome as high as five heads is five heads. Under fairness it has probability $1/32=0.03125$.",
+          "ar": "لزيادة الصورة، النتيجة الوحيدة التي لا تقل عن خمس صور هي خمس صور. احتمالها لقطعة عادلة $1/32=0.03125$."
+        },
+        {
+          "en": "At a pre-chosen 5% level, this is small enough to reject fairness in the one-sided test.",
+          "ar": "عند مستوى ٥٪ محدّد مسبقاً، تكفي هذه القيمة لرفض العدالة في الاختبار أحادي الطرف."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "A two-sided test",
+        "ar": "اختبار ثنائي الطرف"
+      },
+      "steps": [
+        {
+          "en": "Count equally extreme outcomes in both directions, 0 heads and 5 heads.",
+          "ar": "عدّ النتيجتين المتساويتين في التطرّف في الاتجاهين: صفر صور وخمس صور."
+        },
+        {
+          "en": "Their combined probability is $2/32=0.0625$. At 5%, this test does not reject.",
+          "ar": "احتمالهما معاً $2/32=0.0625$. عند مستوى ٥٪ لا يرفض هذا الاختبار فرضية العدم."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "The p-value is the chance the null is true.",
+        "ar": "القيمة الاحتمالية هي احتمال صحّة فرضية العدم."
+      },
+      "right": {
+        "en": "The p-value assumes the null and measures how unusual the observed statistic is under that assumption.",
+        "ar": "تفترض القيمة الاحتمالية صحّة فرضية العدم وتقيس مدى غرابة الإحصاء المرصود وفق ذلك الافتراض."
+      },
+      "why": {
+        "en": "Specify the alternative before seeing the data. A one-sided test counts the tail named by the alternative. A two-sided test accounts for departures in either direction.",
+        "ar": "حدّد الفرضية البديلة قبل رؤية البيانات. يعدّ الاختبار أحادي الطرف النتائج في الذيل الذي تسمّيه البديلة. ويراعي الاختبار ثنائي الطرف الانحرافات في الاتجاهين."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "A/B comparison",
+            "ar": "مقارنة أ/ب"
+          },
+          "text": {
+            "en": "Choose the statistic and alternative first when comparing two randomized versions of a page.",
+            "ar": "حدّد الإحصاء والفرضية البديلة مسبقاً عند مقارنة نسختين من صفحة بتوزيع عشوائي."
+          }
+        }
+      ]
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Write the one-sided p-value for five heads in five tosses as a decimal.",
+        "ar": "اكتب القيمة الاحتمالية أحادية الطرف لخمس صور في خمس رميات على صورة عدد عشري."
+      },
+      "answer": 0.03125,
+      "solution": {
+        "en": "$1/32=0.03125$.",
+        "ar": "$1/32=0.03125$."
+      },
+      "tol": 0
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Write the two-sided p-value for five heads in five tosses as a decimal.",
+        "ar": "اكتب القيمة الاحتمالية ثنائية الطرف لخمس صور في خمس رميات على صورة عدد عشري."
+      },
+      "answer": 0.0625,
+      "solution": {
+        "en": "$2/32=0.0625$.",
+        "ar": "$2/32=0.0625$."
+      },
+      "tol": 0
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Why are both extremes included in the two-sided test?",
+        "ar": "لماذا ندرج الطرفين في الاختبار ثنائي الطرف؟"
+      },
+      "explain": {
+        "en": "The alternative allows a bias toward either side of the coin.",
+        "ar": "تسمح الفرضية البديلة بانحياز لأيّ وجه من وجهي القطعة."
+      },
+      "options": [
+        {
+          "en": "Either direction is a departure from fairness.",
+          "ar": "أيّ اتجاه يمثّل انحرافاً عن العدالة."
+        },
+        {
+          "en": "The same event is counted twice.",
+          "ar": "نعدّ الحدث نفسه مرتين."
+        },
+        {
+          "en": "Only heads can support the alternative.",
+          "ar": "الصورة وحدها قد تدعم البديلة."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "A hypothesis test compares a statistic with its distribution under a null hypothesis. The p-value is the probability under that model of a result at least as extreme in the direction specified by the alternative.",
+          "ar": "يقارن اختبار الفرضيات إحصاءً بتوزيعه في ظل فرضية العدم. والقيمة الاحتمالية هي احتمال نتيجة بهذه الدرجة من التطرّف أو أكثر في الاتجاه الذي تحدّده الفرضية البديلة وفق ذلك النموذج."
+        },
+        {
+          "en": "The p-value assumes the null and measures how unusual the observed statistic is under that assumption.",
+          "ar": "تفترض القيمة الاحتمالية صحّة فرضية العدم وتقيس مدى غرابة الإحصاء المرصود وفق ذلك الافتراض."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax: Hypothesis Testing of a Single Mean and Single Proportion",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/9-introduction"
+    }
+  ],
+  "definition": {
+    "en": "A hypothesis test compares a statistic with its distribution under a null hypothesis. The p-value is the probability under that model of a result at least as extreme in the direction specified by the alternative.",
+    "ar": "يقارن اختبار الفرضيات إحصاءً بتوزيعه في ظل فرضية العدم. والقيمة الاحتمالية هي احتمال نتيجة بهذه الدرجة من التطرّف أو أكثر في الاتجاه الذي تحدّده الفرضية البديلة وفق ذلك النموذج."
+  }
+}

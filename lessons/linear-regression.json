@@ -1,0 +1,240 @@
+{
+  "slug": "linear-regression",
+  "topic": 6,
+  "title": {
+    "en": "Correlation and linear regression",
+    "ar": "الارتباط والانحدار الخطي"
+  },
+  "question": {
+    "en": "What can a line tell us about a cloud of points?",
+    "ar": "ماذا يخبرنا مستقيم عن سحابة نقاط؟"
+  },
+  "prereq": [
+    "data-visualization",
+    "linear-functions",
+    "mean-spread"
+  ],
+  "difficulty": "advanced",
+  "related": [
+    "data-visualization",
+    "linear-functions",
+    "mean-spread"
+  ],
+  "objectives": [
+    {
+      "en": "Correlation measures the direction and strength of a linear association. A least-squares regression line minimizes the sum of squared vertical residuals, where a residual is observed minus predicted.",
+      "ar": "يقيس الارتباط اتجاه العلاقة الخطية وقوّتها. ويقلّل مستقيم المربّعات الصغرى مجموع مربّعات البواقي الرأسية، حيث الباقي هو القيمة المرصودة مطروحاً منها التوقّع."
+    },
+    {
+      "en": "Use a fitted line within the observed range and inspect the residuals. Extrapolation beyond that range requires additional assumptions.",
+      "ar": "استخدم خط الملاءمة داخل نطاق المشاهدات وافحص البواقي. ويتطلّب التمديد خارج هذا النطاق افتراضات إضافية."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "model",
+      "title": {
+        "en": "Predict a plant height",
+        "ar": "توقّع ارتفاع نبات"
+      },
+      "text": {
+        "en": "Three observations of a plant are (1,3), (2,4), and (3,8), where x is week and y is height in centimetres. A fitted line summarizes the trend.",
+        "ar": "لدينا ثلاثة قياسات لنبات: (1,3) و(2,4) و(3,8)، حيث x الأسبوع وy الارتفاع بالسنتيمتر. يلخّص خط الملاءمة الاتجاه."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        4
+      ],
+      "yr": [
+        0,
+        10
+      ],
+      "xstep": 1,
+      "ystep": 2,
+      "curves": [
+        {
+          "f": "2.5*x",
+          "label": "ŷ = 2.5x",
+          "lx": 3.1
+        }
+      ],
+      "points": [
+        {
+          "x": 1,
+          "y": 3
+        },
+        {
+          "x": 2,
+          "y": 4
+        },
+        {
+          "x": 3,
+          "y": 8
+        }
+      ],
+      "caption": {
+        "en": "The line summarizes the direction. Vertical distances to the observations are residuals.",
+        "ar": "يلخّص الخط اتجاه التغيّر. المسافات الرأسية بينه وبين المشاهدات هي مقادير البواقي."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "Correlation measures the direction and strength of a linear association. A least-squares regression line minimizes the sum of squared vertical residuals, where a residual is observed minus predicted.",
+        "ar": "يقيس الارتباط اتجاه العلاقة الخطية وقوّتها. ويقلّل مستقيم المربّعات الصغرى مجموع مربّعات البواقي الرأسية، حيث الباقي هو القيمة المرصودة مطروحاً منها التوقّع."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Squaring gives a nonnegative penalty and penalizes large misses more heavily. The fitted line passes through the point made from the two sample means.",
+        "ar": "يعطي التربيع مقداراً غير سالب ويزيد أثر الأخطاء الكبيرة. يمرّ خط الملاءمة بالنقطة التي إحداثياها متوسطا المتغيّرين في العيّنة."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Get the least-squares slope",
+        "ar": "أوجد ميل المربّعات الصغرى"
+      },
+      "steps": [
+        {
+          "en": "The means are $x̄=2$ and $ȳ=5$. The sum of cross-products of deviations is 5 and the x squared-deviations add to 2.",
+          "ar": "المتوسطان $x̄=2$ و$ȳ=5$. مجموع جداءات الانحرافات ٥ ومجموع مربّعات انحرافات x هو ٢."
+        },
+        {
+          "en": "The slope is $5/2=2.5$. The intercept is $5−2.5×2=0$.",
+          "ar": "الميل $5/2=2.5$. والمقطع $5−2.5×2=0$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Read the residual at week 2",
+        "ar": "اقرأ الباقي عند الأسبوع ٢"
+      },
+      "steps": [
+        {
+          "en": "The line predicts $2.5×2=5$ cm.",
+          "ar": "يتوقّع الخط $2.5×2=5$ سم."
+        },
+        {
+          "en": "The observation is 4, so the residual is $4−5=−1$ cm.",
+          "ar": "المشاهدة ٤، فالباقي $4−5=−1$ سم."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "A strong correlation establishes a cause.",
+        "ar": "الارتباط القوي يثبت السببية."
+      },
+      "right": {
+        "en": "Correlation describes an association. A causal conclusion needs a design or additional evidence that addresses other explanations.",
+        "ar": "يصف الارتباط علاقة. ويحتاج الاستنتاج السببي إلى تصميم أو دليل إضافي يتناول التفسيرات الأخرى."
+      },
+      "why": {
+        "en": "Squaring gives a nonnegative penalty and penalizes large misses more heavily. The fitted line passes through the point made from the two sample means.",
+        "ar": "يعطي التربيع مقداراً غير سالب ويزيد أثر الأخطاء الكبيرة. يمرّ خط الملاءمة بالنقطة التي إحداثياها متوسطا المتغيّرين في العيّنة."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Prediction",
+            "ar": "التنبّؤ"
+          },
+          "text": {
+            "en": "Use a fitted line within the observed range and inspect the residuals. Extrapolation beyond that range requires additional assumptions.",
+            "ar": "استخدم خط الملاءمة داخل نطاق المشاهدات وافحص البواقي. ويتطلّب التمديد خارج هذا النطاق افتراضات إضافية."
+          }
+        }
+      ]
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "What height does the fitted line predict at week 3?",
+        "ar": "ما الارتفاع الذي يتوقّعه الخط عند الأسبوع ٣؟"
+      },
+      "answer": 7.5,
+      "solution": {
+        "en": "$2.5×3=7.5$.",
+        "ar": "$2.5×3=7.5$."
+      },
+      "tol": 0
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "What is the residual for the observation (3,8)?",
+        "ar": "ما الباقي للمشاهدة (3,8)؟"
+      },
+      "answer": 0.5,
+      "solution": {
+        "en": "$8−7.5=0.5$.",
+        "ar": "$8−7.5=0.5$."
+      },
+      "tol": 0
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Which quantity measures a point’s prediction error?",
+        "ar": "أي مقدار يقيس خطأ التوقّع لنقطة؟"
+      },
+      "explain": {
+        "en": "A vertical residual subtracts predicted from observed height.",
+        "ar": "الباقي الرأسي هو الارتفاع المرصود مطروحاً منه الارتفاع المتوقع."
+      },
+      "options": [
+        {
+          "en": "Residual",
+          "ar": "الباقي"
+        },
+        {
+          "en": "x-coordinate",
+          "ar": "الإحداثي السيني"
+        },
+        {
+          "en": "Slope of the entire line",
+          "ar": "ميل الخط كلّه"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Correlation measures the direction and strength of a linear association. A least-squares regression line minimizes the sum of squared vertical residuals, where a residual is observed minus predicted.",
+          "ar": "يقيس الارتباط اتجاه العلاقة الخطية وقوّتها. ويقلّل مستقيم المربّعات الصغرى مجموع مربّعات البواقي الرأسية، حيث الباقي هو القيمة المرصودة مطروحاً منها التوقّع."
+        },
+        {
+          "en": "Correlation describes an association. A causal conclusion needs a design or additional evidence that addresses other explanations.",
+          "ar": "يصف الارتباط علاقة. ويحتاج الاستنتاج السببي إلى تصميم أو دليل إضافي يتناول التفسيرات الأخرى."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax: The Regression Equation",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-3-the-regression-equation"
+    }
+  ],
+  "definition": {
+    "en": "Correlation measures the direction and strength of a linear association. A least-squares regression line minimizes the sum of squared vertical residuals, where a residual is observed minus predicted.",
+    "ar": "يقيس الارتباط اتجاه العلاقة الخطية وقوّتها. ويقلّل مستقيم المربّعات الصغرى مجموع مربّعات البواقي الرأسية، حيث الباقي هو القيمة المرصودة مطروحاً منها التوقّع."
+  }
+}

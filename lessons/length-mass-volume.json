@@ -1,0 +1,459 @@
+{
+  "slug": "length-mass-volume",
+  "difficulty": "foundation",
+  "topic": 13,
+  "prereq": [
+    "unit-conversion",
+    "place-value"
+  ],
+  "related": [
+    "area-volume",
+    "powers-roots"
+  ],
+  "title": {
+    "en": "Length, mass and volume",
+    "ar": "الطول والكتلة والحجم"
+  },
+  "question": {
+    "en": "Why is the metric system so easy to convert, and how do inches, pounds and gallons fit in?",
+    "ar": "لماذا يسهل التحويل في النظام المتري؟ وأين تقع البوصات والأرطال والغالونات منه؟"
+  },
+  "objectives": [
+    {
+      "en": "Use metric prefixes (kilo, centi, milli) as powers of 10.",
+      "ar": "استخدام البادئات المترية (كيلو، سنتي، ملي) على أنها قوى للعدد ١٠."
+    },
+    {
+      "en": "Convert between metric units by moving the decimal point.",
+      "ar": "التحويل بين الوحدات المترية بتحريك الفاصلة العشرية."
+    },
+    {
+      "en": "Convert between metric and imperial units with exact factors.",
+      "ar": "التحويل بين الوحدات المترية والإمبراطورية بمعاملات دقيقة."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Shopping for a party",
+        "ar": "التسوق لحفلة"
+      },
+      "text": {
+        "en": "You buy 2.5 kg of rice, a 1.5 L bottle of juice and 3 m of ribbon. A recipe from an American website asks for \"2 pounds of rice\" and \"1 gallon of juice\". To compare you need to know how big each unit is, and the metric ones are easy because they all go up in steps of 10.",
+        "ar": "تشتري ٢٫٥ كغ من الأرز وزجاجة عصير سعتها ١٫٥ لتر و٣ م من الشريط. ووصفة من موقع أمريكي تطلب «رطلين من الأرز» و«غالوناً من العصير». وللمقارنة تحتاج إلى معرفة حجم كل وحدة، والوحدات المترية سهلة لأنها كلها تزداد بخطوات من ١٠."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🍚",
+          "label": {
+            "en": "Mass of rice",
+            "ar": "كتلة الأرز"
+          },
+          "value": "2.5 kg"
+        },
+        {
+          "icon": "🧃",
+          "label": {
+            "en": "Volume of juice",
+            "ar": "حجم العصير"
+          },
+          "value": "1.5 L"
+        },
+        {
+          "icon": "🎀",
+          "label": {
+            "en": "Length of ribbon",
+            "ar": "طول الشريط"
+          },
+          "value": "3 m"
+        }
+      ],
+      "caption": {
+        "en": "Mass of rice (2.5 kg), Volume of juice (1.5 L), Length of ribbon (3 m).",
+        "ar": "كتلة الأرز (2.5 kg)، حجم العصير (1.5 L)، طول الشريط (3 m)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "numberline",
+      "min": 0,
+      "max": 3,
+      "step": 1,
+      "labels": {
+        "0": "mm",
+        "1": "cm",
+        "2": "m",
+        "3": "km"
+      },
+      "jumps": [
+        {
+          "from": 0,
+          "to": 1,
+          "label": "÷ 10"
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "label": "÷ 100"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "label": "÷ 1000"
+        }
+      ],
+      "caption": {
+        "en": "Going up the ladder to bigger units, divide; going down to smaller units, multiply.",
+        "ar": "صعوداً على السلّم إلى وحدات أكبر نقسم، ونزولاً إلى وحدات أصغر نضرب."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Prefix",
+          "ar": "البادئة"
+        },
+        {
+          "en": "Meaning",
+          "ar": "المعنى"
+        },
+        {
+          "en": "Length",
+          "ar": "الطول"
+        },
+        {
+          "en": "Mass",
+          "ar": "الكتلة"
+        },
+        {
+          "en": "Volume",
+          "ar": "الحجم"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "kilo (k)",
+            "ar": "كيلو (k)"
+          },
+          "× 1000",
+          "km",
+          "kg",
+          "kL"
+        ],
+        [
+          {
+            "en": "(none)",
+            "ar": "(بدون)"
+          },
+          "× 1",
+          "m",
+          "g",
+          "L"
+        ],
+        [
+          {
+            "en": "centi (c)",
+            "ar": "سنتي (c)"
+          },
+          "÷ 100",
+          "cm",
+          "cg",
+          "cL"
+        ],
+        [
+          {
+            "en": "milli (m)",
+            "ar": "ملي (m)"
+          },
+          "÷ 1000",
+          "mm",
+          "mg",
+          "mL"
+        ]
+      ],
+      "caption": {
+        "en": "The same prefixes work for every metric unit.",
+        "ar": "البادئات نفسها تصلح لكل وحدة مترية."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Because every step is a power of 10, converting metric units just moves the decimal point: 2.5 kg = 2500 g (three places right), 1.5 L = 1500 mL, 3 m = 300 cm. Imperial units (inches, feet, pounds, gallons) use mixed steps like 12 inches in a foot and 16 ounces in a pound, so they need a factor each time.",
+        "ar": "لأن كل خطوة قوة من قوى ١٠، فإن تحويل الوحدات المترية يقتصر على تحريك الفاصلة العشرية: ٢٫٥ كغ = ٢٥٠٠ غ (ثلاث منازل إلى اليمين)، و١٫٥ لتر = ١٥٠٠ مل، و٣ م = ٣٠٠ سم. أما الوحدات الإمبراطورية (البوصة والقدم والرطل والغالون) فخطواتها مختلطة، مثل ١٢ بوصة في القدم و١٦ أونصة في الرطل، لذا تحتاج إلى معامل في كل مرة."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "convwidget"
+    },
+    {
+      "t": "key",
+      "text": {
+        "en": "Metric: move the decimal point. Imperial ↔ metric: multiply by a factor.",
+        "ar": "المتري: حرّك الفاصلة العشرية. الإمبراطوري ↔ المتري: اضرب في معامل."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "**Length** measures distance (base unit: metre). **Mass** measures how much matter an object has (kilogram). **Volume** measures space or capacity (litre; $1 \\text{ L} = 1000 \\text{ cm}^3$). Exact links: 1 inch = 2.54 cm, 1 pound = 0.45359237 kg, 1 US gallon ≈ 3.785 L.",
+        "ar": "**الطول** يقيس المسافة (الوحدة الأساسية: المتر). و**الكتلة** تقيس مقدار المادة في الجسم (الكيلوغرام). و**الحجم** يقيس الحيز أو السعة (اللتر؛ $1 \\text{ L} = 1000 \\text{ cm}^3$). والروابط الدقيقة: البوصة = ٢٫٥٤ سم، والرطل = ٠٫٤٥٣٥٩٢٣٧ كغ، والغالون الأمريكي ≈ ٣٫٧٨٥ لتر."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "1 in = 2.54 cm        1 lb ≈ 0.454 kg        1 mi ≈ 1.609 km        1 L = 1000 cm³"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "The metric system was designed so that units are linked to each other and to powers of ten: a cube 10 cm on each side holds exactly 1 litre, and 1 litre of water has a mass of about 1 kg. Imperial units grew from historical customs (feet, thumbs, grains), so their links are irregular.",
+        "ar": "صُمّم النظام المتري بحيث ترتبط الوحدات ببعضها وبقوى العشرة: مكعب طول ضلعه ١٠ سم يتسع للتر واحد تماماً، ولتر الماء كتلته نحو ١ كغ. أما الوحدات الإمبراطورية فنشأت من عادات تاريخية (الأقدام والإبهام والحبوب)، لذا فروابطها غير منتظمة."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "How many kg is 2 pounds of rice?",
+        "ar": "كم كيلوغراماً في رطلين من الأرز؟"
+      },
+      "steps": [
+        {
+          "en": "$2 \\text{ lb} × [[0.454 \\text{ kg}|1 \\text{ lb}]] ≈ 0.91$ kg.",
+          "ar": "$2 \\text{ lb} × [[0.454 \\text{ kg}|1 \\text{ lb}]] ≈ 0.91$ كغ."
+        },
+        {
+          "en": "So your 2.5 kg bag is more than enough.",
+          "ar": "إذن كيس الـ ٢٫٥ كغ الذي معك أكثر من كافٍ."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "A 6-foot-tall person in cm",
+        "ar": "شخص طوله ٦ أقدام بالسنتيمتر"
+      },
+      "steps": [
+        {
+          "en": "$6 \\text{ ft} × [[12 \\text{ in}|1 \\text{ ft}]] × [[2.54 \\text{ cm}|1 \\text{ in}]]$.",
+          "ar": "$6 \\text{ ft} × [[12 \\text{ in}|1 \\text{ ft}]] × [[2.54 \\text{ cm}|1 \\text{ in}]]$."
+        },
+        {
+          "en": "$= 72 × 2.54 ≈ 182.9$ cm.",
+          "ar": "$= 72 × 2.54 ≈ 182.9$ سم."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 1,
+      "items": [
+        {
+          "label": {
+            "en": "1 inch",
+            "ar": "بوصة"
+          },
+          "value": 0.0254,
+          "text": "0.0254 m"
+        },
+        {
+          "label": {
+            "en": "1 foot",
+            "ar": "قدم"
+          },
+          "value": 0.3048,
+          "text": "0.3048 m"
+        },
+        {
+          "label": {
+            "en": "1 metre",
+            "ar": "متر"
+          },
+          "value": 1,
+          "text": "1 m",
+          "color": "#e11d48"
+        },
+        {
+          "label": {
+            "en": "1 yard",
+            "ar": "ياردة"
+          },
+          "value": 0.9144,
+          "text": "0.9144 m"
+        }
+      ],
+      "caption": {
+        "en": "Inch, foot and yard compared with one metre.",
+        "ar": "البوصة والقدم والياردة مقارنةً بالمتر الواحد."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Mass and weight are the same thing.",
+        "ar": "الكتلة والوزن الشيء نفسه."
+      },
+      "right": {
+        "en": "Mass (kg) is the amount of matter; weight is the force of gravity on it (newtons). On the Moon your mass is the same but you weigh about one sixth as much.",
+        "ar": "الكتلة (كغ) مقدار المادة، والوزن قوة الجاذبية عليها (نيوتن). على القمر تبقى كتلتك كما هي لكن وزنك يصبح نحو السدس."
+      },
+      "why": {
+        "en": "In everyday speech \"weight\" usually means mass, which is fine on Earth, but science keeps them apart.",
+        "ar": "في الكلام اليومي تعني كلمة «الوزن» غالباً الكتلة، ولا بأس بذلك على الأرض، لكن العلم يفصل بينهما."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Aviation",
+            "ar": "الطيران"
+          },
+          "text": {
+            "en": "In 1983 an airliner ran out of fuel mid-flight because fuel was calculated in pounds instead of kilograms (the \"Gimli Glider\"); it landed safely.",
+            "ar": "في عام ١٩٨٣ نفد وقود طائرة ركاب أثناء الطيران لأن الوقود حُسب بالأرطال بدلاً من الكيلوغرامات («طائرة غيملي الشراعية»)، وقد هبطت بسلام."
+          }
+        },
+        {
+          "title": {
+            "en": "Shopping",
+            "ar": "التسوق"
+          },
+          "text": {
+            "en": "Comparing price per kg or per litre shows which pack is really cheaper.",
+            "ar": "مقارنة السعر لكل كغ أو لكل لتر تبيّن أي عبوة أرخص فعلاً."
+          }
+        },
+        {
+          "title": {
+            "en": "Building",
+            "ar": "البناء"
+          },
+          "text": {
+            "en": "Plans in mm, materials in m, concrete in m³: builders convert constantly.",
+            "ar": "المخططات بالمليمتر والمواد بالمتر والخرسانة بالمتر المكعب: البنّاؤون يحوّلون باستمرار."
+          }
+        }
+      ]
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "How many grams are in 0.75 kg?",
+        "ar": "كم غراماً في ٠٫٧٥ كغ؟"
+      },
+      "options": [
+        "750",
+        "75",
+        "7.5",
+        "7500"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Kilo means 1000: $0.75 × 1000 = 750$ g.",
+        "ar": "كيلو تعني ١٠٠٠: $0.75 × 1000 = 750$ غ."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Convert 10 inches to centimetres.",
+        "ar": "حوّل ١٠ بوصات إلى سنتيمترات."
+      },
+      "answer": 25.4,
+      "tol": 0.001,
+      "solution": {
+        "en": "$10 × 2.54 = 25.4$ cm.",
+        "ar": "$10 × 2.54 = 25.4$ سم."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "How many millilitres are in 2.5 litres?",
+        "ar": "كم ملليلتر في ٢٫٥ لتر؟"
+      },
+      "answer": 2500,
+      "tol": 0,
+      "solution": {
+        "en": "One litre is 1,000 mL.",
+        "ar": "اللتر الواحد ١٠٠٠ ملليلتر."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Metric prefixes are powers of 10: just move the decimal point.",
+          "ar": "البادئات المترية قوى للعدد ١٠: حرّك الفاصلة العشرية فقط."
+        },
+        {
+          "en": "Imperial ↔ metric uses exact factors like 1 in = 2.54 cm.",
+          "ar": "الإمبراطوري ↔ المتري يستخدم معاملات دقيقة مثل البوصة = ٢٫٥٤ سم."
+        },
+        {
+          "en": "Mass is not weight; 1 L = 1000 cm³.",
+          "ar": "الكتلة ليست الوزن، واللتر = ١٠٠٠ سم³."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Prealgebra 2e, Section 7.5: Systems of Measurement",
+      "url": "https://openstax.org/books/prealgebra-2e/pages/7-5-systems-of-measurement",
+      "note": {
+        "en": "metric and US units with examples",
+        "ar": "الوحدات المترية والأمريكية مع أمثلة"
+      }
+    },
+    {
+      "title": "Math is Fun: Metric System",
+      "url": "https://www.mathsisfun.com/measure/metric-system.html",
+      "note": {
+        "en": "prefixes and everyday sizes",
+        "ar": "البادئات والأحجام اليومية"
+      }
+    },
+    {
+      "title": "BIPM: The International System of Units (SI)",
+      "url": "https://www.bipm.org/en/measurement-units",
+      "note": {
+        "en": "official SI definitions",
+        "ar": "التعريفات الرسمية لوحدات النظام الدولي"
+      }
+    },
+    {
+      "title": "PhET Interactive Simulations",
+      "url": "https://phet.colorado.edu/",
+      "note": {
+        "en": "density, mass and volume simulations (also in Arabic)",
+        "ar": "محاكاة الكثافة والكتلة والحجم (متاحة بالعربية أيضاً)"
+      }
+    }
+  ],
+  "definition": {
+    "en": "Length measures distance, mass measures the amount of matter, and volume measures how much space something occupies.",
+    "ar": "الطول يقيس المسافة، والكتلة تقيس مقدار المادة، والحجم يقيس الحيّز الذي يشغله الشيء."
+  }
+}
