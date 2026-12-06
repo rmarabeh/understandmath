@@ -21,7 +21,7 @@ concept('radians-degrees','If you double a circle radius, what happens to the ar
 concept('quadratic-functions','Why do x=1 and x=5 give equal outputs for f(x)=(x−3)²?','لماذا تعطي x=1 وx=5 المخرج نفسه للدالة f(x)=(x−3)²؟','They are equally far from 3. Squaring distance ignores direction, creating mirror symmetry about x=3.','تبعد القيمتان المسافة نفسها عن 3. تربيع المسافة لا يتأثر بالاتجاه، فينشأ تناظر حول x=3.','How does adding 4 to the output change the symmetry and minimum?','كيف تؤثر إضافة 4 للمخرج على التناظر والقيمة الصغرى؟');
 concept('euler-method','If you know only the current slope, can you predict an entire curved path exactly?','إذا عرفت الميل الحالي فقط، فهل يمكنك توقع مسار منحني كاملاً بدقة؟','Euler follows the current tangent for a short step, then recomputes the slope. Smaller steps often reduce discretization error on a fixed interval for a smooth well-posed problem.','تتبع طريقة أويلر المماس الحالي خطوة قصيرة ثم تعيد حساب الميل. تصغير الخطوة غالباً يقلل خطأ التقريب لمسألة ملساء حسنة الوضع على فترة ثابتة.','Why is one long tangent step exact for a straight-line solution but not generally for a curved solution?','لماذا تكون خطوة مماسية طويلة دقيقة لحل خطي لا لحل منحني عموماً؟');
 /* Shared lightweight explorer: state survives language changes, SVG updates only on input. */
-const CSTATE={};
+const CSTATE = readStudyData('um.concepts.v1');
 const CT=(en,ar)=>language==='ar'?ar:en;
 const CEX={
  fractions:{controls:[[T('Common subdivisions','التقسيمات المشتركة'),0,1,1,0]],draw:([v])=>{let s=''; for(let r=0;r<2;r++){let n=v?6:r?3:2,k=v?(r?2:3):1;for(let i=0;i<n;i++)s+=`<rect x="${20+i*280/n}" y="${20+r*55}" width="${280/n-2}" height="36" rx="3" fill="${i<k?(r?'#0d9488':'#6366f1'):'#cbd5e1'}"/>`;}return [s,v?'3/6 + 2/6 = 5/6':CT('Different units: predict before refining.','وحدات مختلفة: توقّع قبل إعادة التقسيم.')];}},
@@ -35,8 +35,108 @@ const CEX={
  integration:{controls:[[T('Negative velocity magnitude','مقدار السرعة السالبة'),0,4,.5,2]],draw:([n])=>[`<path d="M20 75 H300" stroke="currentColor"/><rect x="30" y="35" width="130" height="40" fill="#6366f1"/><rect x="160" y="75" width="130" height="${n*20}" fill="#0d9488"/><text x="95" y="60" fill="white" text-anchor="middle">+2</text><text x="225" y="${88+n*9}" fill="currentColor" text-anchor="middle">−${n}</text>`,CT('Displacement = ','الإزاحة = ')+(2-n)+CT('; distance = ','؛ المسافة = ')+(2+n)]},
  'complex-numbers':{controls:[[T('Quarter-turns','أرباع الدورة'),0,4,1,0]],draw:([n])=>{let x=Math.cos(n*Math.PI/2),y=Math.sin(n*Math.PI/2);return [`<path d="M60 75 H260 M160 5 V145" stroke="currentColor"/><circle cx="160" cy="75" r="55" stroke="#94a3b8" fill="none"/><path d="M160 75 L${160+55*x} ${75-55*y}" stroke="#6366f1" stroke-width="4"/><circle cx="${160+55*x}" cy="${75-55*y}" r="6" fill="#0d9488"/>`,`i^${n} = ${['1','i','−1','−i','1'][n]}`];}}
 };
-function conceptualHTML(slug){const c=CONCEPTS[slug];if(!c)return '';const w=CEX[slug];return `<section class="concept-lab" aria-label="${CT('Discover the concept','اكتشف المفهوم')}"><span class="concept-kicker">${CT('THINK · PREDICT · EXPLORE','فكّر · توقّع · استكشف')}</span><h2>${CT('Discover before calculating','اكتشف قبل الحساب')}</h2><p class="concept-question">${esc(L(c.q))}</p><label class="concept-note">${CT('Write your prediction (optional)','اكتب توقّعك (اختياري)')}<textarea data-prediction="${slug}" rows="2" placeholder="${CT('I think… because…','أعتقد أن… لأن…')}">${esc((CSTATE[slug]||{}).prediction||'')}</textarea></label>${w?`<div class="concept-experiment" data-concept="${slug}">${w.guide ? `<p>${esc(L(w.guide))}</p>` : ''}<svg viewBox="0 0 320 170" role="img" aria-label="${CT('Interactive mathematical diagram','رسم رياضي تفاعلي')}"></svg><div class="concept-result" dir="auto" aria-live="polite"></div>${w.controls.map((p,i)=>`<label>${esc(L(p[0]))} <output></output><input type="range" min="${p[1]}" max="${p[2]}" step="${p[3]}" value="${(CSTATE[slug]?.values||[])[i]??p[4]}" data-cslider="${i}"></label>`).join('')}</div>`:''}<details><summary>${CT('Reveal the reasoning','اكشف التفسير')}</summary><p>${esc(L(c.why))}</p></details><div class="concept-transfer"><b>${CT('Transfer challenge','تحدٍّ للتطبيق في سياق جديد')}</b><p>${esc(L(c.challenge))}</p><label>${CT('Explain your reasoning','اشرح تفكيرك')}<textarea data-transfer="${slug}" rows="2">${esc(CSTATE[slug]?.transfer||'')}</textarea></label>${TRANSFER_SOLUTIONS[slug]?`<details><summary>${CT('Compare with a worked explanation','قارن بتفسير محلول')}</summary><p>${esc(L(TRANSFER_SOLUTIONS[slug]))}</p></details>`:''}</div></section>`;}
-function mountConcepts(root){root.querySelectorAll('[data-concept]').forEach(el=>{const slug=el.dataset.concept,w=CEX[slug],inputs=[...el.querySelectorAll('input')];const update=()=>{const values=inputs.map(x=>+x.value);(CSTATE[slug]??={}).values=values;inputs.forEach((x,i)=>x.parentElement.querySelector('output').textContent=values[i]);const [svg,res]=w.draw(values);el.querySelector('svg').innerHTML=svg;el.querySelector('.concept-result').textContent=res;};inputs.forEach(x=>x.addEventListener('input',update));update();});root.querySelectorAll('[data-prediction],[data-transfer]').forEach(el=>el.addEventListener('input',()=>{const slug=el.dataset.prediction||el.dataset.transfer;(CSTATE[slug]??={})[el.hasAttribute('data-prediction')?'prediction':'transfer']=el.value;}));}
+function conceptPredictionHTML(slug) {
+  const lesson = lessonBySlug(slug);
+  const question = CONCEPTS[slug]?.q || lesson.question;
+  const state = CSTATE[slug] || {};
+  return `<section class="concept-lab concept-prediction">
+    <h2>${CT('Discover before calculating', 'اكتشف قبل الحساب')}</h2>
+    <p class="concept-question">${rich(L(question))}</p>
+    <label class="concept-note">${CT('Write your prediction', 'اكتب توقّعك')}
+      <textarea data-prediction="${slug}" rows="2" maxlength="3000">${esc(state.prediction || '')}</textarea>
+    </label>
+    <button class="btn outline" type="button" data-concept-submit="prediction" data-lesson-slug="${slug}">${CT('Save and compare', 'احفظ وقارن')}</button>
+    <p data-concept-answer="prediction" hidden></p>
+  </section>`;
+}
+
+function conceptActivityHTML(slug) {
+  const w = CEX[slug];
+  if (!w) return '';
+  return `<div class="concept-experiment" data-concept="${slug}">
+    ${w.guide ? `<p>${esc(L(w.guide))}</p>` : ''}
+    <svg viewBox="0 0 320 170" role="img" aria-label="${CT('Interactive mathematical diagram','رسم رياضي تفاعلي')}"></svg>
+    <div class="concept-result" dir="auto" aria-live="polite"></div>
+    ${w.controls.map(([label,min,max,step,value], i) => `<label>${esc(L(label))} <output></output>
+      <input type="range" min="${min}" max="${max}" step="${step}" value="${CSTATE[slug]?.values?.[i] ?? value}" data-cslider="${i}"></label>`).join('')}
+  </div>`;
+}
+
+function conceptTransfer(slug) {
+  if (TRANSFER_SOLUTIONS[slug] && CONCEPTS[slug]) return [CONCEPTS[slug].challenge, TRANSFER_SOLUTIONS[slug]];
+  const blocks = lessonBySlug(slug).blocks;
+  const mistake = blocks.find(b => b.t === 'mistake');
+  if (mistake) {
+    return [
+      T('Explain what goes wrong in this reasoning: ' + mistake.wrong.en,
+        'اشرح موضع الخطأ في هذا الاستدلال: ' + mistake.wrong.ar),
+      T(mistake.right.en + ' ' + mistake.why.en, mistake.right.ar + ' ' + mistake.why.ar)
+    ];
+  }
+  const block = blocks.find(b => b.t === 'num' || b.t === 'mcq');
+  return block ? [block.q, block.solution || block.explain] : [];
+}
+
+function conceptReflectionHTML(slug) {
+  const state = CSTATE[slug] || {};
+  const [question] = conceptTransfer(slug);
+  return `<section class="concept-lab concept-reflection">
+    <h2>${CT('Revisit your prediction', 'راجع توقّعك')}</h2>
+    <blockquote data-saved-prediction>${esc(state.prediction || CT('You can return to the prediction above.', 'يمكنك العودة إلى التوقّع أعلاه.'))}</blockquote>
+    <p>${CT('What would you keep or change in your prediction, and why?', 'ما الذي ستبقيه أو تغيّره في توقّعك؟ ولماذا؟')}</p>
+    ${question ? `<h3>${CT('Try applying the idea', 'جرّب تطبيق الفكرة')}</h3><p>${rich(L(question))}</p>
+      <label class="concept-note">${CT('Explain your reasoning', 'اشرح تفكيرك')}
+        <textarea data-transfer="${slug}" rows="2" maxlength="3000">${esc(state.transfer || '')}</textarea>
+      </label>
+      <button class="btn outline" type="button" data-concept-submit="transfer" data-lesson-slug="${slug}">${CT('Save and compare', 'احفظ وقارن')}</button>
+      <p data-concept-answer="transfer" hidden></p>` : ''}
+  </section>`;
+}
+
+function mountConcepts(root) {
+  root.querySelectorAll('[data-concept]').forEach(el => {
+    const slug = el.dataset.concept, w = CEX[slug], inputs = [...el.querySelectorAll('input')];
+    const update = () => {
+      const values = inputs.map(x => +x.value);
+      (CSTATE[slug] ??= {}).values = values;
+      inputs.forEach((x, i) => x.parentElement.querySelector('output').textContent = values[i]);
+      const [svg, res] = w.draw(values);
+      el.querySelector('svg').innerHTML = svg;
+      el.querySelector('.concept-result').textContent = res;
+    };
+    inputs.forEach(input => input.addEventListener('input', update));
+    update();
+  });
+  root.querySelectorAll('[data-concept-submit]').forEach(button => {
+    const slug = button.dataset.lessonSlug, field = button.dataset.conceptSubmit;
+    const state = CSTATE[slug] ??= {};
+    const input = root.querySelector(`[data-${field}]`);
+    const feedback = root.querySelector(`[data-concept-answer="${field}"]`);
+    feedback.setAttribute('role', 'status');
+    const showAnswer = () => {
+      const lesson = lessonBySlug(slug);
+      const model = field === 'prediction'
+        ? CONCEPTS[slug]?.why || lesson.blocks.find(b => b.t === 'why' || b.t === 'def')?.text || lesson.definition
+        : conceptTransfer(slug)[1];
+      feedback.innerHTML = state[field]?.trim() && model
+        ? `<strong>${CT('Model explanation', 'تفسير نموذجي')}</strong> ${rich(L(model))}`
+        : CT('Write a response before comparing.', 'اكتب إجابة قبل المقارنة.');
+      feedback.hidden = false;
+    };
+    input.addEventListener('input', () => {
+      state[field] = input.value;
+      if (field === 'prediction') root.querySelector('[data-saved-prediction]').textContent =
+        input.value || CT('You can return to the prediction above.', 'يمكنك العودة إلى التوقّع أعلاه.');
+      store('um.concepts.v1', JSON.stringify(CSTATE));
+    });
+    button.addEventListener('click', () => {
+      state[field + 'Submitted'] = Boolean(state[field]?.trim());
+      store('um.concepts.v1', JSON.stringify(CSTATE));
+      showAnswer();
+    });
+    if (state[field + 'Submitted']) showAnswer();
+  });
+}
 
 /* Additional topic-specific reasoning and transfer prompts. */
 concept("place-value","Why does moving the digit 4 one place left multiply its contribution by ten?","لماذا يزيد نقل الرقم 4 منزلة إلى اليسار قيمته عشرة أضعاف؟","Each place bundles ten units of the preceding place. The digit counts bundles, not identical objects.","كل منزلة تجمع عشر وحدات من المنزلة السابقة. الرقم يعد الحزم لا وحدات متطابقة.","Explain why 404 has two different contributions from the digit 4.","فسّر اختلاف قيمة الرقم 4 في موضعيه في 404.");

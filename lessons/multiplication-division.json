@@ -1,0 +1,247 @@
+{
+  "slug": "multiplication-division",
+  "difficulty": "foundation",
+  "topic": 0,
+  "prereq": [
+    "place-value"
+  ],
+  "related": [
+    "order-of-operations",
+    "fractions"
+  ],
+  "title": {
+    "en": "Multiplication and division",
+    "ar": "الضرب والقسمة"
+  },
+  "question": {
+    "en": "How can the same array tell three different stories?",
+    "ar": "كيف تروي المصفوفة نفسها ثلاث قصص حسابية؟"
+  },
+  "objectives": [
+    {
+      "en": "Use equal groups to explain multiplication and both meanings of division.",
+      "ar": "استخدم مجموعات متساوية لتفسير الضرب ومعنيَي القسمة."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "model",
+      "title": {
+        "en": "Pack the counters",
+        "ar": "رتّب القطع"
+      },
+      "text": {
+        "en": "Put 5 counters in each of 4 rows. Predict the total, then watch the rows fill. You can count by fives: 5, 10, 15, 20.",
+        "ar": "ضع ٥ قطع في كل صف من ٤ صفوف. توقّع المجموع ثم شاهد امتلاء الصفوف. يمكنك العدّ بالخمسات: ٥، ١٠، ١٥، ٢٠."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "array",
+      "rows": 4,
+      "cols": 5,
+      "caption": {
+        "en": "Four rows of five make twenty. Turn the array and you get five rows of four.",
+        "ar": "أربعة صفوف في كلٍّ منها خمس قطع تعطي عشرين قطعة. أدر المصفوفة فتحصل على خمسة صفوف في كلٍّ منها أربع قطع."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Question",
+          "ar": "السؤال"
+        },
+        {
+          "en": "Calculation",
+          "ar": "الحساب"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "4 bags, 5 in each. How many altogether?",
+            "ar": "٤ أكياس، في كلٍّ منها ٥ قطع. كم قطعة في المجموع؟"
+          },
+          "$4×5=20$"
+        ],
+        [
+          {
+            "en": "Share 20 among 4 bags. How many in each?",
+            "ar": "وزّع ٢٠ قطعة على ٤ أكياس بالتساوي. كم قطعة في كل كيس؟"
+          },
+          "$20÷4=5$"
+        ],
+        [
+          {
+            "en": "Pack 20 in bags of 5. How many bags?",
+            "ar": "ضع ٢٠ قطعة في أكياس، ٥ قطع في كل كيس. كم كيساً تحتاج؟"
+          },
+          "$20÷5=4$"
+        ]
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "What does a remainder mean?",
+        "ar": "ماذا يعني باقي القسمة؟"
+      },
+      "steps": [
+        {
+          "en": "With 23 counters, fill four bags of 5. There are $23−20=3$ left.",
+          "ar": "باستخدام ٢٣ قطعة تملأ أربعة أكياس، في كلٍّ منها ٥ قطع. يتبقى $23−20=3$."
+        },
+        {
+          "en": "If every counter needs a bag, you use a fifth bag for the remaining 3.",
+          "ar": "إذا كان لا بد من وضع كل القطع في أكياس، فاستخدم كيساً خامساً للقطع الثلاث المتبقية."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "array",
+      "rows": 5,
+      "cols": 5,
+      "count": 23,
+      "mark": 20,
+      "caption": {
+        "en": "Four full rows use 20 items. The fifth row holds the three items left over, with two spaces empty.",
+        "ar": "تستهلك أربعة صفوف ممتلئة ٢٠ قطعة. ويحتوي الصف الخامس على القطع الثلاث المتبقية، ويظل موضعان فارغين."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Division undoes multiplication because both describe the same equal groups. For 24 objects and groups of 6, the missing factor in $6×?=24$ is 4.",
+        "ar": "تعكس القسمة الضرب لأنهما يصفان المجموعات المتساوية نفسها. إذا كان لدينا ٢٤ قطعة في مجموعات من ٦، فالعامل الناقص في $6×?=24$ هو ٤."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Transport 29 items",
+        "ar": "انقل ٢٩ قطعة"
+      },
+      "steps": [
+        {
+          "en": "Four cartons fit $4×6=24$ items.",
+          "ar": "تتّسع أربعة صناديق لـ $4×6=24$ قطعة."
+        },
+        {
+          "en": "Five items remain. Carrying all 29 needs 5 cartons.",
+          "ar": "تبقى خمس قطع. لنقل القطع كلها نحتاج إلى ٥ صناديق."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Always ignore the remainder.",
+        "ar": "تجاهل باقي القسمة دائماً."
+      },
+      "right": {
+        "en": "Interpret the remainder in context. To carry every item, any remainder needs one more container.",
+        "ar": "فسّر الباقي وفق المسألة. إذا أردت نقل جميع القطع، فوجود باقٍ يعني الحاجة إلى صندوق إضافي."
+      },
+      "why": {
+        "en": "Division undoes multiplication because both describe the same equal groups. For 24 objects and groups of 6, the missing factor in $6×?=24$ is 4.",
+        "ar": "تعكس القسمة الضرب لأنهما يصفان المجموعات المتساوية نفسها. إذا كان لدينا ٢٤ قطعة في مجموعات من ٦، فالعامل الناقص في $6×?=24$ هو ٤."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Packing a shipment",
+            "ar": "تعبئة شحنة"
+          },
+          "text": {
+            "en": "Use equal cartons to find the capacity or the number of cartons needed.",
+            "ar": "استخدم صناديق متساوية السعة لحساب عدد القطع أو عدد الصناديق المطلوب."
+          }
+        }
+      ]
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "How many full boxes of 6 can you make with 29 items?",
+        "ar": "كم صندوقاً ممتلئاً يسع كلٌّ منه ٦ قطع يمكنك تكوينه من ٢٩ قطعة؟"
+      },
+      "answer": 4,
+      "solution": {
+        "en": "$4×6=24$, with 5 items left. A fifth full box would need 30 altogether.",
+        "ar": "$4×6=24$، وتتبقى ٥ قطع. ملء صندوق خامس يتطلّب ٣٠ قطعة في المجموع."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Why can the same division give 4 full boxes but require 5 boxes to carry everything?",
+        "ar": "لماذا تنتج القسمة نفسها ٤ صناديق ممتلئة بينما نحتاج إلى ٥ لنقل كل القطع؟"
+      },
+      "explain": {
+        "en": "The fifth box carries the remainder.",
+        "ar": "الصندوق الخامس يحمل القطع المتبقية."
+      },
+      "options": [
+        {
+          "en": "Some items remain after filling four boxes.",
+          "ar": "تبقى قطع بعد ملء أربعة صناديق."
+        },
+        {
+          "en": "The box size changes.",
+          "ar": "تتغيّر سعة الصندوق."
+        },
+        {
+          "en": "The remainder is a full box.",
+          "ar": "الباقي صندوق ممتلئ."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "How many containers of capacity 8 are needed for 33 items?",
+        "ar": "كم وعاءً سعته ٨ قطع نحتاج لنقل ٣٣ قطعة؟"
+      },
+      "answer": 5,
+      "solution": {
+        "en": "Four hold 32 items, and one more holds the last item.",
+        "ar": "تتّسع أربعة أوعية لـ٣٢ قطعة، ونحتاج وعاءً آخر للقطعة الأخيرة."
+      },
+      "tol": 0
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Division undoes multiplication because both describe the same equal groups. For 24 objects and groups of 6, the missing factor in $6×?=24$ is 4.",
+          "ar": "تعكس القسمة الضرب لأنهما يصفان المجموعات المتساوية نفسها. إذا كان لدينا ٢٤ قطعة في مجموعات من ٦، فالعامل الناقص في $6×?=24$ هو ٤."
+        },
+        {
+          "en": "Interpret the remainder in context. To carry every item, any remainder needs one more container.",
+          "ar": "فسّر الباقي وفق المسألة. إذا أردت نقل جميع القطع، فوجود باقٍ يعني الحاجة إلى صندوق إضافي."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "IXL Math",
+      "url": "https://www.ixl.com/math/grade-3",
+      "note": {
+        "en": "Multiplication arrays and division word problems",
+        "ar": "مصفوفات الضرب ومسائل القسمة"
+      }
+    }
+  ],
+  "definition": {
+    "en": "Multiplication can count the total in equal groups. Division can find how many equal groups fit or how much belongs in each group.",
+    "ar": "الضرب يحسب مثلاً المجموع في مجموعات متساوية. والقسمة تساعدنا على إيجاد عدد المجموعات المتساوية أو مقدار ما في كل مجموعة."
+  }
+}

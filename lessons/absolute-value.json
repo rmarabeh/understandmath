@@ -1,0 +1,459 @@
+{
+  "slug": "absolute-value",
+  "difficulty": "beginner",
+  "topic": 1,
+  "prereq": [
+    "negative-numbers"
+  ],
+  "related": [
+    "absolute-value-equations",
+    "absolute-value-inequalities",
+    "inequalities"
+  ],
+  "title": {
+    "en": "Absolute value: distance from zero",
+    "ar": "القيمة المطلقة: البعد عن الصفر"
+  },
+  "question": {
+    "en": "Why are −5 and 5 \"the same size\" in one sense, and how do we measure the distance between two numbers?",
+    "ar": "لماذا يكون −5 و5 «بالحجم نفسه» بمعنى ما؟ وكيف نقيس المسافة بين عددين؟"
+  },
+  "objectives": [
+    {
+      "en": "Understand |a| as the distance from a to 0 on the number line.",
+      "ar": "فهم |a| على أنها المسافة بين a والصفر على خط الأعداد."
+    },
+    {
+      "en": "Find the distance between two numbers as |a − b|.",
+      "ar": "إيجاد المسافة بين عددين على أنها |a − b|."
+    },
+    {
+      "en": "See why an absolute value is never negative, and read the V-shaped graph of y = |x|.",
+      "ar": "إدراك لماذا لا تكون القيمة المطلقة سالبة أبداً، وقراءة منحنى y = |x| الذي يشبه الحرف V."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "A lift in a tall building",
+        "ar": "مصعد في مبنى مرتفع"
+      },
+      "text": {
+        "en": "The ground floor of a building is floor 0. The car park is underground at floor −3, and a café is at floor 3. From the ground floor, the lift travels **3 floors** to reach either one. The direction is different (down or up), but the **distance** is the same. Absolute value keeps the distance and forgets the direction.",
+        "ar": "الطابق الأرضي في مبنى هو الطابق 0. موقف السيارات تحت الأرض في الطابق −3، والمقهى في الطابق 3. من الطابق الأرضي يقطع المصعد **3 طوابق** للوصول إلى أي منهما. الاتجاه مختلف (نزولاً أو صعوداً)، لكن **المسافة** واحدة. والقيمة المطلقة تحتفظ بالمسافة وتتجاهل الاتجاه."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🅿️",
+          "label": {
+            "en": "Underground parking",
+            "ar": "موقف تحت الأرض"
+          },
+          "value": "−3"
+        },
+        {
+          "icon": "🛗",
+          "label": {
+            "en": "Ground floor",
+            "ar": "الطابق الأرضي"
+          },
+          "value": "0"
+        },
+        {
+          "icon": "☕",
+          "label": {
+            "en": "Café upstairs",
+            "ar": "المقهى في الأعلى"
+          },
+          "value": "+3"
+        }
+      ],
+      "caption": {
+        "en": "Underground parking (−3), Ground floor (0), Café upstairs (+3).",
+        "ar": "موقف تحت الأرض (−3)، الطابق الأرضي (0)، المقهى في الأعلى (+3)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "numberline",
+      "min": -5,
+      "max": 5,
+      "step": 1,
+      "jumps": [
+        {
+          "from": 0,
+          "to": -3,
+          "label": "3",
+          "color": "#e11d48"
+        },
+        {
+          "from": 0,
+          "to": 3,
+          "label": "3",
+          "color": "#0d9488"
+        }
+      ],
+      "points": [
+        {
+          "v": -3,
+          "label": "−3",
+          "color": "#e11d48"
+        },
+        {
+          "v": 3,
+          "label": "3",
+          "color": "#0d9488"
+        }
+      ],
+      "caption": {
+        "en": "−3 and 3 are both 3 steps from 0, so $|−3| = |3| = 3$.",
+        "ar": "كل من −3 و3 يبعد 3 خطوات عن الصفر، إذن $|−3| = |3| = 3$."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Floor",
+          "ar": "الطابق"
+        },
+        "−3",
+        "−1",
+        "0",
+        "2",
+        "3"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Floors from ground (distance)",
+            "ar": "عدد الطوابق عن الأرضي (المسافة)"
+          },
+          "3",
+          "1",
+          "0",
+          "2",
+          "3"
+        ]
+      ],
+      "caption": {
+        "en": "The sign tells the direction; the distance is always 0 or positive.",
+        "ar": "الإشارة تبيّن الاتجاه، والمسافة دائماً صفر أو موجبة."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "abswidget"
+    },
+    {
+      "t": "key",
+      "text": {
+        "en": "$|a|$ = how far $a$ is from 0. Distance is never negative.",
+        "ar": "$|a|$ = بعد $a$ عن الصفر. والمسافة لا تكون سالبة أبداً."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "The **absolute value** of a number $a$, written $|a|$, is its distance from 0 on the number line. In symbols: $|a| = a$ if $a ≥ 0$, and $|a| = −a$ if $a < 0$. The **distance between** two numbers $a$ and $b$ is $|a − b|$.",
+        "ar": "**القيمة المطلقة** للعدد $a$، وتُكتب $|a|$، هي بعده عن الصفر على خط الأعداد. وبالرموز: $|a| = a$ إذا كان $a ≥ 0$، و $|a| = −a$ إذا كان $a < 0$. و**المسافة بين** عددين $a$ و $b$ هي $|a − b|$."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "|−7| = 7      |7| = 7      |0| = 0      |a − b| = |b − a|"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Why does $|a| = −a$ when $a$ is negative? Because then $−a$ is the **opposite** of a negative number, which is positive: $|−7| = −(−7) = 7$. The minus sign in the rule does not make the answer negative; it removes the negative sign. And $|a − b|$ is a distance because subtracting tells how far apart two numbers are; the bars just remove the direction, so $|5 − 2| = |2 − 5| = 3$.",
+        "ar": "لماذا $|a| = −a$ عندما يكون $a$ سالباً؟ لأن $−a$ عندئذ هو **معكوس** عدد سالب، وهو موجب: $|−7| = −(−7) = 7$. إشارة السالب في القاعدة لا تجعل الناتج سالباً، بل تزيل الإشارة السالبة. و $|a − b|$ مسافة لأن الطرح يبيّن مقدار التباعد بين عددين، والخطان يزيلان الاتجاه فقط، إذن $|5 − 2| = |2 − 5| = 3$."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Temperature change",
+        "ar": "تغيّر درجة الحرارة"
+      },
+      "steps": [
+        {
+          "en": "At night it is −4 °C; at noon it is 9 °C.",
+          "ar": "في الليل الحرارة −4 مئوية، وعند الظهر 9 مئوية."
+        },
+        {
+          "en": "The change is $|9 − (−4)| = |13| = 13$ degrees, the distance between −4 and 9 on a thermometer.",
+          "ar": "التغيّر $|9 − (−4)| = |13| = 13$ درجة، وهو المسافة بين −4 و9 على مقياس الحرارة."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "numberline",
+      "min": -5,
+      "max": 10,
+      "step": 1,
+      "jumps": [
+        {
+          "from": -4,
+          "to": 9,
+          "label": "+13 °C"
+        }
+      ],
+      "points": [
+        {
+          "v": -4,
+          "label": "−4"
+        },
+        {
+          "v": 9,
+          "label": "9"
+        }
+      ],
+      "caption": {
+        "en": "From −4 to 0 is four degrees, and from 0 to 9 is nine more. The total change is thirteen degrees.",
+        "ar": "من −٤ إلى الصفر أربع درجات، ومن الصفر إلى ٩ تسع درجات أخرى. التغيّر الكلي ثلاث عشرة درجة."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Evaluate an expression",
+        "ar": "احسب قيمة تعبير"
+      },
+      "steps": [
+        {
+          "en": "$|3 − 8| + |−2| = |−5| + |−2|$.",
+          "ar": "$|3 − 8| + |−2| = |−5| + |−2|$."
+        },
+        {
+          "en": "$= 5 + 2 = 7$. Work inside the bars first, then take the distance.",
+          "ar": "$= 5 + 2 = 7$. احسب ما داخل الخطين أولاً، ثم خذ المسافة."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 8,
+      "items": [
+        {
+          "label": "|−8|",
+          "value": 8,
+          "text": "8"
+        },
+        {
+          "label": "|5|",
+          "value": 5,
+          "text": "5"
+        },
+        {
+          "label": "|−2|",
+          "value": 2,
+          "text": "2"
+        },
+        {
+          "label": "|0|",
+          "value": 0,
+          "text": "0"
+        }
+      ],
+      "caption": {
+        "en": "Absolute values compare sizes without signs: −8 is \"further out\" than 5.",
+        "ar": "القيم المطلقة تقارن الأحجام دون الإشارات: −8 «أبعد» من 5."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "If you plot $y = |x|$, every negative input is flipped up to a positive output, so the graph has a sharp **V shape** with its corner at the origin. The graph never goes below the x-axis, a picture of the fact that a distance is never negative. In the experiment above, the height of the red point on the V equals the length of the green arc.",
+        "ar": "إذا رسمت $y = |x|$، فكل مدخل سالب ينقلب إلى مخرج موجب، لذا يكون للمنحنى **شكل V** حاد رأسه في نقطة الأصل. ولا ينزل المنحنى تحت محور x أبداً، وهذه صورة لحقيقة أن المسافة لا تكون سالبة. وفي التجربة أعلاه، ارتفاع النقطة الحمراء على V يساوي طول القوس الأخضر."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$|−a|$ is always negative, and $−|5| = 5$.",
+        "ar": "$|−a|$ سالبة دائماً، و $−|5| = 5$."
+      },
+      "right": {
+        "en": "$|−a| = |a| ≥ 0$, but $−|5| = −5$: the minus sign is outside the bars.",
+        "ar": "$|−a| = |a| ≥ 0$، لكن $−|5| = −5$: إشارة السالب خارج الخطين."
+      },
+      "why": {
+        "en": "Bars only act on what is inside them. A sign written outside the bars still counts.",
+        "ar": "الخطان يؤثران فقط فيما بداخلهما، والإشارة المكتوبة خارجهما تبقى محسوبة."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$|a + b| = |a| + |b|$ always.",
+        "ar": "$|a + b| = |a| + |b|$ دائماً."
+      },
+      "right": {
+        "en": "Not when the signs differ: $|5 + (−3)| = 2$ but $|5| + |−3| = 8$.",
+        "ar": "ليس عندما تختلف الإشارتان: $|5 + (−3)| = 2$ لكن $|5| + |−3| = 8$."
+      },
+      "why": {
+        "en": "Walking 5 steps forward and 3 back leaves you only 2 steps from the start. In general $|a + b| ≤ |a| + |b|$ (the triangle inequality).",
+        "ar": "المشي 5 خطوات إلى الأمام و3 إلى الخلف يتركك على بعد خطوتين فقط من البداية. وعموماً $|a + b| ≤ |a| + |b|$ (متباينة المثلث)."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Errors and accuracy",
+            "ar": "الأخطاء والدقة"
+          },
+          "text": {
+            "en": "The error of an estimate is |estimate − true value|, whether you guessed too high or too low.",
+            "ar": "خطأ التقدير هو |التقدير − القيمة الحقيقية|، سواء كان تقديرك أعلى أو أقل."
+          }
+        },
+        {
+          "title": {
+            "en": "Maps and GPS",
+            "ar": "الخرائط ونظام تحديد المواقع"
+          },
+          "text": {
+            "en": "Distances along a road or a grid use absolute differences of positions.",
+            "ar": "المسافات على طريق أو شبكة تستخدم الفروق المطلقة بين المواقع."
+          }
+        },
+        {
+          "title": {
+            "en": "Banking",
+            "ar": "المصارف"
+          },
+          "text": {
+            "en": "A debt of −200 and a credit of 200 have the same size, 200; the sign shows which way the money goes.",
+            "ar": "دين قيمته −200 ورصيد قيمته 200 لهما الحجم نفسه 200، والإشارة تبيّن اتجاه المال."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "The idea of the size of a number regardless of sign is old, but the vertical-bar notation |x| was introduced by the German mathematician Karl Weierstrass in 1841. The name \"absolute value\" became standard in the 19th century.",
+        "ar": "فكرة حجم العدد بغض النظر عن إشارته قديمة، لكن رمز الخطين العموديين |x| أدخله الرياضي الألماني كارل فايرشتراس عام 1841. وأصبح اسم «القيمة المطلقة» شائعاً في القرن التاسع عشر."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What is the distance between −6 and 2 on the number line?",
+        "ar": "ما المسافة بين −6 و2 على خط الأعداد؟"
+      },
+      "options": [
+        "8",
+        "4",
+        "−8",
+        "−4"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "$|2 − (−6)| = |8| = 8$. A distance is never negative.",
+        "ar": "$|2 − (−6)| = |8| = 8$. والمسافة لا تكون سالبة أبداً."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Evaluate $|4 − 11| − |−3|$.",
+        "ar": "احسب $|4 − 11| − |−3|$."
+      },
+      "answer": 4,
+      "tol": 0,
+      "solution": {
+        "en": "$|−7| − 3 = 7 − 3 = 4$.",
+        "ar": "$|−7| − 3 = 7 − 3 = 4$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "What is the absolute value of −5?",
+        "ar": "ما القيمة المطلقة للعدد −٥؟"
+      },
+      "answer": 5,
+      "tol": 0,
+      "solution": {
+        "en": "The point is five units away from zero.",
+        "ar": "النقطة تبعد خمس وحدات عن الصفر."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "$|a|$ is the distance from $a$ to 0; it is never negative.",
+          "ar": "$|a|$ هي المسافة بين $a$ والصفر، ولا تكون سالبة أبداً."
+        },
+        {
+          "en": "The distance between $a$ and $b$ is $|a − b| = |b − a|$.",
+          "ar": "المسافة بين $a$ و $b$ هي $|a − b| = |b − a|$."
+        },
+        {
+          "en": "The graph of $y = |x|$ is a V with its corner at 0.",
+          "ar": "منحنى $y = |x|$ على شكل V رأسه عند 0."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Prealgebra 2e, Section 3.1: Introduction to Integers",
+      "url": "https://openstax.org/books/prealgebra-2e/pages/3-1-introduction-to-integers",
+      "note": {
+        "en": "opposites and absolute value on the number line",
+        "ar": "المعكوس والقيمة المطلقة على خط الأعداد"
+      }
+    },
+    {
+      "title": "Math is Fun: Absolute Value",
+      "url": "https://www.mathsisfun.com/numbers/absolute-value.html",
+      "note": {
+        "en": "friendly pictures of distance from zero",
+        "ar": "صور ميسّرة للبعد عن الصفر"
+      }
+    },
+    {
+      "title": "GeoGebra Graphing Calculator",
+      "url": "https://www.geogebra.org/graphing",
+      "note": {
+        "en": "type abs(x) or abs(x − 2) to see the V shape move",
+        "ar": "اكتب abs(x) أو abs(x − 2) لترى شكل V يتحرك"
+      }
+    },
+    {
+      "title": "Khan Academy Arabic",
+      "url": "https://ar.khanacademy.org/math",
+      "note": {
+        "en": "Arabic explanations and practice",
+        "ar": "شروح وتمارين بالعربية"
+      }
+    }
+  ],
+  "definition": {
+    "en": "The absolute value of a number is its distance from 0 on the number line.",
+    "ar": "القيمة المطلقة لعدد هي بُعده عن الصفر على خط الأعداد."
+  }
+}

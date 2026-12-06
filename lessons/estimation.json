@@ -1,0 +1,399 @@
+{
+  "slug": "estimation",
+  "difficulty": "foundation",
+  "topic": 0,
+  "prereq": [
+    "place-value"
+  ],
+  "related": [
+    "powers-roots",
+    "mathematical-modelling"
+  ],
+  "title": {
+    "en": "Estimation and number sense",
+    "ar": "التقدير والحس العددي"
+  },
+  "question": {
+    "en": "How can you give a sensible answer to \"how many?\" without counting, and know if a calculator result is wrong?",
+    "ar": "كيف تعطي إجابة معقولة عن سؤال «كم؟» دون عدّ، وتعرف إن كانت نتيجة الآلة الحاسبة خاطئة؟"
+  },
+  "objectives": [
+    {
+      "en": "Round numbers sensibly to estimate calculations.",
+      "ar": "تقريب الأعداد تقريباً معقولاً لتقدير نتائج العمليات."
+    },
+    {
+      "en": "Break a big \"how many?\" question into smaller estimates (Fermi estimation).",
+      "ar": "تقسيم سؤال «كم؟» الكبير إلى تقديرات أصغر (تقدير فيرمي)."
+    },
+    {
+      "en": "Use estimates to check exact answers.",
+      "ar": "استخدام التقديرات للتحقق من الإجابات الدقيقة."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "How many people are in the stadium?",
+        "ar": "كم شخصاً في الملعب؟"
+      },
+      "text": {
+        "en": "A news report says 80 000 fans watched a match. Is that believable? You cannot count them, but you can estimate: about how many seats are in one row, how many rows are in one section, and how many sections are there?",
+        "ar": "يقول تقرير إخباري إن ٨٠٠٠٠ مشجع شاهدوا مباراة. هل هذا معقول؟ لا يمكنك عدّهم، لكن يمكنك التقدير: كم مقعداً تقريباً في الصف الواحد؟ وكم صفاً في القسم الواحد؟ وكم قسماً في الملعب؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🪑",
+          "label": {
+            "en": "Estimate one row",
+            "ar": "قدّر مقاعد صف واحد"
+          },
+          "value": ""
+        },
+        {
+          "icon": "▦",
+          "label": {
+            "en": "Count rows per section",
+            "ar": "عدّ الصفوف في كل قسم"
+          },
+          "value": ""
+        },
+        {
+          "icon": "🏟️",
+          "label": {
+            "en": "Scale to the stadium",
+            "ar": "عمّم التقدير على الملعب"
+          },
+          "value": ""
+        }
+      ],
+      "caption": {
+        "en": "Estimate one row, Count rows per section, Scale to the stadium.",
+        "ar": "قدّر مقاعد صف واحد، عدّ الصفوف في كل قسم، عمّم التقدير على الملعب."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "barmodel",
+      "total": 80000,
+      "parts": 40,
+      "shade": 40,
+      "partLabel": " ",
+      "totalLabel": {
+        "en": "≈ 80 000 seats",
+        "ar": "≈ ٨٠٠٠٠ مقعد"
+      },
+      "color": "#2563eb",
+      "caption": {
+        "en": "40 sections × about 2000 seats each.",
+        "ar": "٤٠ قسماً × نحو ٢٠٠٠ مقعد في كل قسم."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Step",
+          "ar": "الخطوة"
+        },
+        {
+          "en": "Estimate",
+          "ar": "التقدير"
+        },
+        {
+          "en": "Running total",
+          "ar": "المجموع التراكمي"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "seats in a row",
+            "ar": "مقاعد الصف"
+          },
+          "≈ 40",
+          "40"
+        ],
+        [
+          {
+            "en": "rows in a section",
+            "ar": "صفوف القسم"
+          },
+          "≈ 50",
+          "40 × 50 = 2000"
+        ],
+        [
+          {
+            "en": "sections",
+            "ar": "الأقسام"
+          },
+          "≈ 40",
+          "2000 × 40 = 80 000"
+        ]
+      ],
+      "caption": {
+        "en": "Three rough guesses multiply to a believable total: the report is plausible.",
+        "ar": "ثلاثة تخمينات تقريبية تُضرب لتعطي مجموعاً معقولاً: التقرير قابل للتصديق."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "No single guess was exact, but errors partly cancel out: one guess too high, another too low. Breaking a hard question into easy pieces is called **Fermi estimation**, after the physicist Enrico Fermi, who liked to ask students questions like \"how many piano tuners are there in Chicago?\".",
+        "ar": "لم يكن أي تخمين دقيقاً، لكن الأخطاء تلغي بعضها جزئياً: تخمين أكبر من اللازم وآخر أصغر. وتقسيم السؤال الصعب إلى أجزاء سهلة يُسمى **تقدير فيرمي**، نسبةً إلى الفيزيائي إنريكو فيرمي الذي كان يحب أن يسأل طلابه أسئلة مثل «كم عدد مصلحي البيانو في شيكاغو؟»."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "An **estimate** is an approximate value found with simple, rounded numbers. Its goal is to be close enough to decide or to check, usually within the right power of ten (the right \"order of magnitude\").",
+        "ar": "**التقدير** قيمة تقريبية نحصل عليها بأعداد بسيطة مقرّبة. وهدفه أن يكون قريباً بما يكفي لاتخاذ قرار أو للتحقق، وعادةً ضمن قوة العشرة الصحيحة («رتبة المقدار» الصحيحة)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "numberline",
+      "min": 40,
+      "max": 50,
+      "step": 1,
+      "labels": {
+        "40": "40",
+        "45": "45",
+        "50": "50"
+      },
+      "jumps": [
+        {
+          "from": 43,
+          "to": 40,
+          "label": {
+            "en": "43 → 40",
+            "ar": "43 → 40"
+          },
+          "color": "#0d9488"
+        },
+        {
+          "from": 47,
+          "to": 50,
+          "label": {
+            "en": "47 → 50",
+            "ar": "47 → 50"
+          },
+          "color": "#e11d48"
+        }
+      ],
+      "points": [
+        {
+          "v": 43,
+          "label": "43",
+          "color": "#0d9488"
+        },
+        {
+          "v": 47,
+          "label": "47",
+          "color": "#e11d48"
+        }
+      ],
+      "caption": {
+        "en": "Rounding means jumping to the **nearest** ten: 43 is closer to 40, 47 is closer to 50. The halfway point 45 decides.",
+        "ar": "التقريب يعني القفز إلى أقرب عشرة: 43 أقرب إلى 40، و47 أقرب إلى 50. ونقطة المنتصف 45 هي الفاصل."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Check a calculator: $48.7 × 21.3$",
+        "ar": "تحقّق من الآلة الحاسبة: $48.7 × 21.3$"
+      },
+      "steps": [
+        {
+          "en": "Round: $50 × 20 = 1000$.",
+          "ar": "قرّب: $50 × 20 = 1000$."
+        },
+        {
+          "en": "The calculator shows 1037.31: close to 1000, so it is believable. If it showed 103.731, a decimal point slipped.",
+          "ar": "تُظهر الآلة الحاسبة 1037.31: قريبة من ١٠٠٠، فهي معقولة. ولو أظهرت 103.731 لكانت الفاصلة العشرية قد انزاحت."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "How much water do you drink in a year?",
+        "ar": "كم ماءً تشرب في السنة؟"
+      },
+      "steps": [
+        {
+          "en": "About 2 litres a day.",
+          "ar": "نحو لترين يومياً."
+        },
+        {
+          "en": "$2 × 365 ≈ 2 × 400 = 800$ litres, so a little over 700 litres a year: several bathtubs full.",
+          "ar": "$2 × 365 ≈ 2 × 400 = 800$ لتر، أي أكثر قليلاً من ٧٠٠ لتر سنوياً: ما يملأ عدة أحواض استحمام."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "An estimate must be exact to be useful.",
+        "ar": "يجب أن يكون التقدير دقيقاً ليكون مفيداً."
+      },
+      "right": {
+        "en": "An estimate is useful if it is close enough for the decision, often within a factor of 2.",
+        "ar": "التقدير مفيد إذا كان قريباً بما يكفي لاتخاذ القرار، وغالباً ضمن ضعف القيمة أو نصفها."
+      },
+      "why": {
+        "en": "To check whether 80 000 fans is plausible, 60 000 or 100 000 tell you the same thing; 8 000 would not.",
+        "ar": "للتحقق من معقولية ٨٠٠٠٠ مشجع، يعطيك ٦٠٠٠٠ أو ١٠٠٠٠٠ المعلومة نفسها، أما ٨٠٠٠ فلا."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Shopping",
+            "ar": "التسوق"
+          },
+          "text": {
+            "en": "Rounding prices as you shop tells you roughly what the bill will be.",
+            "ar": "تقريب الأسعار أثناء التسوق يخبرك بقيمة الفاتورة تقريباً."
+          }
+        },
+        {
+          "title": {
+            "en": "Engineering",
+            "ar": "الهندسة"
+          },
+          "text": {
+            "en": "Engineers do \"back-of-the-envelope\" estimates before detailed calculations.",
+            "ar": "يُجري المهندسون تقديرات سريعة قبل الحسابات التفصيلية."
+          }
+        },
+        {
+          "title": {
+            "en": "News and data",
+            "ar": "الأخبار والبيانات"
+          },
+          "text": {
+            "en": "Quick estimates expose numbers in the news that cannot possibly be right.",
+            "ar": "التقديرات السريعة تكشف الأرقام الواردة في الأخبار التي لا يمكن أن تكون صحيحة."
+          }
+        }
+      ]
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Which is the best estimate of $398 × 51$?",
+        "ar": "ما أفضل تقدير لـ $398 × 51$؟"
+      },
+      "options": [
+        "20 000",
+        "2 000",
+        "200 000",
+        "4 500"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "$400 × 50 = 20\\,000$ (exact: 20 298).",
+        "ar": "$400 × 50 = 20\\,000$ (الناتج الدقيق ٢٠٢٩٨)."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Estimate the number of seconds in a day, rounding 24 to 25 and 3600 to 4000. What do you get?",
+        "ar": "قدّر عدد الثواني في اليوم بتقريب ٢٤ إلى ٢٥ و٣٦٠٠ إلى ٤٠٠٠. ما الناتج؟"
+      },
+      "answer": 100000,
+      "tol": 0,
+      "solution": {
+        "en": "$25 × 4000 = 100\\,000$ (exact: 86 400, so the estimate has the right order of magnitude).",
+        "ar": "$25 × 4000 = 100\\,000$ (الدقيق ٨٦٤٠٠، فالتقدير صحيح من حيث رتبة المقدار)."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Estimate $19.8×30.4$ by rounding both numbers to the nearest ten.",
+        "ar": "قدّر $19.8×30.4$ بتقريب العددين إلى أقرب عشرة."
+      },
+      "answer": 600,
+      "tol": 0,
+      "solution": {
+        "en": "Use $20×30=600$.",
+        "ar": "نستخدم $20×30=600$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Round to simple numbers to estimate quickly.",
+          "ar": "قرّب إلى أعداد بسيطة لتقدّر بسرعة."
+        },
+        {
+          "en": "Break big questions into small estimates and multiply.",
+          "ar": "قسّم الأسئلة الكبيرة إلى تقديرات صغيرة واضربها."
+        },
+        {
+          "en": "Always compare exact answers with an estimate.",
+          "ar": "قارن دائماً الإجابات الدقيقة بتقدير."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "Estimation 180",
+      "url": "https://estimation180.com/",
+      "note": {
+        "en": "a daily estimation challenge with photos",
+        "ar": "تحدٍّ يومي في التقدير بالصور"
+      }
+    },
+    {
+      "title": "OpenStax, Prealgebra 2e, Section 1.1: Introduction to Whole Numbers",
+      "url": "https://openstax.org/books/prealgebra-2e/pages/1-1-introduction-to-whole-numbers",
+      "note": {
+        "en": "rounding whole numbers",
+        "ar": "تقريب الأعداد الصحيحة"
+      }
+    },
+    {
+      "title": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/",
+      "note": {
+        "en": "includes Sanjoy Mahajan's course \"Street-Fighting Mathematics\" on educated guessing",
+        "ar": "يتضمن مقرر سانجوي ماهاجان «رياضيات الشارع» في التخمين المدروس"
+      }
+    },
+    {
+      "title": "NRICH (University of Cambridge)",
+      "url": "https://nrich.maths.org/",
+      "note": {
+        "en": "estimation tasks",
+        "ar": "مهام في التقدير"
+      }
+    }
+  ],
+  "definition": {
+    "en": "An estimate is a deliberately approximate answer, often found by rounding or simplifying quantities.",
+    "ar": "التقدير هو إيجاد جواب تقريبي عن قصد، وغالباً نحصل عليه بتقريب المقادير أو تبسيطها."
+  }
+}

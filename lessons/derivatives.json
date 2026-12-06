@@ -1,0 +1,576 @@
+{
+  "slug": "derivatives",
+  "difficulty": "advanced",
+  "topic": 5,
+  "prereq": [
+    "quadratic-functions",
+    "linear-equations"
+  ],
+  "related": [
+    "limits-continuity",
+    "integration",
+    "quadratic-functions"
+  ],
+  "title": {
+    "en": "Introduction to derivatives",
+    "ar": "مدخل إلى المشتقات"
+  },
+  "question": {
+    "en": "How fast is something changing at one exact instant?",
+    "ar": "ما سرعة تغيّر شيء ما في لحظة واحدة بعينها؟"
+  },
+  "objectives": [
+    {
+      "en": "Interpret the derivative as the slope of a tangent line and an instantaneous rate of change.",
+      "ar": "تفسير المشتقة على أنها ميل المماس ومعدل التغيّر اللحظي."
+    },
+    {
+      "en": "Compute a derivative from the limit definition for $x²$.",
+      "ar": "حساب مشتقة $x²$ من تعريف النهاية."
+    },
+    {
+      "en": "Use the power rule to find velocities and turning points.",
+      "ar": "استخدام قاعدة القوة لإيجاد السرعات ونقاط التحول."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "What does the speedometer show?",
+        "ar": "ماذا يُظهر عدّاد السرعة؟"
+      },
+      "text": {
+        "en": "A car pulls away from traffic lights. Its distance from the lights after $t$ seconds is $s = 5t²$ metres. We can always compute an **average** speed = distance ÷ time over an interval. But the speedometer shows the speed at **one instant**, say exactly $t = 2$ s. How can an interval of zero length give a speed?",
+        "ar": "تنطلق سيارة من إشارة مرور، وبعدها عن الإشارة بعد $t$ ثانية هو $s = 5t²$ متراً. يمكننا دائماً حساب السرعة **المتوسطة** = المسافة ÷ الزمن على فترة ما. لكن عدّاد السرعة يُظهر السرعة في **لحظة واحدة**، ولتكن $t = 2$ ثانية تماماً. كيف يمكن لفترة طولها صفر أن تعطي سرعة؟"
+      }
+    },
+    {
+      "t": "widget",
+      "w": "carstory"
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Interval",
+          "ar": "الفترة"
+        },
+        {
+          "en": "Distance covered (m)",
+          "ar": "المسافة المقطوعة (م)"
+        },
+        {
+          "en": "Time (s)",
+          "ar": "الزمن (ث)"
+        },
+        {
+          "en": "Average speed (m/s)",
+          "ar": "السرعة المتوسطة (م/ث)"
+        }
+      ],
+      "rows": [
+        [
+          "2 → 3",
+          "45 − 20 = 25",
+          "1",
+          "25"
+        ],
+        [
+          "2 → 2.5",
+          "31.25 − 20 = 11.25",
+          "0.5",
+          "22.5"
+        ],
+        [
+          "2 → 2.1",
+          "22.05 − 20 = 2.05",
+          "0.1",
+          "20.5"
+        ],
+        [
+          "2 → 2.01",
+          "20.2005 − 20 = 0.2005",
+          "0.01",
+          "20.05"
+        ]
+      ],
+      "caption": {
+        "en": "As the interval shrinks, the average speed homes in on 20 m/s.",
+        "ar": "كلما قصرت الفترة اقتربت السرعة المتوسطة من ٢٠ م/ث."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "We never divide by zero. Instead we shrink the interval and watch where the average speeds are heading: 25, 22.5, 20.5, 20.05… They approach **20 m/s**, the speed at the instant $t = 2$. That limiting value is the **derivative**. On the graph of $s$ against $t$, each average speed is the slope of a line through two points (a secant); as the points merge, it becomes the slope of the tangent.",
+        "ar": "نحن لا نقسم على الصفر أبداً، بل نقصّر الفترة ونراقب إلى أين تتجه السرعات المتوسطة: ٢٥، ٢٢٫٥، ٢٠٫٥، ٢٠٫٠٥… إنها تقترب من **٢٠ م/ث**، وهي السرعة في اللحظة $t = 2$. وهذه القيمة النهائية هي **المشتقة**. وعلى رسم $s$ مقابل $t$ تكون كل سرعة متوسطة ميلَ مستقيم يمر بنقطتين (قاطع)، وعندما تنطبق النقطتان يصبح ميلَ المماس."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "From average to instant",
+        "ar": "من المتوسط إلى اللحظة"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "A car's speedometer shows speed at an instant, yet speed is distance ÷ time, which needs two moments. The trick: take the average over a shorter and shorter interval and see what it approaches. Geometrically, a **secant** line through two points of a curve turns into the **tangent** line as the points merge.",
+        "ar": "يُظهر عدّاد السرعة في السيارة السرعة في لحظة معينة، مع أن السرعة هي المسافة ÷ الزمن، وهذا يحتاج إلى لحظتين. والحيلة أن نأخذ المتوسط على فترة تقصر أكثر فأكثر ونرى إلى أي قيمة يقترب. وهندسياً، يتحول **القاطع** المار بنقطتين على المنحنى إلى **المماس** عندما تقترب النقطتان حتى تنطبقا."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "tangent"
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "The **derivative** of $f$ at $a$ is the limit of the slopes of secant lines: $f′(a) = \\lim_{h→0} [[f(a + h) − f(a)|h]]$, when this limit exists. It is the slope of the tangent line at $x = a$.",
+        "ar": "**مشتقة** الدالة $f$ عند $a$ هي نهاية ميول القواطع: $f′(a) = \\lim_{h→0} [[f(a + h) − f(a)|h]]$ إن وُجدت هذه النهاية، وهي ميل المماس عند $x = a$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        -1,
+        3
+      ],
+      "yr": [
+        -1,
+        6
+      ],
+      "xstep": 0.5,
+      "ystep": 1,
+      "curves": [
+        {
+          "f": "x*x",
+          "color": "#6366f1",
+          "label": "y = x²",
+          "lx": 2.3
+        },
+        {
+          "f": "2*x-1",
+          "color": "#e11d48",
+          "label": {
+            "en": "tangent, slope 2",
+            "ar": "المماس، الميل 2"
+          },
+          "lx": 2.6,
+          "dash": true
+        },
+        {
+          "f": "3*x-2",
+          "color": "#d97706",
+          "label": {
+            "en": "secant, slope 3",
+            "ar": "القاطع، الميل 3"
+          },
+          "lx": 0.4,
+          "dash": true
+        }
+      ],
+      "points": [
+        {
+          "x": 1,
+          "y": 1,
+          "label": "(1, 1)",
+          "dx": 10,
+          "dy": 18
+        },
+        {
+          "x": 2,
+          "y": 4,
+          "label": "(2, 4)",
+          "color": "#d97706"
+        }
+      ],
+      "caption": {
+        "en": "The secant through (1, 1) and (2, 4) has slope 3. Slide the second point closer and the secant turns into the tangent with slope 2: that limit is the derivative.",
+        "ar": "القاطع المار بـ (1, 1) و (2, 4) ميله 3. قرّب النقطة الثانية فيتحول القاطع إلى المماس ذي الميل 2: وهذه النهاية هي المشتقة."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "f′(a) = lim (h → 0)  [[f(a + h) − f(a)|h]]"
+    },
+    {
+      "t": "proof",
+      "title": {
+        "en": "The derivative of $x²$ is $2x$",
+        "ar": "مشتقة $x²$ هي $2x$"
+      },
+      "steps": [
+        {
+          "en": "$[[(a + h)² − a²|h]] = [[a² + 2ah + h² − a²|h]] = [[2ah + h²|h]]$.",
+          "ar": "$[[(a + h)² − a²|h]] = [[a² + 2ah + h² − a²|h]] = [[2ah + h²|h]]$."
+        },
+        {
+          "en": "For $h ≠ 0$ divide by $h$: the secant slope is $2a + h$.",
+          "ar": "عندما $h ≠ 0$ نقسم على $h$، فيكون ميل القاطع $2a + h$."
+        },
+        {
+          "en": "As $h → 0$ this approaches $2a$. So $f′(a) = 2a$. ∎",
+          "ar": "عندما $h → 0$ يقترب هذا من $2a$، إذن $f′(a) = 2a$. ∎"
+        }
+      ]
+    },
+    {
+      "t": "deeper",
+      "title": {
+        "en": "The ε–δ definition of the derivative",
+        "ar": "تعريف المشتقة بإبسيلون ودلتا"
+      },
+      "blocks": [
+        {
+          "t": "def",
+          "text": {
+            "en": "Suppose $f(a)$ is defined and its domain has other points arbitrarily close to $a$. The derivative equals $m$ if **for every** $ε>0$ there is a $δ>0$ such that whenever $0<|h|<δ$ and $a+h$ is in the domain, $|[[f(a+h)−f(a)|h]]−m|<ε$.",
+            "ar": "لنفترض أن $f(a)$ معرّفة وأن في مجال الدالة نقاطاً غير $a$ تقترب منها كما نشاء. المشتقة تساوي $m$ إذا كان **لكل** $ε>0$ عدد $δ>0$ بحيث إنه كلما تحقّق $0<|h|<δ$ وكان $a+h$ في المجال، تحقّق $|[[f(a+h)−f(a)|h]]−m|<ε$."
+          }
+        },
+        {
+          "t": "p",
+          "text": {
+            "en": "For $f(x)=x²$ at $a=1$, the secant slope at any nonzero step is $2+h$. In the graph below, the horizontal axis is the step $h$ and the vertical axis is the secant slope. The hole at $h=0$ marks the step where the original quotient is undefined. The slope error is $|(2+h)−2|=|h|$, so choosing $δ=ε$ works for every tolerance. This shows that $f′(1)=2$.",
+            "ar": "للدالة $f(x)=x²$ عند $a=1$، ميل القاطع هو $2+h$ لأي خطوة غير صفرية. في الرسم أدناه المحور الأفقي يمثّل الخطوة $h$، والمحور الرأسي يمثّل ميل القاطع. الدائرة المفتوحة عند $h=0$ تشير إلى أن الكسر الأصلي غير معرّف هناك. مقدار الخطأ في الميل هو $|(2+h)−2|=|h|$، لذلك يكفي اختيار $δ=ε$ لأي دقّة مطلوبة. وهذا يبيّن أن $f′(1)=2$."
+          }
+        },
+        {
+          "t": "widget",
+          "w": "derivativeBands"
+        }
+      ]
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "For positive integer $n$, the same calculation for $xⁿ$ (using the binomial expansion) gives the **power rule**: the derivative of $xⁿ$ is $n xⁿ⁻¹$. Derivatives also add: the derivative of $f + g$ is $f′ + g′$, and constants factor out.",
+        "ar": "عندما يكون $n$ عدداً صحيحاً موجباً، فإن الحساب نفسه مع $xⁿ$ (باستخدام مفكوك ذي الحدين) يعطي **قاعدة القوة**: مشتقة $xⁿ$ هي $n xⁿ⁻¹$. كما أن مشتقة المجموع $f + g$ هي $f′ + g′$، والثوابت تخرج عاملاً مشتركاً."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "(xⁿ)′ = n·xⁿ⁻¹        (f + g)′ = f′ + g′        (k·f)′ = k·f′"
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Velocity from position",
+        "ar": "السرعة من الموضع"
+      },
+      "steps": [
+        {
+          "en": "An object's position is $s(t) = 5t²$ metres.",
+          "ar": "موضع جسم $s(t) = 5t²$ متراً."
+        },
+        {
+          "en": "Velocity is the derivative: $v(t) = s′(t) = 10t$.",
+          "ar": "السرعة هي المشتقة: $v(t) = s′(t) = 10t$."
+        },
+        {
+          "en": "At $t = 3$ s: $v = 30$ m/s.",
+          "ar": "عند $t = 3$ ثوانٍ: $v = 30$ م/ث."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Turning points of $f(x) = x³ − 3x$",
+        "ar": "نقاط التحول للدالة $f(x) = x³ − 3x$"
+      },
+      "steps": [
+        {
+          "en": "$f′(x) = 3x² − 3$. The tangent is horizontal where $f′(x) = 0$: $x = ±1$.",
+          "ar": "$f′(x) = 3x² − 3$. يكون المماس أفقياً حيث $f′(x) = 0$، أي $x = ±1$."
+        },
+        {
+          "en": "$f(−1) = 2$ is a local maximum and $f(1) = −2$ is a local minimum.",
+          "ar": "$f(−1) = 2$ قيمة عظمى محلية، و $f(1) = −2$ قيمة صغرى محلية."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Put $h = 0$ straight into $[[f(a + h) − f(a)|h]]$.",
+        "ar": "التعويض مباشرة بـ $h = 0$ في $[[f(a + h) − f(a)|h]]$."
+      },
+      "right": {
+        "en": "Simplify first, then let $h → 0$.",
+        "ar": "بسّط أولاً، ثم اجعل $h → 0$."
+      },
+      "why": {
+        "en": "Substituting $h = 0$ gives $[[0|0]]$, which has no value. The limit asks what the quotient approaches, not its value at $h = 0$.",
+        "ar": "التعويض بـ $h = 0$ يعطي $[[0|0]]$ وهو مقدار لا قيمة له. النهاية تسأل عمّا يقترب منه الكسر، لا عن قيمته عند $h = 0$."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$(x² · x³)′ = 2x · 3x²$",
+        "ar": "$(x² · x³)′ = 2x · 3x²$"
+      },
+      "right": {
+        "en": "$(x⁵)′ = 5x⁴$",
+        "ar": "$(x⁵)′ = 5x⁴$"
+      },
+      "why": {
+        "en": "The derivative of a product is not the product of the derivatives ($2x · 3x² = 6x³$). The product rule is $(fg)′ = f′g + fg′$.",
+        "ar": "مشتقة حاصل الضرب ليست حاصل ضرب المشتقتين ($2x · 3x² = 6x³$)، وإنما $(fg)′ = f′g + fg′$."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Motion",
+            "ar": "الحركة"
+          },
+          "text": {
+            "en": "Velocity is the derivative of position; acceleration is the derivative of velocity.",
+            "ar": "السرعة مشتقة الموضع، والتسارع مشتقة السرعة."
+          }
+        },
+        {
+          "title": {
+            "en": "Economics",
+            "ar": "الاقتصاد"
+          },
+          "text": {
+            "en": "Marginal cost is the derivative of total cost with respect to quantity.",
+            "ar": "التكلفة الحدّية هي مشتقة التكلفة الكلية بالنسبة إلى الكمية."
+          }
+        },
+        {
+          "title": {
+            "en": "Machine learning",
+            "ar": "تعلّم الآلة"
+          },
+          "text": {
+            "en": "Gradient descent follows derivatives downhill to reduce a model's error.",
+            "ar": "تتبع طريقة الانحدار التدريجي المشتقات نزولاً لتقليل خطأ النموذج."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Pierre de Fermat found tangents and maxima with a method close to the derivative in the 1630s. Isaac Newton (his \"fluxions\", from the 1660s) and Gottfried Wilhelm Leibniz (who published in 1684 and introduced the notation $[[dy|dx]]$) developed calculus independently, which led to a bitter priority dispute. The precise limit definition came in the 19th century with Cauchy and Weierstrass.",
+        "ar": "توصّل بيير دي فيرما في ثلاثينيات القرن السابع عشر إلى المماسات والقيم العظمى بطريقة قريبة من المشتقة. وطوّر إسحاق نيوتن («التدفقات» منذ ستينيات القرن السابع عشر) وغوتفريد لايبنتز (الذي نشر عام ١٦٨٤ وأدخل الرمز $[[dy|dx]]$) حساب التفاضل كلٌّ على حدة، مما أدى إلى نزاع مرير على الأسبقية. أما تعريف النهاية الدقيق فجاء في القرن التاسع عشر على يد كوشي وفايرشتراس."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Sport and motion",
+        "ar": "الرياضة والحركة"
+      },
+      "searchText": {
+        "en": "Every throw, kick and jump follows a parabola. The top of the curve is the vertex.",
+        "ar": "كل رمية وركلة وقفزة تتبع قطعاً مكافئاً، وقمة المنحنى هي الرأس."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Throw a ball straight up at 20 m/s. Gravity slows it by about 10 m/s every second, so it rises, stops for an instant at the top, and falls back. Its height over time is a **parabola**.",
+        "ar": "اقذف كرة إلى الأعلى بسرعة ٢٠ م/ث. تبطئها الجاذبية نحو ١٠ م/ث كل ثانية، فترتفع، وتتوقف لحظة في القمة، ثم تعود. وارتفاعها عبر الزمن **قطع مكافئ**."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "throwstory"
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "Height $h = 20t − 5t²$ is a quadratic function.",
+          "ar": "الارتفاع $h = 20t − 5t²$ دالة تربيعية."
+        },
+        {
+          "en": "The highest point is the vertex; the derivative (speed) is zero there.",
+          "ar": "أعلى نقطة هي الرأس، والمشتقة (السرعة) تساوي صفراً عندها."
+        }
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "How high does it go?",
+        "ar": "إلى أي ارتفاع تصل؟"
+      },
+      "steps": [
+        {
+          "en": "Vertex at $t = [[20|2 × 5]] = 2$ s.",
+          "ar": "الرأس عند $t = [[20|2 × 5]] = 2$ ثانية."
+        },
+        {
+          "en": "$h(2) = 40 − 20 = 20$ m; it lands at $t = 4$ s.",
+          "ar": "$h(2) = 40 − 20 = 20$ م، وتعود إلى الأرض عند $t = 4$ ثوانٍ."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find the derivative of $(2x+1)^3$ at $x=0$.",
+        "ar": "أوجد مشتقة $(2x+1)^3$ عند $x=0$."
+      },
+      "answer": 6,
+      "solution": {
+        "en": "The outer cube contributes $3(2x+1)^2$ and the inner expression contributes 2. At 0 the product is 6.",
+        "ar": "مشتقة التكعيب الخارجي $3(2x+1)^2$ ومشتقة العبارة الداخلية ٢. عند الصفر حاصل ضربهما ٦."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What is the derivative of $x⁴$?",
+        "ar": "ما مشتقة $x⁴$؟"
+      },
+      "options": [
+        "$4x³$",
+        "$x³$",
+        "$4x⁴$",
+        "$3x⁴$"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Power rule: bring the 4 down and reduce the power by one: $4x³$.",
+        "ar": "قاعدة القوة: ننزل الأس ٤ معاملاً ونطرح واحداً من الأس: $4x³$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "What is the slope of the tangent to $y = x²$ at $x = 3$?",
+        "ar": "ما ميل المماس للمنحنى $y = x²$ عند $x = 3$؟"
+      },
+      "answer": 6,
+      "tol": 0,
+      "solution": {
+        "en": "$y′ = 2x = 6$.",
+        "ar": "$y′ = 2x = 6$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Position $s(t) = 4t²$ m. What is the velocity at $t = 2$ s (in m/s)?",
+        "ar": "الموضع $s(t) = 4t²$ متراً. ما السرعة عند $t = 2$ ثانية (م/ث)؟"
+      },
+      "answer": 16,
+      "tol": 0,
+      "solution": {
+        "en": "$s′(t) = 8t$, so $s′(2) = 16$ m/s.",
+        "ar": "$s′(t) = 8t$، إذن $s′(2) = 16$ م/ث."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "The derivative is the limit of secant slopes: the slope of the tangent.",
+          "ar": "المشتقة هي نهاية ميول القواطع، أي ميل المماس."
+        },
+        {
+          "en": "Power rule: $(xⁿ)′ = n xⁿ⁻¹$.",
+          "ar": "قاعدة القوة: $(xⁿ)′ = n xⁿ⁻¹$."
+        },
+        {
+          "en": "Where $f′ = 0$ the graph can have a maximum or a minimum.",
+          "ar": "حيث $f′ = 0$ قد يكون للمنحنى قيمة عظمى أو صغرى."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Calculus Volume 1, Section 3.1: Defining the Derivative",
+      "url": "https://openstax.org/books/calculus-volume-1/pages/3-1-defining-the-derivative",
+      "note": {
+        "en": "secant and tangent slopes, instantaneous velocity",
+        "ar": "ميول القواطع والمماسات والسرعة اللحظية"
+      }
+    },
+    {
+      "title": "Math is Fun: Introduction to Derivatives",
+      "url": "https://www.mathsisfun.com/calculus/derivatives-introduction.html",
+      "note": {
+        "en": "the same idea with simple pictures",
+        "ar": "الفكرة نفسها بصور بسيطة"
+      }
+    },
+    {
+      "title": "Khan Academy: Calculus 1",
+      "url": "https://www.khanacademy.org/math/calculus-1",
+      "note": {
+        "en": "videos and practice",
+        "ar": "فيديوهات وتمارين"
+      }
+    },
+    {
+      "title": "MacTutor: Gottfried Wilhelm von Leibniz",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Leibniz/",
+      "note": {
+        "en": "the dy/dx notation",
+        "ar": "رمز dy/dx"
+      }
+    },
+    {
+      "title": "MacTutor: Isaac Newton",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Newton/",
+      "note": {
+        "en": "fluxions and motion",
+        "ar": "التدفقات والحركة"
+      }
+    },
+    {
+      "title": "Active Calculus (open textbook)",
+      "url": "https://activecalculus.org/",
+      "note": {
+        "en": "discovery-oriented calculus activities",
+        "ar": "أنشطة تفاضل وتكامل قائمة على الاكتشاف"
+      }
+    },
+    {
+      "title": "Silvanus P. Thompson, Calculus Made Easy (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/33283",
+      "note": {
+        "en": "a classic, friendly introduction (public domain)",
+        "ar": "مقدمة كلاسيكية ميسّرة (ملكية عامة)"
+      }
+    },
+    {
+      "title": "3Blue1Brown",
+      "url": "https://www.3blue1brown.com/",
+      "note": {
+        "en": "visual videos on calculus, linear algebra and probability",
+        "ar": "فيديوهات بصرية في التفاضل والجبر الخطي والاحتمالات"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A derivative measures the instantaneous rate of change of a function. On its graph, it is the slope of the tangent at the point.",
+    "ar": "المشتقة تقيس معدل تغيّر الدالة عند لحظة أو قيمة معيّنة. وعلى الرسم هي ميل المماس عند النقطة."
+  }
+}

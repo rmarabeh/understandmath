@@ -1,0 +1,475 @@
+{
+  "slug": "expressions-identities",
+  "difficulty": "beginner",
+  "topic": 1,
+  "prereq": [
+    "negative-numbers"
+  ],
+  "related": [
+    "linear-equations",
+    "polynomials"
+  ],
+  "title": {
+    "en": "Expressions and identities",
+    "ar": "التعابير الجبرية والمتطابقات"
+  },
+  "question": {
+    "en": "Why is $(a + b)^2$ not $a^2 + b^2$, and what makes an equation true for every number?",
+    "ar": "لماذا لا يساوي $(a + b)^2$ المقدار $a^2 + b^2$؟ وما الذي يجعل معادلة صحيحة لكل الأعداد؟"
+  },
+  "objectives": [
+    {
+      "en": "Use letters to describe general rules.",
+      "ar": "استخدام الرموز لوصف القواعد العامة."
+    },
+    {
+      "en": "Expand brackets and collect like terms.",
+      "ar": "فكّ الأقواس وتجميع الحدود المتشابهة."
+    },
+    {
+      "en": "Tell an identity from an equation.",
+      "ar": "التمييز بين المتطابقة والمعادلة."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "A rule for any number of tables",
+        "ar": "قاعدة لأي عدد من الطاولات"
+      },
+      "text": {
+        "en": "A café pushes square tables together in a row. One table seats 4, two tables seat 6, three seat 8. How many seats for 10 tables, or for any number $n$ of tables?",
+        "ar": "يضع مقهى طاولات مربعة متلاصقة في صف. الطاولة الواحدة تتسع لـ ٤ أشخاص، والطاولتان لـ ٦، والثلاث لـ ٨. كم مقعداً لـ ١٠ طاولات، أو لأي عدد $n$ من الطاولات؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "cafe-tables",
+      "dur": 2700,
+      "caption": {
+        "en": "Each new table adds a chair above and a chair below. The two chairs at the ends stay, so n tables seat 2n + 2 people.",
+        "ar": "تضيف كل طاولة كرسياً في الأعلى وآخر في الأسفل. ويبقى كرسيّ الطرفين، لذا يتّسع صفّ من n طاولات لـ 2n + 2 شخصاً."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 10,
+      "items": [
+        {
+          "label": {
+            "en": "1 table",
+            "ar": "طاولة"
+          },
+          "value": 4
+        },
+        {
+          "label": {
+            "en": "2 tables",
+            "ar": "طاولتان"
+          },
+          "value": 6
+        },
+        {
+          "label": {
+            "en": "3 tables",
+            "ar": "٣ طاولات"
+          },
+          "value": 8
+        },
+        {
+          "label": {
+            "en": "4 tables",
+            "ar": "٤ طاولات"
+          },
+          "value": 10
+        }
+      ],
+      "caption": {
+        "en": "Seats grow by 2 for each table: the pattern $2n + 2$.",
+        "ar": "المقاعد تزيد ٢ لكل طاولة: النمط $2n + 2$."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Tables $n$",
+          "ar": "الطاولات $n$"
+        },
+        "1",
+        "2",
+        "3",
+        "4",
+        "10",
+        "$n$"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Seats",
+            "ar": "المقاعد"
+          },
+          "4",
+          "6",
+          "8",
+          "10",
+          "22",
+          "$2n + 2$"
+        ]
+      ],
+      "caption": {
+        "en": "Each new table adds 2 seats (one on each long side), plus 2 at the ends.",
+        "ar": "كل طاولة جديدة تضيف مقعدين (واحد على كل جانب طويل)، إضافة إلى مقعدين عند الطرفين."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The letter $n$ stands for **any** number of tables, so the expression $2n + 2$ answers infinitely many questions at once. Two people may find different expressions for the same rule, such as $2(n + 1)$. If they agree for every $n$, they are **identical**: $2(n + 1) = 2n + 2$ is an identity.",
+        "ar": "الرمز $n$ يمثّل **أي** عدد من الطاولات، لذا فالتعبير $2n + 2$ يجيب عن عدد لا نهائي من الأسئلة دفعة واحدة. وقد يجد شخصان تعبيرين مختلفين للقاعدة نفسها، مثل $2(n + 1)$. فإذا تطابقا لكل قيم $n$ فهما **متطابقان**: $2(n + 1) = 2n + 2$ متطابقة."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Letters as \"any number\"",
+        "ar": "الرمز بمعنى «أي عدد»"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Notice: $3 × 4 = 4 × 3$, $7 × 2 = 2 × 7$… Instead of listing examples forever, algebra writes the pattern once: $a × b = b × a$. An **expression** like $3x + 2$ is a recipe that gives a number once you choose $x$.",
+        "ar": "لاحظ أن $3 × 4 = 4 × 3$ و $7 × 2 = 2 × 7$… بدلاً من سرد الأمثلة بلا نهاية، يكتب الجبر النمط مرة واحدة: $a × b = b × a$. و**التعبير الجبري** مثل $3x + 2$ وصفة تعطي عدداً بمجرد اختيار قيمة $x$."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "**Like terms** are terms of the same kind. Think of a box of fruit: you can add apples to apples, but an apple and a banana do not combine into one thing. In the same way $3x + 2x = 5x$, but $3x + 2$ stays as it is.",
+        "ar": "**الحدود المتشابهة** حدود من النوع نفسه. فكّر في صندوق فاكهة: يمكنك جمع التفاح مع التفاح، لكن التفاحة والموزة لا تندمجان في شيء واحد. وبالطريقة نفسها $3x + 2x = 5x$، أما $3x + 2$ فتبقى كما هي."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "sort",
+      "dur": 3200,
+      "kinds": {
+        "a": {
+          "shape": "emoji",
+          "emoji": "🍎",
+          "label": "a",
+          "color": "#e11d48"
+        },
+        "b": {
+          "shape": "emoji",
+          "emoji": "🍌",
+          "label": "b",
+          "color": "#d97706"
+        }
+      },
+      "items": "a b a -b a b a",
+      "result": "3a + 2b + a − b = 4a + b",
+      "title0": {
+        "en": "a mixed box",
+        "ar": "صندوق مختلط"
+      },
+      "caption": {
+        "en": "The mixed box sorts itself: apples with apples (a), bananas with bananas (b). A crossed-out banana means \"take one away\", and it cancels one banana.",
+        "ar": "الصندوق المختلط يرتّب نفسه: التفاح مع التفاح (a) والموز مع الموز (b). والموزة المشطوبة تعني «أزل واحدة»، فتلغي موزة."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "An **identity** is an equality that is true for every value of its letters, such as $2(x + 3) = 2x + 6$. An **equation** like $2x + 6 = 10$ is true only for particular values.",
+        "ar": "**المتطابقة** مساواة صحيحة لكل قيم رموزها، مثل $2(x + 3) = 2x + 6$. أما **المعادلة** مثل $2x + 6 = 10$ فصحيحة لقيم معينة فقط."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "(a + b)² = a² + 2ab + b²      (a − b)(a + b) = a² − b²"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Draw a square of side $a + b$. It splits into a square $a^2$, a square $b^2$ and **two** rectangles $ab$. The two rectangles are why $(a + b)^2$ has the extra $2ab$. Algebraically, the distributive law gives $(a + b)(a + b) = a^2 + ab + ba + b^2$.",
+        "ar": "ارسم مربعاً طول ضلعه $a + b$. ينقسم إلى مربع $a^2$ ومربع $b^2$ و**مستطيلين** مساحة كل منهما $ab$. وهذان المستطيلان هما سبب وجود الحد الإضافي $2ab$. وجبرياً تعطي خاصية التوزيع $(a + b)(a + b) = a^2 + ab + ba + b^2$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "area",
+      "mode": "sq",
+      "a": 3,
+      "b": 1.6,
+      "la": "a",
+      "lb": "b",
+      "dur": 3000,
+      "caption": {
+        "en": "Watch the square of side $a + b$ split into four pieces: $a^2$, two rectangles $ab$, and $b^2$.",
+        "ar": "شاهد المربع الذي طول ضلعه $a + b$ ينقسم إلى أربع قطع: $a^2$ ومستطيلين $ab$ و $b^2$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "area",
+      "mode": "diff",
+      "a": 3,
+      "b": 1,
+      "la": "a",
+      "lb": "b",
+      "dur": 3600,
+      "caption": {
+        "en": "$(a − b)^2$: from the big square $a^2$ cut off two strips $ab$. The small corner $b^2$ was cut twice, so add it back once: $a^2 − 2ab + b^2$.",
+        "ar": "$(a − b)^2$: من المربع الكبير $a^2$ اقطع شريطين مساحة كل منهما $ab$. الركن الصغير $b^2$ قُطع مرتين، فأعده مرة واحدة: $a^2 − 2ab + b^2$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "sort",
+      "dur": 3200,
+      "kinds": {
+        "x": {
+          "shape": "bar",
+          "label": "x",
+          "color": "#0d9488"
+        },
+        "u": {
+          "shape": "unit",
+          "label": "1",
+          "color": "#f59e0b"
+        }
+      },
+      "items": "x x x x x x -u -u -u -x u u u u",
+      "result": "6x − 3 − x + 4 = 5x + 1",
+      "caption": {
+        "en": "Algebra tiles: green bars are $x$, small yellow squares are 1, dashed red tiles are negative. Each $+$ and $−$ pair of the same kind makes 0 and disappears.",
+        "ar": "بلاطات الجبر: الأعمدة الخضراء $x$، والمربعات الصفراء الصغيرة 1، والبلاطات الحمراء المتقطعة سالبة. كل زوج $+$ و $−$ من النوع نفسه يساوي 0 ويختفي."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Simplify $3(2x − 1) − (x − 4)$",
+        "ar": "بسّط $3(2x − 1) − (x − 4)$"
+      },
+      "steps": [
+        {
+          "en": "Expand: $6x − 3 − x + 4$ (the minus sign changes both signs in the second bracket).",
+          "ar": "فكّ الأقواس: $6x − 3 − x + 4$ (إشارة السالب تغيّر إشارتي حدّي القوس الثاني)."
+        },
+        {
+          "en": "Collect like terms: $5x + 1$.",
+          "ar": "اجمع الحدود المتشابهة: $5x + 1$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "visual",
+      "kind": "area",
+      "mode": "dsq",
+      "a": 5,
+      "b": 2,
+      "la": "a",
+      "lb": "b",
+      "dur": 3200,
+      "caption": {
+        "en": "$a^2 − b^2$: remove the corner $b^2$, then move the bottom strip to the side. The L-shape becomes a rectangle $(a + b)$ by $(a − b)$.",
+        "ar": "$a^2 − b^2$: أزل الركن $b^2$، ثم انقل الشريط السفلي إلى الجانب. يصبح الشكل L مستطيلاً أبعاده $(a + b)$ في $(a − b)$."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Mental arithmetic with an identity",
+        "ar": "حساب ذهني بمتطابقة"
+      },
+      "steps": [
+        {
+          "en": "$49 × 51 = (50 − 1)(50 + 1) = 50^2 − 1^2 = 2499$.",
+          "ar": "$49 × 51 = (50 − 1)(50 + 1) = 50^2 − 1^2 = 2499$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "visual",
+      "kind": "area",
+      "mode": "sq",
+      "a": 4,
+      "b": 2,
+      "la": "x",
+      "lb": "3",
+      "dur": 3000,
+      "caption": {
+        "en": "$(x + 3)^2$ as an area: the two rectangles $3x$ are exactly the part people forget.",
+        "ar": "$(x + 3)^2$ مساحةً: المستطيلان $3x$ هما بالضبط الجزء الذي يُنسى."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$(x + 3)^2 = x^2 + 9$",
+        "ar": "$(x + 3)^2 = x^2 + 9$"
+      },
+      "right": {
+        "en": "$(x + 3)^2 = x^2 + 6x + 9$",
+        "ar": "$(x + 3)^2 = x^2 + 6x + 9$"
+      },
+      "why": {
+        "en": "Test with $x = 1$: $(1 + 3)^2 = 16$, but $1 + 9 = 10$. The cross term $6x$ is missing.",
+        "ar": "جرّب $x = 1$: $(1 + 3)^2 = 16$، بينما $1 + 9 = 10$. الحد الأوسط $6x$ مفقود."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$−(x − 4) = −x − 4$",
+        "ar": "$−(x − 4) = −x − 4$"
+      },
+      "right": {
+        "en": "$−(x − 4) = −x + 4$",
+        "ar": "$−(x − 4) = −x + 4$"
+      },
+      "why": {
+        "en": "The minus sign multiplies **every** term in the bracket by −1.",
+        "ar": "إشارة السالب تضرب **كل** حد داخل القوس في −١."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Spreadsheets",
+            "ar": "جداول البيانات"
+          },
+          "text": {
+            "en": "A formula like =2*A1+5 is an algebraic expression.",
+            "ar": "الصيغة =2*A1+5 تعبير جبري."
+          }
+        },
+        {
+          "title": {
+            "en": "Area formulas",
+            "ar": "صيغ المساحة"
+          },
+          "text": {
+            "en": "Formulas such as $A = lw$ hold for every rectangle.",
+            "ar": "صيغ مثل $A = lw$ صحيحة لكل مستطيل."
+          }
+        }
+      ]
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Which is an identity (true for all $x$)?",
+        "ar": "أيّها متطابقة (صحيحة لكل قيم $x$)؟"
+      },
+      "options": [
+        "$x(x + 2) = x^2 + 2x$",
+        "$x + 2 = 5$",
+        "$(x + 2)^2 = x^2 + 4$",
+        "$2x = x^2$"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Expanding $x(x + 2)$ gives exactly $x^2 + 2x$ for every $x$. The others hold only for some values (or none).",
+        "ar": "فكّ $x(x + 2)$ يعطي $x^2 + 2x$ تماماً لكل $x$. أما البقية فتصح لقيم معينة فقط (أو لا تصح أبداً)."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Use an identity to calculate $102^2$.",
+        "ar": "استخدم متطابقة لحساب $102^2$."
+      },
+      "answer": 10404,
+      "tol": 0,
+      "solution": {
+        "en": "$(100 + 2)^2 = 10000 + 400 + 4 = 10404$.",
+        "ar": "$(100 + 2)^2 = 10000 + 400 + 4 = 10404$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Use $(x+1)^2−x^2=2x+1$. At what x does this difference equal 25?",
+        "ar": "استخدم $(x+1)^2−x^2=2x+1$. عند أي قيمة لـ x يكون الفرق ٢٥؟"
+      },
+      "answer": 12,
+      "tol": 0,
+      "solution": {
+        "en": "Solve $2x+1=25$, giving 12.",
+        "ar": "حلّ $2x+1=25$ فتحصل على ١٢."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Letters stand for any number; expressions are recipes.",
+          "ar": "الرموز تمثّل أي عدد، والتعابير وصفات."
+        },
+        {
+          "en": "Identities hold for all values; equations for some.",
+          "ar": "المتطابقات تصح لكل القيم، والمعادلات لبعضها."
+        },
+        {
+          "en": "$(a + b)^2 = a^2 + 2ab + b^2$, never just $a^2 + b^2$.",
+          "ar": "$(a + b)^2 = a^2 + 2ab + b^2$، وليس $a^2 + b^2$ فقط."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Elementary Algebra 2e, Section 1.2: Use the Language of Algebra",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-2-use-the-language-of-algebra",
+      "note": {
+        "en": "variables, expressions and equations",
+        "ar": "المتغيرات والتعابير والمعادلات"
+      }
+    },
+    {
+      "title": "OpenStax, Elementary Algebra 2e, Section 6.3: Multiply Polynomials",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/6-3-multiply-polynomials",
+      "note": {
+        "en": "expanding brackets and special products",
+        "ar": "فك الأقواس والضروب الخاصة"
+      }
+    },
+    {
+      "title": "Khan Academy: Algebra",
+      "url": "https://www.khanacademy.org/math/algebra",
+      "note": {
+        "en": "videos and practice",
+        "ar": "فيديوهات وتمارين"
+      }
+    },
+    {
+      "title": "Khan Academy Arabic",
+      "url": "https://ar.khanacademy.org/math",
+      "note": {
+        "en": "Arabic explanations and practice",
+        "ar": "شروح وتمارين بالعربية"
+      }
+    }
+  ],
+  "definition": {
+    "en": "An expression combines numbers, variables and operations. An identity is an equality that holds for every allowed value of its variables.",
+    "ar": "التعبير الرياضي يجمع أعداداً ومتغيّرات وعمليات. والمتطابقة مساواة تصحّ لكل القيم المسموح بها للمتغيّرات."
+  }
+}

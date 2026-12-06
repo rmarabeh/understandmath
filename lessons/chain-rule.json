@@ -1,0 +1,226 @@
+{
+  "slug": "chain-rule",
+  "topic": 5,
+  "title": {
+    "en": "The chain rule",
+    "ar": "قاعدة السلسلة"
+  },
+  "question": {
+    "en": "How do two successive rates of change combine?",
+    "ar": "كيف نجمع أثر معدّلَي تغيّر متتابعين؟"
+  },
+  "prereq": [
+    "derivatives",
+    "inverse-composite"
+  ],
+  "difficulty": "advanced",
+  "related": [
+    "derivatives",
+    "inverse-composite"
+  ],
+  "objectives": [
+    {
+      "en": "The chain rule differentiates a composition. Multiply the outer derivative evaluated at the inner value by the inner derivative.",
+      "ar": "تشتق قاعدة السلسلة دالة مركّبة. اضرب مشتقة الدالة الخارجية عند القيمة الداخلية في مشتقة الدالة الداخلية."
+    },
+    {
+      "en": "Chain rates when a measurement is converted and then used in another formula.",
+      "ar": "اربط معدلات التغيّر عند تحويل قياس ثم استخدامه في صيغة أخرى."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "model",
+      "title": {
+        "en": "An expanding circle",
+        "ar": "دائرة تتّسع"
+      },
+      "text": {
+        "en": "A circle’s radius grows at 2 cm/s. When the radius is 3 cm, how quickly is the area growing?",
+        "ar": "يزداد نصف قطر دائرة بمعدل ٢ سم/ث. عندما يكون نصف القطر ٣ سم، ما معدل زيادة المساحة؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        5
+      ],
+      "yr": [
+        0,
+        80
+      ],
+      "xstep": 1,
+      "ystep": 20,
+      "curves": [
+        {
+          "f": "PI*x*x",
+          "label": "A = πr²",
+          "lx": 4
+        }
+      ],
+      "points": [
+        {
+          "x": 3,
+          "y": 28.274333882308138,
+          "label": "r = 3"
+        }
+      ],
+      "caption": {
+        "en": "Area grows faster per centimetre when the radius is larger.",
+        "ar": "يزداد مقدار نمو المساحة لكل سنتيمتر عندما يكبر نصف القطر."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "The chain rule differentiates a composition. Multiply the outer derivative evaluated at the inner value by the inner derivative.",
+        "ar": "تشتق قاعدة السلسلة دالة مركّبة. اضرب مشتقة الدالة الخارجية عند القيمة الداخلية في مشتقة الدالة الداخلية."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "A small time step changes the radius by roughly radius rate times the step. The resulting area change is approximately area sensitivity times that change in radius. The units cancel from cm²/cm times cm/s to cm²/s.",
+        "ar": "يزداد نصف القطر خلال زمن صغير بنحو معدل تغيّره مضروباً في الزمن. وتتغيّر المساحة بنحو حساسيتها لنصف القطر مضروبة في تلك الزيادة. تختصر الوحدات من سم²/سم في سم/ث إلى سم²/ث."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "(f(g(x)))′ = f′(g(x)) · g′(x)"
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Area growth at radius 3",
+        "ar": "نمو المساحة عند نصف القطر ٣"
+      },
+      "steps": [
+        {
+          "en": "$dA/dr=2πr$, so at 3 cm the sensitivity is $6π$ cm²/cm.",
+          "ar": "$dA/dr=2πr$، وعند ٣ سم تكون الحساسية $6π$ سم²/سم."
+        },
+        {
+          "en": "Multiply by $dr/dt=2$ to get $dA/dt=12π$ cm²/s.",
+          "ar": "اضرب في $dr/dt=2$ لتحصل على $dA/dt=12π$ سم²/ث."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Differentiate $(3x+1)^4$",
+        "ar": "اشتق $(3x+1)^4$"
+      },
+      "steps": [
+        {
+          "en": "The outside is a fourth power. Its derivative evaluated at the inside is $4(3x+1)^3$.",
+          "ar": "الدالة الخارجية قوة رابعة. مشتقتها عند القيمة الداخلية هي $4(3x+1)^3$."
+        },
+        {
+          "en": "The inside has derivative 3, giving $12(3x+1)^3$.",
+          "ar": "مشتقة الداخل ٣، فيكون الناتج $12(3x+1)^3$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "The derivative of $(3x+1)^4$ is $4(3x+1)^3$.",
+        "ar": "مشتقة $(3x+1)^4$ هي $4(3x+1)^3$."
+      },
+      "right": {
+        "en": "Include the inner factor of 3.",
+        "ar": "أدرج العامل الداخلي ٣."
+      },
+      "why": {
+        "en": "A small time step changes the radius by roughly radius rate times the step. The resulting area change is approximately area sensitivity times that change in radius. The units cancel from cm²/cm times cm/s to cm²/s.",
+        "ar": "يزداد نصف القطر خلال زمن صغير بنحو معدل تغيّره مضروباً في الزمن. وتتغيّر المساحة بنحو حساسيتها لنصف القطر مضروبة في تلك الزيادة. تختصر الوحدات من سم²/سم في سم/ث إلى سم²/ث."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Unit conversions",
+            "ar": "تحويل الوحدات"
+          },
+          "text": {
+            "en": "Chain rates when a measurement is converted and then used in another formula.",
+            "ar": "اربط معدلات التغيّر عند تحويل قياس ثم استخدامه في صيغة أخرى."
+          }
+        }
+      ]
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Differentiate $(2x+1)^2$ at $x=1$.",
+        "ar": "أوجد مشتقة $(2x+1)^2$ عند $x=1$."
+      },
+      "answer": 12,
+      "solution": {
+        "en": "$2(3)×2=12$.",
+        "ar": "$2(3)×2=12$."
+      },
+      "tol": 0
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "If $g′(2)=5$ and $f′(g(2))=3$, find the composite derivative at 2.",
+        "ar": "إذا كان $g′(2)=5$ و$f′(g(2))=3$، فأوجد مشتقة التركيب عند ٢."
+      },
+      "answer": 15,
+      "solution": {
+        "en": "The product of rates is $3×5=15$.",
+        "ar": "حاصل ضرب المعدلين $3×5=15$."
+      },
+      "tol": 0
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Where do you evaluate the outer derivative?",
+        "ar": "أين تقيّم مشتقة الدالة الخارجية؟"
+      },
+      "explain": {
+        "en": "The outer function receives the output of the inner function.",
+        "ar": "تستقبل الدالة الخارجية ناتج الدالة الداخلية."
+      },
+      "options": [
+        "$g(x)$",
+        "$x$",
+        "$g′(x)$"
+      ],
+      "answer": 0
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "The chain rule differentiates a composition. Multiply the outer derivative evaluated at the inner value by the inner derivative.",
+          "ar": "تشتق قاعدة السلسلة دالة مركّبة. اضرب مشتقة الدالة الخارجية عند القيمة الداخلية في مشتقة الدالة الداخلية."
+        },
+        {
+          "en": "Include the inner factor of 3.",
+          "ar": "أدرج العامل الداخلي ٣."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax: The Chain Rule",
+      "url": "https://openstax.org/books/calculus-volume-1/pages/3-6-the-chain-rule"
+    }
+  ],
+  "definition": {
+    "en": "The chain rule differentiates a composition. Multiply the outer derivative evaluated at the inner value by the inner derivative.",
+    "ar": "تشتق قاعدة السلسلة دالة مركّبة. اضرب مشتقة الدالة الخارجية عند القيمة الداخلية في مشتقة الدالة الداخلية."
+  }
+}

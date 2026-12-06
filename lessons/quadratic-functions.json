@@ -1,0 +1,569 @@
+{
+  "slug": "quadratic-functions",
+  "difficulty": "intermediate",
+  "topic": 1,
+  "prereq": [
+    "linear-equations",
+    "negative-numbers"
+  ],
+  "related": [
+    "derivatives"
+  ],
+  "title": {
+    "en": "Quadratic functions",
+    "ar": "الدوال التربيعية"
+  },
+  "question": {
+    "en": "Why does a thrown ball trace a parabola, and what do $a$, $b$ and $c$ control?",
+    "ar": "لماذا يرسم الكرة المقذوفة مساراً على شكل قطع مكافئ؟ وماذا تتحكم فيه المعاملات $a$ و $b$ و $c$؟"
+  },
+  "objectives": [
+    {
+      "en": "Describe how $a$, $b$ and $c$ change the graph of $y = ax² + bx + c$.",
+      "ar": "وصف تأثير $a$ و $b$ و $c$ في منحنى $y = ax² + bx + c$."
+    },
+    {
+      "en": "Find the vertex by completing the square.",
+      "ar": "إيجاد الرأس بإكمال المربع."
+    },
+    {
+      "en": "Use the discriminant to count real roots and solve with the formula.",
+      "ar": "استخدام المميّز لمعرفة عدد الجذور الحقيقية، والحل بالقانون العام."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "A ball thrown upward",
+        "ar": "كرة مقذوفة إلى الأعلى"
+      },
+      "text": {
+        "en": "A ball is thrown straight up at 20 m/s. A camera records its height every second (taking $g ≈ 10$ m/s² and ignoring air resistance). Is this a linear relationship like the phone plan?",
+        "ar": "قُذفت كرة إلى الأعلى مباشرة بسرعة ٢٠ م/ث، وسجّلت كاميرا ارتفاعها كل ثانية (باعتبار $g ≈ 10$ م/ث² وإهمال مقاومة الهواء). هل هذه علاقة خطية مثل باقة الهاتف؟"
+      }
+    },
+    {
+      "t": "widget",
+      "w": "throwstory"
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Time $t$ (s)",
+          "ar": "الزمن $t$ (ث)"
+        },
+        {
+          "en": "Height $h$ (m)",
+          "ar": "الارتفاع $h$ (م)"
+        },
+        {
+          "en": "First change",
+          "ar": "التغيّر الأول"
+        },
+        {
+          "en": "Change of the change",
+          "ar": "تغيّر التغيّر"
+        }
+      ],
+      "rows": [
+        [
+          "0",
+          "0",
+          "—",
+          "—"
+        ],
+        [
+          "1",
+          "15",
+          "+15",
+          "—"
+        ],
+        [
+          "2",
+          "20",
+          "+5",
+          "$−10$"
+        ],
+        [
+          "3",
+          "15",
+          "$−5$",
+          "$−10$"
+        ],
+        [
+          "4",
+          "0",
+          "$−15$",
+          "$−10$"
+        ]
+      ],
+      "caption": {
+        "en": "The changes are not constant, but the change of the changes is: that is the signature of a quadratic.",
+        "ar": "التغيّرات ليست ثابتة، لكن تغيّر التغيّرات ثابت: وهذه بصمة الدالة التربيعية."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The heights rise and then fall, symmetrically around $t = 2$. The first changes are not constant, so the model is **not** linear. But they drop by the same 10 every second, because gravity reduces the speed by the same amount each second. When the \"change of the change\" is constant, the model is **quadratic**: here $h = 20t − 5t²$. Its graph is a parabola, its highest point (the **vertex**) is at $t = 2$, and it lands again (a **root**) at $t = 4$.",
+        "ar": "الارتفاعات تزداد ثم تتناقص، بتماثل حول $t = 2$. التغيّرات الأولى ليست ثابتة، فالنموذج **ليس** خطياً. لكنها تنقص بالمقدار نفسه ١٠ كل ثانية، لأن الجاذبية تنقص السرعة بالمقدار نفسه كل ثانية. وعندما يكون «تغيّر التغيّر» ثابتاً يكون النموذج **تربيعياً**: وهو هنا $h = 20t − 5t²$. منحناه قطع مكافئ، وأعلى نقطة فيه (**الرأس**) عند $t = 2$، ويعود إلى الأرض (**جذر**) عند $t = 4$."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Explore the shape",
+        "ar": "استكشف الشكل"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Change one coefficient at a time. Notice that $a$ controls how the curve opens and how narrow it is, $c$ moves it up and down, and changing $b$ slides the vertex along a curved path.",
+        "ar": "غيّر معاملاً واحداً في كل مرة. لاحظ أن $a$ يحدد اتجاه فتحة المنحنى ومدى ضيقه، وأن $c$ يحركه إلى الأعلى والأسفل، وأن تغيير $b$ يحرك الرأس على مسار منحنٍ."
+      }
+    },
+    {
+      "t": "lab",
+      "id": "quadratic"
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A **quadratic function** has the form $f(x) = ax² + bx + c$ with $a ≠ 0$. Its graph is a parabola that opens upward if $a > 0$ and downward if $a < 0$.",
+        "ar": "**الدالة التربيعية** على الصورة $f(x) = ax² + bx + c$ حيث $a ≠ 0$، ومنحناها قطع مكافئ مفتوح إلى الأعلى إذا كان $a > 0$ وإلى الأسفل إذا كان $a < 0$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        -3,
+        5
+      ],
+      "yr": [
+        -5,
+        6
+      ],
+      "xstep": 1,
+      "ystep": 1,
+      "curves": [
+        {
+          "f": "(x-1)**2-4",
+          "color": "#6366f1",
+          "label": "y = (x − 1)² − 4",
+          "lx": 3.8
+        }
+      ],
+      "points": [
+        {
+          "x": 1,
+          "y": -4,
+          "label": {
+            "en": "vertex (1, −4)",
+            "ar": "الرأس (1, −4)"
+          },
+          "color": "#d97706"
+        },
+        {
+          "x": -1,
+          "y": 0,
+          "label": "x = −1",
+          "dy": -12,
+          "dx": -50
+        },
+        {
+          "x": 3,
+          "y": 0,
+          "label": "x = 3",
+          "dy": -12
+        }
+      ],
+      "vlines": [
+        {
+          "x": 1,
+          "label": {
+            "en": "line of symmetry",
+            "ar": "محور التماثل"
+          }
+        }
+      ],
+      "caption": {
+        "en": "A parabola is symmetric about a vertical line through its vertex; the roots are where it crosses the x-axis, equally far from that line.",
+        "ar": "القطع المكافئ متماثل حول خط رأسي يمر برأسه، والجذران حيث يقطع محور x، على بعدين متساويين من ذلك الخط."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        -4,
+        4
+      ],
+      "yr": [
+        -4,
+        8
+      ],
+      "xstep": 1,
+      "ystep": 2,
+      "curves": [
+        {
+          "f": "x*x",
+          "color": "#6366f1",
+          "label": "x²",
+          "lx": 2.6
+        },
+        {
+          "f": "2*x*x",
+          "color": "#e11d48",
+          "label": "2x²",
+          "lx": 1.8
+        },
+        {
+          "f": "0.5*x*x",
+          "color": "#0d9488",
+          "label": "0.5x²",
+          "lx": 3.6
+        },
+        {
+          "f": "-x*x+3",
+          "color": "#d97706",
+          "label": "−x² + 3",
+          "lx": 2.4
+        }
+      ],
+      "caption": {
+        "en": "The number in front of $x^2$ controls the shape: bigger means narrower, between 0 and 1 means wider, negative turns it upside down.",
+        "ar": "العدد أمام $x^2$ يتحكم في الشكل: الأكبر يعني أضيق، وبين 0 و1 يعني أعرض، والسالب يقلبه رأساً على عقب."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "f(x) = a(x − h)² + k,   h = −[[b|2a]],   k = f(h)"
+    },
+    {
+      "t": "proof",
+      "title": {
+        "en": "Completing the square",
+        "ar": "إكمال المربع"
+      },
+      "steps": [
+        {
+          "en": "Factor out $a$: $ax² + bx + c = a(x² + [[b|a]]x) + c$.",
+          "ar": "نُخرج $a$ عاملاً مشتركاً: $ax² + bx + c = a(x² + [[b|a]]x) + c$."
+        },
+        {
+          "en": "Add and subtract $([[b|2a]])²$ inside the bracket: $a((x + [[b|2a]])² − [[b²|4a²]]) + c$.",
+          "ar": "نضيف $([[b|2a]])²$ ونطرحه داخل القوس: $a((x + [[b|2a]])² − [[b²|4a²]]) + c$."
+        },
+        {
+          "en": "Simplify: $a(x + [[b|2a]])² + c − [[b²|4a]]$.",
+          "ar": "بالتبسيط: $a(x + [[b|2a]])² + c − [[b²|4a]]$."
+        },
+        {
+          "en": "A square is never negative, so (for $a > 0$) the smallest value occurs when $x = −[[b|2a]]$. That point is the vertex.",
+          "ar": "المربع لا يكون سالباً أبداً، لذا (عندما $a > 0$) تكون أصغر قيمة عند $x = −[[b|2a]]$، وهذه النقطة هي الرأس."
+        }
+      ]
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Setting the completed square equal to zero and solving gives the quadratic formula. The quantity under the square root, the **discriminant** $Δ = b² − 4ac$, decides how many times the parabola meets the x-axis: twice if $Δ > 0$, once if $Δ = 0$, never if $Δ < 0$.",
+        "ar": "بمساواة الصورة المربعة بالصفر وحلها نحصل على القانون العام. والمقدار تحت الجذر، أي **المميّز** $Δ = b² − 4ac$، يحدد عدد مرات التقاء القطع المكافئ بالمحور السيني: مرتين إذا كان $Δ > 0$، ومرة واحدة إذا كان $Δ = 0$، ولا يلتقي به إذا كان $Δ < 0$."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "x = [[−b ± √(b² − 4ac)|2a]]"
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Analyse $f(x) = x² − 6x + 5$",
+        "ar": "حلّل الدالة $f(x) = x² − 6x + 5$"
+      },
+      "steps": [
+        {
+          "en": "Vertex: $h = −[[−6|2]] = 3$, $k = 9 − 18 + 5 = −4$, so the vertex is $(3, −4)$.",
+          "ar": "الرأس: $h = −[[−6|2]] = 3$، و $k = 9 − 18 + 5 = −4$، إذن الرأس $(3, −4)$."
+        },
+        {
+          "en": "$Δ = 36 − 20 = 16 > 0$: two roots.",
+          "ar": "$Δ = 36 − 20 = 16 > 0$: جذران."
+        },
+        {
+          "en": "$x = [[6 ± 4|2]]$, so $x = 1$ or $x = 5$.",
+          "ar": "$x = [[6 ± 4|2]]$، أي $x = 1$ أو $x = 5$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "A ball thrown upward",
+        "ar": "كرة مقذوفة إلى الأعلى"
+      },
+      "steps": [
+        {
+          "en": "A ball thrown up at 20 m/s has height $h(t) = 20t − 5t²$ metres (taking $g ≈ 10$ m/s² and ignoring air resistance).",
+          "ar": "كرة قُذفت إلى الأعلى بسرعة ٢٠ م/ث، ارتفاعها $h(t) = 20t − 5t²$ متراً (باعتبار $g ≈ 10$ م/ث² وإهمال مقاومة الهواء)."
+        },
+        {
+          "en": "Vertex at $t = −[[20|2 × (−5)]] = 2$ s, height $h(2) = 40 − 20 = 20$ m.",
+          "ar": "الرأس عند $t = −[[20|2 × (−5)]] = 2$ ثانية، والارتفاع $h(2) = 40 − 20 = 20$ متراً."
+        },
+        {
+          "en": "It lands when $h = 0$: $5t(4 − t) = 0$, so at $t = 4$ s.",
+          "ar": "تعود إلى الأرض عندما $h = 0$: $5t(4 − t) = 0$، أي عند $t = 4$ ثوانٍ."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        4
+      ],
+      "yr": [
+        0,
+        24
+      ],
+      "xstep": 1,
+      "ystep": 5,
+      "curves": [
+        {
+          "f": "20*x - 5*x*x"
+        }
+      ],
+      "points": [
+        {
+          "x": 2,
+          "y": 20,
+          "label": "(2, 20)"
+        },
+        {
+          "x": 4,
+          "y": 0,
+          "label": "(4, 0)",
+          "dx": -42
+        }
+      ],
+      "caption": {
+        "en": "The ball reaches 20 m at 2 s, then lands at 4 s. The two parts of the parabola mirror each other about t = 2.",
+        "ar": "تصل الكرة إلى ارتفاع ٢٠ متراً في ثانيتين، ثم تهبط عند ٤ ثوانٍ. يتناظر جزآ القطع المكافئ حول الزمن ٢."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$y = (x − 3)²$ is shifted 3 units left.",
+        "ar": "المنحنى $y = (x − 3)²$ مُزاح ٣ وحدات إلى اليسار."
+      },
+      "right": {
+        "en": "It is shifted 3 units **right**: the vertex is at $x = 3$.",
+        "ar": "إنه مُزاح ٣ وحدات إلى **اليمين**: الرأس عند $x = 3$."
+      },
+      "why": {
+        "en": "The expression in the bracket is zero when $x = 3$, which is where the minimum is.",
+        "ar": "المقدار داخل القوس يساوي صفراً عندما $x = 3$، وهناك تقع القيمة الصغرى."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$x² = 9 ⇒ x = 3$",
+        "ar": "$x² = 9 ⇒ x = 3$"
+      },
+      "right": {
+        "en": "$x = 3$ or $x = −3$",
+        "ar": "$x = 3$ أو $x = −3$"
+      },
+      "why": {
+        "en": "Both $3²$ and $(−3)²$ equal 9. That is why the formula has a ±.",
+        "ar": "كل من $3²$ و $(−3)²$ يساوي ٩، ولهذا يحتوي القانون العام على ±."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Projectiles",
+            "ar": "المقذوفات"
+          },
+          "text": {
+            "en": "Without air resistance, height is a quadratic function of time.",
+            "ar": "عند إهمال مقاومة الهواء يكون الارتفاع دالة تربيعية في الزمن."
+          }
+        },
+        {
+          "title": {
+            "en": "Largest area",
+            "ar": "أكبر مساحة"
+          },
+          "text": {
+            "en": "With 40 m of fence, a rectangle of width $x$ has area $x(20 − x)$, which is largest when $x = 10$.",
+            "ar": "بسياج طوله ٤٠ متراً تكون مساحة المستطيل الذي عرضه $x$ هي $x(20 − x)$، وتكون أكبر ما يمكن عندما $x = 10$."
+          }
+        },
+        {
+          "title": {
+            "en": "Dishes and headlights",
+            "ar": "الأطباق والمصابيح"
+          },
+          "text": {
+            "en": "A parabolic reflector sends parallel rays through a single focus.",
+            "ar": "العاكس المكافئ يجمع الأشعة المتوازية في بؤرة واحدة."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Babylonian scribes solved problems equivalent to quadratic equations around 1800 BCE. Al-Khwarizmi (about 820 CE) justified the solution geometrically by literally completing a square, and Brahmagupta (628 CE) stated a rule equivalent to the formula for one root.",
+        "ar": "حلّ الكتبة البابليون مسائل تكافئ المعادلات التربيعية نحو عام ١٨٠٠ ق.م. وبرّر الخوارزمي (نحو ٨٢٠م) الحل هندسياً بإكمال مربع فعلياً، ونصّ براهماغوبتا (٦٢٨م) على قاعدة تكافئ القانون العام لإيجاد أحد الجذرين."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "The height of a fountain jet is $h(t)=−2(t−3)^2+18$. At what time is the height greatest?",
+        "ar": "ارتفاع نافورة هو $h(t)=−2(t−3)^2+18$. عند أي زمن يبلغ الارتفاع أقصاه؟"
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The squared term is smallest at zero. The negative multiplier means every positive square lowers the height, so the maximum is at $t=3$.",
+        "ar": "الحد المربّع أصغر ما يكون عند الصفر. وبسبب المعامل السالب يخفض أي مربع موجب الارتفاع، فتكون القيمة العظمى عند $t=3$."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What is the vertex of $y = −2(x − 1)² + 3$?",
+        "ar": "ما رأس المنحنى $y = −2(x − 1)² + 3$؟"
+      },
+      "options": [
+        "$(1, 3)$",
+        "$(−1, 3)$",
+        "$(1, −3)$",
+        "$(−2, 3)$"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "In $a(x − h)² + k$ the vertex is $(h, k) = (1, 3)$. Since $a = −2 < 0$, it is a maximum.",
+        "ar": "في الصورة $a(x − h)² + k$ يكون الرأس $(h, k) = (1, 3)$، ولأن $a = −2 < 0$ فهو قيمة عظمى."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "How many real roots does $x² + 4x + 4 = 0$ have?",
+        "ar": "كم جذراً حقيقياً للمعادلة $x² + 4x + 4 = 0$؟"
+      },
+      "answer": 1,
+      "tol": 0,
+      "solution": {
+        "en": "$Δ = 16 − 16 = 0$: one repeated root, $x = −2$, because $x² + 4x + 4 = (x + 2)²$.",
+        "ar": "$Δ = 16 − 16 = 0$: جذر واحد مكرر هو $x = −2$، لأن $x² + 4x + 4 = (x + 2)²$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "What is the maximum value of $f(x) = −x² + 6x$?",
+        "ar": "ما القيمة العظمى للدالة $f(x) = −x² + 6x$؟"
+      },
+      "answer": 9,
+      "tol": 0,
+      "solution": {
+        "en": "Vertex at $x = −[[6|2(−1)]] = 3$; $f(3) = −9 + 18 = 9$.",
+        "ar": "الرأس عند $x = −[[6|2(−1)]] = 3$، و $f(3) = −9 + 18 = 9$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "$a$: opening and width; vertex at $x = −[[b|2a]]$.",
+          "ar": "$a$: اتجاه الفتحة والاتساع، والرأس عند $x = −[[b|2a]]$."
+        },
+        {
+          "en": "Completing the square reveals the vertex and leads to the quadratic formula.",
+          "ar": "إكمال المربع يكشف الرأس ويقود إلى القانون العام."
+        },
+        {
+          "en": "$Δ = b² − 4ac$ tells you whether there are 2, 1 or 0 real roots.",
+          "ar": "المميّز $Δ = b² − 4ac$ يحدد إن كان للمعادلة جذران أو جذر واحد أو لا جذور حقيقية."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, College Algebra 2e, Section 5.1: Quadratic Functions",
+      "url": "https://openstax.org/books/college-algebra-2e/pages/5-1-quadratic-functions",
+      "note": {
+        "en": "vertex form, maximum and minimum problems, projectile models",
+        "ar": "صيغة الرأس، ومسائل القيم العظمى والصغرى، ونماذج المقذوفات"
+      }
+    },
+    {
+      "title": "Math is Fun: Quadratic Equations",
+      "url": "https://www.mathsisfun.com/algebra/quadratic-equation.html",
+      "note": {
+        "en": "the formula, the discriminant and real-world examples",
+        "ar": "القانون العام والمميّز وأمثلة واقعية"
+      }
+    },
+    {
+      "title": "Khan Academy: Algebra (quadratics)",
+      "url": "https://www.khanacademy.org/math/algebra",
+      "note": {
+        "en": "videos and practice",
+        "ar": "فيديوهات وتمارين"
+      }
+    },
+    {
+      "title": "MacTutor: Al-Khwarizmi",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+      "note": {
+        "en": "completing the square geometrically",
+        "ar": "إكمال المربع هندسياً"
+      }
+    },
+    {
+      "title": "Desmos graphing calculator",
+      "url": "https://www.desmos.com/",
+      "note": {
+        "en": "graph the functions yourself and move the sliders",
+        "ar": "ارسم الدوال بنفسك وحرّك المؤشرات"
+      }
+    },
+    {
+      "title": "Khan Academy Arabic",
+      "url": "https://ar.khanacademy.org/math",
+      "note": {
+        "en": "Arabic explanations and practice",
+        "ar": "شروح وتمارين بالعربية"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A quadratic function has the form $f(x)=ax²+bx+c$ with $a≠0$. Its graph is a parabola, and its roots are the x-coordinates where it meets the horizontal axis.",
+    "ar": "الدالة التربيعية على الصورة $f(x)=ax²+bx+c$ حيث $a≠0$. رسمها قطع مكافئ، وجذورها هي قيم $x$ عند نقاط التقائه بالمحور الأفقي."
+  }
+}

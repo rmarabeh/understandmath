@@ -1,0 +1,436 @@
+{
+  "slug": "coterminal-angles",
+  "difficulty": "intermediate",
+  "topic": 4,
+  "prereq": [
+    "complementary-supplementary",
+    "trigonometric-functions"
+  ],
+  "related": [
+    "reference-angles"
+  ],
+  "title": {
+    "en": "Coterminal angles",
+    "ar": "الزوايا المشتركة في الضلع النهائي"
+  },
+  "question": {
+    "en": "How can 30°, 390° and −330° all point in exactly the same direction?",
+    "ar": "كيف يمكن أن تشير الزوايا 30° و390° و−330° إلى الاتجاه نفسه تماماً؟"
+  },
+  "objectives": [
+    {
+      "en": "Draw an angle in standard position, including angles over 360° and negative angles.",
+      "ar": "رسم الزاوية في الوضع القياسي، بما فيها الزوايا الأكبر من 360° والزوايا السالبة."
+    },
+    {
+      "en": "Find coterminal angles by adding or subtracting full turns.",
+      "ar": "إيجاد الزوايا المشتركة في الضلع النهائي بإضافة دورات كاملة أو طرحها."
+    },
+    {
+      "en": "Reduce any angle to one between 0° and 360°.",
+      "ar": "اختزال أي زاوية إلى زاوية بين 0° و360°."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "A spinning skater",
+        "ar": "متزلج يدور"
+      },
+      "text": {
+        "en": "A figure skater faces the judges, then spins one and a half turns: 540°. A second skater spins only half a turn: 180°. Both end up facing the same way, away from the judges. Angles that end in the same direction are **coterminal**: they share the same **terminal side**.",
+        "ar": "يواجه متزلج الحكام، ثم يدور دورة ونصفاً: 540°. ومتزلج آخر يدور نصف دورة فقط: 180°. كلاهما ينتهي متجهاً الاتجاه نفسه، بعيداً عن الحكام. والزوايا التي تنتهي في الاتجاه نفسه **مشتركة في الضلع النهائي**: لها **الضلع النهائي** نفسه."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "⛸️",
+          "label": {
+            "en": "One and a half turns",
+            "ar": "دورة ونصف"
+          },
+          "value": "540°"
+        },
+        {
+          "icon": "⛸️",
+          "label": {
+            "en": "Half a turn",
+            "ar": "نصف دورة"
+          },
+          "value": "180°"
+        },
+        {
+          "icon": "←",
+          "label": {
+            "en": "Same final direction",
+            "ar": "الاتجاه النهائي نفسه"
+          },
+          "value": ""
+        }
+      ],
+      "caption": {
+        "en": "One and a half turns (540°), Half a turn (180°), Same final direction.",
+        "ar": "دورة ونصف (540°)، نصف دورة (180°)، الاتجاه النهائي نفسه."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "cotermwidget"
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Spin",
+          "ar": "الدوران"
+        },
+        "180°",
+        "540°",
+        "900°",
+        "−180°"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Full turns",
+            "ar": "الدورات الكاملة"
+          },
+          "0",
+          "1",
+          "2",
+          {
+            "en": "1 backwards",
+            "ar": "١ إلى الخلف"
+          }
+        ],
+        [
+          {
+            "en": "Facing",
+            "ar": "الاتجاه"
+          },
+          {
+            "en": "away",
+            "ar": "بعيداً"
+          },
+          {
+            "en": "away",
+            "ar": "بعيداً"
+          },
+          {
+            "en": "away",
+            "ar": "بعيداً"
+          },
+          {
+            "en": "away",
+            "ar": "بعيداً"
+          }
+        ]
+      ],
+      "caption": {
+        "en": "Extra full turns (±360°) never change the final direction.",
+        "ar": "الدورات الكاملة الإضافية (±360°) لا تغيّر الاتجاه النهائي أبداً."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Angles in trigonometry measure **turning**, not just corners. Start on the positive x-axis (the **initial side**), turn anticlockwise for positive angles or clockwise for negative ones, and stop at the **terminal side**. Press the button and watch the red side spin extra turns and land in the same place.",
+        "ar": "الزوايا في علم المثلثات تقيس **الدوران** لا الأركان فقط. ابدأ من الاتجاه الموجب لمحور السينات (**الضلع الابتدائي**)، وأدِر عكس عقارب الساعة للزوايا الموجبة أو معها للسالبة، وتوقف عند **الضلع النهائي**. اضغط الزر وراقب الضلع الأحمر يدور دورات إضافية ويستقر في المكان نفسه."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "numberline",
+      "min": -360,
+      "max": 720,
+      "step": 180,
+      "jumps": [
+        {
+          "from": 30,
+          "to": 390,
+          "label": "+360°"
+        },
+        {
+          "from": 30,
+          "to": -330,
+          "label": "−360°"
+        }
+      ],
+      "points": [
+        {
+          "v": 30,
+          "label": "30°",
+          "color": "#e11d48"
+        },
+        {
+          "v": 390,
+          "label": "390°"
+        },
+        {
+          "v": -330,
+          "label": "−330°"
+        }
+      ],
+      "caption": {
+        "en": "Coterminal angles are spaced exactly 360° apart: 30°, 390°, −330°, …",
+        "ar": "الزوايا المشتركة في الضلع النهائي تتباعد بمقدار 360° تماماً: 30° و390° و−330° …"
+      }
+    },
+    {
+      "t": "key",
+      "text": {
+        "en": "Add or subtract 360° as many times as you like: the terminal side does not move.",
+        "ar": "أضف 360° أو اطرحها بقدر ما تشاء: الضلع النهائي لا يتحرك."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "An angle is in **standard position** when its vertex is at the origin and its initial side is the positive x-axis. Two angles are **coterminal** if they have the same terminal side; that happens exactly when they differ by a whole number of turns.",
+        "ar": "تكون الزاوية في **الوضع القياسي** عندما يكون رأسها في نقطة الأصل وضلعها الابتدائي على الاتجاه الموجب لمحور السينات. وتكون زاويتان **مشتركتين في الضلع النهائي** إذا كان لهما الضلع النهائي نفسه، وهذا يحدث تماماً عندما يختلفان بعدد صحيح من الدورات."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "coterminal angles:  θ + k × 360°   (k = …, −2, −1, 0, 1, 2, …)        in radians:  θ + 2πk"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "A full turn brings the terminal side back to where it started, so adding 360° changes nothing about its final position. Turning backwards (negative angles) works the same way. That is also why sine and cosine repeat every 360°: coterminal angles have identical sine, cosine and tangent.",
+        "ar": "الدورة الكاملة تعيد الضلع النهائي إلى حيث بدأ، لذا فإن إضافة 360° لا تغيّر شيئاً في موضعه النهائي. والدوران إلى الخلف (الزوايا السالبة) يعمل بالطريقة نفسها. ولهذا أيضاً يتكرر الجيب وجيب التمام كل 360°: فالزوايا المشتركة في الضلع النهائي لها الجيب وجيب التمام والظل أنفسها."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Reduce 1000° to an angle between 0° and 360°",
+        "ar": "اختزل 1000° إلى زاوية بين 0° و360°"
+      },
+      "steps": [
+        {
+          "en": "How many full turns fit? $1000 ÷ 360 ≈ 2.78$, so 2 full turns.",
+          "ar": "كم دورة كاملة تتسع؟ $1000 ÷ 360 ≈ 2.78$، إذن دورتان كاملتان."
+        },
+        {
+          "en": "$1000° − 2 × 360° = 280°$. So 1000° and 280° are coterminal (terminal side in quadrant IV).",
+          "ar": "$1000° − 2 × 360° = 280°$. إذن 1000° و280° مشتركتان في الضلع النهائي (الضلع النهائي في الربع الرابع)."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "A positive and a negative partner for 75°",
+        "ar": "زاوية موجبة وأخرى سالبة مشتركتان مع 75°"
+      },
+      "steps": [
+        {
+          "en": "Positive: $75° + 360° = 435°$.",
+          "ar": "موجبة: $75° + 360° = 435°$."
+        },
+        {
+          "en": "Negative: $75° − 360° = −285°$.",
+          "ar": "سالبة: $75° − 360° = −285°$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "visual",
+      "kind": "pies",
+      "items": [
+        {
+          "n": 4,
+          "k": 1,
+          "label": "90°"
+        },
+        {
+          "n": 4,
+          "k": 4,
+          "label": "360°",
+          "color": "#94a3b8"
+        },
+        {
+          "n": 4,
+          "k": 1,
+          "label": "450°",
+          "color": "#e11d48"
+        }
+      ],
+      "caption": {
+        "en": "90° and 450° (= 360° + 90°): one extra full turn, same quarter-turn position.",
+        "ar": "90° و450° (= 360° + 90°): دورة كاملة إضافية، والموضع نفسه عند ربع الدورة."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "−60° and 60° are coterminal.",
+        "ar": "−60° و60° مشتركتان في الضلع النهائي."
+      },
+      "right": {
+        "en": "−60° is coterminal with 300° (= −60° + 360°), not with 60°.",
+        "ar": "−60° مشتركة مع 300° (= −60° + 360°)، لا مع 60°."
+      },
+      "why": {
+        "en": "Coterminal angles differ by a multiple of 360°; 60° − (−60°) = 120° is not.",
+        "ar": "الزوايا المشتركة في الضلع النهائي تختلف بمضاعف للعدد 360°، و60° − (−60°) = 120° ليست كذلك."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Wheels and gears",
+            "ar": "العجلات والتروس"
+          },
+          "text": {
+            "en": "A wheel that has turned 3 600° is in the same position as at 0°: exactly 10 turns.",
+            "ar": "عجلة دارت 3600° تكون في الموضع نفسه كما عند 0°: عشر دورات تماماً."
+          }
+        },
+        {
+          "title": {
+            "en": "Clocks",
+            "ar": "الساعات"
+          },
+          "text": {
+            "en": "The minute hand turns 360° every hour, so its position repeats every hour.",
+            "ar": "يدور عقرب الدقائق 360° كل ساعة، فيتكرر موضعه كل ساعة."
+          }
+        },
+        {
+          "title": {
+            "en": "Games and animation",
+            "ar": "الألعاب والرسوم المتحركة"
+          },
+          "text": {
+            "en": "Programs keep rotation angles between 0° and 360° by subtracting full turns.",
+            "ar": "تُبقي البرامج زوايا الدوران بين 0° و360° بطرح الدورات الكاملة."
+          }
+        }
+      ]
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Which angle is coterminal with 45°?",
+        "ar": "أي زاوية مشتركة في الضلع النهائي مع 45°؟"
+      },
+      "options": [
+        "405°",
+        "135°",
+        "−45°",
+        "315°"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "$45° + 360° = 405°$. The others are in different quadrants.",
+        "ar": "$45° + 360° = 405°$. أما البقية ففي أرباع أخرى."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find the angle between 0° and 360° that is coterminal with −150°.",
+        "ar": "أوجد الزاوية بين 0° و360° المشتركة في الضلع النهائي مع −150°."
+      },
+      "answer": 210,
+      "tol": 0,
+      "solution": {
+        "en": "$−150° + 360° = 210°$.",
+        "ar": "$−150° + 360° = 210°$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find the angle in $0°≤θ<360°$ coterminal with 780°.",
+        "ar": "أوجد الزاوية في $0°≤θ<360°$ التي لها ضلع النهاية نفسه للزاوية ٧٨٠°."
+      },
+      "answer": 60,
+      "tol": 0,
+      "solution": {
+        "en": "Subtract two full turns: $780°−720°=60°$.",
+        "ar": "اطرح دورتين كاملتين: $780°−720°=60°$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Angles measure turning: positive anticlockwise, negative clockwise.",
+          "ar": "الزوايا تقيس الدوران: موجبة عكس عقارب الساعة، وسالبة معها."
+        },
+        {
+          "en": "Coterminal angles differ by multiples of 360° (or $2π$).",
+          "ar": "الزوايا المشتركة في الضلع النهائي تختلف بمضاعفات 360° (أو $2π$)."
+        },
+        {
+          "en": "Reduce any angle by subtracting or adding full turns.",
+          "ar": "اختزل أي زاوية بطرح دورات كاملة أو إضافتها."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "GeoGebra: Explore Coterminal Angles (in degrees)",
+      "url": "https://www.geogebra.org/m/sA4aPPKq",
+      "note": {
+        "en": "rotate the terminal side and compare angles",
+        "ar": "أدِر الضلع النهائي وقارن الزوايا"
+      }
+    },
+    {
+      "title": "GeoGebra: Explore Coterminal Angles in Radians",
+      "url": "https://www.geogebra.org/m/hqS3nvDF",
+      "note": {
+        "en": "the same idea with radians",
+        "ar": "الفكرة نفسها بالراديان"
+      }
+    },
+    {
+      "title": "GeoGebra: Coterminal and Reference Angles",
+      "url": "https://www.geogebra.org/m/mUG9HNYn",
+      "note": {
+        "en": "both ideas in one applet",
+        "ar": "الفكرتان في تطبيق واحد"
+      }
+    },
+    {
+      "title": "OpenStax, Algebra and Trigonometry 2e, Section 7.1: Angles",
+      "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-1-angles",
+      "note": {
+        "en": "standard position, coterminal angles and radians",
+        "ar": "الوضع القياسي والزوايا المشتركة والراديان"
+      }
+    },
+    {
+      "title": "Khan Academy: Trigonometry",
+      "url": "https://www.khanacademy.org/math/trigonometry",
+      "note": {
+        "en": "videos and practice",
+        "ar": "فيديوهات وتمارين"
+      }
+    }
+  ],
+  "definition": {
+    "en": "Coterminal angles start in the same direction and finish in the same direction. Their measures differ by a whole number of complete turns.",
+    "ar": "الزوايا المشتركة في ضلع النهاية تبدأ من الاتجاه نفسه وتنتهي عند الاتجاه نفسه. والفرق بين قياساتها عدد صحيح من الدورات الكاملة."
+  }
+}

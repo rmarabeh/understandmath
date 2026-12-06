@@ -1,0 +1,445 @@
+{
+  "slug": "domain-range",
+  "difficulty": "beginner",
+  "topic": 3,
+  "prereq": [
+    "linear-equations"
+  ],
+  "related": [
+    "linear-functions",
+    "inverse-composite"
+  ],
+  "title": {
+    "en": "Functions, domain and range",
+    "ar": "الدوال والمجال والمدى"
+  },
+  "question": {
+    "en": "Why does a checkout scanner return one price, while a student can have several favourite colours?",
+    "ar": "لماذا يعطي ماسح الباركود سعراً واحداً بينما قد يفضّل الطالب عدة ألوان؟"
+  },
+  "objectives": [
+    {
+      "en": "Describe a function as a rule that gives exactly one output for each input.",
+      "ar": "وصف الدالة بأنها قاعدة تعطي مخرجاً واحداً فقط لكل مدخل."
+    },
+    {
+      "en": "Find the domain and range of simple functions.",
+      "ar": "إيجاد مجال الدوال البسيطة ومداها."
+    },
+    {
+      "en": "Read domain and range from a graph.",
+      "ar": "قراءة المجال والمدى من الرسم البياني."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Meet functions in everyday life",
+        "ar": "تعرّف إلى الدوال في الحياة اليومية"
+      }
+    },
+    {
+      "t": "practical",
+      "id": "map0"
+    },
+    {
+      "t": "practical",
+      "id": "map1"
+    },
+    {
+      "t": "practical",
+      "id": "map2"
+    },
+    {
+      "t": "practical",
+      "id": "map3"
+    },
+    {
+      "t": "practical",
+      "id": "colours"
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "From familiar situations to mathematical language",
+        "ar": "من المواقف المألوفة إلى اللغة الرياضية"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "A relation connects inputs to outputs. A function is a relation in which every declared input has exactly one output. The domain is the set of inputs; the codomain is the set of allowed outputs; the range is the set actually reached. In the exam example, the domain is {Ahmad, Sara, Omar}, the illustrated codomain is {85, 90, 100}, and the range is {85, 90}. Different inputs may share an output.",
+        "ar": "العلاقة تربط المدخلات بالمخرجات. الدالة علاقة يكون لكل مدخل معلن فيها مخرج واحد بالضبط. المجال مجموعة المدخلات، والمجال المقابل مجموعة المخرجات المسموح بها، والمدى مجموعة المخرجات التي تظهر فعلاً. في مثال الامتحان المجال هو {أحمد، سارة، عمر} والمجال المقابل الموضح هو {85، 90، 100} والمدى {85، 90}. وقد يشترك مدخلان في المخرج نفسه."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "A parking meter",
+        "ar": "عدّاد موقف السيارات"
+      },
+      "text": {
+        "en": "A car park charges 2 per hour, for 1 to 8 hours (you cannot stay longer). Each number of hours gives exactly **one** price, so the price is a **function** of the time. Which inputs are allowed, and which outputs can appear?",
+        "ar": "يتقاضى موقف سيارات ٢ عن كل ساعة، من ساعة إلى ٨ ساعات (لا يمكن البقاء أكثر). كل عدد من الساعات يعطي سعراً **واحداً** فقط، لذا فالسعر **دالة** في الزمن. ما المدخلات المسموح بها؟ وما المخرجات التي يمكن أن تظهر؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🚙",
+          "label": {
+            "en": "Allowed parking time",
+            "ar": "مدة الوقوف المسموحة"
+          },
+          "value": "1–8 h"
+        },
+        {
+          "icon": "🅿️",
+          "label": {
+            "en": "Rate per hour",
+            "ar": "الأجرة لكل ساعة"
+          },
+          "value": "2"
+        },
+        {
+          "icon": "🧾",
+          "label": {
+            "en": "One price per duration",
+            "ar": "سعر واحد لكل مدة"
+          },
+          "value": "2x"
+        }
+      ],
+      "caption": {
+        "en": "Allowed parking time (1–8 h), Rate per hour (2), One price per duration (2x).",
+        "ar": "مدة الوقوف المسموحة (1–8 h)، الأجرة لكل ساعة (2)، سعر واحد لكل مدة (2x)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 16,
+      "items": [
+        {
+          "label": {
+            "en": "1 hour",
+            "ar": "ساعة"
+          },
+          "value": 2
+        },
+        {
+          "label": {
+            "en": "2 hours",
+            "ar": "ساعتان"
+          },
+          "value": 4
+        },
+        {
+          "label": {
+            "en": "4 hours",
+            "ar": "٤ ساعات"
+          },
+          "value": 8
+        },
+        {
+          "label": {
+            "en": "8 hours",
+            "ar": "٨ ساعات"
+          },
+          "value": 16
+        }
+      ],
+      "caption": {
+        "en": "Each allowed input gives exactly one price.",
+        "ar": "كل مدخل مسموح يعطي سعراً واحداً فقط."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Hours (input)",
+          "ar": "الساعات (المدخل)"
+        },
+        "1",
+        "2",
+        "3",
+        "…",
+        "8"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Price (output)",
+            "ar": "السعر (المخرج)"
+          },
+          "2",
+          "4",
+          "6",
+          "…",
+          "16"
+        ]
+      ],
+      "caption": {
+        "en": "Domain: 1 to 8 hours. Range: 2 to 16. An input of 10 hours is not allowed.",
+        "ar": "المجال: من ١ إلى ٨ ساعات. المدى: من ٢ إلى ١٦. والمدخل ١٠ ساعات غير مسموح به."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The **domain** is the set of inputs the rule accepts (1 to 8 hours); the **range** is the set of outputs it can produce (2 to 16). Real situations limit domains, and so does mathematics: you cannot divide by zero or take the square root of a negative number.",
+        "ar": "**المجال** مجموعة المدخلات التي تقبلها القاعدة (من ١ إلى ٨ ساعات)، و**المدى** مجموعة المخرجات التي يمكن أن تنتجها (من ٢ إلى ١٦). والمواقف الواقعية تقيّد المجال، وكذلك الرياضيات: فلا يمكن القسمة على الصفر ولا أخذ الجذر التربيعي لعدد سالب."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "A machine with one answer",
+        "ar": "آلة لها إجابة واحدة"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Think of a vending machine: press a button (the input) and you always get the same snack (the output). A **function** is a rule like that. Press B3 and you never get two different snacks. The **domain** is the set of buttons that work; the **range** is the set of snacks that can come out.",
+        "ar": "فكّر في آلة بيع: تضغط زراً (المدخل) فتحصل دائماً على الوجبة نفسها (المخرج). **الدالة** قاعدة من هذا النوع، فالضغط على الزر نفسه لا يعطيك وجبتين مختلفتين أبداً. **المجال** هو مجموعة الأزرار التي تعمل، و**المدى** هو مجموعة الوجبات التي يمكن أن تخرج."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A function $f$ assigns to each input $x$ in its **domain** exactly one output $f(x)$. The **range** is the set of all outputs.",
+        "ar": "الدالة $f$ تربط كل مدخل $x$ في **مجالها** بمخرج واحد فقط $f(x)$. و**المدى** مجموعة كل المخرجات."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        -2,
+        9
+      ],
+      "yr": [
+        -1,
+        4
+      ],
+      "xstep": 1,
+      "ystep": 1,
+      "curves": [
+        {
+          "f": "x>=0?sqrt(x):NaN",
+          "color": "#6366f1",
+          "label": "y = √x",
+          "lx": 6
+        }
+      ],
+      "points": [
+        {
+          "x": 0,
+          "y": 0,
+          "label": {
+            "en": "starts at x = 0",
+            "ar": "يبدأ عند x = 0"
+          },
+          "dy": 20
+        }
+      ],
+      "caption": {
+        "en": "$√x$ only accepts $x ≥ 0$ (the domain) and only gives outputs $y ≥ 0$ (the range): the graph lives in one corner.",
+        "ar": "$√x$ لا تقبل إلا $x ≥ 0$ (المجال) ولا تعطي إلا $y ≥ 0$ (المدى): المنحنى يعيش في ركن واحد."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "f(x) = √x :  domain x ≥ 0,  range f(x) ≥ 0        g(x) = [[1|x]] :  domain x ≠ 0"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Inputs are left out of the domain when the rule makes no sense for them: we cannot divide by 0, and (with real numbers) we cannot take the square root of a negative number. On a graph, the domain is how far the curve spreads left and right; the range is how far it spreads up and down.",
+        "ar": "تُستبعد من المجال المدخلات التي لا معنى للقاعدة عندها: لا يمكننا القسمة على الصفر، ولا أخذ الجذر التربيعي لعدد سالب (في الأعداد الحقيقية). وعلى الرسم البياني يكون المجال مدى امتداد المنحنى يميناً ويساراً، والمدى مدى امتداده إلى الأعلى والأسفل."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Domain of $h(x) = [[1|x − 3]]$",
+        "ar": "مجال $h(x) = [[1|x − 3]]$"
+      },
+      "steps": [
+        {
+          "en": "The denominator is 0 when $x = 3$.",
+          "ar": "المقام يساوي صفراً عندما $x = 3$."
+        },
+        {
+          "en": "So the domain is all real numbers except 3.",
+          "ar": "إذن المجال كل الأعداد الحقيقية ما عدا ٣."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "A circle $x^2 + y^2 = 1$ is the graph of a function $y = f(x)$.",
+        "ar": "الدائرة $x^2 + y^2 = 1$ تمثّل دالة $y = f(x)$."
+      },
+      "right": {
+        "en": "It is not: $x = 0$ gives two outputs, $y = 1$ and $y = −1$.",
+        "ar": "ليست دالة: القيمة $x = 0$ تعطي مخرجين، $y = 1$ و $y = −1$."
+      },
+      "why": {
+        "en": "Vertical line test: if a vertical line meets a graph twice, it is not a function of $x$.",
+        "ar": "اختبار الخط الرأسي: إذا قطع خط رأسي المنحنى مرتين فهو ليس دالة في $x$."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Prices",
+            "ar": "الأسعار"
+          },
+          "text": {
+            "en": "Cost as a function of quantity: the domain is whole numbers of items, never negative.",
+            "ar": "التكلفة دالة في الكمية، والمجال أعداد صحيحة من القطع، ولا يكون سالباً أبداً."
+          }
+        },
+        {
+          "title": {
+            "en": "Temperature",
+            "ar": "درجة الحرارة"
+          },
+          "text": {
+            "en": "Temperature through a day is a function of time: one reading at each moment.",
+            "ar": "درجة الحرارة خلال اليوم دالة في الزمن: قراءة واحدة في كل لحظة."
+          }
+        },
+        {
+          "title": {
+            "en": "Spreadsheets",
+            "ar": "جداول البيانات"
+          },
+          "text": {
+            "en": "A cell formula is a function of other cells; an error like #DIV/0! means an input outside the domain.",
+            "ar": "صيغة الخلية دالة في خلايا أخرى، والخطأ #DIV/0! يعني مدخلاً خارج المجال."
+          }
+        }
+      ]
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What is the domain of $f(x) = √(x − 2)$?",
+        "ar": "ما مجال $f(x) = √(x − 2)$؟"
+      },
+      "options": [
+        "$x ≥ 2$",
+        "$x > 0$",
+        "$x ≤ 2$",
+        {
+          "en": "all real numbers",
+          "ar": "كل الأعداد الحقيقية"
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "We need $x − 2 ≥ 0$, so $x ≥ 2$.",
+        "ar": "نحتاج إلى $x − 2 ≥ 0$، أي $x ≥ 2$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "If $f(x) = x^2 + 1$, what is the smallest number in its range?",
+        "ar": "إذا كانت $f(x) = x^2 + 1$، فما أصغر عدد في مداها؟"
+      },
+      "answer": 1,
+      "tol": 0,
+      "solution": {
+        "en": "$x^2 ≥ 0$, so $f(x) ≥ 1$, reached at $x = 0$.",
+        "ar": "$x^2 ≥ 0$، إذن $f(x) ≥ 1$، وتتحقق عند $x = 0$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "What is the smallest real input for $g(x)=√(x−5)$?",
+        "ar": "ما أصغر مدخل حقيقي للدالة $g(x)=√(x−5)$؟"
+      },
+      "answer": 5,
+      "tol": 0,
+      "solution": {
+        "en": "The radicand must be at least zero, so $x≥5$.",
+        "ar": "يجب ألا يقل المقدار تحت الجذر عن الصفر، لذا $x≥5$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "A function gives exactly one output per input.",
+          "ar": "الدالة تعطي مخرجاً واحداً فقط لكل مدخل."
+        },
+        {
+          "en": "Domain: allowed inputs (no division by 0, no square roots of negatives).",
+          "ar": "المجال: المدخلات المسموح بها (لا قسمة على صفر ولا جذر لعدد سالب)."
+        },
+        {
+          "en": "Range: all possible outputs.",
+          "ar": "المدى: كل المخرجات الممكنة."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, College Algebra 2e, Section 3.2: Domain and Range",
+      "url": "https://openstax.org/books/college-algebra-2e/pages/3-2-domain-and-range",
+      "note": {
+        "en": "finding domains and reading them from graphs",
+        "ar": "إيجاد المجال وقراءته من الرسوم"
+      }
+    },
+    {
+      "title": "Math is Fun: What is a Function?",
+      "url": "https://www.mathsisfun.com/sets/function.html",
+      "note": {
+        "en": "the machine idea with pictures",
+        "ar": "فكرة الآلة بالصور"
+      }
+    },
+    {
+      "title": "Khan Academy: Algebra (functions)",
+      "url": "https://www.khanacademy.org/math/algebra",
+      "note": {
+        "en": "videos and practice",
+        "ar": "فيديوهات وتمارين"
+      }
+    },
+    {
+      "title": "Desmos graphing calculator",
+      "url": "https://www.desmos.com/",
+      "note": {
+        "en": "graph the functions yourself and move the sliders",
+        "ar": "ارسم الدوال بنفسك وحرّك المؤشرات"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A function assigns exactly one output to each allowed input. Its domain is the set of allowed inputs, and its range is the set of outputs it actually gives.",
+    "ar": "الدالة تعطي ناتجاً واحداً بالضبط لكل مُدخل مسموح. مجالها مجموعة المدخلات المسموح بها، ومداها مجموعة النواتج التي تعطيها فعلاً."
+  }
+}

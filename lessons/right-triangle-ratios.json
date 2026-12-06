@@ -1,0 +1,453 @@
+{
+  "slug": "right-triangle-ratios",
+  "difficulty": "beginner",
+  "topic": 4,
+  "prereq": [
+    "pythagorean-theorem",
+    "angles-triangles"
+  ],
+  "related": [
+    "trigonometric-functions",
+    "sine-cosine-rules"
+  ],
+  "title": {
+    "en": "Right-triangle trigonometry",
+    "ar": "النسب المثلثية في المثلث القائم"
+  },
+  "question": {
+    "en": "How can we measure the height of a tree without climbing it?",
+    "ar": "كيف نقيس ارتفاع شجرة دون أن نتسلقها؟"
+  },
+  "objectives": [
+    {
+      "en": "Define sine, cosine and tangent in a right triangle.",
+      "ar": "تعريف الجيب وجيب التمام والظل في المثلث القائم."
+    },
+    {
+      "en": "Find unknown sides and angles.",
+      "ar": "إيجاد الأضلاع والزوايا المجهولة."
+    },
+    {
+      "en": "Solve real height and distance problems.",
+      "ar": "حل مسائل واقعية في الارتفاعات والمسافات."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a right triangle",
+        "ar": "لنبدأ بمثلث قائم"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Find the right angle first. The side across from it is the **hypotenuse**, the longest side. Now look from the marked angle $θ$. The leg across from $θ$ is the **opposite** leg. The leg that touches $θ$ is the **adjacent** leg. If you choose the other acute angle, these two legs swap names and the hypotenuse stays the same.",
+        "ar": "حدّد الزاوية القائمة أولاً. الضلع المقابل لها هو **الوتر**، أطول أضلاع المثلث. ثم انظر من الزاوية المعلّمة $θ$. الضلع القائم الذي يقع قبالتها هو **المقابل**، والضلع القائم الذي يلامسها هو **المجاور**. إذا اخترت الزاوية الحادّة الأخرى يتبادل المقابل والمجاور اسميهما، ويبقى الوتر نفسه."
+      }
+    },
+    {
+      "t": "concept"
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Shadows and heights",
+        "ar": "الظلال والارتفاعات"
+      },
+      "text": {
+        "en": "At the same moment on a sunny day, a 1 m stick casts a 1.5 m shadow and a tree casts a 12 m shadow. The sun's rays hit both at the same angle, so the two right triangles have the same shape.",
+        "ar": "في اللحظة نفسها من يوم مشمس يلقي عمود طوله ١ م ظلاً طوله ١٫٥ م، وتلقي شجرة ظلاً طوله ١٢ م. أشعة الشمس تسقط على الاثنين بالزاوية نفسها، لذا للمثلثين القائمين الشكل نفسه."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "shadow-triangles",
+      "dur": 2400,
+      "caption": {
+        "en": "Both objects stand at right angles to the ground and the sun rays are parallel, so the two triangles have the same shape. Each shadow forms the horizontal leg. The drawings use different scales so the shorter triangle is easy to see.",
+        "ar": "العمود والشجرة عموديان على الأرض وأشعة الشمس متوازية، لذلك فالمثلثان متشابهان. ويمثّل الظلّ الضلع الأفقي في كل مثلث. رُسم المثلثان بمقياسين مختلفين كي تظهر تفاصيل المثلث الأصغر."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 12,
+      "items": [
+        {
+          "label": {
+            "en": "stick height",
+            "ar": "ارتفاع العمود"
+          },
+          "value": 1,
+          "color": "#0d9488"
+        },
+        {
+          "label": {
+            "en": "stick shadow",
+            "ar": "ظل العمود"
+          },
+          "value": 1.5,
+          "color": "#94a3b8"
+        },
+        {
+          "label": {
+            "en": "tree height",
+            "ar": "ارتفاع الشجرة"
+          },
+          "value": 8,
+          "color": "#0d9488"
+        },
+        {
+          "label": {
+            "en": "tree shadow",
+            "ar": "ظل الشجرة"
+          },
+          "value": 12,
+          "color": "#94a3b8"
+        }
+      ],
+      "caption": {
+        "en": "Height ÷ shadow is the same for both: $[[1|1.5]] = [[8|12]]$.",
+        "ar": "الارتفاع ÷ الظل متساوٍ للاثنين: $[[1|1.5]] = [[8|12]]$."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Object",
+          "ar": "الجسم"
+        },
+        {
+          "en": "Height",
+          "ar": "الارتفاع"
+        },
+        {
+          "en": "Shadow",
+          "ar": "الظل"
+        },
+        {
+          "en": "Height ÷ shadow",
+          "ar": "الارتفاع ÷ الظل"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "stick",
+            "ar": "العمود"
+          },
+          "1 m",
+          "1.5 m",
+          "0.667"
+        ],
+        [
+          {
+            "en": "tree",
+            "ar": "الشجرة"
+          },
+          "?",
+          "12 m",
+          "0.667"
+        ]
+      ],
+      "caption": {
+        "en": "Same angle → same ratio. So the tree is 12 × 0.667 = 8 m tall.",
+        "ar": "الزاوية نفسها ← النسبة نفسها. إذن ارتفاع الشجرة ١٢ × ٠٫٦٦٧ = ٨ م."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The ratio height ÷ shadow depends only on the sun's angle, not on the size of the object. Mathematicians gave such ratios names: this one is the **tangent** of the angle. Sine and cosine are the other two side ratios, and calculators store them for every angle.",
+        "ar": "النسبة الارتفاع ÷ الظل تعتمد على زاوية الشمس فقط، لا على حجم الجسم. وقد أعطى الرياضيون أسماء لهذه النسب: هذه النسبة هي **ظل** الزاوية. والجيب وجيب التمام هما النسبتان الأخريان بين الأضلاع، والآلات الحاسبة تخزّنها لكل زاوية."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Same angle, same shape",
+        "ar": "الزاوية نفسها، الشكل نفسه"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "All right triangles with the same angle are scaled copies of each other. So the **ratio** of two sides depends only on the angle, not on the size of the triangle. Stand 20 m from a tree, measure the angle up to its top, and that ratio tells you the height.",
+        "ar": "كل المثلثات القائمة التي لها الزاوية نفسها نسخ مكبّرة أو مصغّرة من بعضها. لذا فإن **النسبة** بين ضلعين تعتمد على الزاوية فقط، لا على حجم المثلث. قف على بعد ٢٠ متراً من شجرة، وقِس الزاوية إلى قمتها، فتخبرك تلك النسبة بالارتفاع."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "In a right triangle with acute angle $θ$: $\\sin θ = [[opposite|hypotenuse]]$, $\\cos θ = [[adjacent|hypotenuse]]$, $\\tan θ = [[opposite|adjacent]]$.",
+        "ar": "في مثلث قائم فيه زاوية حادة $θ$: $\\sin θ = [[المقابل|الوتر]]$، $\\cos θ = [[المجاور|الوتر]]$، $\\tan θ = [[المقابل|المجاور]]$."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "unitcircle"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Similar triangles have proportional sides. Fix the angle, and every right triangle with that angle has the same shape, so dividing one side by another always gives the same number. Calculators store these numbers for every angle.",
+        "ar": "المثلثات المتشابهة أضلاعها متناسبة. إذا ثبّتنا الزاوية، فإن كل مثلث قائم له تلك الزاوية يكون بالشكل نفسه، فقسمة ضلع على آخر تعطي دائماً العدد نفسه. والآلات الحاسبة تخزّن هذه الأعداد لكل زاوية."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        9
+      ],
+      "yr": [
+        0,
+        7
+      ],
+      "xstep": 1,
+      "ystep": 1,
+      "curves": [
+        {
+          "f": "0.75*x",
+          "color": "#6366f1",
+          "label": {
+            "en": "same angle",
+            "ar": "الزاوية نفسها"
+          },
+          "lx": 8
+        }
+      ],
+      "points": [
+        {
+          "x": 4,
+          "y": 3,
+          "label": {
+            "en": "3 / 4 = 0.75",
+            "ar": "3 / 4 = 0.75"
+          }
+        },
+        {
+          "x": 8,
+          "y": 6,
+          "label": {
+            "en": "6 / 8 = 0.75",
+            "ar": "6 / 8 = 0.75"
+          },
+          "dx": -90
+        }
+      ],
+      "vlines": [
+        {
+          "x": 4
+        },
+        {
+          "x": 8
+        }
+      ],
+      "caption": {
+        "en": "Triangles with the same angle are scaled copies, so opposite ÷ adjacent is always the same: that constant is $\\tan$ of the angle.",
+        "ar": "المثلثات ذات الزاوية نفسها نسخ مكبّرة من بعضها، لذا المقابل ÷ المجاور ثابت دائماً: وهذا الثابت هو $\\tan$ الزاوية."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Height of a tree",
+        "ar": "ارتفاع شجرة"
+      },
+      "steps": [
+        {
+          "en": "You stand 20 m from the tree; the angle to the top is 35°.",
+          "ar": "تقف على بعد ٢٠ متراً من الشجرة، والزاوية إلى قمتها $35°$."
+        },
+        {
+          "en": "$\\tan 35° = [[h|20]]$, so $h = 20 \\tan 35° ≈ 20 × 0.700 = 14.0$ m (plus your eye height).",
+          "ar": "$\\tan 35° = [[h|20]]$، إذن $h = 20 \\tan 35° ≈ 20 × 0.700 = 14.0$ متراً (يضاف إليه ارتفاع عينك)."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "worked-right-triangle",
+      "run": 20,
+      "rise": 14,
+      "diagonal": {
+        "en": "Line of sight",
+        "ar": "خط النظر"
+      },
+      "unit": " m",
+      "object": "tree",
+      "caption": {
+        "en": "The 20 m base is horizontal. The 14 m side runs from eye level to the top of the tree.",
+        "ar": "القاعدة البالغة ٢٠ متراً أفقية. ويمتد الضلع البالغ ١٤ متراً من مستوى العين إلى قمة الشجرة."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Labelling the hypotenuse as \"adjacent\".",
+        "ar": "تسمية الوتر «مجاوراً»."
+      },
+      "right": {
+        "en": "The hypotenuse is always opposite the right angle; \"adjacent\" is the other side touching $θ$.",
+        "ar": "الوتر دائماً مقابل للزاوية القائمة، و«المجاور» هو الضلع الآخر الملاصق للزاوية $θ$."
+      },
+      "why": {
+        "en": "Label sides relative to the angle you are using.",
+        "ar": "سمِّ الأضلاع بالنسبة إلى الزاوية التي تستخدمها."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Ramps",
+            "ar": "المنحدرات"
+          },
+          "text": {
+            "en": "Accessibility guidelines limit wheelchair ramp slopes to small angles, about 1 in 12.",
+            "ar": "تحدد إرشادات سهولة الوصول ميل منحدرات الكراسي المتحركة بزوايا صغيرة، نحو ١ إلى ١٢."
+          }
+        },
+        {
+          "title": {
+            "en": "Aviation",
+            "ar": "الطيران"
+          },
+          "text": {
+            "en": "Pilots use a glide angle of about 3° to plan descent distance.",
+            "ar": "يستخدم الطيارون زاوية هبوط نحو $3°$ لتحديد مسافة الهبوط."
+          }
+        },
+        {
+          "title": {
+            "en": "Surveying",
+            "ar": "المساحة"
+          },
+          "text": {
+            "en": "Surveyors measure angles with instruments and compute heights and distances.",
+            "ar": "يقيس المسّاحون الزوايا بالأجهزة ويحسبون الارتفاعات والمسافات."
+          }
+        }
+      ]
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A 15-metre cable makes an angle with the ground whose sine is 0.6. How high does the cable reach?",
+        "ar": "يصنع كابل طوله ١٥ متراً مع الأرض زاوية جيبها ٠٫٦. إلى أي ارتفاع يصل؟"
+      },
+      "answer": 9,
+      "solution": {
+        "en": "The cable is the hypotenuse. Height is the opposite side: $15×0.6=9$ metres.",
+        "ar": "الكابل هو الوتر. الارتفاع هو الضلع المقابل: $15×0.6=9$ أمتار."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "In a right triangle, the side opposite $θ$ is 3 and the hypotenuse is 5. $\\sin θ = ?$",
+        "ar": "في مثلث قائم، الضلع المقابل لـ $θ$ طوله ٣ والوتر ٥. $\\sin θ = ?$"
+      },
+      "options": [
+        "0.6",
+        "0.8",
+        "0.75",
+        "1.67"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "$\\sin θ = [[3|5]] = 0.6$.",
+        "ar": "$\\sin θ = [[3|5]] = 0.6$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A 10 m ladder makes a 60° angle with the ground. How high up the wall does it reach (2 decimals)?",
+        "ar": "سلّم طوله ١٠ أمتار يصنع زاوية $60°$ مع الأرض. إلى أي ارتفاع على الجدار يصل (منزلتان عشريتان)؟"
+      },
+      "answer": 8.660254037844386,
+      "tol": 0.01,
+      "solution": {
+        "en": "$h = 10 \\sin 60° ≈ 8.66$ m.",
+        "ar": "$h = 10 \\sin 60° ≈ 8.66$ م."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "SOH-CAH-TOA: sin = opp/hyp, cos = adj/hyp, tan = opp/adj.",
+          "ar": "الجيب = المقابل/الوتر، جيب التمام = المجاور/الوتر، الظل = المقابل/المجاور."
+        },
+        {
+          "en": "The ratios depend only on the angle, because similar triangles are scaled copies.",
+          "ar": "النسب تعتمد على الزاوية فقط، لأن المثلثات المتشابهة نسخ مكبّرة."
+        },
+        {
+          "en": "They let us measure heights and distances we cannot reach.",
+          "ar": "تمكّننا من قياس ارتفاعات ومسافات لا نصل إليها."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Algebra and Trigonometry 2e, Section 7.2: Right Triangle Trigonometry",
+      "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-2-right-triangle-trigonometry",
+      "note": {
+        "en": "SOH-CAH-TOA with height and distance problems",
+        "ar": "النسب المثلثية مع مسائل الارتفاعات والمسافات"
+      }
+    },
+    {
+      "title": "Math is Fun: Sine, Cosine and Tangent",
+      "url": "https://www.mathsisfun.com/sine-cosine-tangent.html",
+      "note": {
+        "en": "clear diagrams and an interactive triangle",
+        "ar": "رسوم واضحة ومثلث تفاعلي"
+      }
+    },
+    {
+      "title": "Khan Academy: Trigonometry",
+      "url": "https://www.khanacademy.org/math/trigonometry",
+      "note": {
+        "en": "videos and practice",
+        "ar": "فيديوهات وتمارين"
+      }
+    },
+    {
+      "title": "GeoGebra Materials (also in Arabic)",
+      "url": "https://www.geogebra.org/materials",
+      "note": {
+        "en": "interactive geometry applets",
+        "ar": "تطبيقات هندسية تفاعلية"
+      }
+    },
+    {
+      "title": "Khan Academy Arabic",
+      "url": "https://ar.khanacademy.org/math",
+      "note": {
+        "en": "Arabic explanations and practice",
+        "ar": "شروح وتمارين بالعربية"
+      }
+    }
+  ],
+  "definition": {
+    "en": "In a right triangle, sine is opposite over hypotenuse, cosine is adjacent over hypotenuse, and tangent is opposite over adjacent, measured relative to the chosen acute angle.",
+    "ar": "بالنسبة إلى زاوية حادّة في مثلث قائم، الجيب هو المقابل على الوتر، وجيب التمام هو المجاور على الوتر، والظل هو المقابل على المجاور."
+  }
+}

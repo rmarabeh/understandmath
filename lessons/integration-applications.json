@@ -1,0 +1,218 @@
+{
+  "slug": "integration-applications",
+  "topic": 5,
+  "title": {
+    "en": "Applications of integration",
+    "ar": "تطبيقات التكامل"
+  },
+  "question": {
+    "en": "How do thin slices add up to an area or a volume?",
+    "ar": "كيف تتجمّع الشرائح الرقيقة لتعطي مساحة أو حجماً؟"
+  },
+  "prereq": [
+    "integration"
+  ],
+  "difficulty": "advanced",
+  "related": [
+    "integration"
+  ],
+  "objectives": [
+    {
+      "en": "Integration accumulates slices. For area, integrate the nonnegative height between the two curves. For volume, integrate each cross-section’s area.",
+      "ar": "يجمع التكامل الشرائح. لإيجاد المساحة، كامل الارتفاع غير السالب بين المنحنيين. ولإيجاد الحجم، كامل مساحة المقطع العرضي."
+    },
+    {
+      "en": "Cross-sections from a design can estimate the volume of a manufactured part.",
+      "ar": "تقدّر المقاطع العرضية في التصميم حجم جزء مُصنّع."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "model",
+      "title": {
+        "en": "A region between two boundaries",
+        "ar": "منطقة بين حدّين"
+      },
+      "text": {
+        "en": "On $0≤x≤2$, a straight boundary has height $y=x$ and a flat boundary has height $y=2$. What is the area between them?",
+        "ar": "على $0≤x≤2$ يرتفع حد مستقيم إلى $y=x$ وحد أفقي إلى $y=2$. فما المساحة بينهما؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        2
+      ],
+      "yr": [
+        0,
+        2.5
+      ],
+      "xstep": 0.5,
+      "ystep": 0.5,
+      "curves": [
+        {
+          "f": "2",
+          "label": "y = 2",
+          "lx": 1.25
+        },
+        {
+          "f": "x",
+          "label": "y = x",
+          "lx": 0.65
+        }
+      ],
+      "caption": {
+        "en": "At each x, measure the gap from y = x to y = 2.",
+        "ar": "عند كل x قِس المسافة الرأسية من y = x إلى y = 2."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "Integration accumulates slices. For area, integrate the nonnegative height between the two curves. For volume, integrate each cross-section’s area.",
+        "ar": "يجمع التكامل الشرائح. لإيجاد المساحة، كامل الارتفاع غير السالب بين المنحنيين. ولإيجاد الحجم، كامل مساحة المقطع العرضي."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Each vertical strip has area approximately height times width. With thinner strips the approximation tends to the integral. A slab of a solid uses cross-sectional area times thickness instead.",
+        "ar": "مساحة كل شريط رأسي تقارب ارتفاعه مضروباً في عرضه. عندما تصغر الشرائح يقترب التقريب من التكامل. وفي الجسم الصلب نضرب مساحة المقطع في سُمك الشريحة."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Area between the lines",
+        "ar": "المساحة بين المستقيمين"
+      },
+      "steps": [
+        {
+          "en": "The upper boundary is 2, so each strip has height $2−x$.",
+          "ar": "الحد الأعلى ٢، لذلك ارتفاع كل شريط $2−x$."
+        },
+        {
+          "en": "Integrating on [0,2] gives $4−2=2$ square units.",
+          "ar": "يعطي التكامل على [0,2] المساحة $4−2=2$ وحدة مربّعة."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Volume from disks",
+        "ar": "الحجم من الأقراص"
+      },
+      "steps": [
+        {
+          "en": "Rotate the region under $y=x$ from 0 to 2 about the x-axis. Each disk has radius x and area $πx²$.",
+          "ar": "أدر المنطقة تحت $y=x$ من ٠ إلى ٢ حول محور السينات. نصف قطر كل قرص x ومساحته $πx²$."
+        },
+        {
+          "en": "Integrate $πx²$ to obtain $8π/3$ cubic units.",
+          "ar": "كامل $πx²$ لتحصل على $8π/3$ وحدة مكعّبة."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Use one signed difference even where the curves cross.",
+        "ar": "استخدم فرقاً موقّعاً واحداً حتى عندما يتقاطع المنحنيان."
+      },
+      "right": {
+        "en": "Split at each crossing and subtract lower from upper on every piece.",
+        "ar": "اقسم الفترة عند التقاطعات واطرح الأدنى من الأعلى في كل جزء."
+      },
+      "why": {
+        "en": "Each vertical strip has area approximately height times width. With thinner strips the approximation tends to the integral. A slab of a solid uses cross-sectional area times thickness instead.",
+        "ar": "مساحة كل شريط رأسي تقارب ارتفاعه مضروباً في عرضه. عندما تصغر الشرائح يقترب التقريب من التكامل. وفي الجسم الصلب نضرب مساحة المقطع في سُمك الشريحة."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Material estimates",
+            "ar": "تقدير المواد"
+          },
+          "text": {
+            "en": "Cross-sections from a design can estimate the volume of a manufactured part.",
+            "ar": "تقدّر المقاطع العرضية في التصميم حجم جزء مُصنّع."
+          }
+        }
+      ]
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find the area between $y=4$ and $y=x$ for $0≤x≤2$.",
+        "ar": "أوجد المساحة بين $y=4$ و$y=x$ على $0≤x≤2$."
+      },
+      "answer": 6,
+      "solution": {
+        "en": "$8−2=6$.",
+        "ar": "$8−2=6$."
+      },
+      "tol": 0
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A solid has cross-sectional area 5 along a length of 4. Find its volume.",
+        "ar": "مساحة مقطع جسم ثابتة وتساوي ٥ على طول ٤. أوجد حجمه."
+      },
+      "answer": 20,
+      "solution": {
+        "en": "Integrate the constant 5 over 4 units.",
+        "ar": "كامل الثابت ٥ على طول ٤ وحدات."
+      },
+      "tol": 0
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What is the disk area for radius $r(x)$?",
+        "ar": "ما مساحة القرص ذي نصف القطر $r(x)$؟"
+      },
+      "explain": {
+        "en": "Apply the circle area formula at each x.",
+        "ar": "طبّق صيغة مساحة الدائرة عند كل x."
+      },
+      "options": [
+        "$πr(x)^2$",
+        "$2πr(x)$",
+        "$r(x)$"
+      ],
+      "answer": 0
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Integration accumulates slices. For area, integrate the nonnegative height between the two curves. For volume, integrate each cross-section’s area.",
+          "ar": "يجمع التكامل الشرائح. لإيجاد المساحة، كامل الارتفاع غير السالب بين المنحنيين. ولإيجاد الحجم، كامل مساحة المقطع العرضي."
+        },
+        {
+          "en": "Split at each crossing and subtract lower from upper on every piece.",
+          "ar": "اقسم الفترة عند التقاطعات واطرح الأدنى من الأعلى في كل جزء."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax: Areas between Curves",
+      "url": "https://openstax.org/books/calculus-volume-2/pages/2-1-areas-between-curves"
+    }
+  ],
+  "definition": {
+    "en": "Integration accumulates slices. For area, integrate the nonnegative height between the two curves. For volume, integrate each cross-section’s area.",
+    "ar": "يجمع التكامل الشرائح. لإيجاد المساحة، كامل الارتفاع غير السالب بين المنحنيين. ولإيجاد الحجم، كامل مساحة المقطع العرضي."
+  }
+}

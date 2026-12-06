@@ -1,0 +1,627 @@
+{
+  "slug": "trigonometric-functions",
+  "difficulty": "intermediate",
+  "topic": 4,
+  "prereq": [
+    "pythagorean-theorem"
+  ],
+  "related": [
+    "right-triangle-ratios",
+    "trig-identities",
+    "derivatives"
+  ],
+  "title": {
+    "en": "Trigonometric functions",
+    "ar": "الدوال المثلثية"
+  },
+  "question": {
+    "en": "How can a turning angle produce a wave?",
+    "ar": "كيف يمكن لزاوية تدور أن تولّد موجة؟"
+  },
+  "objectives": [
+    {
+      "en": "Define sine, cosine and tangent as ratios in a right triangle.",
+      "ar": "تعريف الجيب وجيب التمام والظل كنسب في مثلث قائم."
+    },
+    {
+      "en": "Connect the ratios to coordinates on the unit circle and to waves.",
+      "ar": "ربط النسب بإحداثيات دائرة الوحدة وبالموجات."
+    },
+    {
+      "en": "Explain $\\sin²θ + \\cos²θ = 1$ and use radians.",
+      "ar": "تفسير العلاقة $\\sin²θ + \\cos²θ = 1$ واستخدام الراديان."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Read the three ratios in a right triangle",
+        "ar": "اقرأ النسب الثلاث في المثلث القائم"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Choose an acute angle $θ$. The **opposite** leg is across from $θ$, the **adjacent** leg touches $θ$, and the **hypotenuse** is across from the right angle. In the picture their lengths are $a$, $b$, and $c$.",
+        "ar": "اختر زاوية حادّة $θ$. الضلع **المقابل** يقع أمام $θ$، والضلع **المجاور** يلامسها، و**الوتر** يقابل الزاوية القائمة. في الرسم أطوالها هي $a$ و$b$ و$c$، بالترتيب."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "trig-ratio-triangle",
+      "caption": {
+        "en": "The purple side is opposite $θ$, the green side is adjacent to $θ$, and the side across from the right angle is the hypotenuse.",
+        "ar": "الضلع البنفسجي مقابل للزاوية $θ$، والأخضر مجاور لها، والضلع المقابل للزاوية القائمة هو الوتر."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "For an acute angle, each trigonometric function is a **ratio of two side lengths**. **Sine** is opposite over hypotenuse, **cosine** is adjacent over hypotenuse, and **tangent** is opposite over adjacent.",
+        "ar": "للزاوية الحادّة، كل دالة مثلثية هي **نسبة بين طولَي ضلعين**. **الجيب** هو المقابل على الوتر، و**جيب التمام** هو المجاور على الوتر، و**الظل** هو المقابل على المجاور."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "sin θ = [[a|c]]        cos θ = [[b|c]]        tan θ = [[a|b]]"
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Enlarge the triangle while keeping $θ$ fixed. Every side length is multiplied by the same factor, so the ratios stay the same. For example, $[[3|5]] = [[6|10]]$. That is why each ratio depends on the angle.",
+        "ar": "كبّر المثلث مع تثبيت $θ$. يُضرب طول كل ضلع في العامل نفسه، فتبقى النسب كما هي. مثلاً، $[[3|5]] = [[6|10]]$. لهذا تعتمد كل نسبة على الزاوية."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Quick check. Choose the ratio",
+        "ar": "اختبر نفسك واختر النسبة"
+      }
+    },
+    {
+      "t": "mcq",
+      "inlinePractice": true,
+      "q": {
+        "en": "Which ratio gives the sine of $θ$?",
+        "ar": "أيّ نسبة تعطي جيب الزاوية $θ$؟"
+      },
+      "options": [
+        {
+          "en": "$[[opposite|hypotenuse]]$",
+          "ar": "$[[المقابل|الوتر]]$"
+        },
+        {
+          "en": "$[[adjacent|hypotenuse]]$",
+          "ar": "$[[المجاور|الوتر]]$"
+        },
+        {
+          "en": "$[[opposite|adjacent]]$",
+          "ar": "$[[المقابل|المجاور]]$"
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Sine compares the side across from $θ$ with the hypotenuse, so $sin θ = [[a|c]]$.",
+        "ar": "يقارن الجيب الضلع المقابل لـ $θ$ بالوتر، لذا $sin θ = [[a|c]]$."
+      }
+    },
+    {
+      "t": "mcq",
+      "inlinePractice": true,
+      "q": {
+        "en": "Which ratio gives the cosine of $θ$?",
+        "ar": "أيّ نسبة تعطي جيب تمام الزاوية $θ$؟"
+      },
+      "options": [
+        {
+          "en": "$[[adjacent|hypotenuse]]$",
+          "ar": "$[[المجاور|الوتر]]$"
+        },
+        {
+          "en": "$[[opposite|hypotenuse]]$",
+          "ar": "$[[المقابل|الوتر]]$"
+        },
+        {
+          "en": "$[[hypotenuse|adjacent]]$",
+          "ar": "$[[الوتر|المجاور]]$"
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Cosine compares the leg touching $θ$ with the hypotenuse, so $cos θ = [[b|c]]$.",
+        "ar": "يقارن جيب التمام الضلع القائم الملاصق لـ $θ$ بالوتر، لذا $cos θ = [[b|c]]$."
+      }
+    },
+    {
+      "t": "mcq",
+      "inlinePractice": true,
+      "q": {
+        "en": "Which ratio gives the tangent of $θ$?",
+        "ar": "أيّ نسبة تعطي ظل الزاوية $θ$؟"
+      },
+      "options": [
+        {
+          "en": "$[[opposite|adjacent]]$",
+          "ar": "$[[المقابل|المجاور]]$"
+        },
+        {
+          "en": "$[[adjacent|opposite]]$",
+          "ar": "$[[المجاور|المقابل]]$"
+        },
+        {
+          "en": "$[[opposite|hypotenuse]]$",
+          "ar": "$[[المقابل|الوتر]]$"
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Tangent compares the two legs, with the opposite leg on top, so $tan θ = [[a|b]]$.",
+        "ar": "يقارن الظل بين الضلعين القائمين، ويكون المقابل في البسط، لذا $tan θ = [[a|b]]$."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Why do the two squares add to 1?",
+        "ar": "لماذا يساوي مجموع المربعين ١؟"
+      }
+    },
+    {
+      "t": "proof",
+      "title": {
+        "en": "Pythagoras gives $sin²θ + cos²θ = 1$",
+        "ar": "من فيثاغورس نحصل على $sin²θ + cos²θ = 1$"
+      },
+      "steps": [
+        {
+          "en": "Look at the labeled triangle above. By Pythagoras, the square on the opposite side plus the square on the adjacent side equals the square on the hypotenuse, so $a²+b²=c²$.",
+          "ar": "انظر إلى المثلث المرسوم أعلاه. بحسب فيثاغورس، مجموع مربّعي طولي الضلعين المقابل والمجاور يساوي مربّع طول الوتر، أي $a²+b²=c²$."
+        },
+        {
+          "en": "Divide every term by the square of the hypotenuse, $c²$. This gives $([[a|c]])² + ([[b|c]])² = 1$.",
+          "ar": "اقسم كل حد على مربّع طول الوتر $c²$، فتحصل على $([[a|c]])² + ([[b|c]])² = 1$."
+        },
+        {
+          "en": "Replace $[[a|c]]$ with $sin θ$ and $[[b|c]]$ with $cos θ$. So $sin²θ + cos²θ = 1$. The square applies to each ratio.",
+          "ar": "عوّض عن $[[a|c]]$ بـ $sin θ$ وعن $[[b|c]]$ بـ $cos θ$، فينتج $sin²θ + cos²θ = 1$. التربيع هنا للنسبة نفسها."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "From the triangle to the unit circle",
+        "ar": "من المثلث إلى دائرة الوحدة"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Scale the right triangle until its hypotenuse is 1. Place $θ$ at the origin with the adjacent leg on the positive horizontal axis. The endpoint now has coordinates $(cos θ, sin θ)$, because dividing both legs by 1 gives their lengths. Measure a turn from the positive horizontal axis, counterclockwise for positive angles. This extends the same coordinate rule to any angle. Left and below the centre give negative coordinates. Pythagoras still gives $x²+y²=1$ because every point is 1 unit from the centre. Tangent is $[[sin θ|cos θ]]$ wherever $cos θ ≠ 0$.",
+        "ar": "غيّر حجم المثلث القائم حتى يصبح وتره ١. ضع $θ$ عند نقطة الأصل والضلع المجاور على المحور الأفقي الموجب. تصبح إحداثيات الطرف $(cos θ, sin θ)$ لأن قسمة طول كل ضلع على ١ تعطي طوله نفسه. قِس الدوران من المحور الأفقي الموجب. الدوران عكس عقارب الساعة يعطي زاوية موجبة. هكذا تمتدّ قاعدة الإحداثيات لأي زاوية. يكون الإحداثي سالباً إلى يسار المركز أو تحته بحسب المحور. وتبقى علاقة فيثاغورس $x²+y²=1$ صحيحة لأن كل نقطة تبعد وحدة واحدة عن المركز. والظل يساوي $[[sin θ|cos θ]]$ حيث $cos θ ≠ 0$."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "A real situation. Height on a Ferris wheel",
+        "ar": "موقف من الواقع. الارتفاع على العجلة الدوّارة"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Riding a Ferris wheel",
+        "ar": "ركوب العجلة الدوّارة"
+      },
+      "text": {
+        "en": "A Ferris wheel has radius 10 m and its centre is 12 m above the ground. You start level with the centre, on the right, and the wheel turns anticlockwise. How high are you after the wheel has turned 30°, 90°, 180°, …?",
+        "ar": "عجلة دوّارة نصف قطرها ١٠ أمتار، ومركزها على ارتفاع ١٢ متراً عن الأرض. تبدأ في مستوى المركز على الجهة اليمنى، وتدور العجلة عكس اتجاه عقارب الساعة. كم يكون ارتفاعك بعد أن تدور العجلة $30°$ و $90°$ و $180°$ …؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "ferris-wheel-scene",
+      "dur": 2800,
+      "caption": {
+        "en": "The cabin starts level with the wheel’s centre, 12 m above the ground. After a 30° turn, it rises by half the radius, or 5 m. Its height above ground is 17 m.",
+        "ar": "تبدأ العربة على مستوى مركز العجلة، على ارتفاع ١٢ متراً عن الأرض. وبعد دوران ٣٠° ترتفع نصف نصف القطر، أي ٥ أمتار. فيصبح ارتفاعها عن الأرض ١٧ متراً."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 22,
+      "items": [
+        {
+          "label": "0°",
+          "value": 12
+        },
+        {
+          "label": "90°",
+          "value": 22
+        },
+        {
+          "label": "180°",
+          "value": 12
+        },
+        {
+          "label": "270°",
+          "value": 2
+        },
+        {
+          "label": "360°",
+          "value": 12
+        }
+      ],
+      "caption": {
+        "en": "Height above the ground (m) as the wheel turns: up, down, and back again.",
+        "ar": "الارتفاع عن الأرض (م) مع دوران العجلة: صعود ثم نزول ثم عودة."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Angle turned",
+          "ar": "زاوية الدوران"
+        },
+        {
+          "en": "Height above centre",
+          "ar": "الارتفاع فوق المركز"
+        },
+        {
+          "en": "Height above ground",
+          "ar": "الارتفاع عن الأرض"
+        }
+      ],
+      "rows": [
+        [
+          "0°",
+          "0",
+          "12"
+        ],
+        [
+          "30°",
+          "5",
+          "17"
+        ],
+        [
+          "90°",
+          "10",
+          "22"
+        ],
+        [
+          "180°",
+          "0",
+          "12"
+        ],
+        [
+          "270°",
+          "$−10$",
+          "2"
+        ],
+        [
+          "360°",
+          "0",
+          "12"
+        ]
+      ],
+      "caption": {
+        "en": "The heights repeat every full turn: up, down, and back again.",
+        "ar": "الارتفاعات تتكرر مع كل دورة كاملة: صعود ثم نزول ثم عودة."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Your height above the centre is $10 × (\\text{something that depends only on the angle})$. That \"something\" is 0 at the start, $[[1|2]]$ at 30°, 1 at the top, 0 again at 180° and $−1$ at the bottom. It is called the **sine** of the angle, so height $= 12 + 10\\sin θ$. Your horizontal position is given in the same way by the **cosine**. Plotting height against angle gives a smooth repeating wave.",
+        "ar": "ارتفاعك فوق المركز يساوي $10 × ($شيء يعتمد على الزاوية فقط$)$. هذا «الشيء» يساوي ٠ في البداية، و $[[1|2]]$ عند $30°$، و١ في القمة، و٠ مجدداً عند $180°$، و $−1$ في القاع. ويُسمى **جيب** الزاوية، لذا فالارتفاع $= 12 + 10\\sin θ$. وموضعك الأفقي يعطيه **جيب التمام** بالطريقة نفسها. ورسم الارتفاع مقابل الزاوية يعطي موجة ملساء متكررة."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "A point going round",
+        "ar": "نقطة تدور"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Imagine a point moving around a circle of radius 1. Its height above the centre rises and falls, again and again. Plot that height against the angle and you get a wave: the sine curve. Press play and watch.",
+        "ar": "تخيّل نقطة تتحرك على دائرة نصف قطرها ١. يرتفع بعدها عن المركز وينخفض مرة بعد مرة. إذا رسمت هذا الارتفاع مقابل الزاوية حصلت على موجة هي منحنى الجيب. اضغط تشغيل وراقب."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "unitcircle",
+      "standardAngles": true
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        6.283185307179586
+      ],
+      "yr": [
+        -1.3,
+        1.3
+      ],
+      "xstep": 1.5707963267948966,
+      "ystep": 0.5,
+      "xfmt": "pi",
+      "curves": [
+        {
+          "f": "sin(x)",
+          "color": "#e11d48",
+          "label": "sin x",
+          "lx": 1.6
+        },
+        {
+          "f": "cos(x)",
+          "color": "#0d9488",
+          "label": "cos x",
+          "lx": 0.25
+        }
+      ],
+      "caption": {
+        "en": "As the point goes round the unit circle, its height traces $\\sin x$ and its horizontal position traces $\\cos x$: the same wave shifted by a quarter turn.",
+        "ar": "بينما تدور النقطة على دائرة الوحدة، يرسم ارتفاعها $\\sin x$ ويرسم موضعها الأفقي $\\cos x$: الموجة نفسها مزاحة بربع دورة."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "**Radians.** An angle in radians is the length of arc it cuts on the unit circle. A full turn is $2π$, so the sine wave repeats every $2π$: its **period**.",
+        "ar": "**الراديان.** قياس الزاوية بالراديان هو طول القوس الذي تقطعه على دائرة الوحدة. الدورة الكاملة تساوي $2π$، لذا تتكرر موجة الجيب كل $2π$، وهذا هو **دَورها**."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Why $\\sin 30° = [[1|2]]$",
+        "ar": "لماذا $\\sin 30° = [[1|2]]$"
+      },
+      "steps": [
+        {
+          "en": "Take an equilateral triangle with sides 2 and cut it in half: you get a right triangle with angles 30°, 60°, 90°.",
+          "ar": "خذ مثلثاً متساوي الأضلاع طول ضلعه ٢ واقسمه نصفين، فتحصل على مثلث قائم زواياه $30°$ و$60°$ و$90°$."
+        },
+        {
+          "en": "The side opposite 30° is half of 2, which is 1, and the hypotenuse is 2.",
+          "ar": "الضلع المقابل للزاوية $30°$ هو نصف ٢، أي ١، والوتر ٢."
+        },
+        {
+          "en": "So $\\sin 30° = [[1|2]]$.",
+          "ar": "إذن $\\sin 30° = [[1|2]]$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "A Ferris wheel",
+        "ar": "عجلة دوّارة"
+      },
+      "steps": [
+        {
+          "en": "A wheel of radius 10 m has its centre 12 m above the ground. A seat's height is $h = 12 + 10\\sin θ$.",
+          "ar": "عجلة نصف قطرها ١٠ أمتار، ومركزها على ارتفاع ١٢ متراً عن الأرض. ارتفاع المقعد $h = 12 + 10\\sin θ$."
+        },
+        {
+          "en": "At $θ = 90°$: $h = 22$ m (the top). At $θ = 270°$: $h = 2$ m (the bottom).",
+          "ar": "عند $θ = 90°$: $h = 22$ متراً (القمة). وعند $θ = 270°$: $h = 2$ متر (القاع)."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$\\sin 30 ≈ −0.988$, so the formula is wrong.",
+        "ar": "$\\sin 30 ≈ −0.988$، إذن الصيغة خاطئة."
+      },
+      "right": {
+        "en": "The calculator was in radian mode: 30 rad is not 30°.",
+        "ar": "كانت الآلة الحاسبة على وضع الراديان، و٣٠ راديان لا تساوي $30°$."
+      },
+      "why": {
+        "en": "Always check whether your calculator expects degrees or radians.",
+        "ar": "تأكد دائماً هل تتوقع الآلة الحاسبة الدرجات أم الراديان."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$\\sin(a + b) = \\sin a + \\sin b$",
+        "ar": "$\\sin(a + b) = \\sin a + \\sin b$"
+      },
+      "right": {
+        "en": "$\\sin(a + b) = \\sin a \\cos b + \\cos a \\sin b$",
+        "ar": "$\\sin(a + b) = \\sin a \\cos b + \\cos a \\sin b$"
+      },
+      "why": {
+        "en": "Sine is not a multiplier; try $a = b = 90°$: the left side is $\\sin 180° = 0$ but the right side would be 2.",
+        "ar": "الجيب ليس عاملاً للضرب. جرّب $a = b = 90°$: الطرف الأيسر $\\sin 180° = 0$ أما الأيمن فسيكون ٢."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Sound",
+            "ar": "الصوت"
+          },
+          "text": {
+            "en": "A pure musical tone is a sine wave; pitch is its frequency.",
+            "ar": "النغمة الموسيقية النقية موجة جيبية، وحدّتها هي ترددها."
+          }
+        },
+        {
+          "title": {
+            "en": "Electricity",
+            "ar": "الكهرباء"
+          },
+          "text": {
+            "en": "Mains voltage alternates as a sine wave, 50 or 60 times a second.",
+            "ar": "يتغير جهد الكهرباء المنزلية على شكل موجة جيبية ٥٠ أو ٦٠ مرة في الثانية."
+          }
+        },
+        {
+          "title": {
+            "en": "Surveying",
+            "ar": "المساحة"
+          },
+          "text": {
+            "en": "Heights of buildings and mountains are measured from angles and distances.",
+            "ar": "تُقاس ارتفاعات المباني والجبال انطلاقاً من الزوايا والمسافات."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Hipparchus (2nd century BCE) is credited with the first table of chords. Indian astronomers used the half-chord, *jyā*; Arabic writers wrote it as *jība* (جيب), which was read as *jayb* (\"pocket\" or \"fold\") and translated into Latin as *sinus*, giving the word \"sine\". Al-Battani and Abu al-Wafa developed the functions further, and Nasir al-Din al-Tusi (13th century) treated trigonometry as a subject in its own right.",
+        "ar": "يُنسب إلى هيبارخوس (القرن الثاني ق.م.) أول جدول للأوتار. واستخدم الفلكيون الهنود نصف الوتر وسمّوه «جيا»، فنقله العرب «جيبا» وكُتب «جيب»، ثم تُرجم إلى اللاتينية sinus، ومنه جاءت كلمة sine. وطوّر البتّاني وأبو الوفاء البوزجاني هذه الدوال، وعالج نصير الدين الطوسي (القرن الثالث عشر) علم المثلثات علماً مستقلاً."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What is $\\cos 90°$?",
+        "ar": "ما قيمة $\\cos 90°$؟"
+      },
+      "options": [
+        "0",
+        "1",
+        "−1",
+        {
+          "en": "undefined",
+          "ar": "غير معرّف"
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "At 90° the point on the unit circle is $(0, 1)$, so $\\cos 90° = 0$ (and $\\tan 90°$ is the one that is undefined).",
+        "ar": "عند $90°$ تكون النقطة على دائرة الوحدة $(0, 1)$، لذا $\\cos 90° = 0$ (أما $\\tan 90°$ فهو غير المعرّف)."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Give $\\sin 30°$ as a decimal.",
+        "ar": "اكتب $\\sin 30°$ على صورة عدد عشري."
+      },
+      "answer": 0.5,
+      "tol": 0.001,
+      "solution": {
+        "en": "$\\sin 30° = [[1|2]] = 0.5$.",
+        "ar": "$\\sin 30° = [[1|2]] = 0.5$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "If $θ$ is acute and $\\sin θ = 0.6$, what is $\\cos θ$?",
+        "ar": "إذا كانت $θ$ حادة و $\\sin θ = 0.6$، فما قيمة $\\cos θ$؟"
+      },
+      "answer": 0.8,
+      "tol": 0.001,
+      "solution": {
+        "en": "$\\cos θ = √(1 − 0.36) = √0.64 = 0.8$ (positive because $θ$ is acute).",
+        "ar": "$\\cos θ = √(1 − 0.36) = √0.64 = 0.8$ (موجب لأن $θ$ حادة)."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "In a right triangle, sine is opposite over hypotenuse, cosine is adjacent over hypotenuse, and tangent is opposite over adjacent.",
+          "ar": "في المثلث القائم، الجيب هو المقابل على الوتر، وجيب التمام هو المجاور على الوتر، والظل هو المقابل على المجاور."
+        },
+        {
+          "en": "$(\\cos θ, \\sin θ)$ is the point on the unit circle at angle $θ$.",
+          "ar": "$(\\cos θ, \\sin θ)$ هي النقطة على دائرة الوحدة عند الزاوية $θ$."
+        },
+        {
+          "en": "$\\sin²θ + \\cos²θ = 1$ comes from dividing the Pythagorean equation by the square of the hypotenuse.",
+          "ar": "العلاقة $\\sin²θ + \\cos²θ = 1$ تنتج من قسمة معادلة فيثاغورس على مربّع طول الوتر."
+        },
+        {
+          "en": "Sine and cosine repeat every $2π$ radians (360°), which makes them the language of waves.",
+          "ar": "يتكرر الجيب وجيب التمام كل $2π$ راديان ($360°$)، ولذلك هما لغة الموجات."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Algebra and Trigonometry 2e, Section 7.3: Unit Circle",
+      "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-3-unit-circle",
+      "note": {
+        "en": "sine and cosine as coordinates on the unit circle",
+        "ar": "الجيب وجيب التمام إحداثياتٍ على دائرة الوحدة"
+      }
+    },
+    {
+      "title": "Math is Fun: Unit Circle",
+      "url": "https://www.mathsisfun.com/geometry/unit-circle.html",
+      "note": {
+        "en": "interactive unit circle",
+        "ar": "دائرة وحدة تفاعلية"
+      }
+    },
+    {
+      "title": "Math is Fun: Sine, Cosine and Tangent graphs",
+      "url": "https://www.mathsisfun.com/algebra/trig-sin-cos-tan-graphs.html",
+      "note": {
+        "en": "how the circle becomes a wave",
+        "ar": "كيف تتحول الدائرة إلى موجة"
+      }
+    },
+    {
+      "title": "Khan Academy: Trigonometry",
+      "url": "https://www.khanacademy.org/math/trigonometry",
+      "note": {
+        "en": "videos and practice",
+        "ar": "فيديوهات وتمارين"
+      }
+    },
+    {
+      "title": "MacTutor: Nasir al-Din al-Tusi",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Tusi_Nasir/",
+      "note": {
+        "en": "trigonometry as an independent science",
+        "ar": "علم المثلثات علماً مستقلاً"
+      }
+    },
+    {
+      "title": "Seeing Circles, Sines, and Signals",
+      "url": "https://jackschaedler.github.io/circles-sines-signals/",
+      "note": {
+        "en": "interactive journey from circles to waves",
+        "ar": "رحلة تفاعلية من الدائرة إلى الموجة"
+      }
+    },
+    {
+      "title": "Desmos graphing calculator",
+      "url": "https://www.desmos.com/",
+      "note": {
+        "en": "graph the functions yourself and move the sliders",
+        "ar": "ارسم الدوال بنفسك وحرّك المؤشرات"
+      }
+    }
+  ],
+  "definition": {
+    "en": "For an acute angle in a right triangle, sine is opposite over hypotenuse, cosine is adjacent over hypotenuse, and tangent is opposite over adjacent. The unit circle extends these functions to any angle.",
+    "ar": "لزاوية حادّة في مثلث قائم، الجيب هو المقابل على الوتر، وجيب التمام هو المجاور على الوتر، والظل هو المقابل على المجاور. وتمتدّ هذه الدوال لأي زاوية باستخدام دائرة الوحدة."
+  }
+}

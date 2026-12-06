@@ -1,0 +1,230 @@
+{
+  "slug": "integration-techniques",
+  "topic": 5,
+  "title": {
+    "en": "Substitution and integration by parts",
+    "ar": "التعويض والتكامل بالتجزئة"
+  },
+  "question": {
+    "en": "How can differentiation rules help us find antiderivatives?",
+    "ar": "كيف تساعدنا قواعد الاشتقاق على إيجاد الدوال الأصلية؟"
+  },
+  "prereq": [
+    "integration",
+    "chain-rule",
+    "product-quotient-rules"
+  ],
+  "difficulty": "advanced",
+  "related": [
+    "integration",
+    "chain-rule",
+    "product-quotient-rules"
+  ],
+  "objectives": [
+    {
+      "en": "Substitution reverses the chain rule. Integration by parts reverses the product rule by shifting the derivative to a different factor.",
+      "ar": "يعكس التعويض قاعدة السلسلة. ويعكس التكامل بالتجزئة قاعدة الضرب بنقل المشتقة إلى عامل آخر."
+    },
+    {
+      "en": "Find total volume by integrating the flow rate over an interval.",
+      "ar": "أوجد الحجم الكلّي بتكامل معدّل التدفق على فترة."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "model",
+      "title": {
+        "en": "A rate with an inner expression",
+        "ar": "معدّل يحتوي عبارة داخلية"
+      },
+      "text": {
+        "en": "A flow meter follows the rate $2t(t²+1)^2$. Notice that $2t$ is the derivative of the inner expression $t²+1$.",
+        "ar": "يعطي عدّاد تدفّق المعدّل $2t(t²+1)^2$. لاحظ أن $2t$ مشتقة العبارة الداخلية $t²+1$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        2
+      ],
+      "yr": [
+        0,
+        6
+      ],
+      "xstep": 0.5,
+      "ystep": 1,
+      "curves": [
+        {
+          "f": "x*x+1",
+          "label": "u = t² + 1",
+          "lx": 1.25
+        }
+      ],
+      "caption": {
+        "en": "Substitution changes the input from t to u. Change the limits too if you integrate in u.",
+        "ar": "يغيّر التعويض المدخل من t إلى u. غيّر حدود التكامل أيضاً إذا حسبته بالنسبة إلى u."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "Substitution reverses the chain rule. Integration by parts reverses the product rule by shifting the derivative to a different factor.",
+        "ar": "يعكس التعويض قاعدة السلسلة. ويعكس التكامل بالتجزئة قاعدة الضرب بنقل المشتقة إلى عامل آخر."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "If the integrand contains an inner derivative, relabel the inside as u. For parts, integrate $(uv)′=u′v+uv′$ and isolate the term you need.",
+        "ar": "إذا احتوى المكامل على مشتقة العبارة الداخلية فسمّ العبارة $u$. وللتجزئة كامل $(uv)′=u′v+uv′$ واعزل الحدّ المطلوب."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "∫ u dv = uv − ∫ v du"
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Substitute $u=x²+1$",
+        "ar": "عوّض بـ $u=x²+1$"
+      },
+      "steps": [
+        {
+          "en": "In $∫2x(x²+1)^2 dx$, the factor $2x dx$ becomes $du$.",
+          "ar": "في $∫2x(x²+1)^2 dx$ يصبح العامل $2x dx$ هو $du$."
+        },
+        {
+          "en": "Integrate $u²$ and substitute back to get $(x²+1)^3/3+C$.",
+          "ar": "كامل $u²$ ثم أعد التعويض لتحصل على $(x²+1)^3/3+C$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Integrate $xe^x$ by parts",
+        "ar": "كامل $xe^x$ بالتجزئة"
+      },
+      "steps": [
+        {
+          "en": "Take $u=x$, $dv=e^x dx$. Then $du=dx$ and $v=e^x$.",
+          "ar": "خذ $u=x$ و$dv=e^x dx$. إذن $du=dx$ و$v=e^x$."
+        },
+        {
+          "en": "The answer is $xe^x−e^x+C$. Differentiate to check.",
+          "ar": "الناتج $xe^x−e^x+C$. تحقّق بالاشتقاق."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Substitute $u=x²+1$ but keep the original x-limits.",
+        "ar": "عوّض بـ $u=x²+1$ وأبقِ حدود x الأصلية."
+      },
+      "right": {
+        "en": "Convert each endpoint to its u-value or substitute back before evaluating.",
+        "ar": "حوّل كل طرف إلى قيمة u المقابلة أو أعد التعويض قبل التقييم."
+      },
+      "why": {
+        "en": "If the integrand contains an inner derivative, relabel the inside as u. For parts, integrate $(uv)′=u′v+uv′$ and isolate the term you need.",
+        "ar": "إذا احتوى المكامل على مشتقة العبارة الداخلية فسمّ العبارة $u$. وللتجزئة كامل $(uv)′=u′v+uv′$ واعزل الحدّ المطلوب."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Accumulated flow",
+            "ar": "التدفّق المتراكم"
+          },
+          "text": {
+            "en": "Find total volume by integrating the flow rate over an interval.",
+            "ar": "أوجد الحجم الكلّي بتكامل معدّل التدفق على فترة."
+          }
+        }
+      ]
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find $∫_0^1 2x(x²+1) dx$.",
+        "ar": "أوجد $∫_0^1 2x(x²+1) dx$."
+      },
+      "answer": 1.5,
+      "solution": {
+        "en": "Integrate $u$ from 1 to 2 to get $(4−1)/2$.",
+        "ar": "كامل $u$ من ١ إلى ٢ لتحصل على $(4−1)/2$."
+      },
+      "tol": 0
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "If $u=3x+2$, what is $du/dx$?",
+        "ar": "إذا كان $u=3x+2$، فما $du/dx$؟"
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The inner slope is 3.",
+        "ar": "ميل العبارة الداخلية ٣."
+      },
+      "tol": 0
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Which differentiation rule leads to integration by parts?",
+        "ar": "ما قاعدة الاشتقاق التي تؤدّي إلى التكامل بالتجزئة؟"
+      },
+      "explain": {
+        "en": "Integrate the product derivative and rearrange.",
+        "ar": "كامل مشتقة حاصل الضرب ثم أعد الترتيب."
+      },
+      "options": [
+        {
+          "en": "Product rule",
+          "ar": "قاعدة الضرب"
+        },
+        {
+          "en": "Constant rule",
+          "ar": "قاعدة الثابت"
+        },
+        {
+          "en": "Sum rule alone",
+          "ar": "قاعدة الجمع وحدها"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Substitution reverses the chain rule. Integration by parts reverses the product rule by shifting the derivative to a different factor.",
+          "ar": "يعكس التعويض قاعدة السلسلة. ويعكس التكامل بالتجزئة قاعدة الضرب بنقل المشتقة إلى عامل آخر."
+        },
+        {
+          "en": "Convert each endpoint to its u-value or substitute back before evaluating.",
+          "ar": "حوّل كل طرف إلى قيمة u المقابلة أو أعد التعويض قبل التقييم."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax: Integration by Parts",
+      "url": "https://openstax.org/books/calculus-volume-2/pages/3-1-integration-by-parts"
+    }
+  ],
+  "definition": {
+    "en": "Substitution reverses the chain rule. Integration by parts reverses the product rule by shifting the derivative to a different factor.",
+    "ar": "يعكس التعويض قاعدة السلسلة. ويعكس التكامل بالتجزئة قاعدة الضرب بنقل المشتقة إلى عامل آخر."
+  }
+}

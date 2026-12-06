@@ -1,0 +1,290 @@
+{
+  "slug": "rational-functions",
+  "difficulty": "intermediate",
+  "topic": 3,
+  "prereq": [
+    "polynomials",
+    "domain-range",
+    "factoring-quadratics"
+  ],
+  "related": [
+    "limits-continuity"
+  ],
+  "title": {
+    "en": "Rational functions: holes and asymptotes",
+    "ar": "الدوال الكسرية: الثقوب وخطوط التقارب"
+  },
+  "question": {
+    "en": "Why can an excluded input make a single missing point or an unbounded graph?",
+    "ar": "لماذا قد يؤدي استبعاد مدخل إلى ثقب واحد أو إلى رسم يتزايد بلا حد؟"
+  },
+  "objectives": [
+    {
+      "en": "Keep denominator restrictions and distinguish holes from vertical asymptotes.",
+      "ar": "حافظ على قيود المقام وميّز بين الثقوب وخطوط التقارب الرأسية."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "model",
+      "title": {
+        "en": "Sharing a fixed cost",
+        "ar": "تقاسم تكلفة ثابتة"
+      },
+      "text": {
+        "en": "If a group shares a $60$-riyal booking, each share is $60/n$ for $n$ positive participants.",
+        "ar": "إذا تقاسم أفراد مجموعة حجزاً بقيمة ٦٠ ريالاً، فنصيب الفرد $60/n$ عندما يكون عدد المشاركين $n$ موجباً."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "◌",
+          "label": {
+            "en": "Cancel the factor: a hole",
+            "ar": "اختصار العامل: ثقب"
+          },
+          "value": "(2, 3)"
+        },
+        {
+          "icon": "↕",
+          "label": {
+            "en": "Divide near zero: unbounded",
+            "ar": "القسمة قرب الصفر: قيم غير محدودة"
+          },
+          "value": "x = 2"
+        }
+      ],
+      "caption": {
+        "en": "Cancel the factor: a hole ((2, 3)), Divide near zero: unbounded (x = 2).",
+        "ar": "اختصار العامل: ثقب ((2, 3))، القسمة قرب الصفر: قيم غير محدودة (x = 2)."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A rational function is a quotient of polynomials. List the zeros of the original denominator before simplifying. These inputs are excluded.",
+        "ar": "الدالة الكسرية هي حاصل قسمة كثيرتي حدود. حدّد أصفار المقام الأصلي قبل التبسيط. هذه المدخلات مستبعدة."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Same excluded input, different graphs",
+        "ar": "المدخل المستبعد نفسه ورسمان مختلفان"
+      },
+      "steps": [
+        {
+          "en": "$[[(x−2)(x+1)|x−2]]=x+1$ for $x≠2$. At $x=2$ the simplified line would have height 3, so draw a hole at $(2,3)$.",
+          "ar": "$[[(x−2)(x+1)|x−2]]=x+1$ عندما $x≠2$. عند $x=2$ يكون ارتفاع المستقيم المبسّط ٣، فارسم ثقباً عند $(2,3)$."
+        },
+        {
+          "en": "In $[[1|x−2]]$, values near 2 become very large in magnitude because the nonzero numerator is divided by a number close to zero. The line $x=2$ is a vertical asymptote.",
+          "ar": "في $[[1|x−2]]$ تكبر القيمة المطلقة للناتج قرب ٢ لأننا نقسم بسطاً غير صفري على عدد قريب من الصفر. المستقيم $x=2$ خط تقارب رأسي."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        -1,
+        5
+      ],
+      "yr": [
+        -6,
+        7
+      ],
+      "xstep": 1,
+      "ystep": 2,
+      "curves": [
+        {
+          "f": "x+1",
+          "label": "x + 1",
+          "lx": 4
+        },
+        {
+          "f": "x<2 ? 1/(x-2) : NaN",
+          "color": "#0d9488"
+        },
+        {
+          "f": "x>2 ? 1/(x-2) : NaN",
+          "color": "#0d9488",
+          "label": "1/(x − 2)",
+          "lx": 4.4
+        }
+      ],
+      "vlines": [
+        {
+          "x": 2,
+          "label": "x = 2"
+        }
+      ],
+      "points": [
+        {
+          "x": 2,
+          "y": 3,
+          "open": true,
+          "color": "#6366f1"
+        }
+      ],
+      "caption": {
+        "en": "The line has an open circle at (2, 3). The reciprocal branches approach the dashed vertical line as their heights grow in magnitude.",
+        "ar": "للمستقيم دائرة مفتوحة عند (2, 3). يقترب فرعا دالة المقلوب من الخط الرأسي المتقطع بينما تزداد القيمة المطلقة لارتفاعهما."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "The original denominator determines excluded inputs. A matching numerator factor can cancel and leave a hole. An uncancelled zero in the denominator can give a vertical asymptote.",
+        "ar": "المقام الأصلي يحدّد المدخلات المستبعدة. قد يُختصر عامل مشترك مع البسط فيبقى ثقب. وإذا بقي سبب انعدام المقام فقد يظهر خط تقارب رأسي."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Predict the missing point",
+        "ar": "توقّع موضع النقطة المفقودة"
+      },
+      "steps": [
+        {
+          "en": "In $[[x²−4|x−2]]$, cancel $x−2$ for $x≠2$.",
+          "ar": "في $[[x²−4|x−2]]$ اختصر $x−2$ عندما $x≠2$."
+        },
+        {
+          "en": "The visible line is $y=x+2$. Its hole is at $(2,4)$.",
+          "ar": "الرسم الظاهر هو $y=x+2$ مع ثقب عند $(2,4)$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Cancellation restores the missing input.",
+        "ar": "الاختصار يعيد المدخل المستبعد."
+      },
+      "right": {
+        "en": "Keep the original domain after simplifying.",
+        "ar": "احتفظ بالمجال الأصلي بعد التبسيط."
+      },
+      "why": {
+        "en": "The original denominator determines excluded inputs. A matching numerator factor can cancel and leave a hole. An uncancelled zero in the denominator can give a vertical asymptote.",
+        "ar": "المقام الأصلي يحدّد المدخلات المستبعدة. قد يُختصر عامل مشترك مع البسط فيبقى ثقب. وإذا بقي سبب انعدام المقام فقد يظهر خط تقارب رأسي."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Sharing a fixed cost",
+            "ar": "تقاسم تكلفة ثابتة"
+          },
+          "text": {
+            "en": "If a group shares a $60$-riyal booking, each share is $60/n$ for $n$ positive participants.",
+            "ar": "إذا تقاسم أفراد مجموعة حجزاً بقيمة ٦٠ ريالاً، فنصيب الفرد $60/n$ عندما يكون عدد المشاركين $n$ موجباً."
+          }
+        }
+      ]
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What does $[[x^2−9|x−3]]$ have at $x=3$?",
+        "ar": "ماذا يحدث للدالة $[[x^2−9|x−3]]$ عند $x=3$؟"
+      },
+      "options": [
+        {
+          "en": "A hole at (3, 6)",
+          "ar": "ثقب عند (3, 6)"
+        },
+        {
+          "en": "A vertical asymptote",
+          "ar": "خط تقارب رأسي"
+        },
+        {
+          "en": "A filled point at (3, 6)",
+          "ar": "نقطة مملوءة عند (3, 6)"
+        },
+        {
+          "en": "A hole at (3, 0)",
+          "ar": "ثقب عند (3, 0)"
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Cancel $x−3$ to get $x+3$ for $x≠3$. The original denominator still excludes 3.",
+        "ar": "اختصر $x−3$ لتحصل على $x+3$ عندما $x≠3$. لا يزال المقام الأصلي يستبعد ٣."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Why is 2 excluded after simplifying $[[x²−4|x−2]]$?",
+        "ar": "لماذا يبقى ٢ مستبعداً بعد تبسيط $[[x²−4|x−2]]$؟"
+      },
+      "explain": {
+        "en": "At 2 the original denominator is zero.",
+        "ar": "عند ٢ يساوي المقام الأصلي صفراً."
+      },
+      "options": [
+        {
+          "en": "The original fraction is undefined there.",
+          "ar": "الكسر الأصلي غير معرّف عنده."
+        },
+        {
+          "en": "The simplified line is vertical.",
+          "ar": "الخط المبسّط رأسي."
+        },
+        {
+          "en": "The numerator cannot equal zero.",
+          "ar": "لا يجوز أن يساوي البسط صفراً."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Give the y-coordinate of the hole in $[[x²−16|x−4]]$.",
+        "ar": "أعطِ الإحداثي الصادي لثقب الدالة $[[x²−16|x−4]]$."
+      },
+      "answer": 8,
+      "solution": {
+        "en": "The line is $x+4$ with $x=4$ excluded.",
+        "ar": "المستقيم هو $x+4$ مع استبعاد $x=4$."
+      },
+      "tol": 0
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "The original denominator determines excluded inputs. A matching numerator factor can cancel and leave a hole. An uncancelled zero in the denominator can give a vertical asymptote.",
+          "ar": "المقام الأصلي يحدّد المدخلات المستبعدة. قد يُختصر عامل مشترك مع البسط فيبقى ثقب. وإذا بقي سبب انعدام المقام فقد يظهر خط تقارب رأسي."
+        },
+        {
+          "en": "Keep the original domain after simplifying.",
+          "ar": "احتفظ بالمجال الأصلي بعد التبسيط."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "IXL Math",
+      "url": "https://www.ixl.com/math/algebra-2/rational-functions-asymptotes-and-excluded-values",
+      "note": {
+        "en": "Asymptotes and excluded values",
+        "ar": "خطوط التقارب والقيم المستبعدة"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A rational function is a quotient of two polynomials. Its domain excludes every value that makes the denominator zero.",
+    "ar": "الدالة الكسرية الجبرية هي حاصل قسمة كثيرتي حدود. ويستثني مجالها كل قيمة تجعل المقام صفراً."
+  }
+}

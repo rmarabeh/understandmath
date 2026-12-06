@@ -1,0 +1,457 @@
+{
+  "slug": "prime-numbers",
+  "difficulty": "beginner",
+  "topic": 0,
+  "prereq": [
+    "place-value"
+  ],
+  "related": [
+    "divisibility",
+    "cryptography"
+  ],
+  "title": {
+    "en": "Prime numbers",
+    "ar": "الأعداد الأولية"
+  },
+  "question": {
+    "en": "Which numbers are the building blocks of all others, and how do we know there are infinitely many of them?",
+    "ar": "ما الأعداد التي تُبنى منها جميع الأعداد الأخرى؟ وكيف نعرف أن عددها لا نهائي؟"
+  },
+  "objectives": [
+    {
+      "en": "Identify prime and composite numbers.",
+      "ar": "تمييز الأعداد الأولية والأعداد المؤلفة."
+    },
+    {
+      "en": "Write a number as a product of primes.",
+      "ar": "كتابة العدد على صورة حاصل ضرب أعداد أولية."
+    },
+    {
+      "en": "Follow Euclid's proof that primes never run out.",
+      "ar": "تتبّع برهان إقليدس على أن الأعداد الأولية لا تنتهي."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Arranging chairs",
+        "ar": "ترتيب الكراسي"
+      },
+      "text": {
+        "en": "A school hall needs chairs arranged in equal rows. With 12 chairs there are several choices. With 13 chairs, a full rectangle requires one long row or one long column. Which numbers allow many arrangements, and which allow only one?",
+        "ar": "تحتاج قاعة مدرسة إلى ترتيب الكراسي في صفوف متساوية. مع ١٢ كرسياً هناك عدة خيارات، أما مع ١٣ كرسياً، فلا يكتمل المستطيل إلا بصف واحد طويل أو عمود واحد طويل. أي الأعداد تسمح بترتيبات كثيرة، وأيها تسمح بترتيب واحد فقط؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chair-arrangements",
+      "dur": 2900,
+      "caption": {
+        "en": "Twelve chairs fit into 3 rows of 4 or 2 rows of 6. With 13 chairs, two equal rows of six leave one chair over. A full rectangle for 13 is 1 × 13, or 13 × 1 if turned.",
+        "ar": "يمكن ترتيب ١٢ كرسياً في ٣ صفوف من ٤ أو صفّين من ٦. ومع ١٣ كرسياً، يتبقى كرسي إذا جرّبنا صفّين من ٦. المستطيل الكامل للعدد ١٣ هو ١ × ١٣، أو ١٣ × ١ بعد تدويره."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Chairs",
+          "ar": "الكراسي"
+        },
+        {
+          "en": "Possible rectangles (rows × chairs)",
+          "ar": "المستطيلات الممكنة (صفوف × كراسٍ)"
+        },
+        {
+          "en": "Type",
+          "ar": "النوع"
+        }
+      ],
+      "rows": [
+        [
+          "12",
+          "1×12, 2×6, 3×4",
+          {
+            "en": "composite",
+            "ar": "مؤلف"
+          }
+        ],
+        [
+          "13",
+          "1×13",
+          {
+            "en": "prime",
+            "ar": "أولي"
+          }
+        ],
+        [
+          "15",
+          "1×15, 3×5",
+          {
+            "en": "composite",
+            "ar": "مؤلف"
+          }
+        ],
+        [
+          "17",
+          "1×17",
+          {
+            "en": "prime",
+            "ar": "أولي"
+          }
+        ],
+        [
+          "18",
+          "1×18, 2×9, 3×6",
+          {
+            "en": "composite",
+            "ar": "مؤلف"
+          }
+        ]
+      ],
+      "caption": {
+        "en": "Prime numbers can only be arranged as a single row.",
+        "ar": "الأعداد الأولية لا يمكن ترتيبها إلا صفاً واحداً."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Numbers like 13 and 17 cannot be split into equal groups other than 1 and themselves; they are **prime**. Every other number can be built by multiplying primes together, the way molecules are built from atoms: $12 = 2 × 2 × 3$. Primes are the atoms of multiplication.",
+        "ar": "الأعداد مثل ١٣ و١٧ لا يمكن تقسيمها إلى مجموعات متساوية إلا بـ ١ وبنفسها، وهي **أعداد أولية**. وكل عدد آخر يمكن بناؤه بضرب أعداد أولية معاً، كما تُبنى الجزيئات من الذرات: $12 = 2 × 2 × 3$. فالأعداد الأولية هي ذرات عملية الضرب."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 3,
+      "items": [
+        {
+          "label": {
+            "en": "12 chairs",
+            "ar": "١٢ كرسياً"
+          },
+          "value": 3
+        },
+        {
+          "label": {
+            "en": "13 chairs",
+            "ar": "١٣ كرسياً"
+          },
+          "value": 1,
+          "color": "#e11d48"
+        },
+        {
+          "label": {
+            "en": "15 chairs",
+            "ar": "١٥ كرسياً"
+          },
+          "value": 2
+        },
+        {
+          "label": {
+            "en": "17 chairs",
+            "ar": "١٧ كرسياً"
+          },
+          "value": 1,
+          "color": "#e11d48"
+        },
+        {
+          "label": {
+            "en": "18 chairs",
+            "ar": "١٨ كرسياً"
+          },
+          "value": 3
+        }
+      ],
+      "caption": {
+        "en": "Number of different rectangle arrangements. Primes (red) have only one: a single row.",
+        "ar": "عدد ترتيبات المستطيل المختلفة. الأعداد الأولية (بالأحمر) لها ترتيب واحد فقط: صف واحد."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Rectangles of dots",
+        "ar": "مستطيلات من النقاط"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Try arranging 12 dots into a rectangle: 3 × 4, 2 × 6 and 1 × 12 all work. Now try 7 dots: the only rectangle is a single row, 1 × 7. Numbers like 7 cannot be split into equal rows; they are **prime**.",
+        "ar": "حاول ترتيب ١٢ نقطة في مستطيل: تنجح الترتيبات ٣ × ٤ و٢ × ٦ و١ × ١٢. والآن جرّب ٧ نقاط: المستطيل الوحيد صف واحد ١ × ٧. الأعداد مثل ٧ لا يمكن تقسيمها إلى صفوف متساوية، وهي **أعداد أولية**."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A **prime number** is a whole number greater than 1 whose only positive divisors are 1 and itself. A whole number greater than 1 that is not prime is **composite**. The number 1 is neither.",
+        "ar": "**العدد الأولي** عدد صحيح أكبر من ١ ليس له قواسم موجبة سوى ١ ونفسه. والعدد الصحيح الأكبر من ١ غير الأولي يُسمى **عدداً مؤلفاً**. أما العدد ١ فليس أولياً ولا مؤلفاً."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "array",
+      "rows": 3,
+      "cols": 4,
+      "color": "#6366f1",
+      "label": {
+        "en": "12 = 3 × 4: a rectangle, so 12 is composite",
+        "ar": "12 = 3 × 4: مستطيل، إذن 12 عدد مؤلف"
+      },
+      "dur": 1600,
+      "caption": {
+        "en": "12 dots can make a real rectangle (also 2 × 6).",
+        "ar": "12 نقطة يمكن أن تكوّن مستطيلاً حقيقياً (وكذلك 2 × 6)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "array",
+      "rows": 1,
+      "cols": 7,
+      "color": "#e11d48",
+      "label": {
+        "en": "7 dots: only one long line, so 7 is prime",
+        "ar": "7 نقاط: خط طويل واحد فقط، إذن 7 عدد أولي"
+      },
+      "dur": 1600,
+      "caption": {
+        "en": "A prime number of dots can only be arranged in a single row.",
+        "ar": "العدد الأولي من النقاط لا يُرتب إلا في صف واحد."
+      }
+    },
+    {
+      "t": "thm",
+      "title": {
+        "en": "Fundamental theorem of arithmetic",
+        "ar": "المبرهنة الأساسية في الحساب"
+      },
+      "text": {
+        "en": "Every whole number greater than 1 can be written as a product of primes in exactly one way, apart from the order of the factors.",
+        "ar": "كل عدد صحيح أكبر من ١ يمكن كتابته على صورة حاصل ضرب أعداد أولية بطريقة واحدة فقط، بصرف النظر عن ترتيب العوامل."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "360 = 2³ × 3² × 5"
+    },
+    {
+      "t": "proof",
+      "title": {
+        "en": "There are infinitely many primes (Euclid)",
+        "ar": "الأعداد الأولية لا نهائية (إقليدس)"
+      },
+      "steps": [
+        {
+          "en": "Suppose there were only finitely many primes $p_1, p_2, …, p_k$.",
+          "ar": "لنفترض أن الأعداد الأولية منتهية العدد: $p_1, p_2, …, p_k$."
+        },
+        {
+          "en": "Form $N = p_1 p_2 ⋯ p_k + 1$. Dividing $N$ by any $p_i$ leaves remainder 1.",
+          "ar": "نكوّن $N = p_1 p_2 ⋯ p_k + 1$. قسمة $N$ على أي $p_i$ تترك باقياً ١."
+        },
+        {
+          "en": "But $N > 1$ has some prime factor, and it cannot be any of the $p_i$. That contradicts the list being complete. ∎",
+          "ar": "لكن $N > 1$ له عامل أولي ما، ولا يمكن أن يكون أياً من $p_i$، وهذا يناقض أن القائمة كاملة. ∎"
+        }
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Factor 84 into primes",
+        "ar": "حلّل ٨٤ إلى عوامله الأولية"
+      },
+      "steps": [
+        {
+          "en": "$84 = 2 × 42 = 2 × 2 × 21 = 2 × 2 × 3 × 7$.",
+          "ar": "$84 = 2 × 42 = 2 × 2 × 21 = 2 × 2 × 3 × 7$."
+        },
+        {
+          "en": "So $84 = 2^2 × 3 × 7$.",
+          "ar": "إذن $84 = 2^2 × 3 × 7$."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "factor-tree",
+      "caption": {
+        "en": "Each fork splits one number into two factors. Stop at the leaves 2, 2, 3 and 7 because they are prime.",
+        "ar": "يقسم كل تفرّع عدداً إلى عاملين. نتوقّف عند الأطراف ٢، ٢، ٣، ٧ لأنها أعداد أولية."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "1 is a prime number.",
+        "ar": "العدد ١ عدد أولي."
+      },
+      "right": {
+        "en": "1 is not prime.",
+        "ar": "العدد ١ ليس أولياً."
+      },
+      "why": {
+        "en": "If 1 were prime, factorisation would not be unique: $6 = 2 × 3 = 1 × 2 × 3 = 1 × 1 × 2 × 3$…",
+        "ar": "لو كان ١ أولياً لما كان التحليل وحيداً: $6 = 2 × 3 = 1 × 2 × 3 = 1 × 1 × 2 × 3$…"
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "All odd numbers are prime.",
+        "ar": "جميع الأعداد الفردية أولية."
+      },
+      "right": {
+        "en": "9, 15, 21 and 25 are odd but composite.",
+        "ar": "الأعداد ٩ و١٥ و٢١ و٢٥ فردية لكنها مؤلفة."
+      },
+      "why": {
+        "en": "Being odd only rules out the factor 2.",
+        "ar": "كون العدد فردياً يستبعد العامل ٢ فقط."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Internet security",
+            "ar": "أمن الإنترنت"
+          },
+          "text": {
+            "en": "Encryption such as RSA relies on how hard it is to factor a product of two huge primes.",
+            "ar": "يعتمد التشفير مثل RSA على صعوبة تحليل حاصل ضرب عددين أوليين ضخمين."
+          }
+        },
+        {
+          "title": {
+            "en": "Nature",
+            "ar": "الطبيعة"
+          },
+          "text": {
+            "en": "Some cicadas emerge every 13 or 17 years, both prime; biologists debate why.",
+            "ar": "تظهر بعض حشرات الزيز كل ١٣ أو ١٧ سنة، وكلاهما عدد أولي، ويتناقش علماء الأحياء في السبب."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Euclid's Elements (about 300 BCE, Book IX, Proposition 20) contains the proof that there are more primes than any given list. Eratosthenes is credited with the \"sieve\" for listing primes. Kamal al-Din al-Farisi (about 1300) gave an early careful treatment of factorisation into primes.",
+        "ar": "يحتوي كتاب «العناصر» لإقليدس (نحو ٣٠٠ ق.م.، المقالة التاسعة، القضية ٢٠) على البرهان بأن الأعداد الأولية أكثر من أي قائمة معطاة. ويُنسب إلى إراتوستينس «الغربال» لاستخراج الأعداد الأولية. وقدّم كمال الدين الفارسي (نحو ١٣٠٠م) معالجة مبكرة دقيقة لتحليل الأعداد إلى عوامل أولية."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Which of these is prime?",
+        "ar": "أي هذه الأعداد أولي؟"
+      },
+      "options": [
+        "29",
+        "27",
+        "21",
+        "51"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "29 has no divisor between 2 and $√29 ≈ 5.4$. $27 = 3 × 9$, $21 = 3 × 7$, $51 = 3 × 17$.",
+        "ar": "ليس للعدد ٢٩ قاسم بين ٢ و $√29 ≈ 5.4$. أما $27 = 3 × 9$ و $21 = 3 × 7$ و $51 = 3 × 17$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "How many prime numbers are there between 1 and 20?",
+        "ar": "كم عدداً أولياً يوجد بين ١ و٢٠؟"
+      },
+      "answer": 8,
+      "tol": 0,
+      "solution": {
+        "en": "2, 3, 5, 7, 11, 13, 17, 19: eight primes.",
+        "ar": "٢، ٣، ٥، ٧، ١١، ١٣، ١٧، ١٩: ثمانية أعداد."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "What is the smallest prime divisor of 49?",
+        "ar": "ما أصغر قاسم أولي للعدد ٤٩؟"
+      },
+      "answer": 7,
+      "tol": 0,
+      "solution": {
+        "en": "The positive divisors are 1, 7, and 49. Only 7 is prime.",
+        "ar": "القواسم الموجبة ١ و٧ و٤٩، والأولي منها هو ٧."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Primes have exactly two divisors: 1 and themselves.",
+          "ar": "للعدد الأولي قاسمان فقط: ١ ونفسه."
+        },
+        {
+          "en": "Every whole number > 1 factors uniquely into primes.",
+          "ar": "كل عدد صحيح أكبر من ١ يتحلل إلى أعداد أولية بطريقة وحيدة."
+        },
+        {
+          "en": "There are infinitely many primes.",
+          "ar": "الأعداد الأولية لا نهائية."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Prealgebra 2e, Section 2.5: Prime Factorization and the Least Common Multiple",
+      "url": "https://openstax.org/books/prealgebra-2e/pages/2-5-prime-factorization-and-the-least-common-multiple",
+      "note": {
+        "en": "factor trees and prime factorisation",
+        "ar": "أشجار العوامل والتحليل إلى عوامل أولية"
+      }
+    },
+    {
+      "title": "Math is Fun: Prime and Composite Numbers",
+      "url": "https://www.mathsisfun.com/prime-composite-number.html",
+      "note": {
+        "en": "the rectangle idea with pictures",
+        "ar": "فكرة المستطيلات بالصور"
+      }
+    },
+    {
+      "title": "MacTutor: Euclid of Alexandria",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euclid/",
+      "note": {
+        "en": "the proof that primes never end",
+        "ar": "برهان أن الأعداد الأولية لا تنتهي"
+      }
+    },
+    {
+      "title": "Khan Academy Arabic",
+      "url": "https://ar.khanacademy.org/math",
+      "note": {
+        "en": "Arabic explanations and practice",
+        "ar": "شروح وتمارين بالعربية"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A prime number is a whole number greater than 1 whose only positive divisors are 1 and itself.",
+    "ar": "العدد الأولي عدد صحيح أكبر من ١، قواسِمه الموجبة الوحيدة هي ١ والعدد نفسه."
+  }
+}

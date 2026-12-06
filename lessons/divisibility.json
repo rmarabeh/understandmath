@@ -1,0 +1,398 @@
+{
+  "slug": "divisibility",
+  "difficulty": "beginner",
+  "topic": 10,
+  "prereq": [
+    "prime-numbers"
+  ],
+  "related": [
+    "modular-arithmetic"
+  ],
+  "title": {
+    "en": "Divisibility",
+    "ar": "قابلية القسمة"
+  },
+  "question": {
+    "en": "How can you tell if a big number divides by 3 or 9 just by adding its digits?",
+    "ar": "كيف تعرف إن كان عدد كبير يقبل القسمة على ٣ أو ٩ بمجرد جمع أرقامه؟"
+  },
+  "objectives": [
+    {
+      "en": "Use divisibility rules for 2, 3, 4, 5, 9 and 10.",
+      "ar": "استخدام قواعد قابلية القسمة على ٢ و٣ و٤ و٥ و٩ و١٠."
+    },
+    {
+      "en": "Find the greatest common divisor and least common multiple.",
+      "ar": "إيجاد القاسم المشترك الأكبر والمضاعف المشترك الأصغر."
+    },
+    {
+      "en": "Use Euclid's algorithm.",
+      "ar": "استخدام خوارزمية إقليدس."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Gift bags",
+        "ar": "أكياس الهدايا"
+      },
+      "text": {
+        "en": "You have 84 pencils and 36 erasers and want to make identical gift bags with nothing left over. What is the largest number of bags you can make, and what goes in each?",
+        "ar": "لديك ٨٤ قلماً و٣٦ ممحاة، وتريد عمل أكياس هدايا متطابقة دون أن يتبقى شيء. ما أكبر عدد من الأكياس يمكنك عمله؟ وماذا يوضع في كل كيس؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "✏️",
+          "label": {
+            "en": "Pencils",
+            "ar": "أقلام رصاص"
+          },
+          "value": "84"
+        },
+        {
+          "icon": "▰",
+          "label": {
+            "en": "Erasers",
+            "ar": "مماحٍ"
+          },
+          "value": "36"
+        },
+        {
+          "icon": "🎁",
+          "label": {
+            "en": "Identical gift bags",
+            "ar": "أكياس هدايا متماثلة"
+          },
+          "value": "?"
+        }
+      ],
+      "caption": {
+        "en": "Pencils (84), Erasers (36), Identical gift bags (?).",
+        "ar": "أقلام رصاص (84)، مماحٍ (36)، أكياس هدايا متماثلة (?)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "barmodel",
+      "total": 84,
+      "parts": 12,
+      "shade": 12,
+      "partLabel": "7",
+      "totalLabel": {
+        "en": "84 pencils",
+        "ar": "٨٤ قلماً"
+      },
+      "color": "#0d9488",
+      "caption": {
+        "en": "84 pencils shared into 12 bags: 7 each, nothing left over.",
+        "ar": "٨٤ قلماً موزعة على ١٢ كيساً: ٧ في كل كيس دون باقٍ."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Bags",
+          "ar": "الأكياس"
+        },
+        {
+          "en": "84 ÷ bags",
+          "ar": "٨٤ ÷ الأكياس"
+        },
+        {
+          "en": "36 ÷ bags",
+          "ar": "٣٦ ÷ الأكياس"
+        },
+        {
+          "en": "Works?",
+          "ar": "ينجح؟"
+        }
+      ],
+      "rows": [
+        [
+          "3",
+          "28",
+          "12",
+          "✓"
+        ],
+        [
+          "4",
+          "21",
+          "9",
+          "✓"
+        ],
+        [
+          "6",
+          "14",
+          "6",
+          "✓"
+        ],
+        [
+          "12",
+          "7",
+          "3",
+          "✓"
+        ],
+        [
+          "18",
+          "4.67",
+          "2",
+          "✗"
+        ]
+      ],
+      "caption": {
+        "en": "12 is the largest number that divides both 84 and 36: their greatest common divisor.",
+        "ar": "العدد ١٢ أكبر عدد يقسم ٨٤ و٣٦ معاً: إنه القاسم المشترك الأكبر لهما."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The question is really about **divisibility**: which numbers divide both 84 and 36 exactly? The greatest common divisor (12) gives 12 bags, each with 7 pencils and 3 erasers. Euclid found a fast way to compute it more than 2000 years ago.",
+        "ar": "السؤال في الحقيقة عن **قابلية القسمة**: أي الأعداد تقسم ٨٤ و٣٦ قسمة تامة؟ القاسم المشترك الأكبر (١٢) يعطي ١٢ كيساً، في كل منها ٧ أقلام و٣ مماحٍ. وقد وجد إقليدس طريقة سريعة لحسابه قبل أكثر من ٢٠٠٠ عام."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Shortcuts that always work",
+        "ar": "اختصارات تنجح دائماً"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Is 4,572 divisible by 9? Add the digits: $4 + 5 + 7 + 2 = 18$, which is divisible by 9, so yes. Such tricks are not magic; they come from place value.",
+        "ar": "هل يقبل ٤٥٧٢ القسمة على ٩؟ اجمع أرقامه: $4 + 5 + 7 + 2 = 18$، وهو يقبل القسمة على ٩، إذن نعم. هذه الحيل ليست سحراً، بل تنبع من القيمة المنزلية."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "$a$ **divides** $b$ ($a | b$) if $b = ak$ for a whole number $k$. The **GCD** of two numbers is the largest number dividing both; the **LCM** is the smallest positive number both divide.",
+        "ar": "يقسم $a$ العدد $b$ (ونكتب $a | b$) إذا كان $b = ak$ لعدد صحيح $k$. و**القاسم المشترك الأكبر** لعددين هو أكبر عدد يقسمهما معاً، و**المضاعف المشترك الأصغر** أصغر عدد موجب يقسمه كلاهما."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "array",
+      "rows": 3,
+      "cols": 4,
+      "groups": 1,
+      "color": "#b45309",
+      "label": {
+        "en": "12 = 4 groups of 3: 3 divides 12",
+        "ar": "12 = 4 مجموعات من 3: العدد 3 يقسم 12"
+      },
+      "dur": 1600,
+      "caption": {
+        "en": "\"3 divides 12\" means 12 dots split into columns of 3 with nothing left over.",
+        "ar": "«3 يقسم 12» تعني أن 12 نقطة تنقسم إلى أعمدة من 3 دون باقٍ."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "array",
+      "rows": 3,
+      "cols": 5,
+      "groups": 1,
+      "count": 13,
+      "color": "#e11d48",
+      "label": {
+        "en": "13 = 4 groups of 3 + 1: remainder 1",
+        "ar": "13 = 4 مجموعات من 3 + 1: الباقي 1"
+      },
+      "dur": 1600,
+      "caption": {
+        "en": "With 13 dots the last column is not full: the remainder is 1, so 3 does not divide 13.",
+        "ar": "مع 13 نقطة لا يكتمل العمود الأخير: الباقي 1، إذن 3 لا يقسم 13."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "gcd(a, b) × lcm(a, b) = a × b"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "$10 = 9 + 1$, $100 = 99 + 1$, $1000 = 999 + 1$… so each place value is a multiple of 9 plus 1. Therefore a number differs from the sum of its digits by a multiple of 9, and both leave the same remainder when divided by 9 (or by 3).",
+        "ar": "$10 = 9 + 1$ و $100 = 99 + 1$ و $1000 = 999 + 1$… فكل قيمة منزلية مضاعف للعدد ٩ زائد ١. لذا يختلف العدد عن مجموع أرقامه بمضاعف للعدد ٩، ويتركان الباقي نفسه عند القسمة على ٩ (أو على ٣)."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "GCD of 84 and 36 by Euclid's algorithm",
+        "ar": "القاسم المشترك الأكبر لـ ٨٤ و٣٦ بخوارزمية إقليدس"
+      },
+      "steps": [
+        {
+          "en": "$84 = 2 × 36 + 12$.",
+          "ar": "$84 = 2 × 36 + 12$."
+        },
+        {
+          "en": "$36 = 3 × 12 + 0$.",
+          "ar": "$36 = 3 × 12 + 0$."
+        },
+        {
+          "en": "The last non-zero remainder is 12, so $\\gcd(84, 36) = 12$.",
+          "ar": "آخر باقٍ غير صفري هو ١٢، إذن القاسم المشترك الأكبر $= 12$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "A number divisible by 2 and by 4 is divisible by 8.",
+        "ar": "العدد الذي يقبل القسمة على ٢ و٤ يقبل القسمة على ٨."
+      },
+      "right": {
+        "en": "12 is divisible by 2 and 4 but not by 8.",
+        "ar": "العدد ١٢ يقبل القسمة على ٢ و٤ لكنه لا يقبلها على ٨."
+      },
+      "why": {
+        "en": "Combining rules works for numbers with no common factor (e.g. 2 and 3 give 6), not for 2 and 4.",
+        "ar": "دمج القواعد ينجح مع الأعداد التي ليس بينها عامل مشترك (مثل ٢ و٣ يعطيان ٦)، لا مع ٢ و٤."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Scheduling",
+            "ar": "الجدولة"
+          },
+          "text": {
+            "en": "Buses every 12 and 18 minutes meet again after lcm(12, 18) = 36 minutes.",
+            "ar": "حافلتان كل ١٢ و١٨ دقيقة تلتقيان مجدداً بعد ٣٦ دقيقة (المضاعف المشترك الأصغر)."
+          }
+        },
+        {
+          "title": {
+            "en": "Tiling",
+            "ar": "التبليط"
+          },
+          "text": {
+            "en": "The largest square tile that fits a room exactly has side equal to the GCD of its dimensions.",
+            "ar": "أكبر بلاطة مربعة تغطي غرفة تماماً طول ضلعها القاسم المشترك الأكبر لبعديها."
+          }
+        },
+        {
+          "title": {
+            "en": "Check digits",
+            "ar": "أرقام التحقق"
+          },
+          "text": {
+            "en": "Barcodes and bank numbers use divisibility rules to catch typing errors.",
+            "ar": "تستخدم الرموز الشريطية والأرقام المصرفية قواعد قابلية القسمة لاكتشاف أخطاء الإدخال."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Euclid's algorithm appears in the Elements (Book VII, about 300 BCE). It is one of the oldest algorithms still in everyday use, including inside modern encryption software.",
+        "ar": "تظهر خوارزمية إقليدس في كتاب «العناصر» (المقالة السابعة، نحو ٣٠٠ ق.م.)، وهي من أقدم الخوارزميات التي لا تزال مستخدمة يومياً، بما في ذلك داخل برامج التشفير الحديثة."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Which number is divisible by 3?",
+        "ar": "أي عدد يقبل القسمة على ٣؟"
+      },
+      "options": [
+        "7,251",
+        "7,252",
+        "7,253",
+        "7,255"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "$7 + 2 + 5 + 1 = 15$, divisible by 3.",
+        "ar": "$7 + 2 + 5 + 1 = 15$، وهو يقبل القسمة على ٣."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find the LCM of 8 and 12.",
+        "ar": "أوجد المضاعف المشترك الأصغر للعددين ٨ و١٢."
+      },
+      "answer": 24,
+      "tol": 0,
+      "solution": {
+        "en": "$\\gcd = 4$, so $\\text{lcm} = [[8 × 12|4]] = 24$.",
+        "ar": "القاسم المشترك الأكبر ٤، إذن المضاعف $= [[8 × 12|4]] = 24$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find the greatest common divisor of 18 and 24.",
+        "ar": "أوجد القاسم المشترك الأكبر للعددين ١٨ و٢٤."
+      },
+      "answer": 6,
+      "tol": 0,
+      "solution": {
+        "en": "Their common positive divisors are 1, 2, 3 and 6.",
+        "ar": "قواسمهما الموجبة المشتركة هي ١ و٢ و٣ و٦."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Divisibility rules come from place value.",
+          "ar": "قواعد قابلية القسمة نابعة من القيمة المنزلية."
+        },
+        {
+          "en": "Euclid's algorithm finds the GCD quickly.",
+          "ar": "خوارزمية إقليدس تجد القاسم المشترك الأكبر بسرعة."
+        },
+        {
+          "en": "$\\gcd × \\text{lcm} = a × b$.",
+          "ar": "القاسم المشترك الأكبر × المضاعف المشترك الأصغر $= a × b$."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Prealgebra 2e, Section 2.4: Find Multiples and Factors",
+      "url": "https://openstax.org/books/prealgebra-2e/pages/2-4-find-multiples-and-factors",
+      "note": {
+        "en": "divisibility tests and factors",
+        "ar": "اختبارات قابلية القسمة والعوامل"
+      }
+    },
+    {
+      "title": "OpenStax, Prealgebra 2e, Section 2.5: Prime Factorization and the Least Common Multiple",
+      "url": "https://openstax.org/books/prealgebra-2e/pages/2-5-prime-factorization-and-the-least-common-multiple",
+      "note": {
+        "en": "LCM by prime factors",
+        "ar": "المضاعف المشترك الأصغر بالعوامل الأولية"
+      }
+    }
+  ],
+  "definition": {
+    "en": "An integer is divisible by a nonzero integer when dividing gives a whole-number quotient with no remainder.",
+    "ar": "يقبل عدد صحيح القسمة على عدد صحيح غير صفري إذا كان ناتج القسمة عدداً صحيحاً والباقي صفراً."
+  }
+}

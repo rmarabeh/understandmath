@@ -1,0 +1,582 @@
+{
+  "slug": "coordinate-geometry",
+  "difficulty": "beginner",
+  "topic": 2,
+  "prereq": [
+    "negative-numbers",
+    "pythagorean-theorem"
+  ],
+  "related": [
+    "linear-functions",
+    "vectors",
+    "pythagorean-theorem"
+  ],
+  "title": {
+    "en": "Coordinate geometry",
+    "ar": "الهندسة التحليلية"
+  },
+  "question": {
+    "en": "How can a pair of numbers describe a point, and turn geometry into algebra?",
+    "ar": "كيف يصف زوج من الأعداد نقطة، فيحوّل الهندسة إلى جبر؟"
+  },
+  "objectives": [
+    {
+      "en": "Plot points and find midpoints and distances.",
+      "ar": "تمثيل النقاط وإيجاد نقطة المنتصف والمسافة."
+    },
+    {
+      "en": "Find the gradient of a line through two points.",
+      "ar": "إيجاد ميل المستقيم المار بنقطتين."
+    },
+    {
+      "en": "Write the equation of a line and of a circle.",
+      "ar": "كتابة معادلة المستقيم ومعادلة الدائرة."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Finding a meeting point",
+        "ar": "إيجاد نقطة لقاء"
+      },
+      "text": {
+        "en": "On a city map with a grid, your home is at (1, 2) and a friend lives at (7, 10), measured in blocks. Where is the point exactly halfway, how far apart are you in a straight line, and how steep is the straight path between you?",
+        "ar": "على خريطة مدينة مقسّمة بشبكة، يقع بيتك عند (1, 2) ويسكن صديقك عند (7, 10)، والقياس بالشوارع. أين النقطة التي في المنتصف تماماً؟ وكم المسافة المستقيمة بينكما؟ وما مدى انحدار الطريق المستقيم بينكما؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🏠",
+          "label": {
+            "en": "Your home",
+            "ar": "منزلك"
+          },
+          "value": "(1, 2)"
+        },
+        {
+          "icon": "📍",
+          "label": {
+            "en": "Meeting point",
+            "ar": "نقطة اللقاء"
+          },
+          "value": "?"
+        },
+        {
+          "icon": "🏠",
+          "label": {
+            "en": "Friend’s home",
+            "ar": "منزل الصديق"
+          },
+          "value": "(7, 10)"
+        }
+      ],
+      "caption": {
+        "en": "Your home ((1, 2)), Meeting point (?), Friend’s home ((7, 10)).",
+        "ar": "منزلك ((1, 2))، نقطة اللقاء (?)، منزل الصديق ((7, 10))."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "numberline",
+      "min": 0,
+      "max": 8,
+      "step": 1,
+      "jumps": [
+        {
+          "from": 1,
+          "to": 4,
+          "label": "+3"
+        },
+        {
+          "from": 4,
+          "to": 7,
+          "label": "+3"
+        }
+      ],
+      "points": [
+        {
+          "v": 1,
+          "label": "1"
+        },
+        {
+          "v": 4,
+          "label": {
+            "en": "midpoint",
+            "ar": "المنتصف"
+          }
+        },
+        {
+          "v": 7,
+          "label": "7"
+        }
+      ],
+      "caption": {
+        "en": "Halfway between 1 and 7 is their average, 4. In two dimensions we do this for x and y separately.",
+        "ar": "منتصف المسافة بين ١ و٧ هو متوسطهما ٤. وفي بُعدين نفعل ذلك لـ x و y كلاً على حدة."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Question",
+          "ar": "السؤال"
+        },
+        {
+          "en": "Idea",
+          "ar": "الفكرة"
+        },
+        {
+          "en": "Answer",
+          "ar": "الإجابة"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "halfway point",
+            "ar": "نقطة المنتصف"
+          },
+          {
+            "en": "average the coordinates",
+            "ar": "متوسط الإحداثيات"
+          },
+          "(4, 6)"
+        ],
+        [
+          {
+            "en": "straight-line distance",
+            "ar": "المسافة المستقيمة"
+          },
+          {
+            "en": "Pythagoras on 6 across, 8 up",
+            "ar": "فيثاغورس على ٦ أفقياً و٨ رأسياً"
+          },
+          "10"
+        ],
+        [
+          {
+            "en": "steepness",
+            "ar": "الانحدار"
+          },
+          {
+            "en": "rise ÷ run = 8 ÷ 6",
+            "ar": "الارتفاع ÷ الامتداد = ٨ ÷ ٦"
+          },
+          "$[[4|3]]$"
+        ]
+      ],
+      "caption": {
+        "en": "Coordinates turn geometric questions into arithmetic.",
+        "ar": "الإحداثيات تحوّل الأسئلة الهندسية إلى حساب."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Once every point has an address $(x, y)$, questions about shapes become questions about numbers. Midpoints, distances, slopes, lines and circles can all be computed with formulas, and that is how maps, games and design software work.",
+        "ar": "بمجرد أن يصبح لكل نقطة عنوان $(x, y)$ تتحول الأسئلة عن الأشكال إلى أسئلة عن الأعداد. فنقاط المنتصف والمسافات والميول والمستقيمات والدوائر كلها تُحسب بصيغ، وهكذا تعمل الخرائط والألعاب وبرامج التصميم."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "An address for every point",
+        "ar": "عنوان لكل نقطة"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "On a city grid you can say \"3 blocks east, 2 blocks north\". The plane works the same way: choose a starting point (the origin) and two perpendicular directions, and every point gets an address $(x, y)$.",
+        "ar": "في شبكة شوارع مدينة يمكنك أن تقول «٣ شوارع شرقاً وشارعان شمالاً». والمستوى يعمل بالطريقة نفسها: نختار نقطة بداية (الأصل) واتجاهين متعامدين، فتحصل كل نقطة على عنوان $(x, y)$."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "For points $(x_1, y_1)$ and $(x_2, y_2)$: the midpoint is the average of the coordinates, the distance comes from Pythagoras, and the gradient (slope) is rise ÷ run.",
+        "ar": "للنقطتين $(x_1, y_1)$ و $(x_2, y_2)$: نقطة المنتصف هي متوسط الإحداثيات، والمسافة من نظرية فيثاغورس، والميل هو التغير الرأسي ÷ التغير الأفقي."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "M = ([[x₁ + x₂|2]], [[y₁ + y₂|2]])      d = √((x₂ − x₁)² + (y₂ − y₁)²)      m = [[y₂ − y₁|x₂ − x₁]]"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "A circle with centre $(a, b)$ and radius $r$ is every point at distance $r$ from the centre. Writing that distance condition with the formula and squaring gives $(x − a)^2 + (y − b)^2 = r^2$: a geometric shape becomes an equation.",
+        "ar": "الدائرة التي مركزها $(a, b)$ ونصف قطرها $r$ هي كل النقاط التي تبعد $r$ عن المركز. وكتابة شرط المسافة هذا بالصيغة وتربيعه يعطي $(x − a)^2 + (y − b)^2 = r^2$: فيصبح الشكل الهندسي معادلة."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        6
+      ],
+      "yr": [
+        0,
+        5
+      ],
+      "xstep": 1,
+      "ystep": 1,
+      "curves": [
+        {
+          "f": "1+0.75*(x-1)",
+          "color": "#6366f1",
+          "label": {
+            "en": "slope = 3/4",
+            "ar": "الميل = 3/4"
+          },
+          "lx": 5.4
+        }
+      ],
+      "points": [
+        {
+          "x": 1,
+          "y": 1,
+          "label": "A(1, 1)",
+          "dy": 18
+        },
+        {
+          "x": 5,
+          "y": 4,
+          "label": "B(5, 4)",
+          "dx": -60
+        },
+        {
+          "x": 5,
+          "y": 1,
+          "label": {
+            "en": "run 4, rise 3",
+            "ar": "أفقي 4، رأسي 3"
+          },
+          "color": "#0d9488",
+          "dy": 18,
+          "dx": -40
+        }
+      ],
+      "caption": {
+        "en": "Between two points draw the right triangle: across 4, up 3. The slope is $[[3|4]]$ and the distance is the hypotenuse $√(3^2 + 4^2) = 5$.",
+        "ar": "بين نقطتين ارسم المثلث القائم: 4 أفقياً و3 رأسياً. الميل $[[3|4]]$ والمسافة هي الوتر $√(3^2 + 4^2) = 5$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "pythag",
+      "a": 3,
+      "b": 4,
+      "la": {
+        "en": "rise",
+        "ar": "رأسي"
+      },
+      "lb": {
+        "en": "run",
+        "ar": "أفقي"
+      },
+      "lc": "d",
+      "dur": 2600,
+      "caption": {
+        "en": "The distance formula is Pythagoras on the grid: $d^2 = 3^2 + 4^2$.",
+        "ar": "صيغة المسافة هي فيثاغورس على الشبكة: $d^2 = 3^2 + 4^2$."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "From $A(1, 2)$ to $B(5, 10)$",
+        "ar": "من $A(1, 2)$ إلى $B(5, 10)$"
+      },
+      "steps": [
+        {
+          "en": "Midpoint $(3, 6)$.",
+          "ar": "نقطة المنتصف $(3, 6)$."
+        },
+        {
+          "en": "Gradient $= [[10 − 2|5 − 1]] = 2$, so the line is $y − 2 = 2(x − 1)$, i.e. $y = 2x$.",
+          "ar": "الميل $= [[10 − 2|5 − 1]] = 2$، فمعادلة المستقيم $y − 2 = 2(x − 1)$، أي $y = 2x$."
+        },
+        {
+          "en": "Distance $= √(16 + 64) = √80 ≈ 8.94$.",
+          "ar": "المسافة $= √(16 + 64) = √80 ≈ 8.94$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Gradient $= [[x_2 − x_1|y_2 − y_1]]$",
+        "ar": "الميل $= [[x_2 − x_1|y_2 − y_1]]$"
+      },
+      "right": {
+        "en": "Gradient $= [[y_2 − y_1|x_2 − x_1]]$ (rise over run)",
+        "ar": "الميل $= [[y_2 − y_1|x_2 − x_1]]$ (الصعود على الامتداد)"
+      },
+      "why": {
+        "en": "Steepness compares vertical change to horizontal change.",
+        "ar": "الانحدار يقارن التغير الرأسي بالتغير الأفقي."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Maps and GPS",
+            "ar": "الخرائط ونظام تحديد المواقع"
+          },
+          "text": {
+            "en": "Locations are coordinates; distances and directions are computed from them.",
+            "ar": "المواقع إحداثيات، والمسافات والاتجاهات تُحسب منها."
+          }
+        },
+        {
+          "title": {
+            "en": "Screens",
+            "ar": "الشاشات"
+          },
+          "text": {
+            "en": "Every pixel has coordinates; drawing software uses these formulas constantly.",
+            "ar": "لكل بكسل إحداثيات، وتستخدم برامج الرسم هذه الصيغ باستمرار."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "René Descartes (La Géométrie, 1637) and Pierre de Fermat independently developed the idea of describing curves by equations. Omar Khayyam had earlier combined algebra and geometry when solving cubic equations with conic sections.",
+        "ar": "طوّر رينيه ديكارت (كتاب «الهندسة»، ١٦٣٧) وبيير دي فيرما كلٌّ على حدة فكرة وصف المنحنيات بالمعادلات. وكان عمر الخيام قد جمع قبلهما بين الجبر والهندسة في حل المعادلات التكعيبية بالقطوع المخروطية."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Maps and GPS",
+        "ar": "الخرائط ونظام تحديد المواقع"
+      },
+      "searchText": {
+        "en": "Coordinates, Pythagoras and triangles turn signals into \"you are here\".",
+        "ar": "الإحداثيات وفيثاغورس والمثلثات تحوّل الإشارات إلى «أنت هنا»."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "A map app knows you walked **3 km east** and then **4 km north**. How far are you from the start in a straight line? The two walks are at right angles, so the answer comes from **Pythagoras**.",
+        "ar": "يعرف تطبيق الخرائط أنك مشيت **٣ كم شرقاً** ثم **٤ كم شمالاً**. كم تبعد عن نقطة البداية في خط مستقيم؟ المسيران متعامدان، لذا تأتي الإجابة من **نظرية فيثاغورس**."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 7,
+      "items": [
+        {
+          "label": {
+            "en": "east",
+            "ar": "شرقاً"
+          },
+          "value": 3,
+          "color": "#2563eb"
+        },
+        {
+          "label": {
+            "en": "north",
+            "ar": "شمالاً"
+          },
+          "value": 4,
+          "color": "#0d9488"
+        },
+        {
+          "label": {
+            "en": "walked in total",
+            "ar": "المشي الكلي"
+          },
+          "value": 7,
+          "color": "#94a3b8"
+        },
+        {
+          "label": {
+            "en": "straight line",
+            "ar": "الخط المستقيم"
+          },
+          "value": 5,
+          "color": "#e11d48"
+        }
+      ],
+      "caption": {
+        "en": "$√(3² + 4²) = 5$ km: a straight path saves 2 km.",
+        "ar": "$√(3² + 4²) = 5$ كم: الطريق المستقيم يوفّر ٢ كم."
+      }
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "Coordinates give every place an address $(x, y)$.",
+          "ar": "الإحداثيات تعطي كل مكان عنواناً $(x, y)$."
+        },
+        {
+          "en": "Distance $= √(Δx² + Δy²)$.",
+          "ar": "المسافة $= √(Δx² + Δy²)$."
+        },
+        {
+          "en": "GPS finds you by combining distances to several satellites.",
+          "ar": "يحدد نظام GPS موقعك بدمج المسافات إلى عدة أقمار صناعية."
+        }
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "From (1, 2) to (7, 10)",
+        "ar": "من (1, 2) إلى (7, 10)"
+      },
+      "steps": [
+        {
+          "en": "$Δx = 6$, $Δy = 8$.",
+          "ar": "$Δx = 6$ و $Δy = 8$."
+        },
+        {
+          "en": "Distance $= √(36 + 64) = 10$.",
+          "ar": "المسافة $= √(36 + 64) = 10$."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "worked-right-triangle",
+      "run": 6,
+      "rise": 8,
+      "diagonal": "10",
+      "caption": {
+        "en": "The horizontal and vertical displacements are 6 and 8. The direct route is 10 units.",
+        "ar": "الإزاحتان الأفقية والرأسية هما ٦ و٨. المسار المباشر طوله ١٠ وحدات."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What is the gradient of the line through $(0, 4)$ and $(2, 0)$?",
+        "ar": "ما ميل المستقيم المار بالنقطتين $(0, 4)$ و $(2, 0)$؟"
+      },
+      "options": [
+        "$−2$",
+        "$2$",
+        "$−[[1|2]]$",
+        "$4$"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "$m = [[0 − 4|2 − 0]] = −2$: the line goes down as $x$ increases.",
+        "ar": "$m = [[0 − 4|2 − 0]] = −2$: المستقيم ينحدر كلما زادت $x$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find the distance between $(−1, 1)$ and $(2, 5)$.",
+        "ar": "أوجد المسافة بين $(−1, 1)$ و $(2, 5)$."
+      },
+      "answer": 5,
+      "tol": 0,
+      "solution": {
+        "en": "$√(3^2 + 4^2) = √25 = 5$.",
+        "ar": "$√(3^2 + 4^2) = √25 = 5$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find the x-coordinate of the midpoint from $(−2,4)$ to $(8,6)$.",
+        "ar": "أوجد الإحداثي السيني لمنتصف القطعة من $(−2,4)$ إلى $(8,6)$."
+      },
+      "answer": 3,
+      "tol": 0,
+      "solution": {
+        "en": "Average the x-coordinates: $(−2+8)/2=3$.",
+        "ar": "احسب متوسط الإحداثيين السينيين: $(−2+8)/2=3$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Coordinates give every point an address.",
+          "ar": "الإحداثيات تعطي كل نقطة عنواناً."
+        },
+        {
+          "en": "Midpoint: average; distance: Pythagoras; gradient: rise ÷ run.",
+          "ar": "المنتصف: المتوسط؛ المسافة: فيثاغورس؛ الميل: الصعود ÷ الامتداد."
+        },
+        {
+          "en": "Shapes become equations, e.g. $(x − a)^2 + (y − b)^2 = r^2$.",
+          "ar": "الأشكال تصبح معادلات، مثل $(x − a)^2 + (y − b)^2 = r^2$."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, College Algebra 2e, Section 2.1: The Rectangular Coordinate Systems and Graphs",
+      "url": "https://openstax.org/books/college-algebra-2e/pages/2-1-the-rectangular-coordinate-systems-and-graphs",
+      "note": {
+        "en": "distance and midpoint formulas",
+        "ar": "صيغتا المسافة ونقطة المنتصف"
+      }
+    },
+    {
+      "title": "OpenStax, Elementary Algebra 2e, Section 4.4: Understand Slope of a Line",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/4-4-understand-slope-of-a-line",
+      "note": {
+        "en": "slope as rise over run",
+        "ar": "الميل بوصفه الارتفاع على الامتداد"
+      }
+    },
+    {
+      "title": "MacTutor: René Descartes",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Descartes/",
+      "note": {
+        "en": "the birth of coordinate geometry",
+        "ar": "نشأة الهندسة التحليلية"
+      }
+    },
+    {
+      "title": "Desmos graphing calculator",
+      "url": "https://www.desmos.com/",
+      "note": {
+        "en": "graph the functions yourself and move the sliders",
+        "ar": "ارسم الدوال بنفسك وحرّك المؤشرات"
+      }
+    },
+    {
+      "title": "GeoGebra Materials (also in Arabic)",
+      "url": "https://www.geogebra.org/materials",
+      "note": {
+        "en": "interactive geometry applets",
+        "ar": "تطبيقات هندسية تفاعلية"
+      }
+    }
+  ],
+  "definition": {
+    "en": "Coordinate geometry uses numbers to locate points and equations to describe shapes. In the plane, $(x,y)$ records horizontal and vertical position.",
+    "ar": "الهندسة الإحداثية تستخدم الأعداد لتحديد النقاط والمعادلات لوصف الأشكال. في المستوى، يحدّد الزوج $(x,y)$ الموضع الأفقي والرأسي."
+  }
+}

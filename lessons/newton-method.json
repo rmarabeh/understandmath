@@ -1,0 +1,382 @@
+{
+  "slug": "newton-method",
+  "difficulty": "advanced",
+  "topic": 12,
+  "prereq": [
+    "derivatives",
+    "bisection-method"
+  ],
+  "related": [
+    "numerical-methods",
+    "optimization"
+  ],
+  "title": {
+    "en": "Newton's method",
+    "ar": "طريقة نيوتن"
+  },
+  "question": {
+    "en": "How does a calculator find √2 to many digits in just a few steps?",
+    "ar": "كيف تجد الآلة الحاسبة √2 بأرقام كثيرة في خطوات قليلة فقط؟"
+  },
+  "objectives": [
+    {
+      "en": "Use the tangent line to improve a guess for a root.",
+      "ar": "استخدام المماس لتحسين تخمين الجذر."
+    },
+    {
+      "en": "Apply the formula $x_{n+1} = x_n − [[f(x_n)|f′(x_n)]]$.",
+      "ar": "تطبيق الصيغة $x_{n+1} = x_n − [[f(x_n)|f′(x_n)]]$."
+    },
+    {
+      "en": "See why it is fast, and when it can fail.",
+      "ar": "فهم لماذا هي سريعة، ومتى يمكن أن تفشل."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Inside the √ button",
+        "ar": "داخل زر الجذر"
+      },
+      "text": {
+        "en": "Press √2 on a calculator and 1.41421356 appears instantly. The calculator does not \"know\" the answer: it starts with a guess and improves it with a clever rule. Starting from the poor guess 2.5, four steps already give 1.4142136, correct to 7 digits.",
+        "ar": "اضغط √2 على الآلة الحاسبة فيظهر 1.41421356 فوراً. الآلة لا «تعرف» الإجابة: إنها تبدأ بتخمين وتحسّنه بقاعدة ذكية. وانطلاقاً من التخمين الضعيف 2.5 تعطي أربع خطوات فقط 1.4142136، صحيحة لسبعة أرقام."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🧮",
+          "label": {
+            "en": "Calculator starts here",
+            "ar": "تبدأ الآلة الحاسبة هنا"
+          },
+          "value": "2.5"
+        },
+        {
+          "icon": "↻",
+          "label": {
+            "en": "Improve each guess",
+            "ar": "حسّن كل تخمين"
+          },
+          "value": ""
+        },
+        {
+          "icon": "🎯",
+          "label": {
+            "en": "Approaches the answer",
+            "ar": "يقترب من الناتج"
+          },
+          "value": "√2"
+        }
+      ],
+      "caption": {
+        "en": "Calculator starts here (2.5), Improve each guess, Approaches the answer (√2).",
+        "ar": "تبدأ الآلة الحاسبة هنا (2.5)، حسّن كل تخمين، يقترب من الناتج (√2)."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "newtonwidget"
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Step",
+          "ar": "الخطوة"
+        },
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Guess",
+            "ar": "التخمين"
+          },
+          "2.5",
+          "1.65",
+          "1.43106",
+          "1.414314",
+          "1.4142136"
+        ],
+        [
+          {
+            "en": "Correct decimal places",
+            "ar": "المنازل العشرية الصحيحة"
+          },
+          "0",
+          "0",
+          "1",
+          "3",
+          "7"
+        ]
+      ],
+      "caption": {
+        "en": "Close to the root, the number of correct decimal places roughly doubles every step.",
+        "ar": "قرب الجذر يتضاعف عدد المنازل العشرية الصحيحة تقريباً في كل خطوة."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The rule: at your current guess, draw the **tangent line** to the graph of $f(x) = x^2 − 2$ and slide down it to where it hits the x-axis. Close to the root the curve looks almost straight, so the tangent lands very close to the real crossing. Step through it below.",
+        "ar": "القاعدة: عند تخمينك الحالي ارسم **المماس** لمنحنى $f(x) = x^2 − 2$، وانزلق عليه حتى يقطع محور السينات. قرب الجذر يبدو المنحنى شبه مستقيم، لذا يقع المماس قريباً جداً من نقطة القطع الحقيقية. تتبّع ذلك خطوة بخطوة أدناه."
+      }
+    },
+    {
+      "t": "key",
+      "text": {
+        "en": "Follow the tangent down to the axis; that is your next, better guess.",
+        "ar": "اتبع المماس نزولاً إلى المحور؛ تلك نقطة تخمينك التالي الأفضل."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "**Newton's method**: starting from $x_0$, repeat $x_{n+1} = x_n − [[f(x_n)|f′(x_n)]]$. Each new guess is where the tangent at $(x_n, f(x_n))$ crosses the x-axis.",
+        "ar": "**طريقة نيوتن**: انطلاقاً من $x_0$ كرّر $x_{n+1} = x_n − [[f(x_n)|f′(x_n)]]$. كل تخمين جديد هو نقطة قطع المماس عند $(x_n, f(x_n))$ لمحور السينات."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "xₙ₊₁ = xₙ − [[f(xₙ)|f′(xₙ)]]        for √2:  xₙ₊₁ = [[1|2]](xₙ + [[2|xₙ]])"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "The tangent at $x_n$ is $y = f(x_n) + f′(x_n)(x − x_n)$. Setting $y = 0$ and solving for $x$ gives exactly the formula. Near the root the error is roughly squared at each step (an error of 0.01 becomes about 0.0001), which is why the correct digits double. For $x^2 − 2$ the formula simplifies to \"average $x$ and $2/x$\", the ancient Babylonian method.",
+        "ar": "المماس عند $x_n$ هو $y = f(x_n) + f′(x_n)(x − x_n)$. وبوضع $y = 0$ وحل المعادلة لإيجاد $x$ نحصل على الصيغة تماماً. وقرب الجذر يُربَّع الخطأ تقريباً في كل خطوة (خطأ 0.01 يصبح نحو 0.0001)، ولهذا تتضاعف الأرقام الصحيحة. وللدالة $x^2 − 2$ تُبسَّط الصيغة إلى «متوسط $x$ و $2/x$»، وهي الطريقة البابلية القديمة."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 7,
+      "items": [
+        {
+          "label": {
+            "en": "step 1",
+            "ar": "الخطوة ١"
+          },
+          "value": 0
+        },
+        {
+          "label": {
+            "en": "step 2",
+            "ar": "الخطوة ٢"
+          },
+          "value": 1
+        },
+        {
+          "label": {
+            "en": "step 3",
+            "ar": "الخطوة ٣"
+          },
+          "value": 3
+        },
+        {
+          "label": {
+            "en": "step 4",
+            "ar": "الخطوة ٤"
+          },
+          "value": 7,
+          "color": "#059669"
+        }
+      ],
+      "caption": {
+        "en": "Correct decimal places after each Newton step for √2 (starting at 2.5).",
+        "ar": "المنازل العشرية الصحيحة بعد كل خطوة من خطوات نيوتن لـ √2 (بدءاً من 2.5)."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "One step for $x^3 − 5 = 0$ from $x_0 = 2$",
+        "ar": "خطوة واحدة للمعادلة $x^3 − 5 = 0$ من $x_0 = 2$"
+      },
+      "steps": [
+        {
+          "en": "$f(2) = 3$, $f′(x) = 3x^2$ so $f′(2) = 12$.",
+          "ar": "$f(2) = 3$، و $f′(x) = 3x^2$ إذن $f′(2) = 12$."
+        },
+        {
+          "en": "$x_1 = 2 − [[3|12]] = 1.75$ (true value $∛5 ≈ 1.70998$).",
+          "ar": "$x_1 = 2 − [[3|12]] = 1.75$ (القيمة الحقيقية $∛5 ≈ 1.70998$)."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Newton's method always works.",
+        "ar": "طريقة نيوتن تنجح دائماً."
+      },
+      "right": {
+        "en": "It can fail if $f′(x_n) = 0$ (a flat tangent never meets the axis) or if the start is far from the root.",
+        "ar": "قد تفشل إذا كان $f′(x_n) = 0$ (المماس الأفقي لا يقطع المحور أبداً) أو إذا كانت البداية بعيدة عن الجذر."
+      },
+      "why": {
+        "en": "That is why software often starts with a few safe bisection steps, then switches to Newton.",
+        "ar": "لهذا تبدأ البرامج غالباً بخطوات تنصيف آمنة قليلة، ثم تنتقل إلى طريقة نيوتن."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Calculators and computers",
+            "ar": "الآلات الحاسبة والحواسيب"
+          },
+          "text": {
+            "en": "Square roots, divisions and many functions are computed with Newton-type steps.",
+            "ar": "تُحسب الجذور والقسمة ودوال كثيرة بخطوات من نوع نيوتن."
+          }
+        },
+        {
+          "title": {
+            "en": "GPS",
+            "ar": "نظام GPS"
+          },
+          "text": {
+            "en": "Receivers solve their position equations iteratively with Newton's method.",
+            "ar": "تحل أجهزة الاستقبال معادلات موقعها تكرارياً بطريقة نيوتن."
+          }
+        },
+        {
+          "title": {
+            "en": "Machine learning",
+            "ar": "تعلّم الآلة"
+          },
+          "text": {
+            "en": "Newton-like methods find the best parameters of some models.",
+            "ar": "طرق شبيهة بطريقة نيوتن تجد أفضل معاملات لبعض النماذج."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Isaac Newton described a version of the method around 1669 for polynomials, and Joseph Raphson published a simpler, iterative form in 1690, which is why it is often called the Newton–Raphson method. The square-root case was known to Babylonian mathematicians.",
+        "ar": "وصف إسحاق نيوتن صيغة من الطريقة نحو عام ١٦٦٩ لكثيرات الحدود، ونشر جوزيف رافسون صيغة تكرارية أبسط عام ١٦٩٠، ولهذا تُسمى غالباً طريقة نيوتن–رافسون. وكانت حالة الجذر التربيعي معروفة لدى الرياضيين البابليين."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Using $x_{n+1} = [[1|2]](x_n + [[2|x_n]])$ from $x_0 = 2$, what is $x_1$?",
+        "ar": "باستخدام $x_{n+1} = [[1|2]](x_n + [[2|x_n]])$ من $x_0 = 2$، ما قيمة $x_1$؟"
+      },
+      "options": [
+        "1.5",
+        "1.25",
+        "2",
+        "1.414"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "$[[1|2]](2 + 1) = 1.5$.",
+        "ar": "$[[1|2]](2 + 1) = 1.5$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "For $f(x) = x^2 − 9$ and $x_0 = 4$, find $x_1$ (3 decimals).",
+        "ar": "للدالة $f(x) = x^2 − 9$ و $x_0 = 4$، أوجد $x_1$ (ثلاث منازل عشرية)."
+      },
+      "answer": 3.125,
+      "tol": 0.0005,
+      "solution": {
+        "en": "$4 − [[16 − 9|8]] = 4 − 0.875 = 3.125$.",
+        "ar": "$4 − [[16 − 9|8]] = 4 − 0.875 = 3.125$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "For $f(x)=x²−4$, use $x=2$. By how much does the next Newton step change x?",
+        "ar": "للدالة $f(x)=x²−4$، استخدم $x=2$. بمقدار كم تتغيّر x في خطوة نيوتن التالية؟"
+      },
+      "answer": 0,
+      "tol": 0,
+      "solution": {
+        "en": "The function is already zero and the derivative is nonzero, so the correction is zero.",
+        "ar": "الدالة تساوي صفراً فعلاً والمشتقة غير صفرية، لذلك التصحيح صفر."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Slide down the tangent to the axis to get the next guess.",
+          "ar": "انزلق على المماس حتى المحور لتحصل على التخمين التالي."
+        },
+        {
+          "en": "$x_{n+1} = x_n − f(x_n)/f′(x_n)$: digits roughly double each step.",
+          "ar": "$x_{n+1} = x_n − f(x_n)/f′(x_n)$: الأرقام تتضاعف تقريباً في كل خطوة."
+        },
+        {
+          "en": "Fast but needs a good start and a non-zero derivative.",
+          "ar": "سريعة لكنها تحتاج إلى بداية جيدة ومشتقة غير صفرية."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "GeoGebra: Newton-Raphson Method",
+      "url": "https://www.geogebra.org/m/ctz5hr9y",
+      "note": {
+        "en": "drag the starting point and watch the tangents",
+        "ar": "اسحب نقطة البداية وراقب المماسات"
+      }
+    },
+    {
+      "title": "OpenStax, Calculus Volume 1, Section 4.9: Newton's Method",
+      "url": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "note": {
+        "en": "the method, examples and failures",
+        "ar": "الطريقة وأمثلتها وحالات فشلها"
+      }
+    },
+    {
+      "title": "Active Calculus (open textbook)",
+      "url": "https://activecalculus.org/",
+      "note": {
+        "en": "discovery activities on linear approximation",
+        "ar": "أنشطة استكشافية في التقريب الخطي"
+      }
+    },
+    {
+      "title": "MacTutor: Isaac Newton",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Newton/",
+      "note": {
+        "en": "life and work",
+        "ar": "السيرة والأعمال"
+      }
+    }
+  ],
+  "definition": {
+    "en": "Newton’s method estimates a root by drawing a tangent at the current guess and using where it crosses the horizontal axis as the next guess.",
+    "ar": "طريقة نيوتن تقرّب الجذر برسم المماس عند التخمين الحالي واستخدام نقطة قطعه للمحور الأفقي لتحديد التخمين التالي."
+  }
+}

@@ -1,0 +1,392 @@
+{
+  "slug": "complementary-supplementary",
+  "difficulty": "foundation",
+  "topic": 2,
+  "prereq": [
+    "angles-triangles"
+  ],
+  "related": [
+    "right-triangle-ratios",
+    "coterminal-angles"
+  ],
+  "title": {
+    "en": "Complementary and supplementary angles",
+    "ar": "الزوايا المتتامة والمتكاملة"
+  },
+  "question": {
+    "en": "When two angles fit together to make a corner or a straight line, how can knowing one tell you the other?",
+    "ar": "عندما تتجاور زاويتان لتكوّنا ركناً أو خطاً مستقيماً، كيف تعرف إحداهما من الأخرى؟"
+  },
+  "objectives": [
+    {
+      "en": "Recognise complementary (sum 90°) and supplementary (sum 180°) angles.",
+      "ar": "تمييز الزوايا المتتامة (مجموعها 90°) والمتكاملة (مجموعها 180°)."
+    },
+    {
+      "en": "Find a missing angle from its partner.",
+      "ar": "إيجاد زاوية مجهولة من شريكتها."
+    },
+    {
+      "en": "Use the idea in triangles, ramps and folding.",
+      "ar": "استخدام الفكرة في المثلثات والمنحدرات والطي."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "practical",
+      "id": "ladder-angle"
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "A ladder against a wall",
+        "ar": "سلّم مستند إلى جدار"
+      },
+      "text": {
+        "en": "A ladder leans against a wall and makes a 70° angle with the ground. The wall meets the ground at a right angle (90°), so the angle between the ladder and the wall must make up the rest: $90° − 70° = 20°$. Two angles that together make a right angle are **complementary**.",
+        "ar": "يستند سلّم إلى جدار ويصنع زاوية 70° مع الأرض. الجدار يلتقي بالأرض بزاوية قائمة (90°)، لذا يجب أن تكمل الزاوية بين السلّم والجدار الباقي: $90° − 70° = 20°$. والزاويتان اللتان تكوّنان معاً زاوية قائمة **متتامتان**."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "complwidget"
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Angle with the ground",
+          "ar": "الزاوية مع الأرض"
+        },
+        "50°",
+        "60°",
+        "70°",
+        "80°"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Angle with the wall",
+            "ar": "الزاوية مع الجدار"
+          },
+          "40°",
+          "30°",
+          "20°",
+          "10°"
+        ],
+        [
+          {
+            "en": "Sum",
+            "ar": "المجموع"
+          },
+          "90°",
+          "90°",
+          "90°",
+          "90°"
+        ]
+      ],
+      "caption": {
+        "en": "However steep the ladder, the two angles always add up to 90°.",
+        "ar": "مهما كان ميل السلّم، فإن مجموع الزاويتين دائماً 90°."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The same happens on a straight line: a door opened 120° from a straight wall leaves $180° − 120° = 60°$ on the other side. Angles that together make a straight line are **supplementary**. Move the slider and press sweep: one angle grows, its partner shrinks, the total never changes.",
+        "ar": "ويحدث الشيء نفسه على خط مستقيم: باب مفتوح 120° عن جدار مستقيم يترك $180° − 120° = 60°$ في الجهة الأخرى. والزاويتان اللتان تكوّنان معاً خطاً مستقيماً **متكاملتان**. حرّك المؤشر واضغط الزر: تكبر زاوية وتصغر شريكتها، والمجموع لا يتغير أبداً."
+      }
+    },
+    {
+      "t": "key",
+      "text": {
+        "en": "Complementary: sum 90° (a corner). Supplementary: sum 180° (a straight line).",
+        "ar": "المتتامتان: المجموع 90° (ركن). المتكاملتان: المجموع 180° (خط مستقيم)."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "Angles $A$ and $B$ are **complementary** if $A + B = 90°$, and **supplementary** if $A + B = 180°$. They do not have to be next to each other.",
+        "ar": "تكون الزاويتان $A$ و $B$ **متتامتين** إذا كان $A + B = 90°$، و**متكاملتين** إذا كان $A + B = 180°$، ولا يلزم أن تكونا متجاورتين."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 180,
+      "items": [
+        {
+          "label": {
+            "en": "35° + 55°",
+            "ar": "35° + 55°"
+          },
+          "value": 90,
+          "text": "90°",
+          "color": "#6366f1"
+        },
+        {
+          "label": {
+            "en": "125° + 55°",
+            "ar": "125° + 55°"
+          },
+          "value": 180,
+          "text": "180°",
+          "color": "#f59e0b"
+        }
+      ],
+      "caption": {
+        "en": "Complementary angles fill a right angle (90°); supplementary angles fill a straight line (180°).",
+        "ar": "الزاويتان المتتامتان تملآن زاوية قائمة (90°)، والمتكاملتان تملآن خطاً مستقيماً (180°)."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "complement of A = 90° − A        supplement of A = 180° − A"
+    },
+    {
+      "t": "visual",
+      "kind": "barmodel",
+      "total": 90,
+      "parts": 9,
+      "shade": 7,
+      "partLabel": "10°",
+      "totalLabel": "90°",
+      "shadeLabel": "70° + 20° = 90°",
+      "color": "#6366f1",
+      "caption": {
+        "en": "A right angle cut into 70° and its complement 20°.",
+        "ar": "زاوية قائمة مقسومة إلى 70° ومتممتها 20°."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "barmodel",
+      "total": 180,
+      "parts": 6,
+      "shade": 4,
+      "partLabel": "30°",
+      "totalLabel": "180°",
+      "shadeLabel": "120° + 60° = 180°",
+      "color": "#f59e0b",
+      "caption": {
+        "en": "A straight angle cut into 120° and its supplement 60°.",
+        "ar": "زاوية مستقيمة مقسومة إلى 120° ومكملتها 60°."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "A full corner (the angle between a wall and the floor) is 90°, and a straight line is half a turn, 180°. If one piece of the corner or line is known, the other piece is simply what is left. In a right triangle the two acute angles are complementary, because all three angles add to 180° and one of them is 90°.",
+        "ar": "الركن الكامل (الزاوية بين الجدار والأرض) 90°، والخط المستقيم نصف دورة، أي 180°. فإذا عُرف جزء من الركن أو الخط فالجزء الآخر هو ببساطة ما تبقى. وفي المثلث القائم تكون الزاويتان الحادتان متتامتين، لأن مجموع الزوايا الثلاث 180° وإحداها 90°."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Find both partners of 35°",
+        "ar": "أوجد شريكتي الزاوية 35°"
+      },
+      "steps": [
+        {
+          "en": "Complement: $90° − 35° = 55°$.",
+          "ar": "المتممة: $90° − 35° = 55°$."
+        },
+        {
+          "en": "Supplement: $180° − 35° = 145°$. Notice the supplement is always 90° more than the complement.",
+          "ar": "المكملة: $180° − 35° = 145°$. لاحظ أن المكملة تزيد دائماً 90° على المتممة."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Two supplementary angles, one is twice the other",
+        "ar": "زاويتان متكاملتان إحداهما ضعف الأخرى"
+      },
+      "steps": [
+        {
+          "en": "Call them $x$ and $2x$: $x + 2x = 180°$.",
+          "ar": "لنسمّهما $x$ و $2x$: $x + 2x = 180°$."
+        },
+        {
+          "en": "$3x = 180°$, so $x = 60°$ and the other is $120°$.",
+          "ar": "$3x = 180°$، إذن $x = 60°$ والأخرى $120°$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "tip",
+      "text": {
+        "en": "Memory aid: **C**omplementary comes before **S**upplementary in the alphabet, and 90 comes before 180.",
+        "ar": "للتذكّر: المتتامة تكمل **الركن** (90°)، والمتكاملة تكمل **الخط المستقيم** (180°)."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "The complement of 120° is −30°.",
+        "ar": "متممة الزاوية 120° هي −30°."
+      },
+      "right": {
+        "en": "An angle bigger than 90° has no complement (among positive angles); its supplement is 60°.",
+        "ar": "الزاوية الأكبر من 90° ليس لها متممة (بين الزوايا الموجبة)، ومكملتها 60°."
+      },
+      "why": {
+        "en": "Complementary angles must fit inside a right angle.",
+        "ar": "الزاويتان المتتامتان يجب أن تتسعا داخل زاوية قائمة."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Carpentry",
+            "ar": "النجارة"
+          },
+          "text": {
+            "en": "A picture frame corner is made from two 45° cuts: complementary angles.",
+            "ar": "ركن إطار الصورة مصنوع من قطعين بزاوية 45°: زاويتان متتامتان."
+          }
+        },
+        {
+          "title": {
+            "en": "Roads and ramps",
+            "ar": "الطرق والمنحدرات"
+          },
+          "text": {
+            "en": "A ramp rising at 5° makes an 85° angle with a vertical wall.",
+            "ar": "منحدر يرتفع بزاوية 5° يصنع زاوية 85° مع جدار رأسي."
+          }
+        },
+        {
+          "title": {
+            "en": "Light and mirrors",
+            "ar": "الضوء والمرايا"
+          },
+          "text": {
+            "en": "Angles measured from a mirror and from its perpendicular are complementary.",
+            "ar": "الزاويتان المقيستان من المرآة ومن العمودي عليها متتامتان."
+          }
+        }
+      ]
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What is the supplement of 47°?",
+        "ar": "ما مكملة الزاوية 47°؟"
+      },
+      "options": [
+        "133°",
+        "43°",
+        "313°",
+        "53°"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "$180° − 47° = 133°$. (43° is the complement.)",
+        "ar": "$180° − 47° = 133°$. (أما 43° فهي المتممة.)"
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "In a right triangle one acute angle is 28°. What is the other acute angle (degrees)?",
+        "ar": "في مثلث قائم إحدى الزاويتين الحادتين 28°. ما الزاوية الحادة الأخرى (بالدرجات)؟"
+      },
+      "answer": 62,
+      "tol": 0,
+      "solution": {
+        "en": "They are complementary: $90° − 28° = 62°$.",
+        "ar": "هما متتامتان: $90° − 28° = 62°$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Two equal angles are complementary. How many degrees is each?",
+        "ar": "زاويتان متساويتان ومتتامتان. كم درجة قياس كلّ منهما؟"
+      },
+      "answer": 45,
+      "tol": 0,
+      "solution": {
+        "en": "Their sum is 90°, so divide by two.",
+        "ar": "مجموعهما ٩٠° فنقسم على اثنين."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Complementary angles add to 90°; supplementary angles add to 180°.",
+          "ar": "الزاويتان المتتامتان مجموعهما 90°، والمتكاملتان مجموعهما 180°."
+        },
+        {
+          "en": "Partner = 90° − A or 180° − A.",
+          "ar": "الشريكة = 90° − A أو 180° − A."
+        },
+        {
+          "en": "The two acute angles of a right triangle are complementary.",
+          "ar": "الزاويتان الحادتان في المثلث القائم متتامتان."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "GeoGebra: Complementary & Supplementary Angles",
+      "url": "https://www.geogebra.org/m/mdezn2tz",
+      "note": {
+        "en": "drag the angle and watch the partner change",
+        "ar": "اسحب الزاوية وراقب تغيّر شريكتها"
+      }
+    },
+    {
+      "title": "GeoGebra: Exploring Supplementary and Complementary Angles",
+      "url": "https://www.geogebra.org/m/nzahhu7z",
+      "note": {
+        "en": "interactive exploration",
+        "ar": "استكشاف تفاعلي"
+      }
+    },
+    {
+      "title": "Math is Fun: Complementary Angles",
+      "url": "https://www.mathsisfun.com/geometry/complementary-angles.html",
+      "note": {
+        "en": "pictures and examples",
+        "ar": "صور وأمثلة"
+      }
+    },
+    {
+      "title": "Math is Fun: Supplementary Angles",
+      "url": "https://www.mathsisfun.com/geometry/supplementary-angles.html",
+      "note": {
+        "en": "pictures and examples",
+        "ar": "صور وأمثلة"
+      }
+    },
+    {
+      "title": "OpenStax, Prealgebra 2e, Section 9.3: Use Properties of Angles, Triangles, and the Pythagorean Theorem",
+      "url": "https://openstax.org/books/prealgebra-2e/pages/9-3-use-properties-of-angles-triangles-and-the-pythagorean-theorem",
+      "note": {
+        "en": "complementary and supplementary angle problems",
+        "ar": "مسائل الزوايا المتتامة والمتكاملة"
+      }
+    }
+  ],
+  "definition": {
+    "en": "Two angles are complementary if they add to 90° and supplementary if they add to 180°.",
+    "ar": "زاويتان متتامتان إذا كان مجموعهما ٩٠°، ومتكاملتان إذا كان مجموعهما ١٨٠°."
+  }
+}

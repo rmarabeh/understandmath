@@ -1,0 +1,466 @@
+{
+  "slug": "differential-equations",
+  "difficulty": "university",
+  "topic": 5,
+  "prereq": [
+    "derivatives",
+    "exponential-logarithmic"
+  ],
+  "related": [
+    "dynamical-systems",
+    "mathematical-modelling"
+  ],
+  "title": {
+    "en": "Differential equations",
+    "ar": "المعادلات التفاضلية"
+  },
+  "question": {
+    "en": "How can a rule about how something changes predict its whole future?",
+    "ar": "كيف يمكن لقاعدة تصف تغيّر شيء ما أن تتنبأ بمستقبله كله؟"
+  },
+  "objectives": [
+    {
+      "en": "Read a differential equation as a rule for change.",
+      "ar": "قراءة المعادلة التفاضلية على أنها قاعدة للتغير."
+    },
+    {
+      "en": "Recognise exponential growth and decay solutions.",
+      "ar": "تمييز حلول النمو والاضمحلال الأسي."
+    },
+    {
+      "en": "Understand how initial conditions fix one solution.",
+      "ar": "فهم كيف تحدد الشروط الابتدائية حلاً واحداً."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "A cooling cup of tea",
+        "ar": "كوب شاي يبرد"
+      },
+      "text": {
+        "en": "A cup of tea at 90 °C sits in a 20 °C room. When it is very hot it cools fast; as it gets close to room temperature it cools slowly. We know the **rule for the change**: the cooling rate is proportional to the difference from room temperature. Can we predict the temperature at any time?",
+        "ar": "كوب شاي حرارته ٩٠ درجة مئوية في غرفة حرارتها ٢٠ درجة. عندما يكون ساخناً جداً يبرد بسرعة، وكلما اقترب من حرارة الغرفة برد ببطء. نحن نعرف **قاعدة التغيّر**: معدل التبريد يتناسب مع الفرق عن حرارة الغرفة. هل يمكننا التنبؤ بالحرارة في أي لحظة؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "☕",
+          "label": {
+            "en": "Freshly poured tea",
+            "ar": "شاي صُبّ للتو"
+          },
+          "value": "90 °C"
+        },
+        {
+          "icon": "🌡️",
+          "label": {
+            "en": "Room temperature",
+            "ar": "درجة حرارة الغرفة"
+          },
+          "value": "20 °C"
+        },
+        {
+          "icon": "⏱️",
+          "label": {
+            "en": "Cooling slows over time",
+            "ar": "يتباطأ التبريد مع الزمن"
+          },
+          "value": ""
+        }
+      ],
+      "caption": {
+        "en": "Freshly poured tea (90 °C), Room temperature (20 °C), Cooling slows over time.",
+        "ar": "شاي صُبّ للتو (90 °C)، درجة حرارة الغرفة (20 °C)، يتباطأ التبريد مع الزمن."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 90,
+      "items": [
+        {
+          "label": {
+            "en": "0 min",
+            "ar": "٠ دقيقة"
+          },
+          "value": 90
+        },
+        {
+          "label": {
+            "en": "10 min",
+            "ar": "١٠ دقائق"
+          },
+          "value": 54
+        },
+        {
+          "label": {
+            "en": "20 min",
+            "ar": "٢٠ دقيقة"
+          },
+          "value": 37
+        },
+        {
+          "label": {
+            "en": "40 min",
+            "ar": "٤٠ دقيقة"
+          },
+          "value": 24
+        }
+      ],
+      "caption": {
+        "en": "Tea temperature (°C): falls fast at first, then slowly towards room temperature (20 °C).",
+        "ar": "حرارة الشاي (°م): تنخفض بسرعة أولاً ثم ببطء نحو حرارة الغرفة (٢٠ °م)."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Minutes",
+          "ar": "الدقائق"
+        },
+        "0",
+        "5",
+        "10",
+        "20",
+        "40"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Difference from room (°C)",
+            "ar": "الفرق عن الغرفة (°م)"
+          },
+          "70",
+          "49",
+          "34",
+          "17",
+          "4"
+        ],
+        [
+          {
+            "en": "Tea temperature (°C)",
+            "ar": "حرارة الشاي (°م)"
+          },
+          "90",
+          "69",
+          "54",
+          "37",
+          "24"
+        ]
+      ],
+      "caption": {
+        "en": "The difference shrinks by roughly the same factor every 10 minutes (about half): exponential decay.",
+        "ar": "الفرق يتناقص بالعامل نفسه تقريباً كل ١٠ دقائق (نحو النصف): اضمحلال أسي."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The rule \"rate of change = $−k$ × difference\" is a **differential equation**. Its solution is an exponential decay curve. Physics, medicine, ecology and economics are full of such rules: we know how things change, and differential equations turn that into predictions.",
+        "ar": "القاعدة «معدل التغيّر = $−k$ × الفرق» **معادلة تفاضلية**، وحلها منحنى اضمحلال أسي. والفيزياء والطب وعلم البيئة والاقتصاد مليئة بمثل هذه القواعد: نعرف كيف تتغير الأشياء، والمعادلات التفاضلية تحوّل ذلك إلى تنبؤات."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Knowing the rule, not the answer",
+        "ar": "معرفة القاعدة لا الإجابة"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "We often know **how** something changes before we know what it is. \"A population grows in proportion to its size.\" \"A hot drink cools faster when it is much hotter than the room.\" These are rules about the derivative: **differential equations**. Solving one gives the whole story over time.",
+        "ar": "كثيراً ما نعرف **كيف** يتغير شيء ما قبل أن نعرفه هو نفسه. «ينمو المجتمع بما يتناسب مع حجمه.» «يبرد المشروب الساخن أسرع عندما يكون أسخن بكثير من الغرفة.» هذه قواعد عن المشتقة، أي **معادلات تفاضلية**، وحلها يعطي القصة كاملة عبر الزمن."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A differential equation relates a function to its derivatives. The simplest, $[[dy|dt]] = ky$, says the rate of change is proportional to the current amount. Its solutions are $y = y_0 e^{kt}$, where $y_0$ is the starting amount.",
+        "ar": "المعادلة التفاضلية تربط دالة بمشتقاتها. وأبسطها $[[dy|dt]] = ky$، وتعني أن معدل التغير يتناسب مع الكمية الحالية. وحلولها $y = y_0 e^{kt}$، حيث $y_0$ الكمية الابتدائية."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        4
+      ],
+      "yr": [
+        0,
+        10
+      ],
+      "xstep": 0.5,
+      "ystep": 2,
+      "curves": [
+        {
+          "f": "exp(0.5*x)",
+          "color": "#6366f1",
+          "label": "y(0) = 1",
+          "lx": 3.6
+        },
+        {
+          "f": "2*exp(0.5*x)",
+          "color": "#0d9488",
+          "label": "y(0) = 2",
+          "lx": 2.4
+        },
+        {
+          "f": "0.5*exp(0.5*x)",
+          "color": "#d97706",
+          "label": "y(0) = 0.5",
+          "lx": 3.8
+        }
+      ],
+      "caption": {
+        "en": "One rule $y' = 0.5y$ (\"grow at a rate proportional to size\") gives a whole family of curves; the starting value picks one of them.",
+        "ar": "قاعدة واحدة $y' = 0.5y$ («النمو بمعدل يتناسب مع الحجم») تعطي عائلة كاملة من المنحنيات، والقيمة الابتدائية تختار واحداً منها."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "[[dy|dt]] = ky   ⇒   y(t) = y₀ eᵏᵗ"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "The function $e^{kt}$ has the special property that its derivative is $k$ times itself, so it fits the rule exactly. Many different curves satisfy the rule (one for each starting value); the **initial condition** $y(0) = y_0$ picks out the one that matches reality.",
+        "ar": "للدالة $e^{kt}$ خاصية مميزة: مشتقتها تساوي $k$ مضروباً في الدالة نفسها، لذا تطابق القاعدة تماماً. وهناك منحنيات كثيرة تحقق القاعدة (واحد لكل قيمة ابتدائية)، و**الشرط الابتدائي** $y(0) = y_0$ يختار المنحنى الذي يطابق الواقع."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Radioactive decay",
+        "ar": "التحلل الإشعاعي"
+      },
+      "steps": [
+        {
+          "en": "Carbon-14 decays with a half-life of about 5730 years: $[[dN|dt]] = −kN$.",
+          "ar": "يتحلل الكربون ١٤ بعمر نصف يقارب ٥٧٣٠ سنة: $[[dN|dt]] = −kN$."
+        },
+        {
+          "en": "After one half-life, half remains; after two, a quarter.",
+          "ar": "بعد عمر نصف واحد يبقى النصف، وبعد اثنين يبقى الربع."
+        },
+        {
+          "en": "Measuring what remains in old bones dates them: this is radiocarbon dating.",
+          "ar": "قياس المتبقي في العظام القديمة يحدد عمرها، وهذا هو التأريخ بالكربون المشع."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "A differential equation has one answer, a number.",
+        "ar": "للمعادلة التفاضلية إجابة واحدة هي عدد."
+      },
+      "right": {
+        "en": "Its solution is a function, and there is usually a family of them.",
+        "ar": "حلها دالة، وعادةً توجد عائلة من الحلول."
+      },
+      "why": {
+        "en": "You need extra information, such as the starting value, to choose one.",
+        "ar": "تحتاج إلى معلومات إضافية، مثل القيمة الابتدائية، لاختيار حل واحد."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Epidemics",
+            "ar": "الأوبئة"
+          },
+          "text": {
+            "en": "Models such as SIR predict how infections spread and the effect of vaccination.",
+            "ar": "نماذج مثل SIR تتنبأ بانتشار العدوى وأثر التطعيم."
+          }
+        },
+        {
+          "title": {
+            "en": "Physics",
+            "ar": "الفيزياء"
+          },
+          "text": {
+            "en": "Newton's second law, $F = ma$, is a differential equation for position.",
+            "ar": "قانون نيوتن الثاني $F = ma$ معادلة تفاضلية للموضع."
+          }
+        },
+        {
+          "title": {
+            "en": "Medicine",
+            "ar": "الطب"
+          },
+          "text": {
+            "en": "Drug dosing schedules are designed with elimination models.",
+            "ar": "تُصمم جداول جرعات الأدوية بنماذج الإطراح."
+          }
+        }
+      ]
+    },
+    {
+      "t": "proof",
+      "title": {
+        "en": "Separation gives a family",
+        "ar": "فصل المتغيّرات يعطي عائلة حلول"
+      },
+      "steps": [
+        {
+          "en": "On an interval where $y$ is nonzero, $y′=ky$ gives $y′/y=k$. The left side is the derivative of $ln|y|$, so integration gives $y=Ce^{kt}$. The zero function also satisfies the original equation. An initial value selects one member of the family.",
+          "ar": "على فترة لا ينعدم فيها $y$، تؤدّي $y′=ky$ إلى $y′/y=k$. الطرف الأيسر مشتقة $ln|y|$، لذا يعطي التكامل $y=Ce^{kt}$. وتحقّق الدالة الصفرية المعادلة الأصلية أيضاً. تختار القيمة الابتدائية حلاً واحداً من العائلة."
+        }
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Check an initial-value solution",
+        "ar": "تحقّق من حلّ مسألة ابتدائية"
+      },
+      "steps": [
+        {
+          "en": "For $y′=−2y$ and $y(0)=5$, choose $y=5e^{−2t}$.",
+          "ar": "للمعادلة $y′=−2y$ مع $y(0)=5$ اختر $y=5e^{−2t}$."
+        },
+        {
+          "en": "Its derivative is $−10e^{−2t}$, which equals $−2y$, and its initial value is 5.",
+          "ar": "مشتقّتها $−10e^{−2t}$، وتساوي $−2y$، وقيمتها الابتدائية ٥."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Which solution can disappear when dividing by y?",
+        "ar": "أي حل قد نخسره عند القسمة على y؟"
+      },
+      "explain": {
+        "en": "The zero function makes that division invalid and still satisfies the original equation.",
+        "ar": "الدالة الصفرية تجعل القسمة غير ممكنة، وتحقّق الأصل."
+      },
+      "options": [
+        "$y=0$",
+        "$y=e^{kt}$",
+        "$y=5e^{kt}$"
+      ],
+      "answer": 0
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "If $y′=−2y$ and $y(0)=5$, find $y′(0)$.",
+        "ar": "إذا كان $y′=−2y$ و$y(0)=5$، فأوجد $y′(0)$."
+      },
+      "answer": -10,
+      "solution": {
+        "en": "Evaluate the right side at the initial value.",
+        "ar": "عوّض بالقيمة الابتدائية في الطرف الأيمن."
+      },
+      "tol": 0
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Which function satisfies $[[dy|dt]] = 3y$ with $y(0) = 2$?",
+        "ar": "أي دالة تحقق $[[dy|dt]] = 3y$ مع $y(0) = 2$؟"
+      },
+      "options": [
+        "$2e^{3t}$",
+        "$3e^{2t}$",
+        "$2 + 3t$",
+        "$e^{3t}$"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "$y = y_0 e^{kt}$ with $y_0 = 2$, $k = 3$. ($e^{3t}$ has the right rate but starts at 1.)",
+        "ar": "$y = y_0 e^{kt}$ مع $y_0 = 2$ و $k = 3$. (الدالة $e^{3t}$ معدلها صحيح لكنها تبدأ من ١.)"
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A substance has a half-life of 10 days. What percentage remains after 30 days?",
+        "ar": "مادة عمر النصف لها ١٠ أيام. ما النسبة المئوية المتبقية بعد ٣٠ يوماً؟"
+      },
+      "answer": 12.5,
+      "tol": 0.01,
+      "solution": {
+        "en": "Three half-lives: $(½)^3 = [[1|8]] = 12.5\\%$.",
+        "ar": "ثلاثة أعمار نصف: $(½)^3 = [[1|8]] = 12.5\\%$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "A differential equation is a rule for how something changes.",
+          "ar": "المعادلة التفاضلية قاعدة لكيفية تغيّر شيء ما."
+        },
+        {
+          "en": "$y′ = ky$ gives exponential growth ($k > 0$) or decay ($k < 0$).",
+          "ar": "$y′ = ky$ تعطي نمواً أسياً ($k > 0$) أو اضمحلالاً ($k < 0$)."
+        },
+        {
+          "en": "Initial conditions select the solution that matches reality.",
+          "ar": "الشروط الابتدائية تختار الحل المطابق للواقع."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Calculus Volume 2, Section 4.1: Basics of Differential Equations",
+      "url": "https://openstax.org/books/calculus-volume-2/pages/4-1-basics-of-differential-equations",
+      "note": {
+        "en": "what a solution is, initial conditions",
+        "ar": "معنى الحل والشروط الابتدائية"
+      }
+    },
+    {
+      "title": "OpenStax, Calculus Volume 2, Section 4.4: The Logistic Equation",
+      "url": "https://openstax.org/books/calculus-volume-2/pages/4-4-the-logistic-equation",
+      "note": {
+        "en": "population models with a limit",
+        "ar": "نماذج المجتمعات ذات الحد الأقصى"
+      }
+    },
+    {
+      "title": "Math Insight",
+      "url": "https://mathinsight.org/",
+      "note": {
+        "en": "interactive applets for calculus and vectors",
+        "ar": "تطبيقات تفاعلية في التفاضل والمتجهات"
+      }
+    },
+    {
+      "title": "3Blue1Brown",
+      "url": "https://www.3blue1brown.com/",
+      "note": {
+        "en": "visual videos on calculus, linear algebra and probability",
+        "ar": "فيديوهات بصرية في التفاضل والجبر الخطي والاحتمالات"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A differential equation relates an unknown function to one or more of its derivatives. A solution is a function that makes that relation true.",
+    "ar": "المعادلة التفاضلية تربط دالة مجهولة بواحدة أو أكثر من مشتقاتها. والحل دالة تحقّق هذه العلاقة."
+  }
+}

@@ -1,0 +1,523 @@
+{
+  "slug": "waves-signals",
+  "difficulty": "advanced",
+  "topic": 9,
+  "prereq": [
+    "trigonometric-functions"
+  ],
+  "related": [
+    "complex-numbers",
+    "trig-identities",
+    "trigonometric-functions",
+    "fractions"
+  ],
+  "title": {
+    "en": "Waves and signals",
+    "ar": "الموجات والإشارات"
+  },
+  "question": {
+    "en": "How can every sound, from a violin note to your voice, be built from simple sine waves?",
+    "ar": "كيف يمكن بناء كل صوت، من نغمة الكمان إلى صوتك، من موجات جيبية بسيطة؟"
+  },
+  "objectives": [
+    {
+      "en": "Describe a sine wave by its amplitude and frequency.",
+      "ar": "وصف الموجة الجيبية بسعتها وترددها."
+    },
+    {
+      "en": "See how adding sine waves builds complex shapes.",
+      "ar": "رؤية كيف يبني جمع الموجات الجيبية أشكالاً معقدة."
+    },
+    {
+      "en": "Understand the idea behind Fourier analysis and its uses.",
+      "ar": "فهم الفكرة وراء تحليل فورييه واستخداماته."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "A note on a guitar",
+        "ar": "نغمة على الغيتار"
+      },
+      "text": {
+        "en": "Pluck a guitar string tuned to A. It vibrates 110 times a second, but it also vibrates in halves (220 times a second), in thirds (330) and so on, more quietly. Your ear hears all these pure tones together as one rich note. A tuning fork, by contrast, produces almost one pure tone.",
+        "ar": "انقر وتر غيتار مضبوطاً على نغمة «لا». يهتز ١١٠ مرات في الثانية، لكنه يهتز أيضاً على شكل أنصاف (٢٢٠ مرة في الثانية) وأثلاث (٣٣٠) وهكذا، بشدة أقل. وتسمع أذنك كل هذه النغمات النقية معاً نغمةً واحدة غنية. أما الشوكة الرنانة فتنتج نغمة نقية واحدة تقريباً."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🎸",
+          "label": {
+            "en": "Whole string",
+            "ar": "الوتر كاملاً"
+          },
+          "value": "110 Hz"
+        },
+        {
+          "icon": "〰",
+          "label": {
+            "en": "String halves",
+            "ar": "نصفا الوتر"
+          },
+          "value": "220 Hz"
+        },
+        {
+          "icon": "〰",
+          "label": {
+            "en": "String thirds",
+            "ar": "أثلاث الوتر"
+          },
+          "value": "330 Hz"
+        }
+      ],
+      "caption": {
+        "en": "Whole string (110 Hz), String halves (220 Hz), String thirds (330 Hz).",
+        "ar": "الوتر كاملاً (110 Hz)، نصفا الوتر (220 Hz)، أثلاث الوتر (330 Hz)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 1,
+      "items": [
+        {
+          "label": "110 Hz",
+          "value": 1
+        },
+        {
+          "label": "220 Hz",
+          "value": 0.5
+        },
+        {
+          "label": "330 Hz",
+          "value": 0.33
+        },
+        {
+          "label": "440 Hz",
+          "value": 0.25
+        }
+      ],
+      "caption": {
+        "en": "The guitar note's ingredients: one loud fundamental and quieter harmonics.",
+        "ar": "مكوّنات نغمة الغيتار: نغمة أساسية عالية وتوافقيات أهدأ."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Component",
+          "ar": "المكوّن"
+        },
+        {
+          "en": "Frequency (Hz)",
+          "ar": "التردد (هرتز)"
+        },
+        {
+          "en": "Relative loudness",
+          "ar": "الشدة النسبية"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "fundamental",
+            "ar": "النغمة الأساسية"
+          },
+          "110",
+          "1"
+        ],
+        [
+          {
+            "en": "2nd harmonic",
+            "ar": "التوافقية الثانية"
+          },
+          "220",
+          "0.5"
+        ],
+        [
+          {
+            "en": "3rd harmonic",
+            "ar": "التوافقية الثالثة"
+          },
+          "330",
+          "0.33"
+        ],
+        [
+          {
+            "en": "4th harmonic",
+            "ar": "التوافقية الرابعة"
+          },
+          "440",
+          "0.25"
+        ]
+      ],
+      "caption": {
+        "en": "The mix of harmonics is why a guitar and a piano playing the same note sound different.",
+        "ar": "مزيج التوافقيات هو سبب اختلاف صوت الغيتار والبيانو عند عزف النغمة نفسها."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Each component is a sine wave $A\\sin(2πft)$ with an **amplitude** $A$ (loudness) and a **frequency** $f$ (pitch). Adding them gives the actual shape of the sound wave. The surprising fact, discovered by Joseph Fourier, is that **any** repeating signal can be built this way.",
+        "ar": "كل مكوّن موجة جيبية $A\\sin(2πft)$ لها **سعة** $A$ (الشدة) و**تردد** $f$ (حدة الصوت). وجمعها يعطي الشكل الفعلي لموجة الصوت. والحقيقة المدهشة التي اكتشفها جوزيف فورييه هي أن **أي** إشارة دورية يمكن بناؤها بهذه الطريقة."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "unitcircle"
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A **sine wave** is $y = A\\sin(2πft)$. Its **period** is $T = [[1|f]]$. **Fourier's idea**: a periodic signal equals a sum of sine and cosine waves whose frequencies are whole-number multiples of the basic frequency.",
+        "ar": "**الموجة الجيبية** هي $y = A\\sin(2πft)$، و**دورها** $T = [[1|f]]$. و**فكرة فورييه**: الإشارة الدورية تساوي مجموع موجات جيب وجيب تمام تردداتها مضاعفات صحيحة للتردد الأساسي."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        12.566370614359172
+      ],
+      "yr": [
+        -2.2,
+        2.2
+      ],
+      "xstep": 3.141592653589793,
+      "ystep": 1,
+      "xfmt": "pi",
+      "curves": [
+        {
+          "f": "sin(x)",
+          "color": "#94a3b8",
+          "dash": true
+        },
+        {
+          "f": "0.6*sin(3*x)",
+          "color": "#d97706",
+          "dash": true
+        },
+        {
+          "f": "sin(x)+0.6*sin(3*x)",
+          "color": "#6366f1",
+          "label": {
+            "en": "sum",
+            "ar": "المجموع"
+          },
+          "lx": 7.4
+        }
+      ],
+      "caption": {
+        "en": "Complicated signals are sums of simple waves: a slow wave plus a faster, smaller one gives the blue shape.",
+        "ar": "الإشارات المعقدة مجاميع لموجات بسيطة: موجة بطيئة مع أخرى أسرع وأصغر تعطي الشكل الأزرق."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "square wave = [[4|π]] (sin x + [[1|3]] sin 3x + [[1|5]] sin 5x + [[1|7]] sin 7x + ⋯)"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Each sine wave is like the shadow of a point going round a circle. Adding waves is like stacking circles, each turning faster than the last. With enough circles of the right sizes, the tip can trace any repeating shape, even a square wave with sharp corners.",
+        "ar": "كل موجة جيبية تشبه ظل نقطة تدور على دائرة. وجمع الموجات يشبه تكديس دوائر، كل منها تدور أسرع من التي قبلها. ومع عدد كافٍ من الدوائر بالأحجام المناسبة يستطيع الطرف أن يرسم أي شكل دوري، حتى موجة مربعة ذات زوايا حادة."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Pitch and period",
+        "ar": "حدة الصوت والدور"
+      },
+      "steps": [
+        {
+          "en": "The note A above middle C has frequency 440 Hz.",
+          "ar": "النغمة «لا» فوق «دو» الوسطى ترددها ٤٤٠ هرتز."
+        },
+        {
+          "en": "Its period is $[[1|440]] ≈ 0.00227$ s: the wave repeats every 2.27 milliseconds.",
+          "ar": "دورها $[[1|440]] ≈ 0.00227$ ثانية: تتكرر الموجة كل ٢٫٢٧ ملّي ثانية."
+        },
+        {
+          "en": "One octave higher doubles the frequency to 880 Hz and halves the period.",
+          "ar": "الأوكتاف الأعلى يضاعف التردد إلى ٨٨٠ هرتز وينصّف الدور."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "A bigger amplitude means a higher note.",
+        "ar": "السعة الأكبر تعني نغمة أعلى."
+      },
+      "right": {
+        "en": "Amplitude is loudness; frequency is pitch.",
+        "ar": "السعة هي الشدة، والتردد هو حدة الصوت."
+      },
+      "why": {
+        "en": "Playing the same note louder makes the wave taller, not more frequent.",
+        "ar": "عزف النغمة نفسها بصوت أعلى يجعل الموجة أطول ارتفاعاً لا أكثر تكراراً."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Music and audio",
+            "ar": "الموسيقى والصوت"
+          },
+          "text": {
+            "en": "MP3 and similar formats split sound into frequencies and drop the ones we cannot hear.",
+            "ar": "صيغ مثل MP3 تقسم الصوت إلى ترددات وتحذف التي لا نسمعها."
+          }
+        },
+        {
+          "title": {
+            "en": "Medical imaging",
+            "ar": "التصوير الطبي"
+          },
+          "text": {
+            "en": "MRI scanners rebuild images from frequency data using Fourier transforms.",
+            "ar": "أجهزة الرنين المغناطيسي تعيد بناء الصور من بيانات التردد باستخدام تحويلات فورييه."
+          }
+        },
+        {
+          "title": {
+            "en": "Communications",
+            "ar": "الاتصالات"
+          },
+          "text": {
+            "en": "Radio, Wi-Fi and phone networks send information on carefully separated frequencies.",
+            "ar": "الراديو والواي فاي وشبكات الهاتف ترسل المعلومات على ترددات مفصولة بعناية."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Joseph Fourier introduced these series in his work on heat flow, published in 1822 as The Analytical Theory of Heat. His claim that any function could be written as such a series was controversial and took decades of work by mathematicians such as Dirichlet and Riemann to make precise.",
+        "ar": "قدّم جوزيف فورييه هذه المتسلسلات في عمله عن انتقال الحرارة، الذي نُشر عام ١٨٢٢ بعنوان «النظرية التحليلية للحرارة». وكان ادعاؤه بأن أي دالة يمكن كتابتها على صورة هذه المتسلسلة مثيراً للجدل، واحتاج إلى عقود من عمل رياضيين مثل ديريكليه وريمان لجعله دقيقاً."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Music and sound",
+        "ar": "الموسيقى والصوت"
+      },
+      "searchText": {
+        "en": "Notes are waves; octaves are doublings; chords are simple ratios.",
+        "ar": "النغمات موجات، والأوكتافات مضاعفات، والتآلفات نسب بسيطة."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Press a guitar string halfway along its length and the note jumps up exactly one **octave**: half the length vibrates **twice as fast**. Musicians have used these simple ratios for thousands of years.",
+        "ar": "اضغط وتر الغيتار عند منتصف طوله فترتفع النغمة **أوكتافاً** واحداً تماماً: نصف الطول يهتز **بضعف السرعة**. وقد استخدم الموسيقيون هذه النسب البسيطة منذ آلاف السنين."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "bars",
+      "rows": [
+        {
+          "n": 1,
+          "k": 1,
+          "label": {
+            "en": "110 Hz",
+            "ar": "110 Hz"
+          }
+        },
+        {
+          "n": 2,
+          "k": 1,
+          "label": {
+            "en": "220 Hz",
+            "ar": "220 Hz"
+          }
+        },
+        {
+          "n": 4,
+          "k": 1,
+          "label": {
+            "en": "440 Hz",
+            "ar": "440 Hz"
+          }
+        }
+      ],
+      "caption": {
+        "en": "Halve the vibrating length, double the frequency: each row is one octave higher.",
+        "ar": "نصّف الطول المهتز فيتضاعف التردد: كل صف أعلى بأوكتاف واحد."
+      }
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "A pure tone is a sine wave; pitch is its frequency.",
+          "ar": "النغمة النقية موجة جيبية، وحدّتها ترددها."
+        },
+        {
+          "en": "Octave = frequency × 2; a perfect fifth ≈ frequency × $[[3|2]]$.",
+          "ar": "الأوكتاف = التردد × ٢، والخامسة التامة ≈ التردد × $[[3|2]]$."
+        }
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "From A to the A above",
+        "ar": "من «لا» إلى «لا» الأعلى"
+      },
+      "steps": [
+        {
+          "en": "A = 440 Hz, so the next A is $2 × 440 = 880$ Hz.",
+          "ar": "«لا» = ٤٤٠ هرتز، إذن «لا» التالية $2 × 440 = 880$ هرتز."
+        },
+        {
+          "en": "A fifth above 440 Hz is about $440 × 1.5 = 660$ Hz (the note E).",
+          "ar": "الخامسة فوق ٤٤٠ هرتز نحو $440 × 1.5 = 660$ هرتز (نغمة «مي»)."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "A sound wave repeats 200 times per second. What is its period?",
+        "ar": "موجة صوتية تتكرر ٢٠٠ مرة في الثانية. ما دورها؟"
+      },
+      "options": [
+        {
+          "en": "0.005 s",
+          "ar": "٠٫٠٠٥ ثانية"
+        },
+        {
+          "en": "200 s",
+          "ar": "٢٠٠ ثانية"
+        },
+        {
+          "en": "0.05 s",
+          "ar": "٠٫٠٥ ثانية"
+        },
+        {
+          "en": "2 s",
+          "ar": "٢ ثانية"
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "$T = [[1|f]] = [[1|200]] = 0.005$ s.",
+        "ar": "$T = [[1|f]] = [[1|200]] = 0.005$ ثانية."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A note has frequency 330 Hz. What is the frequency one octave higher?",
+        "ar": "نغمة ترددها ٣٣٠ هرتز. ما التردد بعد أوكتاف واحد إلى الأعلى؟"
+      },
+      "answer": 660,
+      "tol": 0,
+      "solution": {
+        "en": "An octave doubles the frequency: $2 × 330 = 660$ Hz.",
+        "ar": "الأوكتاف يضاعف التردد: $2 × 330 = 660$ هرتز."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A signal repeats every quarter of a second. What is its frequency in Hz?",
+        "ar": "تتكرر إشارة كل ربع ثانية. ما ترددها بالهرتز؟"
+      },
+      "answer": 4,
+      "tol": 0,
+      "solution": {
+        "en": "Frequency is the reciprocal of the period, $1/0.25=4$.",
+        "ar": "التردّد مقلوب الدور، $1/0.25=4$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "A sine wave has amplitude (loudness) and frequency (pitch).",
+          "ar": "للموجة الجيبية سعة (شدة) وتردد (حدة)."
+        },
+        {
+          "en": "Adding sine waves builds complex signals.",
+          "ar": "جمع الموجات الجيبية يبني إشارات معقدة."
+        },
+        {
+          "en": "Fourier analysis splits any repeating signal into sine waves; it powers audio, imaging and communications.",
+          "ar": "تحليل فورييه يقسم أي إشارة دورية إلى موجات جيبية، وهو أساس الصوتيات والتصوير والاتصالات."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "Seeing Circles, Sines, and Signals (Jack Schaedler)",
+      "url": "https://jackschaedler.github.io/circles-sines-signals/",
+      "note": {
+        "en": "an interactive introduction to signals and Fourier analysis",
+        "ar": "مدخل تفاعلي إلى الإشارات وتحليل فورييه"
+      }
+    },
+    {
+      "title": "OpenStax, Algebra and Trigonometry 2e, Section 7.3: Unit Circle",
+      "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-3-unit-circle",
+      "note": {
+        "en": "sine and cosine from the circle",
+        "ar": "الجيب وجيب التمام من الدائرة"
+      }
+    },
+    {
+      "title": "PhET: Fourier: Making Waves",
+      "url": "https://phet.colorado.edu/",
+      "note": {
+        "en": "build waves by adding harmonics (search \"Fourier\")",
+        "ar": "ابنِ الموجات بجمع التوافقيات (ابحث عن \"Fourier\")"
+      }
+    },
+    {
+      "title": "3Blue1Brown",
+      "url": "https://www.3blue1brown.com/",
+      "note": {
+        "en": "visual videos on Fourier series",
+        "ar": "فيديوهات بصرية عن متسلسلات فورييه"
+      }
+    },
+    {
+      "title": "MacTutor: Joseph Fourier",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Fourier/",
+      "note": {
+        "en": "biography and the theory of heat",
+        "ar": "السيرة ونظرية الحرارة"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A signal carries information through a quantity that changes. A wave is a disturbance that varies across space or time, often repeating in a pattern.",
+    "ar": "الإشارة تحمل معلومات من خلال مقدار متغيّر. والموجة اضطراب يتغيّر في المكان أو الزمن، وغالباً يتكرّر بنمط منتظم."
+  }
+}

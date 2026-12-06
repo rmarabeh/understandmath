@@ -1,0 +1,82 @@
+import { readFile, writeFile, mkdir, readdir, copyFile } from 'node:fs/promises';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const root = fileURLToPath(new URL('../', import.meta.url));
+const read = path => readFile(join(root, path), 'utf8');
+const slugs = JSON.parse(await read('lessons/order.json'));
+if (new Set(slugs).size !== slugs.length || slugs.some(slug => !/^[a-z0-9-]+$/.test(slug))) {
+  throw new Error('Invalid lesson order.');
+}
+const lessons = await Promise.all(slugs.map(async slug => {
+  const lesson = JSON.parse(await read(`lessons/${slug}.json`));
+  if (lesson.slug !== slug || !lesson.definition?.en || !lesson.definition?.ar) {
+    throw new Error(`Invalid lesson source: ${slug}`);
+  }
+  return lesson;
+}));
+const files = (await readdir(join(root, 'lessons'))).filter(name => name.endsWith('.json') && name !== 'order.json');
+if (files.some(name => !slugs.includes(name.slice(0, -5)))) throw new Error('A lesson is missing from lessons/order.json.');
+
+const bundle = `/* Generated from lessons/*.json by npm run build. */\nconst T = (en, ar) => ({ en, ar });\nconst LESSONS = [\n${lessons.map(lesson => JSON.stringify(lesson)).join(',\n')}\n];\n`;
+if (process.argv.includes('--check')) {
+  if (await read('lesson-data.js') !== bundle) throw new Error('Lesson bundle is stale. Run npm run build.');
+} else {
+  await writeFile(join(root, 'lesson-data.js'), bundle);
+}
+
+if (process.argv.includes('--pages')) {
+  const out = join(root, 'dist');
+  await mkdir(out, { recursive: true });
+  const source = await read('Understand_Math.html');
+  const meta = '<meta name="um-site-root" content="">';
+  const home = source.replace('</head>', meta + '\n</head>').replace(
+    '<div id="learning-paths"></div>',
+    '<div id="learning-paths"></div><p><a class="chip" href="catalogue.html" data-i18n="lessons.direct">Direct lesson addresses</a></p>');
+  await Promise.all([writeFile(join(out, 'index.html'), home), writeFile(join(out, 'Understand_Math.html'), home)]);
+  const assets = [...new Set([...source.matchAll(/(?:src|href)="([a-z][a-z0-9-]*\.(?:js|css))"/g)].map(match => match[1]))];
+  await Promise.all(assets.map(file => copyFile(join(root, file), join(out, file))));
+
+  const escape = text => text.replace(/[&<>"']/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[char]));
+  const plain = text => text.replace(/[$*]/g, '').replace(/\[\[(.*?)\|(.*?)\]\]/g, '$1/$2').replace(/\\([a-z]+)/g, '$1');
+  const routes = [];
+  for (const lang of ['en','ar']) {
+    for (const lesson of lessons) {
+      const slug = lesson.slug;
+      const dir = lang === 'ar' ? 'rtl' : 'ltr';
+      const brand = lang === 'ar' ? 'افهم الرياضيات' : 'Understand Math';
+      const title = escape(lesson.title[lang]);
+      const relativeAssets = source.replace(/((?:src|href)=")([a-z][a-z0-9-]*\.(?:js|css))"/g, '$1../../$2"');
+      const path = `${lang}/lessons/${slug}.html`;
+      routes.push(path);
+      const markup = relativeAssets
+        .replace(/<html[^>]*>/, `<html lang="${lang}" dir="${dir}">`)
+        .replace(/<title>[^<]*<\/title>/, `<title>${title} | ${brand}</title>`)
+        .replace(/<meta name="description"[^>]*>/, '')
+        .replace('</head>', `<meta name="description" content="${escape(plain(lesson.definition[lang]))}">
+<meta name="um-site-root" content="../../">
+<meta name="um-default-language" content="${lang}">
+<meta name="um-default-lesson" content="${slug}">
+<link rel="alternate" hreflang="${lang === 'ar' ? 'en' : 'ar'}" href="../../${lang === 'ar' ? 'en' : 'ar'}/lessons/${slug}.html">
+</head>`)
+        .replace('<div id="homeview">', '<div id="homeview" hidden>')
+        .replace('<div id="lessonview" hidden></div>', `<article class="lesson" data-static-lesson>
+<h1>${title}</h1><p>${escape(plain(lesson.definition[lang]))}</p><p>${escape(plain(lesson.question[lang]))}</p>
+<ul>${lesson.objectives.map(obj => `<li>${escape(plain(obj[lang]))}</li>`).join('')}</ul>
+<p><a href="../../catalogue.html">${lang === 'ar' ? 'فهرس الدروس' : 'Lesson index'}</a></p></article>
+<div id="lessonview" hidden></div>`);
+      await mkdir(dirname(join(out, path)), { recursive: true });
+      await writeFile(join(out, path), markup);
+    }
+  }
+  const list = ['en','ar'].map(lang => `<section lang="${lang}" dir="${lang === 'ar' ? 'rtl' : 'ltr'}">
+<h2>${lang === 'ar' ? 'الدروس بالعربية' : 'Lessons in English'}</h2><ul>${lessons.map(lesson =>
+    `<li><a href="${lang}/lessons/${lesson.slug}.html">${escape(lesson.title[lang])}</a></li>`).join('')}</ul></section>`).join('');
+  await writeFile(join(out,'catalogue.html'), `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lesson index | Understand Math</title><main><h1>Understand Math · افهم الرياضيات</h1>${list}</main></html>`);
+  const base = process.env.SITE_URL;
+  if (base) {
+    const urls = ['catalogue.html', ...routes].map(path => `<url><loc>${escape(new URL(path, base.endsWith('/') ? base : base + '/').href)}</loc></url>`).join('');
+    await writeFile(join(out,'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls}</urlset>`);
+  }
+  console.log(`Generated ${routes.length} lesson pages in dist/.`);
+}

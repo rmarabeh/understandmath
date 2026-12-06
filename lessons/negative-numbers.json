@@ -1,0 +1,552 @@
+{
+  "slug": "negative-numbers",
+  "difficulty": "foundation",
+  "topic": 0,
+  "prereq": [],
+  "related": [
+    "linear-equations"
+  ],
+  "title": {
+    "en": "Understanding negative numbers",
+    "ar": "فهم الأعداد السالبة"
+  },
+  "question": {
+    "en": "How can a number be less than nothing, and why does subtracting a negative number make things bigger?",
+    "ar": "كيف يمكن لعدد أن يكون أقل من لا شيء؟ ولماذا يؤدي طرح عدد سالب إلى زيادة الناتج؟"
+  },
+  "objectives": [
+    {
+      "en": "Place negative numbers on a number line and compare them.",
+      "ar": "تمثيل الأعداد السالبة على خط الأعداد والمقارنة بينها."
+    },
+    {
+      "en": "Add and subtract with negative numbers and explain the rules.",
+      "ar": "جمع الأعداد السالبة وطرحها وتفسير القواعد."
+    },
+    {
+      "en": "Understand why a negative times a negative is positive.",
+      "ar": "فهم سبب كون ناتج ضرب سالب في سالب موجباً."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "A cold desert night",
+        "ar": "ليلة صحراوية باردة"
+      },
+      "text": {
+        "en": "In a desert in winter the temperature at 6 pm is 6 °C, and it falls 3 degrees every 2 hours. What happens after it reaches 0 °C? It keeps falling. To describe \"3 degrees below zero\" we need numbers on the other side of zero: **negative numbers**.",
+        "ar": "في صحراء شتاءً تكون درجة الحرارة عند السادسة مساءً ٦ درجات مئوية، وتنخفض ٣ درجات كل ساعتين. ماذا يحدث بعد أن تصل إلى الصفر؟ تستمر في الانخفاض. ولكي نصف «٣ درجات تحت الصفر» نحتاج إلى أعداد في الجهة الأخرى من الصفر: **الأعداد السالبة**."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🌡️",
+          "label": {
+            "en": "6 p.m.",
+            "ar": "٦ مساءً"
+          },
+          "value": "+6 °C"
+        },
+        {
+          "icon": "🌆",
+          "label": {
+            "en": "10 p.m.",
+            "ar": "١٠ مساءً"
+          },
+          "value": "0 °C"
+        },
+        {
+          "icon": "🌙",
+          "label": {
+            "en": "Midnight",
+            "ar": "منتصف الليل"
+          },
+          "value": "−3 °C"
+        }
+      ],
+      "caption": {
+        "en": "6 p.m. (+6 °C), 10 p.m. (0 °C), Midnight (−3 °C).",
+        "ar": "٦ مساءً (+6 °C)، ١٠ مساءً (0 °C)، منتصف الليل (−3 °C)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "numberline",
+      "min": -6,
+      "max": 6,
+      "step": 1,
+      "jumps": [
+        {
+          "from": 6,
+          "to": 3,
+          "label": "−3"
+        },
+        {
+          "from": 3,
+          "to": 0,
+          "label": "−3"
+        },
+        {
+          "from": 0,
+          "to": -3,
+          "label": "−3"
+        },
+        {
+          "from": -3,
+          "to": -6,
+          "label": "−3"
+        }
+      ],
+      "caption": {
+        "en": "The temperature keeps falling by 3, straight past zero into the negatives.",
+        "ar": "تستمر درجة الحرارة في الانخفاض ٣ درجات، فتعبر الصفر إلى الأعداد السالبة."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Time",
+          "ar": "الوقت"
+        },
+        {
+          "en": "Temperature (°C)",
+          "ar": "درجة الحرارة (مئوية)"
+        },
+        {
+          "en": "Change",
+          "ar": "التغيّر"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "6 pm",
+            "ar": "٦ مساءً"
+          },
+          "6",
+          "—"
+        ],
+        [
+          {
+            "en": "8 pm",
+            "ar": "٨ مساءً"
+          },
+          "3",
+          "$−3$"
+        ],
+        [
+          {
+            "en": "10 pm",
+            "ar": "١٠ مساءً"
+          },
+          "0",
+          "$−3$"
+        ],
+        [
+          {
+            "en": "midnight",
+            "ar": "منتصف الليل"
+          },
+          "$−3$",
+          "$−3$"
+        ],
+        [
+          {
+            "en": "2 am",
+            "ar": "٢ صباحاً"
+          },
+          "$−6$",
+          "$−3$"
+        ]
+      ],
+      "caption": {
+        "en": "The pattern continues past zero: the change is the same, only the sign of the temperature changes.",
+        "ar": "النمط يستمر بعد الصفر: التغيّر هو نفسه، وإنما تتغير إشارة درجة الحرارة فقط."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "A vertical thermometer is a **number line** standing up. Positive numbers are above 0, negatives below. \"Colder\" means further down, so $−6$ is less than $−3$, even though 6 is bigger than 3. Adding a positive number moves up; adding a negative number (a drop) moves down.",
+        "ar": "ميزان الحرارة الرأسي **خط أعداد** قائم. الأعداد الموجبة فوق الصفر، والسالبة تحته. و«أبرد» تعني أبعد إلى الأسفل، لذا فإن $−6$ أصغر من $−3$، مع أن ٦ أكبر من ٣. إضافة عدد موجب تعني الصعود، وإضافة عدد سالب (انخفاض) تعني النزول."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Below zero",
+        "ar": "ما دون الصفر"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "A thermometer reading of −5 °C means five degrees colder than 0 °C. A bank balance of −200 means you owe 200. Negative numbers measure in the **opposite direction** from zero.",
+        "ar": "قراءة ميزان الحرارة −٥ درجات مئوية تعني خمس درجات أبرد من الصفر. ورصيد مصرفي قدره −٢٠٠ يعني أنك مدين بمبلغ ٢٠٠. فالأعداد السالبة تقيس في **الاتجاه المعاكس** انطلاقاً من الصفر."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "Every number $a$ has an **opposite** $−a$ such that $a + (−a) = 0$. On the number line, $−a$ is the same distance from 0 as $a$, on the other side. That distance is the absolute value $|a|$.",
+        "ar": "لكل عدد $a$ **معكوس جمعي** $−a$ بحيث يكون $a + (−a) = 0$. ويقع $−a$ على خط الأعداد على البعد نفسه عن الصفر الذي يقع عليه $a$، ولكن في الجهة الأخرى. وهذا البعد هو القيمة المطلقة $|a|$."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "A loan, a profit, and two negative numbers",
+        "ar": "قرض وربح وعددان سالبان"
+      },
+      "steps": [
+        {
+          "en": "Maha borrows 10 riyals for a school trip and spends all 10 on the trip. She has no cash left and owes 10 riyals. In this example, she tracks **cash minus what she owes**, so she starts at $−10$. Assume the loan has no interest.",
+          "ar": "اقترضت مها ١٠ ريالات لرحلة مدرسية وأنفقتها كلها في الرحلة. لم يبقَ معها نقد، وعليها دين قدره ١٠ ريالات. في هذا المثال تحسب **ما معها من نقد مطروحاً منه ما عليها من دين**، فتبدأ عند $−10$. نفترض أن القرض بلا فوائد."
+        },
+        {
+          "en": "Maha makes 7 riyals in profit from a school stall after costs and uses it to repay part of the loan. Now she owes 3 riyals, so her position is $−10 + 7 = −3$.",
+          "ar": "حقّقت مها ربحاً قدره ٧ ريالات من كشك مدرسي بعد خصم التكاليف، واستخدمته لسداد جزء من القرض. بقي عليها ٣ ريالات، فأصبح رصيدها وفق هذا الحساب $−10 + 7 = −3$."
+        },
+        {
+          "en": "**−3 is greater than −10** because it is seven steps to the right on the number line. Both are debts in this example. At −3, Maha owes less, so her position is better.",
+          "ar": "**العدد −٣ أكبر من −١٠** لأنه يقع إلى يمينه بسبع خطوات على خط الأعداد. كلاهما يمثّل ديناً في هذا المثال. وعند −٣ يكون الدين أقل، فيكون وضع مها أفضل."
+        },
+        {
+          "en": "If she makes 5 more riyals in profit, she repays the remaining 3 and keeps 2. The calculation $−3 + 5 = +2$ takes her past zero to a positive position.",
+          "ar": "إذا ربحت ٥ ريالات إضافية، تسدّد الريالات الثلاثة المتبقية ويبقى معها ريالان. ويمثّل الحساب $−3 + 5 = +2$ عبورها الصفر إلى رصيد موجب."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "numberline",
+      "min": -10,
+      "max": 2,
+      "step": 1,
+      "jumps": [
+        {
+          "from": -10,
+          "to": -3,
+          "label": "+7"
+        },
+        {
+          "from": -3,
+          "to": 2,
+          "label": "+5"
+        }
+      ],
+      "caption": {
+        "en": "Start at −10. A 7-riyal profit moves you right to −3. Another 5 moves you past zero to +2. Numbers increase from left to right.",
+        "ar": "ابدأ عند −١٠. ينقلك ربح ٧ ريالات يميناً إلى −٣. وتنقلك ٥ ريالات أخرى عبر الصفر إلى +٢. تزداد الأعداد من اليسار إلى اليمين."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "numberline"
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Why does subtracting a negative add?",
+        "ar": "لماذا يؤدي طرح السالب إلى الجمع؟"
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Subtracting means taking something away. If someone cancels a debt of 4 that you owe, your wealth goes **up** by 4: $x − (−4) = x + 4$. You can also see it in a pattern: $3 − 2 = 1$, $3 − 1 = 2$, $3 − 0 = 3$. Each time we subtract one less, the answer grows by one, so $3 − (−1) = 4$.",
+        "ar": "الطرح يعني الإزالة. فإذا ألغى أحدهم ديناً قيمته ٤ عليك، يزداد ما تملكه بمقدار ٤، أي $x − (−4) = x + 4$. ويمكنك ملاحظة ذلك في نمط: $3 − 2 = 1$ و $3 − 1 = 2$ و $3 − 0 = 3$. كلما طرحنا عدداً أصغر بواحد زاد الناتج بواحد، لذا $3 − (−1) = 4$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "sort",
+      "dur": 3000,
+      "kinds": {
+        "u": {
+          "shape": "unit",
+          "label": "1",
+          "color": "#0d9488"
+        }
+      },
+      "items": "u u u -u -u -u -u -u",
+      "result": "3 + (−5) = −2",
+      "caption": {
+        "en": "Zero pairs: each $+1$ cancels a $−1$. Three positives cancel three of the five negatives, leaving $−2$.",
+        "ar": "الأزواج الصفرية: كل $+1$ يلغي $−1$. الموجبات الثلاثة تلغي ثلاثة من السالبات الخمسة، فيبقى $−2$."
+      }
+    },
+    {
+      "t": "proof",
+      "title": {
+        "en": "Why $(−1) × (−1) = 1$",
+        "ar": "لماذا $(−1) × (−1) = 1$"
+      },
+      "steps": [
+        {
+          "en": "Any number times 0 is 0, so $(−1) × 0 = 0$.",
+          "ar": "ناتج ضرب أي عدد في الصفر هو الصفر، لذا $(−1) × 0 = 0$."
+        },
+        {
+          "en": "Write 0 as $1 + (−1)$: $(−1) × (1 + (−1)) = 0$.",
+          "ar": "نكتب الصفر على الصورة $1 + (−1)$: $(−1) × (1 + (−1)) = 0$."
+        },
+        {
+          "en": "Distribute: $(−1) × 1 + (−1) × (−1) = 0$, that is $−1 + (−1) × (−1) = 0$.",
+          "ar": "نوزّع الضرب: $(−1) × 1 + (−1) × (−1) = 0$، أي $−1 + (−1) × (−1) = 0$."
+        },
+        {
+          "en": "The only number that adds to −1 to give 0 is 1, so $(−1) × (−1) = 1$. The rule is forced by the distributive law.",
+          "ar": "العدد الوحيد الذي إذا أضيف إلى −١ أعطى صفراً هو ١، لذا $(−1) × (−1) = 1$. فالقاعدة نتيجة حتمية لخاصية التوزيع."
+        }
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Three calculations",
+        "ar": "ثلاث عمليات"
+      },
+      "steps": [
+        {
+          "en": "$−7 + 3 = −4$: start at −7 and move 3 steps right.",
+          "ar": "$−7 + 3 = −4$: ابدأ من −٧ وتحرك ٣ خطوات إلى اليمين."
+        },
+        {
+          "en": "$5 − (−2) = 5 + 2 = 7$.",
+          "ar": "$5 − (−2) = 5 + 2 = 7$."
+        },
+        {
+          "en": "$(−3) × (−4) = 12$, while $(−3) × 4 = −12$.",
+          "ar": "$(−3) × (−4) = 12$، بينما $(−3) × 4 = −12$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$−3² = 9$",
+        "ar": "$−3² = 9$"
+      },
+      "right": {
+        "en": "$−3² = −9$, but $(−3)² = 9$",
+        "ar": "$−3² = −9$، أما $(−3)² = 9$"
+      },
+      "why": {
+        "en": "Powers are calculated before the minus sign is applied. Only brackets make the whole $−3$ the base.",
+        "ar": "تُحسب القوى قبل تطبيق إشارة السالب، ولا يصبح $−3$ كاملاً هو الأساس إلا بوجود الأقواس."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$−5 > −2$ because $5 > 2$.",
+        "ar": "$−5 > −2$ لأن $5 > 2$."
+      },
+      "right": {
+        "en": "$−5 < −2$",
+        "ar": "$−5 < −2$"
+      },
+      "why": {
+        "en": "On the number line, −5 lies to the left of −2. Five degrees below zero is colder than two degrees below zero.",
+        "ar": "يقع −٥ على خط الأعداد يسار −٢. فخمس درجات تحت الصفر أبرد من درجتين تحت الصفر."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Weather",
+            "ar": "الطقس"
+          },
+          "text": {
+            "en": "A rise from −6 °C to 4 °C is a change of $4 − (−6) = 10$ degrees.",
+            "ar": "الارتفاع من −٦ إلى ٤ درجات مئوية تغيّر مقداره $4 − (−6) = 10$ درجات."
+          }
+        },
+        {
+          "title": {
+            "en": "Geography",
+            "ar": "الجغرافيا"
+          },
+          "text": {
+            "en": "The shore of the Dead Sea lies more than 400 m below sea level, recorded as a negative elevation.",
+            "ar": "يقع شاطئ البحر الميت على عمق يزيد على ٤٠٠ متر تحت مستوى سطح البحر، ويُسجَّل ارتفاعه عدداً سالباً."
+          }
+        },
+        {
+          "title": {
+            "en": "Money",
+            "ar": "المال"
+          },
+          "text": {
+            "en": "Accountants record debts and withdrawals as negative amounts.",
+            "ar": "يسجّل المحاسبون الديون والسحوبات مبالغ سالبة."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "The Chinese text Nine Chapters on the Mathematical Art (compiled by about the 1st century CE) used red counting rods for positive and black rods for negative quantities. In 628 CE the Indian mathematician Brahmagupta stated rules for calculating with \"fortunes\" and \"debts\", including zero. Many European mathematicians still doubted negative numbers until the 17th and 18th centuries.",
+        "ar": "استخدم الكتاب الصيني «الفصول التسعة في فن الرياضيات» (الذي جُمع بحلول القرن الأول الميلادي تقريباً) أعواد عدّ حمراء للكميات الموجبة وسوداء للسالبة. وفي عام ٦٢٨م وضع عالم الرياضيات الهندي براهماغوبتا قواعد للحساب بـ«الأرصدة» و«الديون» وبالصفر. وظل كثير من علماء الرياضيات الأوروبيين يتشككون في الأعداد السالبة حتى القرنين السابع عشر والثامن عشر."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A lift starts on floor −2, goes up 4 floors, then down 9. Where does it stop?",
+        "ar": "بدأ مصعد من الطابق −٢، ثم صعد ٤ طوابق ونزل ٩. عند أي طابق يتوقف؟"
+      },
+      "answer": -7,
+      "solution": {
+        "en": "The upward trip crosses zero to floor 2. Then $2−9=−7$.",
+        "ar": "يصعد المصعد عبر الصفر إلى الطابق ٢، ثم $2−9=−7$."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "One stall owes 10 riyals and another owes 3 riyals, and neither has any cash. Which has the greater position?",
+        "ar": "على كشك دين قدره ١٠ ريالات وعلى كشك آخر دين قدره ٣ ريالات، ولا نقد لدى أيّ منهما. أيّهما رصيده أكبر؟"
+      },
+      "options": [
+        "$−3$",
+        "$−10$",
+        {
+          "en": "Both are equal",
+          "ar": "الرصيدان متساويان"
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "The stall that owes 3 is closer to clearing its debt. Its position of −3 is to the right of −10, so $−3 > −10$.",
+        "ar": "الكشك المدين بثلاثة ريالات أقرب إلى سداد دينه. يقع رصيده −٣ إلى يمين −١٠، لذا $−3 > −10$."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "$−8 + 5 = ?$",
+        "ar": "$−8 + 5 = ?$"
+      },
+      "options": [
+        "$−3$",
+        "$3$",
+        "$−13$",
+        "$13$"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Start at −8 and move 5 steps to the right: you reach −3.",
+        "ar": "ابدأ من −٨ وتحرك ٥ خطوات إلى اليمين فتصل إلى −٣."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "The temperature is −6 °C and rises by 9 degrees. What is the new temperature?",
+        "ar": "درجة الحرارة −٦ درجات مئوية، ثم ارتفعت ٩ درجات. ما درجة الحرارة الجديدة؟"
+      },
+      "answer": 3,
+      "tol": 0,
+      "solution": {
+        "en": "$−6 + 9 = 3$ °C.",
+        "ar": "$−6 + 9 = 3$ درجات مئوية."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Calculate $(−2) × (−3) × (−1)$.",
+        "ar": "احسب $(−2) × (−3) × (−1)$."
+      },
+      "answer": -6,
+      "tol": 0,
+      "solution": {
+        "en": "$(−2) × (−3) = 6$, then $6 × (−1) = −6$. An odd number of negative factors gives a negative result.",
+        "ar": "$(−2) × (−3) = 6$، ثم $6 × (−1) = −6$. عدد فردي من العوامل السالبة يعطي ناتجاً سالباً."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "$−a$ is the opposite of $a$: $a + (−a) = 0$.",
+          "ar": "$−a$ هو المعكوس الجمعي لـ $a$: $a + (−a) = 0$."
+        },
+        {
+          "en": "Subtracting a number is the same as adding its opposite: $a − b = a + (−b)$.",
+          "ar": "طرح عدد يساوي جمع معكوسه: $a − b = a + (−b)$."
+        },
+        {
+          "en": "Negative × negative = positive, a consequence of the distributive law.",
+          "ar": "سالب × سالب = موجب، وهذا نتيجة لخاصية التوزيع."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Prealgebra 2e, Section 3.1: Introduction to Integers",
+      "url": "https://openstax.org/books/prealgebra-2e/pages/3-1-introduction-to-integers",
+      "note": {
+        "en": "number lines, opposites and absolute value",
+        "ar": "خط الأعداد والمعكوس الجمعي والقيمة المطلقة"
+      }
+    },
+    {
+      "title": "Math is Fun: Positive and Negative Numbers",
+      "url": "https://www.mathsisfun.com/positive-negative-integers.html",
+      "note": {
+        "en": "simple rules with pictures",
+        "ar": "قواعد بسيطة مع صور"
+      }
+    },
+    {
+      "title": "Khan Academy: Pre-algebra (negative numbers)",
+      "url": "https://www.khanacademy.org/math/pre-algebra",
+      "note": {
+        "en": "videos and practice",
+        "ar": "فيديوهات وتمارين"
+      }
+    },
+    {
+      "title": "MacTutor: Brahmagupta",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Brahmagupta/",
+      "note": {
+        "en": "early rules for negative numbers and zero",
+        "ar": "القواعد المبكرة للأعداد السالبة والصفر"
+      }
+    },
+    {
+      "title": "Khan Academy Arabic",
+      "url": "https://ar.khanacademy.org/math",
+      "note": {
+        "en": "Arabic explanations and practice",
+        "ar": "شروح وتمارين بالعربية"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A negative number lies below zero on the number line. It can describe a debt, a temperature below zero, or a movement in the negative direction.",
+    "ar": "العدد السالب أصغر من الصفر ويقع على يساره على خط الأعداد. يمكن أن يعبّر عن دين أو درجة حرارة دون الصفر أو حركة في الاتجاه السالب."
+  }
+}

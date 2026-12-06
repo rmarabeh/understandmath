@@ -1,0 +1,469 @@
+{
+  "slug": "area-volume",
+  "difficulty": "beginner",
+  "topic": 2,
+  "prereq": [
+    "circles"
+  ],
+  "related": [
+    "integration"
+  ],
+  "title": {
+    "en": "Area and volume",
+    "ar": "المساحة والحجم"
+  },
+  "question": {
+    "en": "Why is the volume of a cone exactly one third of the cylinder around it?",
+    "ar": "لماذا يساوي حجم المخروط ثلث حجم الأسطوانة المحيطة به تماماً؟"
+  },
+  "objectives": [
+    {
+      "en": "Explain area and perimeter using unit squares and outside edges.",
+      "ar": "تفسير المساحة والمحيط باستخدام مربعات الوحدة والحواف الخارجية."
+    },
+    {
+      "en": "Find volumes of prisms, cylinders, cones and spheres.",
+      "ar": "إيجاد أحجام المنشور والأسطوانة والمخروط والكرة."
+    },
+    {
+      "en": "Understand how area and volume scale.",
+      "ar": "فهم كيف تتغير المساحة والحجم عند التكبير."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Area and perimeter: tiles inside, edging around",
+        "ar": "المساحة والمحيط: بلاط في الداخل وشريط حول الحواف"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "To cover a shape, count the **unit squares** inside it. A square 1 cm by 1 cm has area 1 cm². To put a ribbon around the shape, add the lengths of its **outside edges**. Area uses square units, while perimeter uses length units.",
+        "ar": "لتغطية الشكل، عُدَّ **مربعات الوحدة** داخله. مساحة المربع الذي طول ضلعه ١ سم هي ١ سم². ولوضع شريط حول الشكل، اجمع أطوال **حوافه الخارجية**. تُقاس المساحة بوحدات مربعة، ويُقاس المحيط بوحدات طول."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Rectangle: 4 cm by 3 cm",
+        "ar": "مستطيل أبعاده ٤ سم و٣ سم"
+      },
+      "steps": [
+        {
+          "en": "There are 3 rows of 4 squares, so the area is $3 × 4 = 12$ cm². Multiplying counts all the squares without counting them one by one.",
+          "ar": "هناك ٣ صفوف، في كل صف ٤ مربعات، فالمساحة $3 × 4 = 12$ سم². يحسب الضرب كل المربعات دفعة واحدة."
+        },
+        {
+          "en": "Walk around the four sides: $4 + 3 + 4 + 3 = 14$ cm. The grid lines inside the rectangle are not part of its perimeter.",
+          "ar": "تتبّع الأضلاع الأربعة: $4 + 3 + 4 + 3 = 14$ سم. خطوط الشبكة داخل المستطيل لا تدخل في حساب المحيط."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "unit-grid",
+      "columns": 4,
+      "rows": 3,
+      "caption": {
+        "en": "Count 12 tiles inside and trace 14 cm around the outside.",
+        "ar": "عدّ ١٢ مربعاً في الداخل، ثم تتبّع ١٤ سم حول الحواف."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Square: 3 cm on every side",
+        "ar": "مربع طول ضلعه ٣ سم"
+      },
+      "steps": [
+        {
+          "en": "A square is a rectangle with equal sides. Count 3 rows of 3 squares: $3 × 3 = 9$ cm².",
+          "ar": "المربع مستطيل أضلاعه متساوية. عدّ ٣ صفوف في كل صف ٣ مربعات: $3 × 3 = 9$ سم²."
+        },
+        {
+          "en": "Each of its four sides is 3 cm long, so its perimeter is $4 × 3 = 12$ cm.",
+          "ar": "طول كل ضلع من أضلاعه الأربعة ٣ سم، فمحيطه $4 × 3 = 12$ سم."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "unit-grid",
+      "columns": 3,
+      "rows": 3,
+      "caption": {
+        "en": "Nine square tiles cover the inside. Four equal edges make the boundary.",
+        "ar": "تغطّي تسعة مربعات الداخل، وتكوّن أربع حواف متساوية المحيط."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Right triangle: half the rectangle",
+        "ar": "مثلث قائم: نصف المستطيل"
+      },
+      "steps": [
+        {
+          "en": "A diagonal splits our 4-by-3 rectangle into two matching triangles. Together they cover 12 unit squares, so one triangle covers $12 ÷ 2 = 6$ cm². Pieces of squares along the diagonal count toward the area too.",
+          "ar": "يقسم قطر المستطيل ذي الأبعاد ٤ و٣ المستطيل إلى مثلثين متطابقين. يغطيان معاً ١٢ مربع وحدة، فمساحة أحدهما $12 ÷ 2 = 6$ سم². وتدخل أجزاء المربعات على طول القطر في حساب المساحة أيضاً."
+        },
+        {
+          "en": "Trace the triangle’s own boundary. Its sides are 4 cm, 3 cm and 5 cm, so its perimeter is $4+3+5=12$ cm.",
+          "ar": "تتبّع حواف المثلث نفسه. أطوال أضلاعه ٤ سم و٣ سم و٥ سم، فمحيطه $4+3+5=12$ سم."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "unit-grid",
+      "columns": 4,
+      "rows": 3,
+      "diagonal": 5,
+      "caption": {
+        "en": "The shaded triangle covers half the grid. Its perimeter follows the bottom, the left and the diagonal.",
+        "ar": "يغطي المثلث المظلّل نصف الشبكة. يمر محيطه بالحافة السفلية والحافة اليسرى والقطر."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "For any triangle, measure the height **perpendicular** to the chosen base. Rotate a copy by 180° around the midpoint of a sloping side to make a parallelogram with the same base and height. A parallelogram can be rearranged into a rectangle by moving one end triangle to the other end. One original triangle therefore has area $[[1|2]] × \\text{base} × \\text{height}$.",
+        "ar": "في أي مثلث، قِس الارتفاع **عمودياً** على القاعدة المختارة. أدِر نسخة منه ١٨٠° حول منتصف ضلع جانبي لتشكيل متوازي أضلاع له القاعدة والارتفاع نفسيهما. ويمكن تحويل متوازي الأضلاع إلى مستطيل بنقل مثلث من طرف إلى الطرف الآخر. إذن مساحة المثلث الأصلي $[[1|2]] ×$ القاعدة $×$ الارتفاع."
+      }
+    },
+    {
+      "t": "key",
+      "text": {
+        "en": "Same area can mean different perimeters. A 1-by-6 rectangle and a 2-by-3 rectangle both hold 6 unit squares. Their perimeters are 14 and 10 units.",
+        "ar": "قد تتساوى المساحتان ويختلف المحيطان. يتّسع كلٌّ من المستطيل ١ × ٦ والمستطيل ٢ × ٣ لستة مربعات وحدة، لكن محيطيهما ١٤ و١٠ وحدات."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Filling a water tank",
+        "ar": "ملء خزان ماء"
+      },
+      "text": {
+        "en": "A rectangular water tank has a base of 2 m by 1.5 m. Pour in water layer by layer: each 1 m of height holds $2 × 1.5 = 3$ m³. A cone-shaped funnel with the same base and height holds much less. How much less?",
+        "ar": "خزان ماء على شكل متوازي مستطيلات قاعدته ٢ م × ١٫٥ م. اسكب الماء طبقة بعد طبقة: كل ١ م من الارتفاع يتسع لـ $2 × 1.5 = 3$ م³. أما قمع مخروطي له القاعدة نفسها والارتفاع نفسه فيتسع لكمية أقل بكثير. كم أقل؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "▱",
+          "label": {
+            "en": "Tank base",
+            "ar": "قاعدة الخزان"
+          },
+          "value": "2 × 1.5 m"
+        },
+        {
+          "icon": "💧",
+          "label": {
+            "en": "A layer 1 m high",
+            "ar": "طبقة بارتفاع متر"
+          },
+          "value": "3 m³"
+        },
+        {
+          "icon": "▽",
+          "label": {
+            "en": "Matching cone",
+            "ar": "مخروط مماثل"
+          },
+          "value": "? m³"
+        }
+      ],
+      "caption": {
+        "en": "Tank base (2 × 1.5 m), A layer 1 m high (3 m³), Matching cone (? m³).",
+        "ar": "قاعدة الخزان (2 × 1.5 m)، طبقة بارتفاع متر (3 m³)، مخروط مماثل (? m³)."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Height of water",
+          "ar": "ارتفاع الماء"
+        },
+        "0.5 m",
+        "1 m",
+        "1.5 m",
+        "2 m"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Volume = base area × height",
+            "ar": "الحجم = مساحة القاعدة × الارتفاع"
+          },
+          "1.5 m³",
+          "3 m³",
+          "4.5 m³",
+          "6 m³"
+        ]
+      ],
+      "caption": {
+        "en": "Stacking equal layers: volume grows in proportion to height.",
+        "ar": "تكديس طبقات متساوية: الحجم يزداد بالتناسب مع الارتفاع."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "For any prism or cylinder, volume = base area × height, because it is a stack of identical layers. A pyramid or cone narrows to a point, so its layers shrink; experiments with sand and a proof both show it holds exactly **one third** of the matching prism.",
+        "ar": "في أي منشور أو أسطوانة يكون الحجم = مساحة القاعدة × الارتفاع، لأنه كومة من طبقات متطابقة. أما الهرم أو المخروط فيضيق حتى نقطة، فتصغر طبقاته، والتجارب بالرمل والبرهان كلاهما يبيّن أنه يتسع **لثلث** المنشور المماثل تماماً."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "fillstory"
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Counting squares and cubes",
+        "ar": "عدّ المربعات والمكعبات"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Area counts how many unit squares cover a shape; volume counts how many unit cubes fill a solid. A 3 × 4 rectangle holds 12 squares. Stack 5 such layers and you get 60 cubes: **volume of a prism = base area × height**.",
+        "ar": "المساحة تعدّ مربعات الوحدة التي تغطي الشكل، والحجم يعدّ مكعبات الوحدة التي تملأ المجسم. مستطيل ٣ × ٤ يحتوي على ١٢ مربعاً، وإذا كدّست ٥ طبقات منه حصلت على ٦٠ مكعباً: **حجم المنشور = مساحة القاعدة × الارتفاع**."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "Triangle: $A = [[1|2]]bh$. Parallelogram: $A = bh$. Prism or cylinder: $V = (\\text{base area}) × h$. Pyramid or cone: $V = [[1|3]](\\text{base area}) × h$. Sphere: $V = [[4|3]]πr^3$.",
+        "ar": "المثلث: $A = [[1|2]]bh$. متوازي الأضلاع: $A = bh$. المنشور أو الأسطوانة: $V =$ مساحة القاعدة $× h$. الهرم أو المخروط: $V = [[1|3]] ×$ مساحة القاعدة $× h$. الكرة: $V = [[4|3]]πr^3$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "array",
+      "rows": 3,
+      "cols": 5,
+      "color": "#0d9488",
+      "label": {
+        "en": "3 rows × 5 squares = 15 square units",
+        "ar": "3 صفوف × 5 مربعات = 15 وحدة مربعة"
+      },
+      "dur": 1800,
+      "caption": {
+        "en": "Area counts unit squares. A rectangle is rows of equal squares, so area = length × width.",
+        "ar": "المساحة تعدّ المربعات الوحدية. والمستطيل صفوف من مربعات متساوية، لذا المساحة = الطول × العرض."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "V_cylinder = πr²h        V_cone = [[1|3]]πr²h        V_sphere = [[4|3]]πr³"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "A cube can be cut into three identical pyramids, each with the cube's face as base and the cube's edge as height, so each is $[[1|3]]$ of the cube. The same one-third holds for any pyramid or cone (Cavalieri's principle: solids with equal cross-sections at every height have equal volumes).",
+        "ar": "يمكن تقسيم المكعب إلى ثلاثة أهرامات متطابقة، قاعدة كل منها وجه المكعب وارتفاعه حرف المكعب، فيكون كل هرم $[[1|3]]$ المكعب. والثلث نفسه يصح لأي هرم أو مخروط (مبدأ كافالييري: المجسمات التي تتساوى مقاطعها عند كل ارتفاع تتساوى أحجامها)."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "An ice-cream cone",
+        "ar": "مخروط بوظة"
+      },
+      "steps": [
+        {
+          "en": "Radius 3 cm, height 10 cm.",
+          "ar": "نصف القطر ٣ سم والارتفاع ١٠ سم."
+        },
+        {
+          "en": "$V = [[1|3]] × π × 9 × 10 = 30π ≈ 94.2$ cm³.",
+          "ar": "$V = [[1|3]] × π × 9 × 10 = 30π ≈ 94.2$ سم³."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Doubling all lengths doubles the volume.",
+        "ar": "مضاعفة كل الأطوال تضاعف الحجم."
+      },
+      "right": {
+        "en": "Area ×4, volume ×8.",
+        "ar": "المساحة تُضرب في ٤ والحجم في ٨."
+      },
+      "why": {
+        "en": "Area has two length dimensions ($2^2$), volume three ($2^3$).",
+        "ar": "للمساحة بُعدان طوليان ($2^2$)، وللحجم ثلاثة أبعاد ($2^3$)."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Packaging",
+            "ar": "التغليف"
+          },
+          "text": {
+            "en": "Designers compare volume (contents) with surface area (material).",
+            "ar": "يقارن المصممون الحجم (المحتوى) بالمساحة السطحية (المادة)."
+          }
+        },
+        {
+          "title": {
+            "en": "Biology",
+            "ar": "الأحياء"
+          },
+          "text": {
+            "en": "Large animals have less surface per unit volume, which affects how they lose heat.",
+            "ar": "للحيوانات الكبيرة سطح أقل لكل وحدة حجم، مما يؤثر في فقدانها للحرارة."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Archimedes proved that a sphere has two thirds of the volume (and of the surface) of the cylinder that just contains it, and he asked for this figure to be marked on his tomb. Cicero reported finding the tomb with a sphere and cylinder carved on it.",
+        "ar": "برهن أرخميدس أن حجم الكرة (ومساحة سطحها) يساوي ثلثي حجم الأسطوانة التي تحيط بها تماماً، وطلب أن يُنقش هذا الشكل على قبره. وذكر شيشرون أنه عثر على القبر وعليه كرة وأسطوانة منقوشتان."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A 7-by-5 floor has a 3-by-2 opening and a separate 1-by-1 opening. How many unit squares of floor remain?",
+        "ar": "أرضية أبعادها ٧ في ٥، فيها فتحة أبعادها ٣ في ٢ وفتحة منفصلة أبعادها ١ في ١. كم مربع وحدة يتبقى؟"
+      },
+      "answer": 28,
+      "solution": {
+        "en": "Start with 35 squares. The openings remove 6 and 1, leaving $35−6−1=28$.",
+        "ar": "ابدأ بـ٣٥ مربعاً. تزيل الفتحتان ٦ و١، فيتبقى $35−6−1=28$."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "A cylinder and a cone have the same base and height. The cylinder holds 12 litres. The cone holds…",
+        "ar": "أسطوانة ومخروط لهما القاعدة نفسها والارتفاع نفسه. تتسع الأسطوانة لـ ١٢ لتراً، فيتسع المخروط لـ…"
+      },
+      "options": [
+        {
+          "en": "4 litres",
+          "ar": "٤ لترات"
+        },
+        {
+          "en": "6 litres",
+          "ar": "٦ لترات"
+        },
+        {
+          "en": "12 litres",
+          "ar": "١٢ لتراً"
+        },
+        {
+          "en": "3 litres",
+          "ar": "٣ لترات"
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "A cone is one third of the matching cylinder: $12 ÷ 3 = 4$.",
+        "ar": "حجم المخروط ثلث حجم الأسطوانة المماثلة: $12 ÷ 3 = 4$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Area of a triangle with base 8 and height 5?",
+        "ar": "مساحة مثلث قاعدته ٨ وارتفاعه ٥؟"
+      },
+      "answer": 20,
+      "tol": 0,
+      "solution": {
+        "en": "$[[1|2]] × 8 × 5 = 20$.",
+        "ar": "$[[1|2]] × 8 × 5 = 20$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Area counts unit squares, volume counts unit cubes.",
+          "ar": "المساحة تعدّ مربعات الوحدة، والحجم يعدّ مكعبات الوحدة."
+        },
+        {
+          "en": "Prism: base × height; pyramid or cone: one third of that.",
+          "ar": "المنشور: القاعدة × الارتفاع؛ والهرم أو المخروط: ثلث ذلك."
+        },
+        {
+          "en": "Scale lengths by $k$: area by $k^2$, volume by $k^3$.",
+          "ar": "تكبير الأطوال بمعامل $k$ يكبّر المساحة بـ $k^2$ والحجم بـ $k^3$."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Prealgebra 2e, Section 9.4: Use Properties of Rectangles, Triangles, and Trapezoids",
+      "url": "https://openstax.org/books/prealgebra-2e/pages/9-4-use-properties-of-rectangles-triangles-and-trapezoids",
+      "note": {
+        "en": "area formulas with applications",
+        "ar": "صيغ المساحة مع تطبيقات"
+      }
+    },
+    {
+      "title": "OpenStax, Prealgebra 2e, Section 9.6: Solve Geometry Applications: Volume and Surface Area",
+      "url": "https://openstax.org/books/prealgebra-2e/pages/9-6-solve-geometry-applications-volume-and-surface-area",
+      "note": {
+        "en": "volumes of prisms, cylinders, cones and spheres",
+        "ar": "أحجام المنشورات والأسطوانات والمخاريط والكرات"
+      }
+    },
+    {
+      "title": "Math is Fun: Area",
+      "url": "https://www.mathsisfun.com/geometry/area.html",
+      "note": {
+        "en": "area formulas with pictures",
+        "ar": "صيغ المساحة بالصور"
+      }
+    },
+    {
+      "title": "MacTutor: Archimedes of Syracuse",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Archimedes/",
+      "note": {
+        "en": "the sphere and cylinder",
+        "ar": "الكرة والأسطوانة"
+      }
+    },
+    {
+      "title": "GeoGebra Materials (also in Arabic)",
+      "url": "https://www.geogebra.org/materials",
+      "note": {
+        "en": "interactive geometry applets",
+        "ar": "تطبيقات هندسية تفاعلية"
+      }
+    }
+  ],
+  "definition": {
+    "en": "Perimeter measures length around a shape, area measures the surface it covers in square units, and volume measures the space a solid occupies in cubic units.",
+    "ar": "المحيط يقيس طول الحدود حول الشكل، والمساحة تقيس السطح الذي يغطيه بوحدات مربّعة، والحجم يقيس الحيّز الذي يشغله الجسم بوحدات مكعّبة."
+  }
+}

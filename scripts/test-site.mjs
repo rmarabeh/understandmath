@@ -1,0 +1,103 @@
+import assert from 'node:assert/strict';
+import { createRequire } from 'node:module';
+import { resolve, sep } from 'node:path';
+import { execFileSync } from 'node:child_process';
+
+const { chromium } = createRequire(import.meta.url)('playwright');
+const origin = 'https://understandmath.test';
+const root = resolve('dist');
+execFileSync(process.execPath, ['scripts/build-site.mjs', '--check', '--pages']);
+const browser = await chromium.launch({
+  executablePath: process.env.CHROMIUM_PATH || undefined,
+  args: ['--no-sandbox']
+});
+const errors = [];
+try {
+  const page = await browser.newPage({ reducedMotion: 'reduce' });
+  page.on('pageerror', error => errors.push(error.message));
+  await page.route('**/*', async route => {
+    const url = new URL(route.request().url());
+    const file = resolve(root, '.' + url.pathname);
+    if (url.origin !== origin || !file.startsWith(root + sep)) return route.abort();
+    try { await route.fulfill({path: file}); } catch { await route.fulfill({status: 404, body: 'Not found'}); }
+  });
+  for (const width of [320, 390, 1280]) {
+    await page.setViewportSize({width, height: 850});
+    for (const lang of ['en','ar']) {
+      await page.goto(`${origin}/Understand_Math.html?lang=${lang}#lesson/fractions`);
+      await page.locator('article.lesson').waitFor();
+      const summary = await page.evaluate(() => {
+        const errors = [], slugs = new Set(LESSONS.map(lesson => lesson.slug));
+        let checked = 0;
+        for (const lesson of LESSONS) {
+          stopAnimations();
+          restoreLabs();
+          renderLesson(lesson.slug);
+          const article = document.querySelector('article.lesson');
+          if (!article.querySelector('.bigq + .concept-prediction') || !article.querySelector('.concept-reflection'))
+            errors.push(`${lesson.slug}: discovery order`);
+          if (document.documentElement.scrollWidth > innerWidth + 1)
+            errors.push(`${lesson.slug}: overflow ${document.documentElement.scrollWidth}`);
+          const questions = lesson.blocks.filter(block => block.t === 'num' || block.t === 'mcq');
+          if (questions.length < 3) errors.push(`${lesson.slug}: fewer than three graded checks`);
+          for (const question of questions) {
+            if (!question.q.en.trim() || !question.q.ar.trim() ||
+              (question.t === 'num' && (!Number.isFinite(question.answer) || !question.solution?.ar)) ||
+              (question.t === 'mcq' && (!Number.isInteger(question.answer) || !question.options[question.answer] || !question.explain?.ar))) {
+              errors.push(`${lesson.slug}: invalid answer or translation`);
+            }
+            checked++;
+          }
+          for (const target of [...lesson.prereq, ...lesson.related])
+            if (!slugs.has(target)) errors.push(`${lesson.slug}: missing lesson link ${target}`);
+        }
+        return { lessons: LESSONS.length, checked, errors };
+      });
+      assert.deepEqual(summary.errors, []);
+      console.log(`${summary.lessons} lessons and ${summary.checked} answer records checked at ${width}px in ${lang}.`);
+    }
+  }
+
+  await page.goto(`${origin}/ar/lessons/fractions.html`);
+  await page.locator('#lessontitle').waitFor();
+  assert.equal(await page.locator('html').getAttribute('lang'), 'ar');
+  await page.locator('[data-prediction]').fill('توقّع');
+  await page.locator('[data-concept-submit="prediction"]').click();
+  assert.match(await page.locator('[data-concept-answer="prediction"]').innerText(), /تفسير نموذجي/);
+  await page.locator('[data-complete-lesson]').click();
+  const quiz = page.locator('[data-quiz]').filter({ has: page.locator('[data-o]') }).first();
+  await quiz.locator('[data-o="0"]').click();
+  await page.reload();
+  assert.equal(await page.locator('[data-prediction]').inputValue(), 'توقّع');
+  assert.equal(await page.locator('[data-complete-lesson]').getAttribute('aria-pressed'), 'true');
+  assert.equal(await quiz.locator('[data-o="0"]').getAttribute('aria-pressed'), 'true');
+  assert.match(await page.locator('#lesson-progress').innerText(), /1 من/);
+
+  await page.goto(`${origin}/Understand_Math.html?lang=en#lessons`);
+  await page.locator('#resume-lesson').waitFor();
+  assert.match(await page.locator('#resume-lesson').innerText(), /fractions/i);
+  await page.locator('#lesson-level').selectOption('university');
+  assert.equal(await page.locator('#lessongrid .lessoncard').count(), 6);
+  await page.locator('#topicgrid [data-topic="0"]').click();
+  const dialog = page.locator('dialog[open]');
+  await dialog.locator('.topic-check summary').click();
+  assert.equal(await dialog.locator('.topic-check [data-quiz]').count(), 5);
+  await dialog.locator('.topic-check [data-o]').first().click();
+  await dialog.locator('.topic-check [data-quiz]').filter({ has: page.locator('[data-o]') }).first().locator('.feedback').waitFor();
+  await page.keyboard.press('Escape');
+
+  await page.goto(`${origin}/en/lessons/derivatives.html`);
+  const formal = page.locator('.deeper-lesson');
+  assert.equal(await formal.getAttribute('open'), null);
+  await formal.locator('summary').click();
+  await formal.locator('[data-widget="derivativeBands"]').waitFor();
+
+  const staticPage = await browser.newPage({javaScriptEnabled:false});
+  await staticPage.route(`${origin}/**`, route => route.fulfill({path:resolve(root,'.'+new URL(route.request().url()).pathname)}));
+  await staticPage.goto(`${origin}/en/lessons/chain-rule.html`);
+  assert.match(await staticPage.title(), /The chain rule/);
+  await staticPage.locator('[data-static-lesson] h1').waitFor();
+  assert.deepEqual(errors, []);
+} finally {
+  await browser.close();
+}

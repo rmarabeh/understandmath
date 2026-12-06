@@ -1,0 +1,640 @@
+{
+  "slug": "probability",
+  "difficulty": "beginner",
+  "topic": 6,
+  "prereq": [
+    "fractions"
+  ],
+  "related": [
+    "two-way-tables",
+    "distributions",
+    "percentages"
+  ],
+  "title": {
+    "en": "Understanding probability",
+    "ar": "فهم الاحتمالات"
+  },
+  "question": {
+    "en": "If a coin is fair, why don't we get exactly half heads?",
+    "ar": "إذا كانت القطعة النقدية منتظمة، فلماذا لا نحصل على الصورة في نصف الرميات بالضبط؟"
+  },
+  "objectives": [
+    {
+      "en": "Calculate probabilities of equally likely outcomes.",
+      "ar": "حساب احتمالات النواتج المتساوية الفرص."
+    },
+    {
+      "en": "Distinguish probability from observed frequency.",
+      "ar": "التمييز بين الاحتمال والتكرار النسبي المشاهد."
+    },
+    {
+      "en": "Use the complement rule and avoid the gambler's fallacy.",
+      "ar": "استخدام قاعدة الحدث المتمم وتجنّب «مغالطة المقامر»."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Is this coin fair?",
+        "ar": "هل هذه القطعة النقدية منتظمة؟"
+      },
+      "text": {
+        "en": "A football referee tosses a coin to decide who kicks off. A player complains that the coin \"always\" lands heads. How can we test that? We cannot predict one toss, but we can count what happens over many tosses and compare it with what a fair coin should do.",
+        "ar": "يرمي حكم كرة القدم قطعة نقدية ليقرر من يبدأ اللعب. يشتكي لاعب من أنها «دائماً» تستقر على الصورة. كيف نختبر ذلك؟ لا نستطيع التنبؤ برمية واحدة، لكن يمكننا أن نعد ما يحدث في رميات كثيرة ونقارنه بما يجب أن تفعله قطعة منتظمة."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "⚽",
+          "label": {
+            "en": "Who kicks off?",
+            "ar": "من يبدأ اللعب؟"
+          },
+          "value": ""
+        },
+        {
+          "icon": "🪙",
+          "label": {
+            "en": "Toss the coin",
+            "ar": "ارمِ العملة"
+          },
+          "value": ""
+        },
+        {
+          "icon": "📝",
+          "label": {
+            "en": "Count heads and tails",
+            "ar": "عدّ نتائج كل وجه"
+          },
+          "value": ""
+        }
+      ],
+      "caption": {
+        "en": "Who kicks off?, Toss the coin, Count heads and tails.",
+        "ar": "من يبدأ اللعب؟، ارمِ العملة، عدّ نتائج كل وجه."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 100,
+      "items": [
+        {
+          "label": {
+            "en": "10 tosses",
+            "ar": "١٠ رميات"
+          },
+          "value": 70,
+          "text": "70%"
+        },
+        {
+          "label": {
+            "en": "100 tosses",
+            "ar": "١٠٠ رمية"
+          },
+          "value": 54,
+          "text": "54%"
+        },
+        {
+          "label": {
+            "en": "1000 tosses",
+            "ar": "١٠٠٠ رمية"
+          },
+          "value": 49.7,
+          "text": "49.7%"
+        },
+        {
+          "label": {
+            "en": "10000 tosses",
+            "ar": "١٠٠٠٠ رمية"
+          },
+          "value": 50.2,
+          "text": "50.2%"
+        }
+      ],
+      "caption": {
+        "en": "Percentage of heads: the more tosses, the closer to 50%.",
+        "ar": "نسبة الصور: كلما زادت الرميات اقتربت النسبة من ٥٠٪."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Tosses",
+          "ar": "الرميات"
+        },
+        {
+          "en": "Heads (example run)",
+          "ar": "الصور (تجربة نموذجية)"
+        },
+        {
+          "en": "Fraction of heads",
+          "ar": "نسبة الصور"
+        }
+      ],
+      "rows": [
+        [
+          "10",
+          "7",
+          "0.70"
+        ],
+        [
+          "100",
+          "54",
+          "0.54"
+        ],
+        [
+          "1000",
+          "497",
+          "0.497"
+        ],
+        [
+          "10000",
+          "5021",
+          "0.502"
+        ]
+      ],
+      "caption": {
+        "en": "With more tosses the fraction settles near 0.5, but the count is rarely exactly half.",
+        "ar": "كلما زادت الرميات استقرت النسبة قرب ٠٫٥، لكن العدد نادراً ما يكون النصف تماماً."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Seven heads in ten tosses is not suspicious; small samples wander a lot. Over thousands of tosses a fair coin settles close to one half. The **probability** of heads, $[[1|2]]$, is that long-run fraction. Below you can run the experiment yourself, then we will see how to calculate probabilities without tossing at all.",
+        "ar": "سبع صور في عشر رميات ليست أمراً مريباً، فالعينات الصغيرة تتأرجح كثيراً. أما على مدى آلاف الرميات فتستقر القطعة المنتظمة قرب النصف. و**احتمال** ظهور الصورة، $[[1|2]]$، هو هذه النسبة على المدى الطويل. يمكنك أدناه إجراء التجربة بنفسك، ثم سنرى كيف نحسب الاحتمالات دون أي رمي."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Experiment first",
+        "ar": "ابدأ بالتجربة"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Toss the virtual coin 10 times, then 100, then 1000. Watch the percentage of heads. It wanders at first and then settles near 50%, but it is rarely exactly 50%.",
+        "ar": "ارمِ القطعة النقدية الافتراضية ١٠ مرات، ثم ١٠٠، ثم ١٠٠٠، وراقب نسبة الصورة. تتأرجح في البداية ثم تستقر قرب ٥٠٪، لكنها نادراً ما تساوي ٥٠٪ تماماً."
+      }
+    },
+    {
+      "t": "lab",
+      "id": "probability"
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "If all outcomes of an experiment are equally likely, the probability of an event $A$ is $P(A) = [[number of outcomes in A|total number of outcomes]]$. Every probability lies between 0 (impossible) and 1 (certain).",
+        "ar": "إذا كانت جميع نواتج تجربة متساوية الفرص، فإن احتمال الحدث $A$ هو $P(A) = [[عدد النواتج في A|العدد الكلي للنواتج]]$. وكل احتمال يقع بين ٠ (مستحيل) و١ (مؤكد)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "array",
+      "rows": 6,
+      "cols": 6,
+      "mark": 6,
+      "color": "#c7d2fe",
+      "color2": "#e11d48",
+      "label": {
+        "en": "2 dice: 36 equally likely outcomes",
+        "ar": "حجرا نرد: 36 نتيجة متساوية الاحتمال"
+      },
+      "dur": 2200,
+      "caption": {
+        "en": "Each die has 6 faces, so two dice give 6 × 6 = 36 outcomes. Any 6 of them (like the red row) make a probability of $[[6|36]] = [[1|6]]$.",
+        "ar": "لكل حجر 6 أوجه، لذا يعطي حجران 6 × 6 = 36 نتيجة. وأي 6 منها (مثل الصف الأحمر) تعطي احتمالاً قدره $[[6|36]] = [[1|6]]$."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "0 ≤ P(A) ≤ 1        P(not A) = 1 − P(A)"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Probability describes what happens **in the long run**, not in a few trials. Jacob Bernoulli proved the law of large numbers: as the number of independent trials grows, the relative frequency gets closer and closer to the probability. Closer, though, does not mean equal; the count of heads still varies by chance.",
+        "ar": "الاحتمال يصف ما يحدث **على المدى الطويل** لا في عدد قليل من المحاولات. وقد برهن ياكوب برنولي قانون الأعداد الكبيرة: كلما زاد عدد المحاولات المستقلة اقترب التكرار النسبي من الاحتمال أكثر فأكثر. لكن الاقتراب لا يعني التساوي، فعدد مرات ظهور الصورة يبقى متغيراً بالصدفة."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Two dice: the sum is 7",
+        "ar": "حجرا نرد: المجموع ٧"
+      },
+      "steps": [
+        {
+          "en": "Two dice give $6 × 6 = 36$ equally likely ordered outcomes.",
+          "ar": "حجرا النرد يعطيان $6 × 6 = 36$ ناتجاً مرتباً متساوي الفرص."
+        },
+        {
+          "en": "Sum 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1), which is 6 outcomes.",
+          "ar": "المجموع ٧: (١،٦) و(٢،٥) و(٣،٤) و(٤،٣) و(٥،٢) و(٦،١)، أي ٦ نواتج."
+        },
+        {
+          "en": "$P(\\text{sum } 7) = [[6|36]] = [[1|6]]$.",
+          "ar": "$P(7) = [[6|36]] = [[1|6]]$."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "dice-sum",
+      "caption": {
+        "en": "Rows show the first die and columns the second. Six of the 36 cells sum to seven.",
+        "ar": "تمثّل الصفوف حجر النرد الأول، وتمثّل الأعمدة الثاني. مجموع ستٍّ من الخلايا الـ٣٦ يساوي سبعة."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "When does the first draw change the second?",
+        "ar": "متى يغيّر السحب الأول احتمال السحب الثاني؟"
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "Two events are **independent** if knowing that one occurred leaves the probability of the other unchanged. A **conditional probability** is the chance of an event after we learn that a given condition holds.",
+        "ar": "حدثان **مستقلان** إذا بقي احتمال أحدهما كما هو عند معرفة أن الآخر وقع. و**الاحتمال الشرطي** هو احتمال وقوع حدث بعد أن نعرف أن شرطاً معيّناً تحقّق."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "A bag contains 2 red and 2 blue counters. Draw one at random. Suppose it is red. Compare the chance of red on the next draw when you put the first counter back and when you keep it out.",
+        "ar": "في كيس قطعتان حمراوان وقطعتان زرقاوان. اسحب قطعة عشوائياً، وافترض أنها حمراء. قارن احتمال ظهور الأحمر في السحب التالي إذا أعدت القطعة إلى الكيس وإذا أبقيتها خارجه."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "drawDependence"
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "To find the chance of **two reds**, follow one path. Multiply the chance of the first red by the updated chance of the second red. With replacement this is $[[2|4]] × [[2|4]] = [[1|4]]$. Without replacement it is $[[2|4]] × [[1|3]] = [[1|6]]$.",
+        "ar": "لإيجاد احتمال **قطعتين حمراوين**، تتبّع مساراً واحداً. اضرب احتمال الأحمر في السحب الأول في احتمال الأحمر في السحب الثاني بعد معرفة نتيجة الأول. مع الإرجاع نحصل على $[[2|4]] × [[2|4]] = [[1|4]]$، وبدون الإرجاع نحصل على $[[2|4]] × [[1|3]] = [[1|6]]$."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "At least one head in two tosses",
+        "ar": "صورة واحدة على الأقل في رميتين"
+      },
+      "intro": {
+        "en": "Toss a fair coin twice. What is the chance of seeing a head at least once?",
+        "ar": "ارمِ قطعة نقدية منتظمة مرتين. ما احتمال ظهور الصورة مرة واحدة على الأقل؟"
+      },
+      "figure": {
+        "kind": "probability-tree",
+        "start": {
+          "en": "Start",
+          "ar": "البداية"
+        },
+        "stages": [
+          {
+            "en": "First toss",
+            "ar": "الرمية الأولى"
+          },
+          {
+            "en": "Second toss",
+            "ar": "الرمية الثانية"
+          }
+        ],
+        "children": [
+          {
+            "label": {
+              "en": "Heads",
+              "ar": "صورة"
+            },
+            "chance": [
+              1,
+              2
+            ],
+            "next": [
+              {
+                "label": {
+                  "en": "Heads",
+                  "ar": "صورة"
+                },
+                "chance": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "label": {
+                  "en": "Tails",
+                  "ar": "كتابة"
+                },
+                "chance": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Tails",
+              "ar": "كتابة"
+            },
+            "chance": [
+              1,
+              2
+            ],
+            "next": [
+              {
+                "label": {
+                  "en": "Heads",
+                  "ar": "صورة"
+                },
+                "chance": [
+                  1,
+                  2
+                ]
+              },
+              {
+                "label": {
+                  "en": "Tails",
+                  "ar": "كتابة"
+                },
+                "chance": [
+                  1,
+                  2
+                ],
+                "highlight": true
+              }
+            ]
+          }
+        ],
+        "caption": {
+          "en": "Multiply along one path to find its probability. The highlighted path is tails on both tosses, with probability $[[1|2]] × [[1|2]] = [[1|4]]$.",
+          "ar": "اضرب الاحتمالات على طول المسار الواحد. المسار الملوّن يمثّل ظهور الكتابة في الرميتين، واحتماله $[[1|2]] × [[1|2]] = [[1|4]]$."
+        }
+      },
+      "steps": [
+        {
+          "en": "The opposite event is \"no heads\", i.e. tails both times: $P = [[1|2]] × [[1|2]] = [[1|4]]$.",
+          "ar": "الحدث المتمم هو «لا صورة»، أي كتابة في المرتين: $P = [[1|2]] × [[1|2]] = [[1|4]]$."
+        },
+        {
+          "en": "So $P(\\text{at least one head}) = 1 − [[1|4]] = [[3|4]]$.",
+          "ar": "إذن احتمال صورة واحدة على الأقل $= 1 − [[1|4]] = [[3|4]]$."
+        }
+      ]
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "After five heads in a row, tails is \"due\".",
+        "ar": "بعد خمس صور متتالية «حان دور» الكتابة."
+      },
+      "right": {
+        "en": "The next toss is still $[[1|2]]$ heads, $[[1|2]]$ tails.",
+        "ar": "الرمية التالية احتمالها ما زال $[[1|2]]$ للصورة و $[[1|2]]$ للكتابة."
+      },
+      "why": {
+        "en": "The coin has no memory: tosses are independent. This error is called the gambler's fallacy.",
+        "ar": "القطعة النقدية لا ذاكرة لها، فالرميات مستقلة. ويُسمى هذا الخطأ مغالطة المقامر."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "The sums 2 to 12 of two dice are equally likely, so $P(\\text{sum } 7) = [[1|11]]$.",
+        "ar": "مجاميع حجري النرد من ٢ إلى ١٢ متساوية الفرص، إذن $P(7) = [[1|11]]$."
+      },
+      "right": {
+        "en": "$P(\\text{sum } 7) = [[1|6]]$, while $P(\\text{sum } 2) = [[1|36]]$.",
+        "ar": "$P(7) = [[1|6]]$، بينما $P(2) = [[1|36]]$."
+      },
+      "why": {
+        "en": "Count the underlying equally likely outcomes, not the possible totals.",
+        "ar": "اعدد النواتج الأساسية المتساوية الفرص، لا المجاميع الممكنة."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Weather",
+            "ar": "الطقس"
+          },
+          "text": {
+            "en": "\"70% chance of rain\" summarises many similar past situations.",
+            "ar": "«احتمال هطول المطر ٧٠٪» يلخّص حالات سابقة كثيرة مشابهة."
+          }
+        },
+        {
+          "title": {
+            "en": "Medicine",
+            "ar": "الطب"
+          },
+          "text": {
+            "en": "Clinical trials compare how often outcomes occur with and without a treatment.",
+            "ar": "تقارن التجارب السريرية تكرار النتائج مع العلاج ومن دونه."
+          }
+        },
+        {
+          "title": {
+            "en": "Insurance",
+            "ar": "التأمين"
+          },
+          "text": {
+            "en": "Premiums are set from the probabilities of claims across many people.",
+            "ar": "تُحدَّد أقساط التأمين من احتمالات المطالبات بين أعداد كبيرة من الناس."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "In the 9th century al-Kindi used the frequencies of letters to break codes, an early use of statistics. Gerolamo Cardano wrote on games of chance in the 16th century. Probability as a mathematical theory is usually dated to the 1654 letters between Blaise Pascal and Pierre de Fermat on how to divide the stakes of an unfinished game, and Jacob Bernoulli's Ars Conjectandi (1713) proved the law of large numbers.",
+        "ar": "في القرن التاسع استخدم الكندي تكرار الحروف لكسر الشيفرات، وهو استخدام مبكر للإحصاء. وكتب جيرولامو كاردانو عن ألعاب الحظ في القرن السادس عشر. ويُؤرَّخ عادةً لنشأة نظرية الاحتمالات علماً رياضياً بالرسائل المتبادلة عام ١٦٥٤ بين بليز باسكال وبيير دي فيرما حول تقسيم الرهان في لعبة لم تكتمل، وقد برهن ياكوب برنولي قانون الأعداد الكبيرة في كتابه «فن التخمين» (١٧١٣)."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A bag has 3 blue and 2 green counters. What is the probability of drawing two blues in a row if you do not replace the first counter?",
+        "ar": "في كيس ٣ قطع زرقاء وقطعتان خضراوان. ما احتمال سحب قطعتين زرقاوين متتاليتين من الكيس الممتلئ إذا لم تُعد القطعة الأولى؟"
+      },
+      "answer": 0.3,
+      "solution": {
+        "en": "The first blue has probability $[[3|5]]$. If it is drawn, two blues remain among four counters, so multiply by $[[2|4]]$ to get $[[3|10]]$.",
+        "ar": "احتمال سحب الزرقاء الأولى $[[3|5]]$. إذا سُحبت، تبقى زرقاوان من أربع قطع، فنضرب في $[[2|4]]$ لنحصل على $[[3|10]]$."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What is the probability of rolling a number greater than 4 on a fair die?",
+        "ar": "ما احتمال ظهور عدد أكبر من ٤ عند رمي حجر نرد منتظم؟"
+      },
+      "options": [
+        "$[[1|3]]$",
+        "$[[1|2]]$",
+        "$[[2|3]]$",
+        "$[[1|6]]$"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Greater than 4 means 5 or 6: two of six outcomes, $[[2|6]] = [[1|3]]$.",
+        "ar": "أكبر من ٤ يعني ٥ أو ٦، أي ناتجان من ستة: $[[2|6]] = [[1|3]]$."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "The first counter was red and you kept it out. Why did the chance of red on the second draw fall?",
+        "ar": "كانت القطعة الأولى حمراء وأبقيتها خارج الكيس. لماذا انخفض احتمال الأحمر في السحب الثاني؟"
+      },
+      "options": [
+        {
+          "en": "One of the remaining three counters is red.",
+          "ar": "واحدة فقط من القطع الثلاث الباقية حمراء."
+        },
+        {
+          "en": "The number of red counters stayed the same.",
+          "ar": "بقي عدد القطع الحمراء كما هو."
+        },
+        {
+          "en": "Drawing twice always halves the chance.",
+          "ar": "السحب مرتين ينصّف الاحتمال دائماً."
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "The fraction goes from 2 out of 4 to 1 out of 3 because the removed counter was red.",
+        "ar": "تنخفض النسبة من ٢ من أصل ٤ إلى ١ من أصل ٣ لأن القطعة التي أُخرجت كانت حمراء."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A bag holds 3 red and 5 blue balls. What is P(red) as a decimal?",
+        "ar": "في كيس ٣ كرات حمراء و٥ زرقاء. ما احتمال سحب كرة حمراء على صورة عدد عشري؟"
+      },
+      "answer": 0.375,
+      "tol": 0.0005,
+      "solution": {
+        "en": "$[[3|8]] = 0.375$.",
+        "ar": "$[[3|8]] = 0.375$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "What is the probability of two heads in two tosses of a fair coin (as a decimal)?",
+        "ar": "ما احتمال ظهور الصورة في رميتين متتاليتين لقطعة نقدية منتظمة (على صورة عدد عشري)؟"
+      },
+      "answer": 0.25,
+      "tol": 0.0005,
+      "solution": {
+        "en": "$[[1|2]] × [[1|2]] = [[1|4]] = 0.25$.",
+        "ar": "$[[1|2]] × [[1|2]] = [[1|4]] = 0.25$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "For equally likely outcomes: favourable ÷ total.",
+          "ar": "للنواتج المتساوية الفرص: عدد النواتج المرغوبة ÷ العدد الكلي."
+        },
+        {
+          "en": "Relative frequency approaches probability in the long run, but rarely equals it exactly.",
+          "ar": "يقترب التكرار النسبي من الاحتمال على المدى الطويل، لكنه نادراً ما يساويه تماماً."
+        },
+        {
+          "en": "$P(\\text{not } A) = 1 − P(A)$; independent events have no memory.",
+          "ar": "احتمال الحدث المتمم $= 1 − P(A)$، والأحداث المستقلة لا ذاكرة لها."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Introductory Statistics 2e, Section 3.1: Terminology",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology",
+      "note": {
+        "en": "sample space, events, probability and the law of large numbers",
+        "ar": "فضاء العينة والأحداث والاحتمال وقانون الأعداد الكبيرة"
+      }
+    },
+    {
+      "title": "Math is Fun: Probability",
+      "url": "https://www.mathsisfun.com/data/probability.html",
+      "note": {
+        "en": "simple examples with coins, dice and cards",
+        "ar": "أمثلة بسيطة بالعملات والنرد والورق"
+      }
+    },
+    {
+      "title": "Khan Academy: Statistics and probability",
+      "url": "https://www.khanacademy.org/math/statistics-probability",
+      "note": {
+        "en": "videos and practice",
+        "ar": "فيديوهات وتمارين"
+      }
+    },
+    {
+      "title": "MacTutor: Blaise Pascal",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Pascal/",
+      "note": {
+        "en": "the 1654 letters with Fermat",
+        "ar": "رسائل عام ١٦٥٤ مع فيرما"
+      }
+    },
+    {
+      "title": "MacTutor: Jacob Bernoulli",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Bernoulli_Jacob/",
+      "note": {
+        "en": "the law of large numbers",
+        "ar": "قانون الأعداد الكبيرة"
+      }
+    },
+    {
+      "title": "Seeing Theory (Brown University)",
+      "url": "https://seeing-theory.brown.edu/basic-probability/",
+      "note": {
+        "en": "visual probability experiments",
+        "ar": "تجارب بصرية في الاحتمالات"
+      }
+    },
+    {
+      "title": "Khan Academy Arabic",
+      "url": "https://ar.khanacademy.org/math",
+      "note": {
+        "en": "Arabic explanations and practice",
+        "ar": "شروح وتمارين بالعربية"
+      }
+    }
+  ],
+  "definition": {
+    "en": "Probability measures how likely an event is on a scale from 0 to 1. An impossible event has probability 0, and a certain event has probability 1.",
+    "ar": "الاحتمال يقيس مدى إمكانية حدوث شيء ما بقيمة من ٠ إلى ١. احتمال الحدث المستحيل ٠، واحتمال الحدث المؤكّد ١."
+  }
+}

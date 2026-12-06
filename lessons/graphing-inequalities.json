@@ -1,0 +1,284 @@
+{
+  "slug": "graphing-inequalities",
+  "difficulty": "intermediate",
+  "topic": 1,
+  "prereq": [
+    "inequalities",
+    "linear-functions"
+  ],
+  "related": [
+    "systems-of-equations",
+    "optimization"
+  ],
+  "title": {
+    "en": "Graphing inequalities in two variables",
+    "ar": "تمثيل المتباينات بمتغيرين"
+  },
+  "question": {
+    "en": "How can a shaded region show all the choices that fit a budget?",
+    "ar": "كيف تبيّن منطقة مظلّلة كل الخيارات التي تناسب الميزانية؟"
+  },
+  "objectives": [
+    {
+      "en": "Test a point and tell whether the boundary belongs to the solution.",
+      "ar": "اختبر نقطة وحدّد ما إذا كان الحد جزءاً من الحل."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "model",
+      "title": {
+        "en": "A six-hour workshop",
+        "ar": "ورشة مدتها ست ساعات"
+      },
+      "text": {
+        "en": "A workshop can use up to six hours, split between building ($x$) and painting ($y$). Both times must be nonnegative, and the total must satisfy $x+y≤6$.",
+        "ar": "يمكن أن تستغرق الورشة ست ساعات كحد أقصى، موزّعة بين البناء ($x$) والطلاء ($y$). الزمنان غير سالبين ويحقق مجموعهما $x+y≤6$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🔨",
+          "label": {
+            "en": "Hours building",
+            "ar": "ساعات البناء"
+          },
+          "value": "x"
+        },
+        {
+          "icon": "🎨",
+          "label": {
+            "en": "Hours painting",
+            "ar": "ساعات الطلاء"
+          },
+          "value": "y"
+        },
+        {
+          "icon": "⏱️",
+          "label": {
+            "en": "At most six hours total",
+            "ar": "ست ساعات على الأكثر"
+          },
+          "value": "x + y ≤ 6"
+        }
+      ],
+      "caption": {
+        "en": "Hours building (x), Hours painting (y), At most six hours total (x + y ≤ 6).",
+        "ar": "ساعات البناء (x)، ساعات الطلاء (y)، ست ساعات على الأكثر (x + y ≤ 6)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        7
+      ],
+      "yr": [
+        0,
+        7
+      ],
+      "xstep": 1,
+      "ystep": 1,
+      "curves": [
+        {
+          "f": "6-x",
+          "label": "x + y = 6",
+          "lx": 4
+        }
+      ],
+      "fill": {
+        "f": "6-x",
+        "from": 0,
+        "to": 6,
+        "color": "#0d9488"
+      },
+      "points": [
+        {
+          "x": 2,
+          "y": 1,
+          "label": "(2, 1)",
+          "dy": -12,
+          "color": "#0d9488"
+        },
+        {
+          "x": 4,
+          "y": 4,
+          "label": "(4, 4)",
+          "color": "#e11d48"
+        }
+      ],
+      "caption": {
+        "en": "All feasible points are in the shaded triangle, including its edges. (2, 1) fits. (4, 4) takes eight hours.",
+        "ar": "تقع كل النقاط الممكنة داخل المثلث المظلّل أو على حوافه. النقطة (2, 1) مناسبة، أما (4, 4) فتحتاج إلى ثماني ساعات."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "Draw the equality line first. Keep it solid for $≤$ or $≥$ because equality is allowed. Use a dashed line for $<$ or $>$. Test a point away from the line to decide which side you shade.",
+        "ar": "ارسم مستقيم المساواة أولاً. اجعله متصلاً مع $≤$ أو $≥$ لأن المساواة مسموحة، ومتقطعاً مع $<$ أو $>$. اختبر نقطة خارج المستقيم لاختيار الجهة التي تظلّلها."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Read the situation",
+        "ar": "اقرأ الموقف"
+      },
+      "steps": [
+        {
+          "en": "If each train ticket costs 3 and each bus ticket costs 2, a budget of 12 means $3x+2y≤12$.",
+          "ar": "إذا كان سعر تذكرة القطار ٣ والحافلة ٢، فميزانية ١٢ تعطي $3x+2y≤12$."
+        },
+        {
+          "en": "Along the equality line the budget is used exactly. Moving to one side lowers the total, while moving to the other raises it.",
+          "ar": "على مستقيم المساواة تُستهلك الميزانية تماماً. الانتقال إلى إحدى جهتيه يخفض المجموع والانتقال إلى الجهة الأخرى يرفعه."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Along the equality line the budget is used exactly. Moving to one side lowers the total, while moving to the other raises it.",
+        "ar": "على مستقيم المساواة تُستهلك الميزانية تماماً. الانتقال إلى إحدى جهتيه يخفض المجموع والانتقال إلى الجهة الأخرى يرفعه."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Test the travel budget",
+        "ar": "اختبر ميزانية السفر"
+      },
+      "steps": [
+        {
+          "en": "For $(2,3)$ the cost is $3×2+2×3=12$, so this point is on the included boundary.",
+          "ar": "عند $(2,3)$ تكون التكلفة $3×2+2×3=12$، فتقع النقطة على الحد المشمول."
+        },
+        {
+          "en": "For $(3,2)$ the cost is 13, so it lies outside.",
+          "ar": "عند $(3,2)$ تكون التكلفة ١٣، فتقع النقطة خارج منطقة الحل."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "A dashed boundary includes equality.",
+        "ar": "الحد المتقطّع يشمل المساواة."
+      },
+      "right": {
+        "en": "Use a solid line for $≤$ or $≥$ and a dashed line for a strict inequality.",
+        "ar": "استخدم خطاً متصلاً مع $≤$ أو $≥$ وخطاً متقطّعاً مع المتباينة الصارمة."
+      },
+      "why": {
+        "en": "Along the equality line the budget is used exactly. Moving to one side lowers the total, while moving to the other raises it.",
+        "ar": "على مستقيم المساواة تُستهلك الميزانية تماماً. الانتقال إلى إحدى جهتيه يخفض المجموع والانتقال إلى الجهة الأخرى يرفعه."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Travel budget",
+            "ar": "ميزانية سفر"
+          },
+          "text": {
+            "en": "If each train ticket costs 3 and each bus ticket costs 2, a budget of 12 means $3x+2y≤12$.",
+            "ar": "إذا كان سعر تذكرة القطار ٣ والحافلة ٢، فميزانية ١٢ تعطي $3x+2y≤12$."
+          }
+        }
+      ]
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Which pair is allowed by $x+y<6$?",
+        "ar": "أيّ زوج يحقق $x+y<6$؟"
+      },
+      "options": [
+        "$(2,3)$",
+        "$(2,4)$",
+        "$(4,4)$",
+        "$(1,6)$"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "$2+3=5<6$. The point $(2,4)$ is on the boundary and is excluded by the strict inequality.",
+        "ar": "$2+3=5<6$. تقع النقطة $(2,4)$ على الحد، والمتباينة الصارمة لا تشملها."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Why is $(2,4)$ excluded from $x+y<6$?",
+        "ar": "لماذا لا تحقق $(2,4)$ المتباينة $x+y<6$؟"
+      },
+      "explain": {
+        "en": "The sum equals the boundary value 6.",
+        "ar": "المجموع يساوي القيمة الحدّية ٦."
+      },
+      "options": [
+        {
+          "en": "The inequality is strict and $2+4=6$.",
+          "ar": "المتباينة صارمة و$2+4=6$."
+        },
+        {
+          "en": "Both coordinates are positive.",
+          "ar": "الإحداثيان موجبان."
+        },
+        {
+          "en": "The x-coordinate is too large on its own.",
+          "ar": "الإحداثي السيني وحده كبير جداً."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "For whole tickets with $3x+2y≤12$, if $x=2$, find the maximum $y$.",
+        "ar": "للتذاكر الصحيحة مع $3x+2y≤12$، إذا كان $x=2$ فأوجد أكبر قيمة لـ $y$."
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The remaining budget is 6, enough for three bus tickets.",
+        "ar": "بقيت ٦ وحدات من الميزانية تكفي لثلاث تذاكر حافلة."
+      },
+      "tol": 0
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Along the equality line the budget is used exactly. Moving to one side lowers the total, while moving to the other raises it.",
+          "ar": "على مستقيم المساواة تُستهلك الميزانية تماماً. الانتقال إلى إحدى جهتيه يخفض المجموع والانتقال إلى الجهة الأخرى يرفعه."
+        },
+        {
+          "en": "Use a solid line for $≤$ or $≥$ and a dashed line for a strict inequality.",
+          "ar": "استخدم خطاً متصلاً مع $≤$ أو $≥$ وخطاً متقطّعاً مع المتباينة الصارمة."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "IXL Math",
+      "url": "https://www.ixl.com/math/algebra-1/graph-inequalities",
+      "note": {
+        "en": "Graph linear inequalities",
+        "ar": "تمثيل المتباينات الخطية"
+      }
+    }
+  ],
+  "definition": {
+    "en": "Graphing an inequality means showing all points that make the comparison true. For two variables, the solution can cover a region, and a strict inequality excludes points where the two sides are equal.",
+    "ar": "رسم المتباينة يعني إظهار كل النقاط التي تحقّق المقارنة. ومع متغيّرين قد يغطي الحل منطقة، والمتباينة الصارمة تستثني النقاط التي يتساوى عندها الطرفان."
+  }
+}

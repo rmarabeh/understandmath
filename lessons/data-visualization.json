@@ -1,0 +1,455 @@
+{
+  "slug": "data-visualization",
+  "difficulty": "foundation",
+  "topic": 6,
+  "prereq": [],
+  "related": [
+    "mean-spread"
+  ],
+  "title": {
+    "en": "Data visualization",
+    "ar": "تمثيل البيانات"
+  },
+  "question": {
+    "en": "How can a picture of data reveal a pattern, or hide one?",
+    "ar": "كيف يمكن لصورة البيانات أن تكشف نمطاً أو تخفيه؟"
+  },
+  "objectives": [
+    {
+      "en": "Choose a suitable chart: bar, line, histogram or scatter plot.",
+      "ar": "اختيار التمثيل المناسب: الأعمدة أو الخطوط أو المدرّج التكراري أو الانتشار."
+    },
+    {
+      "en": "Read charts accurately.",
+      "ar": "قراءة التمثيلات البيانية بدقة."
+    },
+    {
+      "en": "Spot misleading graphs.",
+      "ar": "اكتشاف الرسوم البيانية المضللة."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "A month of temperatures",
+        "ar": "شهر من درجات الحرارة"
+      },
+      "text": {
+        "en": "A weather station records the noon temperature every day. As a list of 30 numbers it is hard to see anything. Drawn as a line graph, a warming trend and one unusual cold day jump out immediately.",
+        "ar": "تسجل محطة أرصاد درجة الحرارة عند الظهر كل يوم. وعلى صورة قائمة من ٣٠ عدداً يصعب رؤية أي شيء، أما على شكل خط بياني فيظهر فوراً اتجاه نحو الارتفاع ويوم بارد غير عادي."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🌡️",
+          "label": {
+            "en": "Read at noon daily",
+            "ar": "قِس الحرارة ظهراً كل يوم"
+          },
+          "value": ""
+        },
+        {
+          "icon": "📋",
+          "label": {
+            "en": "Month of measurements",
+            "ar": "قياسات شهر"
+          },
+          "value": "30"
+        },
+        {
+          "icon": "📉",
+          "label": {
+            "en": "Spot the unusual day",
+            "ar": "ابحث عن اليوم غير المعتاد"
+          },
+          "value": ""
+        }
+      ],
+      "caption": {
+        "en": "Read at noon daily, Month of measurements (30), Spot the unusual day.",
+        "ar": "قِس الحرارة ظهراً كل يوم، قياسات شهر (30)، ابحث عن اليوم غير المعتاد."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        30
+      ],
+      "yr": [
+        15,
+        45
+      ],
+      "xstep": 5,
+      "ystep": 5,
+      "curves": [
+        {
+          "f": "29 + 3*sin(x/4) + 0.15*x",
+          "color": "#0d9488"
+        }
+      ],
+      "caption": {
+        "en": "Illustrative temperatures over 30 days. The horizontal axis shows the day and the vertical axis shows temperature in °C. Follow the line to see the dips and rises.",
+        "ar": "درجات حرارة توضيحية على مدى ٣٠ يوماً. يمثّل المحور الأفقي اليوم، والمحور الرأسي درجة الحرارة المئوية. تتبّع الخط لترى الانخفاضات والارتفاعات."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Question about the data",
+          "ar": "السؤال عن البيانات"
+        },
+        {
+          "en": "Best chart",
+          "ar": "أفضل تمثيل"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "How does it change over time?",
+            "ar": "كيف تتغير عبر الزمن؟"
+          },
+          {
+            "en": "line graph",
+            "ar": "خط بياني"
+          }
+        ],
+        [
+          {
+            "en": "Which category is largest?",
+            "ar": "أي فئة هي الأكبر؟"
+          },
+          {
+            "en": "bar chart",
+            "ar": "أعمدة بيانية"
+          }
+        ],
+        [
+          {
+            "en": "How are values spread out?",
+            "ar": "كيف تتوزع القيم؟"
+          },
+          {
+            "en": "histogram",
+            "ar": "مدرّج تكراري"
+          }
+        ],
+        [
+          {
+            "en": "Are two variables related?",
+            "ar": "هل يرتبط متغيران؟"
+          },
+          {
+            "en": "scatter plot",
+            "ar": "مخطط انتشار"
+          }
+        ]
+      ],
+      "caption": {
+        "en": "Choose the chart from the question you want to answer.",
+        "ar": "اختر التمثيل بحسب السؤال الذي تريد الإجابة عنه."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 12,
+      "items": [
+        {
+          "label": {
+            "en": "Football",
+            "ar": "كرة القدم"
+          },
+          "value": 12
+        },
+        {
+          "label": {
+            "en": "Basketball",
+            "ar": "كرة السلة"
+          },
+          "value": 7
+        },
+        {
+          "label": {
+            "en": "Swimming",
+            "ar": "السباحة"
+          },
+          "value": 5
+        },
+        {
+          "label": {
+            "en": "Tennis",
+            "ar": "التنس"
+          },
+          "value": 6
+        }
+      ],
+      "caption": {
+        "en": "A bar chart of favourite sports in a class of 30: the biggest group jumps out.",
+        "ar": "أعمدة بيانية للرياضة المفضلة في صف من ٣٠ طالباً: المجموعة الأكبر تظهر فوراً."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Numbers into pictures",
+        "ar": "من الأرقام إلى الصور"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "A table of 365 daily temperatures is hard to understand. Draw them as a line over the year and the seasons jump out at once. Good charts let our eyes do the work; bad charts can trick them.",
+        "ar": "جدول من ٣٦٥ درجة حرارة يومية صعب الفهم. ارسمها خطاً على مدار العام فتظهر الفصول فوراً. التمثيلات الجيدة تجعل أعيننا تقوم بالعمل، والسيئة قد تخدعها."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "**Bar chart**: compares categories. **Line graph**: shows change over time. **Histogram**: shows how numerical data is distributed in intervals. **Scatter plot**: shows the relationship between two numerical variables.",
+        "ar": "**الأعمدة البيانية**: للمقارنة بين فئات. **الخطوط البيانية**: لإظهار التغير عبر الزمن. **المدرّج التكراري**: لإظهار توزيع البيانات العددية على فترات. **مخطط الانتشار**: لإظهار العلاقة بين متغيرين عدديين."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        12
+      ],
+      "yr": [
+        0,
+        40
+      ],
+      "xstep": 1,
+      "ystep": 10,
+      "curves": [
+        {
+          "f": "18+12*sin((x-4)*PI/6)",
+          "color": "#e11d48",
+          "label": {
+            "en": "temperature",
+            "ar": "درجة الحرارة"
+          },
+          "lx": 6.5
+        }
+      ],
+      "caption": {
+        "en": "A line graph shows change over time at a glance: monthly temperature rises to a summer peak and falls again.",
+        "ar": "الرسم الخطي يبيّن التغير عبر الزمن بنظرة واحدة: الحرارة الشهرية ترتفع إلى ذروة صيفية ثم تنخفض."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Our eyes compare lengths and positions well but areas and angles poorly. That is why bar charts that start at zero are trustworthy: bar length is proportional to the value. Cutting the axis or using 3D effects distorts those lengths.",
+        "ar": "أعيننا تقارن الأطوال والمواضع جيداً لكنها تقارن المساحات والزوايا بشكل ضعيف. لذا فإن الأعمدة البيانية التي تبدأ من الصفر موثوقة: طول العمود يتناسب مع القيمة. أما قطع المحور أو استخدام المؤثرات ثلاثية الأبعاد فيشوّه هذه الأطوال."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Choosing a chart",
+        "ar": "اختيار التمثيل"
+      },
+      "steps": [
+        {
+          "en": "Favourite sport of 30 students → bar chart (categories).",
+          "ar": "الرياضة المفضلة لـ ٣٠ طالباً ← أعمدة بيانية (فئات)."
+        },
+        {
+          "en": "A city's population each year since 1950 → line graph (time).",
+          "ar": "عدد سكان مدينة كل عام منذ ١٩٥٠ ← خط بياني (زمن)."
+        },
+        {
+          "en": "Height versus arm span of students → scatter plot (two variables).",
+          "ar": "الطول مقابل امتداد الذراعين للطلاب ← مخطط انتشار (متغيران)."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "A bar chart whose axis starts at 95 shows that 98 is \"three times\" 96.",
+        "ar": "عمود بياني يبدأ محوره من ٩٥ يُظهر أن ٩٨ «ثلاثة أضعاف» ٩٦."
+      },
+      "right": {
+        "en": "98 is only about 2% more than 96.",
+        "ar": "٩٨ أكبر من ٩٦ بنحو ٢٪ فقط."
+      },
+      "why": {
+        "en": "Truncated axes exaggerate small differences. Always read the scale.",
+        "ar": "المحاور المقطوعة تضخّم الفروق الصغيرة. اقرأ المقياس دائماً."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Public health",
+            "ar": "الصحة العامة"
+          },
+          "text": {
+            "en": "Charts of daily cases helped the public follow epidemics.",
+            "ar": "ساعدت رسوم الحالات اليومية الجمهور على متابعة الأوبئة."
+          }
+        },
+        {
+          "title": {
+            "en": "News",
+            "ar": "الأخبار"
+          },
+          "text": {
+            "en": "Being able to read a chart critically protects you from misleading claims.",
+            "ar": "القدرة على قراءة الرسم البياني بعين ناقدة تحميك من الادعاءات المضللة."
+          }
+        },
+        {
+          "title": {
+            "en": "Sport",
+            "ar": "الرياضة"
+          },
+          "text": {
+            "en": "Coaches use heat maps to show where players spend time on the pitch.",
+            "ar": "يستخدم المدربون الخرائط الحرارية لإظهار أماكن وجود اللاعبين في الملعب."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "William Playfair invented the line graph and bar chart in 1786 and the pie chart in 1801. Florence Nightingale used her \"rose\" diagrams in 1858 to show that most soldiers' deaths in the Crimean War came from preventable disease, which helped change hospital sanitation.",
+        "ar": "ابتكر ويليام بلايفير الخط البياني والأعمدة البيانية عام ١٧٨٦ والقطاعات الدائرية عام ١٨٠١. واستخدمت فلورنس نايتنغيل مخططاتها «الوردية» عام ١٨٥٨ لتبيّن أن معظم وفيات الجنود في حرب القرم كانت بسبب أمراض يمكن الوقاية منها، مما أسهم في تحسين النظافة في المستشفيات."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Which chart best shows whether study time and test score are related?",
+        "ar": "أي تمثيل يبيّن بأفضل صورة ما إذا كانت هناك علاقة بين وقت الدراسة ودرجة الاختبار؟"
+      },
+      "options": [
+        {
+          "en": "Scatter plot",
+          "ar": "مخطط الانتشار"
+        },
+        {
+          "en": "Pie chart",
+          "ar": "القطاعات الدائرية"
+        },
+        {
+          "en": "Bar chart",
+          "ar": "الأعمدة البيانية"
+        },
+        {
+          "en": "Pictogram",
+          "ar": "التمثيل بالصور"
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Two numerical variables per student: plot one against the other.",
+        "ar": "متغيران عدديان لكل طالب: نرسم أحدهما مقابل الآخر."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "In a pie chart of 60 people, 15 chose blue. How many degrees is the blue slice?",
+        "ar": "في قطاعات دائرية لـ ٦٠ شخصاً، اختار ١٥ اللون الأزرق. كم درجة قطاع الأزرق؟"
+      },
+      "answer": 90,
+      "tol": 0,
+      "solution": {
+        "en": "$[[15|60]] × 360° = 90°$.",
+        "ar": "$[[15|60]] × 360° = 90°$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "In a histogram of counts, one bar represents 5 out of 20 observations. What percent is that?",
+        "ar": "في مدرّج تكراري يمثّل أحد الأعمدة ٥ قياسات من ٢٠. كم في المئة؟"
+      },
+      "answer": 25,
+      "tol": 0,
+      "solution": {
+        "en": "Divide the bar count by the total and multiply by 100.",
+        "ar": "اقسم تكرار العمود على المجموع ثم اضرب في ١٠٠."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Match the chart to the data: categories, time, distribution or relationship.",
+          "ar": "اختر التمثيل المناسب للبيانات: فئات أو زمن أو توزيع أو علاقة."
+        },
+        {
+          "en": "Lengths and positions are read most accurately.",
+          "ar": "الأطوال والمواضع تُقرأ بأعلى دقة."
+        },
+        {
+          "en": "Check axes and scales before believing a chart.",
+          "ar": "افحص المحاور والمقاييس قبل أن تصدق الرسم."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Introductory Statistics 2e, Section 2.1: Stem-and-Leaf Graphs, Line Graphs, and Bar Graphs",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-1-stem-and-leaf-graphs-stemplots-line-graphs-and-bar-graphs",
+      "note": {
+        "en": "basic chart types with real data",
+        "ar": "أنواع التمثيلات الأساسية ببيانات حقيقية"
+      }
+    },
+    {
+      "title": "OpenStax, Introductory Statistics 2e, Section 2.2: Histograms, Frequency Polygons, and Time Series Graphs",
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/2-2-histograms-frequency-polygons-and-time-series-graphs",
+      "note": {
+        "en": "showing distributions and trends",
+        "ar": "عرض التوزيعات والاتجاهات"
+      }
+    },
+    {
+      "title": "Math is Fun: Data",
+      "url": "https://www.mathsisfun.com/data/index.html",
+      "note": {
+        "en": "many chart types explained simply",
+        "ar": "أنواع كثيرة من التمثيلات بشرح مبسّط"
+      }
+    },
+    {
+      "title": "Seeing Theory (Brown University)",
+      "url": "https://seeing-theory.brown.edu/basic-probability/",
+      "note": {
+        "en": "visual probability experiments",
+        "ar": "تجارب بصرية في الاحتمالات"
+      }
+    }
+  ],
+  "definition": {
+    "en": "Data visualization shows values in a graph or diagram so we can see differences, patterns or changes.",
+    "ar": "تمثيل البيانات بصرياً يعرض القيم في رسم أو مخطط كي نرى الفروق والأنماط والتغيّرات."
+  }
+}

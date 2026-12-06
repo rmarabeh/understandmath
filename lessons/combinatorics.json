@@ -1,0 +1,390 @@
+{
+  "slug": "combinatorics",
+  "difficulty": "intermediate",
+  "topic": 7,
+  "prereq": [
+    "probability"
+  ],
+  "related": [
+    "distributions",
+    "cryptography"
+  ],
+  "title": {
+    "en": "Counting and combinatorics",
+    "ar": "العد والتوافيق"
+  },
+  "question": {
+    "en": "How many different passwords, outfits or teams are possible, without listing them all?",
+    "ar": "كم كلمة مرور أو مجموعة ملابس أو فريقاً ممكناً، دون أن نسردها كلها؟"
+  },
+  "objectives": [
+    {
+      "en": "Use the multiplication principle.",
+      "ar": "استخدام مبدأ الضرب."
+    },
+    {
+      "en": "Count arrangements (permutations) and selections (combinations).",
+      "ar": "عدّ الترتيبات (التباديل) والاختيارات (التوافيق)."
+    },
+    {
+      "en": "Decide whether order matters.",
+      "ar": "تحديد ما إذا كان الترتيب مهماً."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "How safe is your PIN?",
+        "ar": "ما مدى أمان رمزك السري؟"
+      },
+      "text": {
+        "en": "A phone lock uses a code of digits 0–9. A thief tries one code per second. How long could it take to try every possible code?",
+        "ar": "يستخدم قفل الهاتف رمزاً من الأرقام ٠–٩. يجرّب لص رمزاً واحداً كل ثانية. كم قد يستغرق تجريب كل الرموز الممكنة؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🔢",
+          "label": {
+            "en": "Choices per position",
+            "ar": "خيارات في كل خانة"
+          },
+          "value": "0–9"
+        },
+        {
+          "icon": "🔒",
+          "label": {
+            "en": "Positions in the PIN",
+            "ar": "خانات الرمز"
+          },
+          "value": "4"
+        },
+        {
+          "icon": "⏱️",
+          "label": {
+            "en": "One try per second",
+            "ar": "محاولة كل ثانية"
+          },
+          "value": ""
+        }
+      ],
+      "caption": {
+        "en": "Choices per position (0–9), Positions in the PIN (4), One try per second.",
+        "ar": "خيارات في كل خانة (0–9)، خانات الرمز (4)، محاولة كل ثانية."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 12,
+      "items": [
+        {
+          "label": {
+            "en": "shirts",
+            "ar": "القمصان"
+          },
+          "value": 3
+        },
+        {
+          "label": {
+            "en": "trousers",
+            "ar": "السراويل"
+          },
+          "value": 4
+        },
+        {
+          "label": {
+            "en": "outfits = 3 × 4",
+            "ar": "الأطقم = ٣ × ٤"
+          },
+          "value": 12,
+          "color": "#e11d48"
+        }
+      ],
+      "caption": {
+        "en": "Independent choices multiply.",
+        "ar": "الاختيارات المستقلة تُضرب."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Code length",
+          "ar": "طول الرمز"
+        },
+        {
+          "en": "Possible codes",
+          "ar": "الرموز الممكنة"
+        },
+        {
+          "en": "Time at 1 per second",
+          "ar": "الزمن بمعدل رمز في الثانية"
+        }
+      ],
+      "rows": [
+        [
+          "4",
+          "$10^4 = 10\\,000$",
+          {
+            "en": "about 2.8 hours",
+            "ar": "نحو ٢٫٨ ساعة"
+          }
+        ],
+        [
+          "6",
+          "$10^6 = 1\\,000\\,000$",
+          {
+            "en": "about 11.6 days",
+            "ar": "نحو ١١٫٦ يوماً"
+          }
+        ],
+        [
+          "8",
+          "$10^8$",
+          {
+            "en": "about 3.2 years",
+            "ar": "نحو ٣٫٢ سنوات"
+          }
+        ]
+      ],
+      "caption": {
+        "en": "Each extra digit multiplies the possibilities by 10.",
+        "ar": "كل رقم إضافي يضرب عدد الاحتمالات في ١٠."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Each position has 10 independent choices, so the counts **multiply**: $10 × 10 × 10 × 10$. This multiplication principle is the heart of counting. It explains why longer passwords are so much safer and lets us count outfits, teams and lottery tickets without listing them.",
+        "ar": "لكل خانة ١٠ اختيارات مستقلة، لذا تُ**ضرب** الأعداد: $10 × 10 × 10 × 10$. ومبدأ الضرب هذا هو قلب علم العدّ. وهو يفسّر لماذا تكون كلمات المرور الأطول أكثر أماناً بكثير، ويمكّننا من عدّ الأطقم والفرق وتذاكر اليانصيب دون سردها."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Choices multiply",
+        "ar": "الاختيارات تتضاعف"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "With 3 shirts and 4 trousers you have $3 × 4 = 12$ outfits: each shirt pairs with each pair of trousers. A 4-digit PIN has $10 × 10 × 10 × 10 = 10\\,000$ possibilities. Counting by multiplying is far faster than listing.",
+        "ar": "إذا كان لديك ٣ قمصان و٤ سراويل فلديك $3 × 4 = 12$ طقماً: كل قميص يتوافق مع كل سروال. ورمز PIN من ٤ أرقام له $10 × 10 × 10 × 10 = 10\\,000$ احتمال. العدّ بالضرب أسرع بكثير من السرد."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "**Multiplication principle**: if a task has stages with $m$ and $n$ choices, there are $m × n$ ways. **Permutations** (order matters): $n!$ ways to arrange $n$ items. **Combinations** (order does not matter): $C(n, k) = [[n!|k!(n − k)!]]$ ways to choose $k$ from $n$.",
+        "ar": "**مبدأ الضرب**: إذا كانت للمهمة مراحل فيها $m$ و $n$ من الاختيارات، فهناك $m × n$ طريقة. **التباديل** (الترتيب مهم): $n!$ طريقة لترتيب $n$ من العناصر. **التوافيق** (الترتيب غير مهم): $C(n, k) = [[n!|k!(n − k)!]]$ طريقة لاختيار $k$ من $n$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "array",
+      "rows": 3,
+      "cols": 4,
+      "color": "#9333ea",
+      "label": {
+        "en": "3 shirts × 4 trousers = 12 outfits",
+        "ar": "3 قمصان × 4 سراويل = 12 طقماً"
+      },
+      "dur": 1800,
+      "caption": {
+        "en": "Each row is one shirt, each column one pair of trousers: every dot is a different outfit. Choices multiply.",
+        "ar": "كل صف قميص، وكل عمود سروال: وكل نقطة طقم مختلف. الخيارات تتضاعف بالضرب."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "n! = n × (n − 1) × ⋯ × 2 × 1        C(n, k) = [[n!|k!(n − k)!]]"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Choosing a president and vice-president from 10 people: 10 choices then 9, so 90 ordered pairs. If we just want a 2-person committee, each pair was counted twice (AB and BA), so there are $90 ÷ 2 = 45$. In general, divide by the $k!$ orders of each group.",
+        "ar": "اختيار رئيس ونائب له من ١٠ أشخاص: ١٠ اختيارات ثم ٩، أي ٩٠ زوجاً مرتباً. وإذا أردنا لجنة من شخصين فقط، فكل زوج عُدّ مرتين (أ ب و ب أ)، لذا يوجد $90 ÷ 2 = 45$. وعموماً نقسم على $k!$ وهي عدد ترتيبات كل مجموعة."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "A lottery",
+        "ar": "اليانصيب"
+      },
+      "steps": [
+        {
+          "en": "Choose 6 numbers from 49; order does not matter.",
+          "ar": "اختر ٦ أعداد من ٤٩، والترتيب غير مهم."
+        },
+        {
+          "en": "$C(49, 6) = 13\\,983\\,816$, so one ticket has about a 1 in 14 million chance.",
+          "ar": "$C(49, 6) = 13\\,983\\,816$، فاحتمال فوز تذكرة واحدة نحو ١ من ١٤ مليوناً."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Choosing 3 team members from 10 gives $10 × 9 × 8 = 720$ teams.",
+        "ar": "اختيار ٣ أعضاء لفريق من ١٠ يعطي $10 × 9 × 8 = 720$ فريقاً."
+      },
+      "right": {
+        "en": "$[[720|3!]] = 120$ teams.",
+        "ar": "$[[720|3!]] = 120$ فريقاً."
+      },
+      "why": {
+        "en": "A team is the same whatever order its members were picked in.",
+        "ar": "الفريق هو نفسه مهما كان ترتيب اختيار أعضائه."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Passwords",
+            "ar": "كلمات المرور"
+          },
+          "text": {
+            "en": "Adding characters multiplies the possibilities, making passwords much harder to guess.",
+            "ar": "إضافة حروف تضاعف الاحتمالات، فتصعب كلمات المرور على التخمين."
+          }
+        },
+        {
+          "title": {
+            "en": "Genetics",
+            "ar": "الوراثة"
+          },
+          "text": {
+            "en": "Counting combinations of genes explains the variety of offspring.",
+            "ar": "عدّ توافيق الجينات يفسّر تنوع الأبناء."
+          }
+        },
+        {
+          "title": {
+            "en": "Scheduling",
+            "ar": "الجدولة"
+          },
+          "text": {
+            "en": "Counting possible schedules shows why computers are needed to find the best one.",
+            "ar": "عدّ الجداول الممكنة يبيّن لماذا نحتاج إلى الحواسيب لإيجاد أفضلها."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Al-Khalil ibn Ahmad (8th century) counted the possible Arabic words of a given length when compiling an early dictionary. Ibn Mun'im (13th century, Marrakesh) studied combinations systematically, and the number triangle of combinations was known in India, Persia and China long before Blaise Pascal wrote about it in 1654.",
+        "ar": "عدّ الخليل بن أحمد الفراهيدي (القرن الثامن) الكلمات العربية الممكنة ذات الطول المحدد عند تأليفه معجماً مبكراً. ودرس ابن منعم (القرن الثالث عشر، مراكش) التوافيق بصورة منهجية، وكان مثلث أعداد التوافيق معروفاً في الهند وفارس والصين قبل أن يكتب عنه بليز باسكال عام ١٦٥٤ بزمن طويل."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "In how many ways can 4 runners finish in 1st, 2nd, 3rd and 4th place?",
+        "ar": "بكم طريقة يمكن أن ينهي ٤ عدّائين السباق في المراكز الأول والثاني والثالث والرابع؟"
+      },
+      "options": [
+        "24",
+        "16",
+        "4",
+        "10"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Order matters: $4! = 24$.",
+        "ar": "الترتيب مهم: $4! = 24$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "How many ways can you choose 2 toppings from 6?",
+        "ar": "بكم طريقة يمكنك اختيار إضافتين من ٦ إضافات؟"
+      },
+      "answer": 15,
+      "tol": 0,
+      "solution": {
+        "en": "$C(6, 2) = [[6 × 5|2]] = 15$.",
+        "ar": "$C(6, 2) = [[6 × 5|2]] = 15$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "From four candidates, select a chair and a different secretary. How many assignments are possible?",
+        "ar": "من أربعة مرشّحين، اختر رئيساً وأميناً مختلفاً عنه. كم تعييناً ممكناً؟"
+      },
+      "answer": 12,
+      "tol": 0,
+      "solution": {
+        "en": "The jobs are different. There are $4×3=12$ assignments.",
+        "ar": "الوظيفتان مختلفتان. عدد التعيينات $4×3=12$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Independent choices multiply.",
+          "ar": "الاختيارات المستقلة تُضرب."
+        },
+        {
+          "en": "Order matters → permutations; it does not → combinations.",
+          "ar": "الترتيب مهم ← تباديل؛ غير مهم ← توافيق."
+        },
+        {
+          "en": "$C(n, k) = [[n!|k!(n − k)!]]$.",
+          "ar": "$C(n, k) = [[n!|k!(n − k)!]]$."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Contemporary Mathematics, Section 7.1: The Multiplication Rule for Counting",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/7-1-the-multiplication-rule-for-counting",
+      "note": {
+        "en": "counting with trees and the multiplication rule",
+        "ar": "العدّ بالأشجار ومبدأ الضرب"
+      }
+    },
+    {
+      "title": "Math is Fun: Combinations and Permutations",
+      "url": "https://www.mathsisfun.com/combinatorics/combinations-permutations.html",
+      "note": {
+        "en": "when order matters and when it does not",
+        "ar": "متى يكون الترتيب مهماً ومتى لا يكون"
+      }
+    },
+    {
+      "title": "BetterExplained",
+      "url": "https://betterexplained.com/",
+      "note": {
+        "en": "intuitive explanations and analogies",
+        "ar": "شروح حدسية وتشبيهات"
+      }
+    }
+  ],
+  "definition": {
+    "en": "Combinatorics studies how to count selections, arrangements and other possibilities systematically.",
+    "ar": "علم التوافقيات يدرس طرق عدّ الاختيارات والترتيبات وسائر الاحتمالات بصورة منظّمة."
+  }
+}

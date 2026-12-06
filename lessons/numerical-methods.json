@@ -1,0 +1,447 @@
+{
+  "slug": "numerical-methods",
+  "difficulty": "advanced",
+  "topic": 9,
+  "prereq": [
+    "derivatives",
+    "sequences-recursion"
+  ],
+  "related": [
+    "integration",
+    "optimization"
+  ],
+  "title": {
+    "en": "Numerical methods",
+    "ar": "الطرق العددية"
+  },
+  "question": {
+    "en": "How do computers solve equations that have no neat formula?",
+    "ar": "كيف تحل الحواسيب معادلات ليس لها صيغة جاهزة؟"
+  },
+  "objectives": [
+    {
+      "en": "Understand iteration: improving a guess step by step.",
+      "ar": "فهم التكرار: تحسين التخمين خطوة بعد خطوة."
+    },
+    {
+      "en": "Use bisection and Newton's method to find roots.",
+      "ar": "استخدام طريقة التنصيف وطريقة نيوتن لإيجاد الجذور."
+    },
+    {
+      "en": "Think about accuracy and error.",
+      "ar": "التفكير في الدقة والخطأ."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "A square room of area 2",
+        "ar": "غرفة مربعة مساحتها ٢"
+      },
+      "text": {
+        "en": "An architect needs a square room of area exactly 2 m². The side must be $√2$, but that number has infinitely many decimals and no simple formula gives them. How does a calculator find it?",
+        "ar": "يحتاج مهندس معماري إلى غرفة مربعة مساحتها ٢ م² تماماً. يجب أن يكون الضلع $√2$، لكن لهذا العدد عدداً لا نهائياً من المنازل العشرية، ولا توجد صيغة بسيطة تعطيها. كيف تجده الآلة الحاسبة؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "□",
+          "label": {
+            "en": "Square room area",
+            "ar": "مساحة غرفة مربعة"
+          },
+          "value": "2 m²"
+        },
+        {
+          "icon": "📏",
+          "label": {
+            "en": "Trial side length",
+            "ar": "طول ضلع تجريبي"
+          },
+          "value": "1.4 m"
+        },
+        {
+          "icon": "🧮",
+          "label": {
+            "en": "Refine the estimate",
+            "ar": "حسّن التقدير"
+          },
+          "value": "√2"
+        }
+      ],
+      "caption": {
+        "en": "Square room area (2 m²), Trial side length (1.4 m), Refine the estimate (√2).",
+        "ar": "مساحة غرفة مربعة (2 m²)، طول ضلع تجريبي (1.4 m)، حسّن التقدير (√2)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "numberline",
+      "min": 1.3,
+      "max": 1.6,
+      "step": 0.1,
+      "jumps": [
+        {
+          "from": 1.5,
+          "to": 1.4,
+          "label": ""
+        },
+        {
+          "from": 1.4,
+          "to": 1.41,
+          "label": ""
+        },
+        {
+          "from": 1.41,
+          "to": 1.414,
+          "label": ""
+        }
+      ],
+      "points": [
+        {
+          "v": 1.5,
+          "label": "1.5"
+        },
+        {
+          "v": 1.4142,
+          "label": "√2",
+          "color": "#e11d48"
+        }
+      ],
+      "caption": {
+        "en": "Each guess hops closer to √2 ≈ 1.4142.",
+        "ar": "كل تخمين يقفز أقرب إلى √2 ≈ 1.4142."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Guess $x$",
+          "ar": "التخمين $x$"
+        },
+        {
+          "en": "$x^2$",
+          "ar": "$x^2$"
+        },
+        {
+          "en": "Too big or too small?",
+          "ar": "كبير أم صغير؟"
+        }
+      ],
+      "rows": [
+        [
+          "1.5",
+          "2.25",
+          {
+            "en": "too big",
+            "ar": "كبير"
+          }
+        ],
+        [
+          "1.4",
+          "1.96",
+          {
+            "en": "too small",
+            "ar": "صغير"
+          }
+        ],
+        [
+          "1.41",
+          "1.9881",
+          {
+            "en": "too small",
+            "ar": "صغير"
+          }
+        ],
+        [
+          "1.415",
+          "2.002",
+          {
+            "en": "too big",
+            "ar": "كبير"
+          }
+        ],
+        [
+          "1.4142",
+          "1.99996",
+          {
+            "en": "very close",
+            "ar": "قريب جداً"
+          }
+        ]
+      ],
+      "caption": {
+        "en": "Each guess narrows the gap; repeating the step gives as many digits as we want.",
+        "ar": "كل تخمين يضيّق الفجوة، وتكرار الخطوة يعطي أي عدد نريده من المنازل."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "This \"guess, check, improve\" loop is a **numerical method**. Smarter versions, like Newton's method, improve the guess so fast that a few steps give a dozen correct digits. Computers use such methods to solve equations that have no neat formula.",
+        "ar": "هذه الحلقة «خمّن، تحقّق، حسّن» **طريقة عددية**. والإصدارات الأذكى، مثل طريقة نيوتن، تحسّن التخمين بسرعة كبيرة حتى إن خطوات قليلة تعطي اثني عشر رقماً صحيحاً. وتستخدم الحواسيب هذه الطرق لحل معادلات ليس لها صيغة جاهزة."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Guess, check, improve",
+        "ar": "خمّن، تحقّق، حسّن"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Think of a number whose square is 2. Try 1.5: too big ($2.25$). Try 1.4: too small ($1.96$). The answer is between them. Keep halving the gap and you get as many correct digits as you want. That patient strategy is how calculators and computers solve most real problems.",
+        "ar": "فكّر في عدد مربعه ٢. جرّب ١٫٥: كبير جداً ($2.25$). جرّب ١٫٤: صغير جداً ($1.96$). الإجابة بينهما. استمر في تنصيف الفجوة فتحصل على أي عدد تريده من الأرقام الصحيحة. وهذه الاستراتيجية الصبورة هي الطريقة التي تحل بها الآلات الحاسبة والحواسيب معظم المسائل الحقيقية."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "**Bisection**: if $f$ changes sign on $[a, b]$, a root lies inside; test the midpoint and keep the half where the sign changes. **Newton's method**: from a guess $x_n$, follow the tangent line to the x-axis.",
+        "ar": "**التنصيف**: إذا غيّرت $f$ إشارتها على $[a, b]$ فهناك جذر بينهما؛ نختبر نقطة المنتصف ونُبقي النصف الذي تتغير فيه الإشارة. **طريقة نيوتن**: من تخمين $x_n$ نتبع المماس حتى المحور السيني."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        1,
+        2
+      ],
+      "yr": [
+        -1,
+        2
+      ],
+      "xstep": 0.1,
+      "ystep": 0.5,
+      "curves": [
+        {
+          "f": "x*x-2",
+          "color": "#0e7490",
+          "label": "y = x² − 2",
+          "lx": 1.85
+        }
+      ],
+      "points": [
+        {
+          "x": 1.5,
+          "y": 0.25,
+          "label": "1.5"
+        },
+        {
+          "x": 1.4167,
+          "y": 0.0069,
+          "label": "1.4167",
+          "dy": 22
+        },
+        {
+          "x": 1.41421,
+          "y": 0,
+          "label": "√2 ≈ 1.41421",
+          "dx": -100,
+          "dy": -14
+        }
+      ],
+      "caption": {
+        "en": "Guess, check, improve: each new guess for √2 lands closer to where the curve crosses zero.",
+        "ar": "خمّن، تحقّق، حسّن: كل تخمين جديد لـ √2 يقترب أكثر من النقطة التي يقطع فيها المنحنى الصفر."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "xₙ₊₁ = xₙ − [[f(xₙ)|f′(xₙ)]]"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Close to a root, a smooth curve looks almost like its tangent line, and the tangent's root is easy to find. Each Newton step roughly doubles the number of correct digits when you are near the answer. Bisection is slower but never fails if the sign really changes.",
+        "ar": "قرب الجذر يبدو المنحنى الأملس شبيهاً جداً بمماسه، وجذر المماس سهل الإيجاد. وكل خطوة من خطوات نيوتن تضاعف تقريباً عدد الأرقام الصحيحة عندما نكون قريبين من الإجابة. أما التنصيف فأبطأ لكنه لا يفشل أبداً إذا تغيّرت الإشارة فعلاً."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "$√2$ by Newton's method",
+        "ar": "$√2$ بطريقة نيوتن"
+      },
+      "steps": [
+        {
+          "en": "Solve $f(x) = x^2 − 2 = 0$: $x_{n+1} = x_n − [[x_n^2 − 2|2x_n]]$.",
+          "ar": "نحل $f(x) = x^2 − 2 = 0$: $x_{n+1} = x_n − [[x_n^2 − 2|2x_n]]$."
+        },
+        {
+          "en": "$x_0 = 1$ → $x_1 = 1.5$ → $x_2 ≈ 1.41667$ → $x_3 ≈ 1.4142157$.",
+          "ar": "$x_0 = 1$ ← $x_1 = 1.5$ ← $x_2 ≈ 1.41667$ ← $x_3 ≈ 1.4142157$."
+        },
+        {
+          "en": "True value 1.4142136: six correct digits after three steps.",
+          "ar": "القيمة الحقيقية 1.4142136: ستة أرقام صحيحة بعد ثلاث خطوات."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "A computer answer like 0.30000000000000004 means the computer is broken.",
+        "ar": "ناتج حاسوب مثل 0.30000000000000004 يعني أن الحاسوب معطّل."
+      },
+      "right": {
+        "en": "Computers store most decimals approximately in binary; tiny rounding errors are normal.",
+        "ar": "تخزّن الحواسيب معظم الكسور العشرية تقريبياً بالنظام الثنائي، وأخطاء التقريب الصغيرة أمر طبيعي."
+      },
+      "why": {
+        "en": "0.1 has no exact binary form, just as 1/3 has no exact decimal form.",
+        "ar": "ليس للعدد ٠٫١ صيغة ثنائية دقيقة، كما أن ١/٣ ليس له صيغة عشرية دقيقة."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Engineering design",
+            "ar": "التصميم الهندسي"
+          },
+          "text": {
+            "en": "Car crashes and bridge loads are simulated numerically before anything is built.",
+            "ar": "تُحاكى حوادث السيارات وأحمال الجسور عددياً قبل بناء أي شيء."
+          }
+        },
+        {
+          "title": {
+            "en": "Calculators",
+            "ar": "الآلات الحاسبة"
+          },
+          "text": {
+            "en": "Square roots, logarithms and sines are computed by iterative methods.",
+            "ar": "تُحسب الجذور واللوغاريتمات والجيوب بطرق تكرارية."
+          }
+        },
+        {
+          "title": {
+            "en": "Space missions",
+            "ar": "البعثات الفضائية"
+          },
+          "text": {
+            "en": "Spacecraft trajectories are found by stepping the equations of motion forward in tiny time steps.",
+            "ar": "تُحدَّد مسارات المركبات الفضائية بتقديم معادلات الحركة بخطوات زمنية صغيرة جداً."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Babylonian tablet YBC 7289 (about 1800–1600 BCE) gives √2 correct to about six decimal places. The iteration \"average $x$ and $2/x$\" is often called Heron's method after Heron of Alexandria; it is the same as Newton's method for $x^2 − 2$.",
+        "ar": "يعطي اللوح البابلي YBC 7289 (نحو ١٨٠٠–١٦٠٠ ق.م.) قيمة √2 صحيحة لنحو ست منازل عشرية. والتكرار «خذ متوسط $x$ و $2/x$» يُسمى غالباً طريقة هيرون نسبةً إلى هيرون السكندري، وهو نفسه طريقة نيوتن للدالة $x^2 − 2$."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "$f(1) = −3$ and $f(2) = 4$. Bisection's next test point is…",
+        "ar": "$f(1) = −3$ و $f(2) = 4$. نقطة الاختبار التالية في التنصيف هي…"
+      },
+      "options": [
+        "1.5",
+        "1",
+        "2",
+        "3"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "The sign changes on [1, 2], so test the midpoint 1.5.",
+        "ar": "الإشارة تتغير على [1, 2]، فنختبر نقطة المنتصف ١٫٥."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "One Newton step for $x^2 − 2 = 0$ from $x_0 = 2$ gives $x_1 = ?$",
+        "ar": "خطوة نيوتن واحدة للمعادلة $x^2 − 2 = 0$ من $x_0 = 2$ تعطي $x_1 = ?$"
+      },
+      "answer": 1.5,
+      "tol": 0.0001,
+      "solution": {
+        "en": "$2 − [[4 − 2|4]] = 1.5$.",
+        "ar": "$2 − [[4 − 2|4]] = 1.5$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "An interval has width 8. After exactly three bisection steps, what is its width?",
+        "ar": "عرض الفترة ٨. ما عرضها بعد ثلاث خطوات تنصيف بالضبط؟"
+      },
+      "answer": 1,
+      "tol": 0,
+      "solution": {
+        "en": "Each step halves the width, so $8/2³=1$.",
+        "ar": "تنصّف كل خطوة العرض، إذن $8/2³=1$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Iteration improves an approximate answer step by step.",
+          "ar": "التكرار يحسّن الإجابة التقريبية خطوة بعد خطوة."
+        },
+        {
+          "en": "Bisection is safe; Newton is fast near the root.",
+          "ar": "التنصيف آمن، ونيوتن سريع قرب الجذر."
+        },
+        {
+          "en": "Every numerical answer comes with an error to keep track of.",
+          "ar": "كل إجابة عددية يصاحبها خطأ يجب تتبّعه."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Calculus Volume 1, Section 4.9: Newton's Method",
+      "url": "https://openstax.org/books/calculus-volume-1/pages/4-9-newtons-method",
+      "note": {
+        "en": "the method, examples and when it fails",
+        "ar": "الطريقة وأمثلتها ومتى تفشل"
+      }
+    },
+    {
+      "title": "Math Insight",
+      "url": "https://mathinsight.org/",
+      "note": {
+        "en": "applets for calculus-based methods",
+        "ar": "تطبيقات تفاعلية للطرق المبنية على التفاضل"
+      }
+    },
+    {
+      "title": "Active Calculus (open textbook)",
+      "url": "https://activecalculus.org/",
+      "note": {
+        "en": "discovery-oriented calculus activities",
+        "ar": "أنشطة تفاضل وتكامل قائمة على الاكتشاف"
+      }
+    }
+  ],
+  "definition": {
+    "en": "Numerical methods use step-by-step calculations to approximate answers and assess how close those answers are.",
+    "ar": "الطرق العددية تستخدم حسابات متتابعة لتقريب الإجابات وتقدير مدى قربها من القيمة المطلوبة."
+  }
+}

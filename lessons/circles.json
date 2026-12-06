@@ -1,0 +1,341 @@
+{
+  "slug": "circles",
+  "difficulty": "beginner",
+  "topic": 2,
+  "prereq": [
+    "angles-triangles"
+  ],
+  "related": [
+    "trigonometric-functions",
+    "integration"
+  ],
+  "title": {
+    "en": "Circles",
+    "ar": "الدائرة"
+  },
+  "question": {
+    "en": "What is π, and why is the area of a circle $πr^2$?",
+    "ar": "ما العدد π؟ ولماذا تساوي مساحة الدائرة $πr^2$؟"
+  },
+  "objectives": [
+    {
+      "en": "Name the parts of a circle.",
+      "ar": "تسمية أجزاء الدائرة."
+    },
+    {
+      "en": "Understand π as the ratio of circumference to diameter.",
+      "ar": "فهم π نسبةً بين المحيط والقطر."
+    },
+    {
+      "en": "Explain the area formula by rearranging slices.",
+      "ar": "تفسير صيغة المساحة بإعادة ترتيب القطاعات."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "How far does a bicycle wheel roll?",
+        "ar": "كم تقطع عجلة الدراجة؟"
+      },
+      "text": {
+        "en": "Mark a point on a bicycle tyre and roll the bike forward one full turn. Measure the distance travelled and compare it with the wheel's diameter. Do the same with a coin and a plate.",
+        "ar": "ضع علامة على إطار دراجة وادفعها إلى الأمام دورة كاملة. قِس المسافة المقطوعة وقارنها بقطر العجلة. وكرّر ذلك مع قطعة نقدية وصحن."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "rollstory"
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Object",
+          "ar": "الجسم"
+        },
+        {
+          "en": "Diameter",
+          "ar": "القطر"
+        },
+        {
+          "en": "Distance in one turn",
+          "ar": "المسافة في دورة واحدة"
+        },
+        {
+          "en": "Ratio",
+          "ar": "النسبة"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "coin",
+            "ar": "قطعة نقدية"
+          },
+          "2.5 cm",
+          "7.9 cm",
+          "3.16"
+        ],
+        [
+          {
+            "en": "plate",
+            "ar": "صحن"
+          },
+          "26 cm",
+          "81.5 cm",
+          "3.13"
+        ],
+        [
+          {
+            "en": "bicycle wheel",
+            "ar": "عجلة دراجة"
+          },
+          "66 cm",
+          "207 cm",
+          "3.14"
+        ]
+      ],
+      "caption": {
+        "en": "Measured values: the ratio is always a little more than 3. Exactly, it is π ≈ 3.14159.",
+        "ar": "قيم مقيسة: النسبة دائماً أكبر قليلاً من ٣، وقيمتها الدقيقة π ≈ 3.14159."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The distance around a circle (circumference) divided by the distance across (diameter) is the same for every circle. That constant is **π**. So one turn of a 66 cm wheel moves the bike $π × 66 ≈ 207$ cm, and a bike computer uses exactly this to measure speed.",
+        "ar": "المسافة حول الدائرة (المحيط) مقسومة على المسافة عبرها (القطر) ثابتة لكل الدوائر، وهذا الثابت هو **π**. لذا فإن دورة واحدة لعجلة قطرها ٦٦ سم تحرّك الدراجة $π × 66 ≈ 207$ سم، وهذا بالضبط ما يستخدمه عدّاد الدراجة لقياس السرعة."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Measure any round object",
+        "ar": "قِس أي جسم دائري"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Wrap a string around a plate, a coin and a bottle. In every case the distance around is a little more than 3 times the distance across. That ratio is the same for every circle; we call it **π**, about 3.14159.",
+        "ar": "لُفّ خيطاً حول صحن وقطعة نقدية وزجاجة. ستجد في كل حالة أن المسافة حولها تزيد قليلاً على ٣ أضعاف المسافة عبرها. هذه النسبة ثابتة لكل الدوائر، ونسميها **π**، وتساوي نحو $3.14159$."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A circle is the set of points at a fixed distance $r$ (the radius) from a centre. The diameter is $d = 2r$. **π** is defined as circumference ÷ diameter.",
+        "ar": "الدائرة مجموعة النقاط التي تبعد بُعداً ثابتاً $r$ (نصف القطر) عن نقطة هي المركز. والقطر $d = 2r$. ويُعرَّف **π** بأنه المحيط ÷ القطر."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "circlearea",
+      "n": 16,
+      "dur": 3200,
+      "caption": {
+        "en": "Cut a circle into thin slices and line them up alternately. They form almost a rectangle: height $r$, width half the circumference $πr$. So the area is $πr × r = πr^2$.",
+        "ar": "قطّع الدائرة إلى شرائح رفيعة ورتّبها بالتناوب. تكوّن مستطيلاً تقريباً: ارتفاعه $r$ وعرضه نصف المحيط $πr$. إذن المساحة $πr × r = πr^2$."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "C = 2πr        A = πr²"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Cut a circle into many thin slices like a pizza and lay them alternately point-up and point-down. They form a shape close to a rectangle whose height is $r$ and whose length is half the circumference, $πr$. The more slices, the closer to a rectangle, so the area is $πr × r = πr^2$.",
+        "ar": "قسّم الدائرة إلى قطاعات رفيعة كثيرة مثل البيتزا، ورتّبها بالتناوب رأساً إلى أعلى ورأساً إلى أسفل. تكوّن شكلاً قريباً من مستطيل ارتفاعه $r$ وطوله نصف المحيط، أي $πr$. وكلما زادت القطاعات اقترب الشكل من المستطيل، لذا فالمساحة $πr × r = πr^2$."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "A circular garden of radius 5 m",
+        "ar": "حديقة دائرية نصف قطرها ٥ أمتار"
+      },
+      "steps": [
+        {
+          "en": "Fence needed: $C = 2π × 5 ≈ 31.4$ m.",
+          "ar": "طول السياج: $C = 2π × 5 ≈ 31.4$ متراً."
+        },
+        {
+          "en": "Grass area: $A = π × 5^2 ≈ 78.5$ m².",
+          "ar": "مساحة العشب: $A = π × 5^2 ≈ 78.5$ م²."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "garden-circle",
+      "caption": {
+        "en": "The radius crosses the grass from the centre to the edge. Use the filled region for grass area and the circular outline for fencing.",
+        "ar": "يمتد نصف القطر عبر العشب من المركز إلى الحافة. تمثّل المنطقة الملوّنة مساحة العشب، وتمثّل الحافة الدائرية طول السياج."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Doubling the radius doubles the area.",
+        "ar": "مضاعفة نصف القطر تضاعف المساحة."
+      },
+      "right": {
+        "en": "It multiplies the area by 4.",
+        "ar": "إنها تضرب المساحة في ٤."
+      },
+      "why": {
+        "en": "Area grows with $r^2$: $π(2r)^2 = 4πr^2$.",
+        "ar": "المساحة تتناسب مع $r^2$: $π(2r)^2 = 4πr^2$."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Wheels",
+            "ar": "العجلات"
+          },
+          "text": {
+            "en": "One turn of a wheel moves it forward one circumference.",
+            "ar": "دورة واحدة للعجلة تحركها مسافة تساوي محيطها."
+          }
+        },
+        {
+          "title": {
+            "en": "Pipes",
+            "ar": "الأنابيب"
+          },
+          "text": {
+            "en": "Flow through a pipe depends on its cross-sectional area $πr^2$.",
+            "ar": "يعتمد التدفق في الأنبوب على مساحة مقطعه $πr^2$."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Archimedes trapped π between $3[[10|71]]$ and $3[[1|7]]$ using polygons with 96 sides. In 1424 Jamshid al-Kashi in Samarkand computed 2π to 16 decimal places, a record that stood for about 180 years.",
+        "ar": "حصر أرخميدس π بين $3[[10|71]]$ و $3[[1|7]]$ باستخدام مضلعات لها ٩٦ ضلعاً. وفي عام ١٤٢٤م حسب غياث الدين جمشيد الكاشي في سمرقند قيمة 2π لست عشرة منزلة عشرية، وهو رقم قياسي صمد نحو ١٨٠ عاماً."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "A circle has diameter 10 cm. Its circumference is about…",
+        "ar": "دائرة قطرها ١٠ سم. محيطها تقريباً…"
+      },
+      "options": [
+        "31.4 cm",
+        "78.5 cm",
+        "62.8 cm",
+        "15.7 cm"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "$C = πd ≈ 3.14 × 10 = 31.4$ cm. (78.5 is the area in cm².)",
+        "ar": "$C = πd ≈ 3.14 × 10 = 31.4$ سم. (و٧٨٫٥ هي المساحة بالسنتيمتر المربع.)"
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find the area of a circle of radius 3 (to 2 decimal places).",
+        "ar": "أوجد مساحة دائرة نصف قطرها ٣ (لمنزلتين عشريتين)."
+      },
+      "answer": 28.274333882308138,
+      "tol": 0.01,
+      "solution": {
+        "en": "$π × 9 ≈ 28.27$.",
+        "ar": "$π × 9 ≈ 28.27$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "By what factor does a circle’s area change if its radius doubles?",
+        "ar": "بأي عامل تتغيّر مساحة دائرة إذا تضاعف نصف قطرها؟"
+      },
+      "answer": 4,
+      "tol": 0,
+      "solution": {
+        "en": "Area depends on the square of the radius, so the factor is $2²=4$.",
+        "ar": "تعتمد المساحة على مربع نصف القطر، فالعامل $2²=4$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "π = circumference ÷ diameter, the same for all circles.",
+          "ar": "π = المحيط ÷ القطر، وهو ثابت لكل الدوائر."
+        },
+        {
+          "en": "$C = 2πr$ and $A = πr^2$.",
+          "ar": "$C = 2πr$ و $A = πr^2$."
+        },
+        {
+          "en": "Rearranged slices show why the area is $πr × r$.",
+          "ar": "إعادة ترتيب القطاعات تبيّن لماذا المساحة $πr × r$."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Prealgebra 2e, Section 9.5: Solve Geometry Applications: Circles and Irregular Figures",
+      "url": "https://openstax.org/books/prealgebra-2e/pages/9-5-solve-geometry-applications-circles-and-irregular-figures",
+      "note": {
+        "en": "circumference and area problems",
+        "ar": "مسائل المحيط والمساحة"
+      }
+    },
+    {
+      "title": "Math is Fun: Circle",
+      "url": "https://www.mathsisfun.com/geometry/circle.html",
+      "note": {
+        "en": "parts of a circle and π",
+        "ar": "أجزاء الدائرة و π"
+      }
+    },
+    {
+      "title": "MacTutor: Jamshid al-Kashi",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Kashi/",
+      "note": {
+        "en": "computing π to 16 places in 1424",
+        "ar": "حساب π لست عشرة منزلة عام ١٤٢٤"
+      }
+    },
+    {
+      "title": "GeoGebra Materials (also in Arabic)",
+      "url": "https://www.geogebra.org/materials",
+      "note": {
+        "en": "interactive geometry applets",
+        "ar": "تطبيقات هندسية تفاعلية"
+      }
+    },
+    {
+      "title": "Muslim Heritage",
+      "url": "https://muslimheritage.com/",
+      "note": {
+        "en": "articles on mathematics in Islamic civilisation",
+        "ar": "مقالات عن الرياضيات في الحضارة الإسلامية"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A circle consists of all points at the same distance from a fixed centre. That distance is its radius.",
+    "ar": "الدائرة مجموعة النقاط التي تبعد المسافة نفسها عن نقطة ثابتة تسمّى المركز. وهذه المسافة هي نصف القطر."
+  }
+}

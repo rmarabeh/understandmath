@@ -1,0 +1,374 @@
+{
+  "slug": "matrices",
+  "difficulty": "intermediate",
+  "topic": 8,
+  "prereq": [
+    "vectors",
+    "systems-of-equations"
+  ],
+  "related": [
+    "linear-transformations"
+  ],
+  "title": {
+    "en": "Matrices",
+    "ar": "المصفوفات"
+  },
+  "question": {
+    "en": "How can a table of numbers solve many equations at once and transform images?",
+    "ar": "كيف يمكن لجدول من الأعداد أن يحل معادلات كثيرة دفعة واحدة وأن يحوّل الصور؟"
+  },
+  "objectives": [
+    {
+      "en": "Read a matrix as a table and as an operation.",
+      "ar": "قراءة المصفوفة جدولاً وعمليةً."
+    },
+    {
+      "en": "Multiply a matrix by a vector and by another matrix.",
+      "ar": "ضرب مصفوفة في متجه وفي مصفوفة أخرى."
+    },
+    {
+      "en": "Use determinants and inverses for 2 × 2 systems.",
+      "ar": "استخدام المحددات والمعكوسات لأنظمة ٢ × ٢."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "A juice shop's sales",
+        "ar": "مبيعات محل عصير"
+      },
+      "text": {
+        "en": "A juice shop has two branches. Small cups cost 8 and large cups 12. Branch 1 sold 30 small and 20 large; branch 2 sold 25 small and 40 large. Put the quantities in a table and multiply by the prices to get each branch's revenue in one step.",
+        "ar": "لمحل عصير فرعان. سعر الكوب الصغير ٨ والكبير ١٢. باع الفرع الأول ٣٠ صغيراً و٢٠ كبيراً، وباع الفرع الثاني ٢٥ صغيراً و٤٠ كبيراً. ضع الكميات في جدول واضربها في الأسعار لتحصل على إيراد كل فرع في خطوة واحدة."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🥤",
+          "label": {
+            "en": "Small and large prices",
+            "ar": "سعرا الكوب الصغير والكبير"
+          },
+          "value": "8, 12"
+        },
+        {
+          "icon": "🏪",
+          "label": {
+            "en": "Branch 1 quantities",
+            "ar": "الكميات في الفرع الأول"
+          },
+          "value": "30, 20"
+        },
+        {
+          "icon": "🏪",
+          "label": {
+            "en": "Branch 2 quantities",
+            "ar": "الكميات في الفرع الثاني"
+          },
+          "value": "25, 40"
+        }
+      ],
+      "caption": {
+        "en": "Small and large prices (8, 12), Branch 1 quantities (30, 20), Branch 2 quantities (25, 40).",
+        "ar": "سعرا الكوب الصغير والكبير (8, 12)، الكميات في الفرع الأول (30, 20)، الكميات في الفرع الثاني (25, 40)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 680,
+      "items": [
+        {
+          "label": {
+            "en": "Branch 1",
+            "ar": "الفرع ١"
+          },
+          "value": 480
+        },
+        {
+          "label": {
+            "en": "Branch 2",
+            "ar": "الفرع ٢"
+          },
+          "value": 680
+        }
+      ],
+      "caption": {
+        "en": "Revenue from one matrix multiplication.",
+        "ar": "الإيراد من ضرب مصفوفات واحد."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Branch",
+          "ar": "الفرع"
+        },
+        {
+          "en": "Small × 8",
+          "ar": "صغير × ٨"
+        },
+        {
+          "en": "Large × 12",
+          "ar": "كبير × ١٢"
+        },
+        {
+          "en": "Revenue",
+          "ar": "الإيراد"
+        }
+      ],
+      "rows": [
+        [
+          "1",
+          "30 × 8 = 240",
+          "20 × 12 = 240",
+          "480"
+        ],
+        [
+          "2",
+          "25 × 8 = 200",
+          "40 × 12 = 480",
+          "680"
+        ]
+      ],
+      "caption": {
+        "en": "Each row of quantities is combined with the column of prices: that is matrix multiplication.",
+        "ar": "كل صف من الكميات يُدمج مع عمود الأسعار: وهذا هو ضرب المصفوفات."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The table of quantities is a **matrix**, the prices form a column vector, and \"row times column, then add\" is **matrix multiplication**. The same operation, done billions of times, powers spreadsheets, 3D graphics and neural networks.",
+        "ar": "جدول الكميات **مصفوفة**، والأسعار تكوّن متجهاً عمودياً، و«الصف في العمود ثم الجمع» هو **ضرب المصفوفات**. والعملية نفسها، حين تُنفّذ مليارات المرات، تشغّل جداول البيانات والرسوميات ثلاثية الأبعاد والشبكات العصبية."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "A grid with a purpose",
+        "ar": "شبكة لها هدف"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "A shop sells pens and notebooks in two branches. A table of quantities times a column of prices gives each branch's revenue in one step. That table is a **matrix**, and the step is **matrix multiplication**: rows of the first meet the column of the second.",
+        "ar": "متجر يبيع أقلاماً ودفاتر في فرعين. جدول الكميات مضروباً في عمود الأسعار يعطي إيراد كل فرع في خطوة واحدة. هذا الجدول **مصفوفة**، والخطوة **ضرب المصفوفات**: صفوف الأولى تلتقي بعمود الثانية."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "An $m × n$ matrix has $m$ rows and $n$ columns. In $AB$, each entry is a row of $A$ dotted with a column of $B$ (so the columns of $A$ must equal the rows of $B$). For a 2 × 2 matrix the determinant is $ad − bc$; the matrix has an inverse exactly when the determinant is not 0.",
+        "ar": "للمصفوفة من النوع $m × n$ عدد $m$ من الصفوف و $n$ من الأعمدة. وفي $AB$ يكون كل عنصر حاصل الضرب القياسي لصف من $A$ في عمود من $B$ (لذا يجب أن يساوي عدد أعمدة $A$ عدد صفوف $B$). ومحدد المصفوفة ٢ × ٢ هو $ad − bc$، ولها معكوس تماماً عندما لا يساوي المحدد صفراً."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "array",
+      "rows": 2,
+      "cols": 3,
+      "color": "#2563eb",
+      "label": {
+        "en": "a 2 × 3 matrix: 2 rows, 3 columns",
+        "ar": "مصفوفة 2 × 3: صفان و3 أعمدة"
+      },
+      "dur": 1500,
+      "caption": {
+        "en": "A matrix is a table of numbers; its size is always given as rows × columns.",
+        "ar": "المصفوفة جدول من الأعداد، ويُذكر حجمها دائماً بعدد الصفوف × عدد الأعمدة."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "(a b; c d)(x; y) = (ax + by; cx + dy)        det = ad − bc"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "A system like $2x + y = 5$, $x − y = 1$ is one matrix equation $A\\mathbf{x} = \\mathbf{b}$. If $A$ has an inverse, then $\\mathbf{x} = A^{−1}\\mathbf{b}$, exactly like dividing in $ax = b$. A zero determinant means the two lines are parallel or the same: no unique solution.",
+        "ar": "النظام $2x + y = 5$ و $x − y = 1$ معادلة مصفوفية واحدة $A\\mathbf{x} = \\mathbf{b}$. فإذا كان لـ $A$ معكوس فإن $\\mathbf{x} = A^{−1}\\mathbf{b}$، تماماً كالقسمة في $ax = b$. والمحدد الصفري يعني أن المستقيمين متوازيان أو متطابقان: لا يوجد حل وحيد."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Multiply",
+        "ar": "اضرب"
+      },
+      "steps": [
+        {
+          "en": "$(1\\ 2;\\ 3\\ 4)(5;\\ 6)$: first row $1·5 + 2·6 = 17$, second row $3·5 + 4·6 = 39$.",
+          "ar": "$(1\\ 2;\\ 3\\ 4)(5;\\ 6)$: الصف الأول $1·5 + 2·6 = 17$، والصف الثاني $3·5 + 4·6 = 39$."
+        },
+        {
+          "en": "Result: $(17;\\ 39)$.",
+          "ar": "الناتج: $(17;\\ 39)$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$AB = BA$ for matrices.",
+        "ar": "$AB = BA$ في المصفوفات."
+      },
+      "right": {
+        "en": "In general $AB ≠ BA$.",
+        "ar": "عموماً $AB ≠ BA$."
+      },
+      "why": {
+        "en": "Matrices represent actions; rotating then reflecting differs from reflecting then rotating.",
+        "ar": "المصفوفات تمثّل أفعالاً، والتدوير ثم الانعكاس يختلف عن الانعكاس ثم التدوير."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Images",
+            "ar": "الصور"
+          },
+          "text": {
+            "en": "A digital photo is a matrix of pixel values; filters are matrix operations.",
+            "ar": "الصورة الرقمية مصفوفة من قيم البكسلات، والمرشحات عمليات على المصفوفات."
+          }
+        },
+        {
+          "title": {
+            "en": "Economics",
+            "ar": "الاقتصاد"
+          },
+          "text": {
+            "en": "Input–output models of whole economies use large matrices.",
+            "ar": "نماذج المدخلات والمخرجات لاقتصادات كاملة تستخدم مصفوفات كبيرة."
+          }
+        },
+        {
+          "title": {
+            "en": "Neural networks",
+            "ar": "الشبكات العصبية"
+          },
+          "text": {
+            "en": "Each layer of a neural network is essentially a matrix multiplication.",
+            "ar": "كل طبقة من طبقات الشبكة العصبية هي في جوهرها ضرب مصفوفات."
+          }
+        }
+      ]
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Find the determinant of $(3\\ 2;\\ 1\\ 4)$.",
+        "ar": "أوجد محدد المصفوفة $(3\\ 2;\\ 1\\ 4)$."
+      },
+      "options": [
+        "10",
+        "14",
+        "12",
+        "5"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "$3 × 4 − 2 × 1 = 10$.",
+        "ar": "$3 × 4 − 2 × 1 = 10$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Compute the top entry of $(2\\ 1;\\ 0\\ 3)(4;\\ 5)$.",
+        "ar": "احسب العنصر العلوي في $(2\\ 1;\\ 0\\ 3)(4;\\ 5)$."
+      },
+      "answer": 13,
+      "tol": 0,
+      "solution": {
+        "en": "$2 · 4 + 1 · 5 = 13$.",
+        "ar": "$2 · 4 + 1 · 5 = 13$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find the determinant of the diagonal matrix with diagonal entries 2 and 3.",
+        "ar": "أوجد محدّد مصفوفة قطرية عنصرا قطرها ٢ و٣."
+      },
+      "answer": 6,
+      "tol": 0,
+      "solution": {
+        "en": "Multiply the diagonal entries because the off-diagonal entries are zero.",
+        "ar": "اضرب عنصري القطر لأن العناصر خارج القطر تساوي صفراً."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "A matrix is a table that acts on vectors.",
+          "ar": "المصفوفة جدول يؤثر في المتجهات."
+        },
+        {
+          "en": "Multiply rows by columns; order matters.",
+          "ar": "نضرب الصفوف في الأعمدة، والترتيب مهم."
+        },
+        {
+          "en": "Non-zero determinant ⇔ inverse exists ⇔ unique solution.",
+          "ar": "المحدد غير الصفري ⇔ وجود المعكوس ⇔ حل وحيد."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, College Algebra 2e, Section 7.5: Matrices and Matrix Operations",
+      "url": "https://openstax.org/books/college-algebra-2e/pages/7-5-matrices-and-matrix-operations",
+      "note": {
+        "en": "adding and multiplying matrices",
+        "ar": "جمع المصفوفات وضربها"
+      }
+    },
+    {
+      "title": "OpenStax, College Algebra 2e, Section 7.6: Solving Systems with Gaussian Elimination",
+      "url": "https://openstax.org/books/college-algebra-2e/pages/7-6-solving-systems-with-gaussian-elimination",
+      "note": {
+        "en": "matrices for systems of equations",
+        "ar": "المصفوفات لحل أنظمة المعادلات"
+      }
+    },
+    {
+      "title": "Math is Fun: Matrices",
+      "url": "https://www.mathsisfun.com/algebra/matrix-introduction.html",
+      "note": {
+        "en": "friendly introduction",
+        "ar": "مدخل ميسّر"
+      }
+    },
+    {
+      "title": "Immersive Linear Algebra",
+      "url": "https://immersivemath.com/",
+      "note": {
+        "en": "interactive matrix diagrams",
+        "ar": "رسوم تفاعلية للمصفوفات"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A matrix is a rectangular table of entries arranged in rows and columns. It can represent data, a system of equations or a linear transformation.",
+    "ar": "المصفوفة جدول مستطيل من عناصر مرتّبة في صفوف وأعمدة. ويمكن أن تمثّل بيانات أو نظام معادلات أو تحويلاً خطياً."
+  }
+}

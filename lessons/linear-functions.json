@@ -1,0 +1,673 @@
+{
+  "slug": "linear-functions",
+  "difficulty": "beginner",
+  "topic": 3,
+  "prereq": [
+    "domain-range",
+    "coordinate-geometry"
+  ],
+  "related": [
+    "linear-equations",
+    "derivatives",
+    "systems-of-equations"
+  ],
+  "title": {
+    "en": "Linear functions",
+    "ar": "الدوال الخطية"
+  },
+  "question": {
+    "en": "What does it mean for something to change at a constant rate?",
+    "ar": "ماذا يعني أن يتغير شيء بمعدل ثابت؟"
+  },
+  "objectives": [
+    {
+      "en": "Interpret slope as a rate of change and the intercept as a starting value.",
+      "ar": "تفسير الميل معدلاً للتغير والمقطع قيمةً ابتدائية."
+    },
+    {
+      "en": "Write $y = mx + b$ from a description or two points.",
+      "ar": "كتابة $y = mx + b$ من وصف أو من نقطتين."
+    },
+    {
+      "en": "Use linear models to make predictions.",
+      "ar": "استخدام النماذج الخطية للتنبؤ."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Filling a pool",
+        "ar": "ملء مسبح"
+      },
+      "text": {
+        "en": "A pool already holds 2000 litres. A hose adds 500 litres every hour. The amount of water is a function of time with a **starting value** and a **constant rate**.",
+        "ar": "في مسبح ٢٠٠٠ لتر من الماء. يضيف خرطوم ٥٠٠ لتر كل ساعة. كمية الماء دالة في الزمن لها **قيمة ابتدائية** و**معدل ثابت**."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🏊",
+          "label": {
+            "en": "Water already in the pool",
+            "ar": "الماء الموجود في المسبح"
+          },
+          "value": "2000 L"
+        },
+        {
+          "icon": "💧",
+          "label": {
+            "en": "Added each hour",
+            "ar": "يُضاف كل ساعة"
+          },
+          "value": "+500 L"
+        },
+        {
+          "icon": "⏱️",
+          "label": {
+            "en": "After one hour",
+            "ar": "بعد ساعة واحدة"
+          },
+          "value": "2500 L"
+        }
+      ],
+      "caption": {
+        "en": "Water already in the pool (2000 L), Added each hour (+500 L), After one hour (2500 L).",
+        "ar": "الماء الموجود في المسبح (2000 L)، يُضاف كل ساعة (+500 L)، بعد ساعة واحدة (2500 L)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 4000,
+      "items": [
+        {
+          "label": {
+            "en": "0 h",
+            "ar": "٠ ساعة"
+          },
+          "value": 2000
+        },
+        {
+          "label": {
+            "en": "1 h",
+            "ar": "ساعة"
+          },
+          "value": 2500
+        },
+        {
+          "label": {
+            "en": "2 h",
+            "ar": "ساعتان"
+          },
+          "value": 3000
+        },
+        {
+          "label": {
+            "en": "3 h",
+            "ar": "٣ ساعات"
+          },
+          "value": 3500
+        },
+        {
+          "label": {
+            "en": "4 h",
+            "ar": "٤ ساعات"
+          },
+          "value": 4000
+        }
+      ],
+      "caption": {
+        "en": "Litres in the pool: the same 500 L added every hour.",
+        "ar": "اللترات في المسبح: ٥٠٠ لتر نفسها تُضاف كل ساعة."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Hours $t$",
+          "ar": "الساعات $t$"
+        },
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Water $W$ (L)",
+            "ar": "الماء $W$ (لتر)"
+          },
+          "2000",
+          "2500",
+          "3000",
+          "3500",
+          "4000"
+        ],
+        [
+          {
+            "en": "Change",
+            "ar": "التغيّر"
+          },
+          "—",
+          "+500",
+          "+500",
+          "+500",
+          "+500"
+        ]
+      ],
+      "caption": {
+        "en": "Constant change each hour → straight-line graph.",
+        "ar": "تغيّر ثابت كل ساعة ← رسم مستقيم."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "So $W(t) = 500t + 2000$: the slope 500 is the rate (litres per hour) and the intercept 2000 is the amount at $t = 0$. Every linear function has this structure, and recognising it in a story is the main skill.",
+        "ar": "إذن $W(t) = 500t + 2000$: الميل ٥٠٠ هو المعدل (لتر في الساعة)، والمقطع ٢٠٠٠ هو الكمية عند $t = 0$. وكل دالة خطية لها هذه البنية، وتمييزها داخل القصة هو المهارة الأساسية."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Same step every time",
+        "ar": "الخطوة نفسها في كل مرة"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "A taxi starts at 10 and adds 2.5 for every kilometre. Each extra kilometre adds the **same** amount, so the graph of cost against distance is a straight line. That constant step is the slope; the starting fee is where the line crosses the y-axis.",
+        "ar": "تبدأ أجرة سيارة الأجرة من ١٠ وتزيد ٢٫٥ لكل كيلومتر. كل كيلومتر إضافي يضيف المقدار **نفسه**، لذا يكون رسم التكلفة مقابل المسافة خطاً مستقيماً. هذه الخطوة الثابتة هي الميل، والأجرة الابتدائية هي نقطة تقاطع المستقيم مع محور الصادات."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "linear"
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A linear function has the form $f(x) = mx + b$. The slope $m$ is the change in $y$ for each increase of 1 in $x$; $b = f(0)$ is the y-intercept.",
+        "ar": "الدالة الخطية على الصورة $f(x) = mx + b$. الميل $m$ هو التغير في $y$ عند زيادة $x$ بمقدار ١، و $b = f(0)$ هو المقطع الصادي."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        -1,
+        5
+      ],
+      "yr": [
+        -2,
+        10
+      ],
+      "xstep": 1,
+      "ystep": 2,
+      "curves": [
+        {
+          "f": "2*x+1",
+          "color": "#6366f1",
+          "label": {
+            "en": "slope 2",
+            "ar": "الميل 2"
+          },
+          "lx": 4.2
+        },
+        {
+          "f": "0.5*x+1",
+          "color": "#0d9488",
+          "label": {
+            "en": "slope 0.5",
+            "ar": "الميل 0.5"
+          },
+          "lx": 4.4
+        },
+        {
+          "f": "-x+4",
+          "color": "#e11d48",
+          "label": {
+            "en": "slope −1",
+            "ar": "الميل −1"
+          },
+          "lx": 4.4
+        }
+      ],
+      "points": [
+        {
+          "x": 0,
+          "y": 1,
+          "label": {
+            "en": "intercept 1",
+            "ar": "المقطع 1"
+          },
+          "dx": 8,
+          "dy": -12
+        }
+      ],
+      "caption": {
+        "en": "The slope says how steep the line is and which way it goes; the intercept is where it starts on the y-axis.",
+        "ar": "الميل يبيّن مدى انحدار الخط واتجاهه، والمقطع هو نقطة بدايته على محور y."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "m = [[change in y|change in x]] = [[y₂ − y₁|x₂ − x₁]]"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "If the rate of change is constant, then from any point, moving 1 to the right always raises $y$ by $m$. Points that keep that same steepness all lie on one straight line. Positive $m$ means rising, negative means falling, $m = 0$ means flat.",
+        "ar": "إذا كان معدل التغير ثابتاً، فإن التحرك ١ إلى اليمين من أي نقطة يرفع $y$ دائماً بمقدار $m$. والنقاط التي تحافظ على الانحدار نفسه تقع كلها على مستقيم واحد. الميل الموجب يعني الصعود، والسالب يعني الهبوط، و $m = 0$ يعني خطاً أفقياً."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Four kinds of slope",
+        "ar": "أربعة أنواع من الميل"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Start at a point on the line and choose another point. Find the horizontal change $Δx$ and the vertical change $Δy$. The slope tells you how much $y$ changes for a given change in $x$. On a straight line, the same horizontal step gives the same vertical change wherever you start.",
+        "ar": "ابدأ من نقطة على المستقيم واختر نقطة أخرى. احسب التغيّر الأفقي $Δx$ والتغيّر الرأسي $Δy$. يخبرك الميل بمقدار تغيّر $y$ عندما تتغيّر $x$. وعلى المستقيم، تؤدي الخطوة الأفقية نفسها إلى التغيّر الرأسي نفسه أينما بدأت."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Positive slope: right 3, up 4",
+        "ar": "ميل موجب: ٣ يميناً و٤ صعوداً"
+      },
+      "steps": [
+        {
+          "en": "From $(0,1)$ to $(3,5)$, $x$ increases by 3 and $y$ increases by 4. The slope is $m = [[+4|+3]] = [[4|3]]$.",
+          "ar": "من $(0,1)$ إلى $(3,5)$، تزيد $x$ بمقدار ٣ وتزيد $y$ بمقدار ٤. الميل هو $m = [[+4|+3]] = [[4|3]]$."
+        },
+        {
+          "en": "For every **3-unit increase in x, y increases by 4 units**. Another 3 units to the right takes you from $(3,5)$ to $(6,9)$.",
+          "ar": "مع كل **زيادة في x بمقدار ٣ وحدات، تزيد y بمقدار ٤ وحدات**. والتحرّك ٣ وحدات أخرى يميناً ينقلك من $(3,5)$ إلى $(6,9)$."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "slope",
+      "points": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          6,
+          9
+        ]
+      ],
+      "caption": {
+        "en": "A rising line repeats the step +3 horizontally, +4 vertically.",
+        "ar": "يكرّر المستقيم الصاعد الخطوة +٣ أفقياً و+٤ رأسياً."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Negative slope: right 3, down 4",
+        "ar": "ميل سالب: ٣ يميناً و٤ نزولاً"
+      },
+      "steps": [
+        {
+          "en": "From $(0,9)$ to $(3,5)$, $x$ increases by 3 and $y$ decreases by 4. The slope is $m = [[−4|+3]] = −[[4|3]]$.",
+          "ar": "من $(0,9)$ إلى $(3,5)$، تزيد $x$ بمقدار ٣ وتنقص $y$ بمقدار ٤. الميل هو $m = [[−4|+3]] = −[[4|3]]$."
+        },
+        {
+          "en": "For every **3-unit increase in x, y decreases by 4 units**. Repeat the step to reach $(6,1)$.",
+          "ar": "مع كل **زيادة في x بمقدار ٣ وحدات، تنقص y بمقدار ٤ وحدات**. كرّر الخطوة لتصل إلى $(6,1)$."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "slope",
+      "points": [
+        [
+          0,
+          9
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "caption": {
+        "en": "A falling line repeats the step +3 horizontally, −4 vertically.",
+        "ar": "يكرّر المستقيم الهابط الخطوة +٣ أفقياً و−٤ رأسياً."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Zero slope: right 3, stay at the same height",
+        "ar": "ميل صفري: ٣ يميناً مع بقاء الارتفاع ثابتاً"
+      },
+      "steps": [
+        {
+          "en": "From $(0,4)$ to $(3,4)$, $x$ increases by 3 and $y$ changes by 0. The slope is $m = [[0|3]] = 0$.",
+          "ar": "من $(0,4)$ إلى $(3,4)$، تزيد $x$ بمقدار ٣ ولا تتغيّر $y$. الميل هو $m = [[0|3]] = 0$."
+        },
+        {
+          "en": "Move 3 more units to $(6,4)$ and $y$ stays at 4. The line $y=4$ is horizontal.",
+          "ar": "تحرّك ٣ وحدات أخرى إلى $(6,4)$، فتبقى $y$ عند ٤. المستقيم $y=4$ أفقي."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "slope",
+      "points": [
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "caption": {
+        "en": "On the horizontal line, each 3-unit increase in x gives zero change in y.",
+        "ar": "على المستقيم الأفقي، كل زيادة في x بمقدار ٣ وحدات تقابلها زيادة صفرية في y."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Undefined slope: up 4, no horizontal change",
+        "ar": "ميل غير معرّف: ٤ صعوداً دون تغيّر أفقي"
+      },
+      "steps": [
+        {
+          "en": "From $(2,1)$ to $(2,5)$, $y$ increases by 4 and $x$ stays at 2. The slope would require $[[4|0]]$, which is undefined.",
+          "ar": "من $(2,1)$ إلى $(2,5)$، تزيد $y$ بمقدار ٤ وتبقى $x$ عند ٢. ولحساب الميل نحتاج إلى $[[4|0]]$، وهو غير معرّف."
+        },
+        {
+          "en": "You can go up 4 more units to $(2,9)$, still with no horizontal change. The vertical line $x=2$ gives several values of $y$ for the same $x$, so it cannot be written as $y=f(x)$.",
+          "ar": "يمكنك الصعود ٤ وحدات أخرى إلى $(2,9)$ من دون تغيّر أفقي. يعطي المستقيم الرأسي $x=2$ عدة قيم لـ $y$ عند قيمة $x$ نفسها، لذا لا يمكن كتابته على الصورة $y=f(x)$."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "slope",
+      "points": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          9
+        ]
+      ],
+      "caption": {
+        "en": "On the vertical line, y increases by 4 each step and x stays fixed. There is no 3-unit step in x along this line.",
+        "ar": "على المستقيم الرأسي، تزيد y بمقدار ٤ في كل خطوة وتبقى x ثابتة. لا توجد خطوة أفقية مقدارها ٣ وحدات على هذا المستقيم."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "A phone plan",
+        "ar": "باقة هاتف"
+      },
+      "steps": [
+        {
+          "en": "A plan costs 20 per month plus 0.5 per GB of data.",
+          "ar": "باقة تكلف ٢٠ شهرياً و٠٫٥ لكل غيغابايت من البيانات."
+        },
+        {
+          "en": "Cost $C(g) = 0.5g + 20$. Slope 0.5 per GB, intercept 20.",
+          "ar": "التكلفة $C(g) = 0.5g + 20$. الميل ٠٫٥ لكل غيغابايت، والمقطع ٢٠."
+        },
+        {
+          "en": "For 30 GB: $C = 15 + 20 = 35$.",
+          "ar": "لـ ٣٠ غيغابايت: $C = 15 + 20 = 35$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "In $y = 3 − 2x$ the slope is 3.",
+        "ar": "في $y = 3 − 2x$ الميل ٣."
+      },
+      "right": {
+        "en": "The slope is −2 (the coefficient of $x$); 3 is the intercept.",
+        "ar": "الميل −٢ (معامل $x$)، و٣ هو المقطع."
+      },
+      "why": {
+        "en": "Rewrite as $y = −2x + 3$ to match $mx + b$.",
+        "ar": "أعد كتابتها $y = −2x + 3$ لتطابق $mx + b$."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Unit conversion",
+            "ar": "تحويل الوحدات"
+          },
+          "text": {
+            "en": "°F $= 1.8 ×$ °C $+ 32$ is linear.",
+            "ar": "الفهرنهايت $= 1.8 ×$ المئوية $+ 32$ علاقة خطية."
+          }
+        },
+        {
+          "title": {
+            "en": "Saving",
+            "ar": "الادخار"
+          },
+          "text": {
+            "en": "Saving a fixed amount each week makes savings grow linearly.",
+            "ar": "ادخار مبلغ ثابت أسبوعياً يجعل المدّخرات تنمو خطياً."
+          }
+        },
+        {
+          "title": {
+            "en": "Speed",
+            "ar": "السرعة"
+          },
+          "text": {
+            "en": "At constant speed, distance $= $ speed $×$ time.",
+            "ar": "عند سرعة ثابتة تكون المسافة $=$ السرعة $×$ الزمن."
+          }
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Phone and data plans",
+        "ar": "باقات الهاتف والبيانات"
+      },
+      "searchText": {
+        "en": "A fixed fee plus a price per minute is a straight line. Compare plans by finding where the lines cross.",
+        "ar": "رسم ثابت مع سعر لكل دقيقة خط مستقيم. قارن الباقات بإيجاد نقطة تقاطع المستقيمات."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "A plan charges **15 per month** plus **0.25 per minute**. The fixed fee is where the graph starts (the y-intercept) and the price per minute is how steeply it climbs (the slope). Move the sliders to build your own plan.",
+        "ar": "تتقاضى باقة **١٥ شهرياً** و**٠٫٢٥ لكل دقيقة**. الرسم الثابت هو نقطة بداية المنحنى (المقطع الصادي)، وسعر الدقيقة هو مدى انحداره (الميل). حرّك المؤشرات لتبني باقتك."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "plan"
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "Bill $= m × \\text{minutes} + b$: a linear model.",
+          "ar": "الفاتورة $= m ×$ الدقائق $+ b$: نموذج خطي."
+        },
+        {
+          "en": "Two plans cost the same where their lines intersect: solve the two equations together.",
+          "ar": "تتساوى تكلفة باقتين عند تقاطع مستقيميهما: نحل المعادلتين معاً."
+        }
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Plan A: 15 + 0.25x. Plan B: 0.40x.",
+        "ar": "الباقة أ: 15 + 0.25x. الباقة ب: 0.40x."
+      },
+      "steps": [
+        {
+          "en": "Equal when $15 + 0.25x = 0.40x$, so $x = 100$ minutes.",
+          "ar": "تتساويان عندما $15 + 0.25x = 0.40x$، أي $x = 100$ دقيقة."
+        },
+        {
+          "en": "Use fewer than 100 minutes? Choose B. More? Choose A.",
+          "ar": "تستهلك أقل من ١٠٠ دقيقة؟ اختر ب. أكثر؟ اختر أ."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A tank reading goes from 49 litres at minute 2 to 40 litres at minute 8. Find the slope in litres per minute.",
+        "ar": "تنتقل قراءة خزان من ٤٩ لتراً عند الدقيقة ٢ إلى ٤٠ لتراً عند الدقيقة ٨. أوجد الميل باللتر لكل دقيقة."
+      },
+      "answer": -1.5,
+      "solution": {
+        "en": "The water drops by 9 litres in 6 minutes. Divide signed change by elapsed time: $[[40−49|8−2]]=−1.5$.",
+        "ar": "تنخفض كمية الماء ٩ لترات خلال ٦ دقائق. اقسم التغيّر بإشارته على الزمن المنقضي: $[[40−49|8−2]]=−1.5$."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "A plant is 4 cm tall and grows 1.5 cm per week. Which function gives its height after $w$ weeks?",
+        "ar": "نبتة طولها ٤ سم وتنمو ١٫٥ سم أسبوعياً. أي دالة تعطي طولها بعد $w$ أسبوعاً؟"
+      },
+      "options": [
+        "$h = 1.5w + 4$",
+        "$h = 4w + 1.5$",
+        "$h = 5.5w$",
+        "$h = 1.5 + w$"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Starting value 4 (intercept), rate 1.5 per week (slope).",
+        "ar": "القيمة الابتدائية ٤ (المقطع)، والمعدل ١٫٥ أسبوعياً (الميل)."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "What is the slope of the line through $(1, 3)$ and $(4, 12)$?",
+        "ar": "ما ميل المستقيم المار بالنقطتين $(1, 3)$ و $(4, 12)$؟"
+      },
+      "answer": 3,
+      "tol": 0,
+      "solution": {
+        "en": "$[[12 − 3|4 − 1]] = [[9|3]] = 3$.",
+        "ar": "$[[12 − 3|4 − 1]] = [[9|3]] = 3$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Linear = constant rate of change = straight-line graph.",
+          "ar": "خطي = معدل تغير ثابت = رسم مستقيم."
+        },
+        {
+          "en": "$m$: change per unit of $x$; $b$: value when $x = 0$.",
+          "ar": "$m$: التغير لكل وحدة من $x$؛ $b$: القيمة عندما $x = 0$."
+        },
+        {
+          "en": "Many everyday costs and conversions are linear.",
+          "ar": "كثير من التكاليف والتحويلات اليومية خطية."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, College Algebra 2e, Section 4.1: Linear Functions",
+      "url": "https://openstax.org/books/college-algebra-2e/pages/4-1-linear-functions",
+      "note": {
+        "en": "rate of change, slope–intercept form and real models",
+        "ar": "معدل التغير، وصيغة الميل والمقطع، ونماذج واقعية"
+      }
+    },
+    {
+      "title": "OpenStax, Elementary Algebra 2e, Section 4.5: Use the Slope–Intercept Form of an Equation of a Line",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/4-5-use-the-slope-intercept-form-of-an-equation-of-a-line",
+      "note": {
+        "en": "interpreting slope and intercept in applications",
+        "ar": "تفسير الميل والمقطع في التطبيقات"
+      }
+    },
+    {
+      "title": "Khan Academy: Algebra",
+      "url": "https://www.khanacademy.org/math/algebra",
+      "note": {
+        "en": "videos and practice",
+        "ar": "فيديوهات وتمارين"
+      }
+    },
+    {
+      "title": "Desmos graphing calculator",
+      "url": "https://www.desmos.com/",
+      "note": {
+        "en": "graph the functions yourself and move the sliders",
+        "ar": "ارسم الدوال بنفسك وحرّك المؤشرات"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A linear function here has the form $f(x)=mx+b$. Its graph is a straight line, and $m$ tells how much the output changes when the input increases by 1.",
+    "ar": "الدالة الخطية هنا على الصورة $f(x)=mx+b$. رسمها خط مستقيم، ويمثّل $m$ مقدار تغيّر الناتج عند زيادة المدخل بمقدار ١."
+  }
+}

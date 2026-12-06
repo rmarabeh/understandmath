@@ -1,0 +1,242 @@
+{
+  "slug": "order-of-operations",
+  "difficulty": "foundation",
+  "topic": 0,
+  "prereq": [
+    "multiplication-division"
+  ],
+  "related": [
+    "powers-roots",
+    "expressions-identities"
+  ],
+  "title": {
+    "en": "Order of operations",
+    "ar": "ترتيب العمليات"
+  },
+  "question": {
+    "en": "Why do parentheses change the answer?",
+    "ar": "لماذا تغيّر الأقواس الناتج؟"
+  },
+  "objectives": [
+    {
+      "en": "Compare a grouping of objects with the expression that describes it.",
+      "ar": "قارن بين تجميع الأشياء والعبارة الحسابية التي تصفه."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "model",
+      "title": {
+        "en": "Two shelves, two arrangements",
+        "ar": "رفّان وترتيبان"
+      },
+      "text": {
+        "en": "Put 2 stacks of 6 notebooks on a shelf and add 6 loose notebooks. The arrangement is $6+2×6=18$. If each of 6 boxes contains a group of 6 and a group of 2, the total is $(6+2)×6=48$.",
+        "ar": "ضع رزمتين من الدفاتر في كلٍّ منهما ٦ دفاتر على رف، وأضف ٦ دفاتر منفردة. المجموع $6+2×6=18$. وإذا احتوى كلٌّ من ٦ صناديق على مجموعة من ٦ دفاتر وأخرى من دفترين، فالمجموع $(6+2)×6=48$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "📚",
+          "label": {
+            "en": "Two stacks of six",
+            "ar": "رزمتان في كلٍّ منهما ستة"
+          },
+          "value": "2 × 6"
+        },
+        {
+          "icon": "📒",
+          "label": {
+            "en": "Six loose notebooks",
+            "ar": "ستة دفاتر منفردة"
+          },
+          "value": "+6"
+        },
+        {
+          "icon": "▦",
+          "label": {
+            "en": "Count the groups first",
+            "ar": "احسب المجموعات أولاً"
+          },
+          "value": "18"
+        }
+      ],
+      "caption": {
+        "en": "Two stacks of six (2 × 6), Six loose notebooks (+6), Count the groups first (18).",
+        "ar": "رزمتان في كلٍّ منهما ستة (2 × 6)، ستة دفاتر منفردة (+6)، احسب المجموعات أولاً (18)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "array",
+      "rows": 3,
+      "cols": 6,
+      "mark": 12,
+      "caption": {
+        "en": "The marked dots make two rows of six. The third row adds six loose dots: $6+2×6=18$.",
+        "ar": "تشكّل النقاط المميّزة صفّين في كلٍّ منهما ست نقاط. ويضيف الصف الثالث ست نقاط منفردة: $6+2×6=18$."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "Work inside parentheses first, then evaluate powers. Multiplication and division share a priority and run left to right, followed by addition and subtraction, also left to right.",
+        "ar": "ابدأ بما داخل الأقواس، ثم احسب القوى. الضرب والقسمة لهما الأولوية نفسها ويُحسبان من اليسار إلى اليمين، ثم الجمع والطرح بالطريقة نفسها."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Read equal priorities from left to right",
+        "ar": "اقرأ العمليات المتساوية في الأولوية من اليسار إلى اليمين"
+      },
+      "steps": [
+        {
+          "en": "In $24÷6×2$, first find $24÷6=4$, then $4×2=8$.",
+          "ar": "في $24÷6×2$ احسب أولاً $24÷6=4$، ثم $4×2=8$."
+        },
+        {
+          "en": "To divide by the whole product, write $24÷(6×2)=2$. The parentheses specify a different calculation.",
+          "ar": "للقسمة على حاصل الضرب كله، اكتب $24÷(6×2)=2$. تعيّن الأقواس عملية حسابية مختلفة."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Priority lets everyone read the same grouping in a written expression. Parentheses show an explicit group. Equal-priority multiplication and division are processed from left to right.",
+        "ar": "تجعل الأولوية الجميع يقرأون التجميع نفسه في التعبير. تُظهر الأقواس التجميع صراحةً. وعند تساوي الأولوية نحسب الضرب والقسمة من اليسار إلى اليمين."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Compare two groupings",
+        "ar": "قارن تجميعين"
+      },
+      "steps": [
+        {
+          "en": "$5+3×4=5+12=17$.",
+          "ar": "$5+3×4=5+12=17$."
+        },
+        {
+          "en": "$(5+3)×4=8×4=32$. The parentheses change which terms are multiplied.",
+          "ar": "$(5+3)×4=8×4=32$. تغيّر الأقواس الحدود التي يشملها الضرب."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Multiplication always comes before division.",
+        "ar": "الضرب يسبق القسمة دائماً."
+      },
+      "right": {
+        "en": "Multiplication and division share a priority. Read them left to right.",
+        "ar": "للضرب والقسمة الأولوية نفسها. احسبهما من اليسار إلى اليمين."
+      },
+      "why": {
+        "en": "Priority lets everyone read the same grouping in a written expression. Parentheses show an explicit group. Equal-priority multiplication and division are processed from left to right.",
+        "ar": "تجعل الأولوية الجميع يقرأون التجميع نفسه في التعبير. تُظهر الأقواس التجميع صراحةً. وعند تساوي الأولوية نحسب الضرب والقسمة من اليسار إلى اليمين."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "A group purchase",
+            "ar": "شراء جماعي"
+          },
+          "text": {
+            "en": "A shared 5-riyal fee and three 4-riyal tickets cost $5+3×4$.",
+            "ar": "رسم مشترك قدره ٥ ريالات وثلاث تذاكر سعر كل منها ٤ ريالات تكلف $5+3×4$."
+          }
+        }
+      ]
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Evaluate $18−6÷3+2^2$.",
+        "ar": "احسب $18−6÷3+2^2$."
+      },
+      "answer": 20,
+      "solution": {
+        "en": "Compute $2^2=4$ and $6÷3=2$, then read $18−2+4=20$ from left to right.",
+        "ar": "احسب $2^2=4$ و$6÷3=2$، ثم احسب $18−2+4=20$ من اليسار إلى اليمين."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Why does $24÷6×2$ equal 8?",
+        "ar": "لماذا يساوي $24÷6×2$ العدد ٨؟"
+      },
+      "explain": {
+        "en": "First divide 24 by 6 and then double.",
+        "ar": "اقسم ٢٤ على ٦ أولاً ثم ضاعف الناتج."
+      },
+      "options": [
+        {
+          "en": "Division and multiplication have equal priority.",
+          "ar": "القسمة والضرب متساويان في الأولوية."
+        },
+        {
+          "en": "The last operation always comes first.",
+          "ar": "العملية الأخيرة تأتي أولاً دائماً."
+        },
+        {
+          "en": "Multiplication is skipped.",
+          "ar": "نتجاهل الضرب."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Find $(3+2)^2−4$.",
+        "ar": "احسب $(3+2)^2−4$."
+      },
+      "answer": 21,
+      "solution": {
+        "en": "Compute 5, then 25, then subtract 4.",
+        "ar": "احسب ٥ ثم مربّعها ٢٥ ثم اطرح ٤."
+      },
+      "tol": 0
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Priority lets everyone read the same grouping in a written expression. Parentheses show an explicit group. Equal-priority multiplication and division are processed from left to right.",
+          "ar": "تجعل الأولوية الجميع يقرأون التجميع نفسه في التعبير. تُظهر الأقواس التجميع صراحةً. وعند تساوي الأولوية نحسب الضرب والقسمة من اليسار إلى اليمين."
+        },
+        {
+          "en": "Multiplication and division share a priority. Read them left to right.",
+          "ar": "للضرب والقسمة الأولوية نفسها. احسبهما من اليسار إلى اليمين."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "IXL Math",
+      "url": "https://www.ixl.com/math/grade-5/identify-mistakes-involving-the-order-of-operations",
+      "note": {
+        "en": "Order of operations practice",
+        "ar": "التدرّب على ترتيب العمليات"
+      }
+    }
+  ],
+  "definition": {
+    "en": "The order of operations is the shared convention for reading an expression. Work inside parentheses first, then powers, then multiplication and division, then addition and subtraction. Operations at the same priority are read from left to right.",
+    "ar": "ترتيب العمليات قاعدة لقراءة التعبير. نبدأ بما داخل الأقواس، ثم القوى، ثم الضرب والقسمة، ثم الجمع والطرح. وعند تساوي الأولوية نحسب من اليسار إلى اليمين في التعبير الرياضي."
+  }
+}

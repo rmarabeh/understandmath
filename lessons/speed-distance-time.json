@@ -1,0 +1,477 @@
+{
+  "slug": "speed-distance-time",
+  "difficulty": "beginner",
+  "topic": 9,
+  "prereq": [
+    "ratio-proportion",
+    "linear-functions"
+  ],
+  "related": [
+    "derivatives",
+    "linear-equations"
+  ],
+  "title": {
+    "en": "Speed, distance and time",
+    "ar": "السرعة والمسافة والزمن"
+  },
+  "question": {
+    "en": "How long will the journey take, and why is the average speed of a round trip not simply the average of the two speeds?",
+    "ar": "كم ستستغرق الرحلة؟ ولماذا لا تساوي السرعة المتوسطة لرحلة ذهاب وإياب متوسطَ السرعتين ببساطة؟"
+  },
+  "objectives": [
+    {
+      "en": "Use distance = speed × time and its two rearrangements.",
+      "ar": "استخدام المسافة = السرعة × الزمن وصيغتيها الأخريين."
+    },
+    {
+      "en": "Convert between units such as km/h and m/s.",
+      "ar": "التحويل بين الوحدات مثل كم/س و م/ث."
+    },
+    {
+      "en": "Calculate average speed correctly.",
+      "ar": "حساب السرعة المتوسطة بشكل صحيح."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "A road trip",
+        "ar": "رحلة بالسيارة"
+      },
+      "text": {
+        "en": "A family drives at a steady **80 km/h**. Every hour the car covers another 80 km. How far have they gone after 2½ hours, and how long will a 200 km trip take?",
+        "ar": "تقود عائلة سيارتها بسرعة ثابتة **٨٠ كم/س**، فتقطع السيارة ٨٠ كم أخرى كل ساعة. كم قطعوا بعد ساعتين ونصف؟ وكم تستغرق رحلة طولها ٢٠٠ كم؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🚗",
+          "label": {
+            "en": "Steady speed",
+            "ar": "سرعة ثابتة"
+          },
+          "value": "80 km/h"
+        },
+        {
+          "icon": "⏱️",
+          "label": {
+            "en": "Time travelled",
+            "ar": "زمن الرحلة"
+          },
+          "value": "2½ h"
+        },
+        {
+          "icon": "📍",
+          "label": {
+            "en": "How far?",
+            "ar": "ما المسافة؟"
+          },
+          "value": "? km"
+        }
+      ],
+      "caption": {
+        "en": "Steady speed (80 km/h), Time travelled (2½ h), How far? (? km).",
+        "ar": "سرعة ثابتة (80 km/h)، زمن الرحلة (2½ h)، ما المسافة؟ (? km)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "numberline",
+      "min": 0,
+      "max": 240,
+      "step": 40,
+      "jumps": [
+        {
+          "from": 0,
+          "to": 80,
+          "label": {
+            "en": "1 h",
+            "ar": "ساعة"
+          }
+        },
+        {
+          "from": 80,
+          "to": 160,
+          "label": {
+            "en": "1 h",
+            "ar": "ساعة"
+          }
+        },
+        {
+          "from": 160,
+          "to": 200,
+          "label": {
+            "en": "½ h",
+            "ar": "½ ساعة"
+          }
+        }
+      ],
+      "caption": {
+        "en": "Each hour is an 80 km hop; half an hour is half a hop.",
+        "ar": "كل ساعة قفزة طولها ٨٠ كم، ونصف الساعة نصف قفزة."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Time (h)",
+          "ar": "الزمن (س)"
+        },
+        "0",
+        "1",
+        "2",
+        "2.5",
+        "3"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Distance (km)",
+            "ar": "المسافة (كم)"
+          },
+          "0",
+          "80",
+          "160",
+          "200",
+          "240"
+        ]
+      ],
+      "caption": {
+        "en": "Distance grows by 80 km every hour: a proportional relationship.",
+        "ar": "المسافة تزداد ٨٠ كم كل ساعة: علاقة تناسب طردي."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The table answers both questions: after 2½ hours they have covered 200 km, so the 200 km trip takes 2½ hours. Speed is the **rate** that links distance and time.",
+        "ar": "الجدول يجيب عن السؤالين: بعد ساعتين ونصف قطعوا ٢٠٠ كم، إذن تستغرق رحلة الـ ٢٠٠ كم ساعتين ونصفاً. والسرعة هي **المعدل** الذي يربط المسافة بالزمن."
+      }
+    },
+    {
+      "t": "key",
+      "text": {
+        "en": "distance = speed × time",
+        "ar": "المسافة = السرعة × الزمن"
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "For constant speed: $d = s × t$, so $s = [[d|t]]$ and $t = [[d|s]]$. **Average speed** = total distance ÷ total time.",
+        "ar": "عند سرعة ثابتة: $d = s × t$، إذن $s = [[d|t]]$ و $t = [[d|s]]$. و**السرعة المتوسطة** = المسافة الكلية ÷ الزمن الكلي."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "d = s × t        s = [[d|t]]        t = [[d|s]]"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "\"80 km/h\" literally means \"80 km for each hour\". In $t$ hours you get $t$ lots of 80 km, which is $80 × t$. The other two formulas are the same relationship solved for a different unknown, like rearranging any linear equation.",
+        "ar": "«٨٠ كم/س» تعني حرفياً «٨٠ كم لكل ساعة». وفي $t$ ساعة تحصل على $t$ مرة ٨٠ كم، أي $80 × t$. والصيغتان الأخريان هما العلاقة نفسها محلولة لمجهول آخر، مثل إعادة ترتيب أي معادلة خطية."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Converting units",
+        "ar": "تحويل الوحدات"
+      },
+      "steps": [
+        {
+          "en": "72 km/h = 72 000 m in 3600 s.",
+          "ar": "٧٢ كم/س = ٧٢٠٠٠ م في ٣٦٠٠ ث."
+        },
+        {
+          "en": "$72\\,000 ÷ 3600 = 20$ m/s. Quick rule: divide km/h by 3.6.",
+          "ar": "$72\\,000 ÷ 3600 = 20$ م/ث. قاعدة سريعة: اقسم كم/س على ٣٫٦."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "The round-trip trap",
+        "ar": "فخ رحلة الذهاب والإياب"
+      },
+      "steps": [
+        {
+          "en": "Drive 120 km at 60 km/h (2 h), then back at 40 km/h (3 h).",
+          "ar": "تقود ١٢٠ كم بسرعة ٦٠ كم/س (ساعتان)، ثم تعود بسرعة ٤٠ كم/س (٣ ساعات)."
+        },
+        {
+          "en": "Average speed $= [[240 \\text{ km}|5 \\text{ h}]] = 48$ km/h, not 50.",
+          "ar": "السرعة المتوسطة $= [[240 \\text{ km}|5 \\text{ h}]] = 48$ كم/س، لا ٥٠."
+        },
+        {
+          "en": "You spend longer at the slow speed, so it counts more.",
+          "ar": "تقضي وقتاً أطول بالسرعة البطيئة، لذا يكون تأثيرها أكبر."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 60,
+      "items": [
+        {
+          "label": {
+            "en": "there: 60 km/h, 2 h",
+            "ar": "ذهاباً: ٦٠ كم/س، ساعتان"
+          },
+          "value": 60,
+          "color": "#2563eb"
+        },
+        {
+          "label": {
+            "en": "back: 40 km/h, 3 h",
+            "ar": "إياباً: ٤٠ كم/س، ٣ ساعات"
+          },
+          "value": 40,
+          "color": "#f59e0b"
+        },
+        {
+          "label": {
+            "en": "true average",
+            "ar": "المتوسط الحقيقي"
+          },
+          "value": 48,
+          "color": "#e11d48",
+          "text": "48 km/h"
+        }
+      ],
+      "caption": {
+        "en": "The true average is closer to the slow speed, because more time is spent there.",
+        "ar": "المتوسط الحقيقي أقرب إلى السرعة البطيئة لأننا نقضي فيها وقتاً أطول."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        3
+      ],
+      "yr": [
+        0,
+        280
+      ],
+      "xstep": 0.5,
+      "ystep": 40,
+      "curves": [
+        {
+          "f": "90*x",
+          "color": "#e11d48",
+          "label": "90 km/h",
+          "lx": 2.6
+        },
+        {
+          "f": "60*x",
+          "color": "#0d9488",
+          "label": "60 km/h",
+          "lx": 2.7
+        }
+      ],
+      "points": [
+        {
+          "x": 2,
+          "y": 180,
+          "label": {
+            "en": "2 h → 180 km",
+            "ar": "ساعتان ← 180 كم"
+          }
+        },
+        {
+          "x": 2,
+          "y": 120,
+          "label": {
+            "en": "2 h → 120 km",
+            "ar": "ساعتان ← 120 كم"
+          },
+          "color": "#0d9488",
+          "dy": 18
+        }
+      ],
+      "caption": {
+        "en": "On a distance–time graph, the speed is the slope: the steeper line is the faster car.",
+        "ar": "في رسم المسافة والزمن، السرعة هي الميل: الخط الأكثر انحداراً هو السيارة الأسرع."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Average of 60 km/h and 40 km/h is 50 km/h.",
+        "ar": "متوسط ٦٠ كم/س و٤٠ كم/س يساوي ٥٠ كم/س."
+      },
+      "right": {
+        "en": "Average speed = total distance ÷ total time = 48 km/h.",
+        "ar": "السرعة المتوسطة = المسافة الكلية ÷ الزمن الكلي = ٤٨ كم/س."
+      },
+      "why": {
+        "en": "Speeds can only be simply averaged if equal **times** are spent at each.",
+        "ar": "لا يصح أخذ المتوسط البسيط للسرعات إلا إذا قُضيت **أزمنة** متساوية في كل منها."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Travel planning",
+            "ar": "التخطيط للسفر"
+          },
+          "text": {
+            "en": "Navigation apps divide remaining distance by expected speed to give arrival times.",
+            "ar": "تقسم تطبيقات الملاحة المسافة المتبقية على السرعة المتوقعة لتعطي وقت الوصول."
+          }
+        },
+        {
+          "title": {
+            "en": "Sport",
+            "ar": "الرياضة"
+          },
+          "text": {
+            "en": "A 100 m sprint in 10 s is an average of 10 m/s = 36 km/h.",
+            "ar": "عدو ١٠٠ م في ١٠ ثوانٍ يعني متوسطاً قدره ١٠ م/ث = ٣٦ كم/س."
+          }
+        },
+        {
+          "title": {
+            "en": "Science",
+            "ar": "العلوم"
+          },
+          "text": {
+            "en": "Light takes about 8 minutes 20 seconds to reach us from the Sun: $t = d ÷ s$.",
+            "ar": "يستغرق الضوء نحو ٨ دقائق و٢٠ ثانية ليصلنا من الشمس: $t = d ÷ s$."
+          }
+        }
+      ]
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "A cyclist rides 45 km in 3 hours. What is her average speed?",
+        "ar": "تقطع دراجة ٤٥ كم في ٣ ساعات. ما سرعتها المتوسطة؟"
+      },
+      "options": [
+        {
+          "en": "15 km/h",
+          "ar": "١٥ كم/س"
+        },
+        {
+          "en": "135 km/h",
+          "ar": "١٣٥ كم/س"
+        },
+        {
+          "en": "48 km/h",
+          "ar": "٤٨ كم/س"
+        },
+        {
+          "en": "42 km/h",
+          "ar": "٤٢ كم/س"
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "$s = [[45|3]] = 15$ km/h.",
+        "ar": "$s = [[45|3]] = 15$ كم/س."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "How many minutes does it take to walk 2 km at 5 km/h?",
+        "ar": "كم دقيقة يستغرق المشي ٢ كم بسرعة ٥ كم/س؟"
+      },
+      "answer": 24,
+      "tol": 0,
+      "solution": {
+        "en": "$t = [[2|5]] = 0.4$ h $= 0.4 × 60 = 24$ minutes.",
+        "ar": "$t = [[2|5]] = 0.4$ ساعة $= 0.4 × 60 = 24$ دقيقة."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A car travels 30 km in 30 minutes, then waits 30 minutes. What is its average speed over the full hour in km/h?",
+        "ar": "تقطع سيارة ٣٠ كم في نصف ساعة ثم تنتظر نصف ساعة. ما سرعتها المتوسطة خلال الساعة كلها بالكيلومتر في الساعة؟"
+      },
+      "answer": 30,
+      "tol": 0,
+      "solution": {
+        "en": "Include the waiting time. Divide 30 km by 1 hour.",
+        "ar": "أدرج وقت الانتظار. اقسم ٣٠ كم على ساعة واحدة."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "$d = s × t$; rearrange for speed or time.",
+          "ar": "$d = s × t$؛ وأعد ترتيبها للسرعة أو الزمن."
+        },
+        {
+          "en": "km/h ÷ 3.6 = m/s.",
+          "ar": "كم/س ÷ ٣٫٦ = م/ث."
+        },
+        {
+          "en": "Average speed = total distance ÷ total time, not the average of the speeds.",
+          "ar": "السرعة المتوسطة = المسافة الكلية ÷ الزمن الكلي، لا متوسط السرعات."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Elementary Algebra 2e, Section 3.5: Solve Uniform Motion Applications",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/3-5-solve-uniform-motion-applications",
+      "note": {
+        "en": "distance–rate–time problems with tables",
+        "ar": "مسائل المسافة والمعدل والزمن بالجداول"
+      }
+    },
+    {
+      "title": "OpenStax, Prealgebra 2e, Section 6.5: Solve Proportions and their Applications",
+      "url": "https://openstax.org/books/prealgebra-2e/pages/6-5-solve-proportions-and-their-applications",
+      "note": {
+        "en": "rates and unit rates",
+        "ar": "المعدلات ومعدلات الوحدة"
+      }
+    },
+    {
+      "title": "Khan Academy Arabic",
+      "url": "https://ar.khanacademy.org/math",
+      "note": {
+        "en": "Arabic explanations and practice",
+        "ar": "شروح وتمارين بالعربية"
+      }
+    },
+    {
+      "title": "PhET Interactive Simulations",
+      "url": "https://phet.colorado.edu/",
+      "note": {
+        "en": "motion simulations (also in Arabic)",
+        "ar": "محاكاة للحركة (متاحة بالعربية أيضاً)"
+      }
+    }
+  ],
+  "definition": {
+    "en": "Average speed is the total distance travelled divided by the total time taken.",
+    "ar": "السرعة المتوسطة هي المسافة الكلّية المقطوعة مقسومة على الزمن الكلّي المستغرق."
+  }
+}

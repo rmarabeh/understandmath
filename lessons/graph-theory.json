@@ -1,0 +1,407 @@
+{
+  "slug": "graph-theory",
+  "difficulty": "intermediate",
+  "topic": 7,
+  "prereq": [
+    "sets-logic"
+  ],
+  "related": [
+    "optimization",
+    "mathematics-of-ai"
+  ],
+  "title": {
+    "en": "Graph theory",
+    "ar": "نظرية المخططات"
+  },
+  "question": {
+    "en": "What do social networks, road maps and the internet have in common?",
+    "ar": "ما القاسم المشترك بين الشبكات الاجتماعية وخرائط الطرق والإنترنت؟"
+  },
+  "objectives": [
+    {
+      "en": "Model connections as vertices and edges.",
+      "ar": "نمذجة الروابط برؤوس وأضلاع."
+    },
+    {
+      "en": "Use vertex degrees and Euler's rule for walks.",
+      "ar": "استخدام درجات الرؤوس وقاعدة أويلر للمسارات."
+    },
+    {
+      "en": "Understand shortest-path problems.",
+      "ar": "فهم مسائل أقصر طريق."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "A delivery route",
+        "ar": "مسار توصيل"
+      },
+      "text": {
+        "en": "A delivery driver must visit five shops connected by roads. The exact distances on the map do not matter for one question: can she drive along every road exactly once without repeating any? Only **which shops are connected** matters.",
+        "ar": "يجب على سائقة توصيل زيارة خمسة متاجر تربطها طرق. المسافات الدقيقة على الخريطة لا تهم لسؤال واحد: هل يمكنها السير على كل طريق مرة واحدة تماماً دون تكرار؟ المهم فقط **أي المتاجر متصلة ببعضها**."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🚚",
+          "label": {
+            "en": "Delivery driver",
+            "ar": "سائقة التوصيل"
+          },
+          "value": ""
+        },
+        {
+          "icon": "🏪",
+          "label": {
+            "en": "Shops on the route",
+            "ar": "المتاجر على المسار"
+          },
+          "value": "5"
+        },
+        {
+          "icon": "🛣️",
+          "label": {
+            "en": "Can every road be used once?",
+            "ar": "هل تمرّ بكل طريق مرة واحدة؟"
+          },
+          "value": ""
+        }
+      ],
+      "caption": {
+        "en": "Delivery driver, Shops on the route (5), Can every road be used once?.",
+        "ar": "سائقة التوصيل، المتاجر على المسار (5)، هل تمرّ بكل طريق مرة واحدة؟."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 3,
+      "items": [
+        {
+          "label": "A",
+          "value": 2
+        },
+        {
+          "label": "B",
+          "value": 3,
+          "color": "#e11d48"
+        },
+        {
+          "label": "C",
+          "value": 2
+        },
+        {
+          "label": "D",
+          "value": 3,
+          "color": "#e11d48"
+        },
+        {
+          "label": "E",
+          "value": 2
+        }
+      ],
+      "caption": {
+        "en": "Roads at each shop. Only B and D are odd (red), so the route starts at B and ends at D.",
+        "ar": "الطرق عند كل متجر. فقط B و D فرديان (بالأحمر)، لذا يبدأ المسار من B وينتهي عند D."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Shop",
+          "ar": "المتجر"
+        },
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Roads at the shop (degree)",
+            "ar": "الطرق عند المتجر (الدرجة)"
+          },
+          "2",
+          "3",
+          "2",
+          "3",
+          "2"
+        ]
+      ],
+      "caption": {
+        "en": "Exactly two shops (B and D) have an odd number of roads: so such a route exists, starting at B and ending at D.",
+        "ar": "متجران فقط (B و D) عدد طرقهما فردي: لذا يوجد مثل هذا المسار، يبدأ من B وينتهي عند D."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Drawing shops as dots and roads as lines gives a **graph**. Euler discovered that a route using every line once exists only when at most two dots have an odd number of lines. This kind of reasoning plans delivery routes, networks and even social media recommendations.",
+        "ar": "رسم المتاجر نقاطاً والطرق خطوطاً يعطي **مخططاً**. واكتشف أويلر أن المسار الذي يمر بكل خط مرة واحدة لا يوجد إلا إذا كان عدد النقاط التي لها عدد فردي من الخطوط اثنتين على الأكثر. وهذا النوع من التفكير يخطط مسارات التوصيل والشبكات وحتى توصيات وسائل التواصل."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Dots and lines",
+        "ar": "نقاط وخطوط"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Draw each person as a dot and each friendship as a line, and you have a **graph** (also called a network). The same picture works for cities and roads, web pages and links, atoms and bonds. Graph theory studies what the pattern of connections alone can tell us.",
+        "ar": "ارسم كل شخص نقطة وكل صداقة خطاً، فتحصل على **مخطط** (يُسمى أيضاً شبكة). والصورة نفسها تصلح للمدن والطرق، وصفحات الويب والروابط، والذرات والروابط الكيميائية. ونظرية المخططات تدرس ما يمكن أن يخبرنا به نمط الروابط وحده."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A **graph** consists of **vertices** (points) joined by **edges** (lines). The **degree** of a vertex is the number of edges at it. A path that uses every edge exactly once is an **Euler path**.",
+        "ar": "يتكون **المخطط** من **رؤوس** (نقاط) تصل بينها **أضلاع** (خطوط). و**درجة** الرأس عدد الأضلاع المتصلة به. والمسار الذي يمر بكل ضلع مرة واحدة تماماً يُسمى **مسار أويلر**."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        10
+      ],
+      "yr": [
+        0,
+        50
+      ],
+      "xstep": 1,
+      "ystep": 10,
+      "curves": [
+        {
+          "f": "x*(x-1)/2",
+          "color": "#0d9488",
+          "label": {
+            "en": "handshakes n(n − 1)/2",
+            "ar": "المصافحات n(n − 1)/2"
+          },
+          "lx": 7.6
+        }
+      ],
+      "points": [
+        {
+          "x": 4,
+          "y": 6,
+          "label": {
+            "en": "4 people: 6 lines",
+            "ar": "4 أشخاص: 6 خطوط"
+          }
+        },
+        {
+          "x": 10,
+          "y": 45,
+          "label": "45",
+          "dx": -28
+        }
+      ],
+      "caption": {
+        "en": "If everyone shakes hands once, the graph has $[[n(n − 1)|2]]$ edges: each of the $n$ dots joins $n − 1$ others, and every edge is counted twice.",
+        "ar": "إذا صافح كل شخص الآخرين مرة واحدة، فللمخطط $[[n(n − 1)|2]]$ ضلعاً: كل نقطة من $n$ تتصل بـ $n − 1$ نقطة أخرى، وكل ضلع يُعدّ مرتين."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "sum of all degrees = 2 × (number of edges)"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Each edge has two ends, so it adds 2 to the total degree. Euler's insight: to walk along every edge once, every time you enter a vertex you must leave it, which uses edges in pairs. So a connected graph has such a walk only if at most two vertices (the start and end) have odd degree.",
+        "ar": "لكل ضلع طرفان، لذا يضيف ٢ إلى مجموع الدرجات. وفكرة أويلر: لكي تمشي على كل ضلع مرة واحدة، يجب أن تخرج من كل رأس تدخله، وهذا يستهلك الأضلاع أزواجاً. لذا لا يوجد مثل هذا المسار في مخطط متصل إلا إذا كان عدد الرؤوس ذات الدرجة الفردية اثنين على الأكثر (البداية والنهاية)."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Can you draw it without lifting your pen?",
+        "ar": "هل يمكنك رسمه دون رفع القلم؟"
+      },
+      "steps": [
+        {
+          "en": "Count the degree of every vertex.",
+          "ar": "اعدد درجة كل رأس."
+        },
+        {
+          "en": "If 0 or 2 vertices have odd degree, yes (start at an odd one if there are two).",
+          "ar": "إذا كان عدد الرؤوس ذات الدرجة الفردية ٠ أو ٢ فالإجابة نعم (ابدأ من رأس فردي إن وُجد اثنان)."
+        },
+        {
+          "en": "If 4 or more have odd degree, it is impossible.",
+          "ar": "إذا كان ٤ أو أكثر فالرسم مستحيل."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "The shape of the drawing matters.",
+        "ar": "شكل الرسم مهم."
+      },
+      "right": {
+        "en": "Only which vertices are connected matters, not distances or angles.",
+        "ar": "المهم فقط أي الرؤوس متصلة ببعضها، لا المسافات ولا الزوايا."
+      },
+      "why": {
+        "en": "A metro map is distorted geographically but correct as a graph.",
+        "ar": "خريطة المترو مشوهة جغرافياً لكنها صحيحة بوصفها مخططاً."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Navigation apps",
+            "ar": "تطبيقات الملاحة"
+          },
+          "text": {
+            "en": "Shortest-route algorithms such as Dijkstra's work on road graphs.",
+            "ar": "خوارزميات أقصر طريق مثل خوارزمية ديكسترا تعمل على مخططات الطرق."
+          }
+        },
+        {
+          "title": {
+            "en": "Search engines",
+            "ar": "محركات البحث"
+          },
+          "text": {
+            "en": "Page ranking uses the link graph of the web.",
+            "ar": "ترتيب الصفحات يستخدم مخطط روابط الويب."
+          }
+        },
+        {
+          "title": {
+            "en": "Epidemiology",
+            "ar": "علم الأوبئة"
+          },
+          "text": {
+            "en": "Contact networks show how a disease can spread.",
+            "ar": "شبكات المخالطة تبيّن كيف يمكن أن ينتشر المرض."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "In 1736 Leonhard Euler showed that no walk could cross each of the seven bridges of Königsberg exactly once, because all four land areas had an odd number of bridges. This is considered the beginning of graph theory.",
+        "ar": "في عام ١٧٣٦ بيّن ليونهارد أويلر أنه لا يوجد مسار يعبر كل جسر من جسور كونيغسبرغ السبعة مرة واحدة تماماً، لأن كل المناطق الأربع كان لها عدد فردي من الجسور. ويُعد ذلك بداية نظرية المخططات."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "A graph has vertex degrees 2, 3, 3, 4. How many edges does it have?",
+        "ar": "مخطط درجات رؤوسه ٢، ٣، ٣، ٤. كم عدد أضلاعه؟"
+      },
+      "options": [
+        "6",
+        "12",
+        "4",
+        "8"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Sum of degrees $= 12 = 2 ×$ edges, so 6 edges.",
+        "ar": "مجموع الدرجات $= 12 = 2 ×$ عدد الأضلاع، إذن ٦ أضلاع."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "In a group of 5 people, everyone shakes hands with everyone else once. How many handshakes?",
+        "ar": "في مجموعة من ٥ أشخاص، يصافح كل شخص الآخرين مرة واحدة. كم مصافحة؟"
+      },
+      "answer": 10,
+      "tol": 0,
+      "solution": {
+        "en": "Each of 5 vertices has degree 4: $[[5 × 4|2]] = 10$ edges.",
+        "ar": "لكل رأس من الخمسة درجة ٤: $[[5 × 4|2]] = 10$ أضلاع."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A simple graph is a cycle on 6 vertices. What is the degree of each vertex?",
+        "ar": "رسم بسيط يتكوّن من دورة تضمّ ٦ رؤوس. ما درجة كل رأس؟"
+      },
+      "answer": 2,
+      "tol": 0,
+      "solution": {
+        "en": "A vertex has one neighbour on each side of the cycle.",
+        "ar": "لكل رأس جار على كل جهة من الدورة."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Graphs model anything made of connections.",
+          "ar": "المخططات تنمذج أي شيء مكوّن من روابط."
+        },
+        {
+          "en": "Sum of degrees = twice the number of edges.",
+          "ar": "مجموع الدرجات = ضعف عدد الأضلاع."
+        },
+        {
+          "en": "Euler: every-edge-once walks need 0 or 2 odd vertices.",
+          "ar": "أويلر: المرور بكل ضلع مرة واحدة يتطلب ٠ أو ٢ من الرؤوس الفردية."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, Contemporary Mathematics, Section 12.1: Graph Basics",
+      "url": "https://openstax.org/books/contemporary-mathematics/pages/12-1-graph-basics",
+      "note": {
+        "en": "vertices, edges and degrees",
+        "ar": "الرؤوس والأضلاع والدرجات"
+      }
+    },
+    {
+      "title": "MacTutor: Leonhard Euler",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euler/",
+      "note": {
+        "en": "the Königsberg bridges",
+        "ar": "جسور كونيغسبرغ"
+      }
+    },
+    {
+      "title": "Explorable Explanations",
+      "url": "https://explorabl.es/math/",
+      "note": {
+        "en": "interactive articles on networks and more",
+        "ar": "مقالات تفاعلية عن الشبكات وغيرها"
+      }
+    }
+  ],
+  "definition": {
+    "en": "In graph theory, a graph consists of vertices (objects) and edges (connections between them).",
+    "ar": "في نظرية الرسوم البيانية، يتكوّن الرسم من رؤوس تمثّل الأشياء وحواف تمثّل الروابط بينها."
+  }
+}

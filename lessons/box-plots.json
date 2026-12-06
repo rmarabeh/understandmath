@@ -1,0 +1,245 @@
+{
+  "slug": "box-plots",
+  "difficulty": "beginner",
+  "topic": 6,
+  "prereq": [
+    "mean-spread"
+  ],
+  "related": [
+    "data-visualization",
+    "distributions"
+  ],
+  "title": {
+    "en": "Quartiles and box plots",
+    "ar": "الربيعات ومخططات الصندوق"
+  },
+  "question": {
+    "en": "What does the width of a box tell you about the middle of a dataset?",
+    "ar": "ماذا يخبرك عرض الصندوق عن وسط مجموعة البيانات؟"
+  },
+  "objectives": [
+    {
+      "en": "Find quartiles and separate typical spread from the full range.",
+      "ar": "أوجد الربيعات وميّز بين تشتت القيم الوسطى والمدى الكلي."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "model",
+      "title": {
+        "en": "Compare travel times",
+        "ar": "قارن أزمنة الرحلات"
+      },
+      "text": {
+        "en": "Two bus routes can have the same median travel time and different spreads. Box plots show both.",
+        "ar": "قد يكون لخطّي حافلة وسيط زمن الرحلة نفسه وتشتّت مختلف. يبيّن مخطّط الصندوق الأمرين."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "📖",
+          "label": {
+            "en": "Eight reading times",
+            "ar": "ثماني مدد للقراءة"
+          },
+          "value": ""
+        },
+        {
+          "icon": "📋",
+          "label": {
+            "en": "Sort from short to long",
+            "ar": "رتّب من الأقصر إلى الأطول"
+          },
+          "value": "2 … 24 min"
+        },
+        {
+          "icon": "▭",
+          "label": {
+            "en": "Box spans the quartiles",
+            "ar": "يمتد الصندوق بين الربيعين"
+          },
+          "value": "5 … 13 min"
+        }
+      ],
+      "caption": {
+        "en": "Eight reading times, Sort from short to long (2 … 24 min), Box spans the quartiles (5 … 13 min).",
+        "ar": "ثماني مدد للقراءة، رتّب من الأقصر إلى الأطول (2 … 24 min)، يمتد الصندوق بين الربيعين (5 … 13 min)."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Eight reading times",
+        "ar": "ثماني مدد للقراءة"
+      },
+      "steps": [
+        {
+          "en": "Sort the times: 2, 4, 6, 8, 10, 12, 14, 24 minutes. The median is $[[8+10|2]]=9$.",
+          "ar": "رتّب المدد: ٢، ٤، ٦، ٨، ١٠، ١٢، ١٤، ٢٤ دقيقة. الوسيط $[[8+10|2]]=9$."
+        },
+        {
+          "en": "Take the median of the lower four values to get $Q_1=5$, and of the upper four to get $Q_3=13$. Here the interquartile range is $13−5=8$ minutes.",
+          "ar": "وسيط القيم الأربع الصغرى هو $Q_1=5$، ووسيط القيم الأربع الكبرى هو $Q_3=13$. المدى الربيعي هنا $13−5=8$ دقائق."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "box-plot",
+      "values": [
+        2,
+        5,
+        9,
+        13,
+        24
+      ],
+      "caption": {
+        "en": "The box spans Q₁ to Q₃, with a line at the median. In this five-number version, the whiskers reach the minimum and maximum.",
+        "ar": "يمتد الصندوق من Q₁ إلى Q₃ وفيه خط عند الوسيط. في هذا المخطط ذي القيم الخمس، يصل الشاربان إلى أصغر قيمة وأكبر قيمة."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "If 24 becomes 30, the upper whisker grows while the middle half keeps the same spread. Some box plots use a different whisker convention and show outliers as separate dots.",
+        "ar": "إذا أصبحت ٢٤ تساوي ٣٠، يطول الشارب الأعلى بينما يبقى تشتت النصف الأوسط كما هو. تستخدم بعض مخططات الصندوق قاعدة مختلفة للشوارب وتمثّل القيم المتطرفة بنقاط منفصلة."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "The box runs from the first to the third quartile, so its length measures the spread of the middle half.",
+        "ar": "يمتد الصندوق من الربيع الأول إلى الثالث، لذلك يقيس طوله تشتّت النصف الأوسط من البيانات."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Compare the middle halves",
+        "ar": "قارن النصفين الأوسطين"
+      },
+      "steps": [
+        {
+          "en": "Route A has quartiles 12 and 18 minutes. Route B has quartiles 10 and 22 minutes.",
+          "ar": "ربيعا المسار أ هما ١٢ و١٨ دقيقة، وربيعا المسار ب هما ١٠ و٢٢ دقيقة."
+        },
+        {
+          "en": "The interquartile ranges are 6 and 12, so B has twice the spread in the middle half.",
+          "ar": "المديان الربيعيان ٦ و١٢، فتشتّت النصف الأوسط في ب يساوي ضعفيه في أ."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "A longer box means more observations.",
+        "ar": "الصندوق الأطول يعني مشاهدات أكثر."
+      },
+      "right": {
+        "en": "A longer box means more spread in the middle half.",
+        "ar": "الصندوق الأطول يعني تشتّتاً أكبر في النصف الأوسط."
+      },
+      "why": {
+        "en": "The box runs from the first to the third quartile, so its length measures the spread of the middle half.",
+        "ar": "يمتد الصندوق من الربيع الأول إلى الثالث، لذلك يقيس طوله تشتّت النصف الأوسط من البيانات."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Compare travel times",
+            "ar": "قارن أزمنة الرحلات"
+          },
+          "text": {
+            "en": "Two bus routes can have the same median travel time and different spreads. Box plots show both.",
+            "ar": "قد يكون لخطّي حافلة وسيط زمن الرحلة نفسه وتشتّت مختلف. يبيّن مخطّط الصندوق الأمرين."
+          }
+        }
+      ]
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A box starts at 7 and ends at 19. Find the interquartile range.",
+        "ar": "يبدأ الصندوق عند ٧ وينتهي عند ١٩. أوجد المدى الربيعي."
+      },
+      "answer": 12,
+      "solution": {
+        "en": "Subtract the lower quartile from the upper: $19−7=12$.",
+        "ar": "اطرح الربيع الأدنى من الأعلى: $19−7=12$."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Why does one extreme maximum sometimes leave the box width unchanged?",
+        "ar": "لماذا قد لا تغيّر قيمة عظمى متطرفة عرض الصندوق؟"
+      },
+      "explain": {
+        "en": "The quartiles can stay in place as the maximum moves.",
+        "ar": "قد تبقى الربيعات ثابتة رغم تغيّر القيمة العظمى."
+      },
+      "options": [
+        {
+          "en": "The box width is determined by the two quartiles.",
+          "ar": "الربيعان هما من يحدّد عرض الصندوق."
+        },
+        {
+          "en": "The box always ends at the maximum.",
+          "ar": "ينتهي الصندوق دائماً عند القيمة العظمى."
+        },
+        {
+          "en": "The maximum is always the median.",
+          "ar": "القيمة العظمى هي الوسيط دائماً."
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Two quartiles are 12 and 21. Find the IQR.",
+        "ar": "الربيعان ١٢ و٢١. أوجد المدى الربيعي."
+      },
+      "answer": 9,
+      "solution": {
+        "en": "$21−12=9$.",
+        "ar": "$21−12=9$."
+      },
+      "tol": 0
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "The box runs from the first to the third quartile, so its length measures the spread of the middle half.",
+          "ar": "يمتد الصندوق من الربيع الأول إلى الثالث، لذلك يقيس طوله تشتّت النصف الأوسط من البيانات."
+        },
+        {
+          "en": "A longer box means more spread in the middle half.",
+          "ar": "الصندوق الأطول يعني تشتّتاً أكبر في النصف الأوسط."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "IXL Math",
+      "url": "https://www.ixl.com/math/grade-6/box-plots",
+      "note": {
+        "en": "Read and interpret box plots",
+        "ar": "قراءة مخططات الصندوق وتفسيرها"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A box plot summarizes sorted data. Its box spans the middle half of the data, and a line inside marks the median.",
+    "ar": "مخطّط الصندوق يلخّص البيانات المرتّبة. ويمتدّ الصندوق بين الربيع الأول والثالث ليبيّن النصف الأوسط، ويشير الخط داخله إلى الوسيط."
+  }
+}

@@ -1,0 +1,377 @@
+{
+  "slug": "visual-proofs",
+  "difficulty": "beginner",
+  "topic": 7,
+  "prereq": [
+    "expressions-identities"
+  ],
+  "related": [
+    "proof-techniques",
+    "sequences-recursion"
+  ],
+  "title": {
+    "en": "Visual proofs",
+    "ar": "البراهين البصرية"
+  },
+  "question": {
+    "en": "Can a picture prove a mathematical fact, so that you can see why it must be true?",
+    "ar": "هل يمكن لصورة أن تبرهن حقيقة رياضية، فترى بعينك لماذا يجب أن تكون صحيحة؟"
+  },
+  "objectives": [
+    {
+      "en": "Read a picture as an argument.",
+      "ar": "قراءة الصورة على أنها حجة."
+    },
+    {
+      "en": "See why $1 + 3 + 5 + ⋯$ gives square numbers.",
+      "ar": "رؤية لماذا يعطي $1 + 3 + 5 + ⋯$ أعداداً مربعة."
+    },
+    {
+      "en": "Turn a visual idea into algebra.",
+      "ar": "تحويل الفكرة البصرية إلى جبر."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Tiling a square floor",
+        "ar": "تبليط أرضية مربعة"
+      },
+      "text": {
+        "en": "Start with one tile. Add an L-shaped border around it to make a 2 × 2 square: that border has 3 tiles. Add another L-shaped border to make 3 × 3: 5 tiles. Then 7, then 9… Each border is the next odd number.",
+        "ar": "ابدأ ببلاطة واحدة. أضف حولها إطاراً على شكل حرف L لتصنع مربعاً ٢ × ٢: في هذا الإطار ٣ بلاطات. أضف إطاراً آخر لتصنع ٣ × ٣: ٥ بلاطات. ثم ٧، ثم ٩… كل إطار هو العدد الفردي التالي."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "■",
+          "label": {
+            "en": "Start with one tile",
+            "ar": "ابدأ ببلاطة واحدة"
+          },
+          "value": "1"
+        },
+        {
+          "icon": "▦",
+          "label": {
+            "en": "Add an L of 3 tiles",
+            "ar": "أضف ٣ بلاطات على شكل زاوية"
+          },
+          "value": "1 + 3 = 4"
+        },
+        {
+          "icon": "▦",
+          "label": {
+            "en": "Add another L of 5",
+            "ar": "أضف ٥ بلاطات أخرى"
+          },
+          "value": "4 + 5 = 9"
+        }
+      ],
+      "caption": {
+        "en": "Start with one tile (1), Add an L of 3 tiles (1 + 3 = 4), Add another L of 5 (4 + 5 = 9).",
+        "ar": "ابدأ ببلاطة واحدة (1)، أضف ٣ بلاطات على شكل زاوية (1 + 3 = 4)، أضف ٥ بلاطات أخرى (4 + 5 = 9)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 16,
+      "items": [
+        {
+          "label": "1",
+          "value": 1
+        },
+        {
+          "label": "1 + 3",
+          "value": 4
+        },
+        {
+          "label": "1 + 3 + 5",
+          "value": 9
+        },
+        {
+          "label": "1 + 3 + 5 + 7",
+          "value": 16
+        }
+      ],
+      "caption": {
+        "en": "The sums are 1, 4, 9, 16: the square numbers.",
+        "ar": "المجاميع ١، ٤، ٩، ١٦: الأعداد المربعة."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Borders added",
+          "ar": "الإطارات المضافة"
+        },
+        {
+          "en": "Sum of odd numbers",
+          "ar": "مجموع الأعداد الفردية"
+        },
+        {
+          "en": "Square formed",
+          "ar": "المربع الناتج"
+        }
+      ],
+      "rows": [
+        [
+          "1",
+          "1",
+          "1 × 1 = 1"
+        ],
+        [
+          "2",
+          "1 + 3 = 4",
+          "2 × 2 = 4"
+        ],
+        [
+          "3",
+          "1 + 3 + 5 = 9",
+          "3 × 3 = 9"
+        ],
+        [
+          "4",
+          "1 + 3 + 5 + 7 = 16",
+          "4 × 4 = 16"
+        ],
+        [
+          "$n$",
+          "$1 + 3 + ⋯ + (2n − 1)$",
+          "$n^2$"
+        ]
+      ],
+      "caption": {
+        "en": "Each L-shaped border turns an n × n square into an (n + 1) × (n + 1) square.",
+        "ar": "كل إطار على شكل L يحوّل المربع n × n إلى مربع (n + 1) × (n + 1)."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The picture does more than show examples: it shows **why** the pattern continues forever. To grow an $n × n$ square by one, you always add $n$ tiles along one side, $n$ along the other, and 1 in the corner: $2n + 1$ tiles, the next odd number.",
+        "ar": "الصورة تفعل أكثر من عرض أمثلة: إنها تبيّن **لماذا** يستمر النمط إلى الأبد. لتكبير مربع $n × n$ بمقدار واحد تضيف دائماً $n$ بلاطة على جانب، و $n$ على الجانب الآخر، و١ في الزاوية: أي $2n + 1$ بلاطة، وهو العدد الفردي التالي."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "1 + 3 + 5 + ⋯ + (2n − 1) = n²        n² + (2n + 1) = (n + 1)²"
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A **visual proof** (or proof without words) is a diagram arranged so that a general fact becomes evident. To count as a proof, the picture must work for every case, not only the one drawn.",
+        "ar": "**البرهان البصري** (أو البرهان بلا كلمات) رسم مرتّب بحيث تصبح حقيقة عامة واضحة. ولكي يُعد برهاناً، يجب أن تصلح الصورة لكل حالة، لا للحالة المرسومة فقط."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Adding 1 + 2 + ⋯ + n with a staircase",
+        "ar": "جمع 1 + 2 + ⋯ + n بدرج"
+      },
+      "steps": [
+        {
+          "en": "Draw columns of 1, 2, 3, …, $n$ squares: a staircase.",
+          "ar": "ارسم أعمدة من ١، ٢، ٣، …، $n$ مربعاً: درج."
+        },
+        {
+          "en": "Make a copy, turn it upside down and fit it on top: together they form an $n × (n + 1)$ rectangle.",
+          "ar": "اصنع نسخة واقلبها وضعها فوقه: معاً يكوّنان مستطيلاً $n × (n + 1)$."
+        },
+        {
+          "en": "One staircase is half the rectangle: $1 + 2 + ⋯ + n = [[n(n + 1)|2]]$.",
+          "ar": "الدرج الواحد نصف المستطيل: $1 + 2 + ⋯ + n = [[n(n + 1)|2]]$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "visual",
+      "kind": "area",
+      "mode": "sq",
+      "a": 3,
+      "b": 1.6,
+      "la": "a",
+      "lb": "b",
+      "dur": 3000,
+      "caption": {
+        "en": "A proof you can see: the square $(a + b)^2$ is made of $a^2$, $b^2$ and two rectangles $ab$.",
+        "ar": "برهان تراه بعينك: المربع $(a + b)^2$ مكوّن من $a^2$ و $b^2$ ومستطيلين $ab$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "pythag",
+      "a": 3,
+      "b": 4,
+      "dur": 3000,
+      "caption": {
+        "en": "Squares on the sides of a right triangle: 9 + 16 = 25.",
+        "ar": "مربعات على أضلاع مثلث قائم: 9 + 16 = 25."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "A picture of one case proves the general statement.",
+        "ar": "صورة لحالة واحدة تبرهن العبارة العامة."
+      },
+      "right": {
+        "en": "The picture must show a construction that works for every $n$.",
+        "ar": "يجب أن تُظهر الصورة طريقة بناء تصلح لكل $n$."
+      },
+      "why": {
+        "en": "Pictures can mislead (slightly wrong angles, hidden gaps); a good visual proof explains a step that always works.",
+        "ar": "الصور قد تضلّل (زوايا خاطئة قليلاً أو فجوات خفية)، والبرهان البصري الجيد يشرح خطوة تنجح دائماً."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Teaching",
+            "ar": "التعليم"
+          },
+          "text": {
+            "en": "Visual proofs help learners see the reason behind formulas instead of memorising them.",
+            "ar": "البراهين البصرية تساعد المتعلمين على رؤية سبب الصيغ بدلاً من حفظها."
+          }
+        },
+        {
+          "title": {
+            "en": "Design",
+            "ar": "التصميم"
+          },
+          "text": {
+            "en": "Tiling and packing problems are solved by rearranging shapes, the same idea.",
+            "ar": "مسائل التبليط والتعبئة تُحل بإعادة ترتيب الأشكال، وهي الفكرة نفسها."
+          }
+        },
+        {
+          "title": {
+            "en": "Research",
+            "ar": "البحث"
+          },
+          "text": {
+            "en": "Mathematicians often find a proof by drawing first and writing the algebra afterwards.",
+            "ar": "كثيراً ما يجد الرياضيون البرهان بالرسم أولاً ثم كتابة الجبر بعد ذلك."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Diagrams have been used as arguments for thousands of years: the Chinese Zhoubi Suanjing explains the right-triangle rule with a square diagram, and Greek mathematicians studied \"figurate numbers\" (triangular and square numbers made of dots). Roger Nelsen's books Proofs Without Words collect hundreds of modern examples.",
+        "ar": "استُخدمت الرسوم حججاً منذ آلاف السنين: فالكتاب الصيني «تشوبي سوانجينغ» يشرح قاعدة المثلث القائم برسم مربع، ودرس الرياضيون الإغريق «الأعداد الشكلية» (أعداد مثلثية ومربعة مكوّنة من نقاط). وتجمع كتب روجر نلسن «براهين بلا كلمات» مئات الأمثلة الحديثة."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What is $1 + 3 + 5 + ⋯ + 19$ (the first 10 odd numbers)?",
+        "ar": "ما قيمة $1 + 3 + 5 + ⋯ + 19$ (أول ١٠ أعداد فردية)؟"
+      },
+      "options": [
+        "100",
+        "95",
+        "110",
+        "190"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "The first $n$ odd numbers add to $n^2 = 10^2 = 100$.",
+        "ar": "مجموع أول $n$ من الأعداد الفردية يساوي $n^2 = 10^2 = 100$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Use the staircase picture to find $1 + 2 + ⋯ + 20$.",
+        "ar": "استخدم صورة الدرج لإيجاد $1 + 2 + ⋯ + 20$."
+      },
+      "answer": 210,
+      "tol": 0,
+      "solution": {
+        "en": "$[[20 × 21|2]] = 210$.",
+        "ar": "$[[20 × 21|2]] = 210$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "An 8 by 8 square grows to 9 by 9. The added border is 17 tiles. How many tiles are in each of the two equal arms of the border, excluding the corner?",
+        "ar": "يتسع مربع ٨ في ٨ إلى ٩ في ٩. الحافة المضافة ١٧ بلاطة. كم بلاطة في كل ذراع من الذراعين المتساويين دون الزاوية؟"
+      },
+      "answer": 8,
+      "tol": 0,
+      "solution": {
+        "en": "Remove the corner tile and divide the remaining 16 tiles between the two arms.",
+        "ar": "احذف بلاطة الزاوية واقسم البلاطات الست عشرة المتبقية على الذراعين."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "A good picture can show why a fact holds in every case.",
+          "ar": "الصورة الجيدة يمكن أن تبيّن لماذا تصح الحقيقة في كل حالة."
+        },
+        {
+          "en": "Odd numbers build squares: $1 + 3 + ⋯ + (2n − 1) = n^2$.",
+          "ar": "الأعداد الفردية تبني مربعات: $1 + 3 + ⋯ + (2n − 1) = n^2$."
+        },
+        {
+          "en": "Two staircases make a rectangle: $1 + ⋯ + n = [[n(n + 1)|2]]$.",
+          "ar": "درجان يكوّنان مستطيلاً: $1 + ⋯ + n = [[n(n + 1)|2]]$."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "Cut-the-Knot",
+      "url": "https://www.cut-the-knot.org/",
+      "note": {
+        "en": "many proofs without words",
+        "ar": "براهين كثيرة بلا كلمات"
+      }
+    },
+    {
+      "title": "Mathematical Visual Proofs (YouTube)",
+      "url": "https://www.youtube.com/@MathVisualProofs",
+      "note": {
+        "en": "short animated proofs",
+        "ar": "براهين متحركة قصيرة"
+      }
+    },
+    {
+      "title": "OpenStax, College Algebra 2e, Section 9.2: Arithmetic Sequences",
+      "url": "https://openstax.org/books/college-algebra-2e/pages/9-2-arithmetic-sequences",
+      "note": {
+        "en": "the algebra of these sums",
+        "ar": "جبر هذه المجاميع"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A visual proof uses a diagram to show why a statement must hold for all cases covered by its reasoning.",
+    "ar": "البرهان البصري يستخدم رسماً يبيّن لماذا تصحّ العبارة في جميع الحالات التي يشملها الاستدلال."
+  }
+}

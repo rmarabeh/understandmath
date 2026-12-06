@@ -1,0 +1,869 @@
+{
+  "slug": "exponential-logarithmic",
+  "difficulty": "intermediate",
+  "topic": 3,
+  "prereq": [
+    "powers-roots",
+    "linear-functions"
+  ],
+  "related": [
+    "differential-equations",
+    "percentages",
+    "statistical-inference"
+  ],
+  "title": {
+    "en": "Exponential and logarithmic functions",
+    "ar": "الدوال الأسية واللوغاريتمية"
+  },
+  "question": {
+    "en": "Why do some things grow slowly at first and then explode, and how do we undo that growth?",
+    "ar": "لماذا تنمو بعض الأشياء ببطء في البداية ثم تنفجر؟ وكيف نعكس هذا النمو؟"
+  },
+  "objectives": [
+    {
+      "en": "Tell exponential growth from linear growth.",
+      "ar": "التمييز بين النمو الأسي والنمو الخطي."
+    },
+    {
+      "en": "Model growth and decay with $a · b^t$.",
+      "ar": "نمذجة النمو والاضمحلال بالصيغة $a · b^t$."
+    },
+    {
+      "en": "Describe where Euler’s number comes from and what ln means.",
+      "ar": "شرح كيف يظهر عدد أويلر وما معنى ln."
+    },
+    {
+      "en": "Use logarithms to find how long growth takes.",
+      "ar": "استخدام اللوغاريتمات لإيجاد مدة النمو."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Two ways to save",
+        "ar": "طريقتان للادخار"
+      },
+      "text": {
+        "en": "Sara saves 1000 and adds 100 every year. Omar invests 1000 at 10% interest per year, so each year his money is multiplied by 1.1. Who has more after 1, 5, 10 and 30 years?",
+        "ar": "تدّخر سارة ١٠٠٠ وتضيف ١٠٠ كل عام. ويستثمر عمر ١٠٠٠ بفائدة ١٠٪ سنوياً، فتُضرب أمواله في ١٫١ كل عام. من يملك أكثر بعد ١ و٥ و١٠ و٣٠ عاماً؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "💰",
+          "label": {
+            "en": "Same starting amount",
+            "ar": "المبلغ الابتدائي نفسه"
+          },
+          "value": "1000"
+        },
+        {
+          "icon": "➕",
+          "label": {
+            "en": "Sara adds each year",
+            "ar": "سارة تضيف كل سنة"
+          },
+          "value": "+100"
+        },
+        {
+          "icon": "📈",
+          "label": {
+            "en": "Omar’s yearly multiplier",
+            "ar": "معامل نمو مبلغ عمر سنوياً"
+          },
+          "value": "×1.1"
+        }
+      ],
+      "caption": {
+        "en": "Same starting amount (1000), Sara adds each year (+100), Omar’s yearly multiplier (×1.1).",
+        "ar": "المبلغ الابتدائي نفسه (1000)، سارة تضيف كل سنة (+100)، معامل نمو مبلغ عمر سنوياً (×1.1)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 17449,
+      "items": [
+        {
+          "label": {
+            "en": "Sara, 10 y",
+            "ar": "سارة، ١٠ سنوات"
+          },
+          "value": 2000,
+          "color": "#0d9488"
+        },
+        {
+          "label": {
+            "en": "Omar, 10 y",
+            "ar": "عمر، ١٠ سنوات"
+          },
+          "value": 2594,
+          "color": "#9333ea"
+        },
+        {
+          "label": {
+            "en": "Sara, 30 y",
+            "ar": "سارة، ٣٠ سنة"
+          },
+          "value": 4000,
+          "color": "#0d9488"
+        },
+        {
+          "label": {
+            "en": "Omar, 30 y",
+            "ar": "عمر، ٣٠ سنة"
+          },
+          "value": 17449,
+          "color": "#9333ea"
+        }
+      ],
+      "caption": {
+        "en": "Adding 100 a year versus multiplying by 1.1 a year.",
+        "ar": "إضافة ١٠٠ سنوياً مقابل الضرب في ١٫١ سنوياً."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Years",
+          "ar": "السنوات"
+        },
+        "0",
+        "1",
+        "5",
+        "10",
+        "30"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Sara: add 100 (linear)",
+            "ar": "سارة: تضيف ١٠٠ (خطي)"
+          },
+          "1000",
+          "1100",
+          "1500",
+          "2000",
+          "4000"
+        ],
+        [
+          {
+            "en": "Omar: ×1.1 (exponential)",
+            "ar": "عمر: ×١٫١ (أسي)"
+          },
+          "1000",
+          "1100",
+          "1611",
+          "2594",
+          "17449"
+        ]
+      ],
+      "caption": {
+        "en": "Equal at first, but multiplying overtakes adding by a huge margin.",
+        "ar": "متساويان في البداية، لكن الضرب يتفوق على الجمع بفارق هائل."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Sara's savings grow by **adding** a constant (linear). Omar's grow by **multiplying** by a constant (exponential): $A = 1000 × 1.1^t$. To ask \"after how many years will Omar have 5000?\" we must undo the exponent, and that is what a **logarithm** does.",
+        "ar": "مدّخرات سارة تنمو بـ**إضافة** ثابت (نمو خطي)، ومدّخرات عمر تنمو بـ**الضرب** في ثابت (نمو أسي): $A = 1000 × 1.1^t$. ولكي نسأل «بعد كم سنة يصبح لدى عمر ٥٠٠٠؟» يجب أن نعكس الأس، وهذا ما يفعله **اللوغاريتم**."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Adding versus multiplying",
+        "ar": "الجمع مقابل الضرب"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Linear growth **adds** the same amount each step: 100, 110, 120, 130… Exponential growth **multiplies** by the same factor: 100, 110, 121, 133.1… At first they look alike, but multiplying wins enormously in the long run. Bacteria doubling every 20 minutes become millions in a few hours.",
+        "ar": "النمو الخطي **يضيف** المقدار نفسه في كل خطوة: ١٠٠، ١١٠، ١٢٠، ١٣٠… أما النمو الأسي فـ**يضرب** في العامل نفسه: ١٠٠، ١١٠، ١٢١، ١٣٣٫١… يتشابهان في البداية، لكن الضرب يتفوق بفارق هائل على المدى الطويل. فالبكتيريا التي تتضاعف كل ٢٠ دقيقة تصبح ملايين خلال ساعات قليلة."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "An exponential function has the form $f(t) = a · b^t$ with $a > 0$, $b > 0$, $b ≠ 1$. If $b > 1$ it grows; if $0 < b < 1$ it decays. The logarithm undoes it: $\\log_b y = t$ means $b^t = y$.",
+        "ar": "الدالة الأسية على الصورة $f(t) = a · b^t$ حيث $a > 0$ و $b > 0$ و $b ≠ 1$. إذا كان $b > 1$ فهي متزايدة، وإذا كان $0 < b < 1$ فهي متناقصة (اضمحلال). واللوغاريتم يعكسها: $\\log_b y = t$ تعني $b^t = y$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        -2,
+        6
+      ],
+      "yr": [
+        -2,
+        6
+      ],
+      "xstep": 1,
+      "ystep": 1,
+      "curves": [
+        {
+          "f": "2**x",
+          "color": "#e11d48",
+          "label": "y = 2ˣ",
+          "lx": 2.2
+        },
+        {
+          "f": "x>0?log2(x):NaN",
+          "color": "#0d9488",
+          "label": "y = log₂ x",
+          "lx": 5
+        },
+        {
+          "f": "x",
+          "color": "#94a3b8",
+          "label": "y = x",
+          "lx": 5.5,
+          "dash": true
+        }
+      ],
+      "points": [
+        {
+          "x": 2,
+          "y": 4,
+          "label": "(2, 4)"
+        },
+        {
+          "x": 4,
+          "y": 2,
+          "label": "(4, 2)",
+          "color": "#0d9488",
+          "dy": 18
+        }
+      ],
+      "caption": {
+        "en": "The logarithm is the inverse of the exponential: swap inputs and outputs and the curve reflects in $y = x$.",
+        "ar": "اللوغاريتم هو معكوس الدالة الأسية: بدّل المدخلات والمخرجات فينعكس المنحنى في $y = x$."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Euler’s number: what is e?",
+        "ar": "عدد أويلر: ما هو e؟"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Euler’s number, written $e$, is a fixed number about **2.71828**. One way to see where it comes from is to add growth in smaller and smaller steps.",
+        "ar": "عدد أويلر، ورمزه $e$، عدد ثابت يساوي تقريباً **٢٫٧١٨٢٨**. ولنفهم من أين يأتي، يمكننا حساب النمو على دفعات أصغر فأصغر."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Grow 100 riyals in smaller steps",
+        "ar": "نمِّ ١٠٠ ريال على دفعات أصغر"
+      },
+      "steps": [
+        {
+          "en": "Imagine starting with 100 riyals at a yearly rate of 100%. This unusually high rate makes the maths easy to see. If you add all the growth once at the end of the year, you finish with 200 riyals.",
+          "ar": "تخيّل أنك تبدأ بـ١٠٠ ريال بمعدل نمو سنوي ١٠٠٪. اخترنا هذا المعدل المرتفع لتسهيل الحساب. إذا أضفت النمو كله دفعة واحدة في نهاية السنة، فسيصبح معك ٢٠٠ ريال."
+        },
+        {
+          "en": "Split the yearly rate into two 50% steps. The first step takes you to 150. The second adds 50% of **150**, so you finish with 225.",
+          "ar": "قسّم المعدل السنوي إلى دفعتين بنسبة ٥٠٪ لكل منهما. يصبح المبلغ ١٥٠ ريالاً بعد الدفعة الأولى. ثم تضيف الدفعة الثانية ٥٠٪ من **١٥٠**، فيصبح المبلغ ٢٢٥ ريالاً."
+        },
+        {
+          "en": "With more steps, each percentage is smaller, but you start earning growth on earlier gains sooner. The year-end amount gets closer and closer to $100 × e$, about 271.83 riyals.",
+          "ar": "كلما زاد عدد الدفعات صغرت النسبة في كل دفعة، لكن الزيادات السابقة تبدأ في النمو في وقت أبكر. يقترب مبلغ نهاية السنة أكثر فأكثر من $100 × e$، أي نحو ٢٧١٫٨٣ ريالاً."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 280,
+      "items": [
+        {
+          "label": {
+            "en": "One step",
+            "ar": "دفعة واحدة"
+          },
+          "value": 200
+        },
+        {
+          "label": {
+            "en": "Two steps",
+            "ar": "دفعتان"
+          },
+          "value": 225
+        },
+        {
+          "label": {
+            "en": "Continuous",
+            "ar": "نمو مستمر"
+          },
+          "value": 271.83
+        }
+      ],
+      "caption": {
+        "en": "The final amounts use the same starting balance and yearly rate. Smaller, more frequent growth steps approach 100e.",
+        "ar": "تنطلق المبالغ النهائية من الرصيد والمعدل السنوي نفسيهما. يقترب الناتج من 100e عندما تصبح دفعات النمو أصغر وأكثر تكراراً."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Growth steps per year",
+          "ar": "عدد دفعات النمو في السنة"
+        },
+        {
+          "en": "Calculation",
+          "ar": "الحساب"
+        },
+        {
+          "en": "After one year (riyals)",
+          "ar": "بعد سنة واحدة (ريال)"
+        }
+      ],
+      "rows": [
+        [
+          "1",
+          "$100 × 2$",
+          "200.00"
+        ],
+        [
+          "2",
+          "$100 × (1.5)^2$",
+          "225.00"
+        ],
+        [
+          "4",
+          "$100 × (1.25)^4$",
+          "244.14"
+        ],
+        [
+          "365",
+          "$100 × (1 + [[1|365]])^{365}$",
+          "271.46"
+        ],
+        [
+          {
+            "en": "Continuous growth",
+            "ar": "نمو مستمر"
+          },
+          "$100 × e$",
+          "271.83"
+        ]
+      ],
+      "caption": {
+        "en": "The starting amount and yearly rate stay the same in every row. Only how often growth is added changes.",
+        "ar": "يبقى المبلغ الابتدائي والمعدل السنوي ثابتين في كل صف. ويتغيّر فقط عدد مرات إضافة النمو."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "You’ll see $e$ in formulas for continuous growth and decay. On a calculator, **ln** is the logarithm with base $e$. It answers “what power of $e$ gives this number?” For example, $ln(e) = 1$ because $e^1 = e$.",
+        "ar": "يظهر $e$ في صيغ النمو والتناقص المستمرين. على الآلة الحاسبة، **ln** هو اللوغاريتم للأساس $e$. يجيب عن السؤال «إلى أي أس نرفع $e$ لنحصل على هذا العدد؟». مثلاً، $ln(e) = 1$ لأن $e^1 = e$."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Profit compounded continuously",
+        "ar": "الربح المركّب باستمرار"
+      },
+      "intro": {
+        "en": "Suppose you invest 1,000 riyals at a fixed annual rate of 5%, compounded continuously. With no deposits or withdrawals, what are the balance and the profit after 3 years?",
+        "ar": "لنفترض أنك استثمرت ١٠٠٠ ريال بمعدل سنوي ثابت قدره ٥٪، مع تركيب الربح باستمرار. من دون إيداع أو سحب، كم يصبح الرصيد وكم يبلغ الربح بعد ٣ سنوات؟"
+      },
+      "figure": {
+        "kind": "fn",
+        "xr": [
+          0,
+          3.3
+        ],
+        "yr": [
+          980,
+          1200
+        ],
+        "xstep": 1,
+        "ystep": 50,
+        "curves": [
+          {
+            "f": "1000*exp(0.05*x)",
+            "color": "#0d9488"
+          },
+          {
+            "f": "1000+50*x",
+            "color": "#9333ea",
+            "dash": true
+          }
+        ],
+        "points": [
+          {
+            "x": 3,
+            "y": 1161.834242728283,
+            "color": "#0d9488"
+          }
+        ],
+        "caption": {
+          "en": "Horizontal axis: years. Vertical axis: balance in riyals. The solid curve compounds the gains. The dashed line adds a fixed 50 riyals per year.",
+          "ar": "المحور الأفقي للسنوات والرأسي للرصيد بالريال. المنحنى المتصل يركّب الأرباح، والخط المتقطّع يضيف ٥٠ ريالاً ثابتة كل سنة."
+        }
+      },
+      "steps": [
+        {
+          "en": "**Why the growth compounds.** Each new gain is calculated from the current balance, including earlier gains. Continuous compounding is the limit as the intervals between additions shrink. The balance after $t$ years is $A=Pe^{rt}$, where $P$ is the starting amount and $r$ is the annual rate as a decimal.",
+          "ar": "**لماذا يتراكم الربح؟** تُحسب كل زيادة على الرصيد الحالي بما فيه الأرباح السابقة. ينتج التركيب المستمر عندما تصغر الفترات بين الإضافات حتى تقترب من الصفر. الرصيد بعد $t$ سنوات هو $A=Pe^{rt}$، حيث $P$ المبلغ الابتدائي و$r$ المعدل السنوي على صورة عدد عشري."
+        },
+        {
+          "en": "**Find the balance.** Use $P=1000$, $r=0.05$ and $t=3$. Then $A=1000e^{0.15}≈1161.83$ riyals.",
+          "ar": "**احسب الرصيد.** استخدم $P=1000$ و$r=0.05$ و$t=3$. إذن $A=1000e^{0.15}≈1161.83$ ريالاً."
+        },
+        {
+          "en": "**Find the profit.** Subtract what you invested. The profit is $1161.83−1000=161.83$ riyals. A fixed gain of 50 each year would total 150 riyals over the same period.",
+          "ar": "**احسب الربح.** اطرح المبلغ المستثمر. الربح هو $1161.83−1000=161.83$ ريالاً. ولو كانت الزيادة ثابتة عند ٥٠ ريالاً في السنة، لبلغ الربح ١٥٠ ريالاً خلال المدة نفسها."
+        }
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "How fast are weekly infections increasing?",
+        "ar": "ما معدل زيادة الإصابات الأسبوعية؟"
+      },
+      "intro": {
+        "en": "In a fictional outbreak, 80 new cases are counted in week 0 and 125 in week 2. If the number of new cases grows by the same percentage each week over this short period, what is the weekly growth rate? What would the model give for week 3?",
+        "ar": "في تفشٍّ افتراضي، سُجّلت ٨٠ إصابة جديدة في الأسبوع ٠ و١٢٥ في الأسبوع ٢. إذا زاد عدد الإصابات الجديدة بالنسبة المئوية نفسها كل أسبوع خلال هذه الفترة القصيرة، فكم يبلغ معدل النمو الأسبوعي؟ وكم يعطي النموذج للأسبوع ٣؟"
+      },
+      "figure": {
+        "kind": "chart",
+        "max": 160,
+        "items": [
+          {
+            "label": {
+              "en": "Week 0",
+              "ar": "الأسبوع ٠"
+            },
+            "value": 80,
+            "color": "#0d9488"
+          },
+          {
+            "label": {
+              "en": "Week 1",
+              "ar": "الأسبوع ١"
+            },
+            "value": 100,
+            "color": "#9333ea"
+          },
+          {
+            "label": {
+              "en": "Week 2",
+              "ar": "الأسبوع ٢"
+            },
+            "value": 125,
+            "color": "#0d9488"
+          },
+          {
+            "label": {
+              "en": "Week 3",
+              "ar": "الأسبوع ٣"
+            },
+            "value": 156,
+            "color": "#9333ea"
+          }
+        ],
+        "caption": {
+          "en": "New cases per week. Green bars show the counts given in the question. Purple bars show values from the model, rounded to whole cases.",
+          "ar": "عدد الإصابات الجديدة في كل أسبوع. الأعمدة الخضراء للأعداد المعطاة في السؤال، والبنفسجية لقيم النموذج بعد التقريب إلى عدد صحيح."
+        }
+      },
+      "steps": [
+        {
+          "en": "**Find the multiplier.** Let $b$ be the weekly multiplier. Two weeks give $80b²=125$. So $b²=125/80=1.5625$ and $b=1.25$.",
+          "ar": "**أوجد عامل النمو.** ليكن $b$ عامل الضرب الأسبوعي. بعد أسبوعين نحصل على $80b²=125$، إذن $b²=125/80=1.5625$ ومنها $b=1.25$."
+        },
+        {
+          "en": "**Read the rate.** Since $1.25=1+0.25$, the model grows by **25% each week**. The same percentage adds 20 cases from week 0 to 1 and 25 from week 1 to 2 because the starting count has grown.",
+          "ar": "**اقرأ معدل النمو.** بما أن $1.25=1+0.25$، يزداد العدد في النموذج بنسبة **٢٥٪ كل أسبوع**. تضيف النسبة نفسها ٢٠ إصابة من الأسبوع ٠ إلى ١، ثم ٢٥ من الأسبوع ١ إلى ٢ لأن العدد الذي نحسب منه النسبة أصبح أكبر."
+        },
+        {
+          "en": "**Estimate the next week.** If the rate holds, $125×1.25=156.25$, or **about 156 new cases in week 3**. The estimate depends on the growth rate staying steady.",
+          "ar": "**قدّر عدد الأسبوع التالي.** إذا بقي المعدل ثابتاً، فإن $125×1.25=156.25$، أي **نحو ١٥٦ إصابة جديدة في الأسبوع ٣**. يعتمد هذا التقدير على ثبات معدل النمو."
+        }
+      ]
+    },
+    {
+      "t": "eq",
+      "tex": "log_b(xy) = log_b x + log_b y        log_b(xⁿ) = n · log_b x"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "A logarithm answers the question \"how many times must I multiply by $b$?\" Since multiplying powers adds exponents, logarithms turn multiplication into addition. That is why they were invented: to make hard multiplications easy.",
+        "ar": "اللوغاريتم يجيب عن السؤال: «كم مرة يجب أن أضرب في $b$؟» ولأن ضرب القوى يجمع الأسس، فإن اللوغاريتمات تحوّل الضرب إلى جمع، ولهذا اخترعت: لتسهيل عمليات الضرب الصعبة."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Doubling time of savings",
+        "ar": "زمن تضاعف المدّخرات"
+      },
+      "steps": [
+        {
+          "en": "1000 grows at 6% a year: $A = 1000 × 1.06^t$.",
+          "ar": "مبلغ ١٠٠٠ ينمو بنسبة ٦٪ سنوياً: $A = 1000 × 1.06^t$."
+        },
+        {
+          "en": "Double means $1.06^t = 2$, so $t = [[\\log 2|\\log 1.06]] ≈ 11.9$ years.",
+          "ar": "التضاعف يعني $1.06^t = 2$، إذن $t = [[\\log 2|\\log 1.06]] ≈ 11.9$ سنة."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Growing 10% a year for 5 years is 50% growth.",
+        "ar": "النمو ١٠٪ سنوياً لمدة ٥ سنوات يساوي نمواً بنسبة ٥٠٪."
+      },
+      "right": {
+        "en": "$1.1^5 ≈ 1.61$: about 61% growth.",
+        "ar": "$1.1^5 ≈ 1.61$: نمو بنحو ٦١٪."
+      },
+      "why": {
+        "en": "Each year's 10% is taken of a larger amount (compound growth).",
+        "ar": "نسبة الـ ١٠٪ كل عام تُحسب من مبلغ أكبر (نمو مركّب)."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Medicine",
+            "ar": "الطب"
+          },
+          "text": {
+            "en": "A drug's concentration in the blood often halves at a fixed time interval (half-life).",
+            "ar": "تتناقص كثيراً تركيزات الدواء في الدم إلى النصف كل فترة زمنية ثابتة (عمر النصف)."
+          }
+        },
+        {
+          "title": {
+            "en": "Sound",
+            "ar": "الصوت"
+          },
+          "text": {
+            "en": "Decibels are logarithmic: +10 dB means 10 times the sound intensity.",
+            "ar": "الديسيبل مقياس لوغاريتمي: زيادة ١٠ ديسيبل تعني شدة صوت أكبر بعشرة أضعاف."
+          }
+        },
+        {
+          "title": {
+            "en": "Earthquakes and pH",
+            "ar": "الزلازل ودرجة الحموضة"
+          },
+          "text": {
+            "en": "Magnitude scales and pH are logarithms, so each step is a factor, not an addition.",
+            "ar": "مقاييس قوة الزلازل ودرجة الحموضة لوغاريتمية، فكل درجة تعني ضرباً في عامل لا إضافة."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "John Napier published logarithms in 1614 to simplify astronomical calculations, and Henry Briggs soon produced base-10 tables. For more than 300 years, until electronic calculators, logarithm tables and slide rules were the main tools for heavy computation.",
+        "ar": "نشر جون نابير اللوغاريتمات عام ١٦١٤ لتبسيط الحسابات الفلكية، وسرعان ما أعدّ هنري بريغز جداول للأساس ١٠. وظلت جداول اللوغاريتمات والمساطر الحاسبة أكثر من ٣٠٠ عام، حتى ظهور الحاسبات الإلكترونية، الأداة الرئيسية للحسابات الثقيلة."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Medicine and health",
+        "ar": "الطب والصحة"
+      },
+      "searchText": {
+        "en": "How long a medicine stays in the body follows an exponential curve.",
+        "ar": "مدة بقاء الدواء في الجسم تتبع منحنى أسياً."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "A patient takes **400 mg** of a medicine whose half-life is **6 hours**: every 6 hours, half of what remains is removed by the body. Doctors use this to decide how often to give a dose.",
+        "ar": "يتناول مريض **٤٠٠ ملغ** من دواء عمر النصف له **٦ ساعات**: كل ٦ ساعات يتخلص الجسم من نصف الكمية المتبقية. ويستخدم الأطباء ذلك لتحديد عدد مرات إعطاء الجرعة."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "chart",
+      "max": 400,
+      "items": [
+        {
+          "label": {
+            "en": "0 h",
+            "ar": "٠ ساعة"
+          },
+          "value": 400
+        },
+        {
+          "label": {
+            "en": "6 h",
+            "ar": "٦ ساعات"
+          },
+          "value": 200
+        },
+        {
+          "label": {
+            "en": "12 h",
+            "ar": "١٢ ساعة"
+          },
+          "value": 100
+        },
+        {
+          "label": {
+            "en": "18 h",
+            "ar": "١٨ ساعة"
+          },
+          "value": 50
+        },
+        {
+          "label": {
+            "en": "24 h",
+            "ar": "٢٤ ساعة"
+          },
+          "value": 25
+        }
+      ],
+      "caption": {
+        "en": "mg remaining: halved every 6 hours.",
+        "ar": "الملغ المتبقية: تنقص إلى النصف كل ٦ ساعات."
+      }
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "Exponential decay: $A = 400 × (½)^{t/6}$.",
+          "ar": "اضمحلال أسي: $A = 400 × (½)^{t/6}$."
+        },
+        {
+          "en": "Clinical trials use statistics to test whether a treatment really works.",
+          "ar": "تستخدم التجارب السريرية الإحصاء لاختبار ما إذا كان العلاج فعالاً حقاً."
+        }
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "When is less than 30 mg left?",
+        "ar": "متى يتبقى أقل من ٣٠ ملغ؟"
+      },
+      "steps": [
+        {
+          "en": "After 18 h: 50 mg; after 24 h: 25 mg.",
+          "ar": "بعد ١٨ ساعة: ٥٠ ملغ، وبعد ٢٤ ساعة: ٢٥ ملغ."
+        },
+        {
+          "en": "So somewhere between 18 and 24 hours (about 22.4 h, using logarithms).",
+          "ar": "إذن في وقت ما بين ١٨ و٢٤ ساعة (نحو ٢٢٫٤ ساعة باستخدام اللوغاريتمات)."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        30
+      ],
+      "yr": [
+        0,
+        420
+      ],
+      "xstep": 6,
+      "ystep": 100,
+      "curves": [
+        {
+          "f": "400 * 0.5**(x/6)"
+        },
+        {
+          "f": "30",
+          "dash": true,
+          "color": "#e11d48",
+          "lx": 10,
+          "label": "30 mg"
+        }
+      ],
+      "points": [
+        {
+          "x": 18,
+          "y": 50,
+          "label": "(18, 50)",
+          "dy": -20
+        },
+        {
+          "x": 24,
+          "y": 25,
+          "label": "(24, 25)",
+          "dy": 17
+        }
+      ],
+      "caption": {
+        "en": "The decay curve crosses the 30 mg line between 18 and 24 hours, close to 22.4 hours.",
+        "ar": "يقطع منحنى التناقص خطّ ٣٠ ملغ بين ١٨ و٢٤ ساعة، عند نحو ٢٢٫٤ ساعة."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A hypothetical balance of 480 riyals grows by 5% each year. What is it after two years?",
+        "ar": "رصيد افتراضي قدره ٤٨٠ ريالاً يزيد ٥٪ كل سنة. كم يصبح بعد سنتين؟"
+      },
+      "answer": 529.2,
+      "solution": {
+        "en": "The second increase applies to the new balance. Multiply twice: $480×1.05^2=529.2$.",
+        "ar": "تُحسب الزيادة الثانية من الرصيد الجديد. اضرب مرتين: $480×1.05^2=529.2$."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "A population doubles every 5 years. Starting from 1000, what is it after 15 years?",
+        "ar": "مجتمع يتضاعف كل ٥ سنوات. إذا بدأ بـ ١٠٠٠، فكم يصبح بعد ١٥ سنة؟"
+      },
+      "options": [
+        "8000",
+        "3000",
+        "6000",
+        "4000"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "15 years = 3 doublings: $1000 × 2^3 = 8000$.",
+        "ar": "١٥ سنة = ٣ مرات تضاعف: $1000 × 2^3 = 8000$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "Calculate $\\log_2 32$.",
+        "ar": "احسب $\\log_2 32$."
+      },
+      "answer": 5,
+      "tol": 0,
+      "solution": {
+        "en": "$2^5 = 32$.",
+        "ar": "$2^5 = 32$."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Start with 100 riyals and apply 25% growth four times. How much do you have at the end, to the nearest 0.01 riyal?",
+        "ar": "ابدأ بـ١٠٠ ريال وزِد المبلغ بنسبة ٢٥٪ أربع مرات. كم يصبح المبلغ إلى أقرب جزء من مئة من الريال؟"
+      },
+      "options": [
+        "244.14",
+        "200.00",
+        "225.00",
+        "271.83"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Each step multiplies the current amount by 1.25, so $100 × (1.25)^4 ≈ 244.14$.",
+        "ar": "في كل دفعة نضرب المبلغ الحالي في ١٫٢٥، لذا $100 × (1.25)^4 ≈ 244.14$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Linear adds a constant; exponential multiplies by a constant.",
+          "ar": "الخطي يضيف ثابتاً، والأسي يضرب في ثابت."
+        },
+        {
+          "en": "$a · b^t$: growth if $b > 1$, decay if $0 < b < 1$.",
+          "ar": "$a · b^t$: نمو إذا $b > 1$، واضمحلال إذا $0 < b < 1$."
+        },
+        {
+          "en": "Logarithms undo exponentials and turn products into sums.",
+          "ar": "اللوغاريتمات تعكس الدوال الأسية وتحوّل الضرب إلى جمع."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax, College Algebra 2e, Section 6.1: Exponential Functions",
+      "url": "https://openstax.org/books/college-algebra-2e/pages/6-1-exponential-functions",
+      "note": {
+        "en": "growth and decay models, compound interest",
+        "ar": "نماذج النمو والاضمحلال، والفائدة المركبة"
+      }
+    },
+    {
+      "title": "OpenStax, College Algebra 2e, Section 6.3: Logarithmic Functions",
+      "url": "https://openstax.org/books/college-algebra-2e/pages/6-3-logarithmic-functions",
+      "note": {
+        "en": "logarithms as inverses of exponentials",
+        "ar": "اللوغاريتمات بوصفها عكس الدوال الأسية"
+      }
+    },
+    {
+      "title": "Math is Fun: Exponents and Logarithms",
+      "url": "https://www.mathsisfun.com/algebra/exponents-logarithms.html",
+      "note": {
+        "en": "simple explanation of the link",
+        "ar": "شرح مبسّط للعلاقة بينهما"
+      }
+    },
+    {
+      "title": "MacTutor: John Napier",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Napier/",
+      "note": {
+        "en": "the invention of logarithms",
+        "ar": "اختراع اللوغاريتمات"
+      }
+    },
+    {
+      "title": "BetterExplained",
+      "url": "https://betterexplained.com/",
+      "note": {
+        "en": "intuitive explanations and analogies",
+        "ar": "شروح حدسية وتشبيهات"
+      }
+    },
+    {
+      "title": "Desmos graphing calculator",
+      "url": "https://www.desmos.com/",
+      "note": {
+        "en": "graph the functions yourself and move the sliders",
+        "ar": "ارسم الدوال بنفسك وحرّك المؤشرات"
+      }
+    }
+  ],
+  "definition": {
+    "en": "An exponential function multiplies its output by the same positive factor whenever the input increases by 1. A logarithm gives the exponent needed to produce a number from a chosen base.",
+    "ar": "تضرب الدالة الأسّية ناتجها في عامل موجب ثابت كلما زاد المدخل بمقدار ١. واللوغاريتم يعطي الأُسّ الذي نرفع إليه أساساً معيّناً للحصول على العدد المطلوب."
+  }
+}

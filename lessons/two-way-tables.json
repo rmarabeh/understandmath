@@ -1,0 +1,388 @@
+{
+  "slug": "two-way-tables",
+  "difficulty": "beginner",
+  "topic": 6,
+  "prereq": [
+    "data-visualization",
+    "probability"
+  ],
+  "related": [
+    "box-plots"
+  ],
+  "title": {
+    "en": "Two-way tables and conditional probability",
+    "ar": "الجداول الثنائية والاحتمال الشرطي"
+  },
+  "question": {
+    "en": "How does the answer change when you know which group to look at?",
+    "ar": "كيف تتغير الإجابة عندما تعرف المجموعة التي عليك النظر إليها؟"
+  },
+  "objectives": [
+    {
+      "en": "Read cell and group totals and choose the denominator that matches the question.",
+      "ar": "اقرأ أعداد الخلايا ومجاميع المجموعات واختر المقام الذي يطابق السؤال."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "model",
+      "title": {
+        "en": "A museum survey",
+        "ar": "استطلاع في متحف"
+      },
+      "text": {
+        "en": "The museum asks 40 visitors when they came and which activity they chose. Each person goes in one cell.",
+        "ar": "يسأل المتحف ٤٠ زائراً عن وقت حضورهم والنشاط الذي اختاروه. يوضع كل شخص في خلية واحدة."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "panels": [
+        {
+          "icon": "🏛️",
+          "label": {
+            "en": "Museum visitors",
+            "ar": "زوّار المتحف"
+          },
+          "value": "40"
+        },
+        {
+          "icon": "🌅",
+          "label": {
+            "en": "Morning visitors",
+            "ar": "زوّار الصباح"
+          },
+          "value": "20"
+        },
+        {
+          "icon": "🎨",
+          "label": {
+            "en": "Morning sketchers",
+            "ar": "اختاروا الرسم صباحاً"
+          },
+          "value": "12"
+        }
+      ],
+      "caption": {
+        "en": "Museum visitors (40), Morning visitors (20), Morning sketchers (12).",
+        "ar": "زوّار المتحف (40)، زوّار الصباح (20)، اختاروا الرسم صباحاً (12)."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "bars",
+      "rows": [
+        {
+          "n": 40,
+          "k": 12,
+          "label": {
+            "en": "All visitors",
+            "ar": "كل الزوّار"
+          }
+        },
+        {
+          "n": 20,
+          "k": 12,
+          "label": {
+            "en": "Morning visitors",
+            "ar": "زوّار الصباح"
+          }
+        }
+      ],
+      "caption": {
+        "en": "The coloured part is the same 12 morning visitors who chose sketching. The whole group changes from 40 visitors to 20.",
+        "ar": "يمثّل الجزء الملوّن زوّار الصباح الـ١٢ الذين اختاروا الرسم في الحالتين. يتغير مجموع المجموعة من ٤٠ زائراً إلى ٢٠."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Visit time",
+          "ar": "وقت الزيارة"
+        },
+        {
+          "en": "Sketching",
+          "ar": "الرسم"
+        },
+        {
+          "en": "Puzzles",
+          "ar": "الألغاز"
+        },
+        {
+          "en": "Total",
+          "ar": "المجموع"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Morning",
+            "ar": "صباحاً"
+          },
+          "12",
+          "8",
+          "20"
+        ],
+        [
+          {
+            "en": "Afternoon",
+            "ar": "بعد الظهر"
+          },
+          "6",
+          "14",
+          "20"
+        ],
+        [
+          {
+            "en": "Total",
+            "ar": "المجموع"
+          },
+          "18",
+          "22",
+          "40"
+        ]
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Same numerator, different groups",
+        "ar": "البسط نفسه ومجموعتان مختلفتان"
+      },
+      "intro": {
+        "en": "Choose one of the 40 museum visitors at random. Compare the chance of a morning visitor who chose sketching with the chance of sketching given a morning visit.",
+        "ar": "اختر زائراً عشوائياً من بين زوار المتحف الأربعين. قارن احتمال اختيار زائر حضر صباحاً واختار الرسم باحتمال اختيار الرسم بشرط الحضور صباحاً."
+      },
+      "figure": {
+        "kind": "probability-tree",
+        "start": {
+          "en": "Visitor",
+          "ar": "زائر"
+        },
+        "stages": [
+          {
+            "en": "Visit time",
+            "ar": "وقت الزيارة"
+          },
+          {
+            "en": "Activity",
+            "ar": "النشاط"
+          }
+        ],
+        "children": [
+          {
+            "label": {
+              "en": "Morning",
+              "ar": "صباحاً"
+            },
+            "chance": [
+              20,
+              40
+            ],
+            "next": [
+              {
+                "label": {
+                  "en": "Sketching",
+                  "ar": "الرسم"
+                },
+                "chance": [
+                  12,
+                  20
+                ],
+                "highlight": true
+              },
+              {
+                "label": {
+                  "en": "Puzzles",
+                  "ar": "الألغاز"
+                },
+                "chance": [
+                  8,
+                  20
+                ]
+              }
+            ]
+          },
+          {
+            "label": {
+              "en": "Afternoon",
+              "ar": "بعد الظهر"
+            },
+            "chance": [
+              20,
+              40
+            ],
+            "next": [
+              {
+                "label": {
+                  "en": "Sketching",
+                  "ar": "الرسم"
+                },
+                "chance": [
+                  6,
+                  20
+                ]
+              },
+              {
+                "label": {
+                  "en": "Puzzles",
+                  "ar": "الألغاز"
+                },
+                "chance": [
+                  14,
+                  20
+                ]
+              }
+            ]
+          }
+        ],
+        "caption": {
+          "en": "Start at the root for a joint probability. Given a morning visit, start at the morning node and read the sketching branch directly.",
+          "ar": "لإيجاد احتمال تحقق الحدثين، ابدأ من أول الشجرة. إذا عرفت أن الزيارة صباحية، فابدأ من عقدة الصباح واقرأ احتمال الرسم على الفرع مباشرة."
+        }
+      },
+      "steps": [
+        {
+          "en": "Choose from all 40 visitors. The chance of a morning visitor who chose sketching is $[[12|40]]=30%$.",
+          "ar": "اختر من بين الزوار الأربعين. احتمال اختيار زائر حضر صباحاً واختار الرسم هو $[[12|40]]=30%$."
+        },
+        {
+          "en": "Now choose from only the 20 morning visitors. The chance of sketching is $[[12|20]]=60%$. The condition sets the denominator.",
+          "ar": "اختر الآن من بين زوار الصباح العشرين فقط. احتمال اختيار الرسم هو $[[12|20]]=60%$. الشرط هو الذي يحدّد المقام."
+        }
+      ]
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "A condition replaces the whole sample with one row or column. The cell count can stay the same while the denominator changes.",
+        "ar": "يستبدل الشرط العيّنة كلها بصف أو عمود واحد. قد يبقى عدد الخلية نفسه ويتغيّر المقام."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Reverse the condition",
+        "ar": "اعكس الشرط"
+      },
+      "steps": [
+        {
+          "en": "In the museum table, 12 morning visitors chose sketching. Of 20 morning visitors, that is $12/20$.",
+          "ar": "في جدول المتحف، اختار ١٢ من زوار الصباح الرسم. من بين ٢٠ زائراً صباحياً تكون النسبة $12/20$."
+        },
+        {
+          "en": "Of all 18 sketchers, the same 12 represent $12/18=2/3$.",
+          "ar": "من بين الرسّامين الثمانية عشر، يمثّل الأشخاص الاثنا عشر أنفسهم $12/18=2/3$."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Always divide by the grand total.",
+        "ar": "اقسم دائماً على المجموع الكلّي."
+      },
+      "right": {
+        "en": "With a condition, divide by the size of the group named in that condition.",
+        "ar": "عند وجود شرط اقسم على حجم المجموعة التي يحددها الشرط."
+      },
+      "why": {
+        "en": "A condition replaces the whole sample with one row or column. The cell count can stay the same while the denominator changes.",
+        "ar": "يستبدل الشرط العيّنة كلها بصف أو عمود واحد. قد يبقى عدد الخلية نفسه ويتغيّر المقام."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Compare choices within groups",
+            "ar": "قارن اختيارات المجموعات"
+          },
+          "text": {
+            "en": "A school uses a two-way table to compare club choices across year groups.",
+            "ar": "تستخدم مدرسة جدولاً ثنائياً لمقارنة اختيارات الأندية بحسب الصفوف."
+          }
+        }
+      ]
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Given that a visitor chose puzzles, what fraction came in the afternoon?",
+        "ar": "إذا عرفت أن زائراً اختار الألغاز، فما الكسر الذي يمثّل من حضر بعد الظهر؟"
+      },
+      "options": [
+        "$[[14|22]]$",
+        "$[[14|40]]$",
+        "$[[14|20]]$",
+        "$[[8|22]]$"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Use the puzzles column. There are 22 puzzle visitors, of whom 14 came in the afternoon.",
+        "ar": "استخدم عمود الألغاز. هناك ٢٢ زائراً اختاروا الألغاز، منهم ١٤ حضروا بعد الظهر."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Which denominator answers “afternoon, given puzzles”?",
+        "ar": "ما المقام في سؤال «بعد الظهر، بشرط اختيار الألغاز»؟"
+      },
+      "explain": {
+        "en": "Restrict the group to the 22 puzzle visitors.",
+        "ar": "احصر المجموعة في الزوار الـ٢٢ الذين اختاروا الألغاز."
+      },
+      "options": [
+        "22",
+        "20",
+        "40"
+      ],
+      "answer": 0
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "What percentage of morning visitors chose puzzles?",
+        "ar": "ما نسبة زوّار الصباح الذين اختاروا الألغاز؟ اكتبها بالمئة."
+      },
+      "answer": 40,
+      "solution": {
+        "en": "$8/20=0.4=40%$.",
+        "ar": "$8/20=0.4=40%$."
+      },
+      "tol": 0
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "A condition replaces the whole sample with one row or column. The cell count can stay the same while the denominator changes.",
+          "ar": "يستبدل الشرط العيّنة كلها بصف أو عمود واحد. قد يبقى عدد الخلية نفسه ويتغيّر المقام."
+        },
+        {
+          "en": "With a condition, divide by the size of the group named in that condition.",
+          "ar": "عند وجود شرط اقسم على حجم المجموعة التي يحددها الشرط."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "IXL Math",
+      "url": "https://www.ixl.com/math/grade-8/create-and-interpret-two-way-frequency-tables",
+      "note": {
+        "en": "Read and build two-way tables",
+        "ar": "قراءة الجداول الثنائية وبناؤها"
+      }
+    }
+  ],
+  "definition": {
+    "en": "A two-way table classifies the same observations in two ways. Each cell counts the observations that fit both its row and its column.",
+    "ar": "الجدول الثنائي يصنّف المشاهدات نفسها وفق صفتين. وتعدّ كل خلية المشاهدات التي تنتمي إلى صفّها وعمودها معاً."
+  }
+}

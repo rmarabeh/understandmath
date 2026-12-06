@@ -1,0 +1,216 @@
+{
+  "slug": "related-rates",
+  "topic": 5,
+  "title": {
+    "en": "Related rates",
+    "ar": "المعدلات المرتبطة"
+  },
+  "question": {
+    "en": "How can one changing distance tell us another speed?",
+    "ar": "كيف يمكن لمسافة متغيّرة أن تخبرنا بسرعة أخرى؟"
+  },
+  "prereq": [
+    "chain-rule",
+    "pythagorean-theorem"
+  ],
+  "difficulty": "advanced",
+  "related": [
+    "chain-rule",
+    "pythagorean-theorem"
+  ],
+  "objectives": [
+    {
+      "en": "Related rates come from differentiating an equation that links changing quantities, treating each quantity as a function of time.",
+      "ar": "نحصل على المعدلات المرتبطة باشتقاق معادلة تربط مقادير متغيّرة، مع اعتبار كل مقدار دالة في الزمن."
+    },
+    {
+      "en": "An inflow rate and the surface area at the current height determine how fast the water level rises.",
+      "ar": "يحدد معدّل التدفق ومساحة سطح الماء عند الارتفاع الحالي سرعة ارتفاع مستواه."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "model",
+      "title": {
+        "en": "A sliding ladder",
+        "ar": "سلّم ينزلق"
+      },
+      "text": {
+        "en": "A 5 m ladder slides against a wall. How fast is the top moving when the foot is 3 m from the wall?",
+        "ar": "ينزلق سلّم طوله ٥ أمتار بمحاذاة جدار. ما سرعة قمّته عندما تبعد القاعدة ٣ أمتار عن الجدار؟"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "worked-right-triangle",
+      "run": 3,
+      "rise": 4,
+      "diagonal": "5 m",
+      "unit": " m",
+      "object": "ladder",
+      "caption": {
+        "en": "The ladder stays 5 m long as its foot and top move.",
+        "ar": "يبقى طول السلّم ٥ أمتار بينما تتحرّك قاعدته وقمّته."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "Related rates come from differentiating an equation that links changing quantities, treating each quantity as a function of time.",
+        "ar": "نحصل على المعدلات المرتبطة باشتقاق معادلة تربط مقادير متغيّرة، مع اعتبار كل مقدار دالة في الزمن."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "The geometric constraint holds at every instant. Differentiate it while the lengths are still variables. Substitute the measurements for the chosen instant afterwards.",
+        "ar": "يبقى القيد الهندسي صحيحاً عند كل لحظة. اشتقه والأطوال ما زالت متغيّرات. عوّض بالقياسات عند اللحظة المطلوبة بعد الاشتقاق."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "x² + y² = 25       2x x′ + 2y y′ = 0"
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Find the top’s signed speed",
+        "ar": "أوجد سرعة القمّة بإشارتها"
+      },
+      "steps": [
+        {
+          "en": "At $x=3$ the height is $y=4$. Suppose the foot moves away at 2 m/s.",
+          "ar": "عند $x=3$ يكون الارتفاع $y=4$. لنفترض أن القاعدة تبتعد بمعدل مترين في الثانية."
+        },
+        {
+          "en": "Substitute into $x x′+y y′=0$ to obtain $y′=−3/2$ m/s. The top moves downward.",
+          "ar": "عوّض في $x x′+y y′=0$ لتحصل على $y′=−3/2$ م/ث. تتحرّك القمّة إلى أسفل."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "A growing square",
+        "ar": "مربّع يكبر"
+      },
+      "steps": [
+        {
+          "en": "With area $A=s²$, the chain rule gives $A′=2ss′$.",
+          "ar": "بما أن المساحة $A=s²$، تعطي قاعدة السلسلة $A′=2ss′$."
+        },
+        {
+          "en": "At side length 5 m and growth 0.2 m/s, the area grows at 2 m²/s.",
+          "ar": "عند طول ضلع ٥ م ونمو ٠٫٢ م/ث، تنمو المساحة بمعدل ٢ م²/ث."
+        }
+      ],
+      "stepDiagram": true
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Put $x=3$, $y=4$ into the constraint before differentiating.",
+        "ar": "عوّض بـ $x=3$ و$y=4$ في القيد قبل الاشتقاق."
+      },
+      "right": {
+        "en": "Differentiate the time-dependent relationship first.",
+        "ar": "اشتق العلاقة المتعلّقة بالزمن أولاً."
+      },
+      "why": {
+        "en": "The geometric constraint holds at every instant. Differentiate it while the lengths are still variables. Substitute the measurements for the chosen instant afterwards.",
+        "ar": "يبقى القيد الهندسي صحيحاً عند كل لحظة. اشتقه والأطوال ما زالت متغيّرات. عوّض بالقياسات عند اللحظة المطلوبة بعد الاشتقاق."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Filling a container",
+            "ar": "ملء وعاء"
+          },
+          "text": {
+            "en": "An inflow rate and the surface area at the current height determine how fast the water level rises.",
+            "ar": "يحدد معدّل التدفق ومساحة سطح الماء عند الارتفاع الحالي سرعة ارتفاع مستواه."
+          }
+        }
+      ]
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "For the ladder at $x=3$, $y=4$ and $x′=4$, find $y′$.",
+        "ar": "للسلّم عندما $x=3$ و$y=4$ و$x′=4$، أوجد $y′$."
+      },
+      "answer": -3,
+      "solution": {
+        "en": "$y′=−(3×4)/4=−3$.",
+        "ar": "$y′=−(3×4)/4=−3$."
+      },
+      "tol": 0
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "A square has side 3 and side rate 2. Find the area rate.",
+        "ar": "طول ضلع مربّع ٣ ومعدّل زيادة الضلع ٢. أوجد معدل زيادة المساحة."
+      },
+      "answer": 12,
+      "solution": {
+        "en": "$2×3×2=12$.",
+        "ar": "$2×3×2=12$."
+      },
+      "tol": 0
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Why does $y′$ carry a negative sign in the first example?",
+        "ar": "لماذا إشارة $y′$ سالبة في المثال الأول؟"
+      },
+      "explain": {
+        "en": "The height decreases as the foot moves away.",
+        "ar": "ينخفض الارتفاع مع ابتعاد القاعدة."
+      },
+      "options": [
+        {
+          "en": "Height decreases",
+          "ar": "ينخفض الارتفاع"
+        },
+        {
+          "en": "Length of ladder decreases",
+          "ar": "يقصر السلّم"
+        },
+        {
+          "en": "The height is negative",
+          "ar": "الارتفاع سالب"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Related rates come from differentiating an equation that links changing quantities, treating each quantity as a function of time.",
+          "ar": "نحصل على المعدلات المرتبطة باشتقاق معادلة تربط مقادير متغيّرة، مع اعتبار كل مقدار دالة في الزمن."
+        },
+        {
+          "en": "Differentiate the time-dependent relationship first.",
+          "ar": "اشتق العلاقة المتعلّقة بالزمن أولاً."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "OpenStax: Related Rates",
+      "url": "https://openstax.org/books/calculus-volume-1/pages/4-1-related-rates"
+    }
+  ],
+  "definition": {
+    "en": "Related rates come from differentiating an equation that links changing quantities, treating each quantity as a function of time.",
+    "ar": "نحصل على المعدلات المرتبطة باشتقاق معادلة تربط مقادير متغيّرة، مع اعتبار كل مقدار دالة في الزمن."
+  }
+}
