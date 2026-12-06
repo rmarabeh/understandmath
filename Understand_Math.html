@@ -159,6 +159,7 @@ dialog::backdrop{background:#17213d99}
 .learning-path,.topic-check,.deeper-lesson{padding:12px 16px;border:1px solid var(--line);border-radius:12px;margin:10px 0;background:var(--card)}
 .learning-path summary,.topic-check summary,.deeper-lesson summary{cursor:pointer;font-weight:700}
 .learning-path a{text-decoration:underline}
+.convergence-picks .seg{flex-wrap:wrap}
 .lesson-progress{margin:24px 0}
 .lessonlist{display:grid;gap:8px}
 .lessonlist button{text-align:start;padding:12px;border:1px solid var(--line);background:var(--card);border-radius:9px}
@@ -840,7 +841,7 @@ const TOPICS = [
     { en: 'Graphs of sin, cos and tan', ar: 'منحنيات الجيب وجيب التمام والظل', slug: 'trig-graphs', alt: 'periodic functions graph sine cosine tangent amplitude period tides دوال دورية منحنى سعة دور مد' }] },
   { sym: '∫', color: '#9333ea', name: { en: 'Calculus', ar: 'التفاضل والتكامل' }, desc: { en: 'Change, motion and accumulation', ar: 'التغير والحركة والتراكم' }, lessons: [
     { en: 'Limits and continuity', ar: 'النهايات والاتصال', slug: 'limits-continuity' }, { en: 'Derivatives', ar: 'المشتقات', slug: 'derivatives' },
-    { en: 'Optimization', ar: 'الأمثلية', slug: 'optimization' }, { en: 'Integrals', ar: 'التكاملات', slug: 'integration' }, { en: 'Differential equations', ar: 'المعادلات التفاضلية', slug: 'differential-equations' }] },
+    { en: 'Optimization', ar: 'الأمثلية', slug: 'optimization' }, { en: 'Integrals', ar: 'التكاملات', slug: 'integration' }, { en: 'Ordinary differential equations', ar: 'المعادلات التفاضلية العادية', slug: 'differential-equations', alt: 'ODE slope field معادلة عادية حقل الميول' }, { en: 'Partial differential equations', ar: 'المعادلات التفاضلية الجزئية', slug: 'partial-differential-equations', alt: 'PDE heat equation معادلة الحرارة مشتقات جزئية' }] },
   { sym: '▥', color: '#d97706', name: { en: 'Probability & statistics', ar: 'الاحتمالات والإحصاء' }, desc: { en: 'Data, uncertainty and decisions', ar: 'البيانات وعدم اليقين والقرارات' }, lessons: [
     { en: 'Data visualization', ar: 'تمثيل البيانات', slug: 'data-visualization' }, { en: 'Mean and spread', ar: 'المتوسط والتشتت', slug: 'mean-spread' }, { en: 'Quartiles and box plots', ar: 'الربيعات ومخططات الصندوق', slug: 'box-plots' }, { en: 'Two-way tables and conditional probability', ar: 'الجداول الثنائية والاحتمال الشرطي', slug: 'two-way-tables' },
     { en: 'Probability', ar: 'الاحتمالات', lab: 'probability', slug: 'probability', alt: 'chance coin toss independent events replacement احتمال عملة أحداث مستقلة سحب مع الإرجاع' }, { en: 'Distributions', ar: 'التوزيعات', slug: 'distributions', alt: 'expected value القيمة المتوقعة' },
@@ -848,7 +849,7 @@ const TOPICS = [
   { sym: '⊂', color: '#475569', name: { en: 'Logic & discrete math', ar: 'المنطق والرياضيات المتقطعة' }, desc: { en: 'Reasoning, sets and networks', ar: 'الاستدلال والمجموعات والشبكات' }, lessons: [
     { en: 'Sets and logic', ar: 'المجموعات والمنطق', slug: 'sets-logic' }, { en: 'Proof techniques', ar: 'طرق البرهان', slug: 'proof-techniques' },
     { en: 'Counting and combinatorics', ar: 'العد والتوافقيات', slug: 'combinatorics' }, { en: 'Graph theory', ar: 'نظرية الرسوم البيانية', slug: 'graph-theory' },
-    { en: 'Sequences and recursion', ar: 'المتتاليات والاستدعاء الذاتي', slug: 'sequences-recursion', alt: 'arithmetic geometric sequences common difference ratio متتاليات حسابية هندسية فرق مشترك نسبة مشتركة' }, { en: 'Visual proofs', ar: 'البراهين البصرية', slug: 'visual-proofs' }, { en: 'Series', ar: 'المتسلسلات', slug: 'series', alt: 'sum sums arithmetic geometric infinite مجموع حسابية هندسية' }] },
+    { en: 'Sequences and recursion', ar: 'المتتاليات والاستدعاء الذاتي', slug: 'sequences-recursion', alt: 'arithmetic geometric sequences common difference ratio متتاليات حسابية هندسية فرق مشترك نسبة مشتركة' }, { en: 'Visual proofs', ar: 'البراهين البصرية', slug: 'visual-proofs' }, { en: 'Series', ar: 'المتسلسلات', slug: 'series', alt: 'sum sums arithmetic geometric infinite مجموع حسابية هندسية' }, { en: 'Convergence of sequences and series', ar: 'تقارب المتتاليات والمتسلسلات وتباعدها', slug: 'sequence-series-convergence', alt: 'convergent divergent divergence harmonic partial sums تقارب تباعد توافقية مجاميع جزئية' }] },
   { sym: '[A]', color: '#7c3aed', name: { en: 'Linear algebra', ar: 'الجبر الخطي' }, desc: { en: 'Vectors, matrices and transformations', ar: 'المتجهات والمصفوفات والتحويلات' }, lessons: [
     { en: 'Vectors', ar: 'المتجهات', slug: 'vectors' }, { en: 'Matrices', ar: 'المصفوفات', slug: 'matrices' },
     { en: 'Linear transformations', ar: 'التحويلات الخطية', slug: 'linear-transformations' }, { en: 'Eigenvalues and eigenvectors', ar: 'القيم والمتجهات الذاتية', slug: 'eigenvalues' }] },
@@ -1533,7 +1534,8 @@ function renderLessonGrid() {
   renderResume();
   const paths = [
     [T('Number foundations', 'أساسيات الأعداد'), ['place-value', 'multiplication-division', 'fractions', 'ratio-proportion']],
-    [T('From functions to calculus', 'من الدوال إلى التفاضل والتكامل'), ['domain-range', 'linear-functions', 'limits-continuity', 'derivatives', 'chain-rule', 'integration']],
+    [T('From functions to calculus', 'من الدوال إلى التفاضل والتكامل'), ['domain-range', 'linear-functions', 'limits-continuity', 'derivatives', 'chain-rule', 'integration', 'differential-equations', 'partial-differential-equations']],
+    [T('From sequences to infinite sums', 'من المتتاليات إلى المجاميع اللانهائية'), ['sequences-recursion', 'series', 'sequence-series-convergence']],
     [T('From data to inference', 'من البيانات إلى الاستدلال'), ['data-visualization', 'mean-spread', 'probability', 'two-way-tables', 'bayes-theorem', 'statistical-inference']]
   ];
   $('learning-paths').innerHTML = paths.map(([title, slugs]) => `<details class="learning-path"><summary>${esc(L(title))}</summary><ol>${slugs.map(lessonBySlug).filter(Boolean).map(ls =>
@@ -3356,6 +3358,7 @@ function init() {
 <script src="site-services.js"></script>
 <script src="opening-visuals.js"></script>
 <script src="real-world-scenes.js"></script>
+<script src="limits-and-equations.js"></script>
 <script src="worked-example-visuals.js"></script>
 <script src="conceptual-examples.js"></script>
 <script>init(); initSiteServices();</script>

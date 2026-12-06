@@ -77,7 +77,9 @@ try {
   await page.locator('#resume-lesson').waitFor();
   assert.match(await page.locator('#resume-lesson').innerText(), /fractions/i);
   await page.locator('#lesson-level').selectOption('university');
-  assert.equal(await page.locator('#lessongrid .lessoncard').count(), 6);
+  assert.equal(await page.locator('#lessongrid .lessoncard').count(),
+    await page.evaluate(() => LESSONS.filter(lesson => lesson.difficulty === 'university').length));
+  await page.locator('#lessongrid a[href*="partial-differential-equations"]').waitFor();
   await page.locator('#topicgrid [data-topic="0"]').click();
   const dialog = page.locator('dialog[open]');
   await dialog.locator('.topic-check summary').click();

@@ -7,12 +7,13 @@
     "exponential-logarithmic"
   ],
   "related": [
+    "partial-differential-equations",
     "dynamical-systems",
     "mathematical-modelling"
   ],
   "title": {
-    "en": "Differential equations",
-    "ar": "المعادلات التفاضلية"
+    "en": "Ordinary differential equations",
+    "ar": "المعادلات التفاضلية العادية"
   },
   "question": {
     "en": "How can a rule about how something changes predict its whole future?",
@@ -33,6 +34,31 @@
     }
   ],
   "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a rule for the slope",
+        "ar": "ابدأ بقاعدة للميل"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "In $y′=−y$, the prime means a derivative with respect to time $t$. At every point with height $y$, the equation gives the slope of any solution through that point. An initial value $y(0)$ chooses where the solution starts.",
+        "ar": "في $y′=−y$، تعني الشرطة مشتقة بالنسبة إلى الزمن $t$. عند كل نقطة ارتفاعها $y$، تعطي المعادلة ميل أي حلّ يمرّ بها. وتحدّد القيمة الابتدائية $y(0)$ موضع بداية الحلّ."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "initialValueField"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Each short line is a local slope from the same rule. Above zero the slopes point downward, below zero they point upward. The curve $y(t)=Ce^{−t}$ follows the field everywhere and starts at $C$.",
+        "ar": "يمثّل كل خط قصير ميلاً محلياً من القاعدة نفسها. فوق الصفر تنحدر الخطوط، وتحته تصعد. ويتّبع المنحنى $y(t)=Ce^{−t}$ هذا الحقل ويبدأ عند $C$."
+      }
+    },
     {
       "t": "h",
       "text": {
@@ -460,7 +486,7 @@
     }
   ],
   "definition": {
-    "en": "A differential equation relates an unknown function to one or more of its derivatives. A solution is a function that makes that relation true.",
-    "ar": "المعادلة التفاضلية تربط دالة مجهولة بواحدة أو أكثر من مشتقاتها. والحل دالة تحقّق هذه العلاقة."
+    "en": "An **ordinary differential equation (ODE)** relates an unknown function of one independent variable to its ordinary derivatives. A solution is a function that makes the equation true, often selected by an initial condition.",
+    "ar": "تربط **المعادلة التفاضلية العادية** دالةً مجهولة لمتغيّر مستقل واحد بمشتقّاتها العادية. والحل دالة تحقّق المعادلة، ويحدّد الشرط الابتدائي في كثير من الحالات حلّاً بعينه."
   }
 }
