@@ -420,6 +420,55 @@
       ]
     },
     {
+      "t": "h",
+      "text": {
+        "en": "Why do bridges use triangles?",
+        "ar": "لماذا تُستخدم المثلثات في الجسور؟"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Imagine a frame made of stiff bars with pins at the joints. Pull one corner of the four-bar frame sideways. Can its angles change while the bars keep their lengths?",
+        "ar": "تخيّل إطاراً من قضبان صلبة تصل بينها مفاصل دوّارة. اسحب أحد أركان الإطار الرباعي جانباً. هل تستطيع زواياه أن تتغيّر مع بقاء أطوال القضبان ثابتة؟"
+      }
+    },
+    {
+      "t": "widget",
+      "w": "bridgeBrace"
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Lock a four-bar frame with one diagonal",
+        "ar": "ثبّت الإطار الرباعي بقطر واحد"
+      },
+      "steps": [
+        {
+          "en": "With four bars alone, the pinned corners can rotate. Add a fixed-length diagonal. It divides the frame into two triangles.",
+          "ar": "مع أربعة قضبان فقط، تستطيع المفاصل الدوران. أضف دعامة قطرية ثابتة الطول. تقسم الدعامة الإطار إلى مثلثين."
+        },
+        {
+          "en": "Three side lengths fix a triangle’s shape by side–side–side congruence. The two triangles share the diagonal, so the whole frame keeps its shape in this idealised model. Bridge trusses use repeated triangles to limit this kind of distortion.",
+          "ar": "تحدّد أطوال الأضلاع الثلاثة شكل المثلث وفق تطابق ضلع–ضلع–ضلع. يشترك المثلثان في الدعامة القطرية، فيحافظ الإطار كله على شكله في هذا النموذج المثالي. وتستعمل الجسور الشبكية مثلثات متكرّرة للحدّ من هذا التشوّه."
+        }
+      ]
+    },
+    {
+      "t": "num",
+      "inlinePractice": true,
+      "q": {
+        "en": "How many triangles does one diagonal make in the pictured four-bar frame?",
+        "ar": "إلى كم مثلث تقسم الدعامة القطرية الإطار الرباعي المرسوم؟"
+      },
+      "answer": 2,
+      "tol": 0,
+      "solution": {
+        "en": "Each side of the shared diagonal belongs to one triangle.",
+        "ar": "على كل جهة من القطر المشترك يقع مثلث واحد."
+      }
+    },
+    {
       "t": "num",
       "q": {
         "en": "A scale model has corresponding lengths 6 cm and 10 cm. If the real length corresponding to 10 cm is 80 cm, what is the real length corresponding to 6 cm?",
@@ -511,6 +560,14 @@
       "note": {
         "en": "interactive geometry applets",
         "ar": "تطبيقات هندسية تفاعلية"
+      }
+    },
+    {
+      "title": "تقنية في دقيقة — لماذا تُبنى الجسور بالمثلثات وليس المربعات؟",
+      "url": "https://www.youtube.com/shorts/IojqD_mFp-g",
+      "note": {
+        "en": "Arabic Short by تقنية في دقيقة. The worked example and diagram were created for Understand Math.",
+        "ar": "مقطع عربي من قناة «تقنية في دقيقة». المثال المحلول والرسم من إعداد موقع افهم الرياضيات."
       }
     }
   ],
