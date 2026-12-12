@@ -13,9 +13,9 @@
 
   Structure of this file:
     1. CSS  — design tokens (light + dark), layout, components
-    2. HTML — header, hero, topics, lab, history, footer, dialog
+    2. HTML — header, hero, topics, lab, history, footer, topic contents
     3. JS   — I18N (UI strings), CONTENT (topics and people),
-              language/theme handling, search, topic dialog, lab experiments
+              language/theme handling, search, topic contents, lab experiments
   To add a language: add a key to I18N, add that key to every {en, ar} content
   object, and list it in LANGS with its text direction.
 -->
@@ -152,13 +152,11 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 #site-feedback textarea,#site-feedback input{width:100%;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.55rem .7rem;margin-block:.25rem .8rem}
 #site-feedback textarea{resize:vertical}
 
-/* Dialog */
-dialog{border:1px solid var(--line);border-radius:20px;padding:28px;max-width:650px;width:calc(100% - 32px);background:var(--card);color:var(--ink);box-shadow:0 20px 80px #0004}
-#detail.detail-reading{max-width: min(980px, calc(100% - 24px));padding:clamp(12px,3vw,28px);overscroll-behavior:contain}
-#detail.detail-reading > .close{position:sticky;top:0;z-index:2}
+/* Topic contents in the home page */
+.topic-content{margin:22px 0 0;padding:clamp(12px,3vw,28px);border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.topic-content[hidden]{display:none}
+.topic-content-toolbar{display:flex;justify-content:flex-end;margin-bottom:10px}
 #detail #lessonview .lesson{margin:16px auto 10px}
-dialog::backdrop{background:#17213d99}
-.close{float:inline-end;background:var(--soft);border:0;border-radius:8px;padding:6px 12px}
 .catalog-controls{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:12px 0}
 .catalog-controls select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px}
 .learning-path,.topic-check,.deeper-lesson{padding:12px 16px;border:1px solid var(--line);border-radius:12px;margin:10px 0;background:var(--card)}
@@ -391,6 +389,10 @@ details.proof ol{margin:10px 0 0}
       </div>
     </div>
     <div class="grid" id="topicgrid"></div>
+    <section id="detail" class="topic-content" aria-labelledby="detailtitle" hidden>
+      <div class="topic-content-toolbar"><button class="btn outline" type="button" id="detailclose"></button></div>
+      <div id="detailbody"></div>
+    </section>
   </section>
 
   <section id="lessons">
@@ -516,10 +518,7 @@ details.proof ol{margin:10px 0 0}
   </div>
 </footer>
 
-<dialog id="detail" aria-labelledby="detailtitle">
-  <button class="close" type="button" id="detailclose" data-i18n-aria="dlg.close" aria-label="Close">✕</button>
-  <div id="detailbody"></div>
-</dialog>
+
 
 <script src="lesson-data.js"></script>
 <script>/* ===== resources.js ===== */
@@ -924,7 +923,7 @@ function recall(key) { try { return localStorage.getItem(key); } catch (e) { ret
 /* ============================================================
    4. LANGUAGE AND THEME
    Language: ?lang= in the URL wins, then the saved preference, then the browser language.
-   Switching keeps the current scroll position, open dialog and experiment state.
+   Switching keeps the current scroll position, open topic contents and experiment state.
    ============================================================ */
 function applyStaticText() {
   document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
@@ -1052,7 +1051,7 @@ const topicSketches = {
 };
 
 function renderTopics() {
-  $('topicgrid').innerHTML = TOPICS.map((tp, i) => `<button class="tile" type="button" style="--accent:${tp.color}" data-topic="${i}">
+  $('topicgrid').innerHTML = TOPICS.map((tp, i) => `<button class="tile" type="button" style="--accent:${tp.color}" data-topic="${i}" aria-controls="detail" aria-expanded="false">
       <svg class="topic-sketch" viewBox="0 0 64 56" aria-hidden="true"><path d="${topicSketches[tp.sym]}" /></svg>
       <h3>${esc(L(tp.name))}</h3><p>${esc(L(tp.desc))}</p>
       <span class="tag">${esc(t('topic.count', { n: tp.lessons.length }))}</span></button>`
@@ -1062,7 +1061,7 @@ function renderTopics() {
 function focusCard(id) {
   const el = $(id);
   if (!el) return;
-  if ($('detail').open) $('detail').close();
+  if (!$('detail').hidden) { hideTopicContent(); renderRoute(); }
   if (currentRoute().lesson) { location.hash = id; return; }
   el.scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: 'center' });
   el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash');
@@ -1071,69 +1070,90 @@ function focusCard(id) {
 }
 
 /* ============================================================
-   6. TOPIC DIALOG
+   6. INLINE TOPIC CONTENT
    ============================================================ */
-let dialogState = null;
+let topicContentState = null;
 
 function restoreLessonView() {
   const view = $('lessonview');
   if (view.parentElement !== $('detail')) return false;
   $('homeview').before(view);
-  $('detail').classList.remove('detail-reading');
   $('detail').setAttribute('aria-labelledby', 'detailtitle');
   return true;
 }
 
-function showLessonInDialog(slug, topic, returnTopic = topic) {
+function revealTopicContent(i, heading) {
+  const panel = $('detail');
+  panel.hidden = false;
+  $('homeview').hidden = false;
+  $('lessonview').hidden = $('lessonview').parentElement !== panel;
+  $('detailclose').textContent = L(T('Hide topic contents', 'إخفاء محتوى الموضوع'));
+  document.querySelectorAll('#topicgrid [data-topic]').forEach(card => {
+    card.setAttribute('aria-expanded', String(Number(card.dataset.topic) === i));
+  });
+  $(heading).focus({ preventScroll: true });
+  panel.scrollIntoView({ block: 'start', behavior: 'instant' });
+}
+
+function hideTopicContent(returnFocus = false) {
+  const topic = topicContentState?.returnTopic ?? topicContentState?.i;
+  topicContentState = null;
+  $('detail').hidden = true;
+  $('detailbody').innerHTML = '';
+  document.querySelector('#topicgrid [aria-expanded="true"]')?.setAttribute('aria-expanded', 'false');
+  restoreLessonView();
+  if (returnFocus) {
+    renderRoute();
+    if (currentRoute().lesson) $('lessontitle')?.focus();
+    else document.querySelector(`#topicgrid [data-topic="${topic}"]`)?.focus();
+  }
+}
+
+function showInlineLesson(slug, topic, returnTopic = topic) {
   stopAnimations();
   restoreLabs();
-  const dialog = $('detail'), view = $('lessonview');
-  dialogState = { kind: 'reading', slug, topic, returnTopic };
+  const panel = $('detail'), view = $('lessonview');
+  topicContentState = { kind: 'reading', slug, topic, returnTopic };
   $('detailbody').innerHTML = `<button class="btn outline" type="button" data-topic="${returnTopic}">${esc(t('dlg.back'))}</button>`;
-  dialog.appendChild(view);
-  dialog.classList.add('detail-reading');
-  dialog.setAttribute('aria-labelledby', 'lessontitle');
+  panel.appendChild(view);
+  panel.setAttribute('aria-labelledby', 'lessontitle');
   view.hidden = false;
   renderLesson(slug, topic);
-  if (!dialog.open) dialog.showModal();
-  dialog.scrollTop = 0;
-  $('lessontitle').focus({ preventScroll: true });
+  revealTopicContent(returnTopic, 'lessontitle');
 }
 
 function showTopic(i) {
   if (restoreLessonView()) renderRoute();
-  dialogState = { kind: 'topic', i };
+  topicContentState = { kind: 'topic', i };
   const tp = TOPICS[i];
   $('detailbody').innerHTML = `<div class="eyebrow">${esc(t('dlg.roadmap'))}</div>
-    <h2 id="detailtitle">${esc(L(tp.name))}</h2><p>${esc(L(tp.desc))}</p>
+    <h2 id="detailtitle" tabindex="-1">${esc(L(tp.name))}</h2><p>${esc(L(tp.desc))}</p>
     <div class="lessonlist">${orderedTopicEntries(tp).map(({ entry, index, lesson }) =>
       `<button type="button" data-lesson="${i},${index}">${esc(L(entry))} <span class="tag"> · ${esc(lesson
         ? t('lvl.' + lesson.difficulty) + (lessonIsShort(lesson) ? ' · ' + studyText('Short lesson', 'درس قصير') : '')
         : t(entry.lab ? 'dlg.interactive' : 'dlg.planned'))}</span></button>`).join('')}</div>${topicCheckHTML(tp)}`;
-  if (!$('detail').open) $('detail').showModal();
-  $('detail').scrollTop = 0;
-  $('detailbody').querySelector('[data-lesson]')?.focus({ preventScroll: true });
+  revealTopicContent(i, 'detailtitle');
 }
 
 function openLesson(i, j) {
   const ls = TOPICS[i].lessons[j];
-  if (ls.slug && lessonBySlug(ls.slug)) { showLessonInDialog(ls.slug, i); return; }
-  if (ls.lab) { dialogState = null; focusCard(ls.lab); return; }
-  dialogState = { kind: 'lesson', i, j };
+  if (ls.slug && lessonBySlug(ls.slug)) { showInlineLesson(ls.slug, i); return; }
+  if (ls.lab) { focusCard(ls.lab); return; }
+  topicContentState = { kind: 'lesson', i, j };
   $('detailbody').innerHTML = `<button class="btn outline" type="button" data-topic="${i}">${esc(t('dlg.back'))}</button>
-    <h2 id="detailtitle">${esc(L(ls))}</h2>
+    <h2 id="detailtitle" tabindex="-1">${esc(L(ls))}</h2>
     <div class="notice">${esc(t('dlg.notice'))}</div>
     <h3>${esc(t('dlg.structure'))}</h3><p>${esc(t('dlg.structureText'))}</p>`;
-  if (!$('detail').open) $('detail').showModal();
+  revealTopicContent(i, 'detailtitle');
 }
 
-function rerenderDialog() {
-  if (!$('detail').open || !dialogState) return;
-  if (dialogState.kind === 'reading') {
-    const { slug, topic, returnTopic } = dialogState;
-    showLessonInDialog(slug, topic, returnTopic);
-  } else if (dialogState.kind === 'topic') showTopic(dialogState.i);
-  else openLesson(dialogState.i, dialogState.j);
+function rerenderTopicContent() {
+  if ($('detail').hidden || !topicContentState) return;
+  if (topicContentState.kind === 'reading') {
+    const { slug, topic, returnTopic } = topicContentState;
+    showInlineLesson(slug, topic, returnTopic);
+  } else if (topicContentState.kind === 'topic') showTopic(topicContentState.i);
+  else openLesson(topicContentState.i, topicContentState.j);
 }
 
 /* ============================================================
@@ -1869,8 +1889,7 @@ function renderRoute() {
 }
 function onHashChange() {
   $('results').classList.add('hidden');
-  restoreLessonView();
-  if ($('detail').open) $('detail').close();
+  hideTopicContent();
   const r = renderRoute();
   if (r.lesson) { window.scrollTo(0, 0); const h = $('lessontitle'); if (h) h.focus({ preventScroll: true }); }
   else if (r.section && $(r.section)) $(r.section).scrollIntoView({ behavior: 'auto' });
@@ -3364,8 +3383,8 @@ function renderAll() {
   if (!$('results').classList.contains('hidden')) renderSearch();
   renderStories(); renderLessonGrid(); renderResources();
   fraction(); pyth(); labelQuadControls(); quadratic(); coin();
-  if (dialogState?.kind !== 'reading') renderRoute();
-  rerenderDialog();
+  if (!topicContentState) renderRoute();
+  rerenderTopicContent();
 }
 
 function init() {
@@ -3419,13 +3438,7 @@ function init() {
     const back = e.target.closest('[data-topic]');
     if (back) showTopic(+back.dataset.topic);
   });
-  $('detailclose').addEventListener('click', () => $('detail').close());
-  $('detail').addEventListener('close', () => {
-    if ($('detail').open) return;
-    dialogState = null;
-    if (restoreLessonView()) renderRoute();
-  });
-  $('detail').addEventListener('click', e => { if (e.target === $('detail')) $('detail').close(); }); // click on backdrop
+  $('detailclose').addEventListener('click', () => hideTopicContent(true));
 
   ['n', 'd'].forEach(x => $(x).addEventListener('input', fraction));
   ['a', 'b'].forEach(x => $(x).addEventListener('input', pyth));
@@ -3442,7 +3455,7 @@ function init() {
 
   $('lessonview').addEventListener('click', onLessonClick);
   $('lessonview').addEventListener('click', e => {
-    if (dialogState?.kind !== 'reading' || e.defaultPrevented ||
+    if (topicContentState?.kind !== 'reading' || e.defaultPrevented ||
         e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
     const link = e.target.closest('a[href^="#lesson/"]');
     if (!link) return;
@@ -3450,7 +3463,7 @@ function init() {
     if (!lessonBySlug(slug)) return;
     const topic = new URLSearchParams(query).get('topic');
     e.preventDefault();
-    showLessonInDialog(slug, topic === null ? undefined : Number(topic), dialogState.returnTopic);
+    showInlineLesson(slug, topic === null ? undefined : Number(topic), topicContentState.returnTopic);
   });
   $('lessonview').addEventListener('input', onLessonInput);
   $('lessonview').addEventListener('keydown', onLessonKey);
