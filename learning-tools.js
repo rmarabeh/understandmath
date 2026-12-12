@@ -74,11 +74,13 @@ function topicCheckHTML(topic) {
 
 function renderResume() {
   const last = lessonBySlug(studyProgress.last?.slug);
-  $('resume-lesson').hidden = !last;
-  if (last) {
-    $('resume-lesson').href = lessonHref(last.slug, studyProgress.last.topic);
-    $('resume-lesson').textContent = studyText('Continue learning · ', 'تابع التعلّم · ') + L(last.title);
-  }
+  document.querySelectorAll('#resume-lesson, [data-resume-lesson]').forEach(link => {
+    link.hidden = !last;
+    if (last) {
+      link.href = lessonHref(last.slug, studyProgress.last.topic);
+      link.textContent = studyText('Continue where you left off · ', 'أكمل من حيث توقّفت · ') + L(last.title);
+    }
+  });
 }
 
 function toggleLessonComplete(button) {

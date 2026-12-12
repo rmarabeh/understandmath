@@ -68,7 +68,7 @@ try {
       await page.locator('#results [data-hit]').filter({ hasText: resultName }).click();
       await page.waitForURL(url => url.hash === '#lesson/circles');
       assert.equal(await page.locator('#lessontitle').innerText(), heading);
-      assert.equal(await page.locator('article.lesson > [data-widget=discoverPi]').count(), 1);
+      assert.equal(await page.locator('.lesson-opening > [data-widget=discoverPi]').count(), 1);
       assert.equal(await page.locator('article.lesson-featured').count(), 0);
       await page.locator('[data-widget=discoverPi] [data-act=reveal]').click();
       assert.match(await page.locator('[data-widget=discoverPi]').innerText(), /3\.14159265/);

@@ -2,3 +2,36 @@
 .concept-kicker{font-size:.76rem;letter-spacing:.06em;color:var(--primary-text);font-weight:800}.concept-lab h2{margin:.25rem 0 .6rem}.concept-question{font-size:1.12rem;font-weight:650}.concept-lab textarea{display:block;width:100%;resize:vertical;margin:.4rem 0 1rem;padding:.65rem;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:9px}.concept-note,.concept-transfer label{font-size:.9rem;color:var(--muted)}.concept-experiment{padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--bg);margin:16px 0}.concept-experiment svg{display:block;width:100%;max-width:560px;margin:auto;overflow:hidden}.concept-experiment label{display:block;font-size:.9rem;margin-top:10px}.concept-experiment output{float:inline-end;font-variant-numeric:tabular-nums;font-weight:bold}.concept-experiment input{display:block;width:100%;accent-color:var(--primary)}.concept-result{text-align:center;font-weight:650;min-height:2.5em}.concept-lab details{background:var(--predict-bg);border-radius:10px;padding:12px;margin:12px 0}.concept-lab summary{cursor:pointer;font-weight:700;color:var(--predict-ink)}.concept-transfer{border-inline-start:3px solid var(--primary);padding-inline-start:14px;margin-top:16px}
 
 [data-widget="discoverPi"] [data-example-result] { white-space: pre-line; }
+
+@font-face {
+  font-family: "Noto Sans Arabic";
+  src: url("noto-sans-arabic.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFC;
+}
+.topic-sketch {
+  display: block;
+  width: 64px;
+  height: 56px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--accent) 12%, var(--card));
+  color: color-mix(in srgb, var(--accent) 72%, var(--ink));
+}
+.topic-sketch path { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.lesson-opening { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 16px; align-items: start; }
+.lesson-opening > * { min-width: 0; }
+.lesson-opening .concept-prediction { margin-block: 12px; }
+.lesson-opening .widget { width: 100%; }
+.lesson-neighbor-name { display: block; font-size: .9em; }
+@media (max-width: 700px) {
+  .lesson-opening { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .lesson-opening .widget { margin-top: 8px; }
+  .visual-controls { display: flex; align-items: center; justify-content: flex-end; gap: 8px; margin-block: 6px; }
+  .visual-controls .vspeed, .visual-controls .vreplay { position: static; }
+}
+[data-resume-lesson][hidden] { display: none; }
+.trig-projection-key { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1rem; font-size: .9rem; }
+.trig-projection-key span:first-child { color: var(--trig-opposite); }
+.trig-projection-key span:nth-child(2) { color: var(--trig-adjacent); }

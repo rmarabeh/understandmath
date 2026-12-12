@@ -3,6 +3,8 @@ const trigRadians = degrees => degrees * Math.PI / 180;
 const trigNumber = value => Number(value.toFixed(3));
 const trigPrimary = 'var(--primary-text)';
 const trigAccent = 'var(--predict-ink)';
+const trigOpposite = 'var(--trig-opposite)';
+const trigAdjacent = 'var(--trig-adjacent)';
 
 function trigPoint(cx, cy, radius, angle) {
   return [cx + radius * Math.cos(angle), cy - radius * Math.sin(angle)];
@@ -34,7 +36,7 @@ function trigCircle(cx, cy, radius, angle, projections = false) {
   const axes = `<path d="M${cx - radius - 8} ${cy} H${cx + radius + 8} M${cx} ${cy - radius - 8} V${cy + radius + 8}"
     stroke="currentColor" opacity=".5"/>
     <circle cx="${cx}" cy="${cy}" r="${radius}" fill="none" stroke="currentColor" opacity=".65"/>`;
-  const components = projections ? trigLine(center, foot, trigPrimary, 4) + trigLine(foot, point, trigAccent, 4) : '';
+  const components = projections ? trigLine(center, foot, trigAdjacent, 4) + trigLine(foot, point, trigOpposite, 4) : '';
   return axes + components + trigLine(center, point, 'currentColor', 2) + trigDot(point);
 }
 
@@ -50,9 +52,9 @@ Object.assign(CEX, {
       const opposite = `${L(T('Opposite', 'المقابل'))} · ${3 * scale}`;
       const hypotenuse = `${L(T('Hypotenuse', 'الوتر'))} · ${5 * scale}`;
       return [
-        trigLine(a, b, trigPrimary, 3) + trigLine(b, c, trigAccent, 3) + trigLine(a, c) + rightAngle +
-        trigText([a[0] + 17, 131], 'θ') + trigText([(a[0] + b[0]) / 2, 151], adjacent, trigPrimary) +
-        trigText([b[0] + 49, (b[1] + c[1]) / 2 + 4], opposite, trigAccent) +
+        trigLine(a, b, trigAdjacent, 3) + trigLine(b, c, trigOpposite, 3) + trigLine(a, c) + rightAngle +
+        trigText([a[0] + 17, 131], 'θ') + trigText([(a[0] + b[0]) / 2, 151], adjacent, trigAdjacent) +
+        trigText([b[0] + 49, (b[1] + c[1]) / 2 + 4], opposite, trigOpposite) +
         trigText([(a[0] + c[0]) / 2 - 8, (a[1] + c[1]) / 2 - 12], hypotenuse),
         `sin θ = ${3 * scale}/${5 * scale} = 0.6 · cos θ = 0.8 · tan θ = 0.75`
       ];
@@ -253,7 +255,7 @@ WIDGETS.angleIdentities = {
 };
 
 function trigRatioTriangle() {
-  const opposite = '#9333ea', adjacent = '#0d9488';
+  const opposite = trigOpposite, adjacent = trigAdjacent;
   const label = (name, symbol) => L(name) + ' · ' + symbol;
   return {
     h: 325,
@@ -265,7 +267,7 @@ function trigRatioTriangle() {
       '<path d="M137 251 A49 49 0 0 0 129.6 225" fill="none" stroke="var(--ink)" stroke-width="2"/>' +
       vText(157, 244, 'θ', 'var(--ink)', 25) +
       vText(238, 131, label(T('Hypotenuse', 'الوتر'), 'c'), 'var(--ink)', 25) +
-      vText(500, 158, label(T('Opposite', 'المقابل'), 'a'), 'var(--ink)', 25) +
-      vText(247, 295, label(T('Adjacent', 'المجاور'), 'b'), 'var(--ink)', 25)
+      vText(500, 158, label(T('Opposite', 'المقابل'), 'a'), opposite, 25) +
+      vText(247, 295, label(T('Adjacent', 'المجاور'), 'b'), adjacent, 25)
   };
 }
