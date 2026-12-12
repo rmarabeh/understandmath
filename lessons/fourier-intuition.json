@@ -1,0 +1,136 @@
+{
+  "slug": "fourier-intuition",
+  "difficulty": "intermediate",
+  "topic": 9,
+  "prereq": [
+    "waves-signals"
+  ],
+  "related": [
+    "trig-graphs",
+    "integration"
+  ],
+  "title": {
+    "en": "An introduction to Fourier analysis",
+    "ar": "مقدمة في تحليل فورييه"
+  },
+  "question": {
+    "en": "Which frequencies make up a repeating signal?",
+    "ar": "ما الترددات التي تكوّن إشارة متكرّرة؟"
+  },
+  "definition": {
+    "en": "Fourier analysis measures how much of each sinusoidal component is present in a signal. For periodic signals, a Fourier series uses frequencies that are whole-number multiples of the fundamental frequency.",
+    "ar": "يقيس تحليل فورييه مقدار مساهمة كل موجة جيبية في الإشارة. وللإشارات الدورية تستخدم متسلسلة فورييه ترددات تساوي مضاعفات صحيحة للتردد الأساسي."
+  },
+  "objectives": [
+    {
+      "en": "Which frequencies make up a repeating signal?",
+      "ar": "ما الترددات التي تكوّن إشارة متكرّرة؟"
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Two vibrations at once",
+        "ar": "اهتزازان في الوقت نفسه"
+      },
+      "text": {
+        "en": "A sensor records two overlapping vibrations. One repeats once per second and the other three times per second. The graph shows their combined signal. Can we detect both frequencies from it?",
+        "ar": "يسجّل جهاز اهتزازين متداخلين. يتكرّر أحدهما مرة في الثانية والآخر ثلاث مرات. يُظهر الرسم الإشارة المجمّعة. هل نستطيع كشف الترددين فيها؟"
+      }
+    },
+    {
+      "t": "widget",
+      "w": "beFourier"
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "Fourier analysis measures how much of each sinusoidal component is present in a signal. For periodic signals, a Fourier series uses frequencies that are whole-number multiples of the fundamental frequency.",
+        "ar": "يقيس تحليل فورييه مقدار مساهمة كل موجة جيبية في الإشارة. وللإشارات الدورية تستخدم متسلسلة فورييه ترددات تساوي مضاعفات صحيحة للتردد الأساسي."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Listen for one frequency at a time",
+        "ar": "ابحث عن تردد واحد في كل مرة"
+      },
+      "steps": [
+        {
+          "en": "Multiply the mixed signal by a sine wave at a candidate frequency and average the product over a full second.",
+          "ar": "اضرب الإشارة المجمّعة في موجة جيبية عند تردّد تختبره، ثم احسب متوسط حاصل الضرب على ثانية كاملة."
+        },
+        {
+          "en": "The cross-products between different integer frequencies average to zero. At a matching frequency, the product of a sine with itself averages to ½. Twice the average gives that sine coefficient. Cosine coefficients can be measured in the same way.",
+          "ar": "يكون متوسط حاصل ضرب موجتين بترددين صحيحين مختلفين صفراً خلال هذه الثانية. وعند تطابق التردد، يكون متوسط مربع الجيب ½. لذا فإن ضعف المتوسط يعطينا معامل الجيب، ويمكن قياس معامل جيب التمام بالطريقة نفسها."
+        }
+      ]
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "How many cycles does a 3 Hz component make in one second?",
+        "ar": "كم دورة تكملها موجة ترددها ٣ هرتز في ثانية؟"
+      },
+      "answer": 3,
+      "tol": 0,
+      "solution": {
+        "en": "Hz counts cycles per second.",
+        "ar": "الهرتز يعني عدد الدورات في الثانية."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "What is the average product of the 1 Hz and 3 Hz sine waves over one second?",
+        "ar": "ما متوسط حاصل ضرب موجتي جيب بترددي ١ و٣ هرتز على ثانية كاملة؟"
+      },
+      "answer": 0,
+      "tol": 0,
+      "solution": {
+        "en": "The positive and negative regions cancel.",
+        "ar": "تلغي المساحات الموجبة والسالبة بعضها بعضاً."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "If the average product with the 3 Hz sine is 0.2, what is its sine coefficient?",
+        "ar": "إذا كان متوسط حاصل الضرب مع موجة الجيب بتردد ٣ هرتز يساوي ٠٫٢، فما معاملها؟"
+      },
+      "answer": 0.4,
+      "tol": 0.001,
+      "solution": {
+        "en": "Double the average product.",
+        "ar": "ضاعف متوسط حاصل الضرب."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Fourier analysis measures how much of each sinusoidal component is present in a signal. For periodic signals, a Fourier series uses frequencies that are whole-number multiples of the fundamental frequency.",
+          "ar": "يقيس تحليل فورييه مقدار مساهمة كل موجة جيبية في الإشارة. وللإشارات الدورية تستخدم متسلسلة فورييه ترددات تساوي مضاعفات صحيحة للتردد الأساسي."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "BetterExplained: An Interactive Guide to the Fourier Transform",
+      "url": "https://betterexplained.com/articles/an-interactive-guide-to-the-fourier-transform/",
+      "note": {
+        "en": "Conceptual inspiration",
+        "ar": "مصدر الفكرة التعليمية"
+      }
+    }
+  ]
+}
