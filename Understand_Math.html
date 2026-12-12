@@ -154,6 +154,9 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 
 /* Dialog */
 dialog{border:1px solid var(--line);border-radius:20px;padding:28px;max-width:650px;width:calc(100% - 32px);background:var(--card);color:var(--ink);box-shadow:0 20px 80px #0004}
+#detail.detail-reading{max-width: min(980px, calc(100% - 24px));padding:clamp(12px,3vw,28px);overscroll-behavior:contain}
+#detail.detail-reading > .close{position:sticky;top:0;z-index:2}
+#detail #lessonview .lesson{margin:16px auto 10px}
 dialog::backdrop{background:#17213d99}
 .close{float:inline-end;background:var(--soft);border:0;border-radius:8px;padding:6px 12px}
 .catalog-controls{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:12px 0}
@@ -1071,9 +1074,35 @@ function focusCard(id) {
 /* ============================================================
    6. TOPIC DIALOG
    ============================================================ */
-let dialogState = null;   // {kind:'topic', i} | {kind:'lesson', i, j}
+let dialogState = null;
+
+function restoreLessonView() {
+  const view = $('lessonview');
+  if (view.parentElement !== $('detail')) return false;
+  $('homeview').before(view);
+  $('detail').classList.remove('detail-reading');
+  $('detail').setAttribute('aria-labelledby', 'detailtitle');
+  return true;
+}
+
+function showLessonInDialog(slug, topic, returnTopic = topic) {
+  stopAnimations();
+  restoreLabs();
+  const dialog = $('detail'), view = $('lessonview');
+  dialogState = { kind: 'reading', slug, topic, returnTopic };
+  $('detailbody').innerHTML = `<button class="btn outline" type="button" data-topic="${returnTopic}">${esc(t('dlg.back'))}</button>`;
+  dialog.appendChild(view);
+  dialog.classList.add('detail-reading');
+  dialog.setAttribute('aria-labelledby', 'lessontitle');
+  view.hidden = false;
+  renderLesson(slug, topic);
+  if (!dialog.open) dialog.showModal();
+  dialog.scrollTop = 0;
+  $('lessontitle').focus({ preventScroll: true });
+}
 
 function showTopic(i) {
+  if (restoreLessonView()) renderRoute();
   dialogState = { kind: 'topic', i };
   const tp = TOPICS[i];
   $('detailbody').innerHTML = `<div class="eyebrow">${esc(t('dlg.roadmap'))}</div>
@@ -1083,11 +1112,13 @@ function showTopic(i) {
         ? t('lvl.' + lesson.difficulty) + (lessonIsShort(lesson) ? ' · ' + studyText('Short lesson', 'درس قصير') : '')
         : t(entry.lab ? 'dlg.interactive' : 'dlg.planned'))}</span></button>`).join('')}</div>${topicCheckHTML(tp)}`;
   if (!$('detail').open) $('detail').showModal();
+  $('detail').scrollTop = 0;
+  $('detailbody').querySelector('[data-lesson]')?.focus({ preventScroll: true });
 }
 
 function openLesson(i, j) {
   const ls = TOPICS[i].lessons[j];
-  if (ls.slug && lessonBySlug(ls.slug)) { dialogState = null; if ($('detail').open) $('detail').close(); goLesson(ls.slug, i); return; }
+  if (ls.slug && lessonBySlug(ls.slug)) { showLessonInDialog(ls.slug, i); return; }
   if (ls.lab) { dialogState = null; focusCard(ls.lab); return; }
   dialogState = { kind: 'lesson', i, j };
   $('detailbody').innerHTML = `<button class="btn outline" type="button" data-topic="${i}">${esc(t('dlg.back'))}</button>
@@ -1099,7 +1130,11 @@ function openLesson(i, j) {
 
 function rerenderDialog() {
   if (!$('detail').open || !dialogState) return;
-  if (dialogState.kind === 'topic') showTopic(dialogState.i); else openLesson(dialogState.i, dialogState.j);
+  if (dialogState.kind === 'reading') {
+    const { slug, topic, returnTopic } = dialogState;
+    showLessonInDialog(slug, topic, returnTopic);
+  } else if (dialogState.kind === 'topic') showTopic(dialogState.i);
+  else openLesson(dialogState.i, dialogState.j);
 }
 
 /* ============================================================
@@ -1819,6 +1854,7 @@ function renderRoute() {
 }
 function onHashChange() {
   $('results').classList.add('hidden');
+  restoreLessonView();
   if ($('detail').open) $('detail').close();
   const r = renderRoute();
   if (r.lesson) { window.scrollTo(0, 0); const h = $('lessontitle'); if (h) h.focus({ preventScroll: true }); }
@@ -3313,7 +3349,7 @@ function renderAll() {
   if (!$('results').classList.contains('hidden')) renderSearch();
   renderStories(); renderLessonGrid(); renderResources();
   fraction(); pyth(); labelQuadControls(); quadratic(); coin();
-  renderRoute();
+  if (dialogState?.kind !== 'reading') renderRoute();
   rerenderDialog();
 }
 
@@ -3369,7 +3405,11 @@ function init() {
     if (back) showTopic(+back.dataset.topic);
   });
   $('detailclose').addEventListener('click', () => $('detail').close());
-  $('detail').addEventListener('close', () => { dialogState = null; });
+  $('detail').addEventListener('close', () => {
+    if ($('detail').open) return;
+    dialogState = null;
+    if (restoreLessonView()) renderRoute();
+  });
   $('detail').addEventListener('click', e => { if (e.target === $('detail')) $('detail').close(); }); // click on backdrop
 
   ['n', 'd'].forEach(x => $(x).addEventListener('input', fraction));
@@ -3386,6 +3426,17 @@ function init() {
   if (!LANGS[initial]) initial = (navigator.language || 'en').toLowerCase().startsWith('ar') ? 'ar' : 'en';
 
   $('lessonview').addEventListener('click', onLessonClick);
+  $('lessonview').addEventListener('click', e => {
+    if (dialogState?.kind !== 'reading' || e.defaultPrevented ||
+        e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    const link = e.target.closest('a[href^="#lesson/"]');
+    if (!link) return;
+    const [slug, query] = link.getAttribute('href').slice(8).split('?', 2);
+    if (!lessonBySlug(slug)) return;
+    const topic = new URLSearchParams(query).get('topic');
+    e.preventDefault();
+    showLessonInDialog(slug, topic === null ? undefined : Number(topic), dialogState.returnTopic);
+  });
   $('lessonview').addEventListener('input', onLessonInput);
   $('lessonview').addEventListener('keydown', onLessonKey);
   window.addEventListener('hashchange', onHashChange);
