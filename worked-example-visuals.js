@@ -5,13 +5,22 @@ function vWorkedRightTriangle(b, P) {
   const phase = vPhase(P, .18, .9);
   const line = (d, color) => `<path d="${d}" fill="none" stroke="${color}" stroke-width="4"
     pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="${1 - phase}"/>`;
-  let svg = `<path d="M${x} ${base} H${right} V${top} Z" fill="var(--soft)"/>
+  const mirror = b.mirror ? `<path d="M${right} ${base} H${2 * right - x} L${right} ${top} Z"
+    fill="var(--predict-bg)" stroke="var(--muted)" stroke-width="2" stroke-dasharray="6 4"/>` : '';
+  let svg = mirror + `<path d="M${x} ${base} H${right} V${top} Z" fill="var(--soft)"/>
     <path d="M${right - 13} ${base} v-13 h13" stroke="var(--ink)" fill="none"/>` +
-    line(`M${x} ${base} H${right} V${top}`, 'var(--primary-text)') +
-    line(`M${x} ${base} L${right} ${top}`, 'var(--predict-ink)') +
-    vText((x + right) / 2, base + 26, b.run + (b.unit || ''), 'var(--ink)', 21) +
+    (b.angle ? line(`M${x} ${base} H${right}`, 'var(--trig-adjacent)') +
+      line(`M${right} ${base} V${top}`, 'var(--trig-opposite)') :
+      line(`M${x} ${base} H${right} V${top}`, 'var(--primary-text)')) +
+    line(`M${x} ${base} L${right} ${top}`, b.angle ? 'var(--ink)' : 'var(--predict-ink)') +
+    vText((x + right) / 2, base + 26, (b.baseLabel || b.run) + (b.unit || ''), 'var(--ink)', 21) +
     vText(right + 15, (top + base) / 2, b.rise + (b.unit || ''), 'var(--ink)', 21, 'start') +
     vText((x + right) / 2 - 12, (top + base) / 2 - 15, b.diagonal, 'var(--predict-ink)', 21, 'end');
+  if (b.angle) {
+    const endX = x + 39, endY = base - 39 * b.rise / b.run;
+    svg += `<path d="M${x + 45} ${base} A45 45 0 0 0 ${endX} ${endY}" fill="none" stroke="var(--ink)" stroke-width="2"/>` +
+      vText(x + 72, base - 6, b.angle, 'var(--ink)', 23);
+  }
   if (b.object === 'ladder') {
     for (let rung = 1; rung < 8; rung++) {
       const cx = x + (right - x) * rung / 8, cy = base - (base - top) * rung / 8;
@@ -106,4 +115,107 @@ function vLakeDistance() {
     ${vText(378, 132, 'AB = ?', unknown, 25)}
     ${vText(429, 91, T('Lake', 'البحيرة'), unknown, 24)}
   ` };
+}
+
+function vPerpendicularParallels() {
+  const blue = 'var(--primary-text)', green = 'var(--predict-ink)';
+  let svg = `<path d="M95 72 H545 M95 173 H545" stroke="${blue}" stroke-width="4"/>
+    <path d="M325 27 V215" stroke="${green}" stroke-width="4"/>`;
+  for (const [i, y] of [72, 173].entries()) {
+    svg += `<path d="M325 ${y - 23} h23 v23 M469 ${y - 8} l10 8 -10 8" fill="none" stroke="var(--ink)" stroke-width="3"/>` +
+      vText(380, y - 18, '90°', green, 24) + vText(554, y - 7, i === 0 ? 'ℓ₁' : 'ℓ₂', blue, 26);
+  }
+  return { h: 228, svg };
+}
+
+function vBinaryDivisionLadder(b) {
+  const rows = [];
+  let dividend = b.value;
+  do {
+    const quotient = Math.floor(dividend / 2);
+    rows.push({ equation: `${dividend} ÷ 2 → ${quotient}`, remainder: dividend % 2 });
+    dividend = quotient;
+  } while (dividend);
+  const blue = 'var(--primary-text)', green = 'var(--predict-ink)';
+  let svg = vText(225, 35, L(T('Divide by 2 → quotient', 'القسمة على ٢ ← الناتج')), blue, 25) +
+    vText(455, 35, L(T('Remainder', 'الباقي')), green, 25);
+  rows.forEach(({ equation, remainder }, i) => {
+    const y = 77 + i * 48;
+    svg += `<path d="M115 ${y + 13} H518" stroke="var(--line)" stroke-width="2"/>` +
+      vText(225, y, equation, blue, 27, 'middle', 'direction="ltr"') +
+      vText(455, y, remainder, green, 29);
+  });
+  svg += `<path d="M100 57 v169 l-8-10 m8 10 8-10 M530 226 V57 l-8 10 m8-10 8 10" fill="none" stroke="${green}" stroke-width="3"/>`;
+  return { h: 245, svg };
+}
+
+function vMeanDotPlot(b) {
+  const counts = new Map();
+  const mean = b.values.reduce((sum, value) => sum + value, 0) / b.values.length;
+  const x = value => 68 + value * 47;
+  let svg = `<path d="M68 151 H585" stroke="var(--ink)" stroke-width="2"/>
+    <path d="M${x(mean)} 43 V155" stroke="var(--predict-ink)" stroke-width="3" stroke-dasharray="7 6"/>` +
+    vText(x(mean), 29, `${L(T('Mean', 'المتوسط'))} = ${fmt(mean)}`, 'var(--predict-ink)', 25);
+  for (let value = 0; value <= 10; value++) {
+    svg += `<path d="M${x(value)} 147 v8" stroke="var(--ink)"/>` + vText(x(value), 180, value, 'var(--ink)', 21);
+  }
+  for (const value of b.values) {
+    const level = counts.get(value) || 0;
+    counts.set(value, level + 1);
+    svg += `<circle cx="${x(value)}" cy="${125 - 29 * level}" r="9" fill="var(--primary-text)"/>`;
+  }
+  return { h: 199, svg };
+}
+
+function vCoterminalSpiral(b, P) {
+  const turns = Math.floor(b.angle / 360), last = ANG.norm(b.angle);
+  const cx = 236, cy = 143, radius = 37, grow = 29;
+  const drawn = b.angle * P;
+  const right = Math.min(drawn, turns * 360);
+  const path = (d, color) => `<path d="${d}" stroke="${color}" stroke-width="4" fill="none"/>`;
+  const blue = 'var(--primary-text)', green = 'var(--predict-ink)';
+  let svg = ANG.axes(cx, cy, 104) + path(ANG.arc(cx, cy, radius, 0, right, grow), blue);
+  if (drawn > right) {
+    svg += path(ANG.arc(cx, cy, radius + turns * grow, right, drawn, grow), green);
+  }
+  svg += ANG.ray(cx, cy, 118, last, green, 2) +
+    vText(473, 105, Array(turns).fill('360°').join(' + '), blue, 25, 'middle', 'direction="ltr"') +
+    vText(473, 151, `+ ${last}°`, green, 25, 'middle', 'direction="ltr"') +
+    vText(473, 202, `= ${b.angle}°`, 'var(--ink)', 28, 'middle', 'direction="ltr"');
+  return { h: 285, svg };
+}
+
+function vHarmonicGroups(P) {
+  let svg = '';
+  for (const [i, start] of [3, 5, 9].entries()) {
+    const count = 2 ** (i + 1), last = start + count - 1;
+    const y = 24 + 66 * i;
+    svg += `<g opacity="${vPhase(P, i * .18, i * .18 + .52)}">`;
+    for (let j = 0; j < count; j++) {
+      const x = 47 + j * 58;
+      svg += `<rect x="${x}" y="${y}" width="52" height="48" rx="5" fill="var(--soft)" stroke="var(--primary-text)"/>` +
+        vText(x + 26, y + 31, `1/${start + j}`, 'var(--ink)', 19);
+    }
+    svg += vText(614, y + 31, `≥ ${count}/${last} = ½`, 'var(--predict-ink)', 22, 'end', 'direction="ltr"') + '</g>';
+  }
+  return { h: 218, svg };
+}
+
+function vMobiusStrip() {
+  const point = (angle, across) => {
+    const radial = 106 + across * Math.cos(angle / 2);
+    const x = radial * Math.cos(angle), y = radial * Math.sin(angle), z = across * Math.sin(angle / 2);
+    return { x: 320 + x, y: 140 + .54 * y - .86 * z, depth: .86 * y + .54 * z };
+  };
+  const sections = 96;
+  const faces = Array.from({ length: sections }, (_, i) => {
+    const a = 2 * Math.PI * i / sections, b = 2 * Math.PI * (i + 1) / sections;
+    const corners = [point(a, -39), point(b, -39), point(b, 39), point(a, 39)];
+    return { corners, center: [point(a, 0), point(b, 0)], depth: corners.reduce((total, p) => total + p.depth, 0), i };
+  }).sort((a, b) => a.depth - b.depth);
+  const coords = ({ x, y }) => `${x.toFixed(2)},${y.toFixed(2)}`;
+  const svg = faces.map(({ corners, center, i }) =>
+    `<polygon points="${corners.map(coords).join(' ')}" fill="${i < sections / 2 ? 'var(--soft)' : 'var(--predict-bg)'}" stroke="var(--muted)" stroke-width=".35"/>
+    ${i % 3 !== 2 ? `<path d="M${coords(center[0])} L${coords(center[1])}" stroke="var(--primary-text)" stroke-width="3"/>` : ''}`).join('');
+  return { h: 257, svg };
 }

@@ -173,6 +173,42 @@
       "stepDiagram": true
     },
     {
+      "t": "visual",
+      "kind": "box-plot",
+      "caption": {
+        "en": "On the same time scale, B’s box spans 12 minutes, twice A’s 6 minutes. The whiskers and medians are illustrative.",
+        "ar": "على مقياس الزمن نفسه، يمتد صندوق المسار ب على ١٢ دقيقة، أي ضعف صندوق المسار أ الذي يمتد على ٦ دقائق. الوسيط والطرفان قيم توضيحية."
+      },
+      "series": [
+        {
+          "label": {
+            "en": "Route A",
+            "ar": "المسار أ"
+          },
+          "values": [
+            7,
+            12,
+            15,
+            18,
+            25
+          ]
+        },
+        {
+          "label": {
+            "en": "Route B",
+            "ar": "المسار ب"
+          },
+          "values": [
+            5,
+            10,
+            16,
+            22,
+            28
+          ]
+        }
+      ]
+    },
+    {
       "t": "mistake",
       "wrong": {
         "en": "A longer box means more observations.",

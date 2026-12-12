@@ -1990,6 +1990,12 @@ function visualSVG(b, prog = 1) {
     case 'real-world-scene': return vRealWorldScene(b, P);
     case 'message-tree': return vMessageTree(P);
     case 'lemonade-pour': return vLemonadePour(P);
+    case 'perpendicular-parallels': return vPerpendicularParallels();
+    case 'binary-division-ladder': return vBinaryDivisionLadder(b);
+    case 'mean-dot-plot': return vMeanDotPlot(b);
+    case 'coterminal-spiral': return vCoterminalSpiral(b, P);
+    case 'harmonic-groups': return vHarmonicGroups(P);
+    case 'mobius-strip': return vMobiusStrip();
     case 'worked-right-triangle': return vWorkedRightTriangle(b, P);
     case 'lake-distance': return vLakeDistance();
     case 'probability-tree': return probabilityTreeSVG(b, P);
@@ -2248,20 +2254,26 @@ function vArray(b, P) {
 
 /* A five-number box plot on a number line. */
 function vBoxPlot(b, P) {
-  const [minimum, lower, median, upper, maximum] = b.values;
-  const right = Math.ceil(maximum / 5) * 5;
-  const x = v => 55 + (v / right) * 530;
-  const color = 'var(--primary-text)';
-  const reveal = vPhase(P, .15, .85);
-  let svg = '<path d="M55 112 H585" stroke="currentColor"/>';
+  const series = b.series || [{ values: b.values }];
+  const right = Math.ceil(Math.max(...series.map(({ values }) => values[4])) / 5) * 5;
+  const x = value => 78 + value / right * 510;
+  const axis = series.length === 1 ? 112 : 206;
+  let svg = `<path d="M78 ${axis} H588" stroke="currentColor"/>`;
   for (let tick = 0; tick <= right; tick += 5) {
-    svg += `<path d="M${x(tick)} 108 v8" stroke="currentColor"/>` + vText(x(tick), 135, tick);
+    svg += `<path d="M${x(tick)} ${axis - 4} v8" stroke="currentColor"/>` + vText(x(tick), axis + 25, tick, 'var(--ink)', 21);
   }
-  svg += `<g opacity="${reveal}"><path d="M${x(minimum)} 67 H${x(maximum)} M${x(minimum)} 55 v24 M${x(maximum)} 55 v24" stroke="${color}" stroke-width="3"/>
-    <rect x="${x(lower)}" y="46" width="${x(upper) - x(lower)}" height="42" fill="var(--soft)" stroke="${color}" stroke-width="3"/>
-    <path d="M${x(median)} 46 v42" stroke="${color}" stroke-width="3"/>` +
-    b.values.map(value => vText(x(value), 34, value, color, 17)).join('') + '</g>';
-  return { h: 150, svg };
+  for (const [i, row] of series.entries()) {
+    const [minimum, lower, median, upper, maximum] = row.values;
+    const y = 67 + i * 90;
+    const color = i === 0 ? 'var(--primary-text)' : 'var(--predict-ink)';
+    svg += `<g opacity="${vPhase(P, .15, .85)}">
+      <path d="M${x(minimum)} ${y} H${x(maximum)} M${x(minimum)} ${y - 12} v24 M${x(maximum)} ${y - 12} v24" stroke="${color}" stroke-width="3"/>
+      <rect x="${x(lower)}" y="${y - 21}" width="${x(upper) - x(lower)}" height="42" fill="var(--soft)" stroke="${color}" stroke-width="3"/>
+      <path d="M${x(median)} ${y - 21} v42" stroke="${color}" stroke-width="3"/>` +
+      (row.label ? vText(52, y + 5, vlabel(row.label), color, 17) : '') +
+      row.values.map(value => vText(x(value), y - 30, value, color, 21)).join('') + '</g>';
+  }
+  return { h: axis + 38, svg };
 }
 
 /* Pythagoras: squares grow on the three sides of a right triangle. b.a, b.b (legs). */
