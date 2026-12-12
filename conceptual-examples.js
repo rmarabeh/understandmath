@@ -38,6 +38,121 @@ function registerExample(name, title, prompt, config) {
   };
 }
 
+registerExample('discoverPi', T('Resize a circle and discover π', 'كبّر الدائرة وصغّرها واكتشف π'),
+  T('Double the radius. Predict what happens to the distance around the circle and to the two ratios.',
+    'ضاعف نصف القطر. توقّع ماذا يحدث لطول المحيط وللنسبتين.'), {
+  defaults: { radius: 2, revealed: false }, height: 315,
+  controls: st => exampleSlider(st, 'radius', exampleCopy('Radius (cm)', 'نصف القطر (سم)'), 1, 8) +
+    exampleControls(exampleButton('reveal', exampleCopy('Show both ratios', 'أظهر النسبتين'))),
+  act(action, value, st) {
+    if (action === 'reveal') st.revealed = !st.revealed;
+  },
+  draw(el, { radius, revealed }) {
+    const r = radius * 10;
+    const diameter = 2 * radius;
+    const circumference = Math.PI * diameter;
+    const start = 60, middle = 320, cy = 108;
+    const end = start + 2 * Math.PI * r;
+    setOut(el, 'radius', radius);
+    let picture = `<circle cx="${middle}" cy="${cy}" r="${r}" fill="none" stroke="${exampleInk}" stroke-width="3"/>` +
+      examplePath(`M${middle - r} ${cy} H${middle + r}`, exampleBlue) +
+      examplePath(`M${middle} ${cy} V${cy - r}`, exampleGreen) +
+      exampleDot(middle, cy, exampleInk, 3) +
+      exampleLabel(middle, 218, exampleCopy('Circumference laid flat', 'المحيط بعد فرده'), 22) +
+      examplePath(`M${start} 238 H${end}`);
+    for (let i = 0; i < 3; i++) {
+      const x = start + i * 2 * r;
+      picture += exampleBox(x, 249, 2 * r - 2, 13, exampleBlue) +
+        exampleLabel(x + r, 286, String(i + 1), 17);
+    }
+    const remainderStart = start + 6 * r;
+    picture += exampleBox(remainderStart, 249, end - remainderStart, 13, exampleGreen);
+    const length = circumference.toFixed(2);
+    const revealButton = el.querySelector('[data-act="reveal"]');
+    revealButton.setAttribute('aria-pressed', String(revealed));
+    revealButton.textContent = revealed ? exampleCopy('Hide the ratios', 'أخفِ النسبتين') :
+      exampleCopy('Show both ratios', 'أظهر النسبتين');
+    const measurements = exampleCopy(
+      `Radius (green) $= ${radius}$ cm. Diameter (blue) $= ${diameter}$ cm. Circumference $≈ ${length}$ cm.`,
+      `نصف القطر (الأخضر) $= ${radius}$ سم. القطر (الأزرق) $= ${diameter}$ سم. المحيط $≈ ${length}$ سم.`);
+    const ratios = exampleCopy(
+      ` **Circumference ÷ diameter** $≈ ${length} ÷ ${diameter} ≈ 3.14$. The exact ratio is π. **Circumference ÷ radius** $≈ ${length} ÷ ${radius} ≈ 6.28$. The exact ratio is $2π$.`,
+      ` **المحيط ÷ القطر** $≈ ${length} ÷ ${diameter} ≈ 3.14$، وقيمته الدقيقة π. **المحيط ÷ نصف القطر** $≈ ${length} ÷ ${radius} ≈ 6.28$، وقيمته الدقيقة $2π$.`);
+    const prompt = exampleCopy(' How many full blue bars fit along the outline? Try another size before revealing the ratios.',
+      ' كم شريطاً أزرق كاملاً يتّسع له المحيط؟ جرّب حجماً آخر قبل إظهار النسبتين.');
+    return { picture, explanation: measurements + (revealed ? ratios : prompt) };
+  }
+});
+
+registerExample('binaryConversion', T('Turn a decimal number into binary', 'حوّل عدداً عشرياً إلى الثنائي'),
+  T('Increase the number by one. When does the next place turn on?', 'زد العدد واحداً. متى تصبح المنزلة التالية ١؟'), {
+  defaults: { decimal: 13 }, height: 112,
+  controls: st => exampleSlider(st, 'decimal', exampleCopy('Decimal number', 'العدد العشري'), 0, 63),
+  draw(el, { decimal }) {
+    const binary = decimal.toString(2);
+    const digits = binary.padStart(6, '0');
+    const weights = [32, 16, 8, 4, 2, 1];
+    const picture = weights.map((weight, index) => {
+      const x = 65 + index * 86;
+      const active = digits[index] === '1';
+      return exampleLabel(x + 36, 29, String(weight), 22) +
+        exampleBox(x, 40, 72, 55, active ? '#0f766e' : 'none', 'rx="6" stroke="var(--muted)"') +
+        exampleLabel(x + 36, 76, digits[index], 25, active ? '#fff' : exampleInk);
+    }).join('');
+    setOut(el, 'decimal', decimal);
+    const divisions = [];
+    let value = decimal;
+    do {
+      const quotient = Math.floor(value / 2);
+      divisions.push(`$${value} = 2 × ${quotient} + ${value % 2}$`);
+      value = quotient;
+    } while (value > 0);
+    const steps = divisions.join(exampleCopy(' → ', ' ← '));
+    const sum = weights.filter((_, index) => digits[index] === '1').join(' + ') || '0';
+    return { picture, explanation: exampleCopy(
+      `**Read the remainders in reverse order.** In each step, the last number is the remainder. ${steps}. Reading from the last step to the first gives $(${binary})₂$. The highlighted places add to $${sum} = ${decimal}$. Extra zeros on the left keep all six places visible.`,
+      `**اقرأ البواقي من الخطوة الأخيرة إلى الأولى.** آخر عدد في كل خطوة هو الباقي. ${steps}. بهذه القراءة نحصل على $(${binary})₂$. مجموع قيم المنازل الملوّنة هو $${sum} = ${decimal}$. الأصفار على يسار العدد تُبقي المنازل الست ظاهرة.`) };
+  }
+});
+
+const numberSetCases = [
+  ['0', 0, T('We include zero in the natural numbers here. It is also an integer, rational, real and complex.',
+    'نضمّ الصفر هنا إلى الأعداد الطبيعية. وهو أيضاً عدد صحيح ونسبي وحقيقي ومركّب.')],
+  ['−3', 1, T('Three steps below zero gives an integer. You can write it as −3/1, so it is also rational.',
+    'ثلاث خطوات تحت الصفر تعطي عدداً صحيحاً. ويمكن كتابته −3/1، فهو أيضاً نسبي.')],
+  ['½', 2, T('A half is a ratio of two integers. It falls between 0 and 1, so it is rational and outside the integers.',
+    'النصف نسبة بين عددين صحيحين. يقع بين ٠ و١، فهو نسبي ويقع خارج مجموعة الأعداد الصحيحة.')],
+  ['√2', 3, T('The diagonal of a unit square has length √2. It lies on the real number line and cannot be written as a fraction of integers.',
+    'قطر المربّع الذي طول ضلعه ١ يساوي √2. يقع على خط الأعداد الحقيقية ولا يمكن كتابته في صورة كسر من عددين صحيحين.')],
+  ['i', 4, T('Starting at 1, a quarter-turn counterclockwise on the complex plane reaches i. It lies off the real axis.',
+    'إذا بدأنا من ١ وأدرنا النقطة ربع دورة عكس عقارب الساعة على المستوى المركّب وصلنا إلى i. وهي تقع خارج المحور الحقيقي.')]
+];
+
+registerExample('numberSetMap', T('Find a home for each number', 'أين يقع كل عدد؟'),
+  T('Which boxes contain the number? Choose a number to check.', 'أي الأُطر تحتوي العدد؟ اختر عدداً للتحقّق.'), {
+  defaults: { selected: 0 }, height: 322,
+  controls: st => exampleChoices('pick', numberSetCases.map(([label], index) => [index, label]), st.selected),
+  act(action, value, st) {
+    if (action === 'pick') st.selected = +value;
+  },
+  draw(el, { selected }) {
+    setSeg(el, 'pick', selected);
+    const [label, region, description] = numberSetCases[selected];
+    const sets = ['ℂ', 'ℝ', 'ℚ', 'ℤ', 'ℕ'];
+    const positions = [[320, 260], [225, 207], [276, 154], [520, 207], [574, 76]];
+    const picture = sets.map((name, index) => {
+      const x = 26 + index * 35, y = 16 + index * 53;
+      const includesNumber = index <= 4 - region;
+      const color = includesNumber ? exampleBlue : 'var(--muted)';
+      return exampleBox(x, y, 588 - index * 100, 292 - index * 61, 'none',
+        `rx="9" stroke="${color}" stroke-width="${includesNumber ? 4 : 1}"`) +
+        exampleLabel(x + 20, y + 28, name, 24, color);
+    }).join('') + exampleLabel(...positions[region], label, 30);
+    return { picture, explanation: L(description) };
+  }
+});
+
+
 registerExample('scaleLadder', T('Zoom from a hair to Earth', 'كبّر المقياس من شعرة إلى الأرض'),
   T('How many tenfold steps separate the two scales?', 'كم خطوة عشرية تفصل بين المقياسين؟'), {
   defaults: { power: -4 },

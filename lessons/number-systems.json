@@ -1,0 +1,182 @@
+{
+  "slug": "number-systems",
+  "difficulty": "beginner",
+  "topic": 0,
+  "prereq": [
+    "place-value"
+  ],
+  "related": [
+    "bits-bytes",
+    "number-sets"
+  ],
+  "title": {
+    "en": "Number systems and binary",
+    "ar": "أنظمة العد والتحويل إلى الثنائي"
+  },
+  "question": {
+    "en": "How can 13 and 1101 name the same number?",
+    "ar": "كيف يمكن أن تمثّل 13 و1101 العدد نفسه؟"
+  },
+  "definition": {
+    "en": "The base of a positional number system tells us how many units in one place make one unit in the next place.",
+    "ar": "أساس نظام العدّ يحدّد عدد الوحدات التي نجمعها في منزلة لتكوين وحدة واحدة في المنزلة التالية يساراً."
+  },
+  "objectives": [
+    {
+      "en": "Compare place values in decimal and binary.",
+      "ar": "قارن القيم المنزلية في العشري والثنائي."
+    },
+    {
+      "en": "Convert whole numbers using division and check using place values.",
+      "ar": "حوّل الأعداد الكلية بالقسمة وتحقّق منها بجمع القيم المنزلية."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Show 13 with on/off lights",
+        "ar": "اعرض العدد ١٣ بمصابيح تُضاء أو تُطفأ"
+      },
+      "text": {
+        "en": "Four lights count for 8, 4, 2 and 1. Turn on the 8, 4 and 1 lights to show thirteen. Write 1 for on and 0 for off. The lights spell 1101.",
+        "ar": "لدينا أربعة مصابيح قيمها ٨ و٤ و٢ و١. لعرض العدد ١٣ نضيء مصابيح ٨ و٤ و١. نكتب ١ للمصباح المضاء و٠ للمطفأ، فنحصل على 1101."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "binaryConversion"
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "What does the base change?",
+        "ar": "ماذا يتغيّر عندما يتغيّر الأساس؟"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "In decimal, ten ones make one ten. The places from right to left are 1, 10, 100, and so on. In binary, two ones make one two. The places from right to left are 1, 2, 4, 8, and so on. Decimal uses the digits 0–9. Binary uses only 0 and 1. Octal groups by eight, and hexadecimal groups by sixteen.",
+        "ar": "في العشري، كل عشر آحاد تكوّن عشرة واحدة، وقيم المنازل من اليمين هي ١ ثم ١٠ ثم ١٠٠ وهكذا. في الثنائي، كل وحدتين تكوّنان وحدة من المنزلة التالية، وقيم المنازل من اليمين هي ١ ثم ٢ ثم ٤ ثم ٨ وهكذا. العشري يستخدم الأرقام من ٠ إلى ٩، والثنائي يستخدم ٠ و١ فقط. وهناك أيضاً النظام الثماني بأساس ٨ والسداسي عشري بأساس ١٦."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Convert from decimal to binary",
+        "ar": "كيف نحوّل من العشري إلى الثنائي؟"
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Dividing by 2 puts as many units as possible into pairs. The remainder tells us whether a single unit is left, so it gives the rightmost binary digit. Repeat with the quotient to find the next digit. Stop when the quotient is zero and read the remainders in reverse order. Zero itself is written 0.",
+        "ar": "عندما نقسم على ٢، نكوّن أكبر عدد ممكن من الأزواج. إذا بقيت وحدة منفردة فالباقي ١، وإلا فالباقي ٠. هذا الباقي هو الرقم في المنزلة الأولى من اليمين. نكرّر القسمة على ناتج القسمة لإيجاد المنزلة التالية. نتوقّف حين يصبح الناتج صفراً ونقرأ البواقي من الأخيرة إلى الأولى. والصفر نفسه يُكتب ٠."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Convert thirteen and check",
+        "ar": "حوّل ١٣ وتحقّق من النتيجة"
+      },
+      "steps": [
+        {
+          "en": "Divide by 2. $13 = 2 × 6 + 1$, $6 = 2 × 3 + 0$, $3 = 2 × 1 + 1$, and $1 = 2 × 0 + 1$.",
+          "ar": "اقسم على ٢. $13 = 2 × 6 + 1$، ثم $6 = 2 × 3 + 0$، ثم $3 = 2 × 1 + 1$، وأخيراً $1 = 2 × 0 + 1$."
+        },
+        {
+          "en": "The remainders in reverse order give $(1101)₂$. The subscript 2 identifies the base.",
+          "ar": "نقرأ البواقي من الأخيرة إلى الأولى فنحصل على $(1101)₂$. الرقم الصغير ٢ يدل على الأساس."
+        },
+        {
+          "en": "Add the places marked by 1. $8 + 4 + 1 = 13$.",
+          "ar": "نجمع قيم المنازل التي فيها ١. $8 + 4 + 1 = 13$."
+        }
+      ]
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "What is 10 in binary?",
+        "ar": "ما الكتابة الثنائية للعدد العشري ١٠؟"
+      },
+      "options": [
+        "1010",
+        "0101",
+        "1100"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "Turn on the 8 and 2 places.",
+        "ar": "ضع ١ في منزلتي ٨ و٢."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "What is $(1011)₂$ in decimal?",
+        "ar": "ما القيمة العشرية للعدد $(1011)₂$؟"
+      },
+      "answer": 11,
+      "tol": 0,
+      "solution": {
+        "en": "$8 + 2 + 1 = 11$.",
+        "ar": "$8 + 2 + 1 = 11$."
+      }
+    },
+    {
+      "t": "mcq",
+      "q": {
+        "en": "Which binary place does the first remainder give?",
+        "ar": "أي منزلة ثنائية يعطينا أول باقٍ؟"
+      },
+      "options": [
+        {
+          "en": "Rightmost",
+          "ar": "أقصى اليمين"
+        },
+        {
+          "en": "Leftmost",
+          "ar": "أقصى اليسار"
+        }
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "The first division counts any single unit left over.",
+        "ar": "الباقي الأول يمثّل ما تبقّى من وحدات بعد تجميع الأزواج."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "Binary groups by two and uses only 0 and 1.",
+          "ar": "في الثنائي نجمّع كل وحدتين ونستخدم الرقمين ٠ و١ فقط."
+        },
+        {
+          "en": "To convert to binary, divide repeatedly by 2 and read the remainders from last to first.",
+          "ar": "للتحويل إلى الثنائي، اقسم على ٢ مراراً واقرأ البواقي من الأخير إلى الأول."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "Math Is Fun: Binary Digits",
+      "url": "https://www.mathsisfun.com/binary-digits.html",
+      "note": {
+        "en": "binary place values",
+        "ar": "القيم المنزلية في النظام الثنائي"
+      }
+    }
+  ]
+}
