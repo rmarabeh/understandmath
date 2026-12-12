@@ -352,6 +352,49 @@ registerExample('backwardsFilm', T('Play the walk forwards or backwards', 'شغ�
   }
 });
 
+const routeOptions = [
+  { name: 'A', distance: 6, minutes: 19, toll: 0, path: 'M64 123 L165 89 L276 112 L435 90 L576 123', y: 112 },
+  { name: 'B', distance: 9, minutes: 12, toll: 4, path: 'M64 123 L142 43 H493 L576 123', y: 42 },
+  { name: 'C', distance: 8, minutes: 15, toll: 0, path: 'M64 123 L144 201 L321 178 L498 205 L576 123', y: 197 }
+];
+
+registerExample('routeOptimization', T('Compare three routes', 'قارن ثلاثة مسارات'),
+  T('Which route would you choose if you were late? What if toll roads were off-limits?',
+    'أي مسار تختار إذا تأخّرت؟ وماذا تختار إذا أردت تجنّب رسوم الطرق؟'), {
+  defaults: { goal: 'distance' }, height: 250,
+  controls: st => exampleChoices('goal', [
+    ['distance', exampleCopy('Shortest', 'أقصر مسافة')],
+    ['minutes', exampleCopy('Fastest', 'أقل زمن')],
+    ['free', exampleCopy('Fastest without tolls', 'أقل زمن بلا رسوم')]
+  ], st.goal),
+  act(action, value, st) {
+    if (action === 'goal') st.goal = value;
+  },
+  draw(el, { goal }) {
+    setSeg(el, 'goal', goal);
+    const eligible = goal === 'free' ? routeOptions.filter(route => route.toll === 0) : routeOptions;
+    const metric = goal === 'distance' ? 'distance' : 'minutes';
+    const best = eligible.reduce((winner, route) => route[metric] < winner[metric] ? route : winner);
+    const picture = routeOptions.map(route => {
+      const blocked = !eligible.includes(route);
+      const color = route === best ? exampleBlue : 'var(--muted)';
+      const width = route === best ? 7 : 3;
+      return `<path d="${route.path}" fill="none" stroke="${color}" stroke-width="${width}"
+        stroke-linejoin="round" ${blocked ? 'stroke-dasharray="8 6" opacity=".6"' : ''}/>` +
+        exampleLabel(321, route.y - 12, route.name, 22, color);
+    }).join('') + exampleDot(64, 123, exampleInk) + exampleDot(576, 123, exampleInk) +
+      exampleLabel(64, 154, exampleCopy('Start', 'البداية'), 20) +
+      exampleLabel(576, 154, exampleCopy('Finish', 'الوصول'), 20);
+    const explanations = {
+      distance: T('Route **A** wins at **6 km**. It still takes 19 minutes.', 'المسار **A** هو الأقصر بمسافة **٦ كم**، ويستغرق ١٩ دقيقة.'),
+      minutes: T('Route **B** wins at **12 minutes**. It has a $4 toll.', 'المسار **B** هو الأسرع بزمن **١٢ دقيقة**، وتبلغ رسومه ٤ دولارات.'),
+      free: T('Route **C** wins at **15 minutes** among toll-free routes. Route B is blocked by the no-tolls condition.',
+        'المسار **C** هو الأسرع بين الطرق المجانية بزمن **١٥ دقيقة**. شرط تجنّب الرسوم يستبعد المسار B.')
+    };
+    return { picture, explanation: L(explanations[goal]) };
+  }
+});
+
 registerExample('paperFolds', T('Refold the shaded paper', 'أعد طيّ الورقة المظلّلة'),
   T('Will another fold change how much paper is shaded?', 'هل يغيّر طيّ الورقة مرة أخرى مقدار المساحة المظلّلة؟'), {
   defaults: { folds: 1 },

@@ -19,6 +19,10 @@
   },
   "objectives": [
     {
+      "en": "Identify the objective and the constraints in an everyday decision.",
+      "ar": "تحديد الهدف والقيود في قرار من الحياة اليومية."
+    },
+    {
       "en": "Set up a quantity to maximise or minimise.",
       "ar": "صياغة الكمية المراد جعلها عظمى أو صغرى."
     },
@@ -37,6 +41,174 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Pick a route to school",
+        "ar": "اختر طريقًا إلى المدرسة"
+      },
+      "text": {
+        "en": "Think of comparing routes in a navigation app such as Google Maps. Here are three fictional routes to the same school. Do the shortest distance, shortest travel time, and shortest time without tolls all point to the same route?",
+        "ar": "تخيّل أنك تقارن الطرق في تطبيق ملاحة مثل خرائط Google. هذه ثلاثة مسارات افتراضية إلى المدرسة نفسها. هل يقودك اختيار أقصر مسافة، أو أقل زمن، أو أقل زمن بلا رسوم، إلى المسار نفسه؟"
+      }
+    },
+    {
+      "t": "widget",
+      "w": "routeOptimization"
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Route",
+          "ar": "المسار"
+        },
+        {
+          "en": "Distance (km)",
+          "ar": "المسافة (كم)"
+        },
+        {
+          "en": "Time (min)",
+          "ar": "الزمن (دقيقة)"
+        },
+        {
+          "en": "Toll (USD)",
+          "ar": "الرسوم (دولار)"
+        }
+      ],
+      "rows": [
+        [
+          "A",
+          "6",
+          "19",
+          "0"
+        ],
+        [
+          "B",
+          "9",
+          "12",
+          "4"
+        ],
+        [
+          "C",
+          "8",
+          "15",
+          "0"
+        ]
+      ],
+      "caption": {
+        "en": "Compare the column that matches your goal. If tolls are forbidden, cross out B before comparing travel times.",
+        "ar": "قارن العمود الذي يمثّل هدفك. إذا كان عليك تجنّب الرسوم، فاستبعد المسار B قبل مقارنة أزمنة الرحلة."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Here the objective might be to minimize travel time. Avoiding tolls is a constraint. Check which choices satisfy the constraint, then compare those choices using the objective.",
+        "ar": "هنا قد يكون الهدف تقليل زمن الرحلة، ويكون تجنّب الرسوم قيدًا. تحقّق أولًا من الخيارات التي تلتزم بالقيد، ثم قارن بينها بحسب الهدف."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Find the lowest total expense",
+        "ar": "كيف نجد أقل تكلفة إجمالية؟"
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Buy the same supplies for less",
+        "ar": "اشترِ المستلزمات نفسها بتكلفة أقل"
+      },
+      "steps": [
+        {
+          "en": "Three shops sell the same supplies, and all can deliver. Compare the amount you will actually pay by adding the item price, delivery charge, and service fee.",
+          "ar": "تبيع ثلاثة متاجر المستلزمات نفسها، وتوفّر جميعها التوصيل. لمعرفة ما ستدفعه فعلًا، اجمع سعر المستلزمات وتكلفة التوصيل ورسوم الخدمة."
+        },
+        {
+          "en": "Shop B costs $24 in total. It has a higher item price than Shop A, but its lower fees make it the cheapest overall.",
+          "ar": "تكلفة المتجر B الإجمالية ٢٤ دولارًا. سعر المستلزمات فيه أعلى منه في المتجر A، لكن انخفاض الرسوم يجعله الأرخص إجمالًا."
+        }
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Shop",
+          "ar": "المتجر"
+        },
+        {
+          "en": "Items",
+          "ar": "المستلزمات"
+        },
+        {
+          "en": "Delivery",
+          "ar": "التوصيل"
+        },
+        {
+          "en": "Fee",
+          "ar": "الخدمة"
+        },
+        {
+          "en": "Total (USD)",
+          "ar": "الإجمالي (دولار)"
+        }
+      ],
+      "rows": [
+        [
+          "A",
+          "18",
+          "7",
+          "3",
+          "28"
+        ],
+        [
+          "B",
+          "20",
+          "4",
+          "0",
+          "24"
+        ],
+        [
+          "C",
+          "22",
+          "0",
+          "5",
+          "27"
+        ]
+      ],
+      "caption": {
+        "en": "Shop C has free delivery. Shop B has the lowest total.",
+        "ar": "التوصيل مجاني في المتجر C، لكن المتجر B هو الأقل تكلفة إجمالًا."
+      }
+    },
+    {
+      "t": "mcq",
+      "inlinePractice": true,
+      "q": {
+        "en": "You must arrive in at most 16 minutes and pay no toll. Which route meets both conditions?",
+        "ar": "عليك أن تصل خلال ١٦ دقيقة على الأكثر ومن دون دفع رسوم. أي مسار يحقق الشرطين؟"
+      },
+      "options": [
+        "A",
+        "B",
+        "C"
+      ],
+      "answer": 2,
+      "explain": {
+        "en": "Route C takes 15 minutes and has no toll. A takes too long and B charges a toll.",
+        "ar": "المسار C يستغرق ١٥ دقيقة وبلا رسوم. زمن المسار A أطول من ١٦ دقيقة، والمسار B يتطلّب رسومًا."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "From comparing choices to using calculus",
+        "ar": "من مقارنة الخيارات إلى استخدام التفاضل"
       }
     },
     {
@@ -193,8 +365,8 @@
     {
       "t": "p",
       "text": {
-        "en": "Climbing a hill, the ground slopes up; going down, it slopes down. Right at the top, for an instant, it is flat. In the same way, a smooth function reaches its highest or lowest value where its slope, the derivative, is zero.",
-        "ar": "عند صعود تل يكون الأرض مائلاً إلى الأعلى، وعند النزول مائلاً إلى الأسفل، وعند القمة تماماً يكون مستوياً للحظة. وبالطريقة نفسها تبلغ الدالة الملساء أعلى قيمها أو أدناها حيث يكون ميلها، أي مشتقتها، صفراً."
+        "en": "At the top of a smooth hill, the slope is zero. An interior maximum or minimum of a differentiable function has the same property. Endpoints and sharp corners need separate checks.",
+        "ar": "عند قمة تل أملس يكون الميل صفرًا. وينطبق ذلك على القيم القصوى الداخلية للدالة القابلة للاشتقاق. افحص طرفي الفترة والزوايا الحادّة أيضًا."
       }
     },
     {
@@ -277,8 +449,8 @@
     {
       "t": "why",
       "text": {
-        "en": "If the derivative were positive at a point, moving a little to the right would increase $f$, so it could not be a maximum. If it were negative, moving left would increase $f$. So at an interior maximum or minimum the derivative must be exactly zero.",
-        "ar": "لو كانت المشتقة موجبة عند نقطة، فإن التحرك قليلاً إلى اليمين يزيد $f$، فلا يمكن أن تكون قيمة عظمى. ولو كانت سالبة، فإن التحرك إلى اليسار يزيد $f$. لذا يجب أن تكون المشتقة صفراً تماماً عند القيمة العظمى أو الصغرى الداخلية."
+        "en": "If the derivative were positive at a point, moving a little to the right would increase $f$, so it could not be a maximum. If it were negative, moving left would increase $f$. So at an interior maximum or minimum where the derivative exists the derivative must be exactly zero.",
+        "ar": "لو كانت المشتقة موجبة عند نقطة، فإن التحرك قليلاً إلى اليمين يزيد $f$، فلا يمكن أن تكون قيمة عظمى. ولو كانت سالبة، فإن التحرك إلى اليسار يزيد $f$. لذا يجب أن تكون المشتقة صفراً تماماً عند القيمة العظمى أو الصغرى الداخلية إذا كانت المشتقة موجودة."
       }
     },
     {
@@ -379,16 +551,12 @@
       "t": "summary",
       "items": [
         {
-          "en": "Write the quantity as a function of one variable.",
-          "ar": "اكتب الكمية دالةً في متغير واحد."
+          "en": "State the objective and compare choices that satisfy the constraints.",
+          "ar": "حدّد الهدف وقارن الخيارات التي تلتزم بالقيود."
         },
         {
-          "en": "Best values occur where $f′ = 0$ or at endpoints.",
-          "ar": "القيم المثلى تقع حيث $f′ = 0$ أو عند الأطراف."
-        },
-        {
-          "en": "Optimisation is everywhere: design, business, AI.",
-          "ar": "الأمثلية في كل مكان: التصميم والأعمال والذكاء الاصطناعي."
+          "en": "For a continuous function on a closed interval, compare endpoints and interior critical points, including points where the derivative is undefined.",
+          "ar": "لدالة متصلة على فترة مغلقة، قارن القيم عند طرفي الفترة وعند النقاط الحرجة الداخلية، بما فيها النقاط التي لا تُعرّف عندها المشتقة."
         }
       ]
     }
@@ -428,7 +596,7 @@
     }
   ],
   "definition": {
-    "en": "Optimization means finding the greatest or least value possible while respecting the conditions of a problem.",
-    "ar": "الأمثلية تعني إيجاد أكبر أو أصغر قيمة ممكنة مع الالتزام بشروط المسألة."
+    "en": "Optimization means choosing the best option that meets your rules. First decide what to make as small or as large as possible. That is the objective. The rules your choice must satisfy are the constraints.",
+    "ar": "الأمثلية هي اختيار أفضل حلّ يلتزم بالشروط. حدّد أولًا ما تريد تقليله أو زيادته قدر الإمكان. هذا هو الهدف. أما الشروط التي يجب أن يلتزم بها اختيارك فتُسمّى القيود."
   }
 }
