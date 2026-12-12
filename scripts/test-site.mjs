@@ -58,6 +58,19 @@ try {
     }
   }
 
+  for (const [lang, queries, title] of [
+    ['ar', ['اكتشف العدد', 'الدائرة'], 'اكتشف العدد π'],
+    ['en', ['Discover π', 'Circles'], 'Discover π']
+  ]) {
+    await page.goto(`${origin}/Understand_Math.html?lang=${lang}#home`);
+    for (const query of queries) {
+      await page.locator('#search').fill(query);
+      await page.locator('#results [data-hit]').filter({ hasText: title }).click();
+      await page.waitForURL(url => url.hash === '#lesson/circles');
+      assert.equal(await page.locator('#lessontitle').innerText(), title);
+    }
+  }
+
   await page.goto(`${origin}/ar/lessons/fractions.html`);
   await page.locator('#lessontitle').waitFor();
   assert.equal(await page.locator('html').getAttribute('lang'), 'ar');

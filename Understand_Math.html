@@ -978,11 +978,22 @@ function normalize(s) {
 const allLangs = obj => Object.values(obj).filter(v => typeof v === 'string').join(' ');
 function matches(haystack, tokens) { return tokens.every(tok => haystack.includes(tok)); }
 
+const lessonDisplayTitle = lesson => lesson.slug === 'circles' ? T('Discover π', 'اكتشف العدد π') : lesson.title;
+
 function buildIndex() {
   const items = [];
   // Complete lessons first (title, central question and objectives are searchable).
-  LESSONS.forEach(ls => items.push({ type: 'lesson', label: () => L(ls.title), sub: () => t('dlg.ready') + ' · ' + t('lvl.' + ls.difficulty),
-    hay: normalize([allLangs(ls.title), allLangs(ls.question), ...ls.objectives.map(allLangs)].join(' ') + ' ' + lessonAlt(ls.slug)), go: () => goLesson(ls.slug) }));
+  LESSONS.forEach(ls => {
+    const displayTitle = lessonDisplayTitle(ls);
+    items.push({
+      type: 'lesson',
+      label: () => L(displayTitle),
+      sub: () => t('dlg.ready') + ' · ' + t('lvl.' + ls.difficulty),
+      hay: normalize([allLangs(displayTitle), allLangs(ls.title), allLangs(ls.question),
+        ...ls.objectives.map(allLangs), lessonAlt(ls.slug)].join(' ')),
+      go: () => goLesson(ls.slug)
+    });
+  });
   // A search for a worked example opens its lesson.
   LESSONS.forEach(ls => ls.blocks.filter(b => b.searchText).forEach(b => items.push({
     type: 'lesson', label: () => L(b.text), sub: () => L(ls.title),
@@ -1635,7 +1646,7 @@ function renderLesson(slug, topic) {
   }).join('');
   const prev = roadmap[i - 1], next = i >= 0 ? roadmap[i + 1] : undefined;
   const definition = ls.definition;
-  const title = featured ? T('Discover π', 'اكتشف العدد π') : ls.title;
+  const title = lessonDisplayTitle(ls);
   const neighbor = (direction, target, style) => {
     if (!target) return '';
     const name = featured ? `<span class="lesson-neighbor-name">${esc(L(lessonBySlug(target).title))}</span>` : '';
