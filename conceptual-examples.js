@@ -90,8 +90,8 @@ registerExample('discoverPi', T('Resize a circle and discover π', 'كبّر ا�
       }
     }
     picture += exampleBox(threeDiameters, 352, end - threeDiameters, 12, exampleGreen);
-    const length = circumference.toFixed(10);
-    const remainder = (circumference - 3 * diameter).toFixed(8);
+    const length = circumference.toFixed(6);
+    const remainder = (circumference - 3 * diameter).toFixed(6);
     const pi = Math.PI.toFixed(8);
     const tail = (Math.PI - 3).toFixed(8);
     const revealButton = el.querySelector('[data-act="reveal"]');
@@ -99,25 +99,25 @@ registerExample('discoverPi', T('Resize a circle and discover π', 'كبّر ا�
     revealButton.textContent = revealed ? exampleCopy('Hide the ratios', 'أخفِ النسبتين') :
       exampleCopy('Show both ratios', 'أظهر النسبتين');
     const measurements = exampleCopy(
-      `**Diameter** $= ${diameter}$ cm · **Circumference** $≈ ${length}$ cm.`,
-      `**القطر** $= ${diameter}$ سم · **المحيط** $≈ ${length}$ سم.`);
+      `**Diameter**: $${diameter}$ cm\n**Circumference**: about $${length}$ cm.`,
+      `**القطر**: $${diameter}$ سم\n**المحيط**: نحو $${length}$ سم.`);
     let change = '';
     if (st.previousRadius !== null) {
       const delta = radius - st.previousRadius;
       const signed = value => value > 0 ? '+' + value : String(value);
       const diameterChange = signed(2 * delta);
-      const circumferenceChange = signed(Number((2 * Math.PI * delta).toFixed(8)));
+      const circumferenceChange = signed(Number((2 * Math.PI * delta).toFixed(6)));
       change = exampleCopy(
         `**Change since the last step** ($r: ${st.previousRadius} → ${radius}$ cm). Diameter: $${diameterChange}$ cm. Circumference: $≈ ${circumferenceChange}$ cm.`,
-        `**التغيّر عن الخطوة السابقة** ($r: ${st.previousRadius} → ${radius}$ سم). تغيّر القطر $${diameterChange}$ سم، وتغيّر المحيط $≈ ${circumferenceChange}$ سم.`);
+        `**التغيّر عن الخطوة السابقة** ($r: ${st.previousRadius} → ${radius}$ سم). تغيّر القطر $${diameterChange}$ سم، وتغيّر المحيط نحو $${circumferenceChange}$ سم.`);
     }
     const ratios = exampleCopy(
       `Three diameters add up to $${3 * diameter}$ cm. The green piece adds about $${remainder}$ cm.
-**Circumference ÷ diameter** $≈ ${length} ÷ ${diameter} ≈ 3 + ${tail} = ${pi}$. Its exact value is π.
+**Circumference ÷ diameter** $= π ≈ 3 + ${tail} = ${pi}$.
 **Circumference ÷ radius** $= 2π ≈ ${(2 * Math.PI).toFixed(8)}$.`,
       `مجموع أطوال الأقطار الثلاثة $${3 * diameter}$ سم. ويضيف الجزء الأخضر نحو $${remainder}$ سم.
-**المحيط ÷ القطر** $≈ ${length} ÷ ${diameter} ≈ 3 + ${tail} = ${pi}$. القيمة الدقيقة هي π.
-**المحيط ÷ نصف القطر** $= 2π ≈ ${(2 * Math.PI).toFixed(8)}$.`);
+**نسبة المحيط إلى القطر** $= π ≈ 3 + ${tail} = ${pi}$.
+**نسبة المحيط إلى نصف القطر** $= 2π ≈ ${(2 * Math.PI).toFixed(8)}$.`);
     const prompt = exampleCopy('Compare the two lines from the dashed starting mark, then reveal the ratios.',
       'قارن الخطّين بدءًا من العلامة المتقطّعة، ثم أظهر النسبتين.');
     return { picture, explanation: [measurements, change, revealed ? ratios : prompt].filter(Boolean).join('\n') };
