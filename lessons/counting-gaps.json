@@ -1,0 +1,135 @@
+{
+  "slug": "counting-gaps",
+  "difficulty": "beginner",
+  "topic": 0,
+  "prereq": [
+    "place-value"
+  ],
+  "related": [
+    "sequences-recursion"
+  ],
+  "title": {
+    "en": "Counting positions and gaps",
+    "ar": "عدّ المواضع والفواصل"
+  },
+  "question": {
+    "en": "When do we need to add one to a count?",
+    "ar": "متى نضيف واحداً إلى نتيجة العدّ؟"
+  },
+  "definition": {
+    "en": "A gap is the space between two consecutive positions. In a row with both endpoints included, the number of positions is one more than the number of gaps.",
+    "ar": "الفاصل هو المسافة بين موضعين متتاليين. عندما نعدّ المواضع في صف مع احتساب الطرفين، يكون عدد المواضع أكبر من عدد الفواصل بواحد."
+  },
+  "objectives": [
+    {
+      "en": "When do we need to add one to a count?",
+      "ar": "متى نضيف واحداً إلى نتيجة العدّ؟"
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Lights along a path",
+        "ar": "مصابيح على طول ممر"
+      },
+      "text": {
+        "en": "A 12 m path gets a light every 3 m, including at the start and the end. Predict how many lights the crew needs.",
+        "ar": "يُركَّب مصباح كل ٣ أمتار على ممر طوله ١٢ متراً، مع مصباح عند البداية وآخر عند النهاية. توقّع عدد المصابيح."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "beGaps"
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A gap is the space between two consecutive positions. In a row with both endpoints included, the number of positions is one more than the number of gaps.",
+        "ar": "الفاصل هو المسافة بين موضعين متتاليين. عندما نعدّ المواضع في صف مع احتساب الطرفين، يكون عدد المواضع أكبر من عدد الفواصل بواحد."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Count the gaps first",
+        "ar": "عدّ الفواصل أولاً"
+      },
+      "steps": [
+        {
+          "en": "Dividing 12 by 3 gives four gaps. The lights sit at 0, 3, 6, 9 and 12 metres.",
+          "ar": "قسمة ١٢ على ٣ تعطينا أربع فواصل. تقع المصابيح عند ٠ و٣ و٦ و٩ و١٢ متراً."
+        },
+        {
+          "en": "Start with one light and add one at the end of each gap. That gives five lights.",
+          "ar": "ابدأ بمصباح واحد، ثم أضف مصباحاً عند نهاية كل فاصل، فتحصل على خمسة."
+        }
+      ]
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "How many marks are at 0, 2, 4, 6 and 8?",
+        "ar": "كم علامة عند ٠ و٢ و٤ و٦ و٨؟"
+      },
+      "answer": 5,
+      "tol": 0,
+      "solution": {
+        "en": "Four gaps plus the first mark gives five.",
+        "ar": "أربعة فواصل مع علامة البداية تعطينا خمس علامات."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "How many gaps sit between seven consecutive marks?",
+        "ar": "كم فاصلاً بين سبع علامات متتالية؟"
+      },
+      "answer": 6,
+      "tol": 0,
+      "solution": {
+        "en": "Every mark after the first ends one gap.",
+        "ar": "كل علامة بعد الأولى تُنهي فاصلاً واحداً."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "How many integers are there from 8 through 14, including both endpoints?",
+        "ar": "كم عدداً صحيحاً من ٨ إلى ١٤ مع احتساب الطرفين؟"
+      },
+      "answer": 7,
+      "tol": 0,
+      "solution": {
+        "en": "$14 − 8 + 1 = 7$.",
+        "ar": "$14 − 8 + 1 = 7$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "A gap is the space between two consecutive positions. In a row with both endpoints included, the number of positions is one more than the number of gaps.",
+          "ar": "الفاصل هو المسافة بين موضعين متتاليين. عندما نعدّ المواضع في صف مع احتساب الطرفين، يكون عدد المواضع أكبر من عدد الفواصل بواحد."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "BetterExplained: Learning How to Count: Avoiding the Fencepost Problem",
+      "url": "https://betterexplained.com/articles/learning-how-to-count-avoiding-the-fencepost-problem/",
+      "note": {
+        "en": "Conceptual inspiration",
+        "ar": "مصدر الفكرة التعليمية"
+      }
+    }
+  ]
+}

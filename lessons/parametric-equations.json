@@ -1,0 +1,136 @@
+{
+  "slug": "parametric-equations",
+  "difficulty": "intermediate",
+  "topic": 2,
+  "prereq": [
+    "coordinate-geometry"
+  ],
+  "related": [
+    "trig-graphs",
+    "vectors"
+  ],
+  "title": {
+    "en": "Parametric equations",
+    "ar": "المعادلات البارامترية"
+  },
+  "question": {
+    "en": "How can one parameter tell us where a point is?",
+    "ar": "كيف يحدّد متغيّر واحد موضع نقطة؟"
+  },
+  "definition": {
+    "en": "A parametric description gives each coordinate as a function of the same input. As the input changes, the point traces a path.",
+    "ar": "يعبّر الوصف البارامتري عن كل إحداثي بدلالة المتغيّر نفسه. وعندما يتغيّر هذا المتغيّر ترسم النقطة مساراً."
+  },
+  "objectives": [
+    {
+      "en": "How can one parameter tell us where a point is?",
+      "ar": "كيف يحدّد متغيّر واحد موضع نقطة؟"
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Follow a moving marker",
+        "ar": "تتبّع نقطة متحرّكة"
+      },
+      "text": {
+        "en": "A marker on a wheel moves horizontally and vertically at the same time. Track both coordinates using the angle turned.",
+        "ar": "تتحرّك علامة على عجلة أفقياً وعمودياً في الوقت نفسه. نتتبّع الإحداثيين باستخدام زاوية دوران العجلة."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "beParameter"
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "A parametric description gives each coordinate as a function of the same input. As the input changes, the point traces a path.",
+        "ar": "يعبّر الوصف البارامتري عن كل إحداثي بدلالة المتغيّر نفسه. وعندما يتغيّر هذا المتغيّر ترسم النقطة مساراً."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Trace a circle of radius 2",
+        "ar": "ارسم دائرة نصف قطرها ٢"
+      },
+      "steps": [
+        {
+          "en": "Set $x = 2 cos(t)$ and $y = 2 sin(t)$. At $t = 0°$ the point is $(2,0)$, and at $t = 90°$ it is $(0,2)$.",
+          "ar": "نضع $x = 2 cos(t)$ و$y = 2 sin(t)$. عند $t = 0°$ النقطة $(2,0)$، وعند $t = 90°$ تصبح $(0,2)$."
+        },
+        {
+          "en": "The angle determines the position and the order in which the curve is traced. The identity $cos²(t) + sin²(t) = 1$ gives $x² + y² = 4$.",
+          "ar": "تحدّد الزاوية الموضع وترتيب المرور على المنحنى. ومن المتطابقة $cos²(t) + sin²(t) = 1$ نحصل على $x² + y² = 4$."
+        }
+      ]
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "For the circle above, what is x at 180°?",
+        "ar": "في الدائرة السابقة، ما قيمة x عند ١٨٠°؟"
+      },
+      "answer": -2,
+      "tol": 0,
+      "solution": {
+        "en": "The marker reaches the leftmost point.",
+        "ar": "تصل النقطة إلى أقصى يسار الدائرة."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "For $x = 3t$, $y = t²$, find y at $t = 2$.",
+        "ar": "إذا كان $x = 3t$ و$y = t²$، فأوجد y عند $t = 2$."
+      },
+      "answer": 4,
+      "tol": 0,
+      "solution": {
+        "en": "$y = 2² = 4$.",
+        "ar": "$y = 2² = 4$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "For $x = 3t$, $y = t²$, find x at $t = 3$.",
+        "ar": "إذا كان $x = 3t$ و$y = t²$، فأوجد x عند $t = 3$."
+      },
+      "answer": 9,
+      "tol": 0,
+      "solution": {
+        "en": "$x = 3 × 3 = 9$.",
+        "ar": "$x = 3 × 3 = 9$."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "A parametric description gives each coordinate as a function of the same input. As the input changes, the point traces a path.",
+          "ar": "يعبّر الوصف البارامتري عن كل إحداثي بدلالة المتغيّر نفسه. وعندما يتغيّر هذا المتغيّر ترسم النقطة مساراً."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "BetterExplained: A Quick Intuition for Parametric Equations",
+      "url": "https://betterexplained.com/articles/a-quick-intuition-for-parametric-equations/",
+      "note": {
+        "en": "Conceptual inspiration",
+        "ar": "مصدر الفكرة التعليمية"
+      }
+    }
+  ]
+}

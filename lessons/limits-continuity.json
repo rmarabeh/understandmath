@@ -495,6 +495,65 @@
       }
     },
     {
+      "t": "example",
+      "title": {
+        "en": "Approach a missing point",
+        "ar": "اقترب من نقطة محذوفة"
+      },
+      "steps": [
+        {
+          "en": "For $x ≠ 3$, simplify $(x² − 9)/(x − 3)$ to $x + 3$. At 2.99 and 3.01 the values are 5.99 and 6.01.",
+          "ar": "عندما $x ≠ 3$، نبسّط $(x² − 9)/(x − 3)$ إلى $x + 3$. عند ٢٫٩٩ و٣٫٠١ تكون القيمتان ٥٫٩٩ و٦٫٠١."
+        },
+        {
+          "en": "The limit is 6 although the original formula is undefined at 3. A limit describes the nearby values.",
+          "ar": "النهاية تساوي ٦ مع أن التعبير الأصلي غير معرّف عند ٣. النهاية تصف سلوك القيم القريبة."
+        }
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Input x",
+          "ar": "المدخل x"
+        },
+        {
+          "en": "Value",
+          "ar": "القيمة"
+        }
+      ],
+      "rows": [
+        [
+          "2.9",
+          "5.9"
+        ],
+        [
+          "2.99",
+          "5.99"
+        ],
+        [
+          "3",
+          {
+            "en": "Undefined",
+            "ar": "غير معرّفة"
+          }
+        ],
+        [
+          "3.01",
+          "6.01"
+        ],
+        [
+          "3.1",
+          "6.1"
+        ]
+      ],
+      "caption": {
+        "en": "From either side the values approach 6.",
+        "ar": "من أيّ جهة تقترب القيم من ٦."
+      }
+    },
+    {
       "t": "summary",
       "items": [
         {
@@ -559,6 +618,14 @@
       "note": {
         "en": "visual videos on calculus, linear algebra and probability",
         "ar": "فيديوهات بصرية في التفاضل والجبر الخطي والاحتمالات"
+      }
+    },
+    {
+      "title": "BetterExplained: An Intuitive Introduction to Limits",
+      "url": "https://betterexplained.com/articles/an-intuitive-introduction-to-limits/",
+      "note": {
+        "en": "Conceptual inspiration",
+        "ar": "مصدر الفكرة التعليمية"
       }
     }
   ],

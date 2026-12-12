@@ -657,3 +657,71 @@ registerExample('similarTriangles', T('Scale a triangle and match its sides', '�
     return { picture, explanation: L(notes[criterion]) + (criterion === 'all' || criterion === 'SSS' ? ratios : '') };
   }
 });
+
+registerExample('beGaps', T('Add a gap and count the lights', 'أضف فاصلاً وعدّ المصابيح'),
+  T('How many lights do you expect at the two ends and along the path?', 'كم مصباحاً تتوقّع عند الطرفين وعلى امتداد الممر؟'), {
+  defaults: { gaps: 4 }, height: 130,
+  controls: st => exampleSlider(st, 'gaps', exampleCopy('Gaps', 'الفواصل'), 1, 8),
+  draw(el, { gaps }) {
+    const start = 48, end = start + gaps * 68;
+    let picture = examplePath(`M${start} 72 H${end}`);
+    for (let i = 0; i <= gaps; i++) {
+      const x = start + i * 68;
+      picture += exampleDot(x, 72) + exampleLabel(x, 104, String(i * 3), 20);
+      if (i < gaps) picture += exampleLabel(x + 34, 54, '3 m', 17);
+    }
+    setOut(el, 'gaps', gaps);
+    return { picture, explanation: exampleCopy(
+      `${gaps} gaps and ${gaps + 1} lights. The numbers below the markers give their positions in metres.`,
+      `عدد الفواصل ${gaps} وعدد المصابيح ${gaps + 1}. الأعداد أسفل العلامات تحدّد مواضع المصابيح بالأمتار.`) };
+  }
+});
+
+registerExample('beParameter', T('Move the marker using one angle', 'حرّك النقطة بتغيير زاوية واحدة'),
+  T('Which coordinate is zero at a quarter turn?', 'أي الإحداثيين يساوي صفراً عند ربع دورة؟'), {
+  defaults: { angle: 0 }, height: 250,
+  controls: st => exampleSlider(st, 'angle', exampleCopy('Angle in degrees', 'الزاوية بالدرجات'), 0, 360, 5),
+  draw(el, { angle }) {
+    const cx = 320, cy = 120, radius = 94;
+    const rad = angle * Math.PI / 180;
+    const x = Math.cos(rad), y = Math.sin(rad);
+    const px = cx + radius * x, py = cy - radius * y;
+    const picture = examplePath('M193 120 H447 M320 10 V232', 'var(--muted)') +
+      `<circle cx="${cx}" cy="${cy}" r="${radius}" fill="none" stroke="var(--muted)" stroke-width="2"/>` +
+      examplePath(`M${cx} ${cy} L${px} ${py}`, exampleBlue) +
+      examplePath(`M${px} ${cy} V${py} H${cx}`, exampleGreen, 'stroke-dasharray="5 4"') +
+      exampleDot(px, py) + exampleLabel(455, 115, 'x') + exampleLabel(340, 19, 'y');
+    setOut(el, 'angle', angle + '°');
+    const coordinates = [x, y].map(value => String(Math.round(200 * value) / 100)).join(', ');
+    return { picture, explanation: exampleCopy(
+      `At $t = ${angle}°$, the point is approximately $(${coordinates})$. The dashed lines show its two projections.`,
+      `عند $t = ${angle}°$ تقع النقطة تقريباً عند $(${coordinates})$. يبيّن الخطّان المتقطّعان إسقاطيها على المحورين.`) };
+  }
+});
+
+registerExample('beFourier', T('Look for a frequency in the mixture', 'ابحث عن تردد في المزيج'),
+  T('The blue signal contains 1 Hz and 3 Hz. What will the test return at 2 Hz?', 'تتكوّن الإشارة الزرقاء من ترددَي ١ و٣ هرتز. ماذا تتوقّع عند اختبار ٢ هرتز؟'), {
+  defaults: { frequency: 1 }, height: 265,
+  controls: st => exampleChoices('frequency', [1, 2, 3, 4].map(value => [value, value + ' Hz']), st.frequency),
+  act(action, value, st) {
+    if (action === 'frequency') st.frequency = +value;
+  },
+  draw(el, { frequency }) {
+    setSeg(el, 'frequency', frequency);
+    const sine = (t, hz) => Math.sin(2 * Math.PI * hz * t);
+    const trace = (sample, centre, color) => examplePath(Array.from({ length: 121 }, (_, i) => {
+      const x = 48 + i * 4.55, y = centre - 30 * sample(i / 120);
+      return `${i ? 'L' : 'M'}${x} ${y}`;
+    }).join(' '), color);
+    const picture = examplePath('M48 80 H594 M48 196 H594', 'var(--muted)') +
+      trace(t => sine(t, 1) + 0.5 * sine(t, 3), 80, exampleBlue) +
+      trace(t => sine(t, frequency), 196, exampleGreen) +
+      exampleLabel(320, 19, exampleCopy('Mixed signal', 'الإشارة المجمّعة'), 23) +
+      exampleLabel(320, 149, exampleCopy('Test wave', 'موجة الاختبار'), 23) +
+      exampleLabel(50, 247, '0 s') + exampleLabel(594, 247, '1 s');
+    const coefficient = [0, 1, 0, 0.5, 0][frequency];
+    return { picture, explanation: exampleCopy(
+      `At ${frequency} Hz, twice the average product is **${coefficient}**. This is the contribution of the test sine wave.`,
+      `عند ${frequency} هرتز، ضعف متوسط حاصل الضرب يساوي **${coefficient}**. هذا هو معامل موجة الجيب التي اختبرتها.`) };
+  }
+});
