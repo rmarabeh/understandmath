@@ -1,0 +1,158 @@
+{
+  "slug": "symmetry",
+  "difficulty": "foundation",
+  "topic": 2,
+  "prereq": [
+    "angles-triangles"
+  ],
+  "related": [
+    "transformations-symmetry",
+    "parallel-lines"
+  ],
+  "title": {
+    "en": "Line and rotational symmetry",
+    "ar": "التماثل المحوري والدوراني"
+  },
+  "question": {
+    "en": "Can a shape move and still cover exactly the same space?",
+    "ar": "هل يمكن أن يتحرّك الشكل ويظل يغطي المكان نفسه تمامًا؟"
+  },
+  "definition": {
+    "en": "A shape has line symmetry if it matches itself after reflection across a line. It has nontrivial rotational symmetry if it matches itself after a turn smaller than a full turn.",
+    "ar": "للشكل تماثل محوري إذا انطبق على نفسه بعد انعكاس حول خط. وله تماثل دوراني إذا انطبق على نفسه بعد دوران بزاوية موجبة أصغر من دورة كاملة."
+  },
+  "objectives": [
+    {
+      "en": "Test a line of symmetry by reflection.",
+      "ar": "اختبر محور التماثل بالانعكاس."
+    },
+    {
+      "en": "Find the smallest positive matching turn and the rotational order.",
+      "ar": "أوجد أصغر زاوية دوران موجبة تحقق الانطباق ورتبة التماثل الدوراني."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "h",
+      "text": {
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Fold or turn a paper tile",
+        "ar": "اطوِ ورقة مربّعة أو أدرها"
+      },
+      "text": {
+        "en": "Fold a square paper tile through its center. If the edges meet, you found a line of symmetry. Now unfold it and turn it a quarter turn. Does it cover its original outline?",
+        "ar": "اطوِ ورقة مربّعة على خط يمرّ بمركزها. إذا تلاقت الحواف فقد وجدت محور تماثل. افتحها ثم أدرها ربع دورة. هل ينطبق شكلها على حدوده الأصلية؟"
+      }
+    },
+    {
+      "t": "widget",
+      "w": "symmetryLab"
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Two ways to test for symmetry",
+        "ar": "طريقتان لاختبار التماثل"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Imagine folding along the proposed axis. Both halves must overlap exactly. A square has four axes: two diagonals and two lines through the midpoints of opposite sides. A non-square rectangle has only the two midpoint axes.",
+        "ar": "تخيّل طيّ الشكل على المحور المقترح. يجب أن ينطبق النصفان تمامًا. للمربّع أربعة محاور: قطران، وخطّان يمران بمنتصفي ضلعين متقابلين. أما المستطيل غير المربّع فله محورا منتصفات الأضلاع فقط."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "For rotational symmetry, count matching positions from just after 0° through 360°, inclusive. This count is the order. A square matches at 90°, 180°, 270° and 360°, so its order is 4.",
+        "ar": "في التماثل الدوراني، عدّ مرّات الانطباق بعد ٠° حتى ٣٦٠° بما في ذلك الدورة الكاملة. هذا العدد هو الرتبة. ينطبق المربّع عند ٩٠° و١٨٠° و٢٧٠° و٣٦٠°، لذا رتبته ٤."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "An equilateral triangle",
+        "ar": "المثلث المتساوي الأضلاع"
+      },
+      "steps": [
+        {
+          "en": "Each line from a vertex to the midpoint of the opposite side is a symmetry axis. There are three such lines.",
+          "ar": "كل خط من رأس إلى منتصف الضلع المقابل هو محور تماثل. وهناك ثلاثة خطوط من هذا النوع."
+        },
+        {
+          "en": "The triangle matches after 120°, 240° and 360°, so its order is 3.",
+          "ar": "ينطبق المثلث على نفسه بعد دوران ١٢٠° و٢٤٠° و٣٦٠°، لذا رتبته ٣."
+        }
+      ]
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "How many reflection axes does a square have?",
+        "ar": "كم محور تماثل للمربّع؟"
+      },
+      "answer": 4,
+      "tol": 0,
+      "solution": {
+        "en": "Two diagonals and two midpoint axes.",
+        "ar": "القطران ومحورا منتصفات الأضلاع."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "What is the smallest positive matching turn, in degrees, for a non-square rectangle?",
+        "ar": "ما أصغر زاوية دوران موجبة بالدرجات ينطبق عندها المستطيل غير المربّع على نفسه؟"
+      },
+      "answer": 180,
+      "tol": 0,
+      "solution": {
+        "en": "A half turn swaps opposite corners.",
+        "ar": "تتبادل الزوايا المتقابلة أماكنها بعد نصف دورة."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "What is the rotational symmetry order of an equilateral triangle?",
+        "ar": "ما رتبة التماثل الدوراني للمثلث المتساوي الأضلاع؟"
+      },
+      "answer": 3,
+      "tol": 0,
+      "solution": {
+        "en": "The matching turns are 120°, 240° and 360°.",
+        "ar": "زوايا الانطباق هي ١٢٠° و٢٤٠° و٣٦٠°."
+      }
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "A symmetry axis makes the two halves match when folded.",
+          "ar": "محور التماثل يجعل النصفين ينطبقان عند الطيّ."
+        },
+        {
+          "en": "The rotational order counts matching positions in one full turn, including 360°.",
+          "ar": "الرتبة الدورانية تعدّ أوضاع الانطباق خلال دورة كاملة تشمل ٣٦٠°."
+        }
+      ]
+    }
+  ],
+  "refs": [
+    {
+      "title": "Math Is Fun: Line Symmetry",
+      "url": "https://www.mathsisfun.com/geometry/symmetry-line-plane-shapes.html",
+      "note": {
+        "en": "Folding and reflection",
+        "ar": "الطيّ والانعكاس"
+      }
+    }
+  ]
+}
