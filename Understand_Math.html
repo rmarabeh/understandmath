@@ -1647,7 +1647,7 @@ function blockHTML(b, key) {
 }
 
 const lessonOpenings = {
-  circles: { widget: 'discoverPi', question: T('How many diameters fit along the circumference?', 'كم قطرًا يتّسع له المحيط؟') },
+  circles: { widget: 'discoverPi' },
   'place-value': { visual: 'orange-groups' },
   'trigonometric-functions': { widget: 'openingTrigTriangle' }
 };
@@ -1682,7 +1682,7 @@ function renderLesson(slug, topic) {
     <h1 id="lessontitle" tabindex="-1">${esc(L(ls.title))}</h1>
     <div class="meta"><span class="pill level">${esc(t('lvl.' + ls.difficulty))}</span><span class="pill">${esc(L(tp.name))}</span><span class="pill">${esc(t('ls.minutes'))}</span></div>
     ${openingDiagram ? '<div class="lesson-opening"><div>' : ''}
-    <div class="bigq"><small>${esc(t('ls.question'))}</small>${rich(L(opening?.question || ls.question))}</div>
+    <div class="bigq"><small>${esc(t('ls.question'))}</small>${rich(L(CONCEPTS[slug]?.q || ls.question))}</div>
     ${conceptPredictionHTML(slug)}
     ${openingDiagram ? `</div>${openingDiagram}</div>` : ''}
     ${definition ? `<section class="box def lesson-definition" aria-labelledby="definition-title"><h2 id="definition-title" class="label">${esc(t('ls.def'))}</h2><p>${rich(L(definition))}</p></section>` : ''}

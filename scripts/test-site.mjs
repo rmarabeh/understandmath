@@ -76,6 +76,20 @@ try {
     }
   }
 
+  for (const [lang, prompt, answer] of [
+    ['ar', /كيسان متماثلان/, /في كل كيس ٤ عملات/],
+    ['en', /Two identical bags/, /Each bag contains 4 coins/]
+  ]) {
+    await page.goto(`${origin}/${lang}/lessons/linear-equations.html`);
+    const opening = page.locator('.lesson .bigq');
+    assert.match(await opening.innerText(), prompt);
+    assert.equal(await page.locator('.lesson .concept-prediction .concept-question').count(), 0);
+    await page.locator('[data-prediction]').fill('4');
+    await page.locator('[data-concept-submit="prediction"]').click();
+    assert.match(await page.locator('[data-concept-answer="prediction"]').innerText(), answer);
+    assert.match(await page.locator('.lesson svg[aria-label]').allTextContents().then(parts => parts.join(' ')), /2x/);
+  }
+
   await page.goto(`${origin}/ar/lessons/fractions.html`);
   await page.locator('#lessontitle').waitFor();
   assert.equal(await page.locator('html').getAttribute('lang'), 'ar');
