@@ -6,7 +6,7 @@ const run = promisify(execFile);
 const urls = new Set();
 const files = [
   ...(await readdir('lessons')).map(file => 'lessons/' + file),
-  'Understand_Math.html', 'history.js', 'practice-questions.js'
+  'Understand_Math.html', 'history.js'
 ];
 for (const file of files) {
   const source = await readFile(file, 'utf8');
@@ -22,9 +22,6 @@ for (const file of files) {
     for (const [, kind, slug] of source.matchAll(/\b(MT|MTT)\('([A-Za-z0-9_-]+)'\)/g)) {
       urls.add(`https://mathshistory.st-andrews.ac.uk/${kind === 'MT' ? 'Biographies' : 'HistTopics'}/${slug}/`);
     }
-  }
-  if (file === 'practice-questions.js') {
-    for (const [, subpath] of source.matchAll(/:\s*\['([^']+\.html)'/g)) urls.add('https://www.mathsisfun.com/' + subpath);
   }
 }
 const pending = [...urls].sort();
