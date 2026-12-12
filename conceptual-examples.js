@@ -507,3 +507,38 @@ registerExample('decimalGap', T('Zoom into the gap to 1', 'كبّر الفجوة
         `العدد العشري المنتهي ${decimal} أصغر من ١ بمقدار $10^{−${digits}}$. العدد العشري غير المنتهي هو النهاية عندما تقترب هذه الفجوة الموجبة من الصفر.`) };
   }
 });
+
+registerExample('similarTriangles', T('Scale a triangle and match its sides', 'كبّر المثلث وطابق أضلاعه'),
+  T('Which measurements change when you move the slider?', 'ما القياسات التي تتغيّر عند تحريك المؤشر؟'), {
+  defaults: { scale: 2, criterion: 'all' }, height: 250,
+  controls: st => exampleSlider(st, 'scale', exampleCopy('Scale factor', 'معامل التشابه'), .5, 2.5, .25) +
+    exampleChoices('criterion', [['all', exampleCopy('All measurements', 'كل القياسات')], ['AA', 'AA'], ['SAS', 'SAS'], ['SSS', 'SSS']], st.criterion),
+  act(action, value, st) { if (action === 'criterion') st.criterion = value; },
+  draw(el, { scale, criterion }) {
+    setOut(el, 'scale', fmt(scale, 2));
+    setSeg(el, 'criterion', criterion);
+    const colors = ['var(--primary-text)', 'var(--predict-ink)', 'var(--ink)'];
+    let picture = '';
+    for (const [i, x, k] of [[0, 105, 1], [1, 325, scale]]) {
+      const y = 202, w = 88*k, h = 66*k;
+      const sides = [`M${x} ${y}h${w}`, `M${x} ${y}v${-h}`, `M${x} ${y-h}l${w} ${h}`];
+      const marked = j => criterion === 'all' || criterion === 'SSS' || (criterion === 'SAS' && j < 2);
+      sides.forEach((d,j) => { picture += examplePath(d, marked(j) ? colors[j] : 'var(--muted)'); });
+      if (marked(0)) picture += exampleLabel(x+w/2, y+23, fmt(4*k,2), 21, colors[0]);
+      if (marked(1)) picture += exampleLabel(x-23, y-h/2, fmt(3*k,2), 21, colors[1]);
+      if (marked(2)) picture += exampleLabel(x+w/2+16, y-h/2-12, fmt(5*k,2), 21, colors[2]);
+      if (criterion !== 'SSS') picture += examplePath(`M${x} ${y-9}h9v9`, colors[0]);
+      if (criterion === 'AA') picture += examplePath(`M${x+w-14} ${y}A14 14 0 0 1 ${x+w-11.2} ${y-8.4}`, colors[1]);
+      picture += exampleLabel(x-10,y+19,i?'D':'A',15) + exampleLabel(x+w+11,y+19,i?'E':'B',15) +
+        exampleLabel(x-10,y-h-8,i?'F':'C',15);
+    }
+    const notes = {
+      all: T('A and D stay at 90°, B and E at about 36.87°, and C and F at about 53.13°.', 'تبقى A وD عند ٩٠°، وB وE عند نحو ٣٦٫٨٧°، وC وF عند نحو ٥٣٫١٣°.'),
+      AA: T('The two marked angles agree. The third follows from the 180° angle sum.', 'تتساوى الزاويتان المعلّمتان، والثالثة تتحدد من مجموع الزوايا ١٨٠°.'),
+      SAS: T('The two marked sides scale by the same factor and their included right angle stays equal.', 'يتغيّر الضلعان المعلّمان بالمعامل نفسه وتبقى الزاوية المحصورة بينهما قائمة.'),
+      SSS: T('All three pairs of corresponding sides have the same ratio.', 'لأزواج الأضلاع المتناظرة الثلاثة النسبة نفسها.')
+    };
+    const ratios = ` $[[${fmt(4*scale,2)}|4]] = [[${fmt(5*scale,2)}|5]] = [[${fmt(3*scale,2)}|3]] = ${fmt(scale,2)}$.`;
+    return { picture, explanation: L(notes[criterion]) + (criterion === 'all' || criterion === 'SSS' ? ratios : '') };
+  }
+});
