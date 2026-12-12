@@ -113,12 +113,12 @@ try {
     await page.evaluate(() => LESSONS.filter(lesson => lesson.difficulty === 'university').length));
   await page.locator('#lessongrid a[href*="partial-differential-equations"]').waitFor();
   await page.locator('#topicgrid [data-topic="0"]').click();
-  const dialog = page.locator('dialog[open]');
-  await dialog.locator('.topic-check summary').click();
-  assert.equal(await dialog.locator('.topic-check [data-quiz]').count(), 5);
-  await dialog.locator('.topic-check [data-o]').first().click();
-  await dialog.locator('.topic-check [data-quiz]').filter({ has: page.locator('[data-o]') }).first().locator('.feedback').waitFor();
-  await page.keyboard.press('Escape');
+  const topicContent = page.locator('#topics > #detail:not([hidden])');
+  await topicContent.locator('.topic-check summary').click();
+  assert.equal(await topicContent.locator('.topic-check [data-quiz]').count(), 5);
+  await topicContent.locator('.topic-check [data-o]').first().click();
+  await topicContent.locator('.topic-check [data-quiz]').filter({ has: page.locator('[data-o]') }).first().locator('.feedback').waitFor();
+  await topicContent.locator('#detailclose').click();
 
   for (const [lang, width, title] of [
     ['ar', 390, 'العد والقيمة المنزلية'],
@@ -128,25 +128,31 @@ try {
     await page.goto(`${origin}/Understand_Math.html?lang=${lang}#topics`);
     const topicCard = page.locator('#topicgrid [data-topic="0"]');
     await topicCard.click();
-    const lesson = dialog.locator('.lessonlist [data-lesson]').filter({hasText: title});
+    const lesson = topicContent.locator('.lessonlist [data-lesson]').filter({hasText: title});
     await lesson.click();
-    assert.equal(await dialog.locator('#lessontitle').innerText(), title);
+    assert.equal(await topicContent.locator('#lessontitle').innerText(), title);
     assert.equal(await page.locator('#homeview').isVisible(), true);
+    assert.equal(await page.locator('dialog[open]').count(), 0);
+    assert.equal(await topicCard.getAttribute('aria-expanded'), 'true');
+    assert.equal(await page.locator('#topics > #detail > #lessonview').count(), 1);
+    assert.equal(await page.locator('#detail').evaluate(el => ['static', 'relative'].includes(getComputedStyle(el).position)), true);
+    assert.equal(await page.locator('#main #lessons').isVisible(), true);
     assert.equal(new URL(page.url()).hash, '#topics');
-    await dialog.locator('[data-prediction]').fill('10');
-    await dialog.locator('[data-concept-submit="prediction"]').click();
-    await dialog.locator('[data-concept-answer="prediction"]').waitFor();
-    const next = dialog.locator('.lessonnav a').last();
+    await topicContent.locator('[data-prediction]').fill('10');
+    await topicContent.locator('[data-concept-submit="prediction"]').click();
+    await topicContent.locator('[data-concept-answer="prediction"]').waitFor();
+    const next = topicContent.locator('.lessonnav a').last();
     const nextTitle = await next.locator('.lesson-neighbor-name').innerText();
     await next.click();
-    assert.equal(await dialog.locator('#lessontitle').innerText(), nextTitle);
-    await dialog.locator('#detailbody [data-topic="0"]').click();
+    assert.equal(await topicContent.locator('#lessontitle').innerText(), nextTitle);
+    await topicContent.locator('#detailbody [data-topic="0"]').click();
     await lesson.click();
-    assert.equal(await dialog.locator('[data-prediction]').inputValue(), '10');
-    await page.keyboard.press('Escape');
-    await dialog.waitFor({state:'hidden'});
+    assert.equal(await topicContent.locator('[data-prediction]').inputValue(), '10');
+    await topicContent.locator('#detailclose').click();
+    await topicContent.waitFor({state:'hidden'});
     await page.locator('#main > #lessonview').waitFor({state:'attached'});
     assert.equal(await topicCard.evaluate(el => document.activeElement === el), true);
+    assert.equal(await topicCard.getAttribute('aria-expanded'), 'false');
     assert.equal(new URL(page.url()).hash, '#topics');
   }
 
