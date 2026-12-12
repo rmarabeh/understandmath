@@ -14,8 +14,8 @@
     "ar": "الدائرة"
   },
   "question": {
-    "en": "What is π, and why is the area of a circle $πr^2$?",
-    "ar": "ما العدد π؟ ولماذا تساوي مساحة الدائرة $πr^2$؟"
+    "en": "How many diameters fit along the circumference of a circle?",
+    "ar": "كم قطرًا يتّسع له محيط الدائرة؟"
   },
   "objectives": [
     {
@@ -173,65 +173,8 @@
       }
     },
     {
-      "t": "visual",
-      "kind": "circlearea",
-      "n": 16,
-      "dur": 3200,
-      "caption": {
-        "en": "Cut a circle into thin slices and line them up alternately. They form almost a rectangle: height $r$, width half the circumference $πr$. So the area is $πr × r = πr^2$.",
-        "ar": "قطّع الدائرة إلى شرائح رفيعة ورتّبها بالتناوب. تكوّن مستطيلاً تقريباً: ارتفاعه $r$ وعرضه نصف المحيط $πr$. إذن المساحة $πr × r = πr^2$."
-      }
-    },
-    {
       "t": "eq",
       "tex": "C = 2πr        A = πr²"
-    },
-    {
-      "t": "why",
-      "text": {
-        "en": "Cut a circle into many thin slices like a pizza and lay them alternately point-up and point-down. They form a shape close to a rectangle whose height is $r$ and whose length is half the circumference, $πr$. The more slices, the closer to a rectangle, so the area is $πr × r = πr^2$.",
-        "ar": "قسّم الدائرة إلى قطاعات رفيعة كثيرة مثل البيتزا، ورتّبها بالتناوب رأساً إلى أعلى ورأساً إلى أسفل. تكوّن شكلاً قريباً من مستطيل ارتفاعه $r$ وطوله نصف المحيط، أي $πr$. وكلما زادت القطاعات اقترب الشكل من المستطيل، لذا فالمساحة $πr × r = πr^2$."
-      }
-    },
-    {
-      "t": "example",
-      "title": {
-        "en": "A circular garden of radius 5 m",
-        "ar": "حديقة دائرية نصف قطرها ٥ أمتار"
-      },
-      "steps": [
-        {
-          "en": "Fence needed: $C = 2π × 5 ≈ 31.4$ m.",
-          "ar": "طول السياج: $C = 2π × 5 ≈ 31.4$ متراً."
-        },
-        {
-          "en": "Grass area: $A = π × 5^2 ≈ 78.5$ m².",
-          "ar": "مساحة العشب: $A = π × 5^2 ≈ 78.5$ م²."
-        }
-      ]
-    },
-    {
-      "t": "visual",
-      "kind": "garden-circle",
-      "caption": {
-        "en": "The radius crosses the grass from the centre to the edge. Use the filled region for grass area and the circular outline for fencing.",
-        "ar": "يمتد نصف القطر عبر العشب من المركز إلى الحافة. تمثّل المنطقة الملوّنة مساحة العشب، وتمثّل الحافة الدائرية طول السياج."
-      }
-    },
-    {
-      "t": "mistake",
-      "wrong": {
-        "en": "Doubling the radius doubles the area.",
-        "ar": "مضاعفة نصف القطر تضاعف المساحة."
-      },
-      "right": {
-        "en": "It multiplies the area by 4.",
-        "ar": "إنها تضرب المساحة في ٤."
-      },
-      "why": {
-        "en": "Area grows with $r^2$: $π(2r)^2 = 4πr^2$.",
-        "ar": "المساحة تتناسب مع $r^2$: $π(2r)^2 = 4πr^2$."
-      }
     },
     {
       "t": "apply",
@@ -314,6 +257,46 @@
       "text": {
         "en": "Each color contains half of the original sectors, so the arcs of each color add up to half the circumference: $C ÷ 2 = πr$. After rearranging, the arcs make the top and bottom edges. As the sectors get thinner, those edges straighten and the height approaches the radius $r$. The same pieces still cover the same area. For $r = 4$ cm the limiting rectangle is $4$ cm by $4π$ cm, so the area is $16π$ cm².",
         "ar": "كل لون يضم نصف القطاعات الأصلية، لذا يساوي مجموع أطوال أقواس كل لون نصف المحيط: $C ÷ 2 = πr$. بعد الترتيب تشكّل الأقواس الحافتين العليا والسفلى. وكلما صغرت القطاعات استقامت الحافتان واقترب الارتفاع من نصف القطر $r$. تغطّي القطع نفسها المساحة نفسها. فإذا كان $r = 4$ سم، يقترب الشكل من مستطيل بُعداه $4$ سم و$4π$ سم، فتكون المساحة $16π$ سم²."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "A circular garden of radius 5 m",
+        "ar": "حديقة دائرية نصف قطرها ٥ أمتار"
+      },
+      "steps": [
+        {
+          "en": "Fence needed: $C = 2π × 5 ≈ 31.4$ m.",
+          "ar": "طول السياج: $C = 2π × 5 ≈ 31.4$ متراً."
+        },
+        {
+          "en": "Grass area: $A = π × 5^2 ≈ 78.5$ m².",
+          "ar": "مساحة العشب: $A = π × 5^2 ≈ 78.5$ م²."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "garden-circle",
+      "caption": {
+        "en": "The radius crosses the grass from the centre to the edge. Use the filled region for grass area and the circular outline for fencing.",
+        "ar": "يمتد نصف القطر عبر العشب من المركز إلى الحافة. تمثّل المنطقة الملوّنة مساحة العشب، وتمثّل الحافة الدائرية طول السياج."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Doubling the radius doubles the area.",
+        "ar": "مضاعفة نصف القطر تضاعف المساحة."
+      },
+      "right": {
+        "en": "It multiplies the area by 4.",
+        "ar": "إنها تضرب المساحة في ٤."
+      },
+      "why": {
+        "en": "Area grows with $r^2$: $π(2r)^2 = 4πr^2$.",
+        "ar": "المساحة تتناسب مع $r^2$: $π(2r)^2 = 4πr^2$."
       }
     },
     {

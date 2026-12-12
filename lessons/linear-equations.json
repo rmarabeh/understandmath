@@ -16,234 +16,40 @@
     "ar": "المعادلات الخطية"
   },
   "question": {
-    "en": "A phone plan charges a fixed fee plus a price for every minute. How can one equation describe every possible bill, and tell us how many minutes were used?",
-    "ar": "باقة هاتف تتقاضى رسماً ثابتاً وسعراً لكل دقيقة. كيف يمكن لمعادلة واحدة أن تصف كل فاتورة ممكنة، وأن تخبرنا بعدد الدقائق المستهلكة؟"
+    "en": "Two identical bags and 3 coins balance 11 coins. How many coins are in each bag?",
+    "ar": "يتوازن كيسان متماثلان و٣ عملات مع ١١ عملة. كم عملة في كل كيس؟"
   },
   "objectives": [
     {
-      "en": "Build a linear model from a real situation and explain what the slope and the intercept mean.",
-      "ar": "بناء نموذج خطي من موقف واقعي وتفسير معنى الميل والمقطع."
+      "en": "Identify the unknown and write an equation for it.",
+      "ar": "حدّد المجهول واكتب معادلة لإيجاده."
     },
     {
-      "en": "Write the model as $y = mx + b$, fill in a table and draw its straight-line graph.",
-      "ar": "كتابة النموذج على الصورة $y = mx + b$، وملء جدول قيمه ورسم خطه المستقيم."
+      "en": "Solve by doing the same operation to both sides and check by substitution.",
+      "ar": "حلّ المعادلة بإجراء العملية نفسها على الطرفين، وتحقّق بالتعويض."
     },
     {
-      "en": "Solve linear equations to answer questions about the model, and justify every step.",
-      "ar": "حل المعادلات الخطية للإجابة عن أسئلة حول النموذج، وتبرير كل خطوة."
+      "en": "Read the solution as the x-coordinate where the two sides’ graphs intersect.",
+      "ar": "اقرأ الحل على الرسم من الإحداثي الأفقي لنقطة تقاطع منحنيَي الطرفين."
     }
   ],
   "blocks": [
     {
       "t": "h",
       "text": {
-        "en": "1. Start with a real situation",
-        "ar": "١. لنبدأ بموقف من الواقع"
+        "en": "Start with a real situation",
+        "ar": "لنبدأ بموقف من الواقع"
       }
     },
     {
       "t": "model",
       "title": {
-        "en": "A mobile phone plan",
-        "ar": "باقة هاتف محمول"
+        "en": "A balance with two identical bags",
+        "ar": "ميزان وكيسان متماثلان"
       },
       "text": {
-        "en": "A company charges a **fixed fee of 15 per month**, which you pay even if you make no calls at all, plus **0.25 for every minute** of calls. How much is the bill for 0, 10, 20, … minutes?",
-        "ar": "تتقاضى شركة **رسماً ثابتاً قدره ١٥ شهرياً** تدفعه حتى لو لم تُجرِ أي مكالمة، إضافة إلى **٠٫٢٥ عن كل دقيقة** اتصال. كم تكون الفاتورة عند ٠ و١٠ و٢٠ … دقيقة؟"
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "📱",
-          "label": {
-            "en": "Monthly fee",
-            "ar": "الرسم الشهري"
-          },
-          "value": "15"
-        },
-        {
-          "icon": "⏱️",
-          "label": {
-            "en": "For each minute",
-            "ar": "لكل دقيقة"
-          },
-          "value": "+0.25"
-        },
-        {
-          "icon": "🧾",
-          "label": {
-            "en": "Total bill",
-            "ar": "الفاتورة"
-          },
-          "value": "15 + 0.25x"
-        }
-      ],
-      "caption": {
-        "en": "Monthly fee (15), For each minute (+0.25), Total bill (15 + 0.25x).",
-        "ar": "الرسم الشهري (15)، لكل دقيقة (+0.25)، الفاتورة (15 + 0.25x)."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "chart",
-      "max": 30,
-      "items": [
-        {
-          "label": {
-            "en": "0 min",
-            "ar": "٠ دقيقة"
-          },
-          "value": 15
-        },
-        {
-          "label": {
-            "en": "20 min",
-            "ar": "٢٠ دقيقة"
-          },
-          "value": 20
-        },
-        {
-          "label": {
-            "en": "40 min",
-            "ar": "٤٠ دقيقة"
-          },
-          "value": 25
-        },
-        {
-          "label": {
-            "en": "60 min",
-            "ar": "٦٠ دقيقة"
-          },
-          "value": 30
-        }
-      ],
-      "caption": {
-        "en": "The bar never starts at zero (the fixed fee is 15) and every 20 minutes adds the same 5.",
-        "ar": "العمود لا يبدأ من الصفر أبداً (الرسم الثابت ١٥)، وكل ٢٠ دقيقة تضيف المقدار نفسه ٥."
-      }
-    },
-    {
-      "t": "table",
-      "head": [
-        {
-          "en": "Minutes $x$",
-          "ar": "الدقائق $x$"
-        },
-        {
-          "en": "Calculation",
-          "ar": "الحساب"
-        },
-        {
-          "en": "Bill $y$",
-          "ar": "الفاتورة $y$"
-        },
-        {
-          "en": "Change",
-          "ar": "التغيّر"
-        }
-      ],
-      "rows": [
-        [
-          "0",
-          "$15 + 0.25 × 0$",
-          "15",
-          "—"
-        ],
-        [
-          "10",
-          "$15 + 0.25 × 10$",
-          "17.5",
-          "+2.5"
-        ],
-        [
-          "20",
-          "$15 + 0.25 × 20$",
-          "20",
-          "+2.5"
-        ],
-        [
-          "30",
-          "$15 + 0.25 × 30$",
-          "22.5",
-          "+2.5"
-        ],
-        [
-          "40",
-          "$15 + 0.25 × 40$",
-          "25",
-          "+2.5"
-        ]
-      ],
-      "caption": {
-        "en": "Every extra 10 minutes adds exactly the same amount.",
-        "ar": "كل ١٠ دقائق إضافية تضيف المقدار نفسه تماماً."
-      }
-    },
-    {
-      "t": "p",
-      "text": {
-        "en": "Look at the last column. Each equal step in minutes adds the **same** amount to the bill. A relationship with this property, a constant rate of change, is called **linear**. Notice also the first row: with 0 minutes you still pay 15. That is the starting value.",
-        "ar": "انظر إلى العمود الأخير. كل خطوة متساوية في الدقائق تضيف المقدار **نفسه** إلى الفاتورة. والعلاقة التي لها هذه الخاصية، أي معدل تغيّر ثابت، تُسمى **علاقة خطية**. ولاحظ أيضاً الصف الأول: عند ٠ دقيقة تدفع ١٥ مع ذلك، وهذه هي القيمة الابتدائية."
-      }
-    },
-    {
-      "t": "h",
-      "text": {
-        "en": "2. Two numbers describe the whole plan",
-        "ar": "٢. عددان يصفان الباقة كلها"
-      }
-    },
-    {
-      "t": "p",
-      "text": {
-        "en": "**The intercept $b$ (starting value).** When $x = 0$, the bill is 15. On the graph this is the point where the line crosses the vertical axis, so it is called the **y-intercept**. Here it is also the **minimum** bill, because you cannot use fewer than 0 minutes.",
-        "ar": "**المقطع $b$ (القيمة الابتدائية).** عندما $x = 0$ تكون الفاتورة ١٥. وعلى الرسم البياني هذه هي النقطة التي يقطع فيها المستقيم المحور الرأسي، لذا يُسمى **المقطع الصادي**. وهو هنا أيضاً **أقل** فاتورة ممكنة، لأنك لا تستطيع استهلاك أقل من ٠ دقيقة."
-      }
-    },
-    {
-      "t": "p",
-      "text": {
-        "en": "**The slope $m$ (rate of change).** Each minute adds 0.25. On the graph, going 10 minutes to the right (the *run*) makes the line rise by 2.5 (the *rise*). Slope = rise ÷ run = $[[2.5|10]] = 0.25$ per minute. The slope is the **increment** for one unit of $x$.",
-        "ar": "**الميل $m$ (معدل التغيّر).** كل دقيقة تضيف ٠٫٢٥. وعلى الرسم البياني، التحرك ١٠ دقائق إلى اليمين (*الامتداد*) يجعل المستقيم يرتفع ٢٫٥ (*الارتفاع*). الميل = الارتفاع ÷ الامتداد $= [[2.5|10]] = 0.25$ لكل دقيقة. فالميل هو **الزيادة** المقابلة لوحدة واحدة من $x$."
-      }
-    },
-    {
-      "t": "eq",
-      "tex": "y  =  0.25 x  +  15        bill = (price per minute) × (minutes) + (fixed fee)"
-    },
-    {
-      "t": "widget",
-      "w": "plan"
-    },
-    {
-      "t": "def",
-      "text": {
-        "en": "A **linear model** has the form $y = mx + b$. The **slope** $m$ is the change in $y$ for each increase of 1 in $x$. The **y-intercept** $b$ is the value of $y$ when $x = 0$. Its graph is always a straight line.",
-        "ar": "**النموذج الخطي** على الصورة $y = mx + b$. **الميل** $m$ هو التغيّر في $y$ عند زيادة $x$ بمقدار ١، و**المقطع الصادي** $b$ هو قيمة $y$ عندما $x = 0$. ومنحناه دائماً خط مستقيم."
-      }
-    },
-    {
-      "t": "why",
-      "text": {
-        "en": "Why a straight line? Start at the point $(0, b)$. Every step of 1 to the right raises the graph by the same amount $m$. Points that climb by equal amounts for equal steps all lie on one straight line, like stairs with identical steps. If the rate changed, for example cheaper minutes after the first hour, the graph would bend and the model would no longer be linear.",
-        "ar": "لماذا خط مستقيم؟ ابدأ من النقطة $(0, b)$. كل خطوة بمقدار ١ إلى اليمين ترفع المنحنى بالمقدار نفسه $m$. والنقاط التي ترتفع بمقادير متساوية لخطوات متساوية تقع كلها على خط مستقيم واحد، مثل درج درجاته متطابقة. ولو تغيّر المعدل، كأن تصبح الدقائق أرخص بعد الساعة الأولى، لانحنى الرسم ولم يعد النموذج خطياً."
-      }
-    },
-    {
-      "t": "h",
-      "text": {
-        "en": "3. Asking a question: solving the equation",
-        "ar": "٣. طرح سؤال: حل المعادلة"
-      }
-    },
-    {
-      "t": "p",
-      "text": {
-        "en": "Your bill this month was 40. How many minutes did you use? Now $y$ is known and $x$ is unknown, so we must solve $0.25x + 15 = 40$. This is a **linear equation**. Think of it as a balance: both sides weigh the same, and whatever we do to one side we must do to the other.",
-        "ar": "كانت فاتورتك هذا الشهر ٤٠. كم دقيقة استهلكت؟ الآن $y$ معلومة و $x$ مجهولة، فعلينا حل المعادلة $0.25x + 15 = 40$. هذه **معادلة خطية**. تخيّلها ميزاناً: الطرفان متساويان في الوزن، وأي عملية نجريها على طرف يجب أن نجريها على الآخر."
+        "en": "Let $x$ be the number of coins in one bag. Put two bags and three loose coins on the left pan, and eleven loose coins on the right. The balanced pans give $2x+3=11$.",
+        "ar": "ليكن $x$ عدد العملات في الكيس الواحد. في الكفّة اليسرى كيسان وثلاث عملات، وفي اليمنى إحدى عشرة عملة. يعبّر توازن الكفّتين عن المعادلة $2x+3=11$."
       }
     },
     {
@@ -283,30 +89,37 @@
     {
       "t": "example",
       "title": {
-        "en": "Solve $0.25x + 15 = 40$, and read the meaning of each step",
-        "ar": "حل المعادلة $0.25x + 15 = 40$، واقرأ معنى كل خطوة"
+        "en": "Find the number of coins in one bag",
+        "ar": "أوجد عدد العملات في الكيس الواحد"
       },
       "steps": [
         {
-          "en": "Subtract the fixed fee from both sides: $0.25x = 40 − 15 = 25$. Meaning: 25 of the bill was caused by the minutes.",
-          "ar": "اطرح الرسم الثابت من الطرفين: $0.25x = 40 − 15 = 25$. المعنى: ٢٥ من الفاتورة سببها الدقائق."
+          "en": "Remove 3 loose coins from each pan. The new equation is $2x=8$.",
+          "ar": "أزل ٣ عملات من كل كفّة. تصبح المعادلة $2x=8$."
         },
         {
-          "en": "Divide both sides by the price per minute: $x = [[25|0.25]] = 100$. Meaning: 25 buys 100 minutes at 0.25 each.",
-          "ar": "اقسم الطرفين على سعر الدقيقة: $x = [[25|0.25]] = 100$. المعنى: مبلغ ٢٥ يشتري ١٠٠ دقيقة بسعر ٠٫٢٥ للدقيقة."
+          "en": "Divide both sides by 2. One bag has $x=4$ coins.",
+          "ar": "اقسم الطرفين على ٢. في الكيس الواحد $x=4$ عملات."
         },
         {
-          "en": "Check in the model: $0.25 × 100 + 15 = 40$ ✓. On the graph, 100 minutes is where the line reaches the height 40.",
-          "ar": "تحقّق في النموذج: $0.25 × 100 + 15 = 40$ ✓. وعلى الرسم، ١٠٠ دقيقة هي حيث يصل المستقيم إلى الارتفاع ٤٠."
+          "en": "Substitute back: $2×4+3=11$. The two sides are equal.",
+          "ar": "عوّض في المعادلة الأصلية: $2×4+3=11$. الطرفان متساويان."
         }
       ],
       "stepDiagram": true
     },
     {
+      "t": "h",
+      "text": {
+        "en": "See the same solution on a graph",
+        "ar": "شاهد الحل نفسه على الرسم"
+      }
+    },
+    {
       "t": "p",
       "text": {
-        "en": "To solve by graphing, draw each side of the equation as its own graph. The graphs intersect where the two sides have the same value. In the phone example, $y = 0.25x + 15$ and $y = 40$ meet at $(100, 40)$. The horizontal coordinate $x = 100$ answers how many minutes you used, and the vertical coordinate gives the shared bill amount, 40. Try changing the two lines below.",
-        "ar": "لحلّ المعادلة بالرسم، ارسم كل طرف على حدة. يتقاطع الرسمان عندما تكون للطرفين القيمة نفسها. في مثال الهاتف، يلتقي المستقيمان $y = 0.25x + 15$ و$y = 40$ عند $(100, 40)$. الإحداثي الأفقي $x = 100$ هو عدد الدقائق المطلوبة، والإحداثي الرأسي ٤٠ هو قيمة الفاتورة المشتركة. جرّب تغيير المستقيمين أدناه."
+        "en": "Draw $y=2x+3$ and $y=11$. Each line shows the value of one side of the equation. At their intersection, both sides have the same value for the same $x$.",
+        "ar": "ارسم $y=2x+3$ و$y=11$. يمثّل كل مستقيم قيمة أحد طرفَي المعادلة. عند التقاطع يتساوى الطرفان عند القيمة نفسها لـ$x$."
       }
     },
     {
@@ -314,51 +127,47 @@
       "kind": "fn",
       "xr": [
         0,
-        160
+        7
       ],
       "yr": [
         0,
-        60
+        17
       ],
-      "xstep": 20,
-      "ystep": 10,
+      "xstep": 1,
+      "ystep": 2,
       "curves": [
         {
-          "f": "0.25*x+15",
+          "f": "2*x+3",
           "color": "#2563eb",
-          "label": "y = 0.25x + 15",
-          "lx": 132
+          "label": "y = 2x + 3",
+          "lx": 5.5
         },
         {
-          "f": "40",
+          "f": "11",
           "color": "#b45309",
-          "label": "y = 40",
-          "lx": 43,
+          "label": "y = 11",
+          "lx": 1,
           "dash": true
         }
       ],
       "vlines": [
         {
-          "x": 100,
+          "x": 4,
           "color": "#0d9488"
         }
       ],
       "points": [
         {
-          "x": 100,
-          "y": 40,
-          "label": "(100, 40)",
-          "dy": 24
+          "x": 4,
+          "y": 11,
+          "label": "(4, 11)",
+          "dy": -15
         }
       ],
       "caption": {
-        "en": "The two sides are equal when $x = 100$. At $x = 80$ the left side is 35, so the points at that input have different heights.",
-        "ar": "يتساوى طرفا المعادلة عند $x = 100$. وعند $x = 80$ يساوي الطرف الأيسر ٣٥، ولذلك تكون النقطتان عند هذا المدخل على ارتفاعين مختلفين."
+        "en": "The two graphs meet at $(4,11)$. The x-coordinate, 4, is the solution.",
+        "ar": "يلتقي الرسمان عند النقطة $(4,11)$. الإحداثي الأفقي ٤ هو حل المعادلة."
       }
-    },
-    {
-      "t": "widget",
-      "w": "linear"
     },
     {
       "t": "def",
@@ -377,35 +186,6 @@
         "en": "If two quantities are equal, they stay equal after we add, subtract, multiply or divide both by the same number (never dividing by 0). These are the properties of equality. Each step gives a simpler equation with exactly the same solution, until $x$ stands alone. \"Moving a term to the other side and changing its sign\" is only a shortcut for subtracting it from both sides.",
         "ar": "إذا تساوت كميتان فإنهما تبقيان متساويتين بعد أن نجمع إليهما العدد نفسه أو نطرحه منهما أو نضربهما فيه أو نقسمهما عليه (دون القسمة على الصفر أبداً). هذه خصائص المساواة. وكل خطوة تعطي معادلة أبسط لها الحل نفسه تماماً، حتى يبقى $x$ وحده. و«نقل الحد إلى الطرف الآخر مع تغيير إشارته» مجرد اختصار لطرحه من الطرفين."
       }
-    },
-    {
-      "t": "h",
-      "text": {
-        "en": "4. Comparing two models",
-        "ar": "٤. المقارنة بين نموذجين"
-      }
-    },
-    {
-      "t": "example",
-      "title": {
-        "en": "Which plan is cheaper?",
-        "ar": "أي الباقتين أرخص؟"
-      },
-      "steps": [
-        {
-          "en": "Plan A: $y = 0.25x + 15$. Plan B has no fixed fee but costs 0.40 per minute: $y = 0.40x$.",
-          "ar": "الباقة أ: $y = 0.25x + 15$. والباقة ب بلا رسم ثابت لكنها تكلف ٠٫٤٠ للدقيقة: $y = 0.40x$."
-        },
-        {
-          "en": "They cost the same when $0.25x + 15 = 0.40x$. Subtract $0.25x$: $15 = 0.15x$, so $x = 100$ minutes.",
-          "ar": "تتساوى التكلفتان عندما $0.25x + 15 = 0.40x$. نطرح $0.25x$: $15 = 0.15x$، إذن $x = 100$ دقيقة."
-        },
-        {
-          "en": "Below 100 minutes, B is cheaper (no fixed fee); above 100, A is cheaper (lower slope). On a graph, the two lines cross at $x = 100$.",
-          "ar": "أقل من ١٠٠ دقيقة تكون ب أرخص (لا رسم ثابت)، وأكثر من ١٠٠ تكون أ أرخص (ميلها أصغر). وعلى الرسم يتقاطع المستقيمان عند $x = 100$."
-        }
-      ],
-      "stepDiagram": true
     },
     {
       "t": "example",
@@ -439,31 +219,16 @@
     {
       "t": "mistake",
       "wrong": {
-        "en": "The plan is $y = 15x + 0.25$.",
-        "ar": "الباقة هي $y = 15x + 0.25$."
+        "en": "$2x+3=11 ⇒ 2x=11$",
+        "ar": "$2x+3=11 ⇒ 2x=11$"
       },
       "right": {
-        "en": "$y = 0.25x + 15$: the number multiplying $x$ is the rate, the number added is the fixed fee.",
-        "ar": "$y = 0.25x + 15$: العدد المضروب في $x$ هو المعدل، والعدد المضاف هو الرسم الثابت."
+        "en": "$2x+3=11 ⇒ 2x=8$",
+        "ar": "$2x+3=11 ⇒ 2x=8$"
       },
       "why": {
-        "en": "Ask: which number changes the bill **per minute**? That one is the slope. Check with $x = 0$: the bill must equal the fixed fee.",
-        "ar": "اسأل: أي عدد يغيّر الفاتورة **لكل دقيقة**؟ ذلك هو الميل. وتحقّق بـ $x = 0$: يجب أن تساوي الفاتورة الرسم الثابت."
-      }
-    },
-    {
-      "t": "mistake",
-      "wrong": {
-        "en": "$0.25x + 15 = 40 ⇒ 0.25x = 55$",
-        "ar": "$0.25x + 15 = 40 ⇒ 0.25x = 55$"
-      },
-      "right": {
-        "en": "$0.25x = 40 − 15 = 25$",
-        "ar": "$0.25x = 40 − 15 = 25$"
-      },
-      "why": {
-        "en": "To remove $+15$ from the left side we **subtract** 15 from both sides. Adding it would unbalance the scale.",
-        "ar": "لإزالة $+15$ من الطرف الأيسر **نطرح** ١٥ من الطرفين، أما إضافتها فتُخل بالتوازن."
+        "en": "Subtract 3 from both sides to keep them equal.",
+        "ar": "اطرح ٣ من الطرفين حتى يبقيا متساويين."
       }
     },
     {
@@ -480,41 +245,6 @@
         "en": "Dividing a side by 2 divides **every** term on that side by 2.",
         "ar": "قسمة طرف على ٢ تعني قسمة **كل** حد فيه على ٢."
       }
-    },
-    {
-      "t": "apply",
-      "items": [
-        {
-          "title": {
-            "en": "Taxi and delivery fares",
-            "ar": "أجرة سيارات الأجرة والتوصيل"
-          },
-          "text": {
-            "en": "A start fee (intercept) plus a price per km (slope): $y = 2.5x + 10$.",
-            "ar": "رسم بداية (المقطع) مع سعر لكل كيلومتر (الميل): $y = 2.5x + 10$."
-          }
-        },
-        {
-          "title": {
-            "en": "Electricity and water bills",
-            "ar": "فواتير الكهرباء والماء"
-          },
-          "text": {
-            "en": "A fixed service charge plus a price per unit consumed: the same model as the phone plan.",
-            "ar": "رسم خدمة ثابت مع سعر لكل وحدة مستهلكة: النموذج نفسه الذي في باقة الهاتف."
-          }
-        },
-        {
-          "title": {
-            "en": "Temperature scales",
-            "ar": "مقاييس درجة الحرارة"
-          },
-          "text": {
-            "en": "$F = 1.8C + 32$: 32 is the intercept (0 °C), 1.8 is the slope; solving for $C$ converts back.",
-            "ar": "$F = 1.8C + 32$: العدد ٣٢ هو المقطع (عند ٠ مئوية)، و١٫٨ هو الميل؛ وحلها لإيجاد $C$ يحوّل رجوعاً."
-          }
-        }
-      ]
     },
     {
       "t": "history",
@@ -539,24 +269,6 @@
     {
       "t": "mcq",
       "q": {
-        "en": "A gym charges a joining fee of 50 plus 20 per month. Which model gives the total cost $y$ after $x$ months?",
-        "ar": "يتقاضى نادٍ رياضي رسم اشتراك قدره ٥٠ و٢٠ شهرياً. أي نموذج يعطي التكلفة الكلية $y$ بعد $x$ شهراً؟"
-      },
-      "options": [
-        "$y = 20x + 50$",
-        "$y = 50x + 20$",
-        "$y = 70x$",
-        "$y = 20x − 50$"
-      ],
-      "answer": 0,
-      "explain": {
-        "en": "The monthly price is the rate (slope 20); the joining fee is paid once at the start (intercept 50).",
-        "ar": "السعر الشهري هو المعدل (الميل ٢٠)، ورسم الاشتراك يُدفع مرة واحدة في البداية (المقطع ٥٠)."
-      }
-    },
-    {
-      "t": "mcq",
-      "q": {
         "en": "Solve $5x − 7 = 18$.",
         "ar": "حل المعادلة $5x − 7 = 18$."
       },
@@ -570,19 +282,6 @@
       "explain": {
         "en": "Add 7 to both sides: $5x = 25$. Divide by 5: $x = 5$. (2.2 comes from subtracting 7 instead of adding it.)",
         "ar": "أضف ٧ إلى الطرفين: $5x = 25$. اقسم على ٥: $x = 5$. (أما ٢٫٢ فناتجة عن طرح ٧ بدلاً من إضافتها.)"
-      }
-    },
-    {
-      "t": "num",
-      "q": {
-        "en": "With the plan $y = 0.25x + 15$, the bill was 32.50. How many minutes were used?",
-        "ar": "مع الباقة $y = 0.25x + 15$ كانت الفاتورة ٣٢٫٥٠. كم دقيقة استُهلكت؟"
-      },
-      "answer": 70,
-      "tol": 0,
-      "solution": {
-        "en": "$0.25x = 32.5 − 15 = 17.5$, so $x = [[17.5|0.25]] = 70$ minutes.",
-        "ar": "$0.25x = 32.5 − 15 = 17.5$، إذن $x = [[17.5|0.25]] = 70$ دقيقة."
       }
     },
     {
@@ -602,16 +301,12 @@
       "t": "summary",
       "items": [
         {
-          "en": "A linear model has a **constant rate of change**: equal steps in $x$ give equal changes in $y$.",
-          "ar": "للنموذج الخطي **معدل تغيّر ثابت**: الخطوات المتساوية في $x$ تعطي تغيّرات متساوية في $y$."
+          "en": "The solution makes both sides equal. Check by substituting it into the original equation.",
+          "ar": "الحل يجعل الطرفين متساويين. تحقّق منه بالتعويض في المعادلة الأصلية."
         },
         {
-          "en": "In $y = mx + b$: $b$ is the starting value (y-intercept), $m$ is the increase per unit (slope).",
-          "ar": "في $y = mx + b$: $b$ هو القيمة الابتدائية (المقطع الصادي)، و $m$ هو الزيادة لكل وحدة (الميل)."
-        },
-        {
-          "en": "To answer \"which $x$ gives this $y$?\", solve the equation by doing the same to both sides, then check in the model.",
-          "ar": "للإجابة عن سؤال «أي قيمة لـ $x$ تعطي هذه القيمة لـ $y$؟» حل المعادلة بإجراء العملية نفسها على الطرفين، ثم تحقّق في النموذج."
+          "en": "Apply the same reversible operation to each side to isolate the unknown.",
+          "ar": "أجرِ العملية نفسها القابلة للعكس على الطرفين حتى تعزل المجهول."
         }
       ]
     }

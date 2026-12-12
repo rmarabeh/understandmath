@@ -76,6 +76,20 @@ try {
     }
   }
 
+  for (const [lang, prompt, answer] of [
+    ['ar', /كيسان متماثلان/, /في كل كيس ٤ عملات/],
+    ['en', /Two identical bags/, /Each bag contains 4 coins/]
+  ]) {
+    await page.goto(`${origin}/${lang}/lessons/linear-equations.html`);
+    const opening = page.locator('.lesson .bigq');
+    assert.match(await opening.innerText(), prompt);
+    assert.equal(await page.locator('.lesson .concept-prediction .concept-question').count(), 0);
+    await page.locator('[data-prediction]').fill('4');
+    await page.locator('[data-concept-submit="prediction"]').click();
+    assert.match(await page.locator('[data-concept-answer="prediction"]').innerText(), answer);
+    assert.match(await page.locator('.lesson svg[aria-label]').allTextContents().then(parts => parts.join(' ')), /2x/);
+  }
+
   await page.goto(`${origin}/ar/lessons/fractions.html`);
   await page.locator('#lessontitle').waitFor();
   assert.equal(await page.locator('html').getAttribute('lang'), 'ar');
@@ -135,6 +149,41 @@ try {
     assert.equal(await topicCard.evaluate(el => document.activeElement === el), true);
     assert.equal(new URL(page.url()).hash, '#topics');
   }
+
+  for (const lang of ['ar', 'en']) {
+    await page.setViewportSize({width: 320, height: 850});
+    for (const [slug, type, values] of [
+      ['unit-conversion', 'cat', ['length', 'mass', 'volume', 'time', 'data', 'currency', 'temp']],
+      ['inequalities', 'type', ['linear', 'and', 'or', 'absolute', 'quadratic', 'rational']]
+    ]) {
+      await page.goto(`${origin}/${lang}/lessons/${slug}.html`);
+      for (const value of values) {
+        const tab = page.locator(`[data-act="${type}"][data-v="${value}"]`);
+        const group = tab.locator('..');
+        const tabRect = await tab.boundingBox(), groupRect = await group.boundingBox();
+        assert.ok(tabRect.x >= groupRect.x && tabRect.x + tabRect.width <= groupRect.x + groupRect.width + 1);
+        await tab.click();
+        assert.equal(await tab.getAttribute('aria-pressed'), 'true');
+      }
+    }
+    await page.goto(`${origin}/${lang}/lessons/sequences-recursion.html`);
+    const grouped = page.locator('[data-quiz="sequences-recursion:36"]');
+    await grouped.locator('input').fill(lang === 'ar' ? '١٬٠٢٣' : '1,023');
+    await grouped.locator('[data-check]').click();
+    await grouped.locator('.feedback.ok').waitFor();
+    await page.goto(`${origin}/${lang}/lessons/percentages.html`);
+    const percent = page.locator('[data-quiz="percentages:37"]');
+    await percent.locator('input').fill(lang === 'ar' ? '٢٥٪' : '25%');
+    await percent.locator('[data-check]').click();
+    await percent.locator('.feedback.ok').waitFor();
+    await page.reload();
+    await percent.locator('.feedback.ok').waitFor();
+    await page.locator('[data-quiz="percentages:36"] input').fill('75%');
+    await page.locator('[data-quiz="percentages:36"] [data-check]').click();
+    await page.locator('[data-quiz="percentages:36"] .feedback.no').waitFor();
+  }
+  assert.equal(await page.evaluate(() => parseNumber('1,25')), 1.25);
+  assert.equal(await page.evaluate(() => parseNumber('3/8')), 0.375);
 
   await page.goto(`${origin}/en/lessons/derivatives.html`);
   const formal = page.locator('.deeper-lesson');

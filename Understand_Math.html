@@ -275,9 +275,8 @@ details.proof ol{margin:10px 0 0}
 .widget{margin:18px 0}
 .widget svg{width:100%;display:block;max-height:300px}
 .wctl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
-.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg{display:inline-flex;flex-wrap:wrap;max-width:100%;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .seg button{border:0;background:var(--card);padding:8px 12px;font-size:14px}
-.wave-angle-picks .seg,.concept-example-controls .seg{flex-wrap:wrap}
 .seg button[aria-pressed=true]{background:var(--btn);color:#fff}
 .steps{font-family:"Cambria Math",Georgia,serif;text-align:center;font-size:18px;line-height:2}
 @media(max-width:700px){.applist,.opts,.wrongright{grid-template-columns:1fr}.lesson p,.lesson li{font-size:16px}}
@@ -1533,14 +1532,31 @@ function optionOrder(key, n) {
   for (let i = n - 1; i > 0; i--) { h = Math.imul(h ^ (h >>> 15), 2246822507) >>> 0; const j = h % (i + 1); [idx[i], idx[j]] = [idx[j], idx[i]]; }
   return idx;
 }
-/** Read a typed number, accepting Arabic-Indic digits, the Arabic decimal sign and a Unicode minus. */
-function parseNumber(raw) {
-  const s = String(raw).trim().replace(/[٠-٩]/g, d => '٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[٫,]/g, '.').replace(/[−–]/g, '-').replace(/\s/g, '');
-  if (!/^-?\d*\.?\d+(e-?\d+)?$/i.test(s)) {
-    const m = s.match(/^(-?\d+)\/(\d+)$/);            // also accept a fraction such as 3/8
-    return m && +m[2] !== 0 ? +m[1] / +m[2] : NaN;
+/** Read a quiz answer, keeping percentage points distinct from plain quantities. */
+function parseNumber(raw, unit) {
+  let s = String(raw).trim()
+    .replace(/[٠-٩۰-۹]/g, digit => '٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹'.indexOf(digit) % 10)
+    .replace(/[−–]/g, '-')
+    .replace(/\s/g, '');
+  if (/[%٪]$/.test(s)) {
+    if (unit !== 'percent') return NaN;
+    s = s.slice(0, -1);
   }
-  return parseFloat(s);
+  // A comma in complete groups of three is a thousands separator. Otherwise it can be a decimal comma.
+  if (/^[+-]?[1-9]\d{0,2}(?:,\d{3})+(?:[.٫]\d+)?(?:e[+-]?\d+)?$/i.test(s)) {
+    s = s.replace(/,/g, '');
+  }
+  if (/^[+-]?\d{1,3}(?:٬\d{3})+(?:[.,٫]\d+)?(?:e[+-]?\d+)?$/i.test(s)) {
+    s = s.replace(/٬/g, '');
+  }
+  s = s.replace(/[٫,]/g, '.');
+  if (/^[+-]?\d*\.?\d+(?:e[+-]?\d+)?$/i.test(s)) return Number(s);
+  const fraction = s.match(/^([+-]?\d+)\/(\d+)$/);
+  return fraction && Number(fraction[2]) !== 0 ? Number(fraction[1]) / Number(fraction[2]) : NaN;
+}
+
+function numericQuizCorrect(block, value) {
+  return Math.abs(parseNumber(value, block.answerUnit) - block.answer) <= (block.tol || 0) + 1e-9;
 }
 
 function buildResourceCatalog() {
@@ -1632,8 +1648,7 @@ function quizHTML(b, key) {
   // numerical answer
   let fb = '';
   if (st.checked) {
-    const v = parseNumber(st.value);
-    const ok = Math.abs(v - b.answer) <= (b.tol || 0) + 1e-9;
+    const ok = numericQuizCorrect(b, st.value);
     fb = `<div class="feedback ${ok ? 'ok' : 'no'}" role="status"><b>${esc(t(ok ? 'ls.correct' : 'ls.incorrect'))}</b>${ok ? ' ' + rich(L(b.solution)) : ''}</div>`;
   }
   const sol = st.showSol ? `<div class="feedback ok">${esc(t('ls.answerIs', { a: fmt(b.answer, 3).replace(MINUS, '−') }))} ${rich(L(b.solution))}</div>` : '';
@@ -1682,7 +1697,7 @@ function blockHTML(b, key) {
 }
 
 const lessonOpenings = {
-  circles: { widget: 'discoverPi', question: T('How many diameters fit along the circumference?', 'كم قطرًا يتّسع له المحيط؟') },
+  circles: { widget: 'discoverPi' },
   'place-value': { visual: 'orange-groups' },
   'trigonometric-functions': { widget: 'openingTrigTriangle' }
 };
@@ -1717,7 +1732,7 @@ function renderLesson(slug, topic) {
     <h1 id="lessontitle" tabindex="-1">${esc(L(ls.title))}</h1>
     <div class="meta"><span class="pill level">${esc(t('lvl.' + ls.difficulty))}</span><span class="pill">${esc(L(tp.name))}</span><span class="pill">${esc(t('ls.minutes'))}</span></div>
     ${openingDiagram ? '<div class="lesson-opening"><div>' : ''}
-    <div class="bigq"><small>${esc(t('ls.question'))}</small>${rich(L(opening?.question || ls.question))}</div>
+    <div class="bigq"><small>${esc(t('ls.question'))}</small>${rich(L(CONCEPTS[slug]?.q || ls.question))}</div>
     ${conceptPredictionHTML(slug)}
     ${openingDiagram ? `</div>${openingDiagram}</div>` : ''}
     ${definition ? `<section class="box def lesson-definition" aria-labelledby="definition-title"><h2 id="definition-title" class="label">${esc(t('ls.def'))}</h2><p>${rich(L(definition))}</p></section>` : ''}

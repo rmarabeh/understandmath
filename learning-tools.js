@@ -20,7 +20,7 @@ function quizStorageKey(block, key) {
 function saveQuizAnswer(key) {
   const block = lessonForKey(key), state = QSTATE[key];
   const correct = block.t === 'mcq' ? state.chosen === block.answer :
-    Math.abs(parseNumber(state.value) - block.answer) <= (block.tol || 0) + 1e-9;
+    numericQuizCorrect(block, state.value);
   const id = quizStorageKey(block, key);
   const attempts = (studyProgress.answers[id]?.attempts || 0) + 1;
   studyProgress.answers[id] = { state: { ...state }, correct, attempts };
