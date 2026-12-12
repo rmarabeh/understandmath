@@ -27,11 +27,13 @@
   --callout:#17213d;--callout-ink:#cbd5e1;--notice-bg:#fffbeb;--notice-ink:#92400e;
   --predict-bg:#f0fdfa;--predict-line:#99f6e4;--predict-ink:#115e59;
   --shadow:0 4px 18px #1e293b0a;
+  --trig-opposite:#1d4ed8;--trig-adjacent:#087f66;
   --teal:#0d9488;--amber:#f59e0b;--purple:#9333ea;--blue:#2563eb;
   --font-en:Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
-  --font-ar:Cairo,Tajawal,"Segoe UI",Tahoma,"Noto Sans Arabic",Arial,sans-serif;
+  --font-ar:"Noto Sans Arabic",Cairo,Tajawal,"Segoe UI",Tahoma,Arial,sans-serif;
 }
 html[data-theme=dark]{
+  --trig-opposite:#93c5fd;--trig-adjacent:#5eead4;
   --primary:#818cf8;--primary-text:#a5b4fc;--btn:#4f46e5;--btn-ink:#fff;
   --ink:#e6e9f4;--muted:#a3adc2;--bg:#0b1020;--card:#121a2f;--line:#26304a;--soft:#1c2440;
   --header:#0b1020eb;--hero:linear-gradient(120deg,#1e1b4b,#042f2e);
@@ -356,6 +358,7 @@ details.proof ol{margin:10px 0 0}
       <h1 data-i18n="hero.title">Discover the beauty of mathematics.</h1>
       <p data-i18n="hero.text">Don't just solve mathematics. Understand it. Explore ideas through visual stories, interactive experiments and real-world models.</p>
       <div class="actions">
+        <a class="btn" data-resume-lesson hidden></a>
         <a class="btn" href="#topics" data-i18n="hero.cta1">Explore topics</a>
         <a class="btn outline" href="#lab" data-i18n="hero.cta2">Try an experiment</a>
       </div>
@@ -978,18 +981,18 @@ function normalize(s) {
 const allLangs = obj => Object.values(obj).filter(v => typeof v === 'string').join(' ');
 function matches(haystack, tokens) { return tokens.every(tok => haystack.includes(tok)); }
 
-const lessonDisplayTitle = lesson => lesson.slug === 'circles' ? T('Discover π', 'اكتشف العدد π') : lesson.title;
+const lessonSearchTitle = lesson => lesson.slug === 'circles' ? T('Discover π', 'اكتشف العدد π') : lesson.title;
 
 function buildIndex() {
   const items = [];
   // Complete lessons first (title, central question and objectives are searchable).
   LESSONS.forEach(ls => {
-    const displayTitle = lessonDisplayTitle(ls);
+    const searchTitle = lessonSearchTitle(ls);
     items.push({
       type: 'lesson',
-      label: () => L(displayTitle),
+      label: () => L(searchTitle),
       sub: () => t('dlg.ready') + ' · ' + t('lvl.' + ls.difficulty),
-      hay: normalize([allLangs(displayTitle), allLangs(ls.title), allLangs(ls.question),
+      hay: normalize([allLangs(searchTitle), allLangs(ls.title), allLangs(ls.question),
         ...ls.objectives.map(allLangs), lessonAlt(ls.slug)].join(' ')),
       go: () => goLesson(ls.slug)
     });
@@ -1029,9 +1032,26 @@ function renderSearch() {
   box.innerHTML = `<h3>${esc(t('search.found'))}</h3><div class="chips">${entries}${topics}</div>`;
 }
 
+const topicSketches = {
+  '123': 'M5 10h25v36H5z M13 10v36 M21 10v36 M5 22h25 M5 34h25 M41 20v26 M50 33v13',
+  x: 'M8 29h48 M32 13L22 49h20z M12 19h12v10H12z M44 19h12v10H44z',
+  '△': 'M9 44H53L35 9z M35 39v5',
+  'f(x)': 'M8 45h49 M16 51V7 M12 18Q32 55 52 10',
+  sin: 'M5 29h54 M6 29C17 5 24 5 32 29S47 53 58 29',
+  '∫': 'M7 47h52 M13 50V8 M19 46V35h8v11 M27 46V29h8v17 M35 46V21h8v25 M43 46V12h8v34 M18 36Q39 30 53 8',
+  '▥': 'M7 47h50 M13 46V31h9v15 M28 46V17h9v29 M43 46V24h9v22',
+  '⊂': 'M32 20a14 14 0 1 0 0 18 M32 20a14 14 0 1 1 0 18 M32 20q-8 9 0 18q8-9 0-18',
+  '[A]': 'M18 9h-7v38h7 M45 9h7v38h-7 M20 24l8-7 M35 37l8-7 M28 17v7 M43 30v7',
+  '≈': 'M9 45L22 21 37 35 55 14 M9 45L37 35 M22 21L55 14 M6 42h6v6H6z M52 11h6v6h-6z',
+  'ℤ': 'M7 28h50 M12 25v6 M22 23v10 M32 21v14 M42 23v10 M52 25v6 M22 40h5 M40 40h7m-3.5-3.5v7',
+  'ℂ': 'M7 29h50 M32 50V7 M32 29L49 14 M49 14l-2 8m2-8l-8 2 M40 29a8 8 0 0 0-2-6',
+  'Δx': 'M9 44h48 M11 49V7 M11 9q18 45 45 1 M23 44V27 M36 44V31 M42 44V26',
+  '⚖': 'M7 17h50v25H7z M13 17v13 M23 17v8 M33 17v13 M43 17v8 M53 17v13'
+};
+
 function renderTopics() {
   $('topicgrid').innerHTML = TOPICS.map((tp, i) => `<button class="tile" type="button" style="--accent:${tp.color}" data-topic="${i}">
-      <span class="symbol" aria-hidden="true">${esc(tp.sym)}</span>
+      <svg class="topic-sketch" viewBox="0 0 64 56" aria-hidden="true"><path d="${topicSketches[tp.sym]}" /></svg>
       <h3>${esc(L(tp.name))}</h3><p>${esc(L(tp.desc))}</p>
       <span class="tag">${esc(t('topic.count', { n: tp.lessons.length }))}</span></button>`
   ).join('');
@@ -1457,7 +1477,7 @@ function renderMath(src) {
   s = s.replace(/_\{([^}]*)\}/g, '<sub>$1</sub>').replace(/\^\{([^}]*)\}/g, '<sup>$1</sup>');
   s = s.replace(/_([A-Za-z0-9])/g, '<sub>$1</sub>').replace(/\^([A-Za-z0-9])/g, '<sup>$1</sup>');
   s = s.replace(/\\\{/g, '{').replace(/\\\}/g, '}').replace(/\\ /g, ' ');
-  return `<span class="m">${s}</span>`;
+  return `<span class="m" dir="ltr">${s}</span>`;
 }
 /** Render lesson text: $maths$, **bold**, *italic*. */
 function rich(str) {
@@ -1626,6 +1646,12 @@ function blockHTML(b, key) {
   }
 }
 
+const lessonOpenings = {
+  circles: { widget: 'discoverPi', question: T('How many diameters fit along the circumference?', 'كم قطرًا يتّسع له المحيط؟') },
+  'place-value': { visual: 'orange-groups' },
+  'trigonometric-functions': { widget: 'openingTrigTriangle' }
+};
+
 function renderLesson(slug, topic) {
   const ls = lessonBySlug(slug), view = $('lessonview');
   if (!ls) { view.innerHTML = `<div class="lesson"><p class="notice">${esc(t('ls.notfound'))}</p><a class="btn" href="#lessons">${esc(t('ls.all'))}</a></div>`; return; }
@@ -1635,33 +1661,30 @@ function renderLesson(slug, topic) {
   const roadmap = orderedTopicEntries(tp).filter(({ lesson }) => lesson).map(({ lesson }) => lesson.slug);
   const i = roadmap.indexOf(slug);
   const link = s => { const o = lessonBySlug(s); return o ? `<a class="chip" href="#lesson/${s}">${esc(L(o.title))}</a>` : ''; };
-  const featuredIndex = slug === 'circles' ? ls.blocks.findIndex(b => b.w === 'discoverPi') : -1;
-  const featured = featuredIndex >= 0;
+  const opening = lessonOpenings[slug];
+  const openingIndex = opening ? ls.blocks.findIndex(b => b.w === opening.widget && b.t === 'widget' ||
+    b.kind === opening.visual && b.t === 'visual') : -1;
+  const openingDiagram = openingIndex < 0 ? '' : blockHTML(ls.blocks[openingIndex], slug + ':' + openingIndex);
   let practiceShown = false;
   const blocks = ls.blocks.map((b, k) => {
-    if (k === featuredIndex) return '';
+    if (k === openingIndex) return '';
     let pre = '';
     if ((b.t === 'mcq' || b.t === 'num') && !b.inlinePractice && !practiceShown) { practiceShown = true; pre = `<h2>${esc(t('ls.practice'))}</h2>`; }
     return pre + blockHTML(b, slug + ':' + k);
   }).join('');
   const prev = roadmap[i - 1], next = i >= 0 ? roadmap[i + 1] : undefined;
   const definition = ls.definition;
-  const title = lessonDisplayTitle(ls);
-  const neighbor = (direction, target, style) => {
-    if (!target) return '';
-    const name = featured ? `<span class="lesson-neighbor-name">${esc(L(lessonBySlug(target).title))}</span>` : '';
-    return `<a class="btn${style}" href="${lessonHref(target, activeTopic)}">${esc(t('ls.' + direction))}${name}</a>`;
-  };
   studyProgress.last = { slug, topic: activeTopic };
   saveStudyProgress();
-  view.innerHTML = `<article class="lesson${featured ? ' lesson-featured' : ''}" style="--accent:${tp.color}" aria-labelledby="lessontitle">
-    <nav class="crumbs" aria-label="breadcrumb"><a href="#home">${esc(t('ls.home'))}</a><span aria-hidden="true">/</span><a href="#lessons">${esc(t('ls.all'))}</a><span aria-hidden="true">/</span><span>${esc(L(tp.name))}</span></nav>
-    <h1 id="lessontitle" tabindex="-1">${esc(L(title))}</h1>
-    ${featured ? `<p class="lesson-featured-intro">${esc(L(T('What happens to the circumference when we resize a circle?', 'ماذا يحدث للمحيط عندما نكبّر الدائرة؟')))}</p>
-    ${blockHTML(ls.blocks[featuredIndex], slug + ':' + featuredIndex)}<div class="lesson-featured-body">` : ''}
+  renderResume();
+  view.innerHTML = `<article class="lesson" style="--accent:${tp.color}" aria-labelledby="lessontitle">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="#home">${esc(t('ls.home'))}</a><span aria-hidden="true">/</span><a href="#lessons">${esc(t('ls.all'))}</a><span aria-hidden="true">/</span><span>${esc(L(tp.name))}</span><span aria-hidden="true">›</span><span aria-current="page">${esc(L(ls.title))}</span></nav>
+    <h1 id="lessontitle" tabindex="-1">${esc(L(ls.title))}</h1>
     <div class="meta"><span class="pill level">${esc(t('lvl.' + ls.difficulty))}</span><span class="pill">${esc(L(tp.name))}</span><span class="pill">${esc(t('ls.minutes'))}</span></div>
-    <div class="bigq"><small>${esc(t('ls.question'))}</small>${rich(L(ls.question))}</div>
+    ${openingDiagram ? '<div class="lesson-opening"><div>' : ''}
+    <div class="bigq"><small>${esc(t('ls.question'))}</small>${rich(L(opening?.question || ls.question))}</div>
     ${conceptPredictionHTML(slug)}
+    ${openingDiagram ? `</div>${openingDiagram}</div>` : ''}
     ${definition ? `<section class="box def lesson-definition" aria-labelledby="definition-title"><h2 id="definition-title" class="label">${esc(t('ls.def'))}</h2><p>${rich(L(definition))}</p></section>` : ''}
     <div class="box"><b class="label">${esc(t('ls.objectives'))}</b><ul>${ls.objectives.map(o => `<li>${rich(L(o))}</li>`).join('')}</ul></div>
     ${ls.prereq.length ? `<p class="tag">${esc(t('ls.prereq'))}:</p><div class="chiplinks">${ls.prereq.map(link).join('')}</div>` : ''}
@@ -1674,8 +1697,7 @@ function renderLesson(slug, topic) {
     ${ls.related.length ? `<h2>${esc(t('ls.related'))}</h2><div class="chiplinks">${ls.related.map(link).join('')}</div>` : ''}
     ${lessonPermalink(slug)}
     <p><a class="chip" href="#resources">${esc(t('res.title'))}</a></p>
-    ${featured ? '</div>' : ''}
-    <nav class="lessonnav">${neighbor('prev', prev, ' outline') || '<span></span>'}${neighbor('next', next, '')}</nav>
+    <nav class="lessonnav">${prev ? `<a class="btn outline" href="${lessonHref(prev, activeTopic)}">${esc(t('ls.prev'))}<span class="lesson-neighbor-name">${esc(L(lessonBySlug(prev).title))}</span></a>` : '<span></span>'}${next ? `<a class="btn" href="${lessonHref(next, activeTopic)}">${esc(t('ls.next'))}<span class="lesson-neighbor-name">${esc(L(lessonBySlug(next).title))}</span></a>` : ''}</nav>
   </article>`;
   view.querySelectorAll('.labhost').forEach(h => { const lab = $(h.dataset.lab); if (lab) h.appendChild(lab); });
   view.querySelectorAll('[data-widget]').forEach(el => mountWidget(el));
@@ -2284,10 +2306,10 @@ function vVec(b, P) {
 }
 function visualHTML(b, key) {
   const { h, svg } = visualSVG(b, 1);
-  const controls = key ? `<span class="vspeed">${speedCtl()}</span><button type="button" class="vreplay" data-vreplay="${key}" aria-label="${esc(t('an.replay'))}" title="${esc(t('an.replay'))}">↺</button>` : '';
-  return `<figure class="visual"${key ? ` data-vkey="${key}"` : ''}>${controls}${b.title ? `<figcaption class="vtitle">${rich(L(b.title))}</figcaption>` : ''}
+  const controls = key ? `<div class="visual-controls"><span class="vspeed">${speedCtl()}</span><button type="button" class="vreplay" data-vreplay="${key}" aria-label="${esc(t('an.replay'))}" title="${esc(t('an.replay'))}">↺</button></div>` : '';
+  return `<figure class="visual"${key ? ` data-vkey="${key}"` : ''}>${b.title ? `<figcaption class="vtitle">${rich(L(b.title))}</figcaption>` : ''}
     <svg viewBox="0 0 640 ${h}" role="img" aria-label="${esc(b.alt ? L(b.alt) : (b.caption ? L(b.caption).replace(/\$/g, '') : ''))}">${svg}</svg>
-    ${b.caption ? `<figcaption>${rich(L(b.caption))}</figcaption>` : ''}</figure>`;
+    ${controls}${b.caption ? `<figcaption>${rich(L(b.caption))}</figcaption>` : ''}</figure>`;
 }
 
 /* ============================================================
@@ -2304,8 +2326,7 @@ function mountWidget(el) {
   const st = WSTATE[key];
   const uid = key.replace(/[^a-z0-9]/gi, '_');
   const block = lessonForKey(key);
-  if (w.feature) el.classList.add('lesson-experiment');
-  el.innerHTML = w.feature ? w.build(st, uid, block) : `<div class="wspeed">${speedCtl()}</div><h3>${esc(t(w.title))}</h3><div class="predict"><b>${esc(t('predict'))}</b><span>${rich(t(w.predict))}</span></div>` + w.build(st, uid, block);
+  el.innerHTML = `<div class="wspeed">${speedCtl()}</div><h3>${esc(t(w.title))}</h3><div class="predict"><b>${esc(t('predict'))}</b><span>${rich(t(w.predict))}</span></div>` + w.build(st, uid, block);
   const redraw = () => w.draw(el, st, uid, block);
   el.addEventListener('input', e => { const n = e.target.dataset.k; if (n) { st[n] = +e.target.value; redraw(); } });
   el.addEventListener('click', e => { const b = e.target.closest('[data-act]'); if (b) { w.act && w.act(b.dataset.act, b.dataset.v, st, el, redraw); redraw(); } });
@@ -3140,7 +3161,11 @@ const STANDARD_WAVE_MARKERS = [
 });
 WIDGETS.unitcircle = {
   title: 'wu.title', predict: 'wu.predict', defaults: { deg: 30, playing: false, speed: 1 },
-  build: (st, uid, { standardAngles }) => `<svg viewBox="0 0 ${standardAngles ? "655 288" : "640 270"}" role="img" data-svg></svg><div class="steps" data-res aria-live="off"></div>
+  build: (st, uid, { standardAngles }) => `<svg viewBox="0 0 ${standardAngles ? "655 288" : "640 270"}" role="img" data-svg></svg><div class="trig-projection-key">
+      <span>${esc(L(T('Opposite · sine', 'المقابل · الجيب')))}</span>
+      <span>${esc(L(T('Adjacent · cosine', 'المجاور · جيب التمام')))}</span>
+      <span>${esc(L(T('Hypotenuse · radius 1', 'الوتر · نصف القطر ١')))}</span>
+    </div><div class="steps" data-res aria-live="off"></div>
     <div class="wctl"><button type="button" class="btn" data-act="play">${esc(t('wu.play'))}</button>
     <button type="button" class="btn outline" data-act="restart">${esc(t('wu.restart'))}</button>
     <span class="tag">${esc(t('wu.speed'))}</span>${seg('speed', [['0.5', '½×'], ['1', '1×'], ['2', '2×']], st.speed)}</div>
@@ -3181,14 +3206,14 @@ WIDGETS.unitcircle = {
     for (let k = 0; k <= 360; k += 2) full += `${k ? 'L' : 'M'}${W(k)} ${cy - R * Math.sin(k * Math.PI / 180)} `;
     for (let k = 0; k <= d; k += 1) part += `${k ? 'L' : 'M'}${W(k)} ${cy - R * Math.sin(k * Math.PI / 180)} `;
     part += `L${W(d)} ${py}`;
-    s += `<path d="${full}" fill="none" class="g-grid" stroke-width="2"/><path d="${part}" fill="none" stroke="#9333ea" stroke-width="3"/>`;
+    s += `<path d="${full}" fill="none" class="g-grid" stroke-width="2"/><path d="${part}" fill="none" stroke="var(--trig-opposite)" stroke-width="3"/>`;
     const large = d > 180 ? 1 : 0;
     if (d > 0.5) s += `<path d="M${cx + 24} ${cy} A24 24 0 ${large} 0 ${cx + 24 * cs} ${cy - 24 * sn}" fill="none" stroke="#f59e0b" stroke-width="2"/>`;
     s += `<line x1="${cx}" y1="${cy}" x2="${px}" y2="${py}" class="g-axis" stroke-width="2"/>`;
-    s += `<line x1="${px}" y1="${cy}" x2="${px}" y2="${py}" stroke="#9333ea" stroke-width="4"/>`;     // sine: vertical
-    s += `<line x1="${cx}" y1="${cy}" x2="${px}" y2="${cy}" stroke="#0d9488" stroke-width="4"/>`;     // cosine: horizontal
-    s += `<line x1="${px}" y1="${py}" x2="${W(d)}" y2="${py}" stroke="#9333ea" stroke-dasharray="4 4" opacity=".7"/>`;
-    s += `<circle cx="${px}" cy="${py}" r="7" fill="none" stroke="#4f46e5" stroke-width="2"/><circle cx="${W(d)}" cy="${py}" r="7" fill="none" stroke="#9333ea" stroke-width="2"/>`;
+    s += `<line x1="${px}" y1="${cy}" x2="${px}" y2="${py}" stroke="var(--trig-opposite)" stroke-width="4"/>`;     // sine: vertical
+    s += `<line x1="${cx}" y1="${cy}" x2="${px}" y2="${cy}" stroke="var(--trig-adjacent)" stroke-width="4"/>`;     // cosine: horizontal
+    s += `<line x1="${px}" y1="${py}" x2="${W(d)}" y2="${py}" stroke="var(--trig-opposite)" stroke-dasharray="4 4" opacity=".7"/>`;
+    s += `<circle cx="${px}" cy="${py}" r="7" fill="none" stroke="#4f46e5" stroke-width="2"/><circle cx="${W(d)}" cy="${py}" r="7" fill="none" stroke="var(--trig-opposite)" stroke-width="2"/>`;
     const markers = standardAngles ? STANDARD_WAVE_MARKERS : WAVE_MARKERS;
     for (const { angle, color, circleLabel, waveLabel } of markers) {
       const theta = angle * Math.PI / 180;

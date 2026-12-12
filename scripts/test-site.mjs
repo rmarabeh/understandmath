@@ -58,16 +58,21 @@ try {
     }
   }
 
-  for (const [lang, queries, title] of [
-    ['ar', ['اكتشف العدد', 'الدائرة'], 'اكتشف العدد π'],
-    ['en', ['Discover π', 'Circles'], 'Discover π']
+  for (const [lang, queries, resultName, heading] of [
+    ['ar', ['اكتشف العدد', 'الدائرة'], 'اكتشف العدد π', 'الدائرة'],
+    ['en', ['Discover π', 'Circles'], 'Discover π', 'Circles']
   ]) {
     await page.goto(`${origin}/Understand_Math.html?lang=${lang}#home`);
     for (const query of queries) {
       await page.locator('#search').fill(query);
-      await page.locator('#results [data-hit]').filter({ hasText: title }).click();
+      await page.locator('#results [data-hit]').filter({ hasText: resultName }).click();
       await page.waitForURL(url => url.hash === '#lesson/circles');
-      assert.equal(await page.locator('#lessontitle').innerText(), title);
+      assert.equal(await page.locator('#lessontitle').innerText(), heading);
+      assert.equal(await page.locator('.lesson-opening > [data-widget=discoverPi]').count(), 1);
+      assert.equal(await page.locator('article.lesson-featured').count(), 0);
+      await page.locator('[data-widget=discoverPi] [data-act=reveal]').click();
+      assert.match(await page.locator('[data-widget=discoverPi]').innerText(), /3\.14159265/);
+      await page.locator('[data-widget=discoverPi] [data-act=reveal]').click();
     }
   }
 
