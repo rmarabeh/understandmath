@@ -185,16 +185,15 @@ registerExample('binaryConversion', T('Turn a decimal number into binary', 'حو
 });
 
 const numberSetCases = [
-  ['0', 0, T('We include zero in the natural numbers here. It is also an integer, rational, real and complex.',
-    'نضمّ الصفر هنا إلى الأعداد الطبيعية. وهو أيضاً عدد صحيح ونسبي وحقيقي ومركّب.')],
+  ['0', 0, T('We include zero in the natural numbers here. It is also an integer, rational, real.',
+    'نضمّ الصفر هنا إلى الأعداد الطبيعية. وهو أيضاً عدد صحيح ونسبي وحقيقي.')],
   ['−3', 1, T('Three steps below zero gives an integer. You can write it as −3/1, so it is also rational.',
     'ثلاث خطوات تحت الصفر تعطي عدداً صحيحاً. ويمكن كتابته −3/1، فهو أيضاً نسبي.')],
   ['½', 2, T('A half is a ratio of two integers. It falls between 0 and 1, so it is rational and outside the integers.',
     'النصف نسبة بين عددين صحيحين. يقع بين ٠ و١، فهو نسبي ويقع خارج مجموعة الأعداد الصحيحة.')],
   ['√2', 3, T('The diagonal of a unit square has length √2. It lies on the real number line and cannot be written as a fraction of integers.',
     'قطر المربّع الذي طول ضلعه ١ يساوي √2. يقع على خط الأعداد الحقيقية ولا يمكن كتابته في صورة كسر من عددين صحيحين.')],
-  ['i', 4, T('Starting at 1, a quarter-turn counterclockwise on the complex plane reaches i. It lies off the real axis.',
-    'إذا بدأنا من ١ وأدرنا النقطة ربع دورة عكس عقارب الساعة على المستوى المركّب وصلنا إلى i. وهي تقع خارج المحور الحقيقي.')]
+
 ];
 
 registerExample('numberSetMap', T('Find a home for each number', 'أين يقع كل عدد؟'),
@@ -207,11 +206,11 @@ registerExample('numberSetMap', T('Find a home for each number', 'أين يقع 
   draw(el, { selected }) {
     setSeg(el, 'pick', selected);
     const [label, region, description] = numberSetCases[selected];
-    const sets = ['ℂ', 'ℝ', 'ℚ', 'ℤ', 'ℕ'];
-    const positions = [[320, 260], [225, 207], [276, 154], [520, 207], [574, 76]];
+    const sets = ['ℝ', 'ℚ', 'ℤ', 'ℕ'];
+    const positions = [[320, 222], [225, 152], [276, 102], [575, 155]];
     const picture = sets.map((name, index) => {
       const x = 26 + index * 35, y = 16 + index * 53;
-      const includesNumber = index <= 4 - region;
+      const includesNumber = index <= 3 - region;
       const color = includesNumber ? exampleBlue : 'var(--muted)';
       return exampleBox(x, y, 588 - index * 100, 292 - index * 61, 'none',
         `rx="9" stroke="${color}" stroke-width="${includesNumber ? 4 : 1}"`) +

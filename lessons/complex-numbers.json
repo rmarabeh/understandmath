@@ -8,7 +8,8 @@
   ],
   "related": [
     "vectors",
-    "eigenvalues"
+    "eigenvalues",
+    "number-sets"
   ],
   "title": {
     "en": "Complex numbers",
@@ -265,6 +266,23 @@
       "stepDiagram": true
     },
     {
+      "t": "example",
+      "title": {
+        "en": "Turn four times and return to 1",
+        "ar": "أربع دورات ربعية تعيدك إلى ١"
+      },
+      "steps": [
+        {
+          "en": "On a coordinate plane, start at 1 on the horizontal axis. Each multiplication by i turns the point counterclockwise by a quarter turn.",
+          "ar": "على المستوى الإحداثي، ابدأ عند ١ على المحور الأفقي. كل ضرب في i يدير النقطة ربع دورة عكس عقارب الساعة."
+        },
+        {
+          "en": "Trace $1 → i → −1 → −i → 1$. Only 1 and −1 lie on the horizontal real axis. Every point in the path represents a complex number.",
+          "ar": "تتبّع المسار $1 → i → −1 → −i → 1$. يقع ١ و−١ على المحور الحقيقي الأفقي، وتمثّل كل نقطة في المسار عدداً مركّباً."
+        }
+      ]
+    },
+    {
       "t": "mistake",
       "wrong": {
         "en": "$√(−4) × √(−9) = √36 = 6$",
@@ -423,6 +441,14 @@
       "note": {
         "en": "visual videos on calculus, linear algebra and probability",
         "ar": "فيديوهات بصرية في التفاضل والجبر الخطي والاحتمالات"
+      }
+    },
+    {
+      "title": "BetterExplained: Understanding Why Complex Multiplication Works",
+      "url": "https://betterexplained.com/articles/understanding-why-complex-multiplication-works/",
+      "note": {
+        "en": "Complex multiplication as a rotation",
+        "ar": "الضرب المركّب بوصفه دوراناً"
       }
     }
   ],
