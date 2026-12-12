@@ -269,6 +269,31 @@
     {
       "t": "h",
       "text": {
+        "en": "How did Archimedes measure π?",
+        "ar": "كيف قاس أرخميدس قيمة π؟"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Imagine a circle of diameter 1. Join points on its edge with straight chords to make a polygon inside. Then draw a polygon outside whose sides touch the circle. The inner perimeter is shorter than the circumference and the outer perimeter is longer. Since the diameter is 1, the circumference is π, so the two perimeters bound π.",
+        "ar": "تخيّل دائرة قطرها وحدة واحدة. صِل نقاطًا على حافتها بخطوط مستقيمة لتحصل على مضلّع داخلي. ثم ارسم مضلّعًا خارجيًا تمسّ أضلاعه الدائرة. محيط المضلّع الداخلي أقصر من محيط الدائرة، ومحيط المضلّع الخارجي أطول منه. وبما أن القطر يساوي ١، فإن محيط الدائرة يساوي π، وتقع قيمته بين المحيطين."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "piPolygonBounds"
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Archimedes used 96 sides and bounded π between $3 + [[10|71]] ≈ 3.140845$ and $3 + [[1|7]] ≈ 3.142857$. The diagram computes the ideal polygon perimeters using modern trigonometry. Al-Kashi calculated $2π$ to 16 decimal places in 1424. With radius 1, the diameter is 2, so dividing that circumference by 2 gives π.",
+        "ar": "استخدم أرخميدس مضلّعات ذات ٩٦ ضلعًا وحصر π بين $3 + [[10|71]] ≈ 3.140845$ و$3 + [[1|7]] ≈ 3.142857$. يحسب الرسم محيطَي المضلّعين باستخدام حساب المثلثات الحديث. وفي عام ١٤٢٤ حسب الكاشي قيمة $2π$ بدقّة ١٦ منزلة عشرية. عندما يكون نصف القطر ١ يكون القطر ٢، لذا تعطي قسمة ذلك المحيط على ٢ قيمة π."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
         "en": "Slice and rearrange: why the area is πr²",
         "ar": "قسّم ورتّب: لماذا المساحة πr²؟"
       }
@@ -287,8 +312,8 @@
     {
       "t": "why",
       "text": {
-        "en": "Rearrangement keeps the area. As sectors get thinner, the strip approaches a rectangle of height $r$ and length half the circumference, $πr$. The area is $πr²$.",
-        "ar": "يحفظ ترتيب القطاعات المساحة. كلما رقّت القطاعات اقترب الصف من مستطيل ارتفاعه $r$ وطوله نصف المحيط، أي $πr$. فالمساحة $πr²$."
+        "en": "Each color contains half of the original sectors, so the arcs of each color add up to half the circumference: $C ÷ 2 = πr$. After rearranging, the arcs make the top and bottom edges. As the sectors get thinner, those edges straighten and the height approaches the radius $r$. The same pieces still cover the same area. For $r = 4$ cm the limiting rectangle is $4$ cm by $4π$ cm, so the area is $16π$ cm².",
+        "ar": "كل لون يضم نصف القطاعات الأصلية، لذا يساوي مجموع أطوال أقواس كل لون نصف المحيط: $C ÷ 2 = πr$. بعد الترتيب تشكّل الأقواس الحافتين العليا والسفلى. وكلما صغرت القطاعات استقامت الحافتان واقترب الارتفاع من نصف القطر $r$. تغطّي القطع نفسها المساحة نفسها. فإذا كان $r = 4$ سم، يقترب الشكل من مستطيل بُعداه $4$ سم و$4π$ سم، فتكون المساحة $16π$ سم²."
       }
     },
     {

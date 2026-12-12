@@ -48,7 +48,7 @@ function registerExample(name, title, prompt, config) {
 registerExample('discoverPi', T('Resize a circle and discover π', 'كبّر الدائرة وصغّرها واكتشف π'),
   T('If you double the radius, does the ratio of circumference to diameter change?',
     'إذا ضاعفت نصف القطر، فهل تتغيّر نسبة المحيط إلى القطر؟'), {
-  defaults: { radius: 4, revealed: false }, height: 400,
+  defaults: { radius: 4, lastRadius: 4, previousRadius: null, revealed: false }, height: 485,
   feature: T('Change the radius and compare the circumference with the diameter.',
     'غيّر نصف القطر وقارن المحيط بالقطر.'),
   controls: st => exampleSlider(st, 'radius', exampleCopy('Radius (cm)', 'نصف القطر (سم)'), 1, 8) +
@@ -56,42 +56,98 @@ registerExample('discoverPi', T('Resize a circle and discover π', 'كبّر ا�
   act(action, value, st) {
     if (action === 'reveal') st.revealed = !st.revealed;
   },
-  draw(el, { radius, revealed }) {
+  draw(el, st) {
+    const { radius, revealed } = st;
+    if (radius !== st.lastRadius) {
+      st.previousRadius = st.lastRadius;
+      st.lastRadius = radius;
+    }
     const r = radius * 18;
-    const unit = radius * 10;
     const diameter = 2 * radius;
     const circumference = Math.PI * diameter;
     const middle = 320, cy = 158;
-    const start = middle - Math.PI * unit;
-    const end = middle + Math.PI * unit;
+    const start = 65, diameterPixels = diameter * 10;
+    const end = start + circumference * 10;
+    const threeDiameters = start + 3 * diameterPixels;
     setOut(el, 'radius', `${fmt(radius)} ${exampleCopy('cm', 'سم')}`);
     let picture = `<circle cx="${middle}" cy="${cy}" r="${r}" fill="none" stroke="${exampleInk}" stroke-width="3"/>` +
       examplePath(`M${middle - r} ${cy} H${middle + r}`, exampleBlue) +
       examplePath(`M${middle} ${cy} V${cy - r}`, exampleGreen) +
       exampleDot(middle, cy, exampleInk, 4) +
-      exampleLabel(middle, cy + r + 29, exampleCopy('Diameter', 'القطر'), 23, exampleBlue) +
       exampleLabel(middle + 182, cy - r / 2, exampleCopy('Radius', 'نصف القطر'), 23, exampleGreen) +
       examplePath(`M${middle + 6} ${cy - r / 2 - 5} H${middle + 119}`, exampleGreen, 'stroke-dasharray="3 4"') +
-      exampleLabel(middle, 379, exampleCopy('Circumference laid flat', 'المحيط بعد فرده'), 23);
+      exampleLabel(middle, 333, exampleCopy('Circumference laid flat', 'المحيط بعد فرده'), 24) +
+      exampleLabel(middle, 423, exampleCopy('One diameter', 'قطر واحد'), 24, exampleBlue) +
+      examplePath(`M${start} 349 V466`, 'var(--muted)', 'stroke-dasharray="4 5"') +
+      exampleBox(start, 444, diameterPixels, 12, exampleBlue);
     for (let i = 0; i < 3; i++) {
-      picture += exampleBox(start + i * 2 * unit, 339, 2 * unit - 1, 15, exampleBlue);
+      picture += exampleBox(start + i * diameterPixels, 352, diameterPixels, 12, exampleInk);
+      if (i > 0) {
+        const x = start + i * diameterPixels;
+        picture += examplePath(`M${x} 346 V371`, 'var(--card)');
+      }
     }
-    const remainderStart = start + 6 * unit;
-    picture += exampleBox(remainderStart, 339, end - remainderStart, 15, exampleGreen);
-    const length = circumference.toFixed(2);
+    picture += exampleBox(threeDiameters, 352, end - threeDiameters, 12, exampleGreen);
+    const length = circumference.toFixed(10);
+    const remainder = (circumference - 3 * diameter).toFixed(8);
+    const pi = Math.PI.toFixed(8);
+    const tail = (Math.PI - 3).toFixed(8);
     const revealButton = el.querySelector('[data-act="reveal"]');
     revealButton.setAttribute('aria-pressed', String(revealed));
     revealButton.textContent = revealed ? exampleCopy('Hide the ratios', 'أخفِ النسبتين') :
       exampleCopy('Show both ratios', 'أظهر النسبتين');
     const measurements = exampleCopy(
-      `Radius (green) $= ${radius}$ cm. Diameter (blue) $= ${diameter}$ cm. Circumference $≈ ${length}$ cm.`,
-      `نصف القطر (الأخضر) $= ${radius}$ سم. القطر (الأزرق) $= ${diameter}$ سم. المحيط $≈ ${length}$ سم.`);
+      `**Diameter** $= ${diameter}$ cm · **Circumference** $≈ ${length}$ cm.`,
+      `**القطر** $= ${diameter}$ سم · **المحيط** $≈ ${length}$ سم.`);
+    let change = '';
+    if (st.previousRadius !== null) {
+      const delta = radius - st.previousRadius;
+      const signed = value => value > 0 ? '+' + value : String(value);
+      const diameterChange = signed(2 * delta);
+      const circumferenceChange = signed(Number((2 * Math.PI * delta).toFixed(8)));
+      change = exampleCopy(
+        `**Change since the last step** ($r: ${st.previousRadius} → ${radius}$ cm). Diameter: $${diameterChange}$ cm. Circumference: $≈ ${circumferenceChange}$ cm.`,
+        `**التغيّر عن الخطوة السابقة** ($r: ${st.previousRadius} → ${radius}$ سم). تغيّر القطر $${diameterChange}$ سم، وتغيّر المحيط $≈ ${circumferenceChange}$ سم.`);
+    }
     const ratios = exampleCopy(
-      ` **Circumference ÷ diameter** $≈ ${length} ÷ ${diameter} ≈ 3.14$. The exact ratio is π. **Circumference ÷ radius** $≈ ${length} ÷ ${radius} ≈ 6.28$. The exact ratio is $2π$.`,
-      ` **المحيط ÷ القطر** $≈ ${length} ÷ ${diameter} ≈ 3.14$، وقيمته الدقيقة π. **المحيط ÷ نصف القطر** $≈ ${length} ÷ ${radius} ≈ 6.28$، وقيمته الدقيقة $2π$.`);
-    const prompt = exampleCopy(' How many full blue bars fit along the outline? Try another size before revealing the ratios.',
-      ' كم شريطاً أزرق كاملاً يتّسع له المحيط؟ جرّب حجماً آخر قبل إظهار النسبتين.');
-    return { picture, explanation: measurements + (revealed ? ratios : prompt) };
+      `Three diameters add up to $${3 * diameter}$ cm. The green piece adds about $${remainder}$ cm.
+**Circumference ÷ diameter** $≈ ${length} ÷ ${diameter} ≈ 3 + ${tail} = ${pi}$. Its exact value is π.
+**Circumference ÷ radius** $= 2π ≈ ${(2 * Math.PI).toFixed(8)}$.`,
+      `مجموع أطوال الأقطار الثلاثة $${3 * diameter}$ سم. ويضيف الجزء الأخضر نحو $${remainder}$ سم.
+**المحيط ÷ القطر** $≈ ${length} ÷ ${diameter} ≈ 3 + ${tail} = ${pi}$. القيمة الدقيقة هي π.
+**المحيط ÷ نصف القطر** $= 2π ≈ ${(2 * Math.PI).toFixed(8)}$.`);
+    const prompt = exampleCopy('Compare the two lines from the dashed starting mark, then reveal the ratios.',
+      'قارن الخطّين بدءًا من العلامة المتقطّعة، ثم أظهر النسبتين.');
+    return { picture, explanation: [measurements, change, revealed ? ratios : prompt].filter(Boolean).join('\n') };
+  }
+});
+
+registerExample('piPolygonBounds', T('Squeeze π between two polygons', 'احصر π بين مضلّعين'),
+  T('What changes when you double the number of sides?', 'ماذا يتغيّر عندما تضاعف عدد الأضلاع؟'), {
+  defaults: { sides: 6 }, height: 282,
+  controls: st => exampleChoices('sides', [6, 12, 24, 48, 96].map(n => [n, fmt(n)]), st.sides),
+  act(action, value, st) {
+    if (action === 'sides') st.sides = +value;
+  },
+  draw(el, { sides }) {
+    setSeg(el, 'sides', sides);
+    const halfAngle = Math.PI / sides, radius = 84, cy = 126;
+    const drawPolygon = (cx, vertexRadius, color, label) => {
+      const points = Array.from({ length: sides }, (_, i) => {
+        const angle = i * 2 * halfAngle - Math.PI / 2;
+        return `${cx + vertexRadius * Math.cos(angle)},${cy + vertexRadius * Math.sin(angle)}`;
+      }).join(' ');
+      return `<circle cx="${cx}" cy="${cy}" r="${radius}" fill="none" stroke="${exampleInk}" stroke-width="2"/>` +
+        `<polygon points="${points}" fill="none" stroke="${color}" stroke-width="3" stroke-dasharray="6 4"/>` +
+        exampleLabel(cx, 257, label, 25, color);
+    };
+    const picture = drawPolygon(165, radius, exampleBlue, exampleCopy('Inside', 'مضلّع داخلي')) +
+      drawPolygon(475, radius / Math.cos(halfAngle), exampleGreen, exampleCopy('Outside', 'مضلّع خارجي'));
+    const lower = (Math.floor(sides * Math.sin(halfAngle) * 1e6) / 1e6).toFixed(6);
+    const upper = (Math.ceil(sides * Math.tan(halfAngle) * 1e6) / 1e6).toFixed(6);
+    return { picture, explanation: exampleCopy(
+      `With ${sides} sides and a circle of diameter 1, the perimeters give $${lower} < π < ${upper}$. The inside bound is rounded down and the outside bound is rounded up.`,
+      `عند ${sides} ضلعًا ولدائرة قطرها ١، نحصل من المحيطين على $${lower} < π < ${upper}$. قرّبنا الحدّ الداخلي إلى الأسفل والخارجي إلى الأعلى.`) };
   }
 });
 
@@ -480,20 +536,77 @@ registerExample('circleSlices', T('Rearrange the circular sectors', 'أعد تر
       const from = i * 2 * half, to = i % 2 ? Math.PI / 2 : -Math.PI / 2;
       const targetX = 325 + i * step, targetY = i % 2 ? 94 : 94 + reach;
       const turn = from + (to - from) * st.mix;
-      const px = 144 + (targetX - 144) * st.mix, py = 135 + (targetY - 135) * st.mix;
+      const arc = (x, y, angle) => `${x + r * Math.cos(angle)} ${y + r * Math.sin(angle)}`;
+      const fill = i % 2 ? '#5eead4' : '#a5b4fc';
+      picture += `<path d="M144 135 L${arc(144, 135, from-half)} A${r} ${r} 0 0 1 ${arc(144, 135, from+half)} Z"
+        fill="${fill}" stroke="var(--ink)" stroke-width="1"/>`;
+      const px = 430 + (targetX - 430) * st.mix, py = 135 + (targetY - 135) * st.mix;
       const point = a => `${px + r * Math.cos(a)} ${py + r * Math.sin(a)}`;
       picture += `<path d="M${px} ${py} L${point(turn-half)} A${r} ${r} 0 0 1 ${point(turn+half)} Z"
-        fill="${i % 2 ? '#5eead4' : '#a5b4fc'}" stroke="var(--ink)" stroke-width="1"/>`;
+        fill="${fill}" stroke="var(--ink)" stroke-width="1"/>`;
     }
+    picture += exampleLabel(144, 254, exampleCopy('Original circle', 'الدائرة الأصلية'), 23);
     if (st.mix > .98) {
       picture += examplePath(`M325 198 H${325+n*step}`, exampleBlue) +
-        exampleLabel(325+n*step/2, 229, '≈ πr', 24) +
+        exampleLabel(325+n*step/2, 233, '≈ πr', 24) +
         examplePath(`M${345+n*step} 94 V${94+reach}`, exampleBlue) +
         exampleLabel(370+n*step, 140, '≈ r', 22);
     }
     return { picture, explanation: exampleCopy(
       `${n} equal sectors. The more sectors, the closer the strip is to a rectangle of area $πr×r=πr²$.`,
       `عدد القطاعات المتساوية ${n}. كلما زاد عددها اقترب الصف من مستطيل مساحته $πr×r=πr²$.`) };
+  }
+});
+
+const symmetryShapes = [
+  { name: T('Square', 'مربّع'), points: [[-65, -65], [65, -65], [65, 65], [-65, 65]] },
+  { name: T('Rectangle', 'مستطيل'), points: [[-93, -51], [93, -51], [93, 51], [-93, 51]] },
+  { name: T('Equilateral triangle', 'مثلث متساوي الأضلاع'), points: [[0, -88], [44 * Math.sqrt(3), 44], [-44 * Math.sqrt(3), 44]] },
+  { name: T('Scalene triangle', 'مثلث مختلف الأضلاع'), points: [[-20, -77], [94, 35], [-74, 42]] }
+];
+
+registerExample('symmetryLab', T('Try a reflection or a rotation', 'جرّب انعكاسًا أو دورانًا'),
+  T('Does the transformed outline cover the original exactly?', 'هل ينطبق الحدّ الجديد تمامًا على الشكل الأصلي؟'), {
+  defaults: { shape: 0, mode: 'reflect', axis: 90, turn: 90 }, height: 284,
+  controls: st => exampleChoices('shape', symmetryShapes.map(({ name }, index) => [index, L(name)]), st.shape) +
+    exampleChoices('mode', [['reflect', exampleCopy('Reflect', 'انعكاس')], ['rotate', exampleCopy('Rotate', 'دوران')]], st.mode) +
+    `<div data-symmetry-axis>${exampleSlider(st, 'axis', exampleCopy('Axis angle', 'زاوية المحور'), 0, 180, 15)}</div>
+     <div data-symmetry-turn>${exampleSlider(st, 'turn', exampleCopy('Clockwise turn', 'الدوران مع عقارب الساعة'), 0, 360, 15)}</div>`,
+  act(action, value, st) {
+    if (action === 'shape') st.shape = +value;
+    if (action === 'mode') st.mode = value;
+  },
+  draw(el, st) {
+    const reflecting = st.mode === 'reflect';
+    setSeg(el, 'shape', st.shape);
+    setSeg(el, 'mode', st.mode);
+    el.querySelector('[data-symmetry-axis]').hidden = !reflecting;
+    el.querySelector('[data-symmetry-turn]').hidden = reflecting;
+    setOut(el, 'axis', `${fmt(st.axis)}°`);
+    setOut(el, 'turn', `${fmt(st.turn)}°`);
+    const points = symmetryShapes[st.shape].points;
+    const angle = (reflecting ? st.axis : st.turn) * Math.PI / 180;
+    const cos = Math.cos(angle), sin = Math.sin(angle);
+    const a = Math.cos(2 * angle), b = Math.sin(2 * angle);
+    const transformed = points.map(([x, y]) => reflecting ? [a * x + b * y, b * x - a * y] :
+      [cos * x - sin * y, sin * x + cos * y]);
+    const matches = transformed.every(([x, y]) => points.some(([px, py]) => Math.hypot(x - px, y - py) < 1e-6));
+    const cx = 320, cy = 135;
+    const polygon = (vertices, attrs) =>
+      `<polygon points="${vertices.map(([x, y]) => `${cx + x},${cy + y}`).join(' ')}" ${attrs}/>`;
+    let picture = polygon(points, `fill="${exampleBlue}" fill-opacity=".14" stroke="${exampleBlue}" stroke-width="3"`);
+    if (reflecting) {
+      picture += examplePath(`M${cx - 121 * cos} ${cy - 121 * sin} L${cx + 121 * cos} ${cy + 121 * sin}`,
+        exampleInk, 'stroke-dasharray="2 5"');
+    } else {
+      picture += exampleDot(cx, cy, exampleInk, 4);
+    }
+    picture += polygon(transformed, `fill="none" stroke="${exampleGreen}" stroke-width="5" stroke-dasharray="8 5"`);
+    const result = matches ?
+      exampleCopy('The outlines match. This move is a symmetry of the shape.', 'انطبق الحدّان. هذه الحركة تماثل للشكل.') :
+      exampleCopy('The two outlines do not match. Try another angle.', 'لم ينطبق الحدّان. جرّب زاوية أخرى.');
+    return { picture, explanation: exampleCopy('Blue is the original. The green dashed outline is the transformed shape. ',
+      'الأزرق هو الشكل الأصلي. والحدّ الأخضر المتقطّع هو الشكل بعد التحويل. ') + result };
   }
 });
 
