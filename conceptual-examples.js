@@ -20,11 +20,18 @@ function registerExample(name, title, prompt, config) {
   I18N.ar[name + '.title'] = title.ar;
   I18N.en[name + '.predict'] = prompt.en;
   I18N.ar[name + '.predict'] = prompt.ar;
+  const diagram = `<svg viewBox="0 0 640 ${config.height || 250}" role="img" data-example-diagram></svg>`;
+  const result = '<div class="steps" aria-live="polite" data-example-result></div>';
   WIDGETS[name] = {
-    title: name + '.title', predict: name + '.predict', defaults: config.defaults,
-    build: st => `${config.controls(st)}
-      <svg viewBox="0 0 640 ${config.height || 250}" role="img" data-example-diagram></svg>
-      <div class="steps" aria-live="polite" data-example-result></div>`,
+    title: name + '.title', predict: name + '.predict', defaults: config.defaults, feature: config.feature,
+    build: st => config.feature ? `
+      <div class="lesson-experiment-picture">${diagram}</div>
+      <div class="lesson-experiment-controls">
+        <h2>${esc(t('predict'))}</h2><p>${esc(L(prompt))}</p>
+        <h3>${esc(exampleCopy('Try it yourself', 'جرّب بنفسك'))}</h3>
+        <p>${esc(L(config.feature))}</p>
+        ${config.controls(st)}${result}
+      </div>` : `${config.controls(st)}${diagram}${result}`,
     act: config.act,
     draw(el, st) {
       const { picture, explanation } = config.draw(el, st);
@@ -39,34 +46,38 @@ function registerExample(name, title, prompt, config) {
 }
 
 registerExample('discoverPi', T('Resize a circle and discover π', 'كبّر الدائرة وصغّرها واكتشف π'),
-  T('Double the radius. Predict what happens to the distance around the circle and to the two ratios.',
-    'ضاعف نصف القطر. توقّع ماذا يحدث لطول المحيط وللنسبتين.'), {
-  defaults: { radius: 2, revealed: false }, height: 315,
+  T('If you double the radius, does the ratio of circumference to diameter change?',
+    'إذا ضاعفت نصف القطر، فهل تتغيّر نسبة المحيط إلى القطر؟'), {
+  defaults: { radius: 4, revealed: false }, height: 400,
+  feature: T('Change the radius and compare the circumference with the diameter.',
+    'غيّر نصف القطر وقارن المحيط بالقطر.'),
   controls: st => exampleSlider(st, 'radius', exampleCopy('Radius (cm)', 'نصف القطر (سم)'), 1, 8) +
     exampleControls(exampleButton('reveal', exampleCopy('Show both ratios', 'أظهر النسبتين'))),
   act(action, value, st) {
     if (action === 'reveal') st.revealed = !st.revealed;
   },
   draw(el, { radius, revealed }) {
-    const r = radius * 10;
+    const r = radius * 18;
+    const unit = radius * 10;
     const diameter = 2 * radius;
     const circumference = Math.PI * diameter;
-    const start = 60, middle = 320, cy = 108;
-    const end = start + 2 * Math.PI * r;
-    setOut(el, 'radius', radius);
+    const middle = 320, cy = 158;
+    const start = middle - Math.PI * unit;
+    const end = middle + Math.PI * unit;
+    setOut(el, 'radius', `${fmt(radius)} ${exampleCopy('cm', 'سم')}`);
     let picture = `<circle cx="${middle}" cy="${cy}" r="${r}" fill="none" stroke="${exampleInk}" stroke-width="3"/>` +
       examplePath(`M${middle - r} ${cy} H${middle + r}`, exampleBlue) +
       examplePath(`M${middle} ${cy} V${cy - r}`, exampleGreen) +
-      exampleDot(middle, cy, exampleInk, 3) +
-      exampleLabel(middle, 218, exampleCopy('Circumference laid flat', 'المحيط بعد فرده'), 22) +
-      examplePath(`M${start} 238 H${end}`);
+      exampleDot(middle, cy, exampleInk, 4) +
+      exampleLabel(middle, cy + r + 29, exampleCopy('Diameter', 'القطر'), 23, exampleBlue) +
+      exampleLabel(middle + 182, cy - r / 2, exampleCopy('Radius', 'نصف القطر'), 23, exampleGreen) +
+      examplePath(`M${middle + 6} ${cy - r / 2 - 5} H${middle + 119}`, exampleGreen, 'stroke-dasharray="3 4"') +
+      exampleLabel(middle, 379, exampleCopy('Circumference laid flat', 'المحيط بعد فرده'), 23);
     for (let i = 0; i < 3; i++) {
-      const x = start + i * 2 * r;
-      picture += exampleBox(x, 249, 2 * r - 2, 13, exampleBlue) +
-        exampleLabel(x + r, 286, String(i + 1), 17);
+      picture += exampleBox(start + i * 2 * unit, 339, 2 * unit - 1, 15, exampleBlue);
     }
-    const remainderStart = start + 6 * r;
-    picture += exampleBox(remainderStart, 249, end - remainderStart, 13, exampleGreen);
+    const remainderStart = start + 6 * unit;
+    picture += exampleBox(remainderStart, 339, end - remainderStart, 15, exampleGreen);
     const length = circumference.toFixed(2);
     const revealButton = el.querySelector('[data-act="reveal"]');
     revealButton.setAttribute('aria-pressed', String(revealed));

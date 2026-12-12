@@ -1624,19 +1624,30 @@ function renderLesson(slug, topic) {
   const roadmap = orderedTopicEntries(tp).filter(({ lesson }) => lesson).map(({ lesson }) => lesson.slug);
   const i = roadmap.indexOf(slug);
   const link = s => { const o = lessonBySlug(s); return o ? `<a class="chip" href="#lesson/${s}">${esc(L(o.title))}</a>` : ''; };
+  const featuredIndex = slug === 'circles' ? ls.blocks.findIndex(b => b.w === 'discoverPi') : -1;
+  const featured = featuredIndex >= 0;
   let practiceShown = false;
   const blocks = ls.blocks.map((b, k) => {
+    if (k === featuredIndex) return '';
     let pre = '';
     if ((b.t === 'mcq' || b.t === 'num') && !b.inlinePractice && !practiceShown) { practiceShown = true; pre = `<h2>${esc(t('ls.practice'))}</h2>`; }
     return pre + blockHTML(b, slug + ':' + k);
   }).join('');
   const prev = roadmap[i - 1], next = i >= 0 ? roadmap[i + 1] : undefined;
   const definition = ls.definition;
+  const title = featured ? T('Discover π', 'اكتشف العدد π') : ls.title;
+  const neighbor = (direction, target, style) => {
+    if (!target) return '';
+    const name = featured ? `<span class="lesson-neighbor-name">${esc(L(lessonBySlug(target).title))}</span>` : '';
+    return `<a class="btn${style}" href="${lessonHref(target, activeTopic)}">${esc(t('ls.' + direction))}${name}</a>`;
+  };
   studyProgress.last = { slug, topic: activeTopic };
   saveStudyProgress();
-  view.innerHTML = `<article class="lesson" style="--accent:${tp.color}" aria-labelledby="lessontitle">
+  view.innerHTML = `<article class="lesson${featured ? ' lesson-featured' : ''}" style="--accent:${tp.color}" aria-labelledby="lessontitle">
     <nav class="crumbs" aria-label="breadcrumb"><a href="#home">${esc(t('ls.home'))}</a><span aria-hidden="true">/</span><a href="#lessons">${esc(t('ls.all'))}</a><span aria-hidden="true">/</span><span>${esc(L(tp.name))}</span></nav>
-    <h1 id="lessontitle" tabindex="-1">${esc(L(ls.title))}</h1>
+    <h1 id="lessontitle" tabindex="-1">${esc(L(title))}</h1>
+    ${featured ? `<p class="lesson-featured-intro">${esc(L(T('What happens to the circumference when we resize a circle?', 'ماذا يحدث للمحيط عندما نكبّر الدائرة؟')))}</p>
+    ${blockHTML(ls.blocks[featuredIndex], slug + ':' + featuredIndex)}<div class="lesson-featured-body">` : ''}
     <div class="meta"><span class="pill level">${esc(t('lvl.' + ls.difficulty))}</span><span class="pill">${esc(L(tp.name))}</span><span class="pill">${esc(t('ls.minutes'))}</span></div>
     <div class="bigq"><small>${esc(t('ls.question'))}</small>${rich(L(ls.question))}</div>
     ${conceptPredictionHTML(slug)}
@@ -1652,7 +1663,8 @@ function renderLesson(slug, topic) {
     ${ls.related.length ? `<h2>${esc(t('ls.related'))}</h2><div class="chiplinks">${ls.related.map(link).join('')}</div>` : ''}
     ${lessonPermalink(slug)}
     <p><a class="chip" href="#resources">${esc(t('res.title'))}</a></p>
-    <nav class="lessonnav">${prev ? `<a class="btn outline" href="${lessonHref(prev, activeTopic)}">${esc(t('ls.prev'))}</a>` : '<span></span>'}${next ? `<a class="btn" href="${lessonHref(next, activeTopic)}">${esc(t('ls.next'))}</a>` : ''}</nav>
+    ${featured ? '</div>' : ''}
+    <nav class="lessonnav">${neighbor('prev', prev, ' outline') || '<span></span>'}${neighbor('next', next, '')}</nav>
   </article>`;
   view.querySelectorAll('.labhost').forEach(h => { const lab = $(h.dataset.lab); if (lab) h.appendChild(lab); });
   view.querySelectorAll('[data-widget]').forEach(el => mountWidget(el));
@@ -2281,7 +2293,8 @@ function mountWidget(el) {
   const st = WSTATE[key];
   const uid = key.replace(/[^a-z0-9]/gi, '_');
   const block = lessonForKey(key);
-  el.innerHTML = `<div class="wspeed">${speedCtl()}</div><h3>${esc(t(w.title))}</h3><div class="predict"><b>${esc(t('predict'))}</b><span>${rich(t(w.predict))}</span></div>` + w.build(st, uid, block);
+  if (w.feature) el.classList.add('lesson-experiment');
+  el.innerHTML = w.feature ? w.build(st, uid, block) : `<div class="wspeed">${speedCtl()}</div><h3>${esc(t(w.title))}</h3><div class="predict"><b>${esc(t('predict'))}</b><span>${rich(t(w.predict))}</span></div>` + w.build(st, uid, block);
   const redraw = () => w.draw(el, st, uid, block);
   el.addEventListener('input', e => { const n = e.target.dataset.k; if (n) { st[n] = +e.target.value; redraw(); } });
   el.addEventListener('click', e => { const b = e.target.closest('[data-act]'); if (b) { w.act && w.act(b.dataset.act, b.dataset.v, st, el, redraw); redraw(); } });
