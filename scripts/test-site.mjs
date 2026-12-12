@@ -106,6 +106,36 @@ try {
   await dialog.locator('.topic-check [data-quiz]').filter({ has: page.locator('[data-o]') }).first().locator('.feedback').waitFor();
   await page.keyboard.press('Escape');
 
+  for (const [lang, width, title] of [
+    ['ar', 390, 'العد والقيمة المنزلية'],
+    ['en', 1280, 'Counting and place value']
+  ]) {
+    await page.setViewportSize({width, height: 850});
+    await page.goto(`${origin}/Understand_Math.html?lang=${lang}#topics`);
+    const topicCard = page.locator('#topicgrid [data-topic="0"]');
+    await topicCard.click();
+    const lesson = dialog.locator('.lessonlist [data-lesson]').filter({hasText: title});
+    await lesson.click();
+    assert.equal(await dialog.locator('#lessontitle').innerText(), title);
+    assert.equal(await page.locator('#homeview').isVisible(), true);
+    assert.equal(new URL(page.url()).hash, '#topics');
+    await dialog.locator('[data-prediction]').fill('10');
+    await dialog.locator('[data-concept-submit="prediction"]').click();
+    await dialog.locator('[data-concept-answer="prediction"]').waitFor();
+    const next = dialog.locator('.lessonnav a').last();
+    const nextTitle = await next.locator('.lesson-neighbor-name').innerText();
+    await next.click();
+    assert.equal(await dialog.locator('#lessontitle').innerText(), nextTitle);
+    await dialog.locator('#detailbody [data-topic="0"]').click();
+    await lesson.click();
+    assert.equal(await dialog.locator('[data-prediction]').inputValue(), '10');
+    await page.keyboard.press('Escape');
+    await dialog.waitFor({state:'hidden'});
+    await page.locator('#main > #lessonview').waitFor({state:'attached'});
+    assert.equal(await topicCard.evaluate(el => document.activeElement === el), true);
+    assert.equal(new URL(page.url()).hash, '#topics');
+  }
+
   await page.goto(`${origin}/en/lessons/derivatives.html`);
   const formal = page.locator('.deeper-lesson');
   assert.equal(await formal.getAttribute('open'), null);
