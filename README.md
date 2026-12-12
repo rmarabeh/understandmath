@@ -1,6 +1,6 @@
 # Understand Math · افهم الرياضيات
 
-A bilingual, interactive mathematics site with 101 lessons. Open `Understand_Math.html` with its sibling JavaScript and CSS files to use the site locally. The interactive site works without a server. Browser storage keeps quiz results, completed lessons, and written responses on the current device.
+A bilingual, interactive mathematics site with 103 lessons. Open `Understand_Math.html` with its sibling JavaScript and CSS files to use the site locally. The interactive site works without a server. Browser storage keeps quiz results, completed lessons, and written responses on the current device.
 
 ## Edit a lesson
 
