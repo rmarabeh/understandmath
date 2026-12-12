@@ -260,6 +260,62 @@
       "answer": 0
     },
     {
+      "t": "example",
+      "title": {
+        "en": "When a library return gets flagged",
+        "ar": "عندما يرصد النظام كتاباً مُعاداً"
+      },
+      "steps": [
+        {
+          "en": "Among 100 returns, 10 are late. A scanner flags 8 late returns and also flags 9 returns that were on time.",
+          "ar": "من ١٠٠ كتاب مُعاد، تأخّر ١٠. رصد جهاز الفحص ٨ من المتأخرات، ورصد أيضاً ٩ كتب أُعيدت في موعدها."
+        },
+        {
+          "en": "Given a flag, the comparison group is the 17 flagged returns. The chance of an actual late return is $[[8|17]]$, about 47%.",
+          "ar": "إذا ظهر تنبيه، تصبح مجموعة المقارنة هي الكتب الـ١٧ التي رصدها الجهاز. احتمال أن يكون الكتاب متأخراً هو $[[8|17]]$، أي نحو ٤٧٪."
+        }
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Returns",
+          "ar": "الكتب المُعادة"
+        },
+        {
+          "en": "Flagged",
+          "ar": "ظهرت إشارة"
+        },
+        {
+          "en": "Unflagged",
+          "ar": "لم تظهر إشارة"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "Late",
+            "ar": "متأخّرة"
+          },
+          "8",
+          "2"
+        ],
+        [
+          {
+            "en": "On time",
+            "ar": "في الموعد"
+          },
+          "9",
+          "81"
+        ]
+      ],
+      "caption": {
+        "en": "Read down the flagged column to find the denominator.",
+        "ar": "اقرأ عمود الكتب التي ظهرت لها إشارة لتجد المقام."
+      }
+    },
+    {
       "t": "summary",
       "items": [
         {
@@ -281,6 +337,14 @@
     {
       "title": "OpenStax: Two Basic Rules of Probability",
       "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-3-two-basic-rules-of-probability"
+    },
+    {
+      "title": "BetterExplained: Understanding Bayes Theorem with Ratios",
+      "url": "https://betterexplained.com/articles/understanding-bayes-theorem-with-ratios/",
+      "note": {
+        "en": "Conceptual inspiration",
+        "ar": "مصدر الفكرة التعليمية"
+      }
     }
   ],
   "definition": {
