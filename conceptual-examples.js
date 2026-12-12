@@ -23,15 +23,8 @@ function registerExample(name, title, prompt, config) {
   const diagram = `<svg viewBox="0 0 640 ${config.height || 250}" role="img" data-example-diagram></svg>`;
   const result = '<div class="steps" aria-live="polite" data-example-result></div>';
   WIDGETS[name] = {
-    title: name + '.title', predict: name + '.predict', defaults: config.defaults, feature: config.feature,
-    build: st => config.feature ? `
-      <div class="lesson-experiment-picture">${diagram}</div>
-      <div class="lesson-experiment-controls">
-        <h2>${esc(t('predict'))}</h2><p>${esc(L(prompt))}</p>
-        <h3>${esc(exampleCopy('Try it yourself', 'جرّب بنفسك'))}</h3>
-        <p>${esc(L(config.feature))}</p>
-        ${config.controls(st)}${result}
-      </div>` : `${config.controls(st)}${diagram}${result}`,
+    title: name + '.title', predict: name + '.predict', defaults: config.defaults,
+    build: st => `${config.controls(st)}${diagram}${result}`,
     act: config.act,
     draw(el, st) {
       const { picture, explanation } = config.draw(el, st);
@@ -49,8 +42,6 @@ registerExample('discoverPi', T('Resize a circle and discover π', 'كبّر ا�
   T('If you double the radius, does the ratio of circumference to diameter change?',
     'إذا ضاعفت نصف القطر، فهل تتغيّر نسبة المحيط إلى القطر؟'), {
   defaults: { radius: 4, lastRadius: 4, previousRadius: null, revealed: false }, height: 485,
-  feature: T('Change the radius and compare the circumference with the diameter.',
-    'غيّر نصف القطر وقارن المحيط بالقطر.'),
   controls: st => exampleSlider(st, 'radius', exampleCopy('Radius (cm)', 'نصف القطر (سم)'), 1, 8) +
     exampleControls(exampleButton('reveal', exampleCopy('Show both ratios', 'أظهر النسبتين'))),
   act(action, value, st) {
