@@ -439,6 +439,55 @@
       }
     },
     {
+      "t": "h",
+      "text": {
+        "en": "Completing the square is a picture",
+        "ar": "إكمال المربّع فكرة تُرى"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Solve $x²+10x=39$. Start with a square of side $x$ and split the area $10x$ into two strips of width 5. Place them on adjacent sides of the square. What area is missing in the corner?",
+        "ar": "حلّ $x²+10x=39$. ابدأ بمربّع طول ضلعه $x$، وقسّم مساحة $10x$ إلى شريطين عرض كلٍّ منهما ٥. ضع الشريطين على ضلعين متجاورين. ما مساحة الركن الناقص؟"
+      }
+    },
+    {
+      "t": "widget",
+      "w": "squareCorner"
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "From the missing corner to the roots",
+        "ar": "من الركن الناقص إلى الجذور"
+      },
+      "steps": [
+        {
+          "en": "The gap is a square of side 5, so add its area $5²=25$ to both sides. The completed square has side $x+5$, and $(x+5)²=39+25=64$.",
+          "ar": "الفراغ مربّع طول ضلعه ٥. أضف مساحته $5²=25$ إلى طرفَي المعادلة. يصبح ضلع المربّع الكامل $x+5$، ونحصل على $(x+5)²=39+25=64$."
+        },
+        {
+          "en": "If $x$ represents a length, take $x+5=8$ to get $x=3$. Algebra also allows $x+5=−8$, so the original equation has another root, $x=−13$. Completing the square in the general quadratic gives the quadratic formula.",
+          "ar": "إذا مثّل $x$ طولاً، فاختر $x+5=8$ لتحصل على $x=3$. ويسمح الجبر أيضاً بـ $x+5=−8$، فللمعادلة الأصلية جذر آخر هو $x=−13$. وبإكمال المربّع في المعادلة التربيعية العامّة نحصل على القانون العام."
+        }
+      ]
+    },
+    {
+      "t": "num",
+      "inlinePractice": true,
+      "q": {
+        "en": "What number completes the square in $x²+12x+…$?",
+        "ar": "ما العدد الذي يُكمل المربّع في $x²+12x+…$؟"
+      },
+      "answer": 36,
+      "tol": 0,
+      "solution": {
+        "en": "Halve 12 to get the side length 6, then square it: $6²=36$.",
+        "ar": "اقسم ١٢ على ٢ لتحصل على طول ضلع الركن ٦، ثم ربّعه: $6²=36$."
+      }
+    },
+    {
       "t": "num",
       "q": {
         "en": "The height of a fountain jet is $h(t)=−2(t−3)^2+18$. At what time is the height greatest?",
@@ -559,6 +608,14 @@
       "note": {
         "en": "Arabic explanations and practice",
         "ar": "شروح وتمارين بالعربية"
+      }
+    },
+    {
+      "title": "تقنية في دقيقة — القانون الذي حفظته في المدرسة كان صورة",
+      "url": "https://www.youtube.com/shorts/ShH9Tz7bn1U",
+      "note": {
+        "en": "Arabic Short by تقنية في دقيقة. The worked example and diagram were created for Understand Math.",
+        "ar": "مقطع عربي من قناة «تقنية في دقيقة». المثال المحلول والرسم من إعداد موقع افهم الرياضيات."
       }
     }
   ],

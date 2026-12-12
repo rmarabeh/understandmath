@@ -1974,8 +1974,8 @@ function vUnitGrid(b, P) {
 }
 
 function vTriangleMatch(b, P) {
-  const draw = (left, scale, reflected) => {
-    const width = 96 * scale, height = 72 * scale, floor = 184;
+  const draw = (left, scale, reflected, labels) => {
+    const width = (b.baseWidth ?? 96) * scale, height = width * (b.riseOverRun ?? .75), floor = 184;
     const corner = reflected ? left + width : left, tip = reflected ? left : left + width;
     const apex = floor - height;
     const legs = ['var(--primary-text)', 'var(--predict-ink)', 'var(--ink)'];
@@ -1983,11 +1983,11 @@ function vTriangleMatch(b, P) {
       <path d="M${corner} ${floor} H${tip}" stroke="${legs[0]}" stroke-width="4"/>
       <path d="M${corner} ${floor} V${apex}" stroke="${legs[1]}" stroke-width="4"/>
       <path d="M${corner} ${apex} L${tip} ${floor}" stroke="${legs[2]}" stroke-width="4"/>` +
-      vText(left + width / 2, floor + 22, 4 * scale, legs[0], 20) +
-      vText(corner + (reflected ? 16 : -16), floor - height / 2, 3 * scale, legs[1], 20) +
-      vText(left + width / 2, floor - height / 2 - 14, 5 * scale, legs[2], 20);
+      vText(left + width / 2, floor + 22, labels ? labels[0] : 4 * scale, legs[0], 20) +
+      vText(corner + (reflected ? 16 : -16), floor - height / 2, labels ? labels[1] : 3 * scale, legs[1], 20) +
+      (labels && !labels[2] ? '' : vText(left + width / 2, floor - height / 2 - 14, labels ? labels[2] : 5 * scale, legs[2], 20));
   };
-  return { h: 218, svg: draw(107, 1, false) + `<g opacity="${vPhase(P, .2, .9)}">${draw(355, b.scale, b.scale === 1)}</g>` };
+  return { h: 218, svg: draw(107, 1, false, b.labels?.[0]) + `<g opacity="${vPhase(P, .2, .9)}">${draw(355, b.scale, b.scale === 1, b.labels?.[1])}</g>` };
 }
 
 /* Area models: mode 'sq' (a+b)², 'prod' (a+b)(a+c), 'diff' (a−b)², 'dsq' a²−b² = (a+b)(a−b).
@@ -3361,6 +3361,7 @@ function init() {
 <script src="limits-and-equations.js"></script>
 <script src="worked-example-visuals.js"></script>
 <script src="conceptual-examples.js"></script>
+<script src="math-shorts.js"></script>
 <script>init(); initSiteServices();</script>
 </body>
 </html>

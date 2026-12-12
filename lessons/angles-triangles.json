@@ -317,6 +317,17 @@
       }
     },
     {
+      "t": "p",
+      "text": {
+        "en": "Write $△ABC ∼ △DEF$ to match A with D, B with E and C with F. Read each ratio in the same direction, from the original to the scaled triangle or vice versa.",
+        "ar": "نكتب $△ABC ∼ △DEF$ بحيث تقابل A الزاوية D، وتقابل B الزاوية E، وتقابل C الزاوية F. اقرأ كل نسبة في الاتجاه نفسه، من المثلث الأصلي إلى المكبّر أو بالعكس."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "similarTriangles"
+    },
+    {
       "t": "example",
       "title": {
         "en": "Similarity: enlarge a triangle",
@@ -340,6 +351,87 @@
       "caption": {
         "en": "Match the same-coloured sides. All three lengths double and the matching angles stay equal.",
         "ar": "قارن الأضلاع ذات اللون نفسه. تتضاعف الأطوال الثلاثة، وتبقى الزوايا المتناظرة متساوية."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Measure a tree from its shadow",
+        "ar": "قِس ارتفاع شجرة من ظلّها"
+      },
+      "intro": {
+        "en": "A person 1.5 m tall casts a 2 m shadow. At the same time, a tree casts a 12 m shadow on level ground. How tall is the tree?",
+        "ar": "طول شخص ١٫٥ متر وظلّه متران. في الوقت نفسه تلقي شجرة ظلّاً طوله ١٢ متراً على أرض أفقية. ما ارتفاع الشجرة؟"
+      },
+      "figure": {
+        "kind": "triangle-match",
+        "scale": 2,
+        "caption": {
+          "en": "The base is the shadow and the vertical side is the height. The two sketches use different scales so both are easy to read.",
+          "ar": "القاعدة تمثّل الظل والضلع الرأسي يمثّل الارتفاع. استُخدم مقياسان مختلفان لتسهيل قراءة الرسمين."
+        },
+        "labels": [
+          [
+            "2 m",
+            "1.5 m"
+          ],
+          [
+            "12 m",
+            "h"
+          ]
+        ]
+      },
+      "steps": [
+        {
+          "en": "The ground and each upright height make a right angle. Parallel sunlight makes the other angle equal, so the two triangles are similar by AA.",
+          "ar": "يصنع الارتفاع مع الأرض زاوية قائمة في كل مثلث. وتُعطي أشعّة الشمس المتوازية زاوية ثانية متساوية، لذا يتشابه المثلثان بحالة AA."
+        },
+        {
+          "en": "The tree’s shadow is $12/2=6$ times as long. Its height is also six times as large: $h=1.5×6=9$ m.",
+          "ar": "طول ظلّ الشجرة $12/2=6$ أضعاف ظلّ الشخص. إذن ارتفاعها أيضاً ستة أضعاف طوله: $h=1.5×6=9$ أمتار."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "triangle-match",
+      "scale": 2,
+      "baseWidth": 59,
+      "riseOverRun": 1.3333333333333333,
+      "labels": [
+        [
+          "6",
+          "8",
+          "10"
+        ],
+        [
+          "x",
+          "16",
+          "20"
+        ]
+      ],
+      "caption": {
+        "en": "Use a known pair of matching sides, such as 8 and 16, to find x.",
+        "ar": "استخدم ضلعين متناظرين معلومين، مثل ٨ و١٦، لإيجاد x."
+      }
+    },
+    {
+      "t": "mcq",
+      "inlinePractice": true,
+      "q": {
+        "en": "The matching sides of two similar triangles are 6 and x, 8 and 16, and 10 and 20. What is x?",
+        "ar": "الأضلاع المتناظرة لمثلثين متشابهين هي ٦ وx، و٨ و١٦، و١٠ و٢٠. ما قيمة x؟"
+      },
+      "options": [
+        "12",
+        "10",
+        "14",
+        "18"
+      ],
+      "answer": 0,
+      "explain": {
+        "en": "The scale factor is $16/8=2$, so $x=6×2=12$.",
+        "ar": "معامل التشابه $16/8=2$، لذا $x=6×2=12$."
       }
     },
     {
@@ -418,6 +510,55 @@
           }
         ]
       ]
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Why do bridges use triangles?",
+        "ar": "لماذا تُستخدم المثلثات في الجسور؟"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Imagine a frame made of stiff bars with pins at the joints. Pull one corner of the four-bar frame sideways. Can its angles change while the bars keep their lengths?",
+        "ar": "تخيّل إطاراً من قضبان صلبة تصل بينها مفاصل دوّارة. اسحب أحد أركان الإطار الرباعي جانباً. هل تستطيع زواياه أن تتغيّر مع بقاء أطوال القضبان ثابتة؟"
+      }
+    },
+    {
+      "t": "widget",
+      "w": "bridgeBrace"
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Lock a four-bar frame with one diagonal",
+        "ar": "ثبّت الإطار الرباعي بقطر واحد"
+      },
+      "steps": [
+        {
+          "en": "With four bars alone, the pinned corners can rotate. Add a fixed-length diagonal. It divides the frame into two triangles.",
+          "ar": "مع أربعة قضبان فقط، تستطيع المفاصل الدوران. أضف دعامة قطرية ثابتة الطول. تقسم الدعامة الإطار إلى مثلثين."
+        },
+        {
+          "en": "Three side lengths fix a triangle’s shape by side–side–side congruence. The two triangles share the diagonal, so the whole frame keeps its shape in this idealised model. Bridge trusses use repeated triangles to limit this kind of distortion.",
+          "ar": "تحدّد أطوال الأضلاع الثلاثة شكل المثلث وفق تطابق ضلع–ضلع–ضلع. يشترك المثلثان في الدعامة القطرية، فيحافظ الإطار كله على شكله في هذا النموذج المثالي. وتستعمل الجسور الشبكية مثلثات متكرّرة للحدّ من هذا التشوّه."
+        }
+      ]
+    },
+    {
+      "t": "num",
+      "inlinePractice": true,
+      "q": {
+        "en": "How many triangles does one diagonal make in the pictured four-bar frame?",
+        "ar": "إلى كم مثلث تقسم الدعامة القطرية الإطار الرباعي المرسوم؟"
+      },
+      "answer": 2,
+      "tol": 0,
+      "solution": {
+        "en": "Each side of the shared diagonal belongs to one triangle.",
+        "ar": "على كل جهة من القطر المشترك يقع مثلث واحد."
+      }
     },
     {
       "t": "num",
@@ -511,6 +652,22 @@
       "note": {
         "en": "interactive geometry applets",
         "ar": "تطبيقات هندسية تفاعلية"
+      }
+    },
+    {
+      "title": "شرح تشابه المثلثات — Shared lesson",
+      "url": "https://chatgpt.com/share/6b1d4376-d71c-83eb-bab5-cb192407a41b",
+      "note": {
+        "en": "Source explanation for the similarity activity and shadow example.",
+        "ar": "الشرح الأصلي لنشاط التشابه ومثال الظلال."
+      }
+    },
+    {
+      "title": "تقنية في دقيقة — لماذا تُبنى الجسور بالمثلثات وليس المربعات؟",
+      "url": "https://www.youtube.com/shorts/IojqD_mFp-g",
+      "note": {
+        "en": "Arabic Short by تقنية في دقيقة. The worked example and diagram were created for Understand Math.",
+        "ar": "مقطع عربي من قناة «تقنية في دقيقة». المثال المحلول والرسم من إعداد موقع افهم الرياضيات."
       }
     }
   ],
