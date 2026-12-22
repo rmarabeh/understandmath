@@ -260,16 +260,72 @@
       }
     },
     {
-      "t": "facebook-reel",
-      "id": "1854943632375155",
+      "t": "example",
       "title": {
-        "en": "What does a matrix actually do?",
-        "ar": "ماذا تفعل المصفوفة؟"
+        "en": "Rotate a shape on a grid",
+        "ar": "تدوير شكل على الشبكة"
       },
-      "text": {
-        "en": "From Concept First. As you watch, follow the grid lines. Imagine doubling every horizontal coordinate while keeping every vertical coordinate fixed. What happens to a square?",
-        "ar": "من Concept First. تتبّع خطوط الشبكة أثناء المشاهدة. تخيّل مضاعفة كل إحداثي أفقي مع إبقاء الإحداثي الرأسي ثابتًا. ماذا يحدث للمربّع؟"
-      }
+      "figure": {
+        "kind": "vec",
+        "range": [
+          -3,
+          3
+        ],
+        "matrix": [
+          [
+            0,
+            -1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "vecs": [
+          {
+            "v": [
+              1,
+              0
+            ],
+            "color": "#e11d48",
+            "label": "i"
+          },
+          {
+            "v": [
+              0,
+              1
+            ],
+            "color": "#0d9488",
+            "label": "j"
+          },
+          {
+            "v": [
+              2,
+              1
+            ],
+            "color": "#4338ca",
+            "label": "P"
+          }
+        ],
+        "caption": {
+          "en": "The arrows show where the basis vectors and point P land after the quarter-turn.",
+          "ar": "توضّح الأسهم مواضع متجهي الأساس والنقطة P بعد دورانها ربع دورة."
+        }
+      },
+      "steps": [
+        {
+          "en": "Imagine turning the grid a quarter-turn counterclockwise around the origin. The point $(1,0)$ lands at $(0,1)$, and $(0,1)$ lands at $(−1,0)$.",
+          "ar": "تخيّل تدوير الشبكة ربع دورة عكس عقارب الساعة حول نقطة الأصل. تنتقل النقطة $(1,0)$ إلى $(0,1)$، وتنتقل النقطة $(0,1)$ إلى $(−1,0)$."
+        },
+        {
+          "en": "Use these images as the columns of the rotation matrix. Each point $(x,y)$ moves to $(−y,x)$.",
+          "ar": "استخدم إحداثيي كل صورة عمودًا في مصفوفة الدوران. بهذا تنتقل كل نقطة $(x,y)$ إلى $(−y,x)$."
+        },
+        {
+          "en": "A roof corner at $(2,1)$ moves to $(−1,2)$. Apply the same rule to every corner and reconnect them to see the whole shape turn.",
+          "ar": "تنتقل زاوية السقف من $(2,1)$ إلى $(−1,2)$. طبّق القاعدة نفسها على بقية الرؤوس وصِل بينها لترى دوران الشكل كله."
+        }
+      ]
     },
     {
       "t": "example",

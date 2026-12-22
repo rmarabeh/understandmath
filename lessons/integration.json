@@ -295,16 +295,25 @@
       }
     },
     {
-      "t": "facebook-reel",
-      "id": "1529691158510898",
+      "t": "example",
       "title": {
-        "en": "How does an electricity meter measure energy?",
-        "ar": "كيف يقيس عدّاد الكهرباء الطاقة المستهلكة؟"
+        "en": "Read the electricity meter",
+        "ar": "كيف نقرأ عدّاد الكهرباء؟"
       },
-      "text": {
-        "en": "From Concept First. Power is the rate of energy use. At a constant 2 kW for 3 hours, the meter adds 6 kWh. If power changes, what does the area under the power–time graph measure?",
-        "ar": "من Concept First. القدرة هي معدّل استهلاك الطاقة. عند قدرة ثابتة مقدارها ٢ كيلوواط لمدة ٣ ساعات، يسجّل العدّاد ٦ كيلوواط ساعة. إذا تغيّرت القدرة، فماذا تمثّل المساحة تحت منحنى القدرة مع الزمن؟"
-      }
+      "steps": [
+        {
+          "en": "A meter counts energy in kilowatt-hours. Its reading increases faster when power in kilowatts is higher. On a graph of meter reading against time, the slope at an instant gives the power at that instant.",
+          "ar": "يسجّل العدّاد الطاقة بوحدة الكيلوواط ساعة. وتزداد قراءته بسرعة أكبر عندما ترتفع القدرة بالكيلوواط. على رسم قراءة العدّاد مع الزمن، يمثّل ميل المنحنى عند لحظة ما القدرة في تلك اللحظة."
+        },
+        {
+          "en": "Suppose you use $2$ kW for the first $3$ hours and $1$ kW for the next $2$ hours. On the power–time graph, picture two rectangles with widths $3$ and $2$ hours and heights $2$ and $1$ kW.",
+          "ar": "افترض أن القدرة كانت $2$ كيلوواط في الساعات الثلاث الأولى، ثم $1$ كيلوواط في الساعتين التاليتين. تخيّل على رسم القدرة مع الزمن مستطيلين عرضاهما $3$ و$2$ ساعة، وارتفاعاهما $2$ و$1$ كيلوواط."
+        },
+        {
+          "en": "The energy used is the sum of the rectangle areas: $2 × 3 + 1 × 2 = 8$ kWh. When power varies continuously, the area under the curve gives the same kind of total by integration.",
+          "ar": "الطاقة المستهلكة هي مجموع مساحتي المستطيلين: $2 × 3 + 1 × 2 = 8$ كيلوواط ساعة. وعندما تتغير القدرة باستمرار، نحسب الطاقة الكلية بالتكامل، أي بإيجاد المساحة تحت المنحنى."
+        }
+      ]
     },
     {
       "t": "example",

@@ -187,7 +187,6 @@ svg{direction:ltr}
 .lesson h1{font-size:clamp(32px,4.5vw,48px);margin:10px 0 6px;letter-spacing:-1px}
 html[lang=ar] .lesson h1{letter-spacing:0}
 .lesson h2{margin-top:36px;font-size:26px}
-.lesson-video iframe{display:block;width:min(100%,360px);aspect-ratio:9/16;margin:12px auto;border:0}
 .lesson p,.lesson li{color:var(--ink);font-size:17px}
 .lesson ul,.lesson ol{padding-inline-start:22px}
 .meta{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 18px}
@@ -1689,19 +1688,6 @@ function blockHTML(b, key) {
     case 'p': return `<p>${rich(L(b.text))}</p>`;
     case 'list': return `<ul>${b.items.map(item => `<li>${rich(L(item))}</li>`).join('')}</ul>`;
     case 'visual': return visualHTML(b, key);
-    case 'facebook-reel': {
-      if (!/^\d+$/.test(b.id)) return '';
-      const url = 'https://www.facebook.com/reel/' + b.id + '/';
-      const player = 'https://www.facebook.com/plugins/video.php?' +
-        new URLSearchParams({ href: url, show_text: 'false', width: '360' }).toString();
-      return `<div class="box lesson-video">
-        <h3>${esc(L(b.title))}</h3><p>${rich(L(b.text))}</p>
-        <div class="actions">
-          <button type="button" class="btn" data-reel-player="${esc(player)}">${esc(L(T('Load Facebook video', 'تحميل فيديو فيسبوك')))}</button>
-          <a class="btn outline" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(L(T('Watch on Facebook', 'شاهد على فيسبوك')))}</a>
-        </div>
-      </div>`;
-    }
     case 'key': return `<p class="keyline">${rich(L(b.text))}</p>`;
     case 'tip': return box('tip', esc(t('ls.tip')), `<p>${rich(L(b.text))}</p>`);
     case 'model': return box('model', esc(t('ls.model')) + (b.title ? ' · ' + rich(L(b.title)) : ''), `<p>${rich(L(b.text))}</p>`);
@@ -1838,19 +1824,6 @@ function lessonForKey(key) { const [slug, k] = key.split(':'); return lessonBySl
 function refreshQuiz(key) { document.querySelectorAll(`[data-quiz="${CSS.escape(key)}"]`).forEach(host => { host.innerHTML = quizHTML(lessonForKey(key), key); }); }
 
 function onLessonClick(e) {
-  const playReel = e.target.closest('[data-reel-player]');
-  if (playReel) {
-    const card = playReel.closest('.lesson-video');
-    const player = document.createElement('iframe');
-    player.src = playReel.dataset.reelPlayer;
-    player.title = card.querySelector('h3').textContent;
-    player.allowFullscreen = true;
-    card.appendChild(player);
-    playReel.remove();
-    player.focus({ preventScroll: true });
-    return;
-  }
-
   const completion = e.target.closest('[data-complete-lesson]');
   if (completion) { toggleLessonComplete(completion); return; }
   const rv = e.target.closest('[data-vreplay]');
