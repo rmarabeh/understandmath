@@ -283,6 +283,31 @@
       }
     },
     {
+      "t": "example",
+      "title": {
+        "en": "Complete the square by filling a corner",
+        "ar": "أكمل المربّع بملء الزاوية"
+      },
+      "steps": [
+        {
+          "en": "Start with $x² + 6x + 5 = 0$. Move 5 to the other side. Picture $x² + 6x$ as an $x$-by-$x$ square plus two strips of size $3$ by $x$.",
+          "ar": "ابدأ بـ $x² + 6x + 5 = 0$. انقل العدد ٥ إلى الطرف الآخر. تخيّل $x² + 6x$ على هيئة مربّع ضلعه $x$ وشريطين أبعادهما $3$ و$x$."
+        },
+        {
+          "en": "Place the strips along adjacent sides of the square. Filling the $3$-by-$3$ corner adds $9$. Add $9$ to both sides to get $(x + 3)² = 4$.",
+          "ar": "ضع الشريطين على ضلعين متجاورين. ملء الزاوية الناقصة بمربّع أبعاده $3$ و$3$ يضيف $9$. أضف $9$ إلى الطرفين فتحصل على $(x + 3)² = 4$."
+        },
+        {
+          "en": "Both $2$ and $−2$ square to $4$, so $x + 3 = ±2$ and the solutions are $−1$ and $−5$. The area picture explains the identity, and the algebra works for negative values of $x$ too.",
+          "ar": "مربّع كلٍّ من $2$ و$−2$ يساوي $4$، لذلك $x + 3 = ±2$ والحلّان هما $−1$ و$−5$. يوضّح رسم المساحة المتطابقة، وتصح الخطوات الجبرية حتى عندما تكون قيمة $x$ سالبة."
+        },
+        {
+          "en": "The quadratic formula uses the same steps for $ax² + bx + c = 0$: divide by $a$ (with $a ≠ 0$), move the constant, and add the square of half the linear coefficient to each side.",
+          "ar": "يتبع القانون العام الخطوات نفسها مع $ax² + bx + c = 0$: اقسم على $a$ (حيث $a ≠ 0$)، وانقل الحد الثابت، ثم أضف مربّع نصف معامل الحد الخطي إلى الطرفين."
+        }
+      ]
+    },
+    {
       "t": "eq",
       "tex": "x = [[−b ± √(b² − 4ac)|2a]]"
     },
