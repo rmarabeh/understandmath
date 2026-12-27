@@ -27,6 +27,15 @@ try {
     await page.goto(`${origin}/Understand_Math.html?lang=en#lessons`);
     await page.locator('#topicgrid .tile').first().waitFor();
     assert.equal(await page.locator('#resume-lesson').isVisible(), false);
+    const paths = await page.locator('#learning-paths .learning-path').evaluateAll(cards =>
+      cards.map(card => [...card.querySelectorAll('ol a')].map(link => link.hash.slice(8))));
+    assert.deepEqual(paths.map(path => path.length), [15, 15, 12, 12, 10, 11, 19]);
+    assert.equal(new Set(paths.flat()).size, 92);
+    assert.deepEqual(paths[1].filter(slug => paths[2].includes(slug)),
+      ['pythagorean-theorem', 'coordinate-geometry']);
+    assert.deepEqual(paths[6].slice(-8), ['numerical-methods', 'bisection-method', 'newton-method',
+      'numerical-integration', 'differential-equations', 'euler-method', 'dynamical-systems',
+      'partial-differential-equations']);
     assert.ok(await page.locator('#topicgrid .tile').evaluateAll(cards =>
       cards.every(card => card.getBoundingClientRect().right <= innerWidth + 1)));
     const overflow = await page.evaluate(() => {
