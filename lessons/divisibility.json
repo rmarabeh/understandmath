@@ -232,104 +232,108 @@
       }
     },
     {
-      "t": "example",
-      "title": {
-        "en": "GCD of 84 and 36 by Euclid's algorithm",
-        "ar": "القاسم المشترك الأكبر لـ ٨٤ و٣٦ بخوارزمية إقليدس"
-      },
-      "steps": [
+      "t": "group",
+      "blocks": [
         {
-          "en": "$84 = 2 × 36 + 12$.",
-          "ar": "$84 = 2 × 36 + 12$."
-        },
-        {
-          "en": "$36 = 3 × 12 + 0$.",
-          "ar": "$36 = 3 × 12 + 0$."
-        },
-        {
-          "en": "The last non-zero remainder is 12, so $\\gcd(84, 36) = 12$.",
-          "ar": "آخر باقٍ غير صفري هو ١٢، إذن القاسم المشترك الأكبر $= 12$."
-        }
-      ],
-      "stepDiagram": true
-    },
-    {
-      "t": "h",
-      "text": {
-        "en": "Two timers on the same clock",
-        "ar": "مؤقّتان على الساعة نفسها"
-      }
-    },
-    {
-      "t": "p",
-      "text": {
-        "en": "Two alarms start together at 8:00. One rings every 12 minutes and the other every 18 minutes. We can use the same two numbers to answer two different questions.",
-        "ar": "يبدأ مؤقّتان معًا الساعة ٨:٠٠. يرنّ أحدهما كل ١٢ دقيقة والآخر كل ١٨ دقيقة. نستخدم العددين نفسيهما للإجابة عن سؤالين مختلفين."
-      }
-    },
-    {
-      "t": "example",
-      "title": {
-        "en": "GCD: the longest tick that fits both schedules",
-        "ar": "القاسم المشترك الأكبر: أطول تدريج يناسب المؤقّتين"
-      },
-      "steps": [
-        {
-          "en": "A tick every 6 minutes fits both schedules exactly: 12 minutes is two ticks, and 18 minutes is three ticks.",
-          "ar": "تدريج كل ٦ دقائق يناسب الموعدين: ١٢ دقيقة تساوي فترتين، و١٨ دقيقة تساوي ثلاث فترات."
-        },
-        {
-          "en": "The common divisors of 12 and 18 are 1, 2, 3, and 6 minutes. The greatest is 6, so it is the longest equal tick that leaves no remainder in either interval.",
-          "ar": "القواسم المشتركة للعددين ١٢ و١٨ هي ١ و٢ و٣ و٦. أكبرها ٦، إذن أطول تدريج يقسم المدّتين دون باقٍ هو ٦ دقائق."
-        }
-      ]
-    },
-    {
-      "t": "visual",
-      "kind": "bars",
-      "rows": [
-        {
-          "n": 3,
-          "k": 3,
-          "label": {
-            "en": "Alarm A",
-            "ar": "المؤقّت أ"
+          "t": "example",
+          "title": {
+            "en": "GCD of 84 and 36 by Euclid's algorithm",
+            "ar": "القاسم المشترك الأكبر لـ ٨٤ و٣٦ بخوارزمية إقليدس"
           },
-          "color": "#2563eb"
+          "steps": [
+            {
+              "en": "$84 = 2 × 36 + 12$.",
+              "ar": "$84 = 2 × 36 + 12$."
+            },
+            {
+              "en": "$36 = 3 × 12 + 0$.",
+              "ar": "$36 = 3 × 12 + 0$."
+            },
+            {
+              "en": "The last non-zero remainder is 12, so $\\gcd(84, 36) = 12$.",
+              "ar": "آخر باقٍ غير صفري هو ١٢، إذن القاسم المشترك الأكبر $= 12$."
+            }
+          ],
+          "stepDiagram": true
         },
         {
-          "n": 2,
-          "k": 2,
-          "label": {
-            "en": "Alarm B",
-            "ar": "المؤقّت ب"
+          "t": "h",
+          "text": {
+            "en": "Two timers on the same clock",
+            "ar": "مؤقّتان على الساعة نفسها"
+          }
+        },
+        {
+          "t": "p",
+          "text": {
+            "en": "Two alarms start together at 8:00. One rings every 12 minutes and the other every 18 minutes. We can use the same two numbers to answer two different questions.",
+            "ar": "يبدأ مؤقّتان معًا الساعة ٨:٠٠. يرنّ أحدهما كل ١٢ دقيقة والآخر كل ١٨ دقيقة. نستخدم العددين نفسيهما للإجابة عن سؤالين مختلفين."
+          }
+        },
+        {
+          "t": "example",
+          "title": {
+            "en": "GCD: the longest tick that fits both schedules",
+            "ar": "القاسم المشترك الأكبر: أطول تدريج يناسب المؤقّتين"
           },
-          "color": "#0d9488"
-        }
-      ],
-      "caption": {
-        "en": "Both bars span 36 minutes after 8:00. Each blue block lasts 12 minutes and each green block lasts 18. The first shared right edge is at 8:36.",
-        "ar": "يمتد الشريطان ٣٦ دقيقة بعد الساعة ٨:٠٠. المقطع الأزرق ١٢ دقيقة والمقطع الأخضر ١٨ دقيقة. تتوافق أول نهاية مشتركة عند الساعة ٨:٣٦."
-      }
-    },
-    {
-      "t": "example",
-      "title": {
-        "en": "LCM: the first time both alarms ring again",
-        "ar": "المضاعف المشترك الأصغر: أول موعد يرنّ فيه المؤقّتان معًا"
-      },
-      "steps": [
-        {
-          "en": "Count minutes after 8:00. The first alarm rings after 12, 24, 36, … minutes. The second rings after 18, 36, 54, … minutes.",
-          "ar": "ابدأ العد من الساعة ٨:٠٠. يرنّ المؤقّت الأول بعد ١٢، ٢٤، ٣٦، … دقيقة، ويرنّ الثاني بعد ١٨، ٣٦، ٥٤، … دقيقة."
+          "steps": [
+            {
+              "en": "A tick every 6 minutes fits both schedules exactly: 12 minutes is two ticks, and 18 minutes is three ticks.",
+              "ar": "تدريج كل ٦ دقائق يناسب الموعدين: ١٢ دقيقة تساوي فترتين، و١٨ دقيقة تساوي ثلاث فترات."
+            },
+            {
+              "en": "The common divisors of 12 and 18 are 1, 2, 3, and 6 minutes. The greatest is 6, so it is the longest equal tick that leaves no remainder in either interval.",
+              "ar": "القواسم المشتركة للعددين ١٢ و١٨ هي ١ و٢ و٣ و٦. أكبرها ٦، إذن أطول تدريج يقسم المدّتين دون باقٍ هو ٦ دقائق."
+            }
+          ]
         },
         {
-          "en": "The first positive number in both lists is 36. So 36 is the LCM, and the alarms first ring together again at 8:36.",
-          "ar": "أول عدد موجب يظهر في القائمتين هو ٣٦. إذن ٣٦ هو المضاعف المشترك الأصغر، وأول رنين مشترك بعد البداية يكون عند الساعة ٨:٣٦."
-        },
-        {
-          "en": "Every positive multiple of 36 is also a common multiple: 36, 72, 108, … . The list keeps growing, so there is no greatest common multiple for these positive numbers.",
-          "ar": "كل مضاعف موجب للعدد ٣٦ هو أيضًا مضاعف مشترك: ٣٦، ٧٢، ١٠٨، … . وتستمر القائمة بلا نهاية، لذلك لا يوجد مضاعف مشترك أكبر لهذين العددين الموجبين."
+          "t": "example",
+          "title": {
+            "en": "LCM: the first time both alarms ring again",
+            "ar": "المضاعف المشترك الأصغر: أول موعد يرنّ فيه المؤقّتان معًا"
+          },
+          "steps": [
+            {
+              "en": "Count minutes after 8:00. The first alarm rings after 12, 24, 36, … minutes. The second rings after 18, 36, 54, … minutes.",
+              "ar": "ابدأ العد من الساعة ٨:٠٠. يرنّ المؤقّت الأول بعد ١٢، ٢٤، ٣٦، … دقيقة، ويرنّ الثاني بعد ١٨، ٣٦، ٥٤، … دقيقة."
+            },
+            {
+              "en": "The first positive number in both lists is 36. So 36 is the LCM, and the alarms first ring together again at 8:36.",
+              "ar": "أول عدد موجب يظهر في القائمتين هو ٣٦. إذن ٣٦ هو المضاعف المشترك الأصغر، وأول رنين مشترك بعد البداية يكون عند الساعة ٨:٣٦."
+            },
+            {
+              "en": "Every positive multiple of 36 is also a common multiple: 36, 72, 108, … . The list keeps growing, so there is no greatest common multiple for these positive numbers.",
+              "ar": "كل مضاعف موجب للعدد ٣٦ هو أيضًا مضاعف مشترك: ٣٦، ٧٢، ١٠٨، … . وتستمر القائمة بلا نهاية، لذلك لا يوجد مضاعف مشترك أكبر لهذين العددين الموجبين."
+            }
+          ],
+          "figure": {
+            "kind": "bars",
+            "rows": [
+              {
+                "n": 3,
+                "k": 3,
+                "label": {
+                  "en": "Alarm A",
+                  "ar": "المؤقّت أ"
+                },
+                "color": "#2563eb"
+              },
+              {
+                "n": 2,
+                "k": 2,
+                "label": {
+                  "en": "Alarm B",
+                  "ar": "المؤقّت ب"
+                },
+                "color": "#0d9488"
+              }
+            ],
+            "caption": {
+              "en": "Both bars span 36 minutes after 8:00. Each blue block lasts 12 minutes and each green block lasts 18. The first shared right edge is at 8:36.",
+              "ar": "يمتد الشريطان ٣٦ دقيقة بعد الساعة ٨:٠٠. المقطع الأزرق ١٢ دقيقة والمقطع الأخضر ١٨ دقيقة. تتوافق أول نهاية مشتركة عند الساعة ٨:٣٦."
+            }
+          }
         }
       ]
     },
