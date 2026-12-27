@@ -1,5 +1,5 @@
 const SITE_SERVICE_TEXT = {
-  emailDraft: T('Your email app will open with a draft. Send it there when ready.', 'سيفتح تطبيق البريد مسوّدة. أرسلها منه عندما تكون جاهزة.'),
+  notConfigured: T('The suggestion box is unavailable until the feedback service is connected.', 'صندوق الاقتراحات غير متاح حتى تُربط خدمة الملاحظات.'),
   visitsUnavailable: T('Visit count is temporarily unavailable.', 'عدد الزيارات غير متاح مؤقتاً.'),
   sending: T('Sending…', 'جارٍ الإرسال…'),
   sent: T('Your feedback was sent.', 'أُرسلت ملاحظاتك.'),
@@ -26,30 +26,8 @@ function initSiteServices() {
   $('lang').addEventListener('click', refreshText);
 
   if (!/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(endpoint)) {
-    const send = $('site-feedback-send');
-    const setDraftLabel = () => {
-      send.textContent = L(T('Open email draft', 'افتح مسوّدة بريد'));
-    };
-    form.hidden = false;
-    setDraftLabel();
-    $('lang').addEventListener('click', setDraftLabel);
-    form.addEventListener('submit', event => {
-      event.preventDefault();
-      const fields = new FormData(form);
-      const message = fields.get('message').trim();
-      if (!message) {
-        feedbackStatus = 'invalid';
-        refreshText();
-        return;
-      }
-      const reply = fields.get('reply').trim();
-      const contact = document.querySelector('.contact-email').href;
-      const body = reply ? message + '\n\n' + L(T('Reply to', 'عنوان الرد')) + ' ' + reply : message;
-      const subject = L(T('Understand Math feedback', 'ملاحظات على موقع افهم الرياضيات'));
-      feedbackStatus = 'emailDraft';
-      refreshText();
-      location.href = contact + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
-    });
+    feedbackStatus = 'notConfigured';
+    refreshText();
     return;
   }
 

@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { createRequire } from 'node:module';
 import { resolve, sep } from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { readFile } from 'node:fs/promises';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const origin = 'https://understandmath.test';
@@ -21,6 +22,16 @@ try {
     if (url.origin !== origin || !file.startsWith(root + sep)) return route.abort();
     try { await route.fulfill({path: file}); } catch { await route.fulfill({status: 404, body: 'Not found'}); }
   });
+  for (const width of [320, 390]) {
+    await page.setViewportSize({ width, height: 850 });
+    await page.goto(`${origin}/Understand_Math.html?lang=en#lessons`);
+    await page.locator('#lessongrid .lessoncard').first().waitFor();
+    assert.equal(await page.locator('#resume-lesson').isVisible(), false);
+    assert.ok(await page.locator('#lessongrid .lessoncard').evaluateAll(cards =>
+      cards.every(card => card.getBoundingClientRect().right <= innerWidth + 1)));
+    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
+  }
+
   for (const width of [320, 390, 1280]) {
     await page.setViewportSize({width, height: 850});
     for (const lang of ['en','ar']) {
@@ -42,6 +53,10 @@ try {
           for (const { id } of lesson.blocks.filter(block => block.t === 'lab')) {
             if (!article.querySelector(`.labhost > #${id}`) || document.querySelectorAll(`#${id}`).length !== 1)
               errors.push(`${lesson.slug}: activity ${id} must be mounted once inside the lesson`);
+          }
+          for (const experiment of article.querySelectorAll('.widget[data-widget], .concept-experiment')) {
+            if (!experiment.querySelector('.experiment-guide')?.textContent.trim())
+              errors.push(`${lesson.slug}: missing experiment question for ${experiment.dataset.widget || experiment.dataset.concept}`);
           }
           const questions = lesson.blocks.filter(block => block.t === 'num' || block.t === 'mcq');
           if (questions.length < 3) errors.push(`${lesson.slug}: fewer than three graded checks`);
@@ -214,6 +229,44 @@ try {
   assert.equal(await formal.getAttribute('open'), null);
   await formal.locator('summary').click();
   await formal.locator('[data-widget="derivativeBands"]').waitFor();
+
+  for (const [slug, title, figures] of [
+    ['quadratic-functions', /Complete the square by filling/, 1],
+    ['fractions', /quarter-cups fit|half-metre pieces/, 2],
+    ['circles', /doubling the radius quadruple/, 1],
+    ['symmetry', /An equilateral triangle/, 1]
+  ]) {
+    await page.goto(`${origin}/en/lessons/${slug}.html`);
+    const examples = page.locator('.example').filter({ has: page.getByRole('heading', { name: title }) });
+    assert.equal(await examples.locator('figure svg[role="img"]').count(), figures);
+  }
+
+  const feedbackPage = await browser.newPage();
+  const endpoint = 'https://script.google.com/macros/s/test-deployment/exec';
+  let submitted;
+  await feedbackPage.route(`${endpoint}**`, async route => {
+    const payload = route.request().postData() ? JSON.parse(route.request().postData()) : null;
+    if (payload?.action === 'feedback') submitted = payload;
+    await route.fulfill({
+      json: payload?.action === 'feedback' ? { sent: true } : { count: 1 },
+      headers: { 'access-control-allow-origin': '*' }
+    });
+  });
+  await feedbackPage.route(`${origin}/**`, async route => {
+    const path = new URL(route.request().url()).pathname;
+    const file = resolve(root, '.' + path);
+    if (path !== '/Understand_Math.html') return route.fulfill({ path: file });
+    const markup = await readFile(file, 'utf8');
+    await route.fulfill({ contentType: 'text/html', body: markup.replace(/data-endpoint="[^"]*"/, `data-endpoint="${endpoint}"`) });
+  });
+  await feedbackPage.goto(`${origin}/Understand_Math.html?lang=en`);
+  await feedbackPage.locator('#site-feedback-title').click();
+  await feedbackPage.locator('#site-feedback-message').fill('Please add another example of symmetry.');
+  await feedbackPage.locator('#site-feedback-send').click();
+  await feedbackPage.getByText('Your feedback was sent.').waitFor();
+  assert.equal(submitted?.message, 'Please add another example of symmetry.');
+  assert.equal(await feedbackPage.locator('#site-feedback-message').inputValue(), '');
+  await feedbackPage.close();
 
   const staticPage = await browser.newPage({javaScriptEnabled:false});
   await staticPage.route(`${origin}/**`, route => route.fulfill({path:resolve(root,'.'+new URL(route.request().url()).pathname)}));

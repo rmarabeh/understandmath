@@ -28,17 +28,25 @@ if (process.argv.includes('--check')) {
 if (process.argv.includes('--pages')) {
   const out = join(root, 'dist');
   await mkdir(out, { recursive: true });
-  const source = await read('Understand_Math.html');
+  const base = process.env.SITE_URL;
+  const siteBase = base ? new URL(base.endsWith('/') ? base : base + '/') : undefined;
+  const escape = text => text.replace(/[&<>"']/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[char]));
+  const feedback = process.env.FEEDBACK_ENDPOINT?.trim();
+  if (feedback && !/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(feedback)) {
+    throw new Error('FEEDBACK_ENDPOINT must be a Google Apps Script deployment URL ending in /exec.');
+  }
+  const source = (await read('Understand_Math.html'))
+    .replace('content="share-card.png"', `content="${escape(siteBase ? new URL('share-card.png', siteBase).href : 'share-card.png')}"`)
+    .replace('id="site-services" data-endpoint=""', `id="site-services" data-endpoint="${escape(feedback || '')}"`);
   const meta = '<meta name="um-site-root" content="">';
   const home = source.replace('</head>', meta + '\n</head>').replace(
     '<div id="learning-paths"></div>',
     '<div id="learning-paths"></div><p><a class="chip" href="catalogue.html" data-i18n="lessons.direct">Direct lesson addresses</a></p>');
   await Promise.all([writeFile(join(out, 'index.html'), home), writeFile(join(out, 'Understand_Math.html'), home)]);
-  await Promise.all(['noto-sans-arabic.woff2', 'noto-sans-arabic-license.txt'].map(file => copyFile(join(root, file), join(out, file))));
+  await Promise.all(['noto-sans-arabic.woff2', 'noto-sans-arabic-license.txt', 'favicon.png', 'share-card.png'].map(file => copyFile(join(root, file), join(out, file))));
   const assets = [...new Set([...source.matchAll(/(?:src|href)="([a-z][a-z0-9-]*\.(?:js|css))"/g)].map(match => match[1]))];
   await Promise.all(assets.map(file => copyFile(join(root, file), join(out, file))));
 
-  const escape = text => text.replace(/[&<>"']/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[char]));
   const plain = text => text.replace(/[$*]/g, '').replace(/\[\[(.*?)\|(.*?)\]\]/g, '$1/$2').replace(/\\([a-z]+)/g, '$1');
   const routes = [];
   for (const lang of ['en','ar']) {
@@ -47,12 +55,15 @@ if (process.argv.includes('--pages')) {
       const dir = lang === 'ar' ? 'rtl' : 'ltr';
       const brand = lang === 'ar' ? 'افهم الرياضيات' : 'Understand Math';
       const title = escape(lesson.title[lang]);
-      const relativeAssets = source.replace(/((?:src|href)=")([a-z][a-z0-9-]*\.(?:js|css))"/g, '$1../../$2"');
+      const relativeAssets = source.replace(/((?:src|href)=")([a-z][a-z0-9-]*\.(?:js|css|png))"/g, '$1../../$2"');
       const path = `${lang}/lessons/${slug}.html`;
       routes.push(path);
       const markup = relativeAssets
         .replace(/<html[^>]*>/, `<html lang="${lang}" dir="${dir}">`)
         .replace(/<title>[^<]*<\/title>/, `<title>${title} | ${brand}</title>`)
+        .replace(/(<meta property="og:title" content=")[^"]+"/, `$1${title} | ${brand}"`)
+        .replace(/(<meta property="og:description" content=")[^"]+"/, `$1${escape(plain(lesson.definition[lang]))}"`)
+        .replace('content="share-card.png"', 'content="../../share-card.png"')
         .replace(/<meta name="description"[^>]*>/, '')
         .replace('</head>', `<meta name="description" content="${escape(plain(lesson.definition[lang]))}">
 <meta name="um-site-root" content="../../">
@@ -74,9 +85,8 @@ if (process.argv.includes('--pages')) {
 <h2>${lang === 'ar' ? 'الدروس بالعربية' : 'Lessons in English'}</h2><ul>${lessons.map(lesson =>
     `<li><a href="${lang}/lessons/${lesson.slug}.html">${escape(lesson.title[lang])}</a></li>`).join('')}</ul></section>`).join('');
   await writeFile(join(out,'catalogue.html'), `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lesson index | Understand Math</title><main><h1>Understand Math · افهم الرياضيات</h1>${list}</main></html>`);
-  const base = process.env.SITE_URL;
   if (base) {
-    const urls = ['catalogue.html', ...routes].map(path => `<url><loc>${escape(new URL(path, base.endsWith('/') ? base : base + '/').href)}</loc></url>`).join('');
+    const urls = ['catalogue.html', ...routes].map(path => `<url><loc>${escape(new URL(path, siteBase).href)}</loc></url>`).join('');
     await writeFile(join(out,'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls}</urlset>`);
   }
   console.log(`Generated ${routes.length} lesson pages in dist/.`);
