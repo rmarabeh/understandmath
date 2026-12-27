@@ -156,10 +156,9 @@ html[lang=ar] .predict b{letter-spacing:0}
 .storygrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .story{border-top:4px solid var(--accent)}
 .story .symbol{font-size:22px}
-.callout{background:var(--callout);color:#fff;border-radius:24px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.callout .actions{max-width:100%;align-items:center}
-.callout .home-contact{text-decoration:underline;text-underline-offset:.2em;padding:8px 4px}
-.callout p{color:var(--callout-ink)}
+.callout{background:var(--callout);border-radius:24px;padding:clamp(16px,4vw,36px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,2vw,20px)}
+.callout .btn{display:grid;place-items:center;text-align:center;min-height:72px;font-size:clamp(19px,2.4vw,26px);padding:14px 12px;overflow-wrap:anywhere}
+@media(max-width:460px){.callout{grid-template-columns:1fr}.callout .btn{min-height:60px}}
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
 #site-services{margin-top:1rem}
 #site-services p:empty{margin:0}
@@ -322,7 +321,7 @@ details.proof ol{margin:10px 0 0}
   .tile,.panel{padding:15px}
   .lessoncard{padding:clamp(10px,3.5vw,15px)}
   .lessoncard h3{font-size:clamp(15px,4.5vw,18px)}
-  .sectionhead,.callout{align-items:stretch;flex-direction:column}
+  .sectionhead{align-items:stretch;flex-direction:column}
   .searchbar{padding-inline:16px}
   .brand{font-size:14px}
   .btn{padding:10px 14px}
@@ -352,7 +351,6 @@ details.proof ol{margin:10px 0 0}
       <a href="#lessons" data-i18n="nav.lessons">Lessons</a>
       <a href="#history" data-i18n="nav.history">History</a>
       <a href="#resources" data-i18n="nav.resources">Resources</a>
-      <a href="#contact" data-i18n="nav.contact">Contact us</a>
     </nav>
     <div class="tools">
       <button class="iconbtn" id="theme" type="button" aria-label="Switch to dark mode">☾</button>
@@ -433,18 +431,11 @@ details.proof ol{margin:10px 0 0}
   </section>
 
   <section>
-    <div class="callout">
-      <div>
-        <h2 data-i18n="callout.title">See it. Explore it. Understand it.</h2>
-        <p data-i18n="callout.text">Mathematics is for everyone, everywhere.</p>
-      </div>
-      <div class="actions">
-        <a class="btn" href="#lessons" data-i18n="nav.lessons">Lessons</a>
-        <a class="btn" href="#history" data-i18n="nav.history">History</a>
-        <a class="btn" href="#resources" data-i18n="nav.resources">Resources</a>
-        <a class="home-contact" href="#contact" data-i18n="nav.contact">Contact us</a>
-      </div>
-    </div>
+    <nav class="callout" aria-label="Explore the site" data-i18n-aria="home.destinations">
+      <a class="btn" href="#lessons" data-i18n="nav.lessons">Lessons</a>
+      <a class="btn" href="#history" data-i18n="nav.history">History</a>
+      <a class="btn" href="#resources" data-i18n="nav.resources">Resources</a>
+    </nav>
   </section>
  </div>
   <section id="lessons" hidden>
@@ -639,7 +630,7 @@ const LANGS = { en: { dir: 'ltr', name: 'English' }, ar: { dir: 'rtl', name: 'ا
 const I18N = {
   en: {
     'brand': 'Understand Math', 'skip': 'Skip to content', 'menu': 'Menu', 'nav.label': 'Main',
-    'nav.about': 'About', 'nav.contact': 'Contact us', 'nav.history': 'History',
+    'nav.about': 'About', 'nav.history': 'History',
     'theme.toDark': 'Switch to dark mode', 'theme.toLight': 'Switch to light mode', 'lang.aria': 'التبديل إلى العربية (Switch to Arabic)',
     'hero.eyebrow': 'An interactive learning site',
     'hero.title': 'Understand mathematics, don’t memorise it.',
@@ -693,7 +684,7 @@ const I18N = {
 
     'hist.eyebrow': 'Ideas across civilizations', 'hist.title': 'People & stories of mathematics',
     'hist.text': 'Meet the people who changed how we understand the world.', 'hist.read': 'Read biography (MacTutor) ↗',
-    'callout.title': 'See it. Explore it. Understand it.', 'callout.text': 'Mathematics is for everyone, everywhere.', 'callout.cta': 'Keep exploring',
+    'home.destinations': 'Explore the site',
     'footer.text': 'An independent bilingual mathematics learning site.',
     'privacy.title': 'Privacy',
     'privacy.note': 'This browser stores your language, theme, lesson progress and practice answers. Where the feedback service is enabled, it counts visits and sends the message and optional reply address you enter to the site owner.',
@@ -762,7 +753,7 @@ const I18N = {
   },
   ar: {
     'brand': 'افهم الرياضيات', 'skip': 'تخطَّ إلى المحتوى', 'menu': 'القائمة', 'nav.label': 'التنقل الرئيسي',
-    'nav.about': 'عن الموقع', 'nav.contact': 'تواصل معنا', 'nav.history': 'التاريخ',
+    'nav.about': 'عن الموقع', 'nav.history': 'التاريخ',
     'theme.toDark': 'التبديل إلى الوضع الداكن', 'theme.toLight': 'التبديل إلى الوضع الفاتح', 'lang.aria': 'Switch to English (التبديل إلى الإنجليزية)',
     'hero.eyebrow': 'موقع تعليمي تفاعلي',
     'hero.title': 'افهم الرياضيات، لا تحفظها.',
@@ -816,7 +807,7 @@ const I18N = {
 
     'hist.eyebrow': 'أفكار عبر الحضارات', 'hist.title': 'علماء الرياضيات وقصصها',
     'hist.text': 'تعرّف على العلماء الذين غيّروا فهمنا للعالم.', 'hist.read': 'اقرأ السيرة (MacTutor، بالإنجليزية) ↗',
-    'callout.title': 'شاهدها، استكشفها، افهمها.', 'callout.text': 'الرياضيات للجميع، في كل مكان.', 'callout.cta': 'واصل الاستكشاف',
+    'home.destinations': 'استكشف الموقع',
     'footer.text': 'موقع مستقل لتعلّم الرياضيات بالعربية والإنجليزية.',
     'privacy.title': 'الخصوصية',
     'privacy.note': 'يحفظ هذا المتصفّح اللغة والمظهر وتقدّمك وإجابات التمارين. عند تفعيل خدمة الملاحظات، تسجّل الخدمة عدد الزيارات وترسل رسالتك وعنوان الرد الاختياري الذي تدخله إلى صاحب الموقع.',
