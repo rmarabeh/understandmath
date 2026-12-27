@@ -52,7 +52,8 @@ try {
     await page.locator('header .brand').click();
     await page.locator('#homeview').waitFor();
   }
-  assert.equal(await page.locator('#homeview .home-contact').getAttribute('href'), '#contact');
+  assert.equal(await page.locator('#navlinks a[href="#contact"], #homeview .callout a[href="#contact"]').count(), 0);
+  assert.equal(await page.locator('footer#contact .contact-email').isVisible(), true);
 
   for (const width of [320, 390, 1280]) {
     await page.setViewportSize({width, height: 850});
