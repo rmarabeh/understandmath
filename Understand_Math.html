@@ -99,7 +99,7 @@ section{margin:56px 0}
 /* Cards */
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .tile,.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:var(--shadow)}
-.tile{display:block;text-align:start;transition:transform .2s,border-color .2s;width:100%}
+.tile{display:block;min-width:0;overflow-wrap:anywhere;text-align:start;transition:transform .2s,border-color .2s;width:100%}
 .tile:hover{transform:translateY(-4px);border-color:var(--accent)}
 .tile p{font-size:14px;margin:6px 0}
 .symbol{width:54px;height:54px;display:grid;place-items:center;border-radius:14px;background:color-mix(in srgb,var(--accent) 15%,transparent);color:var(--accent);font-size:26px;font-weight:bold;direction:ltr;unicode-bidi:isolate}
@@ -274,7 +274,6 @@ details.proof ol{margin:10px 0 0}
 .summary li,.summary h2{color:#fff}.summary h2{margin-top:0}
 .chiplinks{display:flex;gap:8px;flex-wrap:wrap}
 .lessonnav{display:flex;justify-content:space-between;gap:10px;margin-top:30px;flex-wrap:wrap}
-.lessoncard{min-width:0;overflow-wrap:anywhere}
 .lessoncard .pill{margin-top:8px;display:inline-block}
 
 /* Widgets */
