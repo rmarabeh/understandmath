@@ -21,7 +21,7 @@ The catalogue labels lessons with a short structure so a teacher can identify th
 
 ## Web build
 
-Run `npm run build` and publish the contents of `dist/` on a static host. The build includes the original entry point plus `index.html`, a lesson index, and full lesson pages at `en/lessons/<slug>.html` and `ar/lessons/<slug>.html`. Each page has its own title and an introduction readable without JavaScript. For a sitemap, set `SITE_URL` to the public base URL when building.
+Run `npm run build` and publish the contents of `dist/` on a static host. The build includes the original entry point plus `index.html`, a lesson index, and full lesson pages at `en/lessons/<slug>.html` and `ar/lessons/<slug>.html`. Each page has its own title and an introduction readable without JavaScript. Set `SITE_URL` to the public base URL when building the sitemap and absolute sharing image URLs.
 
 ## Checks
 
@@ -31,12 +31,12 @@ Run `npm run check:links` with curl installed to check external URLs. A timeout,
 
 ## Shared visit count and feedback
 
-The feedback form opens an email draft to the author until a shared Google Apps Script endpoint is configured. To enable direct delivery and a shared visit count:
+The suggestion box sends feedback directly to the configured inbox through Google Apps Script. To enable the form and shared visit count:
 
 1. Create a [Google Apps Script project](https://script.google.com/) and copy in `apps-script/Code.gs`.
 2. In **Project Settings → Script properties**, set `FEEDBACK_RECIPIENT` to the receiving inbox.
 3. Choose **Deploy → New deployment → Web app**. Select **Execute as → Me** and **Who has access → Anyone**. Approve the permission to send mail from the deployment account.
-4. Set the deployment URL ending in `/exec` as the `data-endpoint` on `#site-services` in `Understand_Math.html`. Rebuild and publish.
+4. Set `FEEDBACK_ENDPOINT` to the deployment URL ending in `/exec` when running the build. For a standalone HTML copy, set the same URL as `data-endpoint` on `#site-services`.
 5. On the live HTTPS site, visit from a new tab to verify the count and send a test message to confirm receipt.
 
 The shared count measures visits, typically one per tab session. Feedback is sent as plain text with an optional reply-to address. The script caps submissions at 30 emails per UTC day.

@@ -250,7 +250,7 @@
     },
     {
       "t": "eq",
-      "tex": "rotation by θ:  (cos θ  −sin θ;  sin θ  cos θ)        area scale factor = |det|"
+      "tex": "rotation by θ:  \\matrix{cos θ|−sin θ;sin θ|cos θ}        area scale factor = |det|"
     },
     {
       "t": "why",
@@ -335,8 +335,8 @@
       },
       "steps": [
         {
-          "en": "$(1\\ 1;\\ 0\\ 1)$ keeps $(1, 0)$ and sends $(0, 1)$ to $(1, 1)$.",
-          "ar": "المصفوفة $(1\\ 1;\\ 0\\ 1)$ تُبقي $(1, 0)$ وترسل $(0, 1)$ إلى $(1, 1)$."
+          "en": "$\\matrix{1|1;0|1}$ keeps $(1, 0)$ and sends $(0, 1)$ to $(1, 1)$.",
+          "ar": "المصفوفة $\\matrix{1|1;0|1}$ تُبقي $(1, 0)$ وترسل $(0, 1)$ إلى $(1, 1)$."
         },
         {
           "en": "Squares lean into parallelograms; $\\det = 1$, so areas are unchanged.",
@@ -402,10 +402,10 @@
         "ar": "أي مصفوفة تعكس النقاط حول المحور السيني؟"
       },
       "options": [
-        "$(1\\ 0;\\ 0\\ −1)$",
-        "$(−1\\ 0;\\ 0\\ 1)$",
-        "$(0\\ 1;\\ 1\\ 0)$",
-        "$(1\\ 0;\\ 0\\ 1)$"
+        "$\\matrix{1|0;0|−1}$",
+        "$\\matrix{−1|0;0|1}$",
+        "$\\matrix{0|1;1|0}$",
+        "$\\matrix{1|0;0|1}$"
       ],
       "answer": 0,
       "explain": {
@@ -416,8 +416,8 @@
     {
       "t": "num",
       "q": {
-        "en": "A transformation has matrix $(3\\ 0;\\ 0\\ 2)$. By what factor does it multiply areas?",
-        "ar": "لتحويل المصفوفة $(3\\ 0;\\ 0\\ 2)$. بأي معامل يضرب المساحات؟"
+        "en": "A transformation has matrix $\\matrix{3|0;0|2}$. By what factor does it multiply areas?",
+        "ar": "لتحويل المصفوفة $\\matrix{3|0;0|2}$. بأي معامل يضرب المساحات؟"
       },
       "answer": 6,
       "tol": 0,

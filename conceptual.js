@@ -35,11 +35,23 @@ const CEX={
  integration:{controls:[[T('Negative velocity magnitude','مقدار السرعة السالبة'),0,4,.5,2]],draw:([n])=>[`<path d="M20 75 H300" stroke="currentColor"/><rect x="30" y="35" width="130" height="40" fill="#6366f1"/><rect x="160" y="75" width="130" height="${n*20}" fill="#0d9488"/><text x="95" y="60" fill="white" text-anchor="middle">+2</text><text x="225" y="${88+n*9}" fill="currentColor" text-anchor="middle">−${n}</text>`,CT('Displacement = ','الإزاحة = ')+(2-n)+CT('; distance = ','؛ المسافة = ')+(2+n)]},
  'complex-numbers':{controls:[[T('Quarter-turns','أرباع الدورة'),0,4,1,0]],draw:([n])=>{let x=Math.cos(n*Math.PI/2),y=Math.sin(n*Math.PI/2);return [`<path d="M60 75 H260 M160 5 V145" stroke="currentColor"/><circle cx="160" cy="75" r="55" stroke="#94a3b8" fill="none"/><path d="M160 75 L${160+55*x} ${75-55*y}" stroke="#6366f1" stroke-width="4"/><circle cx="${160+55*x}" cy="${75-55*y}" r="6" fill="#0d9488"/>`,`i^${n} = ${['1','i','−1','−i','1'][n]}`];}}
 };
+const CONCEPT_GUIDES = {
+  fractions: T('Turn on common subdivisions. How many sixths make one half and one third?', 'فعّل التقسيم المشترك. كم سدسًا يساوي النصف وكم سدسًا يساوي الثلث؟'),
+  'linear-equations': T('Remove the same number of coins from both sides. Does the scale stay balanced?', 'أزل العدد نفسه من العملات من الكفّتين. هل يبقى الميزان متوازنًا؟'),
+  'domain-range': T('Move the interval endpoints. How do the lowest and highest outputs change?', 'حرّك طرفَي الفترة. كيف تتغيّر أصغر قيمة للدالة وأكبرها؟'),
+  'exponential-logarithmic': T('Increase the number of doublings by one. What happens to the total?', 'زد عدد مرات التضاعف مرةً واحدة. ماذا يحدث للمجموع؟'),
+  derivatives: T('Increase the magnification. How does the curve compare with the tangent line?', 'زد التكبير. كيف يبدو المنحنى مقارنةً بالمماس؟'),
+  eigenvalues: T('Turn the input vector. At which angles does its image stay on the same line?', 'أدِر المتّجه. عند أي زوايا تبقى صورته على المستقيم نفسه؟'),
+  'differential-equations': T('Raise the room temperature. How does that change the cooling curve?', 'ارفع حرارة الغرفة. كيف يتغيّر منحنى التبريد؟'),
+  'mean-spread': T('Move the outer observations farther apart. What happens to the mean and the spread?', 'باعد بين القيم الطرفية. ماذا يحدث للمتوسط وللتشتّت؟'),
+  integration: T('Increase the magnitude of the negative velocity. When does the net displacement reach zero?', 'زد مقدار السرعة السالبة. متى تصبح الإزاحة الصافية صفرًا؟'),
+  'complex-numbers': T('Add one quarter-turn. Where does the point move?', 'أضف ربع دورة. إلى أين تنتقل النقطة؟')
+};
 function conceptActivityHTML(slug) {
   const w = CEX[slug];
   if (!w) return '';
   return `<div class="concept-experiment" data-concept="${slug}">
-    ${w.guide ? `<p>${esc(L(w.guide))}</p>` : ''}
+    ${w.guide || CONCEPT_GUIDES[slug] ? `<p class="experiment-guide">${rich(L(w.guide || CONCEPT_GUIDES[slug]))}</p>` : ''}
     <svg viewBox="0 0 320 170" role="img" aria-label="${CT('Interactive mathematical diagram','رسم رياضي تفاعلي')}"></svg>
     <div class="concept-result" dir="auto" aria-live="polite"></div>
     ${w.controls.map(([label,min,max,step,value], i) => `<label>${esc(L(label))} <output></output>

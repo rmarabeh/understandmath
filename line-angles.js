@@ -34,6 +34,7 @@ concept('parallel-lines',
   'إذا كان قياس كل من A وE يساوي ٩٠°، فماذا تستنتج عن المستقيمين؟ ولماذا؟');
 
 CEX['perpendicular-lines'] = {
+  guide: T('Move angle A to 90°. What happens to the other three angles?', 'حرّك الزاوية A إلى ٩٠°. ماذا يحدث للزوايا الثلاث الأخرى؟'),
   controls: [[T('Angle A (°)', 'الزاوية A (°)'), 25, 155, 1, 64]],
   draw: ([angle]) => {
     const center = [160, 85];
@@ -48,6 +49,7 @@ CEX['perpendicular-lines'] = {
 };
 
 CEX['parallel-lines'] = {
+  guide: T('Tilt the lower line. When do the corresponding angles match?', 'أمِل المستقيم السفلي. متى تتساوى الزوايا المتناظرة؟'),
   controls: [[T('Transversal angle A (°)', 'زاوية القاطع A (°)'), 35, 145, 1, 60],
     [T('Tilt of the bottom line (°)', 'ميل المستقيم السفلي (°)'), -15, 15, 1, 0]],
   draw: ([angle, tilt]) => {

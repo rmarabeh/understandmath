@@ -406,8 +406,8 @@
           "ar": "الارتفاع $h = 20t − 5t²$ دالة تربيعية."
         },
         {
-          "en": "The highest point is the vertex; the derivative (speed) is zero there.",
-          "ar": "أعلى نقطة هي الرأس، والمشتقة (السرعة) تساوي صفراً عندها."
+          "en": "The derivative is the vertical velocity: it is positive while the ball rises and negative while it falls.",
+          "ar": "المشتقة هي السرعة الرأسية: تكون موجبة عند صعود الكرة وسالبة عند هبوطها."
         }
       ]
     },
@@ -419,12 +419,16 @@
       },
       "steps": [
         {
-          "en": "Vertex at $t = [[20|2 × 5]] = 2$ s.",
-          "ar": "الرأس عند $t = [[20|2 × 5]] = 2$ ثانية."
+          "en": "Differentiate the height $h(t) = 20t − 5t²$. The vertical velocity is $h′(t) = 20 − 10t$.",
+          "ar": "اشتق دالة الارتفاع $h(t) = 20t − 5t²$. نحصل على السرعة الرأسية $h′(t) = 20 − 10t$."
         },
         {
-          "en": "$h(2) = 40 − 20 = 20$ m; it lands at $t = 4$ s.",
-          "ar": "$h(2) = 40 − 20 = 20$ م، وتعود إلى الأرض عند $t = 4$ ثوانٍ."
+          "en": "Solve $h′(t) = 0$: $20 − 10t = 0$, so $t = 2$ seconds. The velocity changes from positive to negative there, so the ball reaches its highest point.",
+          "ar": "حل المعادلة $h′(t) = 0$: من $20 − 10t = 0$ نجد أن $t = 2$ ثانية. تتغيّر إشارة السرعة من موجبة إلى سالبة، فتكون الكرة عند أعلى نقطة."
+        },
+        {
+          "en": "Substitute back into the height: $h(2) = 40 − 20 = 20$ metres.",
+          "ar": "عوّض في دالة الارتفاع: $h(2) = 40 − 20 = 20$ مترًا."
         }
       ],
       "stepDiagram": true

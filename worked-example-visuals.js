@@ -219,3 +219,49 @@ function vMobiusStrip() {
     ${i % 3 !== 2 ? `<path d="M${coords(center[0])} L${coords(center[1])}" stroke="var(--primary-text)" stroke-width="3"/>` : ''}`).join('');
   return { h: 257, svg };
 }
+
+// Schematic area model: the corner is the only new piece.
+function vSquareCornerExample(b, P) {
+  const corner = vPhase(P, .2, .85);
+  const x = 165, y = 20, side = 220, strip = 90;
+  const rect = (left, top, width, height, color) =>
+    `<rect x="${left}" y="${top}" width="${width}" height="${height}" fill="${color}" stroke="var(--ink)"/>`;
+  return { h: 350, svg:
+    rect(x, y, side, side, 'var(--soft)') +
+    rect(x + side, y, strip, side, 'var(--predict-bg)') +
+    rect(x, y + side, side, strip, 'var(--predict-bg)') +
+    `<rect x="${x + side}" y="${y + side}" width="${strip}" height="${strip}" fill="none" stroke="var(--ink)" stroke-dasharray="5 4"/>
+     <g opacity="${corner}">${rect(x + side, y + side, strip, strip, 'var(--notice-bg)')}
+       ${vText(x + side + strip / 2, y + side + 55, '9', 'var(--ink)', 33)}</g>` +
+    vText(x + side / 2, y + 125, 'x²', 'var(--ink)', 38) +
+    vText(x + side + strip / 2, y + 125, '3x', 'var(--ink)', 33) +
+    vText(x + side / 2, y + side + 55, '3x', 'var(--ink)', 33)
+  };
+}
+
+function vDoubledCircleArea() {
+  const centers = [{ x: 200, r: 45, label: 'r' }, { x: 420, r: 90, label: '2r' }];
+  const quadrants = ['#2563eb', '#0d9488', '#7c3aed', '#b45309'];
+  const area = centers.map(({ x, r, label }) => {
+    const y = 105;
+    const sectors = quadrants.map((color, i) => {
+      const angle = i * Math.PI / 2;
+      const point = a => `${x + r * Math.cos(a)} ${y + r * Math.sin(a)}`;
+      return `<path d="M${x} ${y} L${point(angle)} A${r} ${r} 0 0 1 ${point(angle + Math.PI / 2)} Z" fill="${color}" fill-opacity=".16" stroke="var(--ink)"/>`;
+    }).join('');
+    return `${sectors}<line x1="${x}" y1="${y}" x2="${x + r}" y2="${y}" stroke="var(--ink)" stroke-width="3"/>${vText(x + r / 2, y - 8, label, 'var(--ink)', 20)}`;
+  }).join('');
+  return { h: 226, svg: area +
+    vText(200, 212, 'πr²', 'var(--ink)', 22) +
+    vText(420, 222, '4πr²', 'var(--ink)', 22) };
+}
+
+function vTriangleMirrorLines() {
+  return { h: 240, svg: `<polygon points="320,22 430,212 210,212" fill="var(--soft)" stroke="var(--ink)" stroke-width="2"/>
+    <g fill="none" stroke="var(--primary-text)" stroke-width="3" stroke-dasharray="8 5">
+      <path d="M320 16 V222 M430 212 L265 117 M210 212 L375 117"/>
+    </g>
+    <circle cx="320" cy="212" r="4" fill="var(--primary-text)"/>
+    <circle cx="265" cy="117" r="4" fill="var(--primary-text)"/>
+    <circle cx="375" cy="117" r="4" fill="var(--primary-text)"/>` };
+}

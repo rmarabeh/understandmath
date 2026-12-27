@@ -1,5 +1,6 @@
 /* Explore the limit of x + 2 at x = 2 with three choices for the point value. */
 CEX['limits-continuity'] = {
+  guide: T('Fix the output tolerance ε and shrink δ. When does the graph stay inside the output band?', 'ثبّت سماحية المخرجات ε وصغّر δ. متى يبقى المنحنى داخل نطاق المخرجات؟'),
   controls: [
     [T('ε · output tolerance', 'ε · المسافة المسموح بها للمخرجات'), 0.1, 1.5, 0.1, 0.5],
     [T('δ · input tolerance', 'δ · المسافة المسموح بها للمدخلات'), 0.1, 1.5, 0.1, 0.9],
