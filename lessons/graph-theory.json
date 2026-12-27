@@ -235,24 +235,35 @@
     {
       "t": "example",
       "title": {
-        "en": "Can you draw it without lifting your pen?",
-        "ar": "هل يمكنك رسمه دون رفع القلم؟"
+        "en": "Trace the closed house without lifting your pen",
+        "ar": "ارسم البيت المغلق دون رفع القلم"
       },
       "steps": [
         {
-          "en": "Count the degree of every vertex.",
-          "ar": "اعدد درجة كل رأس."
+          "en": "The bottom corners A and B have degree 3. The top corners C and D have degree 4, and roof tip E has degree 2.",
+          "ar": "درجة كلٍّ من الرأسين السفليين A وB هي ٣، ودرجة كلٍّ من الرأسين العلويين C وD هي ٤، ودرجة قمة السقف E هي ٢."
         },
         {
-          "en": "If 0 or 2 vertices have odd degree, yes (start at an odd one if there are two).",
-          "ar": "إذا كان عدد الرؤوس ذات الدرجة الفردية ٠ أو ٢ فالإجابة نعم (ابدأ من رأس فردي إن وُجد اثنان)."
+          "en": "There are exactly two vertices of odd degree in this connected graph. A one-stroke drawing starts at one and ends at the other.",
+          "ar": "الشكل متصل وفيه رأسان فقط درجتهما فردية. لذلك يمكن رسمه بخط واحد يبدأ عند أحدهما وينتهي عند الآخر."
         },
         {
-          "en": "If 4 or more have odd degree, it is impossible.",
-          "ar": "إذا كان ٤ أو أكثر فالرسم مستحيل."
+          "en": "One route is $A → B → C → A → D → C → E → D → B$. It uses each edge once.",
+          "ar": "أحد المسارات هو $A → B → C → A → D → C → E → D → B$. يمر بكل ضلع أو قطر مرة واحدة."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "intro": {
+        "en": "Draw a square with both diagonals and a triangular roof. The diagonals cross without a vertex at the crossing. Can you trace each segment exactly once?",
+        "ar": "لدينا مربّع بقطرَيْه وفوقه سقف مثلث. يتقاطع القطران دون رأس عند نقطة التقاطع. هل يمكنك المرور على كل قطعة مستقيمة مرة واحدة؟"
+      },
+      "figure": {
+        "kind": "closed-house",
+        "caption": {
+          "en": "A and B are the odd vertices. The diagonal crossing is not a vertex in this drawing.",
+          "ar": "الرأسان A وB درجتاهما فرديتان. نقطة تقاطع القطرين ليست رأسًا في هذا الرسم."
+        }
+      }
     },
     {
       "t": "mistake",

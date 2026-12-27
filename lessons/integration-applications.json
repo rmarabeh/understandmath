@@ -90,15 +90,23 @@
       },
       "steps": [
         {
-          "en": "The upper boundary is 2, so each strip has height $2−x$.",
-          "ar": "الحد الأعلى ٢، لذلك ارتفاع كل شريط $2−x$."
+          "en": "On $0≤x≤2$, the upper line is $y=2$ and the lower line is $y=x$. Each vertical strip has height $2−x$.",
+          "ar": "على الفترة $0≤x≤2$، المستقيم الأعلى هو $y=2$ والأسفل هو $y=x$، فارتفاع الشريحة الرأسية $2−x$."
         },
         {
-          "en": "Integrating on [0,2] gives $4−2=2$ square units.",
-          "ar": "يعطي التكامل على [0,2] المساحة $4−2=2$ وحدة مربّعة."
+          "en": "The area is $∫₀²(2−x)dx=[2x−x²/2]₀²=4−2=2$ square units.",
+          "ar": "المساحة $∫₀²(2−x)dx=[2x−x²/2]₀²=4−2=2$ وحدة مربعة."
+        },
+        {
+          "en": "The region is a right triangle with legs 2 and 2. Its area is also $½×2×2=2$.",
+          "ar": "المنطقة مثلث قائم ضلعاه القائمان ٢ و٢، ومساحته أيضًا $½×2×2=2$."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "intro": {
+        "en": "Find the area between $y=2$ and $y=x$ from $x=0$ to $x=2$.",
+        "ar": "أوجد المساحة بين $y=2$ و$y=x$ من $x=0$ إلى $x=2$."
+      }
     },
     {
       "t": "example",

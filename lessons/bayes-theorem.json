@@ -149,15 +149,23 @@
       },
       "steps": [
         {
-          "en": "There are $4+6=10$ flagged items.",
-          "ar": "توجد $4+6=10$ قطع معلّمة."
+          "en": "There are $4+6=10$ flagged items; $6$ came from B.",
+          "ar": "هناك $4+6=10$ قطع معلّمة، منها $6$ من الورشة ب."
         },
         {
-          "en": "Six are from B, so the updated probability is $6/10=60%$.",
-          "ar": "ستّ منها من ب، إذن الاحتمال بعد معرفة العلامة $6/10=60%$."
+          "en": "Once we know the item is flagged, we choose among those 10. The chance it came from B is $6/10=60%$.",
+          "ar": "بعد معرفة أن القطعة معلّمة، نحصر الاختيار في القطع العشر. احتمال أن تكون من ب هو $6/10=60%$."
+        },
+        {
+          "en": "Workshop B supplies 20% of all items but flags a larger share of its own output.",
+          "ar": "تصنع ب ٢٠٪ من جميع القطع، لكن نسبة القطع المعلّمة بين منتجاتها أعلى."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "intro": {
+        "en": "Of 100 items, A makes 80 and flags 4 of them. B makes 20 and flags 6 of them.",
+        "ar": "من كل ١٠٠ قطعة، تصنع أ ٨٠ وتعلّم ٤ منها، وتصنع ب ٢٠ وتعلّم ٦ منها."
+      }
     },
     {
       "t": "example",
@@ -167,15 +175,19 @@
       },
       "steps": [
         {
-          "en": "There are 90 unflagged items, including 14 from B.",
-          "ar": "توجد ٩٠ قطعة بلا علامة، بينها ١٤ من ب."
+          "en": "Workshop A makes $80−4=76$ unflagged items and B makes $20−6=14$.",
+          "ar": "تصنع أ $80−4=76$ قطعة بلا علامة، وتصنع ب $20−6=14$ قطعة بلا علامة."
         },
         {
-          "en": "The conditional probability is $14/90$, about 15.6%.",
-          "ar": "الاحتمال الشرطي $14/90$، أي نحو ١٥٫٦٪."
+          "en": "Among the $76+14=90$ unflagged items, $14$ came from B. The conditional probability is $14/90≈15.6%$.",
+          "ar": "من بين $76+14=90$ قطعة بلا علامة، جاءت $14$ من ب. الاحتمال الشرطي هو $14/90≈15.6%$."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "intro": {
+        "en": "Of 100 items, A makes 80 and flags 4 of them. B makes 20 and flags 6 of them.",
+        "ar": "من كل ١٠٠ قطعة، تصنع أ ٨٠ وتعلّم ٤ منها، وتصنع ب ٢٠ وتعلّم ٦ منها."
+      }
     },
     {
       "t": "mistake",

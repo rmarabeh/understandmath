@@ -25,7 +25,7 @@
       "ar": "تمثيل النقاط وإيجاد نقطة المنتصف والمسافة."
     },
     {
-      "en": "Find the gradient of a line through two points.",
+      "en": "Find the slope of a line through two points.",
       "ar": "إيجاد ميل المستقيم المار بنقطتين."
     },
     {
@@ -206,7 +206,7 @@
     {
       "t": "def",
       "text": {
-        "en": "For points $(x_1, y_1)$ and $(x_2, y_2)$: the midpoint is the average of the coordinates, the distance comes from Pythagoras, and the gradient (slope) is rise ÷ run.",
+        "en": "For points $(x_1, y_1)$ and $(x_2, y_2)$: the midpoint is the average of the coordinates, the distance comes from Pythagoras, and the slope (slope) is rise ÷ run.",
         "ar": "للنقطتين $(x_1, y_1)$ و $(x_2, y_2)$: نقطة المنتصف هي متوسط الإحداثيات، والمسافة من نظرية فيثاغورس، والميل هو التغير الرأسي ÷ التغير الأفقي."
       }
     },
@@ -307,7 +307,7 @@
           "ar": "نقطة المنتصف $(3, 6)$."
         },
         {
-          "en": "Gradient $= [[10 − 2|5 − 1]] = 2$, so the line is $y − 2 = 2(x − 1)$, i.e. $y = 2x$.",
+          "en": "Slope $= [[10 − 2|5 − 1]] = 2$, so the line is $y − 2 = 2(x − 1)$, i.e. $y = 2x$.",
           "ar": "الميل $= [[10 − 2|5 − 1]] = 2$، فمعادلة المستقيم $y − 2 = 2(x − 1)$، أي $y = 2x$."
         },
         {
@@ -320,11 +320,11 @@
     {
       "t": "mistake",
       "wrong": {
-        "en": "Gradient $= [[x_2 − x_1|y_2 − y_1]]$",
+        "en": "Slope $= [[x_2 − x_1|y_2 − y_1]]$",
         "ar": "الميل $= [[x_2 − x_1|y_2 − y_1]]$"
       },
       "right": {
-        "en": "Gradient $= [[y_2 − y_1|x_2 − x_1]]$ (rise over run)",
+        "en": "Slope $= [[y_2 − y_1|x_2 − x_1]]$ (rise over run)",
         "ar": "الميل $= [[y_2 − y_1|x_2 − x_1]]$ (الصعود على الامتداد)"
       },
       "why": {
@@ -446,17 +446,21 @@
     {
       "t": "example",
       "title": {
-        "en": "From (1, 2) to (7, 10)",
-        "ar": "من (1, 2) إلى (7, 10)"
+        "en": "From $(−2,1)$ to $(4,−7)$",
+        "ar": "من $(−2,1)$ إلى $(4,−7)$"
       },
       "steps": [
         {
-          "en": "$Δx = 6$, $Δy = 8$.",
-          "ar": "$Δx = 6$ و $Δy = 8$."
+          "en": "The horizontal change is $Δx=4−(−2)=6$ and the vertical change is $Δy=−7−1=−8$.",
+          "ar": "التغيّر الأفقي $Δx=4−(−2)=6$، والتغيّر الرأسي $Δy=−7−1=−8$."
         },
         {
-          "en": "Distance $= √(36 + 64) = 10$.",
-          "ar": "المسافة $= √(36 + 64) = 10$."
+          "en": "The distance is $√(6²+(−8)²)=√100=10$. Squaring the vertical change gives a positive number.",
+          "ar": "المسافة $√(6²+(−8)²)=√100=10$. تربيع التغيّر الرأسي يعطي عددًا موجبًا."
+        },
+        {
+          "en": "The slope is $[[−8|6]]=−4/3$, so the line goes downhill from left to right. The midpoint is $(1,−3)$.",
+          "ar": "الميل $[[−8|6]]=−4/3$، فينحدر المستقيم من اليسار إلى اليمين. نقطة المنتصف $(1,−3)$."
         }
       ]
     },
@@ -474,7 +478,7 @@
     {
       "t": "mcq",
       "q": {
-        "en": "What is the gradient of the line through $(0, 4)$ and $(2, 0)$?",
+        "en": "What is the slope of the line through $(0, 4)$ and $(2, 0)$?",
         "ar": "ما ميل المستقيم المار بالنقطتين $(0, 4)$ و $(2, 0)$؟"
       },
       "options": [
@@ -523,7 +527,7 @@
           "ar": "الإحداثيات تعطي كل نقطة عنواناً."
         },
         {
-          "en": "Midpoint: average; distance: Pythagoras; gradient: rise ÷ run.",
+          "en": "Midpoint: average; distance: Pythagoras; slope: rise ÷ run.",
           "ar": "المنتصف: المتوسط؛ المسافة: فيثاغورس؛ الميل: الصعود ÷ الامتداد."
         },
         {

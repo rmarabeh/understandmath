@@ -202,15 +202,23 @@
       },
       "steps": [
         {
-          "en": "Start $(0, 1)$, slope $y = 1$: $y_1 = 1 + 0.5 × 1 = 1.5$ at $x = 0.5$.",
-          "ar": "البداية $(0, 1)$، والميل $y = 1$: $y_1 = 1 + 0.5 × 1 = 1.5$ عند $x = 0.5$."
+          "en": "At $(0,1)$ the slope is $y′=1$, so $y_1=1+0.5×1=1.5$ at $x=0.5$.",
+          "ar": "عند $(0,1)$ الميل $y′=1$، إذن $y_1=1+0.5×1=1.5$ عند $x=0.5$."
         },
         {
-          "en": "Slope now 1.5: $y_2 = 1.5 + 0.5 × 1.5 = 2.25$ at $x = 1$ (exact $e ≈ 2.718$).",
-          "ar": "الميل الآن 1.5: $y_2 = 1.5 + 0.5 × 1.5 = 2.25$ عند $x = 1$ (الدقيق $e ≈ 2.718$)."
+          "en": "The new slope is $1.5$, so $y_2=1.5+0.5×1.5=2.25$ at $x=1$.",
+          "ar": "الميل الجديد $1.5$، إذن $y_2=1.5+0.5×1.5=2.25$ عند $x=1$."
+        },
+        {
+          "en": "The exact solution is $y=e^x$, so $y(1)≈2.718$. Euler’s estimate is lower because the true slope increases during each step.",
+          "ar": "الحل الدقيق هو $y=e^x$، لذا $y(1)≈2.718$. تقدير أويلر أقل لأن الميل الحقيقي يزداد في أثناء كل خطوة."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "intro": {
+        "en": "Given $y′=y$ and $y(0)=1$, use two Euler steps of size $h=0.5$ to estimate $y(1)$.",
+        "ar": "لدينا $y′=y$ و$y(0)=1$. استخدم خطوتين من طريقة أويلر بحجم $h=0.5$ لتقدير $y(1)$."
+      }
     },
     {
       "t": "mistake",

@@ -355,17 +355,21 @@
     {
       "t": "example",
       "title": {
-        "en": "An inverse on a clock",
-        "ar": "المعكوس على الساعة"
+        "en": "Multiplicative inverses modulo 5",
+        "ar": "معكوس الضرب بمقياس ٥"
       },
       "steps": [
         {
-          "en": "In addition modulo 12, the identity is 0.",
-          "ar": "في الجمع بترديد ١٢، العنصر المحايد ٠."
+          "en": "Consider the set $\\{1,2,3,4\\}$ under multiplication modulo 5. The identity is 1 because $a×1=a$.",
+          "ar": "ننظر إلى المجموعة $\\{1,2,3,4\\}$ مع الضرب بمقياس ٥. العنصر المحايد هو ١ لأن $a×1=a$."
         },
         {
-          "en": "The inverse of 5 is 7 because $5+7≡0$ modulo 12.",
-          "ar": "معكوس ٥ هو ٧ لأن $5+7≡0$ بترديد ١٢."
+          "en": "The inverse of 2 is 3 because $2×3=6≡1 \\pmod{5}$. The inverse of 4 is 4 because $4×4=16≡1 \\pmod{5}$.",
+          "ar": "معكوس ٢ هو ٣ لأن $2×3=6≡1 \\pmod{5}$، ومعكوس ٤ هو ٤ لأن $4×4=16≡1 \\pmod{5}$."
+        },
+        {
+          "en": "Zero is excluded: multiplying by zero always gives zero.",
+          "ar": "لا يدخل الصفر في المجموعة، لأن الضرب في صفر يعطي صفرًا دائمًا."
         }
       ],
       "stepDiagram": true
@@ -400,7 +404,7 @@
       "t": "num",
       "q": {
         "en": "Give the additive inverse of 8 modulo 12 between 0 and 11.",
-        "ar": "أعطِ المعكوس الجمعي للعدد ٨ بترديد ١٢ بين ٠ و١١."
+        "ar": "أعطِ المعكوس الجمعي للعدد ٨ بمقياس ١٢ بين ٠ و١١."
       },
       "answer": 4,
       "solution": {

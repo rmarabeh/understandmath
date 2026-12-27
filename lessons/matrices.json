@@ -206,20 +206,28 @@
     {
       "t": "example",
       "title": {
-        "en": "Multiply",
-        "ar": "اضرب"
+        "en": "Multiply a matrix by a vector",
+        "ar": "اضرب مصفوفة في متجه"
       },
       "steps": [
         {
-          "en": "$\\matrix{1|2;3|4}\\matrix{5;6}$: first row $1·5 + 2·6 = 17$, second row $3·5 + 4·6 = 39$.",
-          "ar": "$\\matrix{1|2;3|4}\\matrix{5;6}$: الصف الأول $1·5 + 2·6 = 17$، والصف الثاني $3·5 + 4·6 = 39$."
+          "en": "Multiply the first row by the column and add the products: $1·5 + 2·6 = 5 + 12 = 17$.",
+          "ar": "اضرب عناصر الصف الأول في عناصر العمود المناظرة، ثم اجمع الجداءات: $1·5 + 2·6 = 5 + 12 = 17$."
         },
         {
-          "en": "Result: $\\matrix{17;39}$.",
-          "ar": "الناتج: $\\matrix{17;39}$."
+          "en": "Repeat with the second row: $3·5 + 4·6 = 15 + 24 = 39$.",
+          "ar": "كرّر العملية مع الصف الثاني: $3·5 + 4·6 = 15 + 24 = 39$."
+        },
+        {
+          "en": "The result is the column vector $\\matrix{17;39}$.",
+          "ar": "الناتج هو المتجه العمودي $\\matrix{17;39}$."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "intro": {
+        "en": "Find the product $\\matrix{1|2;3|4}\\matrix{5;6}$.",
+        "ar": "احسب حاصل الضرب $\\matrix{1|2;3|4}\\matrix{5;6}$."
+      }
     },
     {
       "t": "mistake",

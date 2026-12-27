@@ -265,3 +265,17 @@ function vTriangleMirrorLines() {
     <circle cx="265" cy="117" r="4" fill="var(--primary-text)"/>
     <circle cx="375" cy="117" r="4" fill="var(--primary-text)"/>` };
 }
+
+function vClosedHouse() {
+  return { h: 250, svg: `
+    <path d="M244 218 H396 V90 H244 Z M244 218 L396 90 M396 218 L244 90 M244 90 L320 24 L396 90"
+      fill="none" stroke="var(--ink)" stroke-width="3"/>
+    <g fill="var(--primary-text)">
+      <circle cx="244" cy="218" r="6"/><circle cx="396" cy="218" r="6"/>
+      <circle cx="244" cy="90" r="6"/><circle cx="396" cy="90" r="6"/>
+      <circle cx="320" cy="24" r="6"/>
+    </g>
+    ${vText(225, 230, 'A', 'var(--ink)', 22)}${vText(415, 230, 'B', 'var(--ink)', 22)}
+    ${vText(225, 94, 'C', 'var(--ink)', 22)}${vText(415, 94, 'D', 'var(--ink)', 22)}
+    ${vText(347, 27, 'E', 'var(--ink)', 22)}` };
+}

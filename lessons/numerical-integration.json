@@ -236,15 +236,49 @@
       },
       "steps": [
         {
-          "en": "$S = [[2.5|3]](1.0 + 4 × 1.4 + 2 × 2.0 + 4 × 2.6 + 2.8)$.",
-          "ar": "$S = [[2.5|3]](1.0 + 4 × 1.4 + 2 × 2.0 + 4 × 2.6 + 2.8)$."
+          "en": "The four intervals have equal length $h=2.5$ m. Four is even, so Simpson’s rule applies.",
+          "ar": "الفواصل الأربعة متساوية وطول كل منها $h=2.5$ م. والعدد ٤ زوجي، لذا يمكن استخدام قاعدة سمبسون."
         },
         {
-          "en": "$= [[2.5|3]] × 23.8 ≈ 19.83$ m², a volume of about 79.3 m³.",
-          "ar": "$= [[2.5|3]] × 23.8 ≈ 19.83$ م²، أي حجم نحو 79.3 م³."
+          "en": "Apply the weights $1,4,2,4,1$ to the depths. The weighted sum is $1.0+4×1.4+2×2.0+4×2.6+2.8=23.8$.",
+          "ar": "نضرب الأعماق في الأوزان $1,4,2,4,1$. مجموعها الموزون $1.0+4×1.4+2×2.0+4×2.6+2.8=23.8$."
+        },
+        {
+          "en": "Multiply by $[[2.5|3]]$ to estimate the side cross-section at $19.83$ m². Multiply by the constant width of 4 m to get approximately $79.3$ m³.",
+          "ar": "نضرب المجموع في $[[2.5|3]]$ فتبلغ مساحة المقطع الجانبي نحو $19.83$ م². ثم نضربها في العرض الثابت، ٤ م، فيكون الحجم نحو $79.3$ م³."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "intro": {
+        "en": "A pool is 10 m long and 4 m wide. Its depth was measured every 2.5 m along its length. Estimate the volume.",
+        "ar": "طول المسبح ١٠ م وعرضه ٤ م. قيس عمق الماء كل ٢٫٥ م على امتداد طوله. قدّر حجم الماء."
+      },
+      "table": {
+        "head": [
+          {
+            "en": "Distance (m)",
+            "ar": "المسافة (م)"
+          },
+          "0",
+          "2.5",
+          "5",
+          "7.5",
+          "10"
+        ],
+        "rows": [
+          [
+            {
+              "en": "Depth (m)",
+              "ar": "العمق (م)"
+            },
+            "1.0",
+            "1.4",
+            "2.0",
+            "2.6",
+            "2.8"
+          ]
+        ]
+      }
     },
     {
       "t": "mistake",

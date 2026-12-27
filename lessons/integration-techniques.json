@@ -111,12 +111,20 @@
       },
       "steps": [
         {
-          "en": "Take $u=x$, $dv=e^x dx$. Then $du=dx$ and $v=e^x$.",
-          "ar": "خذ $u=x$ و$dv=e^x dx$. إذن $du=dx$ و$v=e^x$."
+          "en": "Use integration by parts: $∫u dv=uv−∫v du$.",
+          "ar": "نستخدم قاعدة التكامل بالتجزئة: $∫u dv=uv−∫v du$."
         },
         {
-          "en": "The answer is $xe^x−e^x+C$. Differentiate to check.",
-          "ar": "الناتج $xe^x−e^x+C$. تحقّق بالاشتقاق."
+          "en": "Choose $u=x$ because its derivative is simpler, and $dv=e^x dx$. Then $du=dx$ and $v=e^x$.",
+          "ar": "نختار $u=x$ لأن مشتقته أبسط، و$dv=e^x dx$. إذن $du=dx$ و$v=e^x$."
+        },
+        {
+          "en": "Substitute: $∫xe^x dx=xe^x−∫e^x dx=xe^x−e^x+C$.",
+          "ar": "نعوّض في القاعدة: $∫xe^x dx=xe^x−∫e^x dx=xe^x−e^x+C$."
+        },
+        {
+          "en": "Check by differentiating: $(xe^x−e^x)′=e^x+xe^x−e^x=xe^x$.",
+          "ar": "للتحقّق نشتق الناتج: $(xe^x−e^x)′=e^x+xe^x−e^x=xe^x$."
         }
       ],
       "stepDiagram": true

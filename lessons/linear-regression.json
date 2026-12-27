@@ -103,15 +103,63 @@
       },
       "steps": [
         {
-          "en": "The means are $x̄=2$ and $ȳ=5$. The sum of cross-products of deviations is 5 and the x squared-deviations add to 2.",
-          "ar": "المتوسطان $x̄=2$ و$ȳ=5$. مجموع جداءات الانحرافات ٥ ومجموع مربّعات انحرافات x هو ٢."
+          "en": "The means are $x̄=(1+2+3)/3=2$ and $ȳ=(3+4+8)/3=5$.",
+          "ar": "المتوسطان هما $x̄=(1+2+3)/3=2$ و$ȳ=(3+4+8)/3=5$."
         },
         {
-          "en": "The slope is $5/2=2.5$. The intercept is $5−2.5×2=0$.",
-          "ar": "الميل $5/2=2.5$. والمقطع $5−2.5×2=0$."
+          "en": "The sums of the deviation products and squared x-deviations are $2+0+3=5$ and $1+0+1=2$.",
+          "ar": "مجموع جداءات الانحرافات $2+0+3=5$، ومجموع مربعات انحرافات $x$ هو $1+0+1=2$."
+        },
+        {
+          "en": "The slope is $b=5÷2=2.5$. The intercept is $a=5−2.5×2=0$, so $ŷ=2.5x$.",
+          "ar": "الميل $b=5÷2=2.5$، والمقطع $a=5−2.5×2=0$، إذن معادلة خط الانحدار $ŷ=2.5x$."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "intro": {
+        "en": "Plant heights in weeks 1, 2 and 3 were 3, 4 and 8 cm. Find the least-squares line.",
+        "ar": "في الأسابيع ١ و٢ و٣ كان طول النبات ٣ و٤ و٨ سم. أوجد خط المربعات الصغرى."
+      },
+      "table": {
+        "head": [
+          {
+            "en": "Week",
+            "ar": "الأسبوع"
+          },
+          "1",
+          "2",
+          "3"
+        ],
+        "rows": [
+          [
+            "$x−x̄$",
+            "−1",
+            "0",
+            "1"
+          ],
+          [
+            "$y−ȳ$",
+            "−2",
+            "−1",
+            "3"
+          ],
+          [
+            {
+              "en": "Product",
+              "ar": "الجداء"
+            },
+            "2",
+            "0",
+            "3"
+          ],
+          [
+            "$(x−x̄)²$",
+            "1",
+            "0",
+            "1"
+          ]
+        ]
+      }
     },
     {
       "t": "example",
