@@ -88,6 +88,15 @@ h2{font-size:30px;line-height:1.3;margin:8px 0}
 h3{margin:8px 0;font-size:19px;line-height:1.4}
 p{margin:8px 0 18px;color:var(--muted)}
 .hero p{font-size:18px;max-width:570px}
+.hero h1{text-wrap:balance}
+.hero .motto{font-size:21px;font-weight:700;line-height:1.6;color:var(--primary-text)}
+.motto span{display:block}
+.hero .byline{font-size:16px;color:var(--ink);margin:0 0 22px}
+.about h3{font-size:20px}
+.about .lead{font-size:18px;max-width:760px}
+.about .grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));margin-top:24px}
+.about ul,.about ol{margin:8px 0 0;padding-inline-start:22px;color:var(--muted)}
+.about li{margin:6px 0}
 .actions{display:flex;gap:10px;flex-wrap:wrap}
 .hero svg{width:100%;max-height:340px}
 .orbit{transform-origin:200px 170px;animation:spin 24s linear infinite}
@@ -337,6 +346,7 @@ details.proof ol{margin:10px 0 0}
   <div class="nav">
     <a href="#home" class="brand"><span class="logo" aria-hidden="true">∑</span><span data-i18n="brand">Understand Math</span></a>
     <nav class="links" id="navlinks" data-i18n-aria="nav.label" aria-label="Main">
+      <a href="#about" data-i18n="nav.about">About</a>
       <a href="#topics" data-i18n="nav.topics">Topics</a>
       <a href="#lessons" data-i18n="nav.lessons">Lessons</a>
       <a href="#history" data-i18n="nav.history">History</a>
@@ -362,9 +372,11 @@ details.proof ol{margin:10px 0 0}
  <div id="homeview">
   <div class="hero" id="home">
     <div>
-      <div class="eyebrow" data-i18n="hero.eyebrow">Mathematics without borders</div>
-      <h1 data-i18n="hero.title">Discover the beauty of mathematics.</h1>
-      <p data-i18n="hero.text">Don't just solve mathematics. Understand it. Explore ideas through visual stories, interactive experiments and real-world models.</p>
+      <div class="eyebrow" data-i18n="hero.eyebrow">An interactive learning site</div>
+      <h1 data-i18n="hero.title">Understand mathematics, don’t memorise it.</h1>
+      <p class="motto"><span data-i18n="hero.why">Know the “why” before the “how”.</span> <span data-i18n="hero.steps">See the idea, try it, then solve it.</span></p>
+      <p data-i18n="hero.text">More than 100 lessons in English and Arabic, from fractions to calculus and beyond, with clear explanations, diagrams, interactive experiments, worked examples and questions to check your understanding.</p>
+      <p class="byline"><span data-i18n="about.by">Supervised by</span> <strong data-i18n="about.name">Dr. Raed Marabeh</strong></p>
       <div class="actions">
         <a class="btn" data-resume-lesson hidden></a>
         <a class="btn" href="#topics" data-i18n="hero.cta1">Explore topics</a>
@@ -387,6 +399,38 @@ details.proof ol{margin:10px 0 0}
       <text x="333" y="65" fill="#7c3aed" font-size="24">√x</text>
     </svg>
   </div>
+
+  <section id="about" class="about">
+    <div class="eyebrow" data-i18n="about.eyebrow">About the site</div>
+    <h2 data-i18n="about.title">What is Understand Math?</h2>
+    <p class="lead" data-i18n="about.text">A learning site for anyone who can follow the steps but wants to know why they work. It is organised by topic and level, not by school grade, and every lesson is available in both English and Arabic.</p>
+    <div class="grid">
+      <div class="panel">
+        <h3 data-i18n="about.who">Who is it for?</h3>
+        <ul>
+          <li data-i18n="about.who1">School and university students who want to understand a topic or review it</li>
+          <li data-i18n="about.who2">Teachers looking for diagrams, examples and experiments to use in class</li>
+          <li data-i18n="about.who3">Parents, and anyone returning to mathematics</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3 data-i18n="about.what">What is in a lesson?</h3>
+        <ul>
+          <li data-i18n="about.what1">A clear definition and a diagram of the idea</li>
+          <li data-i18n="about.what2">An explanation of why it works, and worked examples</li>
+          <li data-i18n="about.what3">Common mistakes, and practice with feedback</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3 data-i18n="about.how">How do I start?</h3>
+        <ol>
+          <li data-i18n="about.how1">Choose a topic, or search for a lesson by name</li>
+          <li data-i18n="about.how2">Pick your level, from Foundation to University</li>
+          <li data-i18n="about.how3">Read, experiment, then answer the questions. No account is needed</li>
+        </ol>
+      </div>
+    </div>
+  </section>
 
   <section id="topics">
     <div class="sectionhead">
@@ -600,10 +644,30 @@ const LANGS = { en: { dir: 'ltr', name: 'English' }, ar: { dir: 'rtl', name: 'ا
 const I18N = {
   en: {
     'brand': 'Understand Math', 'skip': 'Skip to content', 'menu': 'Menu', 'nav.label': 'Main',
-    'nav.topics': 'Topics', 'nav.history': 'History',
+    'nav.about': 'About', 'nav.topics': 'Topics', 'nav.history': 'History',
     'theme.toDark': 'Switch to dark mode', 'theme.toLight': 'Switch to light mode', 'lang.aria': 'التبديل إلى العربية (Switch to Arabic)',
-    'hero.eyebrow': 'Mathematics without borders', 'hero.title': 'Discover the beauty of mathematics.',
-    'hero.text': "Don't just solve mathematics. Understand it. Explore ideas through visual stories, interactive experiments and real-world models.",
+    'hero.eyebrow': 'An interactive learning site',
+    'hero.title': 'Understand mathematics, don’t memorise it.',
+    'hero.why': 'Know the “why” before the “how”.',
+    'hero.steps': 'See the idea, try it, then solve it.',
+    'hero.text': 'More than 100 lessons in English and Arabic, from fractions to calculus and beyond, with clear explanations, diagrams, interactive experiments, worked examples and questions to check your understanding.',
+    'about.by': 'Supervised by',
+    'about.name': 'Dr. Raed Marabeh',
+    'about.eyebrow': 'About the site',
+    'about.title': 'What is Understand Math?',
+    'about.text': 'A learning site for anyone who can follow the steps but wants to know why they work. It is organised by topic and level, not by school grade, and every lesson is available in both English and Arabic.',
+    'about.who': 'Who is it for?',
+    'about.who1': 'School and university students who want to understand a topic or review it',
+    'about.who2': 'Teachers looking for diagrams, examples and experiments to use in class',
+    'about.who3': 'Parents, and anyone returning to mathematics',
+    'about.what': 'What is in a lesson?',
+    'about.what1': 'A clear definition and a diagram of the idea',
+    'about.what2': 'An explanation of why it works, and worked examples',
+    'about.what3': 'Common mistakes, and practice with feedback',
+    'about.how': 'How do I start?',
+    'about.how1': 'Choose a topic, or search for a lesson by name',
+    'about.how2': 'Pick your level, from Foundation to University',
+    'about.how3': 'Read, experiment, then answer the questions. No account is needed',
     'hero.cta1': 'Explore topics', 'hero.cta2': 'Browse lessons', 'hero.aria': 'Animated mathematical geometry',
     'topics.eyebrow': 'Your learning journey', 'topics.title': 'Explore mathematics by topic',
     'topics.text': 'Choose any subject. Start with intuition and go as deep as you like.',
@@ -702,10 +766,30 @@ const I18N = {
   },
   ar: {
     'brand': 'افهم الرياضيات', 'skip': 'تخطَّ إلى المحتوى', 'menu': 'القائمة', 'nav.label': 'التنقل الرئيسي',
-    'nav.topics': 'الموضوعات', 'nav.history': 'التاريخ',
+    'nav.about': 'عن الموقع', 'nav.topics': 'الموضوعات', 'nav.history': 'التاريخ',
     'theme.toDark': 'التبديل إلى الوضع الداكن', 'theme.toLight': 'التبديل إلى الوضع الفاتح', 'lang.aria': 'Switch to English (التبديل إلى الإنجليزية)',
-    'hero.eyebrow': 'رياضيات بلا حدود', 'hero.title': 'اكتشف جمال الرياضيات.',
-    'hero.text': 'لا تكتفِ بحل المسائل الرياضية، بل افهمها. استكشف الأفكار عبر القصص البصرية والتجارب التفاعلية والنماذج الواقعية.',
+    'hero.eyebrow': 'موقع تعليمي تفاعلي',
+    'hero.title': 'افهم الرياضيات، لا تحفظها.',
+    'hero.why': 'اعرف «لماذا» قبل «كيف».',
+    'hero.steps': 'شاهد الفكرة، جرّبها، ثم حلّها.',
+    'hero.text': 'أكثر من 100 درس بالعربية والإنجليزية، من الكسور إلى التفاضل والتكامل وما بعدهما، فيها شرح مبسّط ورسوم وتجارب تفاعلية وأمثلة محلولة وأسئلة تختبر بها فهمك.',
+    'about.by': 'بإشراف',
+    'about.name': 'د. رائد مراعبه',
+    'about.eyebrow': 'عن الموقع',
+    'about.title': 'ما هو «افهم الرياضيات»؟',
+    'about.text': 'موقع تعليمي لكل من يعرف خطوات الحل ويريد أن يعرف لماذا تنجح. الدروس مرتّبة حسب الموضوع والمستوى، لا حسب الصف الدراسي، وكل درس متاح بالعربية والإنجليزية.',
+    'about.who': 'لمن هذا الموقع؟',
+    'about.who1': 'لطلاب المدارس والجامعات الذين يريدون فهم موضوع أو مراجعته',
+    'about.who2': 'للمعلّمين الباحثين عن رسوم وأمثلة وتجارب يستخدمونها في الصف',
+    'about.who3': 'للأهل، ولكل من يريد العودة إلى الرياضيات',
+    'about.what': 'ماذا تجد في الدرس؟',
+    'about.what1': 'تعريفاً واضحاً ورسماً يوضّح الفكرة',
+    'about.what2': 'شرحاً لسبب صحّتها، وأمثلة محلولة خطوة بخطوة',
+    'about.what3': 'أخطاء شائعة، وتمارين تعرف نتيجتها فوراً',
+    'about.how': 'كيف تبدأ؟',
+    'about.how1': 'اختر موضوعاً، أو ابحث عن درس باسمه',
+    'about.how2': 'حدّد مستواك، من التأسيسي إلى الجامعي',
+    'about.how3': 'اقرأ وجرّب، ثم أجب عن الأسئلة، دون الحاجة إلى تسجيل',
     'hero.cta1': 'استكشف الموضوعات', 'hero.cta2': 'تصفّح الدروس', 'hero.aria': 'رسم هندسي رياضي متحرك',
     'topics.eyebrow': 'رحلتك التعليمية', 'topics.title': 'استكشف الرياضيات حسب الموضوع',
     'topics.text': 'اختر أي موضوع. ابدأ بالفهم البديهي وتعمّق كما تشاء.',
