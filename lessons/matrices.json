@@ -194,7 +194,7 @@
     },
     {
       "t": "eq",
-      "tex": "(a b; c d)(x; y) = (ax + by; cx + dy)        det = ad − bc"
+      "tex": "\\matrix{a|b;c|d}\\matrix{x;y} = \\matrix{ax + by;cx + dy}        det = ad − bc"
     },
     {
       "t": "why",
@@ -211,12 +211,12 @@
       },
       "steps": [
         {
-          "en": "$(1\\ 2;\\ 3\\ 4)(5;\\ 6)$: first row $1·5 + 2·6 = 17$, second row $3·5 + 4·6 = 39$.",
-          "ar": "$(1\\ 2;\\ 3\\ 4)(5;\\ 6)$: الصف الأول $1·5 + 2·6 = 17$، والصف الثاني $3·5 + 4·6 = 39$."
+          "en": "$\\matrix{1|2;3|4}\\matrix{5;6}$: first row $1·5 + 2·6 = 17$, second row $3·5 + 4·6 = 39$.",
+          "ar": "$\\matrix{1|2;3|4}\\matrix{5;6}$: الصف الأول $1·5 + 2·6 = 17$، والصف الثاني $3·5 + 4·6 = 39$."
         },
         {
-          "en": "Result: $(17;\\ 39)$.",
-          "ar": "الناتج: $(17;\\ 39)$."
+          "en": "Result: $\\matrix{17;39}$.",
+          "ar": "الناتج: $\\matrix{17;39}$."
         }
       ],
       "stepDiagram": true
@@ -274,8 +274,8 @@
     {
       "t": "mcq",
       "q": {
-        "en": "Find the determinant of $(3\\ 2;\\ 1\\ 4)$.",
-        "ar": "أوجد محدد المصفوفة $(3\\ 2;\\ 1\\ 4)$."
+        "en": "Find the determinant of $\\matrix{3|2;1|4}$.",
+        "ar": "أوجد محدد المصفوفة $\\matrix{3|2;1|4}$."
       },
       "options": [
         "10",
@@ -292,8 +292,8 @@
     {
       "t": "num",
       "q": {
-        "en": "Compute the top entry of $(2\\ 1;\\ 0\\ 3)(4;\\ 5)$.",
-        "ar": "احسب العنصر العلوي في $(2\\ 1;\\ 0\\ 3)(4;\\ 5)$."
+        "en": "Compute the top entry of $\\matrix{2|1;0|3}\\matrix{4;5}$.",
+        "ar": "احسب العنصر العلوي في $\\matrix{2|1;0|3}\\matrix{4;5}$."
       },
       "answer": 13,
       "tol": 0,

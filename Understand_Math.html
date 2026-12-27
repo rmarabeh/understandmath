@@ -181,6 +181,8 @@ svg{direction:ltr}
 /* Inline mathematics: always left-to-right, even inside Arabic text */
 .m{direction:ltr;unicode-bidi:isolate;font-family:"Cambria Math","STIX Two Math","Latin Modern Math",Georgia,serif;white-space:normal;overflow-wrap:anywhere;font-size:1.05em}
 html[lang=ar] .m.short-math{display:inline-block;max-width:100%;vertical-align:baseline}
+.math-matrix{display:inline-table;border-inline:1.5px solid currentColor;border-radius:4px;border-spacing:.4em .09em;vertical-align:middle;margin-inline:.12em;text-align:center;white-space:nowrap}
+.matrix-row{display:table-row}.matrix-cell{display:table-cell}
 .m .fn{font-style:normal}
 .frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .12em;line-height:1.15;font-size:.92em}
 .frac>span:first-child{border-bottom:1.5px solid currentColor;padding:0 .2em .05em}
@@ -1513,6 +1515,11 @@ function goLesson(slug, topic) { location.hash = lessonHref(slug, topic); }
 /** Render a maths string: [[a|b]] fractions, _{..} ^{..} scripts, \sin \cos \tan \lim, \, \% \text{}. */
 function renderMath(src) {
   let s = esc(src);
+  s = s.replace(/\\matrix\{([^{}]+)\}/g, (_, cells) => {
+    const rows = cells.split(';').map(row =>
+      '<span class="matrix-row">' + row.split('|').map(cell => '<span class="matrix-cell">' + cell.trim() + '</span>').join('') + '</span>');
+    return '<span class="math-matrix">' + rows.join('') + '</span>';
+  });
   s = s.replace(/\\text\{([^}]*)\}/g, '$1');
   s = s.replace(/\[\[(.+?)\|(.+?)\]\]/g, '<span class="frac"><span>$1</span><span>$2</span></span>');
   s = s.replace(/\\lim_\{([^}]*)\}/g, '<span class="fn">lim</span><sub>$1</sub> ');

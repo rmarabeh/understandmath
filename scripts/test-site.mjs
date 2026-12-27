@@ -241,6 +241,17 @@ try {
     assert.equal(await examples.locator('figure svg[role="img"]').count(), figures);
   }
 
+  for (const lang of ['ar', 'en']) {
+    await page.goto(`${origin}/${lang}/lessons/matrices.html`);
+    const matrix = page.locator('.eqblock .math-matrix').first();
+    const rows = await matrix.locator('.matrix-row').evaluateAll(rows =>
+      rows.map(row => Array.from(row.querySelectorAll('.matrix-cell'), cell => cell.textContent)));
+    assert.deepEqual(rows, [['a', 'b'], ['c', 'd']]);
+  }
+  await page.goto(`${origin}/ar/lessons/cryptography.html`);
+  const shift = page.locator('figcaption .m[dir="ltr"]').filter({ hasText: 'A → D' }).first();
+  assert.equal(await shift.evaluate(el => getComputedStyle(el).direction), 'ltr');
+
   const feedbackPage = await browser.newPage();
   const endpoint = 'https://script.google.com/macros/s/test-deployment/exec';
   let submitted;
