@@ -1681,6 +1681,7 @@ function blockHTML(b, key) {
   switch (b.t) {
     case 'practical': return practicalHTML(b.id);
     case 'concept': return conceptActivityHTML(key.split(':')[0]);
+    case 'group': return b.blocks.map(part => blockHTML(part, key)).join('');
     case 'deeper': return `<details class="deeper-lesson"><summary>${esc(studyText('Go deeper', 'تعمّق أكثر'))} · ${esc(L(b.title))}</summary>${b.blocks.map(part => blockHTML(part, key)).join('')}</details>`;
     case 'h': return `<h2>${rich(L(b.text))}</h2>`;
     case 'p': return `<p>${rich(L(b.text))}</p>`;
