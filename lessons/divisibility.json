@@ -181,8 +181,8 @@
     {
       "t": "def",
       "text": {
-        "en": "$a$ **divides** $b$ ($a | b$) if $b = ak$ for a whole number $k$. The **GCD** of two numbers is the largest number dividing both; the **LCM** is the smallest positive number both divide.",
-        "ar": "يقسم $a$ العدد $b$ (ونكتب $a | b$) إذا كان $b = ak$ لعدد صحيح $k$. و**القاسم المشترك الأكبر** لعددين هو أكبر عدد يقسمهما معاً، و**المضاعف المشترك الأصغر** أصغر عدد موجب يقسمه كلاهما."
+        "en": "A **common divisor** divides both numbers with no remainder. The **greatest common divisor (GCD)** is the largest such divisor. A **common multiple** is a multiple of both numbers. The **least common multiple (LCM)** is the first positive one.",
+        "ar": "**القاسم المشترك** يقسم العددين دون باقٍ، و**القاسم المشترك الأكبر** هو أكبر هذه القواسم. **المضاعف المشترك** عدد من مضاعفات كلٍّ من العددين، و**المضاعف المشترك الأصغر** هو أول مضاعف مشترك موجب."
       }
     },
     {
@@ -254,6 +254,86 @@
       "stepDiagram": true
     },
     {
+      "t": "h",
+      "text": {
+        "en": "Two timers on the same clock",
+        "ar": "مؤقّتان على الساعة نفسها"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Two alarms start together at 8:00. One rings every 12 minutes and the other every 18 minutes. We can use the same two numbers to answer two different questions.",
+        "ar": "يبدأ مؤقّتان معًا الساعة ٨:٠٠. يرنّ أحدهما كل ١٢ دقيقة والآخر كل ١٨ دقيقة. نستخدم العددين نفسيهما للإجابة عن سؤالين مختلفين."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "GCD: the longest tick that fits both schedules",
+        "ar": "القاسم المشترك الأكبر: أطول تدريج يناسب المؤقّتين"
+      },
+      "steps": [
+        {
+          "en": "A tick every 6 minutes fits both schedules exactly: 12 minutes is two ticks, and 18 minutes is three ticks.",
+          "ar": "تدريج كل ٦ دقائق يناسب الموعدين: ١٢ دقيقة تساوي فترتين، و١٨ دقيقة تساوي ثلاث فترات."
+        },
+        {
+          "en": "The common divisors of 12 and 18 are 1, 2, 3, and 6 minutes. The greatest is 6, so it is the longest equal tick that leaves no remainder in either interval.",
+          "ar": "القواسم المشتركة للعددين ١٢ و١٨ هي ١ و٢ و٣ و٦. أكبرها ٦، إذن أطول تدريج يقسم المدّتين دون باقٍ هو ٦ دقائق."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "bars",
+      "rows": [
+        {
+          "n": 3,
+          "k": 3,
+          "label": {
+            "en": "Alarm A",
+            "ar": "المؤقّت أ"
+          },
+          "color": "#2563eb"
+        },
+        {
+          "n": 2,
+          "k": 2,
+          "label": {
+            "en": "Alarm B",
+            "ar": "المؤقّت ب"
+          },
+          "color": "#0d9488"
+        }
+      ],
+      "caption": {
+        "en": "Both bars span 36 minutes after 8:00. Each blue block lasts 12 minutes and each green block lasts 18. The first shared right edge is at 8:36.",
+        "ar": "يمتد الشريطان ٣٦ دقيقة بعد الساعة ٨:٠٠. المقطع الأزرق ١٢ دقيقة والمقطع الأخضر ١٨ دقيقة. تتوافق أول نهاية مشتركة عند الساعة ٨:٣٦."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "LCM: the first time both alarms ring again",
+        "ar": "المضاعف المشترك الأصغر: أول موعد يرنّ فيه المؤقّتان معًا"
+      },
+      "steps": [
+        {
+          "en": "Count minutes after 8:00. The first alarm rings after 12, 24, 36, … minutes. The second rings after 18, 36, 54, … minutes.",
+          "ar": "ابدأ العد من الساعة ٨:٠٠. يرنّ المؤقّت الأول بعد ١٢، ٢٤، ٣٦، … دقيقة، ويرنّ الثاني بعد ١٨، ٣٦، ٥٤، … دقيقة."
+        },
+        {
+          "en": "The first positive number in both lists is 36. So 36 is the LCM, and the alarms first ring together again at 8:36.",
+          "ar": "أول عدد موجب يظهر في القائمتين هو ٣٦. إذن ٣٦ هو المضاعف المشترك الأصغر، وأول رنين مشترك بعد البداية يكون عند الساعة ٨:٣٦."
+        },
+        {
+          "en": "Every positive multiple of 36 is also a common multiple: 36, 72, 108, … . The list keeps growing, so there is no greatest common multiple for these positive numbers.",
+          "ar": "كل مضاعف موجب للعدد ٣٦ هو أيضًا مضاعف مشترك: ٣٦، ٧٢، ١٠٨، … . وتستمر القائمة بلا نهاية، لذلك لا يوجد مضاعف مشترك أكبر لهذين العددين الموجبين."
+        }
+      ]
+    },
+    {
       "t": "mistake",
       "wrong": {
         "en": "A number divisible by 2 and by 4 is divisible by 8.",
@@ -307,8 +387,8 @@
       "t": "history",
       "evidence": "documented",
       "text": {
-        "en": "Euclid's algorithm appears in the Elements (Book VII, about 300 BCE). It is one of the oldest algorithms still in everyday use, including inside modern encryption software.",
-        "ar": "تظهر خوارزمية إقليدس في كتاب «العناصر» (المقالة السابعة، نحو ٣٠٠ ق.م.)، وهي من أقدم الخوارزميات التي لا تزال مستخدمة يومياً، بما في ذلك داخل برامج التشفير الحديثة."
+        "en": "Book VII of Euclid’s Elements, written around 300 BCE, gives a procedure for finding a common measure. Imagine using a 12-unit strip to measure an 18-unit strip. After fitting it once, 6 units are left. That leftover fits exactly twice into 12. So 6 is the greatest length that measures both strips exactly. Today we can do the same thing by writing the remainders.",
+        "ar": "تعرض المقالة السابعة من كتاب «العناصر» لإقليدس، نحو ٣٠٠ ق.م.، طريقة لإيجاد مقياس مشترك. تخيّل أنك تقيس شريطًا طوله ١٨ وحدة بشريط طوله ١٢ وحدة. بعد وضع الشريط الأقصر مرةً واحدة، يتبقّى ٦ وحدات. وهذا الجزء المتبقّي يتّسع له الشريط ذو الـ١٢ وحدة مرتين تمامًا. إذن ٦ هو أكبر طول يقيس الشريطين دون باقٍ. ويمكن اليوم تنفيذ الخطوات نفسها بكتابة بواقي القسمة."
       }
     },
     {
