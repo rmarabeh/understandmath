@@ -441,11 +441,105 @@
       "tex": "Sₙ = [[n(a₁ + aₙ)|2]]  (arithmetic)        Sₙ = a₁ [[1 − rⁿ|1 − r]]  (geometric, r ≠ 1)"
     },
     {
-      "t": "why",
-      "text": {
-        "en": "For an arithmetic sum, write it forwards and backwards and add: each pair of terms gives the same total $a_1 + a_n$, and there are $n$ pairs counting each term twice, so divide by 2. For a geometric sum $S$, the trick is that $S − rS$ cancels almost every term.",
-        "ar": "في المجموع الحسابي، اكتبه من البداية ومن النهاية واجمع: كل زوج من الحدود يعطي المجموع نفسه $a_1 + a_n$، وهناك $n$ من الأزواج يُحسب فيها كل حد مرتين، فنقسم على ٢. وفي المجموع الهندسي $S$ تكمن الحيلة في أن $S − rS$ تلغي معظم الحدود."
-      }
+      "t": "group",
+      "blocks": [
+        {
+          "t": "why",
+          "text": {
+            "en": "For an arithmetic sum, write it forwards and backwards and add: each pair of terms gives the same total $a_1 + a_n$, and there are $n$ pairs counting each term twice, so divide by 2. For a geometric sum $S$, the trick is that $S − rS$ cancels almost every term.",
+            "ar": "في المجموع الحسابي، اكتبه من البداية ومن النهاية واجمع: كل زوج من الحدود يعطي المجموع نفسه $a_1 + a_n$، وهناك $n$ من الأزواج يُحسب فيها كل حد مرتين، فنقسم على ٢. وفي المجموع الهندسي $S$ تكمن الحيلة في أن $S − rS$ تلغي معظم الحدود."
+          }
+        },
+        {
+          "t": "h",
+          "text": {
+            "en": "Gauss’s classroom story: add from 1 to n",
+            "ar": "قصة غاوس في المدرسة: جمع الأعداد من ١ إلى n"
+          }
+        },
+        {
+          "t": "history",
+          "evidence": "legend",
+          "text": {
+            "en": "A story told about the young Carl Friedrich Gauss says that he surprised his teacher by adding a long list of consecutive numbers very quickly. The familiar version uses the numbers 1 to 100, although the exact classroom problem is uncertain.",
+            "ar": "تروي حكاية عن كارل فريدريش غاوس في طفولته أنه أدهش معلّمه حين جمع قائمة طويلة من الأعداد المتتالية بسرعة. في الرواية الشائعة يجمع الأعداد من ١ إلى ١٠٠، وتفاصيل المسألة الأصلية غير مؤكّدة."
+          }
+        },
+        {
+          "t": "table",
+          "head": [
+            {
+              "en": "Column",
+              "ar": "العمود"
+            },
+            "1",
+            "2",
+            "3",
+            "…",
+            "$n$"
+          ],
+          "rows": [
+            [
+              {
+                "en": "Forward",
+                "ar": "ترتيب تصاعدي"
+              },
+              "1",
+              "2",
+              "3",
+              "…",
+              "$n$"
+            ],
+            [
+              {
+                "en": "Backward",
+                "ar": "ترتيب تنازلي"
+              },
+              "$n$",
+              "$n−1$",
+              "$n−2$",
+              "…",
+              "1"
+            ],
+            [
+              {
+                "en": "Column sum",
+                "ar": "مجموع العمود"
+              },
+              "$n+1$",
+              "$n+1$",
+              "$n+1$",
+              "…",
+              "$n+1$"
+            ]
+          ],
+          "caption": {
+            "en": "Moving one column to the right adds 1 in the top row and subtracts 1 in the bottom row. The total in every column stays the same.",
+            "ar": "بالانتقال عمودًا إلى اليمين يزيد العدد في الصف العلوي ١ وينقص العدد في الصف السفلي ١، فيبقى مجموع كل عمود ثابتًا."
+          }
+        },
+        {
+          "t": "example",
+          "title": {
+            "en": "Why the sum is n(n + 1) ÷ 2",
+            "ar": "لماذا يساوي المجموع n(n + 1) ÷ 2؟"
+          },
+          "steps": [
+            {
+              "en": "Let $S$ be the sum from $1$ to $n$. The two rows above contain the same numbers in opposite orders, so their combined total is $2S$.",
+              "ar": "ليكن $S$ مجموع الأعداد من $1$ إلى $n$. الصفان يحتويان على الأعداد نفسها بترتيبين متعاكسين، ولذلك مجموعهما معًا هو $2S$."
+            },
+            {
+              "en": "There are $n$ columns, each with total $n+1$. So $2S = n(n+1)$ and $S = [[n(n+1)|2]]$. This works for odd and even $n$.",
+              "ar": "هناك $n$ أعمدة ومجموع كل عمود $n+1$. إذن $2S = n(n+1)$ ومنه $S = [[n(n+1)|2]]$. وتصح الطريقة سواء كان $n$ فرديًا أم زوجيًا."
+            },
+            {
+              "en": "For $n = 100$, the sum is $100 × 101 ÷ 2 = 5050$. We divide by 2 because we added two copies of the same list.",
+              "ar": "عندما يكون $n = 100$، يكون المجموع $100 × 101 ÷ 2 = 5050$. نقسم على ٢ لأننا جمعنا نسختين من القائمة نفسها."
+            }
+          ]
+        }
+      ]
     },
     {
       "t": "example",
@@ -729,6 +823,14 @@
       "note": {
         "en": "Arabic explanations and practice",
         "ar": "شروح وتمارين بالعربية"
+      }
+    },
+    {
+      "title": "Brian Hayes, Gauss’s Day of Reckoning, American Scientist",
+      "url": "https://www.americanscientist.org/article/gausss-day-of-reckoning",
+      "note": {
+        "en": "the different versions of the schoolroom story",
+        "ar": "الروايات المختلفة لقصة غاوس في المدرسة"
       }
     }
   ],
