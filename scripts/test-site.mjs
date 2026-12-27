@@ -39,6 +39,10 @@ try {
             errors.push(`${lesson.slug}: expected the definition first, without a prediction form`);
           if (document.documentElement.scrollWidth > innerWidth + 1)
             errors.push(`${lesson.slug}: overflow ${document.documentElement.scrollWidth}`);
+          for (const { id } of lesson.blocks.filter(block => block.t === 'lab')) {
+            if (!article.querySelector(`.labhost > #${id}`) || document.querySelectorAll(`#${id}`).length !== 1)
+              errors.push(`${lesson.slug}: activity ${id} must be mounted once inside the lesson`);
+          }
           const questions = lesson.blocks.filter(block => block.t === 'num' || block.t === 'mcq');
           if (questions.length < 3) errors.push(`${lesson.slug}: fewer than three graded checks`);
           for (const question of questions) {
@@ -76,6 +80,25 @@ try {
       await page.locator('[data-widget=discoverPi] [data-act=reveal]').click();
     }
   }
+
+  await page.goto(`${origin}/Understand_Math.html?lang=en#lab`);
+  assert.equal(await page.locator('#navlinks a[href="#lab"], section#lab').count(), 0);
+  await page.locator('#topicgrid [data-topic="6"]').click();
+  const probabilityEntry = page.locator('#detail [data-lesson]').filter({ hasText: /^Probability\s*·/ });
+  assert.match(await probabilityEntry.innerText(), /Interactive demo/);
+  await probabilityEntry.click();
+  const coinActivity = page.locator('#detail .labhost #probability');
+  await coinActivity.locator('#coinreset').click();
+  const initialCount = await coinActivity.locator('#coinout').innerText();
+  await coinActivity.locator('[data-toss="100"]').click();
+  assert.notEqual(await coinActivity.locator('#coinout').innerText(), initialCount);
+  await page.locator('#detailclose').click();
+  assert.equal(await page.locator('#lesson-activities #probability').count(), 1);
+
+  await page.locator('#search').fill('Probability experiment');
+  await page.locator('#results [data-hit]').filter({ hasText: 'Probability experiment' }).click();
+  await page.waitForURL(url => url.hash === '#lesson/probability');
+  await page.locator('.lesson .labhost #probability').waitFor();
 
   for (const lang of ['ar', 'en']) {
     await page.goto(`${origin}/${lang}/lessons/linear-equations.html`);
