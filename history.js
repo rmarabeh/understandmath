@@ -314,11 +314,6 @@ function historyVisualHTML(slug) {
   return timeline + figures;
 }
 
-const MIRZAKHANI_BIO = T(
-  'Maryam Mirzakhani (1977–2017) grew up in Tehran. She won two gold medals at the International Mathematical Olympiad, studied at Sharif University of Technology, and earned a doctorate at Harvard in 2004. She taught at Princeton and Stanford and studied closed curves on surfaces and the spaces that describe their possible geometries. In 2014 she became the first woman and the first Iranian to receive the Fields Medal.',
-  'نشأت مريم ميرزاخاني (١٩٧٧–٢٠١٧) في طهران. فازت بميداليتين ذهبيتين في الأولمبياد الدولي للرياضيات، ودرست في جامعة شريف للتكنولوجيا، ثم نالت الدكتوراه من هارفارد عام ٢٠٠٤. درّست في برينستون وستانفورد، وبحثت في المنحنيات المغلقة على السطوح والفضاءات التي تصف أشكالها الهندسية الممكنة. وفي عام ٢٠١٤ أصبحت أول امرأة وأول إيرانية تنال ميدالية فيلدز.'
-);
-
 const MATH_STORIES = [
   {
     evidence: 'documented', lesson: 'linear-equations', source: 'MacTutor',
@@ -365,6 +360,7 @@ const MATH_STORIES = [
   {
     evidence: 'documented', lesson: 'prime-numbers', source: 'MacTutor',
     title: T('The mysterious Monsieur LeBlanc', 'السيد لوبلان الغامض'),
+    bio: T('Sophie Germain (1776–1831) was born in Paris and taught herself mathematics. She corresponded with Lagrange and Gauss and won the French Academy’s prize for work on elasticity in 1816.', 'وُلدت صوفي جيرمان (١٧٧٦–١٨٣١) في باريس وتعلّمت الرياضيات بنفسها. راسلت لاغرانج وغاوس، وفازت عام ١٨١٦ بجائزة الأكاديمية الفرنسية عن عملها في المرونة.'),
     context: T('Sophie Germain · France, 1776–1831', 'صوفي جيرمان · فرنسا، ١٧٧٦–١٨٣١'),
     story: T('Denied the same educational opportunities as men, Sophie Germain studied independently and corresponded with mathematicians under the name LeBlanc. She contributed to the study of Fermat’s Last Theorem and won a French Academy prize for work on vibrating elastic surfaces.', 'درست صوفي جيرمان الرياضيات بنفسها بعدما حُرمت من فرص التعليم المتاحة للرجال، وراسلت علماء الرياضيات باسم «لوبلان». ساهمت في دراسة مبرهنة فيرما الأخيرة وفازت بجائزة الأكاديمية الفرنسية عن عملها في اهتزاز السطوح المرنة.'),
     math: T('A prime $p$ is a Sophie Germain prime if $2p+1$ is also prime. For $p=11$, the second prime is 23.', 'يُسمّى العدد الأولي $p$ أوليًا من نوع صوفي جيرمان إذا كان $2p+1$ أوليًا أيضًا. والعدد ١١ مثال على ذلك، لأن ٢٣ أولي.')
@@ -407,6 +403,7 @@ const MATH_STORIES = [
   {
     evidence: 'documented', lesson: 'linear-equations', source: 'MAA Convergence',
     title: T('Who introduced the equals sign?', 'من وضع إشارة المساواة؟'),
+    bio: T('Robert Recorde (c. 1510–1558) was a Welsh physician and author who studied at Oxford and Cambridge. He wrote mathematical textbooks in English to make arithmetic and algebra accessible to more readers.', 'كان روبرت ريكورد (نحو ١٥١٠–١٥٥٨) طبيبًا ومؤلّفًا ويلزيًا درس في أكسفورد وكامبريدج. ألّف كتبًا رياضية بالإنجليزية لتيسير تعلّم الحساب والجبر لعدد أكبر من القرّاء.'),
     context: T('Robert Recorde · 1557', 'روبرت ريكورد · ١٥٥٧'),
     story: T('In The Whetstone of Witte, Welsh mathematician Robert Recorde drew two long parallel lines to avoid repeating “is equal to”. He explained that two lines of the same length suggested equality.', 'في كتاب «مِشحذ الذكاء»، رسم الرياضي الويلزي روبرت ريكورد خطّين طويلين متوازيين بدل تكرار عبارة «يساوي». وعلّل اختياره بأن الخطين المتساويين في الطول يوحيان بالمساواة.'),
     math: T('The sign says both sides have the same value, so $7=3+4$ is as valid as $3+4=7$.', 'تعني الإشارة أن للطرفين القيمة نفسها، ولذلك تصح $7=3+4$ كما تصح $3+4=7$.')
@@ -414,6 +411,7 @@ const MATH_STORIES = [
   {
     evidence: 'documented', lesson: 'pythagorean-theorem', source: 'The Abel Prize · MacTutor',
     title: T('The margin that could not hold the proof', 'الهامش الذي لم يتّسع للبرهان'),
+    bio: T('Andrew Wiles grew up in Cambridge and became a professor at Princeton. His proof of Fermat’s Last Theorem connected elliptic curves and modular forms, and he received the Abel Prize in 2016.', 'نشأ أندرو وايلز في كامبريدج وأصبح أستاذًا في برينستون. وربط برهانه لمبرهنة فيرما الأخيرة بين المنحنيات الإهليلجية والأشكال المعيارية. ونال جائزة آبل عام ٢٠١٦.'),
     context: T('Pierre de Fermat to Andrew Wiles · 1995', 'من بيير دي فيرما إلى أندرو وايلز · ١٩٩٥'),
     story: T('Fermat wrote that he had a proof but the margin was too small. That proof has never been found. Wiles announced his own proof in 1993 and corrected a gap with Richard Taylor. The corrected proof appeared in 1995.', 'كتب فيرما أن لديه برهانًا وأن هامش الكتاب أضيق من أن يتّسع له. لم يُعثر على ذلك البرهان. وأعلن وايلز برهانه عام ١٩٩٣، ثم أصلح ثغرة فيه بمساعدة ريتشارد تايلور. ونُشر البرهان المصحّح عام ١٩٩٥.'),
     math: T('We have $3²+4²=5²$. Fermat’s Last Theorem says $x^n+y^n=z^n$ has no positive integer solutions for integer $n>2$.', 'لدينا $3²+4²=5²$. وتقول مبرهنة فيرما الأخيرة إن $x^n+y^n=z^n$ لا تقبل حلولًا صحيحة موجبة لأي أسّ صحيح $n>2$.')

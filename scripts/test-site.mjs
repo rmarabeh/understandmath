@@ -108,6 +108,11 @@ try {
     assert.equal(await stories.locator('.evidence.documented').count(), 9);
     assert.equal(await stories.locator('.evidence.disputed').count(), 3);
     assert.equal(await stories.locator('.evidence.legend').count(), 3);
+    assert.ok(await page.evaluate(() => TIMELINE.every(entry => ['ar', 'en'].every(lang => entry.t[lang].length > 100))));
+    assert.ok((await page.locator('#historygrid .story p').allTextContents()).every(text => text.length > 100));
+    const timelineEntry = page.locator('.tl-item').first();
+    await timelineEntry.click();
+    assert.ok((await page.locator('.tl-card > p').first().innerText()).length > 100);
     assert.match(await page.locator('#person-4').innerText(), bio);
     assert.equal(await page.locator('#history a[href*="/Biographies/"]').count(), 0);
     await stories.last().locator('a').click();
