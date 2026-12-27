@@ -62,7 +62,7 @@ if (process.argv.includes('--pages')) {
 </head>`)
         .replace('<div id="homeview">', '<div id="homeview" hidden>')
         .replace('<div id="lessonview" hidden></div>', `<article class="lesson" data-static-lesson>
-<h1>${title}</h1><p>${escape(plain(lesson.definition[lang]))}</p><p>${escape(plain(lesson.question[lang]))}</p>
+<h1>${title}</h1><p>${escape(plain(lesson.definition[lang]))}</p>
 <ul>${lesson.objectives.map(obj => `<li>${escape(plain(obj[lang]))}</li>`).join('')}</ul>
 <p><a href="../../catalogue.html">${lang === 'ar' ? 'فهرس الدروس' : 'Lesson index'}</a></p></article>
 <div id="lessonview" hidden></div>`);
