@@ -78,7 +78,7 @@ function renderResume() {
     link.hidden = !last;
     if (last) {
       link.href = lessonHref(last.slug, studyProgress.last.topic);
-      link.textContent = studyText('Continue where you left off · ', 'أكمل من حيث توقّفت · ') + L(last.title);
+      link.textContent = studyText('Resume last lesson · ', 'متابعة آخر درس · ') + L(last.title);
     }
   });
 }
