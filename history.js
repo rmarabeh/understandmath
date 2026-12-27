@@ -131,8 +131,9 @@ const HISTORICAL_MILESTONES = {
     T('Heron’s method · Average a guess with the target divided by that guess', 'طريقة هيرون · نحسب متوسط التخمين وناتج قسمة العدد على التخمين')
   ],
   'dynamical-systems': [
-    T('1880s–1890s · Poincaré finds complex behaviour in the three-body problem', 'ثمانينيات وتسعينيات القرن ١٩ · بوانكاريه يكشف سلوكاً معقداً في مسألة الأجسام الثلاثة'),
-    T('1961–63 · Lorenz sees rounded inputs diverge in a weather model', '١٩٦١–١٩٦٣ · لورنتز يلاحظ تباعد النتائج بعد تقريب مدخلات نموذج الطقس')
+    T('1890 · Poincaré publishes his memoir on the three-body problem', '١٨٩٠ · بوانكاريه ينشر بحثه عن مسألة الأجسام الثلاثة'),
+    T('1961 · Lorenz sees two simulation runs diverge after rounding a starting value', '١٩٦١ · لورنز يلاحظ تباعد نتائج تشغيلين للمحاكاة بعد تقريب قيمة البداية'),
+    T('1963 · Lorenz publishes a model that shows sensitivity to initial conditions', '١٩٦٣ · لورنز ينشر نموذجًا يوضّح الحساسية للقيم الابتدائية')
   ],
   divisibility: [
     T('c. 300 BCE · Euclid records a method for finding a common divisor', 'نحو ٣٠٠ ق.م. · إقليدس يسجل طريقة لإيجاد القاسم المشترك'),
@@ -226,7 +227,51 @@ const HISTORICAL_MILESTONES = {
   ]
 };
 
+// Plot x(t) in Lorenz’s 1963 model, with σ = 10, ρ = 28 and β = 8/3.
+function lorenzHistoryPath(initialX) {
+  const dt = 0.01;
+  const rates = ([x, y, z]) => [10 * (y - x), x * (28 - z) - y, x * y - (8 / 3) * z];
+  const advance = (state, rate, dt) => state.map((value, i) => value + dt * rate[i]);
+  let state = [initialX, 1, 1];
+  const points = [];
+  for (let step = 0; step <= 3200; step++) {
+    if (step % 10 === 0) {
+      const x = 27 + (step / 3200) * 220;
+      const y = 63 - state[0] * 2.2;
+      points.push(`${x.toFixed(1)} ${y.toFixed(1)}`);
+    }
+    // One fourth-order Runge–Kutta step.
+    const a = rates(state);
+    const b = rates(advance(state, a, dt / 2));
+    const c = rates(advance(state, b, dt / 2));
+    const d = rates(advance(state, c, dt));
+    state = state.map((value, i) => value + dt * (a[i] + 2 * b[i] + 2 * c[i] + d[i]) / 6);
+  }
+  return 'M' + points.join(' L');
+}
+
 const HISTORY_DIAGRAMS = {
+  'dynamical-systems': [
+    {
+      drawing: `<circle cx="55" cy="43" r="24"/><text x="55" y="43">A</text>
+        <circle cx="202" cy="43" r="17"/><text x="202" y="43">B</text>
+        <path d="M119 91 L83 62 M83 62 L94 64 M83 62 L87 73
+                 M141 90 L179 58 M179 58 L168 61 M179 58 L175 69"/>
+        <circle cx="130" cy="101" r="10"/><text x="130" y="102" font-size="12">C</text>`,
+      caption: T('Poincaré’s three-body setup. The arrows show the pulls from A and B on the small body C at one instant. As the bodies move, the directions and strengths of both pulls change.',
+        'مسألة بوانكاريه للأجسام الثلاثة. يوضّح السهمان اتجاه جذب الجسمين A وB للجسم الصغير C عند لحظة واحدة. ومع حركة الأجسام، يتغيّر اتجاه كل قوة وشدّتها.')
+    },
+    {
+      get drawing() { return `<path class="history-axis" d="M27 14 V111 H247 M27 63 H247 M27 111 V115 M137 111 V115 M247 111 V115"/>
+        <text x="13" y="20" font-size="12">x</text>
+        <text x="27" y="125" font-size="11">0</text><text x="137" y="125" font-size="11">16</text>
+        <text x="247" y="125" font-size="11">32</text><text x="137" y="135" font-size="10">t</text>
+        <path class="history-trajectory" d="${lorenzHistoryPath(1)}"/>
+        <path class="history-trajectory history-trajectory-alt" d="${lorenzHistoryPath(1.0001)}"/>`; },
+      caption: T('Numerical illustration of the 1963 model. The solid and dashed lines show the same variable x over time t. They start at 1 and 1.0001 with the other variables equal. The lines nearly overlap at first; by about t = 26, one is positive and the other negative.',
+        'محاكاة عددية لنموذج ١٩٦٣. يبيّن الخط المتصل والخط المتقطّع تغيّر المتغيّر نفسه x مع الزمن t. تبدأ قيمة x من 1 في المحاكاة الأولى ومن 1.0001 في الثانية، وتبدأ بقية المتغيّرات بالقيم نفسها. يكاد الخطّان يتطابقان في البداية، لكن قرب t = 26 تكون إحدى القيمتين موجبة والأخرى سالبة.')
+    }
+  ],
   fractions: {
     drawing: `<rect x="20" y="39" width="220" height="42" rx="2"/>
       <path class="history-shade" d="M20 39 H185 V81 H20 Z"/>
@@ -258,13 +303,13 @@ const HISTORY_DIAGRAMS = {
 
 function historyVisualHTML(slug) {
   const milestones = HISTORICAL_MILESTONES[slug];
-  const diagram = HISTORY_DIAGRAMS[slug];
+  const diagrams = [HISTORY_DIAGRAMS[slug]].flat().filter(Boolean);
   const timeline = milestones ? `<ol class="history-milestones" aria-label="${esc(L(T('Historical milestones', 'محطات تاريخية')))}" role="list">
     ${milestones.map(event => `<li>${esc(L(event))}</li>`).join('')}
   </ol>` : '';
-  const figure = diagram ? `<figure class="history-diagram">
+  const figures = diagrams.map(diagram => `<figure class="history-diagram">
     <svg viewBox="0 0 260 140" aria-hidden="true">${diagram.drawing}</svg>
     <figcaption>${rich(L(diagram.caption))}</figcaption>
-  </figure>` : '';
-  return timeline + figure;
+  </figure>`).join('');
+  return timeline + figures;
 }

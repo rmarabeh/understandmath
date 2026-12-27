@@ -101,6 +101,15 @@ try {
   await page.locator('.lesson .labhost #probability').waitFor();
 
   for (const lang of ['ar', 'en']) {
+    await page.goto(`${origin}/${lang}/lessons/dynamical-systems.html`);
+    const history = page.locator('.box.hist').filter({ has: page.locator('.history-milestones') });
+    assert.equal(await history.locator('.history-diagram').count(), 2);
+    assert.equal(await history.locator('.history-trajectory').count(), 2);
+    assert.match(await history.innerText(), lang === 'ar' ? /١٨٩٠[\s\S]*١٩٦٣/ : /1890[\s\S]*1963/);
+    assert.match(await history.locator('figcaption').last().innerText(), /1\.0001/);
+  }
+
+  for (const lang of ['ar', 'en']) {
     await page.goto(`${origin}/${lang}/lessons/linear-equations.html`);
     assert.equal(await page.locator('.lesson-definition').count(), 1);
     assert.match(await page.locator('.lesson svg[aria-label]').allTextContents().then(parts => parts.join(' ')), /2x/);
