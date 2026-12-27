@@ -273,12 +273,16 @@
       },
       "steps": [
         {
-          "en": "A ball dropped from 10 m bounces back to half its height each time.",
-          "ar": "كرة تسقط من ارتفاع ١٠ م وترتد إلى نصف ارتفاعها في كل مرة."
+          "en": "Drop a ball from 10 m. Each bounce reaches half the previous height.",
+          "ar": "تسقط كرة من ارتفاع ١٠ م، ثم ترتد كل مرة إلى نصف ارتفاعها السابق."
         },
         {
-          "en": "Total distance $= 10 + 2 × (5 + 2.5 + 1.25 + ⋯) = 10 + 2 × [[5|1 − 0.5]] = 10 + 20 = 30$ m.",
-          "ar": "المسافة الكلية $= 10 + 2 × (5 + 2.5 + 1.25 + ⋯) = 10 + 2 × [[5|1 − 0.5]] = 10 + 20 = 30$ م."
+          "en": "Count the first fall once. Each bounce adds an ascent and an equal descent, so the later distances are $2 × (5+2.5+1.25+⋯)$.",
+          "ar": "نحسب السقوط الأول مرة واحدة. وفي كل ارتداد تصعد الكرة ثم تنزل المسافة نفسها، لذلك تُحسب مسافات الارتداد مرتين: $2 × (5+2.5+1.25+⋯)$."
+        },
+        {
+          "en": "The geometric sum of ascent distances is $[[5|1−0.5]]=10$ m. The total distance is $10+2×10=30$ m.",
+          "ar": "مجموع مسافات الصعود هو $[[5|1−0.5]]=10$ م. المسافة الكلية إذن $10+2×10=30$ م."
         }
       ],
       "stepDiagram": true

@@ -439,17 +439,21 @@
     {
       "t": "example",
       "title": {
-        "en": "One learning step",
-        "ar": "خطوة تعلّم واحدة"
+        "en": "Take a second gradient-descent step",
+        "ar": "خطوة ثانية في الانحدار التدريجي"
       },
       "steps": [
         {
-          "en": "Error $L(w) = (w − 3)^2$, start at $w = 0$, step size 0.1.",
-          "ar": "الخطأ $L(w) = (w − 3)^2$، نبدأ من $w = 0$، وحجم الخطوة ٠٫١."
+          "en": "Continue with $L(w)=(w−3)^2$, learning rate $0.1$, and the result of the first step, $w=0.6$.",
+          "ar": "نكمل باستخدام $L(w)=(w−3)^2$ ومعدل التعلّم $0.1$ ونتيجة الخطوة الأولى $w=0.6$."
         },
         {
-          "en": "$L′(0) = −6$, so $w = 0 − 0.1 × (−6) = 0.6$: closer to the best value 3.",
-          "ar": "$L′(0) = −6$، إذن $w = 0 − 0.1 × (−6) = 0.6$: أقرب إلى القيمة المثلى ٣."
+          "en": "The new slope is $L′(0.6)=2(0.6−3)=−4.8$. The update gives $w=0.6−0.1×(−4.8)=1.08$.",
+          "ar": "الميل الجديد $L′(0.6)=2(0.6−3)=−4.8$. بعد التحديث يصبح $w=0.6−0.1×(−4.8)=1.08$."
+        },
+        {
+          "en": "The first step moved $w$ by $0.6$ and the second by $0.48$. Near the minimum at 3, the slope is smaller in magnitude and the updates get shorter.",
+          "ar": "حرّكت الخطوة الأولى $w$ بمقدار $0.6$، والثانية بمقدار $0.48$. كلّما اقتربنا من القيمة المثلى ٣ صغر مقدار الميل وصغرت الخطوة."
         }
       ],
       "stepDiagram": true

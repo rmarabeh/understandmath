@@ -247,14 +247,38 @@
       "steps": [
         {
           "en": "M→P, A→D, T→W, H→K.",
-          "ar": "$M → P$، $A → D$، $T → W$، $H → K$."
+          "ar": "نزيح كل حرف ثلاثة مواضع إلى الأمام في الأبجدية الإنجليزية. يبيّن الجدول الحرف الأصلي والحرف الذي يحلّ محلّه."
         },
         {
           "en": "Ciphertext: \"PDWK\". Decrypt by shifting back 3.",
           "ar": "النص المشفر: \"PDWK\". ولفك التشفير نزيح ٣ إلى الوراء."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "table": {
+        "head": [
+          {
+            "en": "Original letter",
+            "ar": "الحرف الأصلي"
+          },
+          "M",
+          "A",
+          "T",
+          "H"
+        ],
+        "rows": [
+          [
+            {
+              "en": "After the shift",
+              "ar": "بعد الإزاحة"
+            },
+            "P",
+            "D",
+            "W",
+            "K"
+          ]
+        ]
+      }
     },
     {
       "t": "mistake",

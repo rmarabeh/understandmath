@@ -1699,7 +1699,7 @@ function blockHTML(b, key) {
     case 'why': return box('why', esc(t('ls.why')), `<p>${rich(L(b.text))}</p>`);
     case 'proof': return `<details class="proof"><summary>${esc(t('ls.proof'))}: ${rich(L(b.title))}</summary><ol>${b.steps.map(s => `<li>${rich(L(s))}</li>`).join('')}</ol></details>`;
     case 'example': return `<div class="example"><b class="tag">${esc(t('ls.example'))}</b><h3>${rich(L(b.title))}</h3>
-      ${b.intro ? `<p>${rich(L(b.intro))}</p>` : ''}${b.figure ? visualHTML(b.figure) : ''}
+      ${b.intro ? `<p>${rich(L(b.intro))}</p>` : ''}${b.table ? blockHTML({ ...b.table, t: 'table' }, key) : ''}${b.figure ? visualHTML(b.figure) : ''}
       <ol${b.stepDiagram ? ' class="worked-step-diagram" role="list"' : ''}>${b.steps.map(s => `<li>${rich(L(s))}</li>`).join('')}</ol></div>`;
     case 'lab': return `<div class="labhost" data-lab="${b.id}"></div>`;
     case 'widget': return `<div class="widget panel" data-widget="${b.w}" data-key="${key}"></div>`;
@@ -2001,6 +2001,7 @@ function visualSVG(b, prog = 1) {
     case 'square-corner-example': return vSquareCornerExample(b, P);
     case 'doubled-circle-area': return vDoubledCircleArea(b, P);
     case 'triangle-mirror-lines': return vTriangleMirrorLines();
+    case 'closed-house': return vClosedHouse();
     case 'worked-right-triangle': return vWorkedRightTriangle(b, P);
     case 'lake-distance': return vLakeDistance();
     case 'probability-tree': return probabilityTreeSVG(b, P);
