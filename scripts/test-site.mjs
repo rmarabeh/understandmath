@@ -34,8 +34,9 @@ try {
           restoreLabs();
           renderLesson(lesson.slug);
           const article = document.querySelector('article.lesson');
-          if (!article.querySelector('.bigq + .concept-prediction') || !article.querySelector('.concept-reflection'))
-            errors.push(`${lesson.slug}: discovery order`);
+          const firstSection = article.querySelector('h2');
+          if (!firstSection?.closest('.lesson-definition') || article.querySelector('.bigq, .concept-prediction, .concept-reflection, [data-prediction]'))
+            errors.push(`${lesson.slug}: expected the definition first, without a prediction form`);
           if (document.documentElement.scrollWidth > innerWidth + 1)
             errors.push(`${lesson.slug}: overflow ${document.documentElement.scrollWidth}`);
           const questions = lesson.blocks.filter(block => block.t === 'num' || block.t === 'mcq');
@@ -76,31 +77,19 @@ try {
     }
   }
 
-  for (const [lang, prompt, answer] of [
-    ['ar', /كيسان متماثلان/, /في كل كيس ٤ عملات/],
-    ['en', /Two identical bags/, /Each bag contains 4 coins/]
-  ]) {
+  for (const lang of ['ar', 'en']) {
     await page.goto(`${origin}/${lang}/lessons/linear-equations.html`);
-    const opening = page.locator('.lesson .bigq');
-    assert.match(await opening.innerText(), prompt);
-    assert.equal(await page.locator('.lesson .concept-prediction .concept-question').count(), 0);
-    await page.locator('[data-prediction]').fill('4');
-    await page.locator('[data-concept-submit="prediction"]').click();
-    assert.match(await page.locator('[data-concept-answer="prediction"]').innerText(), answer);
+    assert.equal(await page.locator('.lesson-definition').count(), 1);
     assert.match(await page.locator('.lesson svg[aria-label]').allTextContents().then(parts => parts.join(' ')), /2x/);
   }
 
   await page.goto(`${origin}/ar/lessons/fractions.html`);
   await page.locator('#lessontitle').waitFor();
   assert.equal(await page.locator('html').getAttribute('lang'), 'ar');
-  await page.locator('[data-prediction]').fill('توقّع');
-  await page.locator('[data-concept-submit="prediction"]').click();
-  assert.match(await page.locator('[data-concept-answer="prediction"]').innerText(), /تفسير نموذجي/);
   await page.locator('[data-complete-lesson]').click();
   const quiz = page.locator('[data-quiz]').filter({ has: page.locator('[data-o]') }).first();
   await quiz.locator('[data-o="0"]').click();
   await page.reload();
-  assert.equal(await page.locator('[data-prediction]').inputValue(), 'توقّع');
   assert.equal(await page.locator('[data-complete-lesson]').getAttribute('aria-pressed'), 'true');
   assert.equal(await quiz.locator('[data-o="0"]').getAttribute('aria-pressed'), 'true');
   assert.match(await page.locator('#lesson-progress').innerText(), /1 من/);
@@ -138,16 +127,13 @@ try {
     assert.equal(await page.locator('#detail').evaluate(el => ['static', 'relative'].includes(getComputedStyle(el).position)), true);
     assert.equal(await page.locator('#main #lessons').isVisible(), true);
     assert.equal(new URL(page.url()).hash, '#topics');
-    await topicContent.locator('[data-prediction]').fill('10');
-    await topicContent.locator('[data-concept-submit="prediction"]').click();
-    await topicContent.locator('[data-concept-answer="prediction"]').waitFor();
+    assert.equal(await topicContent.locator('.lesson-definition').count(), 1);
     const next = topicContent.locator('.lessonnav a').last();
     const nextTitle = await next.locator('.lesson-neighbor-name').innerText();
     await next.click();
     assert.equal(await topicContent.locator('#lessontitle').innerText(), nextTitle);
     await topicContent.locator('#detailbody [data-topic="0"]').click();
     await lesson.click();
-    assert.equal(await topicContent.locator('[data-prediction]').inputValue(), '10');
     await topicContent.locator('#detailclose').click();
     await topicContent.waitFor({state:'hidden'});
     await page.locator('#main > #lessonview').waitFor({state:'attached'});

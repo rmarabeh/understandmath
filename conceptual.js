@@ -35,18 +35,6 @@ const CEX={
  integration:{controls:[[T('Negative velocity magnitude','مقدار السرعة السالبة'),0,4,.5,2]],draw:([n])=>[`<path d="M20 75 H300" stroke="currentColor"/><rect x="30" y="35" width="130" height="40" fill="#6366f1"/><rect x="160" y="75" width="130" height="${n*20}" fill="#0d9488"/><text x="95" y="60" fill="white" text-anchor="middle">+2</text><text x="225" y="${88+n*9}" fill="currentColor" text-anchor="middle">−${n}</text>`,CT('Displacement = ','الإزاحة = ')+(2-n)+CT('; distance = ','؛ المسافة = ')+(2+n)]},
  'complex-numbers':{controls:[[T('Quarter-turns','أرباع الدورة'),0,4,1,0]],draw:([n])=>{let x=Math.cos(n*Math.PI/2),y=Math.sin(n*Math.PI/2);return [`<path d="M60 75 H260 M160 5 V145" stroke="currentColor"/><circle cx="160" cy="75" r="55" stroke="#94a3b8" fill="none"/><path d="M160 75 L${160+55*x} ${75-55*y}" stroke="#6366f1" stroke-width="4"/><circle cx="${160+55*x}" cy="${75-55*y}" r="6" fill="#0d9488"/>`,`i^${n} = ${['1','i','−1','−i','1'][n]}`];}}
 };
-function conceptPredictionHTML(slug) {
-  const state = CSTATE[slug] || {};
-  return `<section class="concept-lab concept-prediction">
-    <h2>${CT('Predict your answer', 'توقّع إجابة السؤال المحوري')}</h2>
-    <label class="concept-note">${CT('Write your prediction', 'اكتب توقّعك')}
-      <textarea data-prediction="${slug}" rows="2" maxlength="3000">${esc(state.prediction || '')}</textarea>
-    </label>
-    <button class="btn outline" type="button" data-concept-submit="prediction" data-lesson-slug="${slug}">${CT('Save and compare', 'احفظ وقارن')}</button>
-    <p data-concept-answer="prediction" hidden></p>
-  </section>`;
-}
-
 function conceptActivityHTML(slug) {
   const w = CEX[slug];
   if (!w) return '';
@@ -57,37 +45,6 @@ function conceptActivityHTML(slug) {
     ${w.controls.map(([label,min,max,step,value], i) => `<label>${esc(L(label))} <output></output>
       <input type="range" min="${min}" max="${max}" step="${step}" value="${CSTATE[slug]?.values?.[i] ?? value}" data-cslider="${i}"></label>`).join('')}
   </div>`;
-}
-
-function conceptTransfer(slug) {
-  if (TRANSFER_SOLUTIONS[slug] && CONCEPTS[slug]) return [CONCEPTS[slug].challenge, TRANSFER_SOLUTIONS[slug]];
-  const blocks = lessonBySlug(slug).blocks;
-  const mistake = blocks.find(b => b.t === 'mistake');
-  if (mistake) {
-    return [
-      T('Explain what goes wrong in this reasoning: ' + mistake.wrong.en,
-        'اشرح موضع الخطأ في هذا الاستدلال: ' + mistake.wrong.ar),
-      T(mistake.right.en + ' ' + mistake.why.en, mistake.right.ar + ' ' + mistake.why.ar)
-    ];
-  }
-  const block = blocks.find(b => b.t === 'num' || b.t === 'mcq');
-  return block ? [block.q, block.solution || block.explain] : [];
-}
-
-function conceptReflectionHTML(slug) {
-  const state = CSTATE[slug] || {};
-  const [question] = conceptTransfer(slug);
-  return `<section class="concept-lab concept-reflection">
-    <h2>${CT('Revisit your prediction', 'راجع توقّعك')}</h2>
-    <blockquote data-saved-prediction>${esc(state.prediction || CT('You can return to the prediction above.', 'يمكنك العودة إلى التوقّع أعلاه.'))}</blockquote>
-    <p>${CT('What would you keep or change in your prediction, and why?', 'ما الذي ستبقيه أو تغيّره في توقّعك؟ ولماذا؟')}</p>
-    ${question ? `<h3>${CT('Try applying the idea', 'جرّب تطبيق الفكرة')}</h3><p>${rich(L(question))}</p>
-      <label class="concept-note">${CT('Explain your reasoning', 'اشرح تفكيرك')}
-        <textarea data-transfer="${slug}" rows="2" maxlength="3000">${esc(state.transfer || '')}</textarea>
-      </label>
-      <button class="btn outline" type="button" data-concept-submit="transfer" data-lesson-slug="${slug}">${CT('Save and compare', 'احفظ وقارن')}</button>
-      <p data-concept-answer="transfer" hidden></p>` : ''}
-  </section>`;
 }
 
 function mountConcepts(root) {
@@ -103,35 +60,6 @@ function mountConcepts(root) {
     };
     inputs.forEach(input => input.addEventListener('input', update));
     update();
-  });
-  root.querySelectorAll('[data-concept-submit]').forEach(button => {
-    const slug = button.dataset.lessonSlug, field = button.dataset.conceptSubmit;
-    const state = CSTATE[slug] ??= {};
-    const input = root.querySelector(`[data-${field}]`);
-    const feedback = root.querySelector(`[data-concept-answer="${field}"]`);
-    feedback.setAttribute('role', 'status');
-    const showAnswer = () => {
-      const lesson = lessonBySlug(slug);
-      const model = field === 'prediction'
-        ? CONCEPTS[slug]?.why || lesson.blocks.find(b => b.t === 'why' || b.t === 'def')?.text || lesson.definition
-        : conceptTransfer(slug)[1];
-      feedback.innerHTML = state[field]?.trim() && model
-        ? `<strong>${CT('Model explanation', 'تفسير نموذجي')}</strong> ${rich(L(model))}`
-        : CT('Write a response before comparing.', 'اكتب إجابة قبل المقارنة.');
-      feedback.hidden = false;
-    };
-    input.addEventListener('input', () => {
-      state[field] = input.value;
-      if (field === 'prediction') root.querySelector('[data-saved-prediction]').textContent =
-        input.value || CT('You can return to the prediction above.', 'يمكنك العودة إلى التوقّع أعلاه.');
-      store('um.concepts.v1', JSON.stringify(CSTATE));
-    });
-    button.addEventListener('click', () => {
-      state[field + 'Submitted'] = Boolean(state[field]?.trim());
-      store('um.concepts.v1', JSON.stringify(CSTATE));
-      showAnswer();
-    });
-    if (state[field + 'Submitted']) showAnswer();
   });
 }
 

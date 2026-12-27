@@ -127,6 +127,7 @@ a.tag:hover{text-decoration:underline}
 .predict{background:var(--predict-bg);border-inline-start:4px solid var(--predict-line);color:var(--predict-ink);border-radius:10px;padding:10px 14px;font-size:14px;margin:0 0 12px}
 .predict b{display:block;font-size:12px;letter-spacing:1px;text-transform:uppercase}
 html[lang=ar] .predict b{letter-spacing:0}
+.lesson .labhost .predict{display:none}
 .control{display:grid;grid-template-columns:1fr auto;gap:4px;margin:12px 0}
 .control output{font-weight:700;direction:ltr;unicode-bidi:isolate}
 .control input{grid-column:1/-1;width:100%;accent-color:var(--btn)}
@@ -192,9 +193,6 @@ html[lang=ar] .lesson h1{letter-spacing:0}
 .meta{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 18px}
 .pill{font-size:13px;border:1px solid var(--line);border-radius:30px;padding:3px 12px;color:var(--muted);background:var(--card)}
 .pill.level{color:#fff;border-color:transparent;background:var(--accent,#4f46e5)}
-.bigq{background:var(--hero);border-radius:20px;padding:22px 24px;margin:18px 0;font-size:20px;font-weight:700}
-.bigq small{display:block;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--primary-text);margin-bottom:4px}
-html[lang=ar] .bigq small{letter-spacing:0}
 .box{border-radius:16px;padding:16px 20px;margin:18px 0;border:1px solid var(--line);background:var(--card)}
 .box>b.label{display:block;font-size:12px;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:6px}
 html[lang=ar] .box>b.label{letter-spacing:0;font-size:13px}
@@ -650,7 +648,7 @@ const I18N = {
     'dlg.close': 'Close', 'dlg.roadmap': 'Topic roadmap', 'dlg.interactive': 'Interactive demo', 'dlg.planned': 'Planned lesson',
     'dlg.back': '← Back to topic', 'dlg.notice': 'This lesson is planned, not yet written.',
     'dlg.structure': 'Planned lesson structure',
-    'dlg.structureText': 'Central question · Intuition · Visual explanation · Experiment · Definition · Why it works · Worked examples · Applications · History · Common mistakes · Practice',
+    'dlg.structureText': 'Definition · Intuition · Visual explanation · Experiment · Why it works · Worked examples · Applications · History · Common mistakes · Practice',
     'dlg.ready': 'Full lesson', 'nav.lessons': 'Lessons', 'nav.resources': 'Resources',
     'res.filter': 'Filter references', 'res.empty': 'No matching references.',
     'res.credit': 'OpenStax open textbooks (CC BY 4.0) were used as main references.',
@@ -658,7 +656,7 @@ const I18N = {
     'lessons.eyebrow': 'Start here', 'lessons.title': 'All lessons', 'lessons.levelFilter': 'Filter by level', 'lessons.direct': 'Direct lesson addresses',
     'lessons.text': 'Each lesson starts from intuition, lets you experiment, then builds up to the formal idea, with worked examples, common mistakes and practice.',
     'lvl.foundation': 'Foundation', 'lvl.beginner': 'Beginner', 'lvl.intermediate': 'Intermediate', 'lvl.advanced': 'Advanced', 'lvl.university': 'University', 'lvl.expert': 'Expert',
-    'ls.home': 'Home', 'ls.all': 'Lessons', 'ls.question': 'Central question', 'ls.objectives': 'In this lesson you will', 'ls.prereq': 'Helpful to know first',
+    'ls.home': 'Home', 'ls.all': 'Lessons', 'ls.objectives': 'In this lesson you will', 'ls.prereq': 'Helpful to know first',
     'ls.def': 'Definition', 'ls.thm': 'Theorem', 'ls.why': 'Why does it work?', 'ls.proof': 'Proof', 'ls.example': 'Worked example',
     'ls.apply': 'Mathematics in real life', 'ls.history': 'History', 'ls.mistake': 'Common mistake', 'ls.wrong': '✗ Mistake', 'ls.right': '✓ Correct',
     'ls.practice': 'Practice', 'ls.check': 'Check', 'ls.solution': 'Show solution', 'ls.correct': 'Correct.', 'ls.incorrect': 'Not quite.',
@@ -756,7 +754,7 @@ const I18N = {
     'dlg.close': 'إغلاق', 'dlg.roadmap': 'خريطة الموضوع', 'dlg.interactive': 'تجربة تفاعلية', 'dlg.planned': 'درس مخطط',
     'dlg.back': '→ العودة إلى الموضوع', 'dlg.notice': 'هذا الدرس مخطط ولم يُكتب بعد.',
     'dlg.structure': 'هيكل الدرس المخطط',
-    'dlg.structureText': 'السؤال المحوري · الفهم البديهي · الشرح البصري · التجربة · التعريف · لماذا تصح القاعدة · أمثلة محلولة · التطبيقات · التاريخ · الأخطاء الشائعة · التدريب',
+    'dlg.structureText': 'التعريف · الفهم البديهي · الشرح البصري · التجربة · لماذا تصح القاعدة · أمثلة محلولة · التطبيقات · التاريخ · الأخطاء الشائعة · التدريب',
     'dlg.ready': 'درس كامل', 'nav.lessons': 'الدروس', 'nav.resources': 'المصادر',
     'res.filter': 'ابحث في المراجع', 'res.empty': 'لا توجد مراجع مطابقة.',
     'res.credit': 'استُخدمت كتب OpenStax المفتوحة (بترخيص CC BY 4.0) مراجعَ رئيسية.',
@@ -765,7 +763,7 @@ const I18N = {
     'lessons.eyebrow': 'ابدأ من هنا', 'lessons.title': 'جميع الدروس',
     'lessons.text': 'يبدأ كل درس من الفهم البديهي، ويتيح لك التجربة، ثم يتدرج حتى الفكرة الرسمية، مع أمثلة محلولة وأخطاء شائعة وتمارين.',
     'lvl.foundation': 'تأسيسي', 'lvl.beginner': 'مبتدئ', 'lvl.intermediate': 'متوسط', 'lvl.advanced': 'متقدم', 'lvl.university': 'جامعي', 'lvl.expert': 'خبير',
-    'ls.home': 'الرئيسية', 'ls.all': 'الدروس', 'ls.question': 'السؤال المحوري', 'ls.objectives': 'ستتعلم في هذا الدرس', 'ls.prereq': 'يُستحسن أن تعرف أولاً',
+    'ls.home': 'الرئيسية', 'ls.all': 'الدروس', 'ls.objectives': 'ستتعلم في هذا الدرس', 'ls.prereq': 'يُستحسن أن تعرف أولاً',
     'ls.def': 'تعريف', 'ls.thm': 'مبرهنة', 'ls.why': 'لماذا تصح؟', 'ls.proof': 'برهان', 'ls.example': 'مثال محلول',
     'ls.apply': 'الرياضيات في حياتنا', 'ls.history': 'من التاريخ', 'ls.mistake': 'خطأ شائع', 'ls.wrong': '✗ خطأ', 'ls.right': '✓ صواب',
     'ls.practice': 'تدرّب', 'ls.check': 'تحقّق', 'ls.solution': 'اعرض الحل', 'ls.correct': 'إجابة صحيحة.', 'ls.incorrect': 'ليس تماماً.',
@@ -986,14 +984,14 @@ const lessonSearchTitle = lesson => lesson.slug === 'circles' ? T('Discover π',
 
 function buildIndex() {
   const items = [];
-  // Complete lessons first (title, central question and objectives are searchable).
+  // Complete lessons first (title, definition and objectives are searchable).
   LESSONS.forEach(ls => {
     const searchTitle = lessonSearchTitle(ls);
     items.push({
       type: 'lesson',
       label: () => L(searchTitle),
       sub: () => t('dlg.ready') + ' · ' + t('lvl.' + ls.difficulty),
-      hay: normalize([allLangs(searchTitle), allLangs(ls.title), allLangs(ls.question),
+      hay: normalize([allLangs(searchTitle), allLangs(ls.title), allLangs(ls.definition),
         ...ls.objectives.map(allLangs), lessonAlt(ls.slug)].join(' ')),
       go: () => goLesson(ls.slug)
     });
@@ -1648,7 +1646,7 @@ function renderLessonGrid() {
     const tp = TOPICS[ls.topic];
     return `<a class="tile lessoncard" href="${lessonHref(ls.slug)}" style="--accent:${tp.color}">
       <span class="symbol" aria-hidden="true">${esc(tp.sym)}</span><h3>${esc(L(ls.title))}</h3>
-      <p>${rich(L(ls.question))}</p><span class="pill">${esc(t('lvl.' + ls.difficulty))}</span>
+      <p>${rich(L(ls.definition))}</p><span class="pill">${esc(t('lvl.' + ls.difficulty))}</span>
       ${studyProgress.completed[ls.slug] ? `<span class="pill">${completionLabel(ls.slug)}</span>` : ''}</a>`;
   }).join('');
 }
@@ -1752,15 +1750,12 @@ function renderLesson(slug, topic) {
     <h1 id="lessontitle" tabindex="-1">${esc(L(ls.title))}</h1>
     <div class="meta"><span class="pill level">${esc(t('lvl.' + ls.difficulty))}</span><span class="pill">${esc(L(tp.name))}</span><span class="pill">${esc(t('ls.minutes'))}</span></div>
     ${openingDiagram ? '<div class="lesson-opening"><div>' : ''}
-    <div class="bigq"><small>${esc(t('ls.question'))}</small>${rich(L(CONCEPTS[slug]?.q || ls.question))}</div>
-    ${conceptPredictionHTML(slug)}
-    ${openingDiagram ? `</div>${openingDiagram}</div>` : ''}
     ${definition ? `<section class="box def lesson-definition" aria-labelledby="definition-title"><h2 id="definition-title" class="label">${esc(t('ls.def'))}</h2><p>${rich(L(definition))}</p></section>` : ''}
+    ${openingDiagram ? `</div>${openingDiagram}</div>` : ''}
     <div class="box"><b class="label">${esc(t('ls.objectives'))}</b><ul>${ls.objectives.map(o => `<li>${rich(L(o))}</li>`).join('')}</ul></div>
     ${ls.prereq.length ? `<p class="tag">${esc(t('ls.prereq'))}:</p><div class="chiplinks">${ls.prereq.map(link).join('')}</div>` : ''}
     ${ls.blocks.some(b => b.t === 'concept' || b.t === 'deeper' && b.blocks.some(part => part.t === 'concept')) ? '' : conceptActivityHTML(slug)}
     ${blocks}
-    ${conceptReflectionHTML(slug)}
     <div class="lesson-progress"><p id="lesson-progress" data-slug="${esc(slug)}" role="status"></p>
       <button class="btn outline" type="button" data-complete-lesson="${esc(slug)}" aria-pressed="${!!studyProgress.completed[slug]}">${completionLabel(slug)}</button></div>
     ${extraPracticeHTML(slug)}
@@ -2408,7 +2403,7 @@ function mountWidget(el) {
   const st = WSTATE[key];
   const uid = key.replace(/[^a-z0-9]/gi, '_');
   const block = lessonForKey(key);
-  el.innerHTML = `<div class="wspeed">${speedCtl()}</div><h3>${esc(t(w.title))}</h3><div class="predict"><b>${esc(t('predict'))}</b><span>${rich(t(w.predict))}</span></div>` + w.build(st, uid, block);
+  el.innerHTML = `<div class="wspeed">${speedCtl()}</div><h3>${esc(t(w.title))}</h3>${!el.closest('.lesson') && w.predict ? `<div class="predict"><b>${esc(t('predict'))}</b><span>${rich(t(w.predict))}</span></div>` : ''}` + w.build(st, uid, block);
   const redraw = () => w.draw(el, st, uid, block);
   el.addEventListener('input', e => { const n = e.target.dataset.k; if (n) { st[n] = +e.target.value; redraw(); } });
   el.addEventListener('click', e => { const b = e.target.closest('[data-act]'); if (b) { w.act && w.act(b.dataset.act, b.dataset.v, st, el, redraw); redraw(); } });
