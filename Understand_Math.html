@@ -118,7 +118,6 @@ a.tag:hover{text-decoration:underline}
 @keyframes flash{0%,60%{box-shadow:0 0 0 4px var(--primary)}100%{box-shadow:var(--shadow)}}
 
 /* Lab */
-.labgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .panel svg{width:100%;max-height:260px;display:block}
 .math{direction:ltr;unicode-bidi:isolate;text-align:center;font-size:24px;font-family:"Cambria Math","STIX Two Math",Georgia,serif;color:var(--primary-text);font-weight:bold}
 .mathsub{direction:ltr;unicode-bidi:isolate;text-align:center;font-family:"Cambria Math",Georgia,serif;color:var(--muted);font-size:16px;margin:2px 0 6px}
@@ -127,7 +126,6 @@ a.tag:hover{text-decoration:underline}
 .predict{background:var(--predict-bg);border-inline-start:4px solid var(--predict-line);color:var(--predict-ink);border-radius:10px;padding:10px 14px;font-size:14px;margin:0 0 12px}
 .predict b{display:block;font-size:12px;letter-spacing:1px;text-transform:uppercase}
 html[lang=ar] .predict b{letter-spacing:0}
-.lesson .labhost .predict{display:none}
 .control{display:grid;grid-template-columns:1fr auto;gap:4px;margin:12px 0}
 .control output{font-weight:700;direction:ltr;unicode-bidi:isolate}
 .control input{grid-column:1/-1;width:100%;accent-color:var(--btn)}
@@ -297,7 +295,7 @@ details.proof ol{margin:10px 0 0}
   .nav{padding:10px 16px;gap:8px}
   .hero{grid-template-columns:1fr;padding:25px;margin-top:18px}
   .hero svg{max-height:220px}
-  .labgrid,.storygrid{grid-template-columns:1fr}
+  .storygrid{grid-template-columns:1fr}
   .grid{gap:10px}
   .tile,.panel{padding:15px}
   .sectionhead,.callout{align-items:stretch;flex-direction:column}
@@ -328,7 +326,6 @@ details.proof ol{margin:10px 0 0}
     <nav class="links" id="navlinks" data-i18n-aria="nav.label" aria-label="Main">
       <a href="#topics" data-i18n="nav.topics">Topics</a>
       <a href="#lessons" data-i18n="nav.lessons">Lessons</a>
-      <a href="#lab" data-i18n="nav.lab">Math Lab</a>
       <a href="#history" data-i18n="nav.history">History</a>
       <a href="#resources" data-i18n="nav.resources">Resources</a>
     </nav>
@@ -358,7 +355,7 @@ details.proof ol{margin:10px 0 0}
       <div class="actions">
         <a class="btn" data-resume-lesson hidden></a>
         <a class="btn" href="#topics" data-i18n="hero.cta1">Explore topics</a>
-        <a class="btn outline" href="#lab" data-i18n="hero.cta2">Try an experiment</a>
+        <a class="btn outline" href="#lessons" data-i18n="hero.cta2">Browse lessons</a>
       </div>
     </div>
     <svg viewBox="0 0 400 340" role="img" data-i18n-aria="hero.aria" aria-label="Animated mathematical geometry">
@@ -405,62 +402,6 @@ details.proof ol{margin:10px 0 0}
     <div class="grid" id="lessongrid"></div>
   </section>
 
-  <section id="lab">
-    <div class="eyebrow" data-i18n="lab.eyebrow">Learn by doing</div>
-    <h2 data-i18n="lab.title">Interactive Math Lab</h2>
-    <p data-i18n="lab.text">Move the sliders. Make predictions. Discover what changes and what stays the same.</p>
-    <div class="labgrid">
-
-      <article class="panel" id="fractions">
-        <h3 data-i18n="frac.title">01 · Fractions</h3>
-        <p data-i18n="frac.text">A fraction describes equal parts of a whole.</p>
-        <div class="predict"><b data-i18n="predict">Predict first</b><span data-i18n="frac.predict"></span></div>
-        <svg id="pie" viewBox="0 0 320 220" role="img" aria-label="Fraction diagram"></svg>
-        <div class="math" id="fracout" aria-live="polite"></div>
-        <div class="mathsub" id="fracsub"></div>
-        <label class="control"><span data-i18n="numerator">Numerator</span><output id="nval"></output><input id="n" type="range" min="0" max="8" value="3"></label>
-        <label class="control"><span data-i18n="denominator">Denominator</span><output id="dval"></output><input id="d" type="range" min="2" max="12" value="8"></label>
-      </article>
-
-      <article class="panel" id="pythagoras">
-        <h3 data-i18n="pyth.title">02 · Pythagorean theorem</h3>
-        <p data-i18n="pyth.text">Compare the areas of the three squares.</p>
-        <div class="predict"><b data-i18n="predict">Predict first</b><span data-i18n="pyth.predict"></span></div>
-        <svg id="triangle" viewBox="-170 -245 410 410" role="img" aria-label="Pythagorean theorem diagram"></svg>
-        <div class="math" id="pyout" aria-live="polite"></div>
-        <div class="mathsub" id="pysub"></div>
-        <label class="control"><span data-i18n="sideA">Side a</span><output id="aval"></output><input id="a" type="range" min="2" max="8" value="3"></label>
-        <label class="control"><span data-i18n="sideB">Side b</span><output id="bval"></output><input id="b" type="range" min="2" max="8" value="4"></label>
-      </article>
-
-      <article class="panel" id="quadratic">
-        <h3 data-i18n="quad.title">03 · Quadratic functions</h3>
-        <p data-i18n="quad.text">Explore how coefficients shape the graph.</p>
-        <div class="predict"><b data-i18n="predict">Predict first</b><span data-i18n="quad.predict"></span></div>
-        <svg id="graph" viewBox="0 0 340 260" role="img" aria-label="Function graph"></svg>
-        <div class="math" id="qout" aria-live="polite"></div>
-        <div class="info" id="qinfo"></div>
-        <div id="qcontrols"></div>
-        <button class="btn outline" type="button" id="qreset" data-i18n="quad.reset">Reset graph</button>
-      </article>
-
-      <article class="panel" id="probability">
-        <h3 data-i18n="coin.title">04 · Probability experiment</h3>
-        <p data-i18n="coin.text">Toss a virtual coin and compare observed frequency with theoretical probability.</p>
-        <div class="predict"><b data-i18n="predict">Predict first</b><span data-i18n="coin.predict"></span></div>
-        <svg viewBox="0 0 320 200" id="coinchart" role="img" aria-label="Coin toss frequencies"></svg>
-        <div class="math" id="coinout" aria-live="polite"></div>
-        <div class="info" id="coininfo"></div>
-        <div class="actions">
-          <button class="btn" type="button" data-toss="1" data-i18n="coin.once">Toss once</button>
-          <button class="btn outline" type="button" data-toss="100" data-i18n="coin.hundred">Toss 100 times</button>
-          <button class="btn outline" type="button" data-toss="1000" data-i18n="coin.thousand">Toss 1000 times</button>
-          <button class="btn outline" type="button" id="coinreset" data-i18n="coin.reset">Reset</button>
-        </div>
-      </article>
-    </div>
-  </section>
-
   <section id="history">
     <div class="eyebrow" data-i18n="hist.eyebrow">Ideas across civilizations</div>
     <h2 data-i18n="hist.title">People &amp; stories of mathematics</h2>
@@ -491,6 +432,48 @@ details.proof ol{margin:10px 0 0}
     </div>
   </section>
  </div>
+  <div id="lesson-activities" hidden>
+  <article class="panel" id="fractions">
+    <h3 data-i18n="frac.title">Fractions</h3>
+    <p data-i18n="frac.text">A fraction describes equal parts of a whole.</p>
+    <svg id="pie" viewBox="0 0 320 220" role="img" aria-label="Fraction diagram"></svg>
+    <div class="math" id="fracout" aria-live="polite"></div>
+    <div class="mathsub" id="fracsub"></div>
+    <label class="control"><span data-i18n="numerator">Numerator</span><output id="nval"></output><input id="n" type="range" min="0" max="8" value="3"></label>
+    <label class="control"><span data-i18n="denominator">Denominator</span><output id="dval"></output><input id="d" type="range" min="2" max="12" value="8"></label>
+  </article>
+  <article class="panel" id="pythagoras">
+    <h3 data-i18n="pyth.title">Pythagorean theorem</h3>
+    <p data-i18n="pyth.text">Compare the areas of the three squares.</p>
+    <svg id="triangle" viewBox="-170 -245 410 410" role="img" aria-label="Pythagorean theorem diagram"></svg>
+    <div class="math" id="pyout" aria-live="polite"></div>
+    <div class="mathsub" id="pysub"></div>
+    <label class="control"><span data-i18n="sideA">Side a</span><output id="aval"></output><input id="a" type="range" min="2" max="8" value="3"></label>
+    <label class="control"><span data-i18n="sideB">Side b</span><output id="bval"></output><input id="b" type="range" min="2" max="8" value="4"></label>
+  </article>
+  <article class="panel" id="quadratic">
+    <h3 data-i18n="quad.title">Quadratic functions</h3>
+    <p data-i18n="quad.text">Explore how coefficients shape the graph.</p>
+    <svg id="graph" viewBox="0 0 340 260" role="img" aria-label="Function graph"></svg>
+    <div class="math" id="qout" aria-live="polite"></div>
+    <div class="info" id="qinfo"></div>
+    <div id="qcontrols"></div>
+    <button class="btn outline" type="button" id="qreset" data-i18n="quad.reset">Reset graph</button>
+  </article>
+  <article class="panel" id="probability">
+    <h3 data-i18n="coin.title">Probability experiment</h3>
+    <p data-i18n="coin.text">Toss a virtual coin and compare observed frequency with theoretical probability.</p>
+    <svg viewBox="0 0 320 200" id="coinchart" role="img" aria-label="Coin toss frequencies"></svg>
+    <div class="math" id="coinout" aria-live="polite"></div>
+    <div class="info" id="coininfo"></div>
+    <div class="actions">
+      <button class="btn" type="button" data-toss="1" data-i18n="coin.once">Toss once</button>
+      <button class="btn outline" type="button" data-toss="100" data-i18n="coin.hundred">Toss 100 times</button>
+      <button class="btn outline" type="button" data-toss="1000" data-i18n="coin.thousand">Toss 1000 times</button>
+      <button class="btn outline" type="button" id="coinreset" data-i18n="coin.reset">Reset</button>
+    </div>
+  </article>
+  </div>
 </main>
 
 <footer>
@@ -600,37 +583,31 @@ const LANGS = { en: { dir: 'ltr', name: 'English' }, ar: { dir: 'rtl', name: 'ا
 const I18N = {
   en: {
     'brand': 'Understand Math', 'skip': 'Skip to content', 'menu': 'Menu', 'nav.label': 'Main',
-    'nav.topics': 'Topics', 'nav.lab': 'Math Lab', 'nav.history': 'History',
+    'nav.topics': 'Topics', 'nav.history': 'History',
     'theme.toDark': 'Switch to dark mode', 'theme.toLight': 'Switch to light mode', 'lang.aria': 'التبديل إلى العربية (Switch to Arabic)',
     'hero.eyebrow': 'Mathematics without borders', 'hero.title': 'Discover the beauty of mathematics.',
     'hero.text': "Don't just solve mathematics. Understand it. Explore ideas through visual stories, interactive experiments and real-world models.",
-    'hero.cta1': 'Explore topics', 'hero.cta2': 'Try an experiment', 'hero.aria': 'Animated mathematical geometry',
+    'hero.cta1': 'Explore topics', 'hero.cta2': 'Browse lessons', 'hero.aria': 'Animated mathematical geometry',
     'topics.eyebrow': 'Your learning journey', 'topics.title': 'Explore mathematics by topic',
     'topics.text': 'Choose any subject. Start with intuition and go as deep as you like.',
     'search.placeholder': 'Search topics, lessons, people…', 'search.aria': 'Search topics, lessons, mathematicians and experiments',
     'search.found': 'Search results', 'search.nothing': 'Nothing matches “{q}”. Try another word, in English or Arabic.',
     'type.lesson': 'Lesson', 'type.person': 'Mathematician', 'type.experiment': 'Experiment',
     'topic.count': '{n} lessons · Explore →',
-    'lab.eyebrow': 'Learn by doing', 'lab.title': 'Interactive Math Lab',
-    'lab.text': 'Move the sliders. Make predictions. Discover what changes and what stays the same.',
     'predict': 'Predict first',
-    'frac.title': '01 · Fractions', 'frac.text': 'A fraction describes equal parts of a whole.',
-    'frac.predict': 'If the numerator stays the same and the denominator grows, does the fraction get bigger or smaller?',
+    'frac.title': 'Fractions', 'frac.text': 'A fraction describes equal parts of a whole.',
     'numerator': 'Numerator', 'denominator': 'Denominator', 'frac.simplest': 'simplest form', 'frac.whole': 'one whole',
     'frac.aria': '{n} of {d} equal parts shaded',
-    'pyth.title': '02 · Pythagorean theorem', 'pyth.text': 'Compare the areas of the three squares.',
-    'pyth.predict': 'If you double both legs of the triangle, what happens to the area of the largest square?',
+    'pyth.title': 'Pythagorean theorem', 'pyth.text': 'Compare the areas of the three squares.',
     'sideA': 'Side a', 'sideB': 'Side b',
     'pyth.aria': 'Right triangle with legs {a} and {b}; the squares on its sides have areas {a2}, {b2} and {c2}',
-    'quad.title': '03 · Quadratic functions', 'quad.text': 'Explore how coefficients shape the graph.',
-    'quad.predict': 'What happens to the parabola when a becomes negative? And what happens when a = 0?',
+    'quad.title': 'Quadratic functions', 'quad.text': 'Explore how coefficients shape the graph.',
     'quad.reset': 'Reset graph', 'quad.coef': 'Coefficient {x}', 'quad.vertex': 'Vertex', 'quad.disc': 'Discriminant',
     'quad.roots2': 'two real roots', 'quad.roots1': 'one repeated root', 'quad.roots0': 'no real roots (the parabola does not cross the x-axis)',
     'quad.linear': 'When a = 0 the graph is a straight line, so the function is linear, not quadratic.',
     'quad.const0': 'Every number is a solution of 0 = 0, so the graph is the x-axis itself.',
     'quad.aria': 'Graph of {eq}',
-    'coin.title': '04 · Probability experiment', 'coin.text': 'Toss a virtual coin and compare observed frequency with theoretical probability.',
-    'coin.predict': 'After 10 tosses, will you get exactly 5 heads? What about after 1000 tosses?',
+    'coin.title': 'Probability experiment', 'coin.text': 'Toss a virtual coin and compare observed frequency with theoretical probability.',
     'coin.once': 'Toss once', 'coin.hundred': 'Toss 100 times', 'coin.thousand': 'Toss 1000 times', 'coin.reset': 'Reset',
     'coin.none': 'No tosses yet', 'heads': 'Heads', 'tails': 'Tails', 'coin.theory': 'theory',
     'coin.info': '{h} heads, {t} tails. Theoretical probability of heads: 50%.',
@@ -706,37 +683,31 @@ const I18N = {
   },
   ar: {
     'brand': 'افهم الرياضيات', 'skip': 'تخطَّ إلى المحتوى', 'menu': 'القائمة', 'nav.label': 'التنقل الرئيسي',
-    'nav.topics': 'الموضوعات', 'nav.lab': 'مختبر الرياضيات', 'nav.history': 'التاريخ',
+    'nav.topics': 'الموضوعات', 'nav.history': 'التاريخ',
     'theme.toDark': 'التبديل إلى الوضع الداكن', 'theme.toLight': 'التبديل إلى الوضع الفاتح', 'lang.aria': 'Switch to English (التبديل إلى الإنجليزية)',
     'hero.eyebrow': 'رياضيات بلا حدود', 'hero.title': 'اكتشف جمال الرياضيات.',
     'hero.text': 'لا تكتفِ بحل المسائل الرياضية، بل افهمها. استكشف الأفكار عبر القصص البصرية والتجارب التفاعلية والنماذج الواقعية.',
-    'hero.cta1': 'استكشف الموضوعات', 'hero.cta2': 'جرّب بنفسك', 'hero.aria': 'رسم هندسي رياضي متحرك',
+    'hero.cta1': 'استكشف الموضوعات', 'hero.cta2': 'تصفّح الدروس', 'hero.aria': 'رسم هندسي رياضي متحرك',
     'topics.eyebrow': 'رحلتك التعليمية', 'topics.title': 'استكشف الرياضيات حسب الموضوع',
     'topics.text': 'اختر أي موضوع. ابدأ بالفهم البديهي وتعمّق كما تشاء.',
     'search.placeholder': 'ابحث عن موضوع أو درس أو عالِم…', 'search.aria': 'ابحث في الموضوعات والدروس والعلماء والتجارب',
     'search.found': 'نتائج البحث', 'search.nothing': 'لا توجد نتائج لـ «{q}». جرّب كلمة أخرى بالعربية أو الإنجليزية.',
     'type.lesson': 'درس', 'type.person': 'عالِم رياضيات', 'type.experiment': 'تجربة',
     'topic.count': '{n} دروس · استكشف ←',
-    'lab.eyebrow': 'تعلم بالتجربة', 'lab.title': 'مختبر الرياضيات التفاعلي',
-    'lab.text': 'حرّك المؤشرات، وتوقّع النتائج، واكتشف ما يتغير وما يبقى ثابتاً.',
     'predict': 'توقّع أولاً',
-    'frac.title': '٠١ · الكسور', 'frac.text': 'يعبّر الكسر عن أجزاء متساوية من الكل.',
-    'frac.predict': 'إذا بقي البسط ثابتاً وكبر المقام، هل يكبر الكسر أم يصغر؟',
+    'frac.title': 'الكسور', 'frac.text': 'يعبّر الكسر عن أجزاء متساوية من الكل.',
     'numerator': 'البسط', 'denominator': 'المقام', 'frac.simplest': 'أبسط صورة', 'frac.whole': 'واحد صحيح',
     'frac.aria': 'تظليل {n} من {d} أجزاء متساوية',
-    'pyth.title': '٠٢ · نظرية فيثاغورس', 'pyth.text': 'قارن مساحات المربعات الثلاثة.',
-    'pyth.predict': 'إذا ضاعفت طولي الضلعين القائمين، ماذا يحدث لمساحة المربع الأكبر؟',
+    'pyth.title': 'نظرية فيثاغورس', 'pyth.text': 'قارن مساحات المربعات الثلاثة.',
     'sideA': 'الضلع a', 'sideB': 'الضلع b',
     'pyth.aria': 'مثلث قائم طولا ضلعيه القائمين {a} و{b}، ومساحات المربعات المنشأة على أضلاعه {a2} و{b2} و{c2}',
-    'quad.title': '٠٣ · الدوال التربيعية', 'quad.text': 'استكشف تأثير المعاملات على شكل المنحنى.',
-    'quad.predict': 'ماذا يحدث للقطع المكافئ عندما تصبح a سالبة؟ وماذا يحدث عندما a = 0؟',
+    'quad.title': 'الدوال التربيعية', 'quad.text': 'استكشف تأثير المعاملات على شكل المنحنى.',
     'quad.reset': 'إعادة ضبط الرسم', 'quad.coef': 'المعامل {x}', 'quad.vertex': 'الرأس', 'quad.disc': 'المميّز',
     'quad.roots2': 'جذران حقيقيان', 'quad.roots1': 'جذر مكرر', 'quad.roots0': 'لا جذور حقيقية (القطع المكافئ لا يقطع المحور السيني)',
     'quad.linear': 'عندما a = 0 يصبح الرسم خطاً مستقيماً، فتكون الدالة خطية لا تربيعية.',
     'quad.const0': 'كل عدد حقيقي يحقق 0 = 0، لذا فالرسم هو المحور السيني نفسه.',
     'quad.aria': 'رسم بياني للدالة {eq}',
-    'coin.title': '٠٤ · تجربة الاحتمالات', 'coin.text': 'ارمِ قطعة نقدية افتراضية وقارن التكرار النسبي بالاحتمال النظري.',
-    'coin.predict': 'بعد ١٠ رميات، هل ستحصل على ٥ صور بالضبط؟ وماذا بعد ١٠٠٠ رمية؟',
+    'coin.title': 'تجربة الاحتمالات', 'coin.text': 'ارمِ قطعة نقدية افتراضية وقارن التكرار النسبي بالاحتمال النظري.',
     'coin.once': 'ارمِ مرة', 'coin.hundred': 'ارمِ ١٠٠ مرة', 'coin.thousand': 'ارمِ ١٠٠٠ مرة', 'coin.reset': 'إعادة ضبط',
     'coin.none': 'لم تبدأ التجربة', 'heads': 'صورة', 'tails': 'كتابة', 'coin.theory': 'النظري',
     'coin.info': '{h} صورة، {t} كتابة. الاحتمال النظري لظهور الصورة: ٥٠٪.',
@@ -820,22 +791,22 @@ const I18N = {
    ============================================================ */
 const TOPICS = [
   { sym: '123', color: '#4f46e5', name: { en: 'Numbers & arithmetic', ar: 'الأعداد والحساب' }, desc: { en: 'From counting to number systems', ar: 'من العد إلى أنظمة الأعداد' }, lessons: [
-    { en: 'Counting and place value', ar: 'العد والقيمة المنزلية', slug: 'place-value' }, { en: 'Number systems and binary', ar: 'أنظمة العد والتحويل إلى الثنائي', slug: 'number-systems', alt: 'base decimal to binary عشري ثنائي تحويل' }, { en: 'Number sets', ar: 'مجموعات الأعداد', slug: 'number-sets', alt: 'natural integers rational irrational real complex طبيعية صحيحة نسبية حقيقية مركبة' }, { en: 'Multiplication and division', ar: 'الضرب والقسمة', slug: 'multiplication-division' }, { en: 'Order of operations', ar: 'ترتيب العمليات', slug: 'order-of-operations' }, { en: 'Fractions', ar: 'الكسور', lab: 'fractions', slug: 'fractions', alt: 'fraction numerator denominator كسر بسط مقام' },
+    { en: 'Counting and place value', ar: 'العد والقيمة المنزلية', slug: 'place-value' }, { en: 'Number systems and binary', ar: 'أنظمة العد والتحويل إلى الثنائي', slug: 'number-systems', alt: 'base decimal to binary عشري ثنائي تحويل' }, { en: 'Number sets', ar: 'مجموعات الأعداد', slug: 'number-sets', alt: 'natural integers rational irrational real complex طبيعية صحيحة نسبية حقيقية مركبة' }, { en: 'Multiplication and division', ar: 'الضرب والقسمة', slug: 'multiplication-division' }, { en: 'Order of operations', ar: 'ترتيب العمليات', slug: 'order-of-operations' }, { en: 'Fractions', ar: 'الكسور', slug: 'fractions', alt: 'fraction numerator denominator كسر بسط مقام' },
     { en: 'Decimals and percentages', ar: 'الأعداد العشرية والنسب المئوية', slug: 'percentages' }, { en: 'Negative numbers', ar: 'الأعداد السالبة', slug: 'negative-numbers' },
     { en: 'Powers and roots', ar: 'القوى والجذور', slug: 'powers-roots' }, { en: 'Scientific notation', ar: 'الصيغة العلمية', slug: 'scientific-notation' }, { en: 'Prime numbers', ar: 'الأعداد الأولية', slug: 'prime-numbers' }, { en: 'Estimation and number sense', ar: 'التقدير والحس العددي', slug: 'estimation' }, { en: 'Odd and even numbers', ar: 'الأعداد الفردية والزوجية', slug: 'odd-even' }, { en: 'Ratio and proportion', ar: 'النسبة والتناسب', slug: 'ratio-proportion' }] },
   { sym: 'x', color: '#2563eb', name: { en: 'Algebra', ar: 'الجبر' }, desc: { en: 'Patterns, expressions and equations', ar: 'الأنماط والتعابير والمعادلات' }, lessons: [
     { en: 'Expressions and identities', ar: 'التعابير والمتطابقات', slug: 'expressions-identities' }, { en: 'Linear equations', ar: 'المعادلات الخطية', slug: 'linear-equations' },
     { en: 'Systems of equations', ar: 'أنظمة المعادلات', slug: 'systems-of-equations' }, { en: 'Polynomials', ar: 'كثيرات الحدود', slug: 'polynomials' }, { en: 'Factoring quadratics', ar: 'تحليل العبارات التربيعية', slug: 'factoring-quadratics' },
-    { en: 'Quadratic functions', ar: 'الدوال التربيعية', lab: 'quadratic', slug: 'quadratic-functions', alt: 'parabola quadratic equation roots قطع مكافئ معادلة تربيعية جذور' }, { en: 'Inequalities', ar: 'المتباينات', slug: 'inequalities', alt: 'linear compound quadratic rational inequalities متباينات خطية مركبة تربيعية كسرية' }, { en: 'Graphing inequalities in two variables', ar: 'تمثيل المتباينات بمتغيرين', slug: 'graphing-inequalities' }, { en: 'Absolute value', ar: 'القيمة المطلقة', slug: 'absolute-value', alt: 'absolute value modulus distance zero قيمة مطلقة بعد مسافة صفر' }, { en: 'Absolute value equations', ar: 'معادلات القيمة المطلقة', slug: 'absolute-value-equations', alt: 'absolute value equation no solution معادلة قيمة مطلقة لا حل' }, { en: 'Absolute value inequalities', ar: 'متباينات القيمة المطلقة', slug: 'absolute-value-inequalities', alt: 'absolute value inequality all real numbers متباينة قيمة مطلقة جميع الأعداد الحقيقية' }] },
+    { en: 'Quadratic functions', ar: 'الدوال التربيعية', slug: 'quadratic-functions', alt: 'parabola quadratic equation roots قطع مكافئ معادلة تربيعية جذور' }, { en: 'Inequalities', ar: 'المتباينات', slug: 'inequalities', alt: 'linear compound quadratic rational inequalities متباينات خطية مركبة تربيعية كسرية' }, { en: 'Graphing inequalities in two variables', ar: 'تمثيل المتباينات بمتغيرين', slug: 'graphing-inequalities' }, { en: 'Absolute value', ar: 'القيمة المطلقة', slug: 'absolute-value', alt: 'absolute value modulus distance zero قيمة مطلقة بعد مسافة صفر' }, { en: 'Absolute value equations', ar: 'معادلات القيمة المطلقة', slug: 'absolute-value-equations', alt: 'absolute value equation no solution معادلة قيمة مطلقة لا حل' }, { en: 'Absolute value inequalities', ar: 'متباينات القيمة المطلقة', slug: 'absolute-value-inequalities', alt: 'absolute value inequality all real numbers متباينة قيمة مطلقة جميع الأعداد الحقيقية' }] },
   { sym: '△', color: '#0d9488', name: { en: 'Geometry', ar: 'الهندسة' }, desc: { en: 'Shapes, space and reasoning', ar: 'الأشكال والفضاء والاستدلال' }, lessons: [
     { en: 'Perpendicular lines', ar: 'المستقيمات المتعامدة', slug: 'perpendicular-lines', alt: 'vertical angles right angles linear pair تعامد الزوايا المتقابلة بالرأس زوج خطي' },
     { en: 'Parallel lines and transversals', ar: 'المستقيمات المتوازية والقواطع', slug: 'parallel-lines', alt: 'corresponding alternate interior angles التوازي الزوايا المتناظرة المتبادلة' },
-    { en: 'Angles and triangles', ar: 'الزوايا والمثلثات', slug: 'angles-triangles' }, { en: 'Complementary and supplementary angles', ar: 'الزوايا المتتامة والمتكاملة', slug: 'complementary-supplementary', alt: 'complement supplement complementry متتامة متكاملة' }, { en: 'Pythagorean theorem', ar: 'نظرية فيثاغورس', lab: 'pythagoras', slug: 'pythagorean-theorem', alt: 'Pythagoras hypotenuse right triangle فيثاغورث الوتر المثلث القائم' },
+    { en: 'Angles and triangles', ar: 'الزوايا والمثلثات', slug: 'angles-triangles' }, { en: 'Complementary and supplementary angles', ar: 'الزوايا المتتامة والمتكاملة', slug: 'complementary-supplementary', alt: 'complement supplement complementry متتامة متكاملة' }, { en: 'Pythagorean theorem', ar: 'نظرية فيثاغورس', slug: 'pythagorean-theorem', alt: 'Pythagoras hypotenuse right triangle فيثاغورث الوتر المثلث القائم' },
     { en: 'Circles', ar: 'الدوائر', slug: 'circles' }, { en: 'Area and volume', ar: 'المساحة والحجم', slug: 'area-volume' },
     { en: 'Transformations and symmetry', ar: 'التحويلات والتماثل', slug: 'transformations-symmetry' }, { en: 'Coordinate geometry', ar: 'الهندسة التحليلية', slug: 'coordinate-geometry' }] },
   { sym: 'f(x)', color: '#c026d3', name: { en: 'Functions & graphs', ar: 'الدوال والرسوم البيانية' }, desc: { en: 'Understand relationships visually', ar: 'افهم العلاقات بصرياً' }, lessons: [
     { en: 'Domain and range', ar: 'المجال والمدى', slug: 'domain-range' }, { en: 'Linear functions', ar: 'الدوال الخطية', slug: 'linear-functions' },
-    { en: 'Quadratic functions', ar: 'الدوال التربيعية', lab: 'quadratic', slug: 'quadratic-functions', alt: 'parabola quadratic equation roots قطع مكافئ معادلة تربيعية جذور' }, { en: 'Exponential and logarithmic functions', ar: 'الدوال الأسية واللوغاريتمية', slug: 'exponential-logarithmic', alt: 'Euler number natural logarithm ln continuous compounding infection growth عدد أويلر اللوغاريتم الطبيعي الربح المركب باستمرار نمو الإصابات' },
+    { en: 'Quadratic functions', ar: 'الدوال التربيعية', slug: 'quadratic-functions', alt: 'parabola quadratic equation roots قطع مكافئ معادلة تربيعية جذور' }, { en: 'Exponential and logarithmic functions', ar: 'الدوال الأسية واللوغاريتمية', slug: 'exponential-logarithmic', alt: 'Euler number natural logarithm ln continuous compounding infection growth عدد أويلر اللوغاريتم الطبيعي الربح المركب باستمرار نمو الإصابات' },
     { en: 'Inverse and composite functions', ar: 'الدوال العكسية والمركبة', slug: 'inverse-composite' }, { en: 'Piecewise functions', ar: 'الدوال المعرّفة على أجزاء', slug: 'piecewise-functions' }, { en: 'Rational functions: holes and asymptotes', ar: 'الدوال الكسرية: الثقوب وخطوط التقارب', slug: 'rational-functions' }] },
   { sym: 'sin', color: '#0891b2', name: { en: 'Trigonometry', ar: 'حساب المثلثات' }, desc: { en: 'Angles, waves and periodicity', ar: 'الزوايا والموجات والدورية' }, lessons: [
     { en: 'Right triangle ratios', ar: 'النسب المثلثية', slug: 'right-triangle-ratios' }, { en: 'Unit circle', ar: 'دائرة الوحدة', slug: 'trigonometric-functions' }, { en: 'Coterminal angles', ar: 'الزوايا المشتركة في الضلع النهائي', slug: 'coterminal-angles', alt: 'coterminal standard position terminal side زوايا مشتركة الضلع النهائي الوضع القياسي' }, { en: 'Reference angles', ar: 'الزوايا المرجعية', slug: 'reference-angles', alt: 'reference angle quadrant ASTC زاوية مرجعية ربع' }, { en: 'Radians and degrees', ar: 'الراديان والدرجات', slug: 'radians-degrees', alt: 'radian rad degree convert conversion arc length راديان درجة تحويل طول القوس' },
@@ -846,7 +817,7 @@ const TOPICS = [
     { en: 'Optimization', ar: 'الأمثلية', slug: 'optimization' }, { en: 'Integrals', ar: 'التكاملات', slug: 'integration' }, { en: 'Ordinary differential equations', ar: 'المعادلات التفاضلية العادية', slug: 'differential-equations', alt: 'ODE slope field معادلة عادية حقل الميول' }, { en: 'Partial differential equations', ar: 'المعادلات التفاضلية الجزئية', slug: 'partial-differential-equations', alt: 'PDE heat equation معادلة الحرارة مشتقات جزئية' }] },
   { sym: '▥', color: '#d97706', name: { en: 'Probability & statistics', ar: 'الاحتمالات والإحصاء' }, desc: { en: 'Data, uncertainty and decisions', ar: 'البيانات وعدم اليقين والقرارات' }, lessons: [
     { en: 'Data visualization', ar: 'تمثيل البيانات', slug: 'data-visualization' }, { en: 'Mean and spread', ar: 'المتوسط والتشتت', slug: 'mean-spread' }, { en: 'Quartiles and box plots', ar: 'الربيعات ومخططات الصندوق', slug: 'box-plots' }, { en: 'Two-way tables and conditional probability', ar: 'الجداول الثنائية والاحتمال الشرطي', slug: 'two-way-tables' },
-    { en: 'Probability', ar: 'الاحتمالات', lab: 'probability', slug: 'probability', alt: 'chance coin toss independent events replacement احتمال عملة أحداث مستقلة سحب مع الإرجاع' }, { en: 'Distributions', ar: 'التوزيعات', slug: 'distributions', alt: 'expected value القيمة المتوقعة' },
+    { en: 'Probability', ar: 'الاحتمالات', slug: 'probability', alt: 'chance coin toss independent events replacement احتمال عملة أحداث مستقلة سحب مع الإرجاع' }, { en: 'Distributions', ar: 'التوزيعات', slug: 'distributions', alt: 'expected value القيمة المتوقعة' },
     { en: 'Statistical inference', ar: 'الاستدلال الإحصائي', slug: 'statistical-inference', alt: 'sampling bias تحيز العينة' }] },
   { sym: '⊂', color: '#475569', name: { en: 'Logic & discrete math', ar: 'المنطق والرياضيات المتقطعة' }, desc: { en: 'Reasoning, sets and networks', ar: 'الاستدلال والمجموعات والشبكات' }, lessons: [
     { en: 'Sets and logic', ar: 'المجموعات والمنطق', slug: 'sets-logic' }, { en: 'Proof techniques', ar: 'طرق البرهان', slug: 'proof-techniques' },
@@ -889,8 +860,10 @@ const PEOPLE = [
 ];
 
 const EXPERIMENTS = [
-  { id: 'fractions', key: 'frac.title' }, { id: 'pythagoras', key: 'pyth.title' },
-  { id: 'quadratic', key: 'quad.title' }, { id: 'probability', key: 'coin.title' }
+  { id: 'fractions', slug: 'fractions', key: 'frac.title' },
+  { id: 'pythagoras', slug: 'pythagorean-theorem', key: 'pyth.title' },
+  { id: 'quadratic', slug: 'quadratic-functions', key: 'quad.title' },
+  { id: 'probability', slug: 'probability', key: 'coin.title' }
 ];
 
 /* ============================================================
@@ -1005,7 +978,10 @@ function buildIndex() {
   // Planned topic entries that do not have a complete lesson yet.
   TOPICS.forEach((tp, i) => tp.lessons.forEach((ls, j) => !(ls.slug && lessonBySlug(ls.slug)) && items.push({ type: 'lesson', label: () => L(ls), sub: () => L(tp.name), hay: normalize(allLangs(ls)), go: () => openLesson(i, j) })));
   PEOPLE.forEach((p, k) => items.push({ type: 'person', label: () => L(p.name), sub: () => L(p.dates), hay: normalize(allLangs(p.name) + ' ' + allLangs(p.text)), go: () => focusCard('person-' + k) }));
-  EXPERIMENTS.forEach(ex => items.push({ type: 'experiment', label: () => t(ex.key).replace(/^[\d٠-٩]+ · /, ''), sub: () => '', hay: normalize(I18N.en[ex.key] + ' ' + I18N.ar[ex.key]), go: () => focusCard(ex.id) }));
+  EXPERIMENTS.forEach(({ slug, key }) => items.push({
+    type: 'experiment', label: () => t(key), sub: () => L(lessonBySlug(slug).title),
+    hay: normalize(I18N.en[key] + ' ' + I18N.ar[key]), go: () => goLesson(slug)
+  }));
   return items;
 }
 const topicSearchText = () => TOPICS.map(tp => normalize([allLangs(tp.name), allLangs(tp.desc), ...tp.lessons.map(allLangs)].join(' ')));
@@ -1129,14 +1105,13 @@ function showTopic(i) {
     <div class="lessonlist">${orderedTopicEntries(tp).map(({ entry, index, lesson }) =>
       `<button type="button" data-lesson="${i},${index}">${esc(L(entry))} <span class="tag"> · ${esc(lesson
         ? t('lvl.' + lesson.difficulty) + (lessonIsShort(lesson) ? ' · ' + studyText('Short lesson', 'درس قصير') : '')
-        : t(entry.lab ? 'dlg.interactive' : 'dlg.planned'))}</span></button>`).join('')}</div>${topicCheckHTML(tp)}`;
+        : t('dlg.planned'))}${lesson?.blocks.some(block => block.t === 'lab') ? ` · ${esc(t('dlg.interactive'))}` : ''}</span></button>`).join('')}</div>${topicCheckHTML(tp)}`;
   revealTopicContent(i, 'detailtitle');
 }
 
 function openLesson(i, j) {
   const ls = TOPICS[i].lessons[j];
   if (ls.slug && lessonBySlug(ls.slug)) { showInlineLesson(ls.slug, i); return; }
-  if (ls.lab) { focusCard(ls.lab); return; }
   topicContentState = { kind: 'lesson', i, j };
   $('detailbody').innerHTML = `<button class="btn outline" type="button" data-topic="${i}">${esc(t('dlg.back'))}</button>
     <h2 id="detailtitle" tabindex="-1">${esc(L(ls))}</h2>
@@ -1506,7 +1481,6 @@ function coin() {
    ============================================================ */
 const lessonBySlug = slug => (typeof LESSONS !== 'undefined' ? LESSONS : []).find(l => l.slug === slug);
 const lessonAlt = slug => TOPICS.flatMap(tp => tp.lessons).filter(x => x.slug === slug && x.alt).map(x => x.alt).join(' ');
-const LAB_ORDER = ['fractions', 'pythagoras', 'quadratic', 'probability'];
 const QSTATE = {};   // exercise answers, kept when the language changes
 const WSTATE = {};   // widget settings, kept when the language changes
 let ANIMS = [];      // running animation frames, cancelled when leaving a lesson
@@ -1857,7 +1831,10 @@ function checkNumericQuiz(host, key) {
   host.querySelector('[data-num]')?.focus({ preventScroll: true });
 }
 
-function restoreLabs() { const grid = document.querySelector('.labgrid'); LAB_ORDER.forEach(id => grid.appendChild($(id))); }
+function restoreLabs() {
+  const storage = $('lesson-activities');
+  document.querySelectorAll('.labhost > article').forEach(activity => storage.appendChild(activity));
+}
 function stopAnimations() { ANIMS.forEach(cancelAnimationFrame); ANIMS = []; Object.values(WSTATE).forEach(s => { if (s.playing) s.playing = false; }); }
 
 function currentRoute() {
@@ -1867,6 +1844,9 @@ function currentRoute() {
     if (slug) h = 'lesson/' + slug;
   }
   try { h = decodeURIComponent(h); } catch { return {}; }
+  if (h === 'lab') return { section: 'topics' };
+  const experiment = EXPERIMENTS.find(({ id }) => id === h);
+  if (experiment) return { lesson: experiment.slug };
   if (!h.startsWith('lesson/')) return { section: h };
   const [lesson, query] = h.slice(7).split('?', 2);
   const topic = new URLSearchParams(query).get('topic');
@@ -3478,6 +3458,7 @@ function init() {
 
   setLanguage(initial);
   if (currentRoute().lesson) window.scrollTo(0, 0);
+  else if (location.hash === '#lab') $('topics').scrollIntoView();
 }
 </script>
 <script src="learning-tools.js"></script>
