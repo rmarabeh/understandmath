@@ -25,13 +25,13 @@ try {
   for (const width of [320, 390]) {
     await page.setViewportSize({ width, height: 850 });
     await page.goto(`${origin}/Understand_Math.html?lang=en#lessons`);
-    await page.locator('#lessongrid .lessoncard').first().waitFor();
+    await page.locator('#topicgrid .tile').first().waitFor();
     assert.equal(await page.locator('#resume-lesson').isVisible(), false);
-    assert.ok(await page.locator('#lessongrid .lessoncard').evaluateAll(cards =>
+    assert.ok(await page.locator('#topicgrid .tile').evaluateAll(cards =>
       cards.every(card => card.getBoundingClientRect().right <= innerWidth + 1)));
     const overflow = await page.evaluate(() => {
       if (document.documentElement.scrollWidth <= innerWidth + 1) return [];
-      return [...document.querySelectorAll('header, #homeview > section, footer')].flatMap(section => {
+      return [...document.querySelectorAll('header, #main > section, #homeview > section, footer')].flatMap(section => {
         const right = section.getBoundingClientRect().left + section.scrollWidth;
         return right > innerWidth + 1
           ? [{ section: section.id || section.tagName, right: Math.round(right) }]
@@ -40,6 +40,19 @@ try {
     });
     assert.deepEqual(overflow, [], 'The English catalogue should fit the viewport');
   }
+
+  await page.goto(`${origin}/Understand_Math.html?lang=ar#home`);
+  assert.equal(await page.locator('.hero .actions a').count(), 1);
+  assert.equal(await page.locator('.hero .actions a').innerText(), 'ابدأ التعلّم');
+  assert.equal(await page.locator('#homeview .callout .btn').count(), 3);
+  for (const id of ['lessons', 'history', 'resources']) {
+    await page.locator(`#homeview a[href="#${id}"].btn`).last().click();
+    await page.locator(`#${id}`).waitFor();
+    assert.equal(await page.locator('#homeview').isVisible(), false);
+    await page.locator('header .brand').click();
+    await page.locator('#homeview').waitFor();
+  }
+  assert.equal(await page.locator('#homeview .home-contact').getAttribute('href'), '#contact');
 
   for (const width of [320, 390, 1280]) {
     await page.setViewportSize({width, height: 850});
@@ -154,11 +167,16 @@ try {
   await page.locator('#resume-lesson').waitFor();
   assert.match(await page.locator('#resume-lesson').innerText(), /fractions/i);
   await page.locator('#lesson-level').selectOption('university');
-  assert.equal(await page.locator('#lessongrid .lessoncard').count(),
-    await page.evaluate(() => LESSONS.filter(lesson => lesson.difficulty === 'university').length));
-  await page.locator('#lessongrid a[href*="partial-differential-equations"]').waitFor();
+  const shownTopics = await page.locator('#topicgrid [data-topic]').evaluateAll(nodes => nodes.map(node => Number(node.dataset.topic)));
+  assert.deepEqual(shownTopics, await page.evaluate(() => TOPICS.flatMap((topic, i) =>
+    topic.lessons.some(entry => lessonBySlug(entry.slug)?.difficulty === 'university') ? [i] : [])));
+  await page.locator('#topicgrid [data-topic]').first().click();
+  assert.ok(await page.locator('#detail .lessonlist button').evaluateAll(items =>
+    items.length > 0 && items.every(item => item.textContent.includes(t('lvl.university')))));
+  await page.locator('#detailclose').click();
+  await page.locator('#lesson-level').selectOption('');
   await page.locator('#topicgrid [data-topic="0"]').click();
-  const topicContent = page.locator('#topics > #detail:not([hidden])');
+  const topicContent = page.locator('#lessons > #detail:not([hidden])');
   await topicContent.locator('.topic-check summary').click();
   assert.equal(await topicContent.locator('.topic-check [data-quiz]').count(), 5);
   await topicContent.locator('.topic-check [data-o]').first().click();
@@ -173,13 +191,18 @@ try {
     await page.goto(`${origin}/Understand_Math.html?lang=${lang}#topics`);
     const topicCard = page.locator('#topicgrid [data-topic="0"]');
     await topicCard.click();
+    const ranks = await topicContent.locator('.lessonlist [data-lesson]').evaluateAll(links => links.map(link => {
+      const [topic, entry] = link.dataset.lesson.split(',').map(Number);
+      return levelRank(lessonBySlug(TOPICS[topic].lessons[entry].slug)?.difficulty);
+    }));
+    assert.deepEqual(ranks, [...ranks].sort((a, b) => a - b));
     const lesson = topicContent.locator('.lessonlist [data-lesson]').filter({hasText: title});
     await lesson.click();
     assert.equal(await topicContent.locator('#lessontitle').innerText(), title);
-    assert.equal(await page.locator('#homeview').isVisible(), true);
+    assert.equal(await page.locator('#homeview').isVisible(), false);
     assert.equal(await page.locator('dialog[open]').count(), 0);
     assert.equal(await topicCard.getAttribute('aria-expanded'), 'true');
-    assert.equal(await page.locator('#topics > #detail > #lessonview').count(), 1);
+    assert.equal(await page.locator('#lessons > #detail > #lessonview').count(), 1);
     assert.equal(await page.locator('#detail').evaluate(el => ['static', 'relative'].includes(getComputedStyle(el).position)), true);
     assert.equal(await page.locator('#main #lessons').isVisible(), true);
     assert.equal(new URL(page.url()).hash, '#topics');

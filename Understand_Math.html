@@ -157,6 +157,8 @@ html[lang=ar] .predict b{letter-spacing:0}
 .story{border-top:4px solid var(--accent)}
 .story .symbol{font-size:22px}
 .callout{background:var(--callout);color:#fff;border-radius:24px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.callout .actions{max-width:100%;align-items:center}
+.callout .home-contact{text-decoration:underline;text-underline-offset:.2em;padding:8px 4px}
 .callout p{color:var(--callout-ink)}
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
 #site-services{margin-top:1rem}
@@ -347,10 +349,10 @@ details.proof ol{margin:10px 0 0}
     <a href="#home" class="brand"><span class="logo" aria-hidden="true">∑</span><span data-i18n="brand">Understand Math</span></a>
     <nav class="links" id="navlinks" data-i18n-aria="nav.label" aria-label="Main">
       <a href="#about" data-i18n="nav.about">About</a>
-      <a href="#topics" data-i18n="nav.topics">Topics</a>
       <a href="#lessons" data-i18n="nav.lessons">Lessons</a>
       <a href="#history" data-i18n="nav.history">History</a>
       <a href="#resources" data-i18n="nav.resources">Resources</a>
+      <a href="#contact" data-i18n="nav.contact">Contact us</a>
     </nav>
     <div class="tools">
       <button class="iconbtn" id="theme" type="button" aria-label="Switch to dark mode">☾</button>
@@ -378,9 +380,7 @@ details.proof ol{margin:10px 0 0}
       <p data-i18n="hero.text">More than 100 lessons in English and Arabic, from fractions to calculus and beyond, with clear explanations, diagrams, interactive experiments, worked examples and questions to check your understanding.</p>
       <p class="byline"><span data-i18n="about.by">Supervised by</span> <strong data-i18n="about.name">Dr. Raed Marabeh</strong></p>
       <div class="actions">
-        <a class="btn" data-resume-lesson hidden></a>
-        <a class="btn" href="#topics" data-i18n="hero.cta1">Explore topics</a>
-        <a class="btn outline" href="#lessons" data-i18n="hero.cta2">Browse lessons</a>
+        <a class="btn" href="#lessons" data-i18n="hero.cta">Start learning</a>
       </div>
     </div>
     <svg viewBox="0 0 400 340" role="img" data-i18n-aria="hero.aria" aria-label="Animated mathematical geometry">
@@ -432,14 +432,31 @@ details.proof ol{margin:10px 0 0}
     </div>
   </section>
 
-  <section id="topics">
-    <div class="sectionhead">
+  <section>
+    <div class="callout">
       <div>
-        <div class="eyebrow" data-i18n="topics.eyebrow">Your learning journey</div>
-        <h2 data-i18n="topics.title">Explore mathematics by topic</h2>
-        <p data-i18n="topics.text">Choose any subject. Start with intuition and go as deep as you like.</p>
+        <h2 data-i18n="callout.title">See it. Explore it. Understand it.</h2>
+        <p data-i18n="callout.text">Mathematics is for everyone, everywhere.</p>
+      </div>
+      <div class="actions">
+        <a class="btn" href="#lessons" data-i18n="nav.lessons">Lessons</a>
+        <a class="btn" href="#history" data-i18n="nav.history">History</a>
+        <a class="btn" href="#resources" data-i18n="nav.resources">Resources</a>
+        <a class="home-contact" href="#contact" data-i18n="nav.contact">Contact us</a>
       </div>
     </div>
+  </section>
+ </div>
+  <section id="lessons" hidden>
+    <div class="eyebrow" data-i18n="lessons.eyebrow">Start here</div>
+    <h2 tabindex="-1" data-i18n="lessons.title">Lessons</h2>
+    <p data-i18n="lessons.grouped">Open a topic to see its lessons in order from easiest to hardest.</p>
+    <div class="catalog-controls">
+      <label><span data-i18n="lessons.levelFilter">Filter by level</span> <select id="lesson-level"></select></label>
+      <a class="btn outline" id="resume-lesson" hidden></a>
+    </div>
+    <h3 data-i18n="lessons.paths">Learning paths</h3>
+    <div id="learning-paths"></div>
     <div class="grid" id="topicgrid"></div>
     <section id="detail" class="topic-content" aria-labelledby="detailtitle" hidden>
       <div class="topic-content-toolbar"><button class="btn outline" type="button" id="detailclose"></button></div>
@@ -447,29 +464,17 @@ details.proof ol{margin:10px 0 0}
     </section>
   </section>
 
-  <section id="lessons">
-    <div class="eyebrow" data-i18n="lessons.eyebrow">Start here</div>
-    <h2 data-i18n="lessons.title">All lessons</h2>
-    <p data-i18n="lessons.text">Each lesson starts from intuition, lets you experiment, then builds up to the formal idea, with worked examples, common mistakes and practice.</p>
-    <div class="catalog-controls">
-      <label><span data-i18n="lessons.levelFilter">Filter by level</span> <select id="lesson-level"></select></label>
-      <a class="btn outline" id="resume-lesson" hidden></a>
-    </div>
-    <div id="learning-paths"></div>
-    <div class="grid" id="lessongrid"></div>
-  </section>
-
-  <section id="history">
+  <section id="history" hidden>
     <div class="eyebrow" data-i18n="hist.eyebrow">Ideas across civilizations</div>
-    <h2 data-i18n="hist.title">People &amp; stories of mathematics</h2>
+    <h2 tabindex="-1" data-i18n="hist.title">People &amp; stories of mathematics</h2>
     <p data-i18n="hist.text">Meet the people who changed how we understand the world.</p>
     <div id="timeline" class="tl"></div>
     <div class="storygrid" id="historygrid"></div>
   </section>
 
-  <section id="resources">
+  <section id="resources" hidden>
     <div class="eyebrow" data-i18n="res.eyebrow">Keep learning</div>
-    <h2 data-i18n="res.title">References and resources</h2>
+    <h2 tabindex="-1" data-i18n="res.title">References and resources</h2>
     <p data-i18n="res.text">A curated library of trusted sites, open textbooks and books for going deeper, in English and Arabic.</p>
     <p class="tag" data-i18n="res.credit">OpenStax open textbooks (CC BY 4.0) were used as main references.</p>
     <div class="searchbox">
@@ -479,16 +484,6 @@ details.proof ol{margin:10px 0 0}
     <div id="resourcegrid"></div>
   </section>
 
-  <section>
-    <div class="callout">
-      <div>
-        <h2 data-i18n="callout.title">See it. Explore it. Understand it.</h2>
-        <p data-i18n="callout.text">Mathematics is for everyone, everywhere.</p>
-      </div>
-      <a class="btn" href="#topics" data-i18n="callout.cta">Keep exploring</a>
-    </div>
-  </section>
- </div>
   <div id="lesson-activities" hidden>
   <article class="panel" id="fractions">
     <h3 data-i18n="frac.title">Fractions</h3>
@@ -533,7 +528,7 @@ details.proof ol{margin:10px 0 0}
   </div>
 </main>
 
-<footer>
+<footer id="contact">
   <div class="wrap"><b data-i18n="brand">Understand Math</b> · <span data-i18n="footer.text">An independent bilingual mathematics learning site.</span>
     <p><span data-i18n="footer.created">Created by</span> <strong lang="en">Dr. Raed Marabeh</strong> · <strong lang="ar">رائد مراعبه</strong></p>
     <p><span data-i18n="footer.contact">Contact and feedback</span> · <a class="contact-email" href="mailto:raedmaraabeh@gmail.com" dir="ltr">raedmaraabeh@gmail.com</a></p>
@@ -644,7 +639,7 @@ const LANGS = { en: { dir: 'ltr', name: 'English' }, ar: { dir: 'rtl', name: 'ا
 const I18N = {
   en: {
     'brand': 'Understand Math', 'skip': 'Skip to content', 'menu': 'Menu', 'nav.label': 'Main',
-    'nav.about': 'About', 'nav.topics': 'Topics', 'nav.history': 'History',
+    'nav.about': 'About', 'nav.contact': 'Contact us', 'nav.history': 'History',
     'theme.toDark': 'Switch to dark mode', 'theme.toLight': 'Switch to light mode', 'lang.aria': 'التبديل إلى العربية (Switch to Arabic)',
     'hero.eyebrow': 'An interactive learning site',
     'hero.title': 'Understand mathematics, don’t memorise it.',
@@ -668,7 +663,7 @@ const I18N = {
     'about.how1': 'Choose a topic, or search for a lesson by name',
     'about.how2': 'Pick your level, from Foundation to University',
     'about.how3': 'Read, experiment, then answer the questions. No account is needed',
-    'hero.cta1': 'Explore topics', 'hero.cta2': 'Browse lessons', 'hero.aria': 'Animated mathematical geometry',
+    'hero.cta': 'Start learning', 'hero.aria': 'Animated mathematical geometry',
     'topics.eyebrow': 'Your learning journey', 'topics.title': 'Explore mathematics by topic',
     'topics.text': 'Choose any subject. Start with intuition and go as deep as you like.',
     'search.placeholder': 'Search topics, lessons, people…', 'search.aria': 'Search topics, lessons, mathematicians and experiments',
@@ -713,7 +708,8 @@ const I18N = {
     'res.filter': 'Filter references', 'res.empty': 'No matching references.',
     'res.credit': 'OpenStax open textbooks (CC BY 4.0) were used as main references.',
     'res.eyebrow': 'Keep learning', 'res.title': 'References and resources', 'res.text': 'A curated library of trusted sites, open textbooks and books for going deeper, in English and Arabic.',
-    'lessons.eyebrow': 'Start here', 'lessons.title': 'All lessons', 'lessons.levelFilter': 'Filter by level', 'lessons.direct': 'Direct lesson addresses',
+    'lessons.eyebrow': 'Start here', 'lessons.title': 'Lessons', 'lessons.paths': 'Learning paths',
+    'lessons.grouped': 'Open a topic to see its lessons in order from easiest to hardest.', 'lessons.levelFilter': 'Filter by level', 'lessons.direct': 'Direct lesson addresses',
     'lessons.text': 'Each lesson starts from intuition, lets you experiment, then builds up to the formal idea, with worked examples, common mistakes and practice.',
     'lvl.foundation': 'Foundation', 'lvl.beginner': 'Beginner', 'lvl.intermediate': 'Intermediate', 'lvl.advanced': 'Advanced', 'lvl.university': 'University', 'lvl.expert': 'Expert',
     'ls.home': 'Home', 'ls.all': 'Lessons', 'ls.objectives': 'In this lesson you will', 'ls.prereq': 'Helpful to know first',
@@ -766,7 +762,7 @@ const I18N = {
   },
   ar: {
     'brand': 'افهم الرياضيات', 'skip': 'تخطَّ إلى المحتوى', 'menu': 'القائمة', 'nav.label': 'التنقل الرئيسي',
-    'nav.about': 'عن الموقع', 'nav.topics': 'الموضوعات', 'nav.history': 'التاريخ',
+    'nav.about': 'عن الموقع', 'nav.contact': 'تواصل معنا', 'nav.history': 'التاريخ',
     'theme.toDark': 'التبديل إلى الوضع الداكن', 'theme.toLight': 'التبديل إلى الوضع الفاتح', 'lang.aria': 'Switch to English (التبديل إلى الإنجليزية)',
     'hero.eyebrow': 'موقع تعليمي تفاعلي',
     'hero.title': 'افهم الرياضيات، لا تحفظها.',
@@ -790,7 +786,7 @@ const I18N = {
     'about.how1': 'اختر موضوعاً، أو ابحث عن درس باسمه',
     'about.how2': 'حدّد مستواك، من التأسيسي إلى الجامعي',
     'about.how3': 'اقرأ وجرّب، ثم أجب عن الأسئلة، دون الحاجة إلى تسجيل',
-    'hero.cta1': 'استكشف الموضوعات', 'hero.cta2': 'تصفّح الدروس', 'hero.aria': 'رسم هندسي رياضي متحرك',
+    'hero.cta': 'ابدأ التعلّم', 'hero.aria': 'رسم هندسي رياضي متحرك',
     'topics.eyebrow': 'رحلتك التعليمية', 'topics.title': 'استكشف الرياضيات حسب الموضوع',
     'topics.text': 'اختر أي موضوع. ابدأ بالفهم البديهي وتعمّق كما تشاء.',
     'search.placeholder': 'ابحث عن موضوع أو درس أو عالِم…', 'search.aria': 'ابحث في الموضوعات والدروس والعلماء والتجارب',
@@ -836,7 +832,8 @@ const I18N = {
     'res.credit': 'استُخدمت كتب OpenStax المفتوحة (بترخيص CC BY 4.0) مراجعَ رئيسية.',
     'res.eyebrow': 'واصل التعلّم', 'res.title': 'المراجع والمصادر', 'res.text': 'مكتبة مختارة من المواقع الموثوقة والكتب المفتوحة والكتب الورقية للتعمق أكثر، بالعربية والإنجليزية.',
     'lessons.levelFilter': 'اعرض حسب المستوى', 'lessons.direct': 'روابط مباشرة للدروس',
-    'lessons.eyebrow': 'ابدأ من هنا', 'lessons.title': 'جميع الدروس',
+    'lessons.eyebrow': 'ابدأ من هنا', 'lessons.title': 'الدروس', 'lessons.paths': 'مسارات التعلّم',
+    'lessons.grouped': 'افتح موضوعًا لتظهر دروسه مرتّبة من الأسهل إلى الأصعب.',
     'lessons.text': 'يبدأ كل درس من الفهم البديهي، ويتيح لك التجربة، ثم يتدرج حتى الفكرة الرسمية، مع أمثلة محلولة وأخطاء شائعة وتمارين.',
     'lvl.foundation': 'تأسيسي', 'lvl.beginner': 'مبتدئ', 'lvl.intermediate': 'متوسط', 'lvl.advanced': 'متقدم', 'lvl.university': 'جامعي', 'lvl.expert': 'خبير',
     'ls.home': 'الرئيسية', 'ls.all': 'الدروس', 'ls.objectives': 'ستتعلم في هذا الدرس', 'ls.prereq': 'يُستحسن أن تعرف أولاً',
@@ -1129,19 +1126,20 @@ const topicSketches = {
   '⚖': 'M7 17h50v25H7z M13 17v13 M23 17v8 M33 17v13 M43 17v8 M53 17v13'
 };
 
-function renderTopics() {
-  $('topicgrid').innerHTML = TOPICS.map((tp, i) => `<button class="tile" type="button" style="--accent:${tp.color}" data-topic="${i}" aria-controls="detail" aria-expanded="false">
+function renderTopics(level) {
+  $('topicgrid').innerHTML = TOPICS.map((tp, i) => {
+    const count = filteredTopicEntries(tp, level).length;
+    return count ? `<button class="tile" type="button" style="--accent:${tp.color}" data-topic="${i}" aria-controls="detail" aria-expanded="${i === (topicContentState?.returnTopic ?? topicContentState?.i)}">
       <svg class="topic-sketch" viewBox="0 0 64 56" aria-hidden="true"><path d="${topicSketches[tp.sym]}" /></svg>
       <h3>${esc(L(tp.name))}</h3><p>${esc(L(tp.desc))}</p>
-      <span class="tag">${esc(t('topic.count', { n: tp.lessons.length }))}</span></button>`
-  ).join('');
+      <span class="tag">${esc(t('topic.count', { n: count }))}</span></button>` : '';
+  }).join('');
 }
 
 function focusCard(id) {
   const el = $(id);
   if (!el) return;
-  if (!$('detail').hidden) { hideTopicContent(); renderRoute(); }
-  if (currentRoute().lesson) { location.hash = id; return; }
+  if ($('history').hidden) { location.hash = id; return; }
   el.scrollIntoView({ behavior: reduceMotion() ? 'auto' : 'smooth', block: 'center' });
   el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash');
   const focusable = el.querySelector('input,button,a');
@@ -1164,7 +1162,6 @@ function restoreLessonView() {
 function revealTopicContent(i, heading) {
   const panel = $('detail');
   panel.hidden = false;
-  $('homeview').hidden = false;
   $('lessonview').hidden = $('lessonview').parentElement !== panel;
   $('detailclose').textContent = L(T('Hide topic contents', 'إخفاء محتوى الموضوع'));
   document.querySelectorAll('#topicgrid [data-topic]').forEach(card => {
@@ -1182,6 +1179,7 @@ function hideTopicContent(returnFocus = false) {
   document.querySelector('#topicgrid [aria-expanded="true"]')?.setAttribute('aria-expanded', 'false');
   restoreLessonView();
   if (returnFocus) {
+    if (currentRoute().selectedTopic !== undefined) history.replaceState(null, '', '#lessons');
     renderRoute();
     if (currentRoute().lesson) $('lessontitle')?.focus();
     else document.querySelector(`#topicgrid [data-topic="${topic}"]`)?.focus();
@@ -1201,21 +1199,40 @@ function showInlineLesson(slug, topic, returnTopic = topic) {
   revealTopicContent(returnTopic, 'lessontitle');
 }
 
+function filteredTopicEntries(topic, level = $('lesson-level').value) {
+  return orderedTopicEntries(topic).filter(({ lesson }) => !level || lesson?.difficulty === level);
+}
+
+function goTopic(i, entry) {
+  if (!filteredTopicEntries(TOPICS[i]).length) {
+    $('lesson-level').value = '';
+    renderLessonGrid();
+  }
+  const hash = '#lessons?topic=' + i + (entry === undefined ? '' : '&entry=' + entry);
+  if (location.hash === hash) onHashChange();
+  else location.hash = hash;
+}
+
 function showTopic(i) {
-  if (restoreLessonView()) renderRoute();
+  if (restoreLessonView()) {
+    stopAnimations();
+    restoreLabs();
+    $('lessonview').innerHTML = '';
+  }
   topicContentState = { kind: 'topic', i };
   const tp = TOPICS[i];
   $('detailbody').innerHTML = `<div class="eyebrow">${esc(t('dlg.roadmap'))}</div>
     <h2 id="detailtitle" tabindex="-1">${esc(L(tp.name))}</h2><p>${esc(L(tp.desc))}</p>
-    <div class="lessonlist">${orderedTopicEntries(tp).map(({ entry, index, lesson }) =>
+    <div class="lessonlist">${filteredTopicEntries(tp).map(({ entry, index, lesson }) =>
       `<button type="button" data-lesson="${i},${index}">${esc(L(entry))} <span class="tag"> · ${esc(lesson
         ? t('lvl.' + lesson.difficulty) + (lessonIsShort(lesson) ? ' · ' + studyText('Short lesson', 'درس قصير') : '')
-        : t('dlg.planned'))}${lesson?.blocks.some(block => block.t === 'lab') ? ` · ${esc(t('dlg.interactive'))}` : ''}</span></button>`).join('')}</div>${topicCheckHTML(tp)}`;
+        : t('dlg.planned'))}${lesson?.blocks.some(block => block.t === 'lab') ? ` · ${esc(t('dlg.interactive'))}` : ''}${lesson && studyProgress.completed[lesson.slug] ? ` · ${esc(completionLabel(lesson.slug))}` : ''}</span></button>`).join('')}</div>${topicCheckHTML(tp)}`;
   revealTopicContent(i, 'detailtitle');
 }
 
 function openLesson(i, j) {
   const ls = TOPICS[i].lessons[j];
+  if ($('lessons').hidden) { goTopic(i, j); return; }
   if (ls.slug && lessonBySlug(ls.slug)) { showInlineLesson(ls.slug, i); return; }
   topicContentState = { kind: 'lesson', i, j };
   $('detailbody').innerHTML = `<button class="btn outline" type="button" data-topic="${i}">${esc(t('dlg.back'))}</button>
@@ -1724,15 +1741,7 @@ function renderLessonGrid() {
   ];
   $('learning-paths').innerHTML = paths.map(([title, slugs]) => `<details class="learning-path"><summary>${esc(L(title))}</summary><ol>${slugs.map(lessonBySlug).filter(Boolean).map(ls =>
     `<li><a href="${lessonHref(ls.slug)}">${esc(L(ls.title))}</a></li>`).join('')}</ol></details>`).join('');
-  const lessons = LESSONS.filter(ls => !level || ls.difficulty === level)
-    .sort((a, b) => levelRank(a.difficulty) - levelRank(b.difficulty));
-  $('lessongrid').innerHTML = lessons.map(ls => {
-    const tp = TOPICS[ls.topic];
-    return `<a class="tile lessoncard" href="${lessonHref(ls.slug)}" style="--accent:${tp.color}">
-      <span class="symbol" aria-hidden="true">${esc(tp.sym)}</span><h3>${esc(L(ls.title))}</h3>
-      <p>${rich(L(ls.definition))}</p><span class="pill">${esc(t('lvl.' + ls.difficulty))}</span>
-      ${studyProgress.completed[ls.slug] ? `<span class="pill">${completionLabel(ls.slug)}</span>` : ''}</a>`;
-  }).join('');
+  renderTopics(level);
 }
 
 function quizHTML(b, key) {
@@ -1955,7 +1964,14 @@ function currentRoute() {
     if (slug) h = 'lesson/' + slug;
   }
   try { h = decodeURIComponent(h); } catch { return {}; }
-  if (h === 'lab') return { section: 'topics' };
+  if (h === 'lab' || h === 'topics') return { section: 'lessons' };
+  if (h.startsWith('lessons?')) {
+    const query = new URLSearchParams(h.slice(8));
+    const topic = query.get('topic'), entry = query.get('entry');
+    const selectedTopic = /^\d+$/.test(topic) && TOPICS[Number(topic)] ? Number(topic) : undefined;
+    const selectedEntry = /^\d+$/.test(entry) && TOPICS[selectedTopic]?.lessons[Number(entry)] ? Number(entry) : undefined;
+    return { section: 'lessons', selectedTopic, selectedEntry };
+  }
   const experiment = EXPERIMENTS.find(({ id }) => id === h);
   if (experiment) return { lesson: experiment.slug };
   if (!h.startsWith('lesson/')) return { section: h };
@@ -1967,10 +1983,19 @@ function renderRoute() {
   stopAnimations(); restoreLabs();
   const r = currentRoute();
   const inLesson = !!r.lesson;
-  $('homeview').hidden = inLesson;
+  const section = r.section?.startsWith('person-') ? 'history' : r.section;
+  const pages = ['lessons', 'history', 'resources'];
+  $('homeview').hidden = inLesson || pages.includes(section);
+  pages.forEach(id => { $(id).hidden = section !== id; });
   $('lessonview').hidden = !inLesson;
   if (inLesson) renderLesson(r.lesson, r.topic); else $('lessonview').innerHTML = '';
-  document.title = inLesson && lessonBySlug(r.lesson) ? `${L(lessonBySlug(r.lesson).title)} | ${t('brand')}` : 'Understand Math | افهم الرياضيات';
+  const title = inLesson && lessonBySlug(r.lesson) ? L(lessonBySlug(r.lesson).title) :
+    pages.includes(section) ? t('nav.' + section) : '';
+  document.title = title ? `${title} | ${t('brand')}` : 'Understand Math | افهم الرياضيات';
+  if (!topicContentState && r.selectedTopic !== undefined) {
+    if (r.selectedEntry === undefined) showTopic(r.selectedTopic);
+    else openLesson(r.selectedTopic, r.selectedEntry);
+  }
   return r;
 }
 function onHashChange() {
@@ -1978,7 +2003,11 @@ function onHashChange() {
   hideTopicContent();
   const r = renderRoute();
   if (r.lesson) { window.scrollTo(0, 0); const h = $('lessontitle'); if (h) h.focus({ preventScroll: true }); }
-  else if (r.section && $(r.section)) $(r.section).scrollIntoView({ behavior: 'auto' });
+  else if (r.selectedTopic !== undefined) return;
+  else if (r.section && $(r.section)) {
+    $(r.section).querySelector('h2[tabindex]')?.focus({ preventScroll: true });
+    $(r.section).scrollIntoView({ behavior: 'auto' });
+  }
   else window.scrollTo(0, 0);
 }
 
@@ -3482,7 +3511,6 @@ WIDGETS.riemann = {
 function renderAll() {
   INDEX = buildIndex();
   TOPIC_HAY = topicSearchText();
-  renderTopics();
   if (!$('results').classList.contains('hidden')) renderSearch();
   renderStories(); renderLessonGrid(); renderResources();
   fraction(); pyth(); labelQuadControls(); quadratic(); coin();
@@ -3502,13 +3530,29 @@ function init() {
     const open = $('navlinks').classList.toggle('open');
     $('menu').setAttribute('aria-expanded', String(open));
   });
-  $('navlinks').addEventListener('click', e => { if (e.target.closest('a')) { $('navlinks').classList.remove('open'); $('menu').setAttribute('aria-expanded', 'false'); } });
+  $('navlinks').addEventListener('click', e => {
+    const link = e.target.closest('a');
+    if (!link) return;
+    $('navlinks').classList.remove('open');
+    $('menu').setAttribute('aria-expanded', 'false');
+    if (link.hash === '#lessons' && location.hash === link.hash && topicContentState) onHashChange();
+  });
 
   const search = $('search'), results = $('results');
   const closeSearch = () => results.classList.add('hidden');
   search.addEventListener('input', renderSearch);
   $('resource-search').addEventListener('input', renderResources);
-  $('lesson-level').addEventListener('change', renderLessonGrid);
+  $('lesson-level').addEventListener('change', () => {
+    const topic = topicContentState?.returnTopic ?? topicContentState?.i;
+    renderLessonGrid();
+    if (topic === undefined) return;
+    if (filteredTopicEntries(TOPICS[topic]).length) showTopic(topic);
+    else {
+      hideTopicContent();
+      if (currentRoute().selectedTopic !== undefined) history.replaceState(null, '', '#lessons');
+      renderRoute();
+    }
+  });
   $('detailbody').addEventListener('click', onLessonClick);
   $('detailbody').addEventListener('input', onLessonInput);
   $('detailbody').addEventListener('keydown', onLessonKey);
@@ -3533,7 +3577,7 @@ function init() {
     search.focus({ preventScroll: true });
     closeSearch();
     if (hit) INDEX[+hit.dataset.hit].go();
-    else showTopic(+topic.dataset.topic);
+    else goTopic(+topic.dataset.topic);
   });
   $('detailbody').addEventListener('click', e => {
     const lesson = e.target.closest('[data-lesson]');
@@ -3574,7 +3618,7 @@ function init() {
 
   setLanguage(initial);
   if (currentRoute().lesson) window.scrollTo(0, 0);
-  else if (location.hash === '#lab') $('topics').scrollIntoView();
+  else if (!topicContentState && currentRoute().section && $(currentRoute().section)) $(currentRoute().section).scrollIntoView();
 }
 </script>
 <script src="learning-tools.js"></script>
