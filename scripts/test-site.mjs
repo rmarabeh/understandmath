@@ -29,7 +29,16 @@ try {
     assert.equal(await page.locator('#resume-lesson').isVisible(), false);
     assert.ok(await page.locator('#lessongrid .lessoncard').evaluateAll(cards =>
       cards.every(card => card.getBoundingClientRect().right <= innerWidth + 1)));
-    assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
+    const overflow = await page.evaluate(() => {
+      if (document.documentElement.scrollWidth <= innerWidth + 1) return [];
+      return [...document.querySelectorAll('header, #homeview > section, footer')].flatMap(section => {
+        const right = section.getBoundingClientRect().left + section.scrollWidth;
+        return right > innerWidth + 1
+          ? [{ section: section.id || section.tagName, right: Math.round(right) }]
+          : [];
+      }).concat({ page: document.documentElement.scrollWidth, viewport: innerWidth });
+    });
+    assert.deepEqual(overflow, [], 'The English catalogue should fit the viewport');
   }
 
   for (const width of [320, 390, 1280]) {
