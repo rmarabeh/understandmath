@@ -313,3 +313,114 @@ function historyVisualHTML(slug) {
   </figure>`).join('');
   return timeline + figures;
 }
+
+const MATH_STORIES = [
+  {
+    evidence: 'documented', lesson: 'linear-equations', source: 'MacTutor',
+    title: T('The name that became “algorithm”', 'الرجل الذي صار اسمه «خوارزمية»'),
+    context: T('Al-Khwarizmi · Baghdad, ninth century', 'الخوارزمي · بغداد، القرن التاسع'),
+    story: T('Al-Khwarizmi wrote a book of practical algebra for problems such as trade and inheritance. The word algebra comes from al-jabr in its title. The Latin form of his name, Algoritmi, eventually gave us the word algorithm.', 'ألّف الخوارزمي كتابًا في الجبر لمعالجة مسائل عملية مثل التجارة والمواريث. ومن كلمة «الجبر» في عنوانه جاءت كلمة algebra، ومن الصيغة اللاتينية لاسمه Algoritmi جاءت كلمة algorithm.'),
+    math: T('Restore a subtracted quantity on both sides: add 3 to both sides of $x−3=5$ to get $x=8$.', 'نزيل الطرح بإضافة المطروح إلى طرفي المعادلة. فإذا أضفنا ٣ إلى طرفي $x−3=5$ حصلنا على $x=8$.')
+  },
+  {
+    evidence: 'disputed', lesson: 'integration', source: 'MacTutor',
+    title: T('The scholar who supposedly feigned madness', 'العالم الذي قيل إنه تظاهر بالجنون'),
+    context: T('Ibn al-Haytham · Cairo, early eleventh century', 'ابن الهيثم · القاهرة، أوائل القرن الحادي عشر'),
+    story: T('Later biographers say Ibn al-Haytham proposed regulating the Nile and then admitted his plan would fail. Some versions say he feigned madness to escape punishment. The accounts differ; his seven-book work on optics survives.', 'تروي كتب التراجم أن ابن الهيثم اقترح تنظيم جريان النيل ثم أقرّ بأن خطته لن تنجح. وتقول بعض الروايات إنه تظاهر بالجنون خشية العقاب. تختلف التفاصيل، وقد بقي كتابه «المناظر» بأجزائه السبعة.'),
+    math: T('He used sums of fourth powers to find a volume. Adding many thin slices is also a way to understand integration.', 'استعمل مجموع القوى الرابعة لحساب حجم. وجمع أحجام شرائح رقيقة طريقة لفهم فكرة التكامل.')
+  },
+  {
+    evidence: 'disputed', lesson: 'right-triangle-ratios', source: 'MacTutor · The History of Cartography',
+    title: T('Measuring Earth from a mountain', 'قياس الأرض من فوق جبل'),
+    context: T('Al-Biruni · eleventh century', 'البيروني · القرن الحادي عشر'),
+    story: T('Al-Biruni described how to estimate Earth’s radius from a mountain’s height and the dip of the horizon. The geometry is sound, but the precision of his reported result is debated because the length unit and atmospheric refraction are uncertain.', 'شرح البيروني كيف نقدّر نصف قطر الأرض من ارتفاع جبل وزاوية انخفاض الأفق من قمّته. الطريقة الهندسية صحيحة، وتبقى دقّة النتيجة التاريخية محل نقاش بسبب وحدة القياس وانكسار الضوء قرب الأفق.'),
+    math: T('With mountain height $h$ and horizon dip $d$, the idealised right triangle gives $R = [[h cos d|1−cos d]]$.', 'إذا كان ارتفاع الجبل $h$ وزاوية انخفاض الأفق $d$، فإن المثلث القائم في النموذج المثالي يعطي $R = [[h cos d|1−cos d]]$.')
+  },
+  {
+    evidence: 'legend', lesson: 'area-volume', source: 'Vitruvius · New York University',
+    title: T('“Eureka!” and the king’s crown', '«وجدتها!» وتاج الملك'),
+    context: T('Archimedes · Syracuse, third century BCE', 'أرخميدس · سرقوسة، القرن الثالث قبل الميلاد'),
+    story: T('Vitruvius, writing roughly two centuries later, says that Archimedes noticed the water rise in a bath and found a way to test whether a crown contained silver. A water-level test would have been difficult to measure accurately. A submerged balance is a plausible alternative.', 'روى فيتروفيوس بعد نحو قرنين أن أرخميدس لاحظ ارتفاع الماء في الحمّام فاهتدى إلى طريقة لفحص تاج يُشتبه في خلط ذهبه بالفضة. وكان من الصعب قياس الفرق الصغير في مستوى الماء بدقة. ومن الطرق الممكنة مقارنة التاج والذهب بميزان تحت الماء.'),
+    math: T('Density is mass divided by volume. At the same mass, silver occupies more space than gold.', 'الكثافة هي الكتلة مقسومة على الحجم. وعند تساوي الكتلة تشغل الفضة حجمًا أكبر من الذهب.')
+  },
+  {
+    evidence: 'legend', lesson: 'proof-techniques', source: 'Proclus · MacTutor',
+    title: T('No royal road to geometry', 'لا طريق ملكيًا إلى الهندسة'),
+    context: T('Euclid · Alexandria, around 300 BCE', 'إقليدس · الإسكندرية، نحو ٣٠٠ ق.م.'),
+    story: T('According to Proclus, King Ptolemy asked for a shorter way to learn geometry than Euclid’s Elements. Euclid is said to have answered that there is no royal road. Proclus lived centuries later, so the exchange cannot be verified.', 'يروي بروكلس أن الملك بطليموس سأل إقليدس عن طريق أقصر لتعلّم الهندسة من كتاب «العناصر»، فأجابه بأنه لا طريق ملكيًا إليها. عاش بروكلس بعد إقليدس بقرون، فلا يمكن التحقق من الحوار.'),
+    math: T('In the Elements, results follow from definitions, postulates and earlier results. Each step has a reason.', 'في «العناصر»، تُبنى النتائج على التعريفات والمسلّمات والنتائج السابقة. ولكل خطوة في البرهان سبب.')
+  },
+  {
+    evidence: 'documented', lesson: 'derivatives', source: 'William Stukeley · Linda Hall Library',
+    title: T('What did Newton say about the apple?', 'ما حقيقة قصة التفاحة؟'),
+    context: T('Isaac Newton · England, 1643–1727', 'إسحاق نيوتن · إنجلترا، ١٦٤٣–١٧٢٧'),
+    story: T('William Stukeley recorded a 1726 conversation in which Newton recalled wondering why an apple falls toward Earth. His account says nothing about an apple hitting Newton’s head. Turning the question into a theory took years.', 'دوّن وليم ستوكلي حديثًا جرى عام ١٧٢٦، تذكّر فيه نيوتن كيف تساءل عن سبب سقوط التفاحة نحو الأرض. لا تقول الرواية إن التفاحة أصابت رأسه. واستغرق تحويل السؤال إلى نظرية سنوات من العمل.'),
+    math: T('The derivative of the apple’s position gives its velocity at a particular instant.', 'تعطي مشتقة موضع التفاحة سرعتها عند لحظة معيّنة.')
+  },
+  {
+    evidence: 'documented', lesson: 'prime-numbers', source: 'MacTutor',
+    title: T('The mysterious Monsieur LeBlanc', 'السيد لوبلان الغامض'),
+    bio: T('Sophie Germain (1776–1831) was born in Paris and taught herself mathematics. She corresponded with Lagrange and Gauss and won the French Academy’s prize for work on elasticity in 1816.', 'وُلدت صوفي جيرمان (١٧٧٦–١٨٣١) في باريس وتعلّمت الرياضيات بنفسها. راسلت لاغرانج وغاوس، وفازت عام ١٨١٦ بجائزة الأكاديمية الفرنسية عن عملها في المرونة.'),
+    context: T('Sophie Germain · France, 1776–1831', 'صوفي جيرمان · فرنسا، ١٧٧٦–١٨٣١'),
+    story: T('Denied the same educational opportunities as men, Sophie Germain studied independently and corresponded with mathematicians under the name LeBlanc. She contributed to the study of Fermat’s Last Theorem and won a French Academy prize for work on vibrating elastic surfaces.', 'درست صوفي جيرمان الرياضيات بنفسها بعدما حُرمت من فرص التعليم المتاحة للرجال، وراسلت علماء الرياضيات باسم «لوبلان». ساهمت في دراسة مبرهنة فيرما الأخيرة وفازت بجائزة الأكاديمية الفرنسية عن عملها في اهتزاز السطوح المرنة.'),
+    math: T('A prime $p$ is a Sophie Germain prime if $2p+1$ is also prime. For $p=11$, the second prime is 23.', 'يُسمّى العدد الأولي $p$ أوليًا من نوع صوفي جيرمان إذا كان $2p+1$ أوليًا أيضًا. والعدد ١١ مثال على ذلك، لأن ٢٣ أولي.')
+  },
+  {
+    evidence: 'documented', lesson: 'series', source: 'MacTutor · MathWorld',
+    title: T('A letter from Madras and taxi 1729', 'رسالة من مدراس وسيارة الأجرة ١٧٢٩'),
+    context: T('Srinivasa Ramanujan · India, 1887–1920', 'سرينيفاسا رامانوجان · الهند، ١٨٨٧–١٩٢٠'),
+    story: T('Ramanujan sent Hardy a letter full of formulas in 1913 and went to Cambridge the next year. Hardy later recalled calling his taxi number, 1729, uninteresting. Ramanujan recognised it as the smallest number expressible as a sum of two positive cubes in two different ways.', 'أرسل رامانوجان إلى هاردي رسالة مليئة بالصيغ سنة ١٩١٣، وسافر إلى كامبريدج في العام التالي. وتذكّر هاردي أنه وصف رقم سيارة أجرته، ١٧٢٩، بالعدد الممل. فعرفه رامانوجان على أنه أصغر عدد يمكن كتابته مجموع مكعّبين موجبين بطريقتين مختلفتين.'),
+    math: T('Check the two sums: $1³+12³=1729$ and $9³+10³=1729$.', 'تحقّق من المجموعين: $1³+12³=1729$ و$9³+10³=1729$.')
+  },
+  {
+    evidence: 'documented', lesson: 'numerical-methods', source: 'NASA',
+    title: T('The astronaut who asked for a second calculation', 'رائد الفضاء الذي طلب مراجعة الحسابات'),
+    context: T('Katherine Johnson · United States, 1918–2020', 'كاثرين جونسون · الولايات المتحدة، ١٩١٨–٢٠٢٠'),
+    story: T('Before his 1962 orbital flight, John Glenn asked Katherine Johnson to check the electronic computer’s trajectories using her own desk calculator. Johnson had joined NASA’s predecessor in 1953 and later received the Presidential Medal of Freedom in 2015.', 'قبل رحلته المدارية عام ١٩٦٢، طلب جون غلين من كاثرين جونسون مراجعة حسابات مسار الرحلة التي أنتجها الحاسوب الإلكتروني باستخدام آلتها الحاسبة المكتبية. بدأت عملها في الهيئة التي سبقت ناسا عام ١٩٥٣، ونالت وسام الحرية الرئاسي عام ٢٠١٥.'),
+    math: T('A second, independent calculation can help check an important numerical result.', 'طريقة حساب ثانية ومستقلة تساعد على التحقّق من نتيجة عددية مهمة.')
+  },
+  {
+    evidence: 'documented', lesson: 'topology', source: 'Quanta Magazine · International Mathematical Union',
+    title: T('“Mommy is painting again!”', '«أمي ترسم من جديد!»'),
+    context: T('Maryam Mirzakhani · Iran and the United States, 1977–2017', 'مريم ميرزاخاني · إيران والولايات المتحدة، ١٩٧٧–٢٠١٧'),
+    story: T('Mirzakhani loved stories as a child and once imagined becoming a writer. She later thought through hard geometry problems by covering large sheets of paper with drawings. Her young daughter described this work as painting.', 'أحبّت ميرزاخاني القصص في طفولتها وفكّرت في أن تصبح كاتبة. وعندما عملت على مسائل هندسية صعبة، كانت تفكّر فيها وهي تملأ أوراقًا كبيرة بالرسوم. وكانت ابنتها الصغيرة تصف هذا العمل بأنه رسم.'),
+    math: T('Drawing a surface and tracing several closed paths on it can reveal which properties depend on the surface’s shape.', 'رسم سطح وتتبّع عدة مسارات مغلقة عليه يساعدان على ملاحظة الخصائص التي تعتمد على شكل السطح.')
+  },
+  {
+    evidence: 'documented', lesson: 'place-value', source: 'MacTutor',
+    title: T('The long journey of zero', 'رحلة الصفر الطويلة'),
+    context: T('Babylonia, India, Baghdad and Italy', 'بابل والهند وبغداد وإيطاليا'),
+    story: T('Babylonian scribes came to use a mark for an empty place. In 628 Brahmagupta gave rules for zero as a number, although his rule for dividing zero by zero does not hold. The Arabic word ṣifr passed into medieval Latin and eventually gave rise to the English words zero and cipher.', 'استخدم كتبة بابل علامة للمنزلة الفارغة. وفي عام ٦٢٨ وضع براهماغوبتا قواعد للصفر بوصفه عددًا، مع أن قاعدته لقسمة الصفر على صفر غير صحيحة. وانتقلت كلمة «صفر» العربية إلى اللاتينية في العصور الوسطى، ومنها جاءت كلمتا zero وcipher في الإنجليزية.'),
+    math: T('The zero in 205 holds the tens place. Removing it gives 25, a different number.', 'يحفظ الصفر في ٢٠٥ منزلة العشرات. إذا حذفناه نحصل على العدد ٢٥، وهو عدد مختلف.')
+  },
+  {
+    evidence: 'disputed', lesson: 'expressions-identities', source: 'MacTutor · Florian Cajori',
+    title: T('Why do we call the unknown x?', 'لماذا نسمّي المجهول x؟'),
+    context: T('René Descartes · 1637', 'رينيه ديكارت · ١٦٣٧'),
+    story: T('Arabic algebraists did call the unknown a “thing”. A popular story connects that word to x, but the historical evidence does not establish the connection. We can document Descartes’s use of x, y and z for unknowns in 1637.', 'سمّى علماء الجبر الذين كتبوا بالعربية المجهول «شيئًا». تربط رواية شائعة هذه الكلمة بالحرف x، لكن الأدلة التاريخية لا تثبت الصلة. والثابت أن ديكارت استخدم x وy وz للمجاهيل عام ١٦٣٧.'),
+    math: T('The letter can change: $x+2=5$ and $s+2=5$ both have solution 3.', 'يمكن تغيير الحرف دون أن يتغيّر الحل: حل $x+2=5$ وحل $s+2=5$ كلاهما ٣.')
+  },
+  {
+    evidence: 'documented', lesson: 'linear-equations', source: 'MAA Convergence',
+    title: T('Who introduced the equals sign?', 'من وضع إشارة المساواة؟'),
+    bio: T('Robert Recorde (c. 1510–1558) was a Welsh physician and author who studied at Oxford and Cambridge. He wrote mathematical textbooks in English to make arithmetic and algebra accessible to more readers.', 'كان روبرت ريكورد (نحو ١٥١٠–١٥٥٨) طبيبًا ومؤلّفًا ويلزيًا درس في أكسفورد وكامبريدج. ألّف كتبًا رياضية بالإنجليزية لتيسير تعلّم الحساب والجبر لعدد أكبر من القرّاء.'),
+    context: T('Robert Recorde · 1557', 'روبرت ريكورد · ١٥٥٧'),
+    story: T('In The Whetstone of Witte, Welsh mathematician Robert Recorde drew two long parallel lines to avoid repeating “is equal to”. He explained that two lines of the same length suggested equality.', 'في كتاب «مِشحذ الذكاء»، رسم الرياضي الويلزي روبرت ريكورد خطّين طويلين متوازيين بدل تكرار عبارة «يساوي». وعلّل اختياره بأن الخطين المتساويين في الطول يوحيان بالمساواة.'),
+    math: T('The sign says both sides have the same value, so $7=3+4$ is as valid as $3+4=7$.', 'تعني الإشارة أن للطرفين القيمة نفسها، ولذلك تصح $7=3+4$ كما تصح $3+4=7$.')
+  },
+  {
+    evidence: 'documented', lesson: 'pythagorean-theorem', source: 'The Abel Prize · MacTutor',
+    title: T('The margin that could not hold the proof', 'الهامش الذي لم يتّسع للبرهان'),
+    bio: T('Andrew Wiles grew up in Cambridge and became a professor at Princeton. His proof of Fermat’s Last Theorem connected elliptic curves and modular forms, and he received the Abel Prize in 2016.', 'نشأ أندرو وايلز في كامبريدج وأصبح أستاذًا في برينستون. وربط برهانه لمبرهنة فيرما الأخيرة بين المنحنيات الإهليلجية والأشكال المعيارية. ونال جائزة آبل عام ٢٠١٦.'),
+    context: T('Pierre de Fermat to Andrew Wiles · 1995', 'من بيير دي فيرما إلى أندرو وايلز · ١٩٩٥'),
+    story: T('Fermat wrote that he had a proof but the margin was too small. That proof has never been found. Wiles announced his own proof in 1993 and corrected a gap with Richard Taylor. The corrected proof appeared in 1995.', 'كتب فيرما أن لديه برهانًا وأن هامش الكتاب أضيق من أن يتّسع له. لم يُعثر على ذلك البرهان. وأعلن وايلز برهانه عام ١٩٩٣، ثم أصلح ثغرة فيه بمساعدة ريتشارد تايلور. ونُشر البرهان المصحّح عام ١٩٩٥.'),
+    math: T('We have $3²+4²=5²$. Fermat’s Last Theorem says $x^n+y^n=z^n$ has no positive integer solutions for integer $n>2$.', 'لدينا $3²+4²=5²$. وتقول مبرهنة فيرما الأخيرة إن $x^n+y^n=z^n$ لا تقبل حلولًا صحيحة موجبة لأي أسّ صحيح $n>2$.')
+  },
+  {
+    evidence: 'legend', lesson: 'exponential-logarithmic', source: T('Ibn Khallikan · Wheat and chessboard legend', 'ابن خلكان · حكاية القمح ورقعة الشطرنج'),
+    title: T('Wheat on a chessboard', 'القمح على رقعة الشطرنج'),
+    context: T('Recorded by Ibn Khallikan in the thirteenth century', 'رواها ابن خلكان في القرن الثالث عشر'),
+    story: T('In the tale, the inventor of chess asks a king for one grain of wheat on the first square, two on the second and double the amount on each square after that. The king thinks the request is small until the total is calculated. The inventor’s identity is unknown.', 'تقول الحكاية إن مخترع الشطرنج طلب من الملك حبّة قمح في المربع الأول، وحبّتين في الثاني، ثم ضعف العدد في كل مربع تالٍ. بدا الطلب متواضعًا حتى حُسب المجموع. ولا تُعرف هوية مخترع الشطرنج على وجه اليقين.'),
+    math: T('Across 64 squares, the total is $1+2+4+⋯+2^{63}=2^{64}−1$.', 'على ٦٤ مربعًا، يكون المجموع $1+2+4+⋯+2^{63}=2^{64}−1$.')
+  }
+];
