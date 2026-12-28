@@ -11,7 +11,8 @@ if (new Set(slugs).size !== slugs.length || slugs.some(slug => !/^[a-z0-9-]+$/.t
 const languages = {
   en: { dir: 'ltr', brand: 'Understand Math', lessons: 'Lessons in English', index: 'Lesson index' },
   ar: { dir: 'rtl', brand: 'افهم الرياضيات', lessons: 'الدروس بالعربية', index: 'فهرس الدروس' },
-  es: { dir: 'ltr', brand: 'Entiende las Matemáticas', lessons: 'Lecciones en español', index: 'Índice de lecciones' }
+  es: { dir: 'ltr', brand: 'Entiende las Matemáticas', lessons: 'Lecciones en español', index: 'Índice de lecciones' },
+  fr: { dir: 'ltr', brand: 'Comprendre les Mathématiques', lessons: 'Leçons en français', index: 'Index des leçons' }
 };
 const codes = Object.keys(languages);
 /** Every {en, …} object in a lesson needs a non-empty string in each language. */
@@ -34,7 +35,7 @@ const lessons = await Promise.all(slugs.map(async slug => {
 const files = (await readdir(join(root, 'lessons'))).filter(name => name.endsWith('.json') && name !== 'order.json');
 if (files.some(name => !slugs.includes(name.slice(0, -5)))) throw new Error('A lesson is missing from lessons/order.json.');
 
-const bundle = `/* Generated from lessons/*.json by npm run build. */\nconst T = (en, ar, es) => ({ en, ar, es });\nconst LESSONS = [\n${lessons.map(lesson => JSON.stringify(lesson)).join(',\n')}\n];\n`;
+const bundle = `/* Generated from lessons/*.json by npm run build. */\nconst T = (en, ar, es, fr) => ({ en, ar, es, fr });\nconst LESSONS = [\n${lessons.map(lesson => JSON.stringify(lesson)).join(',\n')}\n];\n`;
 if (process.argv.includes('--check')) {
   if (await read('lesson-data.js') !== bundle) throw new Error('Lesson bundle is stale. Run npm run build.');
 } else {

@@ -11,28 +11,33 @@
   "title": {
     "en": "Modular arithmetic",
     "ar": "الحساب المعياري",
-    "es": "Aritmética modular"
+    "es": "Aritmética modular",
+    "fr": "Arithmétique modulaire"
   },
   "question": {
     "en": "Why is 10 o'clock plus 5 hours equal to 3 o'clock?",
     "ar": "لماذا تساوي الساعة العاشرة مضافاً إليها ٥ ساعات الساعةَ الثالثة؟",
-    "es": "¿Por qué las 10 en punto más 5 horas son las 3 en punto?"
+    "es": "¿Por qué las 10 en punto más 5 horas son las 3 en punto?",
+    "fr": "Pourquoi 10 heures plus 5 heures font-elles 3 heures ?"
   },
   "objectives": [
     {
       "en": "Calculate with remainders (\"clock arithmetic\").",
       "ar": "الحساب بالبواقي («حساب الساعة»).",
-      "es": "Calcular con restos («aritmética del reloj»)."
+      "es": "Calcular con restos («aritmética del reloj»).",
+      "fr": "Calculer avec les restes (« arithmétique de l’horloge »)."
     },
     {
       "en": "Use congruence notation.",
       "ar": "استخدام رمز التطابق.",
-      "es": "Usar la notación de congruencias."
+      "es": "Usar la notación de congruencias.",
+      "fr": "Utiliser la notation des congruences."
     },
     {
       "en": "Apply modular arithmetic to days, codes and patterns.",
       "ar": "تطبيق الحساب المعياري على الأيام والرموز والأنماط.",
-      "es": "Aplicar la aritmética modular a días, códigos y patrones."
+      "es": "Aplicar la aritmética modular a días, códigos y patrones.",
+      "fr": "Appliquer l’arithmétique modulaire aux jours, aux codes et aux motifs."
     }
   ],
   "blocks": [
@@ -41,7 +46,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -49,12 +55,14 @@
       "title": {
         "en": "Which day will it be?",
         "ar": "أي يوم سيكون؟",
-        "es": "¿Qué día será?"
+        "es": "¿Qué día será?",
+        "fr": "Quel jour sera-t-on ?"
       },
       "text": {
         "en": "Today is Monday. Your exam is in 100 days. Which day of the week will it be? You do not need a calendar: the days repeat every 7, so only the **remainder** after dividing by 7 matters.",
         "ar": "اليوم الاثنين، واختبارك بعد ١٠٠ يوم. أي يوم من أيام الأسبوع سيكون؟ لا تحتاج إلى تقويم: الأيام تتكرر كل ٧، لذا فالمهم فقط هو **الباقي** بعد القسمة على ٧.",
-        "es": "Hoy es lunes. Tu examen es dentro de 100 días. ¿Qué día de la semana será? No necesitas calendario: los días se repiten cada 7, así que solo importa el **resto** al dividir entre 7."
+        "es": "Hoy es lunes. Tu examen es dentro de 100 días. ¿Qué día de la semana será? No necesitas calendario: los días se repiten cada 7, así que solo importa el **resto** al dividir entre 7.",
+        "fr": "Aujourd’hui, c’est lundi. Votre examen a lieu dans 100 jours. Quel jour de la semaine sera-ce ? Pas besoin de calendrier : les jours se répètent tous les 7, donc seul compte le **reste** de la division par 7."
       }
     },
     {
@@ -66,7 +74,8 @@
           "label": {
             "en": "Today is Monday",
             "ar": "اليوم الاثنين",
-            "es": "Hoy es lunes"
+            "es": "Hoy es lunes",
+            "fr": "Aujourd’hui, lundi"
           },
           "value": ""
         },
@@ -75,12 +84,14 @@
           "label": {
             "en": "Weeks repeat",
             "ar": "يتكرر الأسبوع",
-            "es": "Las semanas se repiten"
+            "es": "Las semanas se repiten",
+            "fr": "Les semaines se répètent"
           },
           "value": {
             "en": "7 days",
             "ar": "٧ أيام",
-            "es": "7 días"
+            "es": "7 días",
+            "fr": "7 jours"
           }
         },
         {
@@ -88,7 +99,8 @@
           "label": {
             "en": "Exam after 100 days",
             "ar": "الاختبار بعد ١٠٠ يوم",
-            "es": "Examen dentro de 100 días"
+            "es": "Examen dentro de 100 días",
+            "fr": "Examen dans 100 jours"
           },
           "value": "?"
         }
@@ -96,7 +108,8 @@
       "caption": {
         "en": "Today is Monday, Weeks repeat (7 days), Exam after 100 days (?).",
         "ar": "اليوم الاثنين، يتكرر الأسبوع (٧ أيام)، الاختبار بعد ١٠٠ يوم (?).",
-        "es": "Hoy es lunes, Las semanas se repiten (7 días), Examen dentro de 100 días (?)."
+        "es": "Hoy es lunes, Las semanas se repiten (7 días), Examen dentro de 100 días (?).",
+        "fr": "Aujourd’hui, lundi ; les semaines se répètent (7 jours) ; examen dans 100 jours (?)."
       }
     },
     {
@@ -109,22 +122,26 @@
         "0": {
           "en": "Mon",
           "ar": "الاثنين",
-          "es": "Lun"
+          "es": "Lun",
+          "fr": "lun."
         },
         "7": {
           "en": "Mon",
           "ar": "الاثنين",
-          "es": "Lun"
+          "es": "Lun",
+          "fr": "lun."
         },
         "14": {
           "en": "Mon",
           "ar": "الاثنين",
-          "es": "Lun"
+          "es": "Lun",
+          "fr": "lun."
         },
         "16": {
           "en": "Wed",
           "ar": "الأربعاء",
-          "es": "Mié"
+          "es": "Mié",
+          "fr": "mer."
         }
       },
       "jumps": [
@@ -147,7 +164,8 @@
       "caption": {
         "en": "Every 7 days it is Monday again; only the remainder matters.",
         "ar": "كل ٧ أيام يعود الاثنين، والمهم فقط هو الباقي.",
-        "es": "Cada 7 días vuelve a ser lunes; solo importa el resto."
+        "es": "Cada 7 días vuelve a ser lunes; solo importa el resto.",
+        "fr": "Tous les 7 jours, c’est de nouveau lundi ; seul le reste compte."
       }
     },
     {
@@ -156,7 +174,8 @@
         {
           "en": "Days from now",
           "ar": "الأيام من الآن",
-          "es": "Días a partir de hoy"
+          "es": "Días a partir de hoy",
+          "fr": "Jours à partir d’aujourd’hui"
         },
         "0",
         "7",
@@ -169,7 +188,8 @@
           {
             "en": "Remainder ÷ 7",
             "ar": "الباقي ÷ ٧",
-            "es": "Resto ÷ 7"
+            "es": "Resto ÷ 7",
+            "fr": "Reste ÷ 7"
           },
           "0",
           "0",
@@ -181,39 +201,46 @@
           {
             "en": "Day",
             "ar": "اليوم",
-            "es": "Día"
+            "es": "Día",
+            "fr": "Jour"
           },
           {
             "en": "Monday",
             "ar": "الاثنين",
-            "es": "Lunes"
+            "es": "Lunes",
+            "fr": "Lundi"
           },
           {
             "en": "Monday",
             "ar": "الاثنين",
-            "es": "Lunes"
+            "es": "Lunes",
+            "fr": "Lundi"
           },
           {
             "en": "Monday",
             "ar": "الاثنين",
-            "es": "Lunes"
+            "es": "Lunes",
+            "fr": "Lundi"
           },
           {
             "en": "Monday",
             "ar": "الاثنين",
-            "es": "Lunes"
+            "es": "Lunes",
+            "fr": "Lundi"
           },
           {
             "en": "Wednesday",
             "ar": "الأربعاء",
-            "es": "Miércoles"
+            "es": "Miércoles",
+            "fr": "Mercredi"
           }
         ]
       ],
       "caption": {
         "en": "100 = 14 × 7 + 2, so 100 days ahead is 2 days after Monday.",
         "ar": "١٠٠ = ١٤ × ٧ + ٢، لذا بعد ١٠٠ يوم نصل إلى يومين بعد الاثنين.",
-        "es": "100 = 14 × 7 + 2, así que dentro de 100 días serán 2 días después del lunes."
+        "es": "100 = 14 × 7 + 2, así que dentro de 100 días serán 2 días después del lunes.",
+        "fr": "100 = 14 × 7 + 2, donc dans 100 jours on sera 2 jours après lundi."
       }
     },
     {
@@ -221,7 +248,8 @@
       "text": {
         "en": "Arithmetic that \"wraps around\" like days of the week or a clock is **modular arithmetic**. It keeps numbers small, which is why computers use it for check digits, calendars and encryption.",
         "ar": "الحساب الذي «يلتف» مثل أيام الأسبوع أو الساعة هو **الحساب المعياري**. وهو يُبقي الأعداد صغيرة، ولهذا تستخدمه الحواسيب في أرقام التحقق والتقاويم والتشفير.",
-        "es": "La aritmética que «da la vuelta», como los días de la semana o un reloj, es la **aritmética modular**. Mantiene pequeños los números; por eso las computadoras la usan para dígitos de control, calendarios y cifrado."
+        "es": "La aritmética que «da la vuelta», como los días de la semana o un reloj, es la **aritmética modular**. Mantiene pequeños los números; por eso las computadoras la usan para dígitos de control, calendarios y cifrado.",
+        "fr": "Une arithmétique qui « revient au départ », comme les jours de la semaine ou une horloge, s’appelle **arithmétique modulaire**. Elle garde des nombres petits ; c’est pourquoi les ordinateurs l’utilisent pour les chiffres de contrôle, les calendriers et le chiffrement."
       }
     },
     {
@@ -229,7 +257,8 @@
       "text": {
         "en": "Arithmetic that wraps around",
         "ar": "حساب يلتف حول نفسه",
-        "es": "Una aritmética que da la vuelta"
+        "es": "Una aritmética que da la vuelta",
+        "fr": "Une arithmétique qui revient au départ"
       }
     },
     {
@@ -237,7 +266,8 @@
       "text": {
         "en": "On a 12-hour clock, numbers wrap around: after 12 comes 1 again. So $10 + 5$ lands on 3. Only the **remainder** after dividing by 12 matters. Days of the week work the same way with 7.",
         "ar": "على ساعة من ١٢ ساعة تلتف الأعداد: بعد ١٢ يأتي ١ مجدداً. لذا فإن $10 + 5$ يصل إلى ٣. المهم فقط **الباقي** بعد القسمة على ١٢. وأيام الأسبوع تعمل بالطريقة نفسها مع ٧.",
-        "es": "En un reloj de 12 horas los números dan la vuelta: después del 12 viene otra vez el 1. Así, $10 + 5$ cae en 3. Solo importa el **resto** al dividir entre 12. Los días de la semana funcionan igual con el 7."
+        "es": "En un reloj de 12 horas los números dan la vuelta: después del 12 viene otra vez el 1. Así, $10 + 5$ cae en 3. Solo importa el **resto** al dividir entre 12. Los días de la semana funcionan igual con el 7.",
+        "fr": "Sur une horloge de 12 heures, les nombres reviennent au départ : après 12, on retrouve 1. Donc $10 + 5$ tombe sur 3. Seul compte le **reste** de la division par 12. Les jours de la semaine fonctionnent de la même façon avec 7."
       }
     },
     {
@@ -245,7 +275,8 @@
       "text": {
         "en": "$a ≡ b \\pmod{n}$ (\"$a$ is congruent to $b$ modulo $n$\") means $a$ and $b$ leave the same remainder when divided by $n$, i.e. $n$ divides $a − b$.",
         "ar": "$a ≡ b \\pmod{n}$ (أي «$a$ يطابق $b$ بمقياس $n$») تعني أن $a$ و $b$ يتركان الباقي نفسه عند القسمة على $n$، أي أن $n$ يقسم $a − b$.",
-        "es": "$a ≡ b \\pmod{n}$ («$a$ es congruente con $b$ módulo $n$») significa que $a$ y $b$ dejan el mismo resto al dividir entre $n$, es decir, que $n$ divide a $a − b$."
+        "es": "$a ≡ b \\pmod{n}$ («$a$ es congruente con $b$ módulo $n$») significa que $a$ y $b$ dejan el mismo resto al dividir entre $n$, es decir, que $n$ divide a $a − b$.",
+        "fr": "$a ≡ b \\pmod{n}$ (« $a$ est congru à $b$ modulo $n$ ») signifie que $a$ et $b$ ont le même reste dans la division par $n$, c’est-à-dire que $n$ divise $a − b$."
       }
     },
     {
@@ -268,7 +299,8 @@
           "label": {
             "en": "hour on the clock",
             "ar": "الساعة على المينا",
-            "es": "hora en el reloj"
+            "es": "hora en el reloj",
+            "fr": "heure sur l’horloge"
           },
           "lx": 30
         }
@@ -289,7 +321,8 @@
       "caption": {
         "en": "Counting hours forever, the clock only shows 0 to 11: every 12 it wraps back to 0. Numbers with the same remainder land on the same hour.",
         "ar": "مهما عددنا الساعات، تُظهر الساعة من 0 إلى 11 فقط: كل 12 تعود إلى 0. والأعداد ذات الباقي نفسه تقع على الساعة نفسها.",
-        "es": "Al contar horas sin parar, el reloj solo muestra de 0 a 11: cada 12 vuelve a 0. Los números con el mismo resto caen en la misma hora."
+        "es": "Al contar horas sin parar, el reloj solo muestra de 0 a 11: cada 12 vuelve a 0. Los números con el mismo resto caen en la misma hora.",
+        "fr": "On peut compter les heures sans fin, l’horloge n’affiche que 0 à 11 : toutes les 12 heures, elle revient à 0. Les nombres de même reste tombent sur la même heure."
       }
     },
     {
@@ -297,7 +330,8 @@
       "tex": {
         "en": "15 ≡ 3 (mod 12)        if a ≡ b and c ≡ d (mod n), then a + c ≡ b + d and ac ≡ bd",
         "ar": "15 ≡ 3 (mod 12)        if a ≡ b and c ≡ d (mod n), then a + c ≡ b + d and ac ≡ bd",
-        "es": "15 ≡ 3 (mod 12)        si a ≡ b y c ≡ d (mod n), entonces a + c ≡ b + d y ac ≡ bd"
+        "es": "15 ≡ 3 (mod 12)        si a ≡ b y c ≡ d (mod n), entonces a + c ≡ b + d y ac ≡ bd",
+        "fr": "15 ≡ 3 (mod 12)        si a ≡ b et c ≡ d (mod n), alors a + c ≡ b + d et ac ≡ bd"
       }
     },
     {
@@ -305,7 +339,8 @@
       "text": {
         "en": "Write $a = b + kn$. Adding or multiplying only adds more multiples of $n$, which do not change the remainder. So we may reduce numbers at any stage of a calculation, which keeps them small. That is how computers handle enormous numbers in cryptography.",
         "ar": "نكتب $a = b + kn$. الجمع أو الضرب يضيف فقط مضاعفات أخرى للعدد $n$، وهي لا تغيّر الباقي. لذا يمكننا اختصار الأعداد في أي مرحلة من الحساب فتبقى صغيرة. وهكذا تتعامل الحواسيب مع أعداد ضخمة في التشفير.",
-        "es": "Escribe $a = b + kn$. Sumar o multiplicar solo añade más múltiplos de $n$, que no cambian el resto. Por eso podemos reducir los números en cualquier etapa del cálculo, lo que los mantiene pequeños. Así manejan las computadoras números enormes en criptografía."
+        "es": "Escribe $a = b + kn$. Sumar o multiplicar solo añade más múltiplos de $n$, que no cambian el resto. Por eso podemos reducir los números en cualquier etapa del cálculo, lo que los mantiene pequeños. Así manejan las computadoras números enormes en criptografía.",
+        "fr": "Écrivez $a = b + kn$. Additionner ou multiplier ne fait qu’ajouter des multiples de $n$, qui ne changent pas le reste. On peut donc réduire les nombres à n’importe quelle étape d’un calcul, ce qui les garde petits. C’est ainsi que les ordinateurs manipulent des nombres énormes en cryptographie."
       }
     },
     {
@@ -313,18 +348,21 @@
       "title": {
         "en": "What day is it in 100 days?",
         "ar": "ما اليوم بعد ١٠٠ يوم؟",
-        "es": "¿Qué día será dentro de 100 días?"
+        "es": "¿Qué día será dentro de 100 días?",
+        "fr": "Quel jour sera-t-on dans 100 jours ?"
       },
       "steps": [
         {
           "en": "Today is Monday. $100 = 14 × 7 + 2$, so $100 ≡ 2 \\pmod{7}$.",
           "ar": "اليوم الاثنين. $100 = 14 × 7 + 2$، إذن $100 ≡ 2 \\pmod{7}$.",
-          "es": "Hoy es lunes. $100 = 14 × 7 + 2$, así que $100 ≡ 2 \\pmod{7}$."
+          "es": "Hoy es lunes. $100 = 14 × 7 + 2$, así que $100 ≡ 2 \\pmod{7}$.",
+          "fr": "Aujourd’hui, c’est lundi. $100 = 14 × 7 + 2$, donc $100 ≡ 2 \\pmod{7}$."
         },
         {
           "en": "Two days after Monday: Wednesday.",
           "ar": "بعد الاثنين بيومين: الأربعاء.",
-          "es": "Dos días después del lunes: miércoles."
+          "es": "Dos días después del lunes: miércoles.",
+          "fr": "Deux jours après lundi : mercredi."
         }
       ],
       "stepDiagram": true
@@ -334,18 +372,21 @@
       "title": {
         "en": "Last digit of $7^{20}$",
         "ar": "آحاد العدد $7^{20}$",
-        "es": "Última cifra de $7^{20}$"
+        "es": "Última cifra de $7^{20}$",
+        "fr": "Dernier chiffre de $7^{20}$"
       },
       "steps": [
         {
           "en": "Work mod 10: $7, 49 ≡ 9, 63 ≡ 3, 21 ≡ 1$, then the pattern repeats every 4.",
           "ar": "نعمل بمقياس ١٠: $7$ و $49 ≡ 9$ و $63 ≡ 3$ و $21 ≡ 1$، ثم يتكرر النمط كل ٤.",
-          "es": "Trabaja módulo 10: $7, 49 ≡ 9, 63 ≡ 3, 21 ≡ 1$; luego el patrón se repite cada 4."
+          "es": "Trabaja módulo 10: $7, 49 ≡ 9, 63 ≡ 3, 21 ≡ 1$; luego el patrón se repite cada 4.",
+          "fr": "Travaillez modulo 10 : $7, 49 ≡ 9, 63 ≡ 3, 21 ≡ 1$, puis le motif se répète toutes les 4 étapes."
         },
         {
           "en": "$20$ is a multiple of 4, so $7^{20} ≡ 1$: the last digit is 1.",
           "ar": "$20$ مضاعف للعدد ٤، إذن $7^{20} ≡ 1$: رقم الآحاد ١.",
-          "es": "$20$ es múltiplo de 4, así que $7^{20} ≡ 1$: la última cifra es 1."
+          "es": "$20$ es múltiplo de 4, así que $7^{20} ≡ 1$: la última cifra es 1.",
+          "fr": "$20$ est un multiple de 4, donc $7^{20} ≡ 1$ : le dernier chiffre est 1."
         }
       ],
       "stepDiagram": true
@@ -355,17 +396,20 @@
       "wrong": {
         "en": "You can always divide in modular arithmetic: $2x ≡ 2 \\pmod{4}$ means $x ≡ 1$.",
         "ar": "يمكن القسمة دائماً في الحساب المعياري: $2x ≡ 2 \\pmod{4}$ تعني $x ≡ 1$.",
-        "es": "En aritmética modular siempre se puede dividir: $2x ≡ 2 \\pmod{4}$ significa $x ≡ 1$."
+        "es": "En aritmética modular siempre se puede dividir: $2x ≡ 2 \\pmod{4}$ significa $x ≡ 1$.",
+        "fr": "On peut toujours diviser en arithmétique modulaire : $2x ≡ 2 \\pmod{4}$ signifie $x ≡ 1$."
       },
       "right": {
         "en": "$x = 3$ also works: $6 ≡ 2 \\pmod{4}$.",
         "ar": "$x = 3$ تحقق المعادلة أيضاً: $6 ≡ 2 \\pmod{4}$.",
-        "es": "$x = 3$ también sirve: $6 ≡ 2 \\pmod{4}$."
+        "es": "$x = 3$ también sirve: $6 ≡ 2 \\pmod{4}$.",
+        "fr": "$x = 3$ convient aussi : $6 ≡ 2 \\pmod{4}$."
       },
       "why": {
         "en": "Division is only safe by numbers that share no factor with the modulus.",
         "ar": "القسمة آمنة فقط على أعداد ليس بينها وبين المقياس عامل مشترك.",
-        "es": "Solo es seguro dividir entre números que no comparten ningún factor con el módulo."
+        "es": "Solo es seguro dividir entre números que no comparten ningún factor con el módulo.",
+        "fr": "On ne peut diviser sans risque que par des nombres sans facteur commun avec le module."
       }
     },
     {
@@ -375,36 +419,42 @@
           "title": {
             "en": "Calendars",
             "ar": "التقاويم",
-            "es": "Calendarios"
+            "es": "Calendarios",
+            "fr": "Calendriers"
           },
           "text": {
             "en": "Day-of-the-week calculations use arithmetic mod 7.",
             "ar": "حسابات أيام الأسبوع تستخدم الحساب بمقياس ٧.",
-            "es": "Los cálculos del día de la semana usan aritmética módulo 7."
+            "es": "Los cálculos del día de la semana usan aritmética módulo 7.",
+            "fr": "Les calculs de jours de la semaine utilisent l’arithmétique modulo 7."
           }
         },
         {
           "title": {
             "en": "ISBN and IBAN",
             "ar": "أرقام الكتب والحسابات المصرفية",
-            "es": "ISBN e IBAN"
+            "es": "ISBN e IBAN",
+            "fr": "ISBN et IBAN"
           },
           "text": {
             "en": "Check digits are computed mod 11 or mod 97 to detect typing mistakes.",
             "ar": "تُحسب أرقام التحقق بمقياس ١١ أو ٩٧ لاكتشاف أخطاء الإدخال.",
-            "es": "Los dígitos de control se calculan módulo 11 o módulo 97 para detectar errores al teclear."
+            "es": "Los dígitos de control se calculan módulo 11 o módulo 97 para detectar errores al teclear.",
+            "fr": "Les chiffres de contrôle se calculent modulo 11 ou modulo 97 pour détecter les fautes de frappe."
           }
         },
         {
           "title": {
             "en": "Security",
             "ar": "الأمن",
-            "es": "Seguridad"
+            "es": "Seguridad",
+            "fr": "Sécurité"
           },
           "text": {
             "en": "Internet encryption performs huge modular calculations.",
             "ar": "تشفير الإنترنت يجري حسابات معيارية ضخمة.",
-            "es": "El cifrado de internet realiza cálculos modulares enormes."
+            "es": "El cifrado de internet realiza cálculos modulares enormes.",
+            "fr": "Le chiffrement sur Internet effectue d’énormes calculs modulaires."
           }
         }
       ]
@@ -415,7 +465,8 @@
       "text": {
         "en": "Carl Friedrich Gauss introduced the congruence notation in his Disquisitiones Arithmeticae (1801), turning remainder arithmetic into a systematic theory.",
         "ar": "أدخل كارل فريدريش غاوس رمز التطابق في كتابه «بحوث حسابية» (١٨٠١)، فحوّل حساب البواقي إلى نظرية منهجية.",
-        "es": "Carl Friedrich Gauss introdujo la notación de congruencias en sus Disquisitiones Arithmeticae (1801), con lo que convirtió la aritmética de los restos en una teoría sistemática."
+        "es": "Carl Friedrich Gauss introdujo la notación de congruencias en sus Disquisitiones Arithmeticae (1801), con lo que convirtió la aritmética de los restos en una teoría sistemática.",
+        "fr": "Carl Friedrich Gauss introduisit la notation des congruences dans ses Disquisitiones Arithmeticae (1801), faisant de l’arithmétique des restes une théorie systématique."
       }
     },
     {
@@ -423,7 +474,8 @@
       "q": {
         "en": "$17 \\bmod 5 = ?$",
         "ar": "$17 \\bmod 5 = ?$",
-        "es": "$17 \\bmod 5 = ?$"
+        "es": "$17 \\bmod 5 = ?$",
+        "fr": "$17 \\bmod 5 = ?$"
       },
       "options": [
         "2",
@@ -435,7 +487,8 @@
       "explain": {
         "en": "$17 = 3 × 5 + 2$.",
         "ar": "$17 = 3 × 5 + 2$.",
-        "es": "$17 = 3 × 5 + 2$."
+        "es": "$17 = 3 × 5 + 2$.",
+        "fr": "$17 = 3 × 5 + 2$."
       }
     },
     {
@@ -443,14 +496,16 @@
       "q": {
         "en": "It is 9:00 now. What hour (1–12) will a 12-hour clock show after 50 hours?",
         "ar": "الساعة الآن ٩:٠٠. ما الساعة (١–١٢) التي ستظهر على ساعة من ١٢ ساعة بعد ٥٠ ساعة؟",
-        "es": "Ahora son las 9:00. ¿Qué hora (1–12) marcará un reloj de 12 horas dentro de 50 horas?"
+        "es": "Ahora son las 9:00. ¿Qué hora (1–12) marcará un reloj de 12 horas dentro de 50 horas?",
+        "fr": "Il est 9 h 00. Quelle heure (de 1 à 12) indiquera une horloge de 12 heures dans 50 heures ?"
       },
       "answer": 11,
       "tol": 0,
       "solution": {
         "en": "$9 + 50 = 59 = 4 × 12 + 11$, so 11 o'clock.",
         "ar": "$9 + 50 = 59 = 4 × 12 + 11$، إذن الساعة ١١.",
-        "es": "$9 + 50 = 59 = 4 × 12 + 11$, así que las 11 en punto."
+        "es": "$9 + 50 = 59 = 4 × 12 + 11$, así que las 11 en punto.",
+        "fr": "$9 + 50 = 59 = 4 × 12 + 11$, donc 11 heures."
       }
     },
     {
@@ -458,14 +513,16 @@
       "q": {
         "en": "Find the least nonnegative remainder of −7 modulo 4.",
         "ar": "أوجد أصغر باقٍ غير سالب للعدد −٧ بترديد ٤.",
-        "es": "Halla el menor resto no negativo de −7 módulo 4."
+        "es": "Halla el menor resto no negativo de −7 módulo 4.",
+        "fr": "Trouvez le plus petit reste positif ou nul de −7 modulo 4."
       },
       "answer": 1,
       "tol": 0,
       "solution": {
         "en": "Adding 8 gives 1 without changing the residue class.",
         "ar": "إضافة ٨ تعطي ١ مع بقاء فئة الباقي.",
-        "es": "Sumar 8 da 1 sin cambiar la clase de restos."
+        "es": "Sumar 8 da 1 sin cambiar la clase de restos.",
+        "fr": "Ajouter 8 donne 1 sans changer la classe de congruence."
       }
     },
     {
@@ -474,17 +531,20 @@
         {
           "en": "Modular arithmetic keeps only remainders.",
           "ar": "الحساب المعياري يحتفظ بالبواقي فقط.",
-          "es": "La aritmética modular conserva solo los restos."
+          "es": "La aritmética modular conserva solo los restos.",
+          "fr": "L’arithmétique modulaire ne garde que les restes."
         },
         {
           "en": "You can add and multiply, reducing at any step.",
           "ar": "يمكنك الجمع والضرب مع الاختصار في أي خطوة.",
-          "es": "Puedes sumar y multiplicar, y reducir en cualquier paso."
+          "es": "Puedes sumar y multiplicar, y reducir en cualquier paso.",
+          "fr": "On peut additionner et multiplier, en réduisant à chaque étape."
         },
         {
           "en": "Used in calendars, check digits and encryption.",
           "ar": "يُستخدم في التقاويم وأرقام التحقق والتشفير.",
-          "es": "Se usa en calendarios, dígitos de control y cifrado."
+          "es": "Se usa en calendarios, dígitos de control y cifrado.",
+          "fr": "Elle sert dans les calendriers, les chiffres de contrôle et le chiffrement."
         }
       ]
     }
@@ -496,7 +556,8 @@
       "note": {
         "en": "definitions, properties and applications",
         "ar": "التعريفات والخصائص والتطبيقات",
-        "es": "definiciones, propiedades y aplicaciones"
+        "es": "definiciones, propiedades y aplicaciones",
+        "fr": "définitions, propriétés et applications"
       }
     },
     {
@@ -505,7 +566,8 @@
       "note": {
         "en": "congruence notation",
         "ar": "رمز التطابق",
-        "es": "notación de congruencias"
+        "es": "notación de congruencias",
+        "fr": "notation des congruences"
       }
     },
     {
@@ -514,13 +576,15 @@
       "note": {
         "en": "number theory puzzles",
         "ar": "ألغاز في نظرية الأعداد",
-        "es": "acertijos de teoría de números"
+        "es": "acertijos de teoría de números",
+        "fr": "énigmes de théorie des nombres"
       }
     }
   ],
   "definition": {
     "en": "Modular arithmetic groups integers by the remainder they leave when divided by a fixed positive integer.",
     "ar": "الحساب بترديد عدد يجمع الأعداد الصحيحة التي تعطي الباقي نفسه عند قسمتها على عدد صحيح موجب ثابت.",
-    "es": "La aritmética modular agrupa los enteros según el resto que dejan al dividirlos entre un entero positivo fijo."
+    "es": "La aritmética modular agrupa los enteros según el resto que dejan al dividirlos entre un entero positivo fijo.",
+    "fr": "L’arithmétique modulaire regroupe les entiers selon leur reste dans la division par un entier strictement positif fixé."
   }
 }

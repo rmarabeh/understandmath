@@ -15,9 +15,9 @@ function vOrangeGroups(P) {
   }).join('');
   const singles = Array.from({ length: 7 }, (_, i) => fruit(450 + i * 23, 67)).join('');
   return { h: 155, svg: `<g opacity="${phase}">${boxes}${bags}${singles}</g>` +
-    vText(95, 110, T('3 crates of 100', '٣ صناديق من مئة', '3 cajas de 100'), 'var(--ink)', 18) +
-    vText(300, 110, T('4 bags of 10', '٤ أكياس من عشرة', '4 bolsas de 10'), 'var(--ink)', 18) +
-    vText(520, 110, T('7 loose oranges', '٧ برتقالات منفردة', '7 naranjas sueltas'), 'var(--ink)', 18) +
+    vText(95, 110, T('3 crates of 100', '٣ صناديق من مئة', '3 cajas de 100', '3 caisses de 100'), 'var(--ink)', 18) +
+    vText(300, 110, T('4 bags of 10', '٤ أكياس من عشرة', '4 bolsas de 10', '4 sacs de 10'), 'var(--ink)', 18) +
+    vText(520, 110, T('7 loose oranges', '٧ برتقالات منفردة', '7 naranjas sueltas', '7 oranges à l’unité'), 'var(--ink)', 18) +
     vText(320, 140, '300 + 40 + 7 = 347', 'var(--primary-text)', 20) };
 }
 
@@ -29,7 +29,7 @@ function vMatchstickBundles(P) {
   const band = (x, y, width, opacity) =>
     `<rect x="${x}" y="${y}" width="${width}" height="6" rx="3" fill="var(--predict-ink)" opacity="${opacity}"/>`;
   const mix = (a, b, progress) => a + (b - a) * progress;
-  let svg = vText(320, 25, T('27 matchsticks → 2 tens + 7 ones', '٢٧ عودَ كبريت ← عشرتان + ٧ آحاد', '27 cerillas → 2 decenas + 7 unidades'), 'var(--ink)', 23);
+  let svg = vText(320, 25, T('27 matchsticks → 2 tens + 7 ones', '٢٧ عودَ كبريت ← عشرتان + ٧ آحاد', '27 cerillas → 2 decenas + 7 unidades', '27 allumettes → 2 dizaines + 7 unités'), 'var(--ink)', 23);
   for (let i = 0; i < 27; i++) {
     const startX = 220 + (i % 9) * 25 + (i % 3 - 1) * 7;
     const startY = 43 + Math.floor(i / 9) * 28 + (i % 4) * 4;
@@ -40,7 +40,7 @@ function vMatchstickBundles(P) {
   svg += vText(142, 129, '10', 'var(--ink)', 21, 'middle', `opacity="${gather}"`) +
     vText(290, 129, '10', 'var(--ink)', 21, 'middle', `opacity="${gather}"`) +
     vText(456, 129, '7', 'var(--ink)', 21, 'middle', `opacity="${gather}"`);
-  svg += vText(320, 175, T('10 tens → 1 hundred', '١٠ عشرات ← مئة واحدة', '10 decenas → 1 centena'), 'var(--ink)', 23);
+  svg += vText(320, 175, T('10 tens → 1 hundred', '١٠ عشرات ← مئة واحدة', '10 decenas → 1 centena', '10 dizaines → 1 centaine'), 'var(--ink)', 23);
   for (let i = 0; i < 10; i++) {
     const x = mix(98 + i * 47, 233 + (i % 5) * 35, hundred);
     const y = mix(193, 188 + Math.floor(i / 5) * 29, hundred);
@@ -61,10 +61,10 @@ function vChairArrangements(P) {
       chair(x, y, color, visible);
   }).join('');
   const one = 'var(--primary-text)', two = 'var(--predict-ink)';
-  let svg = vText(320, 24, T('12 chairs: two ways to make several equal rows', '١٢ كرسياً: طريقتان لتكوين عدة صفوف متساوية', '12 sillas: dos formas de hacer varias filas iguales'), 'var(--ink)', 21);
+  let svg = vText(320, 24, T('12 chairs: two ways to make several equal rows', '١٢ كرسياً: طريقتان لتكوين عدة صفوف متساوية', '12 sillas: dos formas de hacer varias filas iguales', '12 chaises : deux façons de faire plusieurs rangées égales'), 'var(--ink)', 21);
   svg += array(117, 39, 3, 4, one, 0) + array(365, 48, 2, 6, one, .13) +
     vText(168, 132, '3 × 4 = 12', one, 20) + vText(441, 132, '2 × 6 = 12', one, 20);
-  svg += vText(320, 165, T('13 chairs: try two rows, then use one', '١٣ كرسياً: جرّب صفّين ثم استخدم صفاً واحداً', '13 sillas: prueba con dos filas y luego con una'), 'var(--ink)', 21);
+  svg += vText(320, 165, T('13 chairs: try two rows, then use one', '١٣ كرسياً: جرّب صفّين ثم استخدم صفاً واحداً', '13 sillas: prueba con dos filas y luego con una', '13 chaises : essayez deux rangées, puis une seule'), 'var(--ink)', 21);
   svg += array(69, 183, 2, 6, two, .3) + chair(241, 194, '#e11d48', vPhase(P, .46, .65)) +
     vText(153, 253, '2 × 6 + 1 = 13', 'var(--ink)', 19) +
     array(318, 194, 1, 13, two, .62, 20) + vText(448, 253, '1 × 13 = 13', two, 19);

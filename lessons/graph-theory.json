@@ -12,28 +12,33 @@
   "title": {
     "en": "Graph theory",
     "ar": "نظرية المخططات",
-    "es": "Teoría de grafos"
+    "es": "Teoría de grafos",
+    "fr": "Théorie des graphes"
   },
   "question": {
     "en": "What do social networks, road maps and the internet have in common?",
     "ar": "ما القاسم المشترك بين الشبكات الاجتماعية وخرائط الطرق والإنترنت؟",
-    "es": "¿Qué tienen en común las redes sociales, los mapas de carreteras e internet?"
+    "es": "¿Qué tienen en común las redes sociales, los mapas de carreteras e internet?",
+    "fr": "Qu’ont en commun les réseaux sociaux, les cartes routières et Internet ?"
   },
   "objectives": [
     {
       "en": "Model connections as vertices and edges.",
       "ar": "نمذجة الروابط برؤوس وأضلاع.",
-      "es": "Modelar conexiones con vértices y aristas."
+      "es": "Modelar conexiones con vértices y aristas.",
+      "fr": "Modéliser des liaisons par des sommets et des arêtes."
     },
     {
       "en": "Use vertex degrees and Euler's rule for walks.",
       "ar": "استخدام درجات الرؤوس وقاعدة أويلر للمسارات.",
-      "es": "Usar los grados de los vértices y la regla de Euler para recorridos."
+      "es": "Usar los grados de los vértices y la regla de Euler para recorridos.",
+      "fr": "Utiliser les degrés des sommets et la règle d’Euler pour les parcours."
     },
     {
       "en": "Understand shortest-path problems.",
       "ar": "فهم مسائل أقصر طريق.",
-      "es": "Entender los problemas del camino más corto."
+      "es": "Entender los problemas del camino más corto.",
+      "fr": "Comprendre les problèmes de plus court chemin."
     }
   ],
   "blocks": [
@@ -42,7 +47,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -50,12 +56,14 @@
       "title": {
         "en": "A delivery route",
         "ar": "مسار توصيل",
-        "es": "Una ruta de reparto"
+        "es": "Una ruta de reparto",
+        "fr": "Une tournée de livraison"
       },
       "text": {
         "en": "A delivery driver must visit five shops connected by roads. The exact distances on the map do not matter for one question: can she drive along every road exactly once without repeating any? Only **which shops are connected** matters.",
         "ar": "يجب على سائقة توصيل زيارة خمسة متاجر تربطها طرق. المسافات الدقيقة على الخريطة لا تهم لسؤال واحد: هل يمكنها السير على كل طريق مرة واحدة تماماً دون تكرار؟ المهم فقط **أي المتاجر متصلة ببعضها**.",
-        "es": "Una repartidora debe visitar cinco tiendas conectadas por carreteras. Las distancias exactas del mapa no importan para una pregunta: ¿puede recorrer cada carretera exactamente una vez sin repetir ninguna? Solo importa **qué tiendas están conectadas**."
+        "es": "Una repartidora debe visitar cinco tiendas conectadas por carreteras. Las distancias exactas del mapa no importan para una pregunta: ¿puede recorrer cada carretera exactamente una vez sin repetir ninguna? Solo importa **qué tiendas están conectadas**.",
+        "fr": "Pour une livraison, il faut passer par cinq magasins reliés par des routes. Les distances exactes sur la carte n’importent pas pour cette question : peut-on emprunter chaque route exactement une fois sans en répéter aucune ? Seul compte **quels magasins sont reliés**."
       }
     },
     {
@@ -67,7 +75,8 @@
           "label": {
             "en": "Delivery driver",
             "ar": "سائقة التوصيل",
-            "es": "Repartidora"
+            "es": "Repartidora",
+            "fr": "Personne qui livre"
           },
           "value": ""
         },
@@ -76,7 +85,8 @@
           "label": {
             "en": "Shops on the route",
             "ar": "المتاجر على المسار",
-            "es": "Tiendas de la ruta"
+            "es": "Tiendas de la ruta",
+            "fr": "Magasins de la tournée"
           },
           "value": "5"
         },
@@ -85,7 +95,8 @@
           "label": {
             "en": "Can every road be used once?",
             "ar": "هل تمرّ بكل طريق مرة واحدة؟",
-            "es": "¿Se puede usar cada carretera una vez?"
+            "es": "¿Se puede usar cada carretera una vez?",
+            "fr": "Peut-on emprunter chaque route une seule fois ?"
           },
           "value": ""
         }
@@ -93,7 +104,8 @@
       "caption": {
         "en": "Delivery driver, Shops on the route (5), Can every road be used once?.",
         "ar": "سائقة التوصيل، المتاجر على المسار (5)، هل تمرّ بكل طريق مرة واحدة؟.",
-        "es": "Repartidora, Tiendas de la ruta (5), ¿Se puede usar cada carretera una vez?"
+        "es": "Repartidora, Tiendas de la ruta (5), ¿Se puede usar cada carretera una vez?",
+        "fr": "Personne qui livre, magasins de la tournée (5), peut-on emprunter chaque route une seule fois ?"
       }
     },
     {
@@ -127,7 +139,8 @@
       "caption": {
         "en": "Roads at each shop. Only B and D are odd (red), so the route starts at B and ends at D.",
         "ar": "الطرق عند كل متجر. فقط B و D فرديان (بالأحمر)، لذا يبدأ المسار من B وينتهي عند D.",
-        "es": "Carreteras en cada tienda. Solo B y D son impares (en rojo), así que la ruta empieza en B y termina en D."
+        "es": "Carreteras en cada tienda. Solo B y D son impares (en rojo), así que la ruta empieza en B y termina en D.",
+        "fr": "Routes à chaque magasin. Seuls B et D en ont un nombre impair (en rouge) ; la tournée part donc de B et finit en D."
       }
     },
     {
@@ -136,7 +149,8 @@
         {
           "en": "Shop",
           "ar": "المتجر",
-          "es": "Tienda"
+          "es": "Tienda",
+          "fr": "Magasin"
         },
         "A",
         "B",
@@ -149,7 +163,8 @@
           {
             "en": "Roads at the shop (degree)",
             "ar": "الطرق عند المتجر (الدرجة)",
-            "es": "Carreteras en la tienda (grado)"
+            "es": "Carreteras en la tienda (grado)",
+            "fr": "Routes au magasin (degré)"
           },
           "2",
           "3",
@@ -161,7 +176,8 @@
       "caption": {
         "en": "Exactly two shops (B and D) have an odd number of roads: so such a route exists, starting at B and ending at D.",
         "ar": "متجران فقط (B و D) عدد طرقهما فردي: لذا يوجد مثل هذا المسار، يبدأ من B وينتهي عند D.",
-        "es": "Exactamente dos tiendas (B y D) tienen un número impar de carreteras: por eso existe una ruta así, que empieza en B y termina en D."
+        "es": "Exactamente dos tiendas (B y D) tienen un número impar de carreteras: por eso existe una ruta así, que empieza en B y termina en D.",
+        "fr": "Exactement deux magasins (B et D) ont un nombre impair de routes : une telle tournée existe donc, partant de B et finissant en D."
       }
     },
     {
@@ -169,7 +185,8 @@
       "text": {
         "en": "Drawing shops as dots and roads as lines gives a **graph**. Euler discovered that a route using every line once exists only when at most two dots have an odd number of lines. This kind of reasoning plans delivery routes, networks and even social media recommendations.",
         "ar": "رسم المتاجر نقاطاً والطرق خطوطاً يعطي **مخططاً**. واكتشف أويلر أن المسار الذي يمر بكل خط مرة واحدة لا يوجد إلا إذا كان عدد النقاط التي لها عدد فردي من الخطوط اثنتين على الأكثر. وهذا النوع من التفكير يخطط مسارات التوصيل والشبكات وحتى توصيات وسائل التواصل.",
-        "es": "Al dibujar las tiendas como puntos y las carreteras como líneas se obtiene un **grafo**. Euler descubrió que solo existe una ruta que use cada línea una vez cuando como máximo dos puntos tienen un número impar de líneas. Este tipo de razonamiento planifica rutas de reparto, redes e incluso recomendaciones en redes sociales."
+        "es": "Al dibujar las tiendas como puntos y las carreteras como líneas se obtiene un **grafo**. Euler descubrió que solo existe una ruta que use cada línea una vez cuando como máximo dos puntos tienen un número impar de líneas. Este tipo de razonamiento planifica rutas de reparto, redes e incluso recomendaciones en redes sociales.",
+        "fr": "En représentant les magasins par des points et les routes par des lignes, on obtient un **graphe**. Euler découvrit que, dans un graphe connexe, un parcours utilisant chaque ligne une fois n’existe que si au plus deux points ont un nombre impair de lignes. Ce raisonnement sert à planifier des tournées, des réseaux et même des recommandations sur les réseaux sociaux."
       }
     },
     {
@@ -177,7 +194,8 @@
       "text": {
         "en": "Dots and lines",
         "ar": "نقاط وخطوط",
-        "es": "Puntos y líneas"
+        "es": "Puntos y líneas",
+        "fr": "Des points et des lignes"
       }
     },
     {
@@ -185,7 +203,8 @@
       "text": {
         "en": "Draw each person as a dot and each friendship as a line, and you have a **graph** (also called a network). The same picture works for cities and roads, web pages and links, atoms and bonds. Graph theory studies what the pattern of connections alone can tell us.",
         "ar": "ارسم كل شخص نقطة وكل صداقة خطاً، فتحصل على **مخطط** (يُسمى أيضاً شبكة). والصورة نفسها تصلح للمدن والطرق، وصفحات الويب والروابط، والذرات والروابط الكيميائية. ونظرية المخططات تدرس ما يمكن أن يخبرنا به نمط الروابط وحده.",
-        "es": "Dibuja cada persona como un punto y cada amistad como una línea, y tendrás un **grafo** (también llamado red). El mismo dibujo sirve para ciudades y carreteras, páginas web y enlaces, átomos y enlaces químicos. La teoría de grafos estudia lo que nos dice el patrón de conexiones por sí solo."
+        "es": "Dibuja cada persona como un punto y cada amistad como una línea, y tendrás un **grafo** (también llamado red). El mismo dibujo sirve para ciudades y carreteras, páginas web y enlaces, átomos y enlaces químicos. La teoría de grafos estudia lo que nos dice el patrón de conexiones por sí solo.",
+        "fr": "Dessinez chaque personne comme un point et chaque amitié comme une ligne, et vous avez un **graphe** (aussi appelé réseau). La même image convient pour des villes et des routes, des pages web et des liens, des atomes et des liaisons. La théorie des graphes étudie ce que la seule disposition des liaisons peut nous apprendre."
       }
     },
     {
@@ -193,7 +212,8 @@
       "text": {
         "en": "A **graph** consists of **vertices** (points) joined by **edges** (lines). The **degree** of a vertex is the number of edges at it. A path that uses every edge exactly once is an **Euler path**.",
         "ar": "يتكون **المخطط** من **رؤوس** (نقاط) تصل بينها **أضلاع** (خطوط). و**درجة** الرأس عدد الأضلاع المتصلة به. والمسار الذي يمر بكل ضلع مرة واحدة تماماً يُسمى **مسار أويلر**.",
-        "es": "Un **grafo** está formado por **vértices** (puntos) unidos por **aristas** (líneas). El **grado** de un vértice es el número de aristas que llegan a él. Un recorrido que usa cada arista exactamente una vez es un **camino euleriano**."
+        "es": "Un **grafo** está formado por **vértices** (puntos) unidos por **aristas** (líneas). El **grado** de un vértice es el número de aristas que llegan a él. Un recorrido que usa cada arista exactamente una vez es un **camino euleriano**.",
+        "fr": "Un **graphe** est formé de **sommets** (des points) reliés par des **arêtes** (des lignes). Le **degré** d’un sommet est le nombre d’arêtes qui y arrivent. Un chemin qui utilise chaque arête exactement une fois est un **chemin eulérien**."
       }
     },
     {
@@ -216,7 +236,8 @@
           "label": {
             "en": "handshakes n(n − 1)/2",
             "ar": "المصافحات n(n − 1)/2",
-            "es": "apretones de manos n(n − 1)/2"
+            "es": "apretones de manos n(n − 1)/2",
+            "fr": "poignées de main n(n − 1)/2"
           },
           "lx": 7.6
         }
@@ -228,7 +249,8 @@
           "label": {
             "en": "4 people: 6 lines",
             "ar": "4 أشخاص: 6 خطوط",
-            "es": "4 personas: 6 líneas"
+            "es": "4 personas: 6 líneas",
+            "fr": "4 personnes : 6 lignes"
           }
         },
         {
@@ -241,7 +263,8 @@
       "caption": {
         "en": "If everyone shakes hands once, the graph has $[[n(n − 1)|2]]$ edges: each of the $n$ dots joins $n − 1$ others, and every edge is counted twice.",
         "ar": "إذا صافح كل شخص الآخرين مرة واحدة، فللمخطط $[[n(n − 1)|2]]$ ضلعاً: كل نقطة من $n$ تتصل بـ $n − 1$ نقطة أخرى، وكل ضلع يُعدّ مرتين.",
-        "es": "Si todos se dan la mano una vez, el grafo tiene $[[n(n − 1)|2]]$ aristas: cada uno de los $n$ puntos se une con otros $n − 1$, y cada arista se cuenta dos veces."
+        "es": "Si todos se dan la mano una vez, el grafo tiene $[[n(n − 1)|2]]$ aristas: cada uno de los $n$ puntos se une con otros $n − 1$, y cada arista se cuenta dos veces.",
+        "fr": "Si tout le monde se serre la main une fois, le graphe a $[[n(n − 1)|2]]$ arêtes : chacun des $n$ points est relié à $n − 1$ autres, et chaque arête est comptée deux fois."
       }
     },
     {
@@ -249,7 +272,8 @@
       "tex": {
         "en": "sum of all degrees = 2 × (number of edges)",
         "ar": "sum of all degrees = 2 × (number of edges)",
-        "es": "suma de todos los grados = 2 × (número de aristas)"
+        "es": "suma de todos los grados = 2 × (número de aristas)",
+        "fr": "somme de tous les degrés = 2 × (nombre d’arêtes)"
       }
     },
     {
@@ -257,7 +281,8 @@
       "text": {
         "en": "Each edge has two ends, so it adds 2 to the total degree. Euler's insight: to walk along every edge once, every time you enter a vertex you must leave it, which uses edges in pairs. So a connected graph has such a walk only if at most two vertices (the start and end) have odd degree.",
         "ar": "لكل ضلع طرفان، لذا يضيف ٢ إلى مجموع الدرجات. وفكرة أويلر: لكي تمشي على كل ضلع مرة واحدة، يجب أن تخرج من كل رأس تدخله، وهذا يستهلك الأضلاع أزواجاً. لذا لا يوجد مثل هذا المسار في مخطط متصل إلا إذا كان عدد الرؤوس ذات الدرجة الفردية اثنين على الأكثر (البداية والنهاية).",
-        "es": "Cada arista tiene dos extremos, así que suma 2 al grado total. La idea de Euler: para recorrer cada arista una vez, cada vez que entras en un vértice debes salir de él, lo que usa las aristas por parejas. Por eso un grafo conexo tiene un recorrido así solo si como máximo dos vértices (el inicio y el final) tienen grado impar."
+        "es": "Cada arista tiene dos extremos, así que suma 2 al grado total. La idea de Euler: para recorrer cada arista una vez, cada vez que entras en un vértice debes salir de él, lo que usa las aristas por parejas. Por eso un grafo conexo tiene un recorrido así solo si como máximo dos vértices (el inicio y el final) tienen grado impar.",
+        "fr": "Chaque arête a deux extrémités, elle ajoute donc 2 au degré total. L’idée d’Euler : pour parcourir chaque arête une fois, chaque fois que l’on entre dans un sommet il faut en ressortir, ce qui utilise les arêtes par paires. Un graphe connexe n’admet donc un tel parcours que si au plus deux sommets (le départ et l’arrivée) ont un degré impair."
       }
     },
     {
@@ -265,37 +290,43 @@
       "title": {
         "en": "Trace the closed house without lifting your pen",
         "ar": "ارسم البيت المغلق دون رفع القلم",
-        "es": "Traza la casa cerrada sin levantar el lápiz"
+        "es": "Traza la casa cerrada sin levantar el lápiz",
+        "fr": "Tracer la maison fermée sans lever le crayon"
       },
       "steps": [
         {
           "en": "The bottom corners A and B have degree 3. The top corners C and D have degree 4, and roof tip E has degree 2.",
           "ar": "درجة كلٍّ من الرأسين السفليين A وB هي ٣، ودرجة كلٍّ من الرأسين العلويين C وD هي ٤، ودرجة قمة السقف E هي ٢.",
-          "es": "Las esquinas inferiores A y B tienen grado 3. Las superiores C y D tienen grado 4, y la punta del techo E tiene grado 2."
+          "es": "Las esquinas inferiores A y B tienen grado 3. Las superiores C y D tienen grado 4, y la punta del techo E tiene grado 2.",
+          "fr": "Les coins du bas A et B ont un degré 3. Les coins du haut C et D ont un degré 4, et la pointe du toit E a un degré 2."
         },
         {
           "en": "There are exactly two vertices of odd degree in this connected graph. A one-stroke drawing starts at one and ends at the other.",
           "ar": "الشكل متصل وفيه رأسان فقط درجتهما فردية. لذلك يمكن رسمه بخط واحد يبدأ عند أحدهما وينتهي عند الآخر.",
-          "es": "En este grafo conexo hay exactamente dos vértices de grado impar. Un dibujo de un solo trazo empieza en uno y termina en el otro."
+          "es": "En este grafo conexo hay exactamente dos vértices de grado impar. Un dibujo de un solo trazo empieza en uno y termina en el otro.",
+          "fr": "Ce graphe connexe a exactement deux sommets de degré impair. Un tracé d’un seul trait part de l’un et finit à l’autre."
         },
         {
           "en": "One route is $A → B → C → A → D → C → E → D → B$. It uses each edge once.",
           "ar": "أحد المسارات هو $A → B → C → A → D → C → E → D → B$. يمر بكل ضلع أو قطر مرة واحدة.",
-          "es": "Una ruta es $A → B → C → A → D → C → E → D → B$. Usa cada arista una vez."
+          "es": "Una ruta es $A → B → C → A → D → C → E → D → B$. Usa cada arista una vez.",
+          "fr": "Un parcours possible est $A → B → C → A → D → C → E → D → B$. Il utilise chaque arête une fois."
         }
       ],
       "stepDiagram": true,
       "intro": {
         "en": "Draw a square with both diagonals and a triangular roof. The diagonals cross without a vertex at the crossing. Can you trace each segment exactly once?",
         "ar": "لدينا مربّع بقطرَيْه وفوقه سقف مثلث. يتقاطع القطران دون رأس عند نقطة التقاطع. هل يمكنك المرور على كل قطعة مستقيمة مرة واحدة؟",
-        "es": "Dibuja un cuadrado con sus dos diagonales y un techo triangular. Las diagonales se cruzan sin que haya un vértice en el cruce. ¿Puedes trazar cada segmento exactamente una vez?"
+        "es": "Dibuja un cuadrado con sus dos diagonales y un techo triangular. Las diagonales se cruzan sin que haya un vértice en el cruce. ¿Puedes trazar cada segmento exactamente una vez?",
+        "fr": "Dessinez un carré avec ses deux diagonales et un toit triangulaire. Les diagonales se croisent sans former de sommet. Pouvez-vous tracer chaque segment exactement une fois ?"
       },
       "figure": {
         "kind": "closed-house",
         "caption": {
           "en": "A and B are the odd vertices. The diagonal crossing is not a vertex in this drawing.",
           "ar": "الرأسان A وB درجتاهما فرديتان. نقطة تقاطع القطرين ليست رأسًا في هذا الرسم.",
-          "es": "A y B son los vértices impares. El cruce de las diagonales no es un vértice en este dibujo."
+          "es": "A y B son los vértices impares. El cruce de las diagonales no es un vértice en este dibujo.",
+          "fr": "A et B sont les sommets impairs. Dans ce dessin, le croisement des diagonales n’est pas un sommet."
         }
       }
     },
@@ -304,17 +335,20 @@
       "wrong": {
         "en": "The shape of the drawing matters.",
         "ar": "شكل الرسم مهم.",
-        "es": "La forma del dibujo importa."
+        "es": "La forma del dibujo importa.",
+        "fr": "La forme du dessin compte."
       },
       "right": {
         "en": "Only which vertices are connected matters, not distances or angles.",
         "ar": "المهم فقط أي الرؤوس متصلة ببعضها، لا المسافات ولا الزوايا.",
-        "es": "Solo importa qué vértices están conectados, no las distancias ni los ángulos."
+        "es": "Solo importa qué vértices están conectados, no las distancias ni los ángulos.",
+        "fr": "Seul compte quels sommets sont reliés, et non les distances ou les angles."
       },
       "why": {
         "en": "A metro map is distorted geographically but correct as a graph.",
         "ar": "خريطة المترو مشوهة جغرافياً لكنها صحيحة بوصفها مخططاً.",
-        "es": "El plano del metro está deformado geográficamente, pero es correcto como grafo."
+        "es": "El plano del metro está deformado geográficamente, pero es correcto como grafo.",
+        "fr": "Un plan de métro est déformé géographiquement mais correct en tant que graphe."
       }
     },
     {
@@ -324,36 +358,42 @@
           "title": {
             "en": "Navigation apps",
             "ar": "تطبيقات الملاحة",
-            "es": "Aplicaciones de navegación"
+            "es": "Aplicaciones de navegación",
+            "fr": "Applications de navigation"
           },
           "text": {
             "en": "Shortest-route algorithms such as Dijkstra's work on road graphs.",
             "ar": "خوارزميات أقصر طريق مثل خوارزمية ديكسترا تعمل على مخططات الطرق.",
-            "es": "Los algoritmos del camino más corto, como el de Dijkstra, trabajan sobre grafos de carreteras."
+            "es": "Los algoritmos del camino más corto, como el de Dijkstra, trabajan sobre grafos de carreteras.",
+            "fr": "Des algorithmes de plus court chemin comme celui de Dijkstra travaillent sur des graphes de routes."
           }
         },
         {
           "title": {
             "en": "Search engines",
             "ar": "محركات البحث",
-            "es": "Buscadores"
+            "es": "Buscadores",
+            "fr": "Moteurs de recherche"
           },
           "text": {
             "en": "Page ranking uses the link graph of the web.",
             "ar": "ترتيب الصفحات يستخدم مخطط روابط الويب.",
-            "es": "La clasificación de páginas usa el grafo de enlaces de la web."
+            "es": "La clasificación de páginas usa el grafo de enlaces de la web.",
+            "fr": "Le classement des pages utilise le graphe des liens du web."
           }
         },
         {
           "title": {
             "en": "Epidemiology",
             "ar": "علم الأوبئة",
-            "es": "Epidemiología"
+            "es": "Epidemiología",
+            "fr": "Épidémiologie"
           },
           "text": {
             "en": "Contact networks show how a disease can spread.",
             "ar": "شبكات المخالطة تبيّن كيف يمكن أن ينتشر المرض.",
-            "es": "Las redes de contacto muestran cómo puede propagarse una enfermedad."
+            "es": "Las redes de contacto muestran cómo puede propagarse una enfermedad.",
+            "fr": "Les réseaux de contacts montrent comment une maladie peut se propager."
           }
         }
       ]
@@ -364,7 +404,8 @@
       "text": {
         "en": "In 1736 Leonhard Euler showed that no walk could cross each of the seven bridges of Königsberg exactly once, because all four land areas had an odd number of bridges. This is considered the beginning of graph theory.",
         "ar": "في عام ١٧٣٦ بيّن ليونهارد أويلر أنه لا يوجد مسار يعبر كل جسر من جسور كونيغسبرغ السبعة مرة واحدة تماماً، لأن كل المناطق الأربع كان لها عدد فردي من الجسور. ويُعد ذلك بداية نظرية المخططات.",
-        "es": "En 1736, Leonhard Euler demostró que ningún paseo podía cruzar exactamente una vez cada uno de los siete puentes de Königsberg, porque las cuatro zonas de tierra tenían un número impar de puentes. Se considera el inicio de la teoría de grafos."
+        "es": "En 1736, Leonhard Euler demostró que ningún paseo podía cruzar exactamente una vez cada uno de los siete puentes de Königsberg, porque las cuatro zonas de tierra tenían un número impar de puentes. Se considera el inicio de la teoría de grafos.",
+        "fr": "En 1736, Leonhard Euler montra qu’aucune promenade ne pouvait traverser exactement une fois chacun des sept ponts de Königsberg, car les quatre zones de terre avaient toutes un nombre impair de ponts. On y voit la naissance de la théorie des graphes."
       }
     },
     {
@@ -372,7 +413,8 @@
       "q": {
         "en": "A graph has vertex degrees 2, 3, 3, 4. How many edges does it have?",
         "ar": "مخطط درجات رؤوسه ٢، ٣، ٣، ٤. كم عدد أضلاعه؟",
-        "es": "Un grafo tiene vértices de grados 2, 3, 3, 4. ¿Cuántas aristas tiene?"
+        "es": "Un grafo tiene vértices de grados 2, 3, 3, 4. ¿Cuántas aristas tiene?",
+        "fr": "Les sommets d’un graphe ont pour degrés 2, 3, 3, 4. Combien a-t-il d’arêtes ?"
       },
       "options": [
         "6",
@@ -384,7 +426,8 @@
       "explain": {
         "en": "Sum of degrees $= 12 = 2 ×$ edges, so 6 edges.",
         "ar": "مجموع الدرجات $= 12 = 2 ×$ عدد الأضلاع، إذن ٦ أضلاع.",
-        "es": "Suma de los grados $= 12 = 2 ×$ aristas, así que hay 6 aristas."
+        "es": "Suma de los grados $= 12 = 2 ×$ aristas, así que hay 6 aristas.",
+        "fr": "Somme des degrés $= 12 = 2 ×$ arêtes, donc 6 arêtes."
       }
     },
     {
@@ -392,14 +435,16 @@
       "q": {
         "en": "In a group of 5 people, everyone shakes hands with everyone else once. How many handshakes?",
         "ar": "في مجموعة من ٥ أشخاص، يصافح كل شخص الآخرين مرة واحدة. كم مصافحة؟",
-        "es": "En un grupo de 5 personas, todas se dan la mano entre sí una vez. ¿Cuántos apretones de manos hay?"
+        "es": "En un grupo de 5 personas, todas se dan la mano entre sí una vez. ¿Cuántos apretones de manos hay?",
+        "fr": "Dans un groupe de 5 personnes, chacun serre une fois la main de tous les autres. Combien y a-t-il de poignées de main ?"
       },
       "answer": 10,
       "tol": 0,
       "solution": {
         "en": "Each of 5 vertices has degree 4: $[[5 × 4|2]] = 10$ edges.",
         "ar": "لكل رأس من الخمسة درجة ٤: $[[5 × 4|2]] = 10$ أضلاع.",
-        "es": "Cada uno de los 5 vértices tiene grado 4: $[[5 × 4|2]] = 10$ aristas."
+        "es": "Cada uno de los 5 vértices tiene grado 4: $[[5 × 4|2]] = 10$ aristas.",
+        "fr": "Chacun des 5 sommets a un degré 4 : $[[5 × 4|2]] = 10$ arêtes."
       }
     },
     {
@@ -407,14 +452,16 @@
       "q": {
         "en": "A simple graph is a cycle on 6 vertices. What is the degree of each vertex?",
         "ar": "رسم بسيط يتكوّن من دورة تضمّ ٦ رؤوس. ما درجة كل رأس؟",
-        "es": "Un grafo simple es un ciclo de 6 vértices. ¿Cuál es el grado de cada vértice?"
+        "es": "Un grafo simple es un ciclo de 6 vértices. ¿Cuál es el grado de cada vértice?",
+        "fr": "Un graphe simple est un cycle à 6 sommets. Quel est le degré de chaque sommet ?"
       },
       "answer": 2,
       "tol": 0,
       "solution": {
         "en": "A vertex has one neighbour on each side of the cycle.",
         "ar": "لكل رأس جار على كل جهة من الدورة.",
-        "es": "Cada vértice tiene un vecino a cada lado del ciclo."
+        "es": "Cada vértice tiene un vecino a cada lado del ciclo.",
+        "fr": "Un sommet a un voisin de chaque côté du cycle."
       }
     },
     {
@@ -423,17 +470,20 @@
         {
           "en": "Graphs model anything made of connections.",
           "ar": "المخططات تنمذج أي شيء مكوّن من روابط.",
-          "es": "Los grafos modelan todo lo que está hecho de conexiones."
+          "es": "Los grafos modelan todo lo que está hecho de conexiones.",
+          "fr": "Les graphes modélisent tout ce qui est fait de liaisons."
         },
         {
           "en": "Sum of degrees = twice the number of edges.",
           "ar": "مجموع الدرجات = ضعف عدد الأضلاع.",
-          "es": "Suma de los grados = el doble del número de aristas."
+          "es": "Suma de los grados = el doble del número de aristas.",
+          "fr": "Somme des degrés = deux fois le nombre d’arêtes."
         },
         {
           "en": "Euler: every-edge-once walks need 0 or 2 odd vertices.",
           "ar": "أويلر: المرور بكل ضلع مرة واحدة يتطلب ٠ أو ٢ من الرؤوس الفردية.",
-          "es": "Euler: los recorridos que usan cada arista una vez necesitan 0 o 2 vértices impares."
+          "es": "Euler: los recorridos que usan cada arista una vez necesitan 0 o 2 vértices impares.",
+          "fr": "Euler : parcourir chaque arête une fois exige 0 ou 2 sommets impairs."
         }
       ]
     }
@@ -445,7 +495,8 @@
       "note": {
         "en": "vertices, edges and degrees",
         "ar": "الرؤوس والأضلاع والدرجات",
-        "es": "vértices, aristas y grados"
+        "es": "vértices, aristas y grados",
+        "fr": "sommets, arêtes et degrés"
       }
     },
     {
@@ -454,7 +505,8 @@
       "note": {
         "en": "the Königsberg bridges",
         "ar": "جسور كونيغسبرغ",
-        "es": "los puentes de Königsberg"
+        "es": "los puentes de Königsberg",
+        "fr": "les ponts de Königsberg"
       }
     },
     {
@@ -463,13 +515,15 @@
       "note": {
         "en": "interactive articles on networks and more",
         "ar": "مقالات تفاعلية عن الشبكات وغيرها",
-        "es": "artículos interactivos sobre redes y más"
+        "es": "artículos interactivos sobre redes y más",
+        "fr": "articles interactifs sur les réseaux et d’autres sujets"
       }
     }
   ],
   "definition": {
     "en": "In graph theory, a graph consists of vertices (objects) and edges (connections between them).",
     "ar": "في نظرية الرسوم البيانية، يتكوّن الرسم من رؤوس تمثّل الأشياء وحواف تمثّل الروابط بينها.",
-    "es": "En teoría de grafos, un grafo está formado por vértices (objetos) y aristas (conexiones entre ellos)."
+    "es": "En teoría de grafos, un grafo está formado por vértices (objetos) y aristas (conexiones entre ellos).",
+    "fr": "En théorie des graphes, un graphe est formé de sommets (des objets) et d’arêtes (les liaisons entre eux)."
   }
 }

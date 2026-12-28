@@ -12,28 +12,33 @@
   "title": {
     "en": "Optimization",
     "ar": "الأمثلية",
-    "es": "Optimización"
+    "es": "Optimización",
+    "fr": "Optimisation"
   },
   "question": {
     "en": "How do we find the best possible choice: the largest area, the lowest cost, the shortest path?",
     "ar": "كيف نجد أفضل اختيار ممكن: أكبر مساحة، أقل تكلفة، أقصر طريق؟",
-    "es": "¿Cómo hallamos la mejor opción posible: el área mayor, el costo menor, el camino más corto?"
+    "es": "¿Cómo hallamos la mejor opción posible: el área mayor, el costo menor, el camino más corto?",
+    "fr": "Comment trouver le meilleur choix possible : la plus grande aire, le coût le plus bas, le chemin le plus court ?"
   },
   "objectives": [
     {
       "en": "Set up a quantity to maximise or minimise.",
       "ar": "صياغة الكمية المراد جعلها عظمى أو صغرى.",
-      "es": "Plantear una cantidad que se quiere maximizar o minimizar."
+      "es": "Plantear una cantidad que se quiere maximizar o minimizar.",
+      "fr": "Exprimer une quantité à maximiser ou à minimiser."
     },
     {
       "en": "Use $f′(x) = 0$ to locate the best value.",
       "ar": "استخدام $f′(x) = 0$ لتحديد أفضل قيمة.",
-      "es": "Usar $f′(x) = 0$ para localizar el mejor valor."
+      "es": "Usar $f′(x) = 0$ para localizar el mejor valor.",
+      "fr": "Utiliser $f′(x) = 0$ pour repérer la meilleure valeur."
     },
     {
       "en": "Check endpoints and interpret the answer.",
       "ar": "فحص أطراف الفترة وتفسير الإجابة.",
-      "es": "Comprobar los extremos e interpretar la respuesta."
+      "es": "Comprobar los extremos e interpretar la respuesta.",
+      "fr": "Vérifier les extrémités et interpréter la réponse."
     }
   ],
   "blocks": [
@@ -42,7 +47,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -50,12 +56,14 @@
       "title": {
         "en": "The biggest garden",
         "ar": "أكبر حديقة",
-        "es": "El jardín más grande"
+        "es": "El jardín más grande",
+        "fr": "Le plus grand jardin"
       },
       "text": {
         "en": "You have 100 m of fence to make a rectangular garden. A long thin garden wastes fence; a square-ish one seems better. Which rectangle gives the most area?",
         "ar": "لديك ١٠٠ م من السياج لعمل حديقة مستطيلة. الحديقة الطويلة الضيقة تهدر السياج، والقريبة من المربع تبدو أفضل. أي مستطيل يعطي أكبر مساحة؟",
-        "es": "Tienes 100 m de cerca para hacer un jardín rectangular. Un jardín largo y estrecho desperdicia cerca; uno casi cuadrado parece mejor. ¿Qué rectángulo da la mayor área?"
+        "es": "Tienes 100 m de cerca para hacer un jardín rectangular. Un jardín largo y estrecho desperdicia cerca; uno casi cuadrado parece mejor. ¿Qué rectángulo da la mayor área?",
+        "fr": "Vous avez 100 m de clôture pour faire un jardin rectangulaire. Un jardin long et étroit gaspille de la clôture ; un jardin presque carré semble meilleur. Quel rectangle donne la plus grande aire ?"
       }
     },
     {
@@ -67,7 +75,8 @@
           "label": {
             "en": "Fence available",
             "ar": "طول السياج المتاح",
-            "es": "Cerca disponible"
+            "es": "Cerca disponible",
+            "fr": "Clôture disponible"
           },
           "value": "100 m"
         },
@@ -76,7 +85,8 @@
           "label": {
             "en": "Long, narrow garden",
             "ar": "حديقة طويلة وضيّقة",
-            "es": "Jardín largo y estrecho"
+            "es": "Jardín largo y estrecho",
+            "fr": "Jardin long et étroit"
           },
           "value": ""
         },
@@ -85,7 +95,8 @@
           "label": {
             "en": "Compare with a square",
             "ar": "قارنها بمربع",
-            "es": "Compara con un cuadrado"
+            "es": "Compara con un cuadrado",
+            "fr": "Comparer à un carré"
           },
           "value": ""
         }
@@ -93,7 +104,8 @@
       "caption": {
         "en": "Fence available (100 m), Long, narrow garden, Compare with a square.",
         "ar": "طول السياج المتاح (100 m)، حديقة طويلة وضيّقة، قارنها بمربع.",
-        "es": "Cerca disponible (100 m), Jardín largo y estrecho, Compara con un cuadrado."
+        "es": "Cerca disponible (100 m), Jardín largo y estrecho, Compara con un cuadrado.",
+        "fr": "Clôture disponible (100 m), jardin long et étroit, comparer à un carré."
       }
     },
     {
@@ -105,7 +117,8 @@
           "label": {
             "en": "width 5",
             "ar": "العرض ٥",
-            "es": "ancho 5"
+            "es": "ancho 5",
+            "fr": "largeur 5"
           },
           "value": 225
         },
@@ -113,7 +126,8 @@
           "label": {
             "en": "width 15",
             "ar": "العرض ١٥",
-            "es": "ancho 15"
+            "es": "ancho 15",
+            "fr": "largeur 15"
           },
           "value": 525
         },
@@ -121,7 +135,8 @@
           "label": {
             "en": "width 25",
             "ar": "العرض ٢٥",
-            "es": "ancho 25"
+            "es": "ancho 25",
+            "fr": "largeur 25"
           },
           "value": 625,
           "color": "#e11d48"
@@ -130,7 +145,8 @@
           "label": {
             "en": "width 35",
             "ar": "العرض ٣٥",
-            "es": "ancho 35"
+            "es": "ancho 35",
+            "fr": "largeur 35"
           },
           "value": 525
         },
@@ -138,7 +154,8 @@
           "label": {
             "en": "width 45",
             "ar": "العرض ٤٥",
-            "es": "ancho 45"
+            "es": "ancho 45",
+            "fr": "largeur 45"
           },
           "value": 225
         }
@@ -146,7 +163,8 @@
       "caption": {
         "en": "Garden area (m²): the square, width 25, wins.",
         "ar": "مساحة الحديقة (م²): المربع، بعرض ٢٥، هو الفائز.",
-        "es": "Área del jardín (m²): gana el cuadrado, de ancho 25."
+        "es": "Área del jardín (m²): gana el cuadrado, de ancho 25.",
+        "fr": "Aire du jardin (m²) : le carré, de largeur 25, l’emporte."
       }
     },
     {
@@ -155,7 +173,8 @@
         {
           "en": "Width (m)",
           "ar": "العرض (م)",
-          "es": "Ancho (m)"
+          "es": "Ancho (m)",
+          "fr": "Largeur (m)"
         },
         "5",
         "15",
@@ -169,7 +188,8 @@
           {
             "en": "Length (m)",
             "ar": "الطول (م)",
-            "es": "Largo (m)"
+            "es": "Largo (m)",
+            "fr": "Longueur (m)"
           },
           "45",
           "35",
@@ -182,7 +202,8 @@
           {
             "en": "Area (m²)",
             "ar": "المساحة (م²)",
-            "es": "Área (m²)"
+            "es": "Área (m²)",
+            "fr": "Aire (m²)"
           },
           "225",
           "525",
@@ -195,7 +216,8 @@
       "caption": {
         "en": "The area rises, peaks at width 25 (a square), then falls.",
         "ar": "المساحة تزداد، وتبلغ ذروتها عند العرض ٢٥ (مربع)، ثم تتناقص.",
-        "es": "El área sube, alcanza el máximo con ancho 25 (un cuadrado) y luego baja."
+        "es": "El área sube, alcanza el máximo con ancho 25 (un cuadrado) y luego baja.",
+        "fr": "L’aire augmente, atteint son maximum à la largeur 25 (un carré), puis diminue."
       }
     },
     {
@@ -203,7 +225,8 @@
       "text": {
         "en": "The table hints at the best width, but only checks a few values. With calculus we find it exactly: at the peak the graph is momentarily flat, so its slope (derivative) is zero. That idea solves design, business and engineering problems where we want the best possible choice.",
         "ar": "الجدول يلمّح إلى أفضل عرض، لكنه يفحص قيماً قليلة فقط. أما بحساب التفاضل فنجده بدقة: عند الذروة يكون المنحنى مستوياً للحظة، فيكون ميله (مشتقته) صفراً. وهذه الفكرة تحل مسائل التصميم والأعمال والهندسة حيث نريد أفضل اختيار ممكن.",
-        "es": "La tabla da una pista del mejor ancho, pero solo comprueba unos pocos valores. Con el cálculo lo hallamos con exactitud: en el máximo, la gráfica es momentáneamente horizontal, así que su pendiente (derivada) es cero. Esa idea resuelve problemas de diseño, negocios e ingeniería en los que queremos la mejor opción posible."
+        "es": "La tabla da una pista del mejor ancho, pero solo comprueba unos pocos valores. Con el cálculo lo hallamos con exactitud: en el máximo, la gráfica es momentáneamente horizontal, así que su pendiente (derivada) es cero. Esa idea resuelve problemas de diseño, negocios e ingeniería en los que queremos la mejor opción posible.",
+        "fr": "Le tableau suggère la meilleure largeur, mais ne teste que quelques valeurs. Le calcul différentiel la donne exactement : au maximum, le graphique est horizontal un instant, donc sa pente (la dérivée) est nulle. Cette idée résout des problèmes de conception, de commerce et d’ingénierie où l’on cherche le meilleur choix possible."
       }
     },
     {
@@ -211,7 +234,8 @@
       "text": {
         "en": "At the top of a hill, it is flat",
         "ar": "عند قمة التل يكون السطح مستوياً",
-        "es": "En la cima de una colina, el suelo es plano"
+        "es": "En la cima de una colina, el suelo es plano",
+        "fr": "Au sommet d’une colline, c’est plat"
       }
     },
     {
@@ -219,7 +243,8 @@
       "text": {
         "en": "Climbing a hill, the ground slopes up; going down, it slopes down. Right at the top, for an instant, it is flat. In the same way, a smooth function reaches its highest or lowest value where its slope, the derivative, is zero.",
         "ar": "عند صعود تل يكون الأرض مائلاً إلى الأعلى، وعند النزول مائلاً إلى الأسفل، وعند القمة تماماً يكون مستوياً للحظة. وبالطريقة نفسها تبلغ الدالة الملساء أعلى قيمها أو أدناها حيث يكون ميلها، أي مشتقتها، صفراً.",
-        "es": "Al subir una colina, el suelo se inclina hacia arriba; al bajar, hacia abajo. Justo en la cima, por un instante, es plano. Del mismo modo, una función suave alcanza su valor máximo o mínimo donde su pendiente, la derivada, es cero."
+        "es": "Al subir una colina, el suelo se inclina hacia arriba; al bajar, hacia abajo. Justo en la cima, por un instante, es plano. Del mismo modo, una función suave alcanza su valor máximo o mínimo donde su pendiente, la derivada, es cero.",
+        "fr": "Quand on monte une colline, le sol monte ; quand on redescend, il descend. Tout en haut, un instant, il est plat. De même, une fonction lisse atteint sa valeur la plus haute ou la plus basse là où sa pente, la dérivée, est nulle."
       }
     },
     {
@@ -231,7 +256,8 @@
       "text": {
         "en": "To optimise $f$ on an interval: find the critical points where $f′(x) = 0$ (or $f′$ is undefined), then compare $f$ at those points and at the endpoints. The largest is the maximum; the smallest is the minimum.",
         "ar": "لإيجاد القيمة المثلى للدالة $f$ على فترة: أوجد النقاط الحرجة حيث $f′(x) = 0$ (أو حيث $f′$ غير معرّفة)، ثم قارن قيم $f$ عندها وعند طرفي الفترة. الأكبر هو القيمة العظمى والأصغر هو القيمة الصغرى.",
-        "es": "Para optimizar $f$ en un intervalo: halla los puntos críticos donde $f′(x) = 0$ (o $f′$ no está definida) y compara $f$ en esos puntos y en los extremos. El mayor es el máximo; el menor, el mínimo."
+        "es": "Para optimizar $f$ en un intervalo: halla los puntos críticos donde $f′(x) = 0$ (o $f′$ no está definida) y compara $f$ en esos puntos y en los extremos. El mayor es el máximo; el menor, el mínimo.",
+        "fr": "Pour optimiser $f$ sur un intervalle : trouvez les points critiques où $f′(x) = 0$ (ou $f′$ n’est pas définie), puis comparez $f$ en ces points et aux extrémités. La plus grande valeur est le maximum ; la plus petite est le minimum."
       }
     },
     {
@@ -254,7 +280,8 @@
           "label": {
             "en": "area = x(10 − x)",
             "ar": "المساحة = x(10 − x)",
-            "es": "área = x(10 − x)"
+            "es": "área = x(10 − x)",
+            "fr": "aire = x(10 − x)"
           },
           "lx": 8.2
         },
@@ -271,14 +298,16 @@
           "label": {
             "en": "top: slope 0, a 5 × 5 square",
             "ar": "القمة: الميل 0، مربع 5 × 5",
-            "es": "cima: pendiente 0, un cuadrado de 5 × 5"
+            "es": "cima: pendiente 0, un cuadrado de 5 × 5",
+            "fr": "sommet : pente 0, un carré 5 × 5"
           }
         }
       ],
       "caption": {
         "en": "A rectangle with perimeter 20 has area $x(10 − x)$. At the best size the curve is flat (the derivative is 0): a square gives the most area.",
         "ar": "مستطيل محيطه 20 مساحته $x(10 − x)$. عند أفضل قياس يكون المنحنى مستوياً (المشتقة صفر): المربع يعطي أكبر مساحة.",
-        "es": "Un rectángulo de perímetro 20 tiene área $x(10 − x)$. En el mejor tamaño la curva es plana (la derivada es 0): un cuadrado da la mayor área."
+        "es": "Un rectángulo de perímetro 20 tiene área $x(10 − x)$. En el mejor tamaño la curva es plana (la derivada es 0): un cuadrado da la mayor área.",
+        "fr": "Un rectangle de périmètre 20 a pour aire $x(10 − x)$. À la meilleure taille, la courbe est horizontale (la dérivée est 0) : c’est un carré qui donne la plus grande aire."
       }
     },
     {
@@ -286,23 +315,27 @@
       "title": {
         "en": "The biggest field with 100 m of fence",
         "ar": "أكبر حقل بسياج طوله ١٠٠ متر",
-        "es": "El campo más grande con 100 m de cerca"
+        "es": "El campo más grande con 100 m de cerca",
+        "fr": "Le plus grand champ avec 100 m de clôture"
       },
       "steps": [
         {
           "en": "A rectangle with sides $x$ and $50 − x$ has area $A(x) = x(50 − x) = 50x − x^2$.",
           "ar": "مستطيل ضلعاه $x$ و $50 − x$ مساحته $A(x) = x(50 − x) = 50x − x^2$.",
-          "es": "Un rectángulo de lados $x$ y $50 − x$ tiene área $A(x) = x(50 − x) = 50x − x^2$."
+          "es": "Un rectángulo de lados $x$ y $50 − x$ tiene área $A(x) = x(50 − x) = 50x − x^2$.",
+          "fr": "Un rectangle de côtés $x$ et $50 − x$ a pour aire $A(x) = x(50 − x) = 50x − x^2$."
         },
         {
           "en": "$A′(x) = 50 − 2x = 0$ gives $x = 25$.",
           "ar": "$A′(x) = 50 − 2x = 0$ تعطي $x = 25$.",
-          "es": "$A′(x) = 50 − 2x = 0$ da $x = 25$."
+          "es": "$A′(x) = 50 − 2x = 0$ da $x = 25$.",
+          "fr": "$A′(x) = 50 − 2x = 0$ donne $x = 25$."
         },
         {
           "en": "The best shape is a 25 × 25 square, with area 625 m².",
           "ar": "أفضل شكل مربع ٢٥ × ٢٥ مساحته ٦٢٥ م².",
-          "es": "La mejor forma es un cuadrado de 25 × 25, con área de 625 m²."
+          "es": "La mejor forma es un cuadrado de 25 × 25, con área de 625 m².",
+          "fr": "La meilleure forme est un carré 25 × 25, d’aire 625 m²."
         }
       ],
       "stepDiagram": true
@@ -312,7 +345,8 @@
       "text": {
         "en": "If the derivative were positive at a point, moving a little to the right would increase $f$, so it could not be a maximum. If it were negative, moving left would increase $f$. So at an interior maximum or minimum the derivative must be exactly zero.",
         "ar": "لو كانت المشتقة موجبة عند نقطة، فإن التحرك قليلاً إلى اليمين يزيد $f$، فلا يمكن أن تكون قيمة عظمى. ولو كانت سالبة، فإن التحرك إلى اليسار يزيد $f$. لذا يجب أن تكون المشتقة صفراً تماماً عند القيمة العظمى أو الصغرى الداخلية.",
-        "es": "Si la derivada fuera positiva en un punto, moverse un poco a la derecha aumentaría $f$, así que no podría ser un máximo. Si fuera negativa, moverse a la izquierda aumentaría $f$. Por eso, en un máximo o mínimo interior la derivada debe ser exactamente cero."
+        "es": "Si la derivada fuera positiva en un punto, moverse un poco a la derecha aumentaría $f$, así que no podría ser un máximo. Si fuera negativa, moverse a la izquierda aumentaría $f$. Por eso, en un máximo o mínimo interior la derivada debe ser exactamente cero.",
+        "fr": "Si la dérivée était positive en un point, se déplacer un peu à droite augmenterait $f$, donc ce ne pourrait pas être un maximum. Si elle était négative, se déplacer à gauche augmenterait $f$. À un maximum ou un minimum intérieur, la dérivée, si elle existe, est donc exactement nulle."
       }
     },
     {
@@ -320,17 +354,20 @@
       "wrong": {
         "en": "Every point where $f′(x) = 0$ is a maximum.",
         "ar": "كل نقطة تكون عندها $f′(x) = 0$ هي قيمة عظمى.",
-        "es": "Todo punto donde $f′(x) = 0$ es un máximo."
+        "es": "Todo punto donde $f′(x) = 0$ es un máximo.",
+        "fr": "Tout point où $f′(x) = 0$ est un maximum."
       },
       "right": {
         "en": "It may be a maximum, a minimum, or neither (e.g. $x^3$ at 0).",
         "ar": "قد تكون عظمى أو صغرى أو لا هذه ولا تلك (مثل $x^3$ عند الصفر).",
-        "es": "Puede ser un máximo, un mínimo o ninguno (p. ej., $x^3$ en 0)."
+        "es": "Puede ser un máximo, un mínimo o ninguno (p. ej., $x^3$ en 0).",
+        "fr": "Ce peut être un maximum, un minimum, ou ni l’un ni l’autre (par ex. $x^3$ en 0)."
       },
       "why": {
         "en": "Check the sign of $f′$ on each side, or compare values, including endpoints.",
         "ar": "افحص إشارة $f′$ على جانبي النقطة، أو قارن القيم بما فيها أطراف الفترة.",
-        "es": "Comprueba el signo de $f′$ a cada lado o compara valores, incluidos los extremos."
+        "es": "Comprueba el signo de $f′$ a cada lado o compara valores, incluidos los extremos.",
+        "fr": "Vérifiez le signe de $f′$ de chaque côté, ou comparez les valeurs, extrémités comprises."
       }
     },
     {
@@ -340,36 +377,42 @@
           "title": {
             "en": "Packaging",
             "ar": "التغليف",
-            "es": "Envases"
+            "es": "Envases",
+            "fr": "Emballage"
           },
           "text": {
             "en": "Manufacturers choose can dimensions that use the least metal for a given volume.",
             "ar": "يختار المصنّعون أبعاد العلب التي تستهلك أقل قدر من المعدن لحجم معين.",
-            "es": "Los fabricantes eligen las dimensiones de las latas que usan menos metal para un volumen dado."
+            "es": "Los fabricantes eligen las dimensiones de las latas que usan menos metal para un volumen dado.",
+            "fr": "Les fabricants choisissent des dimensions de boîtes de conserve qui utilisent le moins de métal pour un volume donné."
           }
         },
         {
           "title": {
             "en": "Business",
             "ar": "الأعمال",
-            "es": "Negocios"
+            "es": "Negocios",
+            "fr": "Commerce"
           },
           "text": {
             "en": "Companies choose a price that maximises profit.",
             "ar": "تختار الشركات السعر الذي يجعل الربح أكبر ما يمكن.",
-            "es": "Las empresas eligen un precio que maximice la ganancia."
+            "es": "Las empresas eligen un precio que maximice la ganancia.",
+            "fr": "Les entreprises choisissent un prix qui maximise le bénéfice."
           }
         },
         {
           "title": {
             "en": "Artificial intelligence",
             "ar": "الذكاء الاصطناعي",
-            "es": "Inteligencia artificial"
+            "es": "Inteligencia artificial",
+            "fr": "Intelligence artificielle"
           },
           "text": {
             "en": "Training a model means minimising its error with derivatives (gradient descent).",
             "ar": "تدريب النموذج يعني جعل خطئه أصغر ما يمكن باستخدام المشتقات (الانحدار التدريجي).",
-            "es": "Entrenar un modelo significa minimizar su error con derivadas (descenso de gradiente)."
+            "es": "Entrenar un modelo significa minimizar su error con derivadas (descenso de gradiente).",
+            "fr": "Entraîner un modèle, c’est minimiser son erreur à l’aide de dérivées (descente de gradient)."
           }
         }
       ]
@@ -379,7 +422,8 @@
       "q": {
         "en": "Where does $f(x) = x^2 − 6x + 10$ have its minimum?",
         "ar": "أين تبلغ $f(x) = x^2 − 6x + 10$ قيمتها الصغرى؟",
-        "es": "¿Dónde tiene su mínimo $f(x) = x^2 − 6x + 10$?"
+        "es": "¿Dónde tiene su mínimo $f(x) = x^2 − 6x + 10$?",
+        "fr": "Où $f(x) = x^2 − 6x + 10$ atteint-elle son minimum ?"
       },
       "options": [
         "$x = 3$",
@@ -391,7 +435,8 @@
       "explain": {
         "en": "$f′(x) = 2x − 6 = 0$ at $x = 3$; the parabola opens upward, so it is a minimum.",
         "ar": "$f′(x) = 2x − 6 = 0$ عند $x = 3$، والقطع مفتوح إلى الأعلى فهي قيمة صغرى.",
-        "es": "$f′(x) = 2x − 6 = 0$ en $x = 3$; la parábola se abre hacia arriba, así que es un mínimo."
+        "es": "$f′(x) = 2x − 6 = 0$ en $x = 3$; la parábola se abre hacia arriba, así que es un mínimo.",
+        "fr": "$f′(x) = 2x − 6 = 0$ en $x = 3$ ; la parabole est tournée vers le haut, c’est donc un minimum."
       }
     },
     {
@@ -399,14 +444,16 @@
       "q": {
         "en": "Two positive numbers add to 20. What is the largest possible value of their product?",
         "ar": "عددان موجبان مجموعهما ٢٠. ما أكبر قيمة ممكنة لحاصل ضربهما؟",
-        "es": "Dos números positivos suman 20. ¿Cuál es el mayor valor posible de su producto?"
+        "es": "Dos números positivos suman 20. ¿Cuál es el mayor valor posible de su producto?",
+        "fr": "Deux nombres positifs ont pour somme 20. Quelle est la plus grande valeur possible de leur produit ?"
       },
       "answer": 100,
       "tol": 0,
       "solution": {
         "en": "$P = x(20 − x)$, $P′ = 20 − 2x = 0$ at $x = 10$, so $P = 100$.",
         "ar": "$P = x(20 − x)$، و $P′ = 20 − 2x = 0$ عند $x = 10$، إذن $P = 100$.",
-        "es": "$P = x(20 − x)$, $P′ = 20 − 2x = 0$ en $x = 10$, así que $P = 100$."
+        "es": "$P = x(20 − x)$, $P′ = 20 − 2x = 0$ en $x = 10$, así que $P = 100$.",
+        "fr": "$P = x(20 − x)$, $P′ = 20 − 2x = 0$ en $x = 10$, donc $P = 100$."
       }
     },
     {
@@ -414,14 +461,16 @@
       "q": {
         "en": "Find the x-value that maximizes $12x−2x²$ over all real numbers.",
         "ar": "أوجد قيمة x التي تعطي القيمة العظمى لـ $12x−2x²$ على الأعداد الحقيقية.",
-        "es": "Halla el valor de x que maximiza $12x−2x²$ entre todos los números reales."
+        "es": "Halla el valor de x que maximiza $12x−2x²$ entre todos los números reales.",
+        "fr": "Trouvez la valeur de x qui maximise $12x−2x²$ sur tous les nombres réels."
       },
       "answer": 3,
       "tol": 0,
       "solution": {
         "en": "The derivative is $12−4x$, zero at 3. The quadratic opens downward.",
         "ar": "المشتقة $12−4x$ وتنعدم عند ٣. والقطع المكافئ مفتوح إلى أسفل.",
-        "es": "La derivada es $12−4x$, que vale cero en 3. La cuadrática se abre hacia abajo."
+        "es": "La derivada es $12−4x$, que vale cero en 3. La cuadrática se abre hacia abajo.",
+        "fr": "La dérivée est $12−4x$, nulle en 3. La parabole est tournée vers le bas."
       }
     },
     {
@@ -430,17 +479,20 @@
         {
           "en": "Write the quantity as a function of one variable.",
           "ar": "اكتب الكمية دالةً في متغير واحد.",
-          "es": "Escribe la cantidad como función de una sola variable."
+          "es": "Escribe la cantidad como función de una sola variable.",
+          "fr": "Écrivez la quantité comme une fonction d’une seule variable."
         },
         {
           "en": "Best values occur where $f′ = 0$ or at endpoints.",
           "ar": "القيم المثلى تقع حيث $f′ = 0$ أو عند الأطراف.",
-          "es": "Los mejores valores están donde $f′ = 0$ o en los extremos."
+          "es": "Los mejores valores están donde $f′ = 0$ o en los extremos.",
+          "fr": "Les meilleures valeurs se trouvent là où $f′ = 0$ ou aux extrémités."
         },
         {
           "en": "Optimisation is everywhere: design, business, AI.",
           "ar": "الأمثلية في كل مكان: التصميم والأعمال والذكاء الاصطناعي.",
-          "es": "La optimización está en todas partes: diseño, negocios, IA."
+          "es": "La optimización está en todas partes: diseño, negocios, IA.",
+          "fr": "L’optimisation est partout : conception, commerce, IA."
         }
       ]
     }
@@ -452,7 +504,8 @@
       "note": {
         "en": "fences, boxes, costs and many worked problems",
         "ar": "الأسوار والصناديق والتكاليف ومسائل محلولة كثيرة",
-        "es": "cercas, cajas, costos y muchos problemas resueltos"
+        "es": "cercas, cajas, costos y muchos problemas resueltos",
+        "fr": "clôtures, boîtes, coûts et nombreux problèmes résolus"
       }
     },
     {
@@ -461,7 +514,8 @@
       "note": {
         "en": "optimization videos and practice",
         "ar": "فيديوهات وتمارين في الأمثلية",
-        "es": "videos y práctica de optimización"
+        "es": "videos y práctica de optimización",
+        "fr": "vidéos et exercices d’optimisation"
       }
     },
     {
@@ -470,7 +524,8 @@
       "note": {
         "en": "discovery-oriented calculus activities",
         "ar": "أنشطة تفاضل وتكامل قائمة على الاكتشاف",
-        "es": "actividades de cálculo orientadas al descubrimiento"
+        "es": "actividades de cálculo orientadas al descubrimiento",
+        "fr": "activités de calcul différentiel fondées sur la découverte"
       }
     },
     {
@@ -479,13 +534,15 @@
       "note": {
         "en": "interactive applets for calculus and vectors",
         "ar": "تطبيقات تفاعلية في التفاضل والمتجهات",
-        "es": "applets interactivos de cálculo y vectores"
+        "es": "applets interactivos de cálculo y vectores",
+        "fr": "applets interactives d’analyse et de vecteurs"
       }
     }
   ],
   "definition": {
     "en": "Optimization means finding the greatest or least value possible while respecting the conditions of a problem.",
     "ar": "الأمثلية تعني إيجاد أكبر أو أصغر قيمة ممكنة مع الالتزام بشروط المسألة.",
-    "es": "Optimizar significa hallar el mayor o el menor valor posible respetando las condiciones de un problema."
+    "es": "Optimizar significa hallar el mayor o el menor valor posible respetando las condiciones de un problema.",
+    "fr": "Optimiser, c’est trouver la plus grande ou la plus petite valeur possible en respectant les conditions d’un problème."
   }
 }

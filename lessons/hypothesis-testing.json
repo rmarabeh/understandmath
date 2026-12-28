@@ -4,12 +4,14 @@
   "title": {
     "en": "Hypothesis testing",
     "ar": "اختبار الفرضيات",
-    "es": "Prueba de hipótesis"
+    "es": "Prueba de hipótesis",
+    "fr": "Tests d’hypothèse"
   },
   "question": {
     "en": "How unusual is a result if the starting model is true?",
     "ar": "إلى أي مدى تكون النتيجة غير معتادة إذا صحّ النموذج المفترض؟",
-    "es": "¿Qué tan inusual es un resultado si el modelo de partida es cierto?"
+    "es": "¿Qué tan inusual es un resultado si el modelo de partida es cierto?",
+    "fr": "À quel point un résultat est-il inhabituel si le modèle de départ est vrai ?"
   },
   "prereq": [
     "probability",
@@ -26,12 +28,14 @@
     {
       "en": "A hypothesis test compares a statistic with its distribution under a null hypothesis. The p-value is the probability under that model of a result at least as extreme in the direction specified by the alternative.",
       "ar": "يقارن اختبار الفرضيات إحصاءً بتوزيعه في ظل فرضية العدم. والقيمة الاحتمالية هي احتمال نتيجة بهذه الدرجة من التطرّف أو أكثر في الاتجاه الذي تحدّده الفرضية البديلة وفق ذلك النموذج.",
-      "es": "Una prueba de hipótesis compara un estadístico con su distribución bajo una hipótesis nula. El valor p es la probabilidad, según ese modelo, de un resultado al menos igual de extremo en la dirección que indica la alternativa."
+      "es": "Una prueba de hipótesis compara un estadístico con su distribución bajo una hipótesis nula. El valor p es la probabilidad, según ese modelo, de un resultado al menos igual de extremo en la dirección que indica la alternativa.",
+      "fr": "Un test d’hypothèse compare une statistique à sa distribution sous une hypothèse nulle. La valeur p est la probabilité, selon ce modèle, d’un résultat au moins aussi extrême dans le sens indiqué par l’hypothèse alternative."
     },
     {
       "en": "Choose the statistic and alternative first when comparing two randomized versions of a page.",
       "ar": "حدّد الإحصاء والفرضية البديلة مسبقاً عند مقارنة نسختين من صفحة بتوزيع عشوائي.",
-      "es": "Elige primero el estadístico y la alternativa al comparar dos versiones aleatorizadas de una página."
+      "es": "Elige primero el estadístico y la alternativa al comparar dos versiones aleatorizadas de una página.",
+      "fr": "Choisissez d’abord la statistique et l’hypothèse alternative quand vous comparez deux versions d’une page attribuées au hasard."
     }
   ],
   "blocks": [
@@ -40,12 +44,14 @@
       "title": {
         "en": "Five coin tosses",
         "ar": "خمس رميات لقطعة نقدية",
-        "es": "Cinco lanzamientos de moneda"
+        "es": "Cinco lanzamientos de moneda",
+        "fr": "Cinq lancers d’une pièce"
       },
       "text": {
         "en": "A new coin lands heads five times in five tosses. Could a fair coin produce such a high count?",
         "ar": "ظهرت الصورة خمس مرات في خمس رميات لقطعة جديدة. هل يمكن لقطعة عادلة أن تعطي هذا العدد المرتفع؟",
-        "es": "Una moneda nueva sale cara cinco veces en cinco lanzamientos. ¿Podría una moneda equilibrada dar un recuento tan alto?"
+        "es": "Una moneda nueva sale cara cinco veces en cinco lanzamientos. ¿Podría una moneda equilibrada dar un recuento tan alto?",
+        "fr": "Une pièce neuve tombe cinq fois sur face en cinq lancers. Une pièce équilibrée pourrait-elle donner un nombre aussi élevé ?"
       }
     },
     {
@@ -93,7 +99,8 @@
       "caption": {
         "en": "For five fair tosses, the bars show the number of heads and its probability. A test for excess heads uses the upper tail.",
         "ar": "لخمس رميات عادلة تبيّن الأعمدة عدد مرات ظهور الصورة واحتماله. ويستخدم اختبار زيادة الصورة الذيل العلوي.",
-        "es": "Para cinco lanzamientos equilibrados, las barras muestran el número de caras y su probabilidad. Una prueba de exceso de caras usa la cola superior."
+        "es": "Para cinco lanzamientos equilibrados, las barras muestran el número de caras y su probabilidad. Una prueba de exceso de caras usa la cola superior.",
+        "fr": "Pour cinq lancers équilibrés, les barres montrent le nombre de faces et sa probabilité. Un test d’excès de faces utilise la queue supérieure."
       }
     },
     {
@@ -101,7 +108,8 @@
       "text": {
         "en": "A hypothesis test compares a statistic with its distribution under a null hypothesis. The p-value is the probability under that model of a result at least as extreme in the direction specified by the alternative.",
         "ar": "يقارن اختبار الفرضيات إحصاءً بتوزيعه في ظل فرضية العدم. والقيمة الاحتمالية هي احتمال نتيجة بهذه الدرجة من التطرّف أو أكثر في الاتجاه الذي تحدّده الفرضية البديلة وفق ذلك النموذج.",
-        "es": "Una prueba de hipótesis compara un estadístico con su distribución bajo una hipótesis nula. El valor p es la probabilidad, según ese modelo, de un resultado al menos igual de extremo en la dirección que indica la alternativa."
+        "es": "Una prueba de hipótesis compara un estadístico con su distribución bajo una hipótesis nula. El valor p es la probabilidad, según ese modelo, de un resultado al menos igual de extremo en la dirección que indica la alternativa.",
+        "fr": "Un test d’hypothèse compare une statistique à sa distribution sous une hypothèse nulle. La valeur p est la probabilité, selon ce modèle, d’un résultat au moins aussi extrême dans le sens indiqué par l’hypothèse alternative."
       }
     },
     {
@@ -109,7 +117,8 @@
       "text": {
         "en": "Specify the alternative before seeing the data. A one-sided test counts the tail named by the alternative. A two-sided test accounts for departures in either direction.",
         "ar": "حدّد الفرضية البديلة قبل رؤية البيانات. يعدّ الاختبار أحادي الطرف النتائج في الذيل الذي تسمّيه البديلة. ويراعي الاختبار ثنائي الطرف الانحرافات في الاتجاهين.",
-        "es": "Fija la alternativa antes de ver los datos. Una prueba unilateral cuenta la cola que nombra la alternativa. Una prueba bilateral tiene en cuenta las desviaciones en ambas direcciones."
+        "es": "Fija la alternativa antes de ver los datos. Una prueba unilateral cuenta la cola que nombra la alternativa. Una prueba bilateral tiene en cuenta las desviaciones en ambas direcciones.",
+        "fr": "Précisez l’hypothèse alternative avant de voir les données. Un test unilatéral compte la queue indiquée par l’hypothèse alternative. Un test bilatéral tient compte des écarts dans les deux sens."
       }
     },
     {
@@ -117,18 +126,21 @@
       "title": {
         "en": "A one-sided test",
         "ar": "اختبار أحادي الطرف",
-        "es": "Una prueba unilateral"
+        "es": "Una prueba unilateral",
+        "fr": "Un test unilatéral"
       },
       "steps": [
         {
           "en": "For excess heads, the only outcome as high as five heads is five heads. Under fairness it has probability $1/32=0.03125$.",
           "ar": "لزيادة الصورة، النتيجة الوحيدة التي لا تقل عن خمس صور هي خمس صور. احتمالها لقطعة عادلة $1/32=0.03125$.",
-          "es": "Para el exceso de caras, el único resultado tan alto como cinco caras es cinco caras. Con una moneda equilibrada, su probabilidad es $1/32=0.03125$."
+          "es": "Para el exceso de caras, el único resultado tan alto como cinco caras es cinco caras. Con una moneda equilibrada, su probabilidad es $1/32=0.03125$.",
+          "fr": "Pour un excès de faces, la seule issue aussi élevée que cinq faces est cinq faces. Si la pièce est équilibrée, sa probabilité est $1/32=0.03125$."
         },
         {
           "en": "At a pre-chosen 5% level, this is small enough to reject fairness in the one-sided test.",
           "ar": "عند مستوى ٥٪ محدّد مسبقاً، تكفي هذه القيمة لرفض العدالة في الاختبار أحادي الطرف.",
-          "es": "Con un nivel del 5% elegido de antemano, es lo bastante pequeña para rechazar que la moneda sea equilibrada en la prueba unilateral."
+          "es": "Con un nivel del 5% elegido de antemano, es lo bastante pequeña para rechazar que la moneda sea equilibrada en la prueba unilateral.",
+          "fr": "Au seuil de 5 % choisi à l’avance, c’est assez petit pour rejeter l’équilibre dans le test unilatéral."
         }
       ],
       "stepDiagram": true
@@ -138,18 +150,21 @@
       "title": {
         "en": "A two-sided test",
         "ar": "اختبار ثنائي الطرف",
-        "es": "Una prueba bilateral"
+        "es": "Una prueba bilateral",
+        "fr": "Un test bilatéral"
       },
       "steps": [
         {
           "en": "Count equally extreme outcomes in both directions, 0 heads and 5 heads.",
           "ar": "عدّ النتيجتين المتساويتين في التطرّف في الاتجاهين: صفر صور وخمس صور.",
-          "es": "Cuenta los resultados igual de extremos en ambas direcciones: 0 caras y 5 caras."
+          "es": "Cuenta los resultados igual de extremos en ambas direcciones: 0 caras y 5 caras.",
+          "fr": "Comptez les issues également extrêmes dans les deux sens, 0 face et 5 faces."
         },
         {
           "en": "Their combined probability is $2/32=0.0625$. At 5%, this test does not reject.",
           "ar": "احتمالهما معاً $2/32=0.0625$. عند مستوى ٥٪ لا يرفض هذا الاختبار فرضية العدم.",
-          "es": "Su probabilidad conjunta es $2/32=0.0625$. Al 5%, esta prueba no rechaza."
+          "es": "Su probabilidad conjunta es $2/32=0.0625$. Al 5%, esta prueba no rechaza.",
+          "fr": "Leur probabilité totale est $2/32=0.0625$. Au seuil de 5 %, ce test ne rejette pas."
         }
       ],
       "stepDiagram": true
@@ -159,17 +174,20 @@
       "wrong": {
         "en": "The p-value is the chance the null is true.",
         "ar": "القيمة الاحتمالية هي احتمال صحّة فرضية العدم.",
-        "es": "El valor p es la probabilidad de que la hipótesis nula sea cierta."
+        "es": "El valor p es la probabilidad de que la hipótesis nula sea cierta.",
+        "fr": "La valeur p est la probabilité que l’hypothèse nulle soit vraie."
       },
       "right": {
         "en": "The p-value assumes the null and measures how unusual the observed statistic is under that assumption.",
         "ar": "تفترض القيمة الاحتمالية صحّة فرضية العدم وتقيس مدى غرابة الإحصاء المرصود وفق ذلك الافتراض.",
-        "es": "El valor p supone cierta la hipótesis nula y mide lo inusual que es el estadístico observado bajo ese supuesto."
+        "es": "El valor p supone cierta la hipótesis nula y mide lo inusual que es el estadístico observado bajo ese supuesto.",
+        "fr": "La valeur p suppose l’hypothèse nulle vraie et mesure à quel point la statistique observée est inhabituelle sous cette hypothèse."
       },
       "why": {
         "en": "Specify the alternative before seeing the data. A one-sided test counts the tail named by the alternative. A two-sided test accounts for departures in either direction.",
         "ar": "حدّد الفرضية البديلة قبل رؤية البيانات. يعدّ الاختبار أحادي الطرف النتائج في الذيل الذي تسمّيه البديلة. ويراعي الاختبار ثنائي الطرف الانحرافات في الاتجاهين.",
-        "es": "Fija la alternativa antes de ver los datos. Una prueba unilateral cuenta la cola que nombra la alternativa. Una prueba bilateral tiene en cuenta las desviaciones en ambas direcciones."
+        "es": "Fija la alternativa antes de ver los datos. Una prueba unilateral cuenta la cola que nombra la alternativa. Una prueba bilateral tiene en cuenta las desviaciones en ambas direcciones.",
+        "fr": "Précisez l’hypothèse alternative avant de voir les données. Un test unilatéral compte la queue indiquée par l’hypothèse alternative. Un test bilatéral tient compte des écarts dans les deux sens."
       }
     },
     {
@@ -179,12 +197,14 @@
           "title": {
             "en": "A/B comparison",
             "ar": "مقارنة أ/ب",
-            "es": "Comparación A/B"
+            "es": "Comparación A/B",
+            "fr": "Comparaison A/B"
           },
           "text": {
             "en": "Choose the statistic and alternative first when comparing two randomized versions of a page.",
             "ar": "حدّد الإحصاء والفرضية البديلة مسبقاً عند مقارنة نسختين من صفحة بتوزيع عشوائي.",
-            "es": "Elige primero el estadístico y la alternativa al comparar dos versiones aleatorizadas de una página."
+            "es": "Elige primero el estadístico y la alternativa al comparar dos versiones aleatorizadas de una página.",
+            "fr": "Choisissez d’abord la statistique et l’hypothèse alternative quand vous comparez deux versions d’une page attribuées au hasard."
           }
         }
       ]
@@ -194,13 +214,15 @@
       "q": {
         "en": "Write the one-sided p-value for five heads in five tosses as a decimal.",
         "ar": "اكتب القيمة الاحتمالية أحادية الطرف لخمس صور في خمس رميات على صورة عدد عشري.",
-        "es": "Escribe como decimal el valor p unilateral para cinco caras en cinco lanzamientos."
+        "es": "Escribe como decimal el valor p unilateral para cinco caras en cinco lanzamientos.",
+        "fr": "Écrivez sous forme décimale la valeur p unilatérale pour cinq faces en cinq lancers."
       },
       "answer": 0.03125,
       "solution": {
         "en": "$1/32=0.03125$.",
         "ar": "$1/32=0.03125$.",
-        "es": "$1/32=0.03125$."
+        "es": "$1/32=0.03125$.",
+        "fr": "$1/32=0.03125$."
       },
       "tol": 0
     },
@@ -209,13 +231,15 @@
       "q": {
         "en": "Write the two-sided p-value for five heads in five tosses as a decimal.",
         "ar": "اكتب القيمة الاحتمالية ثنائية الطرف لخمس صور في خمس رميات على صورة عدد عشري.",
-        "es": "Escribe como decimal el valor p bilateral para cinco caras en cinco lanzamientos."
+        "es": "Escribe como decimal el valor p bilateral para cinco caras en cinco lanzamientos.",
+        "fr": "Écrivez sous forme décimale la valeur p bilatérale pour cinq faces en cinq lancers."
       },
       "answer": 0.0625,
       "solution": {
         "en": "$2/32=0.0625$.",
         "ar": "$2/32=0.0625$.",
-        "es": "$2/32=0.0625$."
+        "es": "$2/32=0.0625$.",
+        "fr": "$2/32=0.0625$."
       },
       "tol": 0
     },
@@ -224,28 +248,33 @@
       "q": {
         "en": "Why are both extremes included in the two-sided test?",
         "ar": "لماذا ندرج الطرفين في الاختبار ثنائي الطرف؟",
-        "es": "¿Por qué se incluyen ambos extremos en la prueba bilateral?"
+        "es": "¿Por qué se incluyen ambos extremos en la prueba bilateral?",
+        "fr": "Pourquoi le test bilatéral compte-t-il les deux extrêmes ?"
       },
       "explain": {
         "en": "The alternative allows a bias toward either side of the coin.",
         "ar": "تسمح الفرضية البديلة بانحياز لأيّ وجه من وجهي القطعة.",
-        "es": "La alternativa permite un sesgo hacia cualquiera de los lados de la moneda."
+        "es": "La alternativa permite un sesgo hacia cualquiera de los lados de la moneda.",
+        "fr": "L’hypothèse alternative permet un biais vers l’un ou l’autre côté de la pièce."
       },
       "options": [
         {
           "en": "Either direction is a departure from fairness.",
           "ar": "أيّ اتجاه يمثّل انحرافاً عن العدالة.",
-          "es": "Cualquiera de las dos direcciones se aparta del equilibrio."
+          "es": "Cualquiera de las dos direcciones se aparta del equilibrio.",
+          "fr": "Un écart dans un sens ou dans l’autre s’éloigne de l’équilibre."
         },
         {
           "en": "The same event is counted twice.",
           "ar": "نعدّ الحدث نفسه مرتين.",
-          "es": "El mismo suceso se cuenta dos veces."
+          "es": "El mismo suceso se cuenta dos veces.",
+          "fr": "Le même événement est compté deux fois."
         },
         {
           "en": "Only heads can support the alternative.",
           "ar": "الصورة وحدها قد تدعم البديلة.",
-          "es": "Solo las caras pueden apoyar la alternativa."
+          "es": "Solo las caras pueden apoyar la alternativa.",
+          "fr": "Seules les faces peuvent soutenir l’hypothèse alternative."
         }
       ],
       "answer": 0
@@ -256,12 +285,14 @@
         {
           "en": "A hypothesis test compares a statistic with its distribution under a null hypothesis. The p-value is the probability under that model of a result at least as extreme in the direction specified by the alternative.",
           "ar": "يقارن اختبار الفرضيات إحصاءً بتوزيعه في ظل فرضية العدم. والقيمة الاحتمالية هي احتمال نتيجة بهذه الدرجة من التطرّف أو أكثر في الاتجاه الذي تحدّده الفرضية البديلة وفق ذلك النموذج.",
-          "es": "Una prueba de hipótesis compara un estadístico con su distribución bajo una hipótesis nula. El valor p es la probabilidad, según ese modelo, de un resultado al menos igual de extremo en la dirección que indica la alternativa."
+          "es": "Una prueba de hipótesis compara un estadístico con su distribución bajo una hipótesis nula. El valor p es la probabilidad, según ese modelo, de un resultado al menos igual de extremo en la dirección que indica la alternativa.",
+          "fr": "Un test d’hypothèse compare une statistique à sa distribution sous une hypothèse nulle. La valeur p est la probabilité, selon ce modèle, d’un résultat au moins aussi extrême dans le sens indiqué par l’hypothèse alternative."
         },
         {
           "en": "The p-value assumes the null and measures how unusual the observed statistic is under that assumption.",
           "ar": "تفترض القيمة الاحتمالية صحّة فرضية العدم وتقيس مدى غرابة الإحصاء المرصود وفق ذلك الافتراض.",
-          "es": "El valor p supone cierta la hipótesis nula y mide lo inusual que es el estadístico observado bajo ese supuesto."
+          "es": "El valor p supone cierta la hipótesis nula y mide lo inusual que es el estadístico observado bajo ese supuesto.",
+          "fr": "La valeur p suppose l’hypothèse nulle vraie et mesure à quel point la statistique observée est inhabituelle sous cette hypothèse."
         }
       ]
     }
@@ -275,6 +306,7 @@
   "definition": {
     "en": "A hypothesis test compares a statistic with its distribution under a null hypothesis. The p-value is the probability under that model of a result at least as extreme in the direction specified by the alternative.",
     "ar": "يقارن اختبار الفرضيات إحصاءً بتوزيعه في ظل فرضية العدم. والقيمة الاحتمالية هي احتمال نتيجة بهذه الدرجة من التطرّف أو أكثر في الاتجاه الذي تحدّده الفرضية البديلة وفق ذلك النموذج.",
-    "es": "Una prueba de hipótesis compara un estadístico con su distribución bajo una hipótesis nula. El valor p es la probabilidad, según ese modelo, de un resultado al menos igual de extremo en la dirección que indica la alternativa."
+    "es": "Una prueba de hipótesis compara un estadístico con su distribución bajo una hipótesis nula. El valor p es la probabilidad, según ese modelo, de un resultado al menos igual de extremo en la dirección que indica la alternativa.",
+    "fr": "Un test d’hypothèse compare une statistique à sa distribution sous une hypothèse nulle. La valeur p est la probabilité, selon ce modèle, d’un résultat au moins aussi extrême dans le sens indiqué par l’hypothèse alternative."
   }
 }

@@ -73,8 +73,8 @@ function vGardenCircle(P) {
     <path d="M250 102 H322" stroke="var(--ink)" stroke-width="2"/>
     <circle cx="250" cy="102" r="4" fill="var(--ink)"/>` +
     vText(284, 94, '5 m', 'var(--ink)', 18) +
-    vText(471, 83, T('Fence ≈ 31.4 m', 'السياج ≈ ٣١٫٤ م', 'Cerca ≈ 31.4 m'), 'var(--predict-ink)', 19) +
-    vText(471, 126, T('Grass ≈ 78.5 m²', 'العشب ≈ ٧٨٫٥ م²', 'Césped ≈ 78.5 m²'), 'var(--ink)', 19);
+    vText(471, 83, T('Fence ≈ 31.4 m', 'السياج ≈ ٣١٫٤ م', 'Cerca ≈ 31.4 m', 'Clôture ≈ 31.4 m'), 'var(--predict-ink)', 19) +
+    vText(471, 126, T('Grass ≈ 78.5 m²', 'العشب ≈ ٧٨٫٥ م²', 'Césped ≈ 78.5 m²', 'Pelouse ≈ 78.5 m²'), 'var(--ink)', 19);
   return { h: 202, svg };
 }
 
@@ -109,11 +109,11 @@ function vLakeDistance() {
     ${vText(ax - 19, ay - 9, 'A', known, 23)}
     ${vText(bx + 15, cy + 22, 'B', known, 23)}
     ${vText(cx - 15, cy + 22, 'C', known, 23)}
-    ${vText(147, 162, T('300 m', '٣٠٠ م', '300 m'), known, 24)}
-    ${vText(260, 282, T('400 m', '٤٠٠ م', '400 m'), known, 24)}
+    ${vText(147, 162, T('300 m', '٣٠٠ م', '300 m', '300 m'), known, 24)}
+    ${vText(260, 282, T('400 m', '٤٠٠ م', '400 m', '400 m'), known, 24)}
     ${vText(195, 225, '50°', 'var(--predict-ink)', 22)}
     ${vText(378, 132, 'AB = ?', unknown, 25)}
-    ${vText(429, 91, T('Lake', 'البحيرة', 'Lago'), unknown, 24)}
+    ${vText(429, 91, T('Lake', 'البحيرة', 'Lago', 'Lac'), unknown, 24)}
   ` };
 }
 
@@ -137,8 +137,8 @@ function vBinaryDivisionLadder(b) {
     dividend = quotient;
   } while (dividend);
   const blue = 'var(--primary-text)', green = 'var(--predict-ink)';
-  let svg = vText(225, 35, L(T('Divide by 2 → quotient', 'القسمة على ٢ ← الناتج', 'Divide entre 2 → cociente')), blue, 25) +
-    vText(455, 35, L(T('Remainder', 'الباقي', 'Resto')), green, 25);
+  let svg = vText(225, 35, L(T('Divide by 2 → quotient', 'القسمة على ٢ ← الناتج', 'Divide entre 2 → cociente', 'Diviser par 2 → quotient')), blue, 25) +
+    vText(455, 35, L(T('Remainder', 'الباقي', 'Resto', 'Reste')), green, 25);
   rows.forEach(({ equation, remainder }, i) => {
     const y = 77 + i * 48;
     svg += `<path d="M115 ${y + 13} H518" stroke="var(--line)" stroke-width="2"/>` +
@@ -155,7 +155,7 @@ function vMeanDotPlot(b) {
   const x = value => 68 + value * 47;
   let svg = `<path d="M68 151 H585" stroke="var(--ink)" stroke-width="2"/>
     <path d="M${x(mean)} 43 V155" stroke="var(--predict-ink)" stroke-width="3" stroke-dasharray="7 6"/>` +
-    vText(x(mean), 29, `${L(T('Mean', 'المتوسط', 'Media'))} = ${fmt(mean)}`, 'var(--predict-ink)', 25);
+    vText(x(mean), 29, `${L(T('Mean', 'المتوسط', 'Media', 'Moyenne'))} = ${fmt(mean)}`, 'var(--predict-ink)', 25);
   for (let value = 0; value <= 10; value++) {
     svg += `<path d="M${x(value)} 147 v8" stroke="var(--ink)"/>` + vText(x(value), 180, value, 'var(--ink)', 21);
   }

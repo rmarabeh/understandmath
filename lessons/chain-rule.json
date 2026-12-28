@@ -4,12 +4,14 @@
   "title": {
     "en": "The chain rule",
     "ar": "قاعدة السلسلة",
-    "es": "La regla de la cadena"
+    "es": "La regla de la cadena",
+    "fr": "La règle de la chaîne"
   },
   "question": {
     "en": "How do two successive rates of change combine?",
     "ar": "كيف نجمع أثر معدّلَي تغيّر متتابعين؟",
-    "es": "¿Cómo se combinan dos tasas de cambio sucesivas?"
+    "es": "¿Cómo se combinan dos tasas de cambio sucesivas?",
+    "fr": "Comment deux taux de variation successifs se combinent-ils ?"
   },
   "prereq": [
     "derivatives",
@@ -24,12 +26,14 @@
     {
       "en": "The chain rule differentiates a composition. Multiply the outer derivative evaluated at the inner value by the inner derivative.",
       "ar": "تشتق قاعدة السلسلة دالة مركّبة. اضرب مشتقة الدالة الخارجية عند القيمة الداخلية في مشتقة الدالة الداخلية.",
-      "es": "La regla de la cadena deriva una composición. Multiplica la derivada exterior, evaluada en el valor interior, por la derivada interior."
+      "es": "La regla de la cadena deriva una composición. Multiplica la derivada exterior, evaluada en el valor interior, por la derivada interior.",
+      "fr": "La règle de la chaîne dérive une fonction composée. Multipliez la dérivée extérieure, évaluée en la valeur intérieure, par la dérivée intérieure."
     },
     {
       "en": "Chain rates when a measurement is converted and then used in another formula.",
       "ar": "اربط معدلات التغيّر عند تحويل قياس ثم استخدامه في صيغة أخرى.",
-      "es": "Encadena tasas cuando una medida se convierte y luego se usa en otra fórmula."
+      "es": "Encadena tasas cuando una medida se convierte y luego se usa en otra fórmula.",
+      "fr": "Enchaînez les taux quand une mesure est convertie puis utilisée dans une autre formule."
     }
   ],
   "blocks": [
@@ -38,12 +42,14 @@
       "title": {
         "en": "An expanding circle",
         "ar": "دائرة تتّسع",
-        "es": "Un círculo que se expande"
+        "es": "Un círculo que se expande",
+        "fr": "Un cercle qui s’agrandit"
       },
       "text": {
         "en": "A circle’s radius grows at 2 cm/s. When the radius is 3 cm, how quickly is the area growing?",
         "ar": "يزداد نصف قطر دائرة بمعدل ٢ سم/ث. عندما يكون نصف القطر ٣ سم، ما معدل زيادة المساحة؟",
-        "es": "El radio de un círculo crece a 2 cm/s. Cuando el radio es de 3 cm, ¿con qué rapidez crece el área?"
+        "es": "El radio de un círculo crece a 2 cm/s. Cuando el radio es de 3 cm, ¿con qué rapidez crece el área?",
+        "fr": "Le rayon d’un cercle augmente de 2 cm/s. Quand il vaut 3 cm, à quelle vitesse l’aire augmente-t-elle ?"
       }
     },
     {
@@ -76,7 +82,8 @@
       "caption": {
         "en": "Area grows faster per centimetre when the radius is larger.",
         "ar": "يزداد مقدار نمو المساحة لكل سنتيمتر عندما يكبر نصف القطر.",
-        "es": "El área crece más rápido por centímetro cuando el radio es mayor."
+        "es": "El área crece más rápido por centímetro cuando el radio es mayor.",
+        "fr": "L’aire augmente plus vite par centimètre quand le rayon est plus grand."
       }
     },
     {
@@ -84,7 +91,8 @@
       "text": {
         "en": "The chain rule differentiates a composition. Multiply the outer derivative evaluated at the inner value by the inner derivative.",
         "ar": "تشتق قاعدة السلسلة دالة مركّبة. اضرب مشتقة الدالة الخارجية عند القيمة الداخلية في مشتقة الدالة الداخلية.",
-        "es": "La regla de la cadena deriva una composición. Multiplica la derivada exterior, evaluada en el valor interior, por la derivada interior."
+        "es": "La regla de la cadena deriva una composición. Multiplica la derivada exterior, evaluada en el valor interior, por la derivada interior.",
+        "fr": "La règle de la chaîne dérive une fonction composée. Multipliez la dérivée extérieure, évaluée en la valeur intérieure, par la dérivée intérieure."
       }
     },
     {
@@ -92,7 +100,8 @@
       "text": {
         "en": "A small time step changes the radius by roughly radius rate times the step. The resulting area change is approximately area sensitivity times that change in radius. The units cancel from cm²/cm times cm/s to cm²/s.",
         "ar": "يزداد نصف القطر خلال زمن صغير بنحو معدل تغيّره مضروباً في الزمن. وتتغيّر المساحة بنحو حساسيتها لنصف القطر مضروبة في تلك الزيادة. تختصر الوحدات من سم²/سم في سم/ث إلى سم²/ث.",
-        "es": "Un pequeño intervalo de tiempo cambia el radio aproximadamente en la tasa del radio por ese intervalo. El cambio de área resultante es aproximadamente la sensibilidad del área por ese cambio del radio. Las unidades se cancelan: cm²/cm por cm/s da cm²/s."
+        "es": "Un pequeño intervalo de tiempo cambia el radio aproximadamente en la tasa del radio por ese intervalo. El cambio de área resultante es aproximadamente la sensibilidad del área por ese cambio del radio. Las unidades se cancelan: cm²/cm por cm/s da cm²/s.",
+        "fr": "Un petit pas de temps change le rayon d’environ la vitesse du rayon multipliée par ce pas. La variation d’aire est alors environ la sensibilité de l’aire multipliée par cette variation du rayon. Les unités se simplifient : cm²/cm fois cm/s donne cm²/s."
       }
     },
     {
@@ -104,25 +113,29 @@
       "title": {
         "en": "Area growth at radius 3",
         "ar": "نمو المساحة عند نصف القطر ٣",
-        "es": "Crecimiento del área con radio 3"
+        "es": "Crecimiento del área con radio 3",
+        "fr": "Croissance de l’aire au rayon 3"
       },
       "steps": [
         {
           "en": "For a circle $A=πr²$, so $dA/dr=2πr$. At $r=3$ cm, the area changes at $6π$ cm² per cm.",
           "ar": "مساحة الدائرة $A=πr²$، لذا $dA/dr=2πr$. عند $r=3$ سم، تتغيّر المساحة بمعدل $6π$ سم² لكل سم من تغيّر نصف القطر.",
-          "es": "Para un círculo, $A=πr²$, así que $dA/dr=2πr$. En $r=3$ cm, el área cambia a razón de $6π$ cm² por cm."
+          "es": "Para un círculo, $A=πr²$, así que $dA/dr=2πr$. En $r=3$ cm, el área cambia a razón de $6π$ cm² por cm.",
+          "fr": "Pour un cercle, $A=πr²$, donc $dA/dr=2πr$. En $r=3$ cm, l’aire varie de $6π$ cm² par cm."
         },
         {
           "en": "The chain rule gives $dA/dt=(dA/dr)(dr/dt)=6π×2=12π≈37.7$ cm²/s.",
           "ar": "بقاعدة السلسلة $dA/dt=(dA/dr)(dr/dt)=6π×2=12π≈37.7$ سم²/ث.",
-          "es": "La regla de la cadena da $dA/dt=(dA/dr)(dr/dt)=6π×2=12π≈37.7$ cm²/s."
+          "es": "La regla de la cadena da $dA/dt=(dA/dr)(dr/dt)=6π×2=12π≈37.7$ cm²/s.",
+          "fr": "La règle de la chaîne donne $dA/dt=(dA/dr)(dr/dt)=6π×2=12π≈37.7$ cm²/s."
         }
       ],
       "stepDiagram": true,
       "intro": {
         "en": "A circular patch grows at 2 cm/s in radius. How fast is its area growing when its radius is 3 cm?",
         "ar": "يزداد نصف قطر بقعة دائرية بمعدل ٢ سم/ث. ما معدل نمو مساحتها عندما يكون نصف قطرها ٣ سم؟",
-        "es": "El radio de una mancha circular crece a 2 cm/s. ¿Con qué rapidez crece su área cuando el radio es de 3 cm?"
+        "es": "El radio de una mancha circular crece a 2 cm/s. ¿Con qué rapidez crece su área cuando el radio es de 3 cm?",
+        "fr": "Une tache circulaire s’agrandit : son rayon augmente de 2 cm/s. À quelle vitesse son aire augmente-t-elle quand son rayon est de 3 cm ?"
       }
     },
     {
@@ -130,18 +143,21 @@
       "title": {
         "en": "Differentiate $(3x+1)^4$",
         "ar": "اشتق $(3x+1)^4$",
-        "es": "Deriva $(3x+1)^4$"
+        "es": "Deriva $(3x+1)^4$",
+        "fr": "Dériver $(3x+1)^4$"
       },
       "steps": [
         {
           "en": "The outside is a fourth power. Its derivative evaluated at the inside is $4(3x+1)^3$.",
           "ar": "الدالة الخارجية قوة رابعة. مشتقتها عند القيمة الداخلية هي $4(3x+1)^3$.",
-          "es": "Lo exterior es una cuarta potencia. Su derivada, evaluada en lo interior, es $4(3x+1)^3$."
+          "es": "Lo exterior es una cuarta potencia. Su derivada, evaluada en lo interior, es $4(3x+1)^3$.",
+          "fr": "L’extérieur est une puissance quatrième. Sa dérivée évaluée en l’intérieur est $4(3x+1)^3$."
         },
         {
           "en": "The inside has derivative 3, giving $12(3x+1)^3$.",
           "ar": "مشتقة الداخل ٣، فيكون الناتج $12(3x+1)^3$.",
-          "es": "Lo interior tiene derivada 3, lo que da $12(3x+1)^3$."
+          "es": "Lo interior tiene derivada 3, lo que da $12(3x+1)^3$.",
+          "fr": "L’intérieur a pour dérivée 3, ce qui donne $12(3x+1)^3$."
         }
       ],
       "stepDiagram": true
@@ -151,17 +167,20 @@
       "wrong": {
         "en": "The derivative of $(3x+1)^4$ is $4(3x+1)^3$.",
         "ar": "مشتقة $(3x+1)^4$ هي $4(3x+1)^3$.",
-        "es": "La derivada de $(3x+1)^4$ es $4(3x+1)^3$."
+        "es": "La derivada de $(3x+1)^4$ es $4(3x+1)^3$.",
+        "fr": "La dérivée de $(3x+1)^4$ est $4(3x+1)^3$."
       },
       "right": {
         "en": "Include the inner factor of 3.",
         "ar": "أدرج العامل الداخلي ٣.",
-        "es": "Incluye el factor interior, 3."
+        "es": "Incluye el factor interior, 3.",
+        "fr": "N’oubliez pas le facteur intérieur 3."
       },
       "why": {
         "en": "A small time step changes the radius by roughly radius rate times the step. The resulting area change is approximately area sensitivity times that change in radius. The units cancel from cm²/cm times cm/s to cm²/s.",
         "ar": "يزداد نصف القطر خلال زمن صغير بنحو معدل تغيّره مضروباً في الزمن. وتتغيّر المساحة بنحو حساسيتها لنصف القطر مضروبة في تلك الزيادة. تختصر الوحدات من سم²/سم في سم/ث إلى سم²/ث.",
-        "es": "Un pequeño intervalo de tiempo cambia el radio aproximadamente en la tasa del radio por ese intervalo. El cambio de área resultante es aproximadamente la sensibilidad del área por ese cambio del radio. Las unidades se cancelan: cm²/cm por cm/s da cm²/s."
+        "es": "Un pequeño intervalo de tiempo cambia el radio aproximadamente en la tasa del radio por ese intervalo. El cambio de área resultante es aproximadamente la sensibilidad del área por ese cambio del radio. Las unidades se cancelan: cm²/cm por cm/s da cm²/s.",
+        "fr": "Un petit pas de temps change le rayon d’environ la vitesse du rayon multipliée par ce pas. La variation d’aire est alors environ la sensibilité de l’aire multipliée par cette variation du rayon. Les unités se simplifient : cm²/cm fois cm/s donne cm²/s."
       }
     },
     {
@@ -171,12 +190,14 @@
           "title": {
             "en": "Unit conversions",
             "ar": "تحويل الوحدات",
-            "es": "Conversión de unidades"
+            "es": "Conversión de unidades",
+            "fr": "Conversions d’unités"
           },
           "text": {
             "en": "Chain rates when a measurement is converted and then used in another formula.",
             "ar": "اربط معدلات التغيّر عند تحويل قياس ثم استخدامه في صيغة أخرى.",
-            "es": "Encadena tasas cuando una medida se convierte y luego se usa en otra fórmula."
+            "es": "Encadena tasas cuando una medida se convierte y luego se usa en otra fórmula.",
+            "fr": "Enchaînez les taux quand une mesure est convertie puis utilisée dans une autre formule."
           }
         }
       ]
@@ -186,13 +207,15 @@
       "q": {
         "en": "Differentiate $(2x+1)^2$ at $x=1$.",
         "ar": "أوجد مشتقة $(2x+1)^2$ عند $x=1$.",
-        "es": "Deriva $(2x+1)^2$ en $x=1$."
+        "es": "Deriva $(2x+1)^2$ en $x=1$.",
+        "fr": "Dérivez $(2x+1)^2$ en $x=1$."
       },
       "answer": 12,
       "solution": {
         "en": "$2(3)×2=12$.",
         "ar": "$2(3)×2=12$.",
-        "es": "$2(3)×2=12$."
+        "es": "$2(3)×2=12$.",
+        "fr": "$2(3)×2=12$."
       },
       "tol": 0
     },
@@ -201,13 +224,15 @@
       "q": {
         "en": "If $g′(2)=5$ and $f′(g(2))=3$, find the composite derivative at 2.",
         "ar": "إذا كان $g′(2)=5$ و$f′(g(2))=3$، فأوجد مشتقة التركيب عند ٢.",
-        "es": "Si $g′(2)=5$ y $f′(g(2))=3$, halla la derivada de la compuesta en 2."
+        "es": "Si $g′(2)=5$ y $f′(g(2))=3$, halla la derivada de la compuesta en 2.",
+        "fr": "Si $g′(2)=5$ et $f′(g(2))=3$, trouvez la dérivée de la composée en 2."
       },
       "answer": 15,
       "solution": {
         "en": "The product of rates is $3×5=15$.",
         "ar": "حاصل ضرب المعدلين $3×5=15$.",
-        "es": "El producto de las tasas es $3×5=15$."
+        "es": "El producto de las tasas es $3×5=15$.",
+        "fr": "Le produit des taux est $3×5=15$."
       },
       "tol": 0
     },
@@ -216,12 +241,14 @@
       "q": {
         "en": "Where do you evaluate the outer derivative?",
         "ar": "أين تقيّم مشتقة الدالة الخارجية؟",
-        "es": "¿Dónde se evalúa la derivada exterior?"
+        "es": "¿Dónde se evalúa la derivada exterior?",
+        "fr": "Où évalue-t-on la dérivée extérieure ?"
       },
       "explain": {
         "en": "The outer function receives the output of the inner function.",
         "ar": "تستقبل الدالة الخارجية ناتج الدالة الداخلية.",
-        "es": "La función exterior recibe la salida de la función interior."
+        "es": "La función exterior recibe la salida de la función interior.",
+        "fr": "La fonction extérieure reçoit la sortie de la fonction intérieure."
       },
       "options": [
         "$g(x)$",
@@ -236,12 +263,14 @@
         {
           "en": "The chain rule differentiates a composition. Multiply the outer derivative evaluated at the inner value by the inner derivative.",
           "ar": "تشتق قاعدة السلسلة دالة مركّبة. اضرب مشتقة الدالة الخارجية عند القيمة الداخلية في مشتقة الدالة الداخلية.",
-          "es": "La regla de la cadena deriva una composición. Multiplica la derivada exterior, evaluada en el valor interior, por la derivada interior."
+          "es": "La regla de la cadena deriva una composición. Multiplica la derivada exterior, evaluada en el valor interior, por la derivada interior.",
+          "fr": "La règle de la chaîne dérive une fonction composée. Multipliez la dérivée extérieure, évaluée en la valeur intérieure, par la dérivée intérieure."
         },
         {
           "en": "Include the inner factor of 3.",
           "ar": "أدرج العامل الداخلي ٣.",
-          "es": "Incluye el factor interior, 3."
+          "es": "Incluye el factor interior, 3.",
+          "fr": "N’oubliez pas le facteur intérieur 3."
         }
       ]
     }
@@ -255,6 +284,7 @@
   "definition": {
     "en": "The chain rule differentiates a composition. Multiply the outer derivative evaluated at the inner value by the inner derivative.",
     "ar": "تشتق قاعدة السلسلة دالة مركّبة. اضرب مشتقة الدالة الخارجية عند القيمة الداخلية في مشتقة الدالة الداخلية.",
-    "es": "La regla de la cadena deriva una composición. Multiplica la derivada exterior, evaluada en el valor interior, por la derivada interior."
+    "es": "La regla de la cadena deriva una composición. Multiplica la derivada exterior, evaluada en el valor interior, por la derivada interior.",
+    "fr": "La règle de la chaîne dérive une fonction composée. Multipliez la dérivée extérieure, évaluée en la valeur intérieure, par la dérivée intérieure."
   }
 }

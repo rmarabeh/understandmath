@@ -13,18 +13,21 @@
   "title": {
     "en": "Graphing inequalities in two variables",
     "ar": "تمثيل المتباينات بمتغيرين",
-    "es": "Gráficas de desigualdades en dos variables"
+    "es": "Gráficas de desigualdades en dos variables",
+    "fr": "Représenter des inéquations à deux variables"
   },
   "question": {
     "en": "How can a shaded region show all the choices that fit a budget?",
     "ar": "كيف تبيّن منطقة مظلّلة كل الخيارات التي تناسب الميزانية؟",
-    "es": "¿Cómo puede una región sombreada mostrar todas las opciones que caben en un presupuesto?"
+    "es": "¿Cómo puede una región sombreada mostrar todas las opciones que caben en un presupuesto?",
+    "fr": "Comment une région colorée peut-elle montrer tous les choix qui respectent un budget ?"
   },
   "objectives": [
     {
       "en": "Test a point and tell whether the boundary belongs to the solution.",
       "ar": "اختبر نقطة وحدّد ما إذا كان الحد جزءاً من الحل.",
-      "es": "Probar un punto y decir si la frontera pertenece a la solución."
+      "es": "Probar un punto y decir si la frontera pertenece a la solución.",
+      "fr": "Tester un point et dire si la frontière fait partie de la solution."
     }
   ],
   "blocks": [
@@ -33,12 +36,14 @@
       "title": {
         "en": "A six-hour workshop",
         "ar": "ورشة مدتها ست ساعات",
-        "es": "Un taller de seis horas"
+        "es": "Un taller de seis horas",
+        "fr": "Un atelier de six heures"
       },
       "text": {
         "en": "A workshop can use up to six hours, split between building ($x$) and painting ($y$). Both times must be nonnegative, and the total must satisfy $x+y≤6$.",
         "ar": "يمكن أن تستغرق الورشة ست ساعات كحد أقصى، موزّعة بين البناء ($x$) والطلاء ($y$). الزمنان غير سالبين ويحقق مجموعهما $x+y≤6$.",
-        "es": "Un taller puede usar hasta seis horas, repartidas entre construir ($x$) y pintar ($y$). Ambos tiempos deben ser no negativos y el total debe cumplir $x+y≤6$."
+        "es": "Un taller puede usar hasta seis horas, repartidas entre construir ($x$) y pintar ($y$). Ambos tiempos deben ser no negativos y el total debe cumplir $x+y≤6$.",
+        "fr": "Un atelier dispose de six heures au plus, réparties entre construction ($x$) et peinture ($y$). Les deux durées sont positives ou nulles, et le total doit vérifier $x+y≤6$."
       }
     },
     {
@@ -50,7 +55,8 @@
           "label": {
             "en": "Hours building",
             "ar": "ساعات البناء",
-            "es": "Horas construyendo"
+            "es": "Horas construyendo",
+            "fr": "Heures de construction"
           },
           "value": "x"
         },
@@ -59,7 +65,8 @@
           "label": {
             "en": "Hours painting",
             "ar": "ساعات الطلاء",
-            "es": "Horas pintando"
+            "es": "Horas pintando",
+            "fr": "Heures de peinture"
           },
           "value": "y"
         },
@@ -68,7 +75,8 @@
           "label": {
             "en": "At most six hours total",
             "ar": "ست ساعات على الأكثر",
-            "es": "Seis horas en total como máximo"
+            "es": "Seis horas en total como máximo",
+            "fr": "Six heures au plus en tout"
           },
           "value": "x + y ≤ 6"
         }
@@ -76,7 +84,8 @@
       "caption": {
         "en": "Hours building (x), Hours painting (y), At most six hours total (x + y ≤ 6).",
         "ar": "ساعات البناء (x)، ساعات الطلاء (y)، ست ساعات على الأكثر (x + y ≤ 6).",
-        "es": "Horas construyendo (x), Horas pintando (y), Seis horas en total como máximo (x + y ≤ 6)."
+        "es": "Horas construyendo (x), Horas pintando (y), Seis horas en total como máximo (x + y ≤ 6).",
+        "fr": "Heures de construction (x), heures de peinture (y), six heures au plus en tout (x + y ≤ 6)."
       }
     },
     {
@@ -123,7 +132,8 @@
       "caption": {
         "en": "All feasible points are in the shaded triangle, including its edges. (2, 1) fits. (4, 4) takes eight hours.",
         "ar": "تقع كل النقاط الممكنة داخل المثلث المظلّل أو على حوافه. النقطة (2, 1) مناسبة، أما (4, 4) فتحتاج إلى ثماني ساعات.",
-        "es": "Todos los puntos posibles están en el triángulo sombreado, incluidos sus bordes. (2, 1) cabe. (4, 4) requiere ocho horas."
+        "es": "Todos los puntos posibles están en el triángulo sombreado, incluidos sus bordes. (2, 1) cabe. (4, 4) requiere ocho horas.",
+        "fr": "Tous les points possibles sont dans le triangle coloré, bords compris. (2, 1) convient. (4, 4) demande huit heures."
       }
     },
     {
@@ -131,7 +141,8 @@
       "text": {
         "en": "Draw the equality line first. Keep it solid for $≤$ or $≥$ because equality is allowed. Use a dashed line for $<$ or $>$. Test a point away from the line to decide which side you shade.",
         "ar": "ارسم مستقيم المساواة أولاً. اجعله متصلاً مع $≤$ أو $≥$ لأن المساواة مسموحة، ومتقطعاً مع $<$ أو $>$. اختبر نقطة خارج المستقيم لاختيار الجهة التي تظلّلها.",
-        "es": "Dibuja primero la recta de la igualdad. Hazla continua para $≤$ o $≥$, porque la igualdad se permite. Usa una línea discontinua para $<$ o $>$. Prueba un punto fuera de la recta para decidir qué lado sombreas."
+        "es": "Dibuja primero la recta de la igualdad. Hazla continua para $≤$ o $≥$, porque la igualdad se permite. Usa una línea discontinua para $<$ o $>$. Prueba un punto fuera de la recta para decidir qué lado sombreas.",
+        "fr": "Tracez d’abord la droite d’égalité. Gardez-la pleine pour $≤$ ou $≥$, car l’égalité est permise. Utilisez des pointillés pour $<$ ou $>$. Testez un point hors de la droite pour décider quel côté colorer."
       }
     },
     {
@@ -139,18 +150,21 @@
       "title": {
         "en": "Read the situation",
         "ar": "اقرأ الموقف",
-        "es": "Lee la situación"
+        "es": "Lee la situación",
+        "fr": "Lire la situation"
       },
       "steps": [
         {
           "en": "If each train ticket costs 3 and each bus ticket costs 2, a budget of 12 means $3x+2y≤12$.",
           "ar": "إذا كان سعر تذكرة القطار ٣ والحافلة ٢، فميزانية ١٢ تعطي $3x+2y≤12$.",
-          "es": "Si cada boleto de tren cuesta 3 y cada boleto de autobús cuesta 2, un presupuesto de 12 significa $3x+2y≤12$."
+          "es": "Si cada boleto de tren cuesta 3 y cada boleto de autobús cuesta 2, un presupuesto de 12 significa $3x+2y≤12$.",
+          "fr": "Si chaque billet de train coûte 3 et chaque billet de bus 2, un budget de 12 signifie $3x+2y≤12$."
         },
         {
           "en": "Along the equality line the budget is used exactly. Moving to one side lowers the total, while moving to the other raises it.",
           "ar": "على مستقيم المساواة تُستهلك الميزانية تماماً. الانتقال إلى إحدى جهتيه يخفض المجموع والانتقال إلى الجهة الأخرى يرفعه.",
-          "es": "Sobre la recta de la igualdad se gasta exactamente el presupuesto. Moverse hacia un lado baja el total y hacia el otro lo sube."
+          "es": "Sobre la recta de la igualdad se gasta exactamente el presupuesto. Moverse hacia un lado baja el total y hacia el otro lo sube.",
+          "fr": "Sur la droite d’égalité, le budget est utilisé exactement. Se déplacer d’un côté diminue le total, de l’autre il augmente."
         }
       ],
       "stepDiagram": true
@@ -160,7 +174,8 @@
       "text": {
         "en": "Along the equality line the budget is used exactly. Moving to one side lowers the total, while moving to the other raises it.",
         "ar": "على مستقيم المساواة تُستهلك الميزانية تماماً. الانتقال إلى إحدى جهتيه يخفض المجموع والانتقال إلى الجهة الأخرى يرفعه.",
-        "es": "Sobre la recta de la igualdad se gasta exactamente el presupuesto. Moverse hacia un lado baja el total y hacia el otro lo sube."
+        "es": "Sobre la recta de la igualdad se gasta exactamente el presupuesto. Moverse hacia un lado baja el total y hacia el otro lo sube.",
+        "fr": "Sur la droite d’égalité, le budget est utilisé exactement. Se déplacer d’un côté diminue le total, de l’autre il augmente."
       }
     },
     {
@@ -168,18 +183,21 @@
       "title": {
         "en": "Test the travel budget",
         "ar": "اختبر ميزانية السفر",
-        "es": "Comprueba el presupuesto de viaje"
+        "es": "Comprueba el presupuesto de viaje",
+        "fr": "Tester le budget de voyage"
       },
       "steps": [
         {
           "en": "For $(2,3)$ the cost is $3×2+2×3=12$, so this point is on the included boundary.",
           "ar": "عند $(2,3)$ تكون التكلفة $3×2+2×3=12$، فتقع النقطة على الحد المشمول.",
-          "es": "Para $(2,3)$ el costo es $3×2+2×3=12$, así que este punto está en la frontera incluida."
+          "es": "Para $(2,3)$ el costo es $3×2+2×3=12$, así que este punto está en la frontera incluida.",
+          "fr": "Pour $(2,3)$, le coût est $3×2+2×3=12$ : ce point est sur la frontière, qui est comprise."
         },
         {
           "en": "For $(3,2)$ the cost is 13, so it lies outside.",
           "ar": "عند $(3,2)$ تكون التكلفة ١٣، فتقع النقطة خارج منطقة الحل.",
-          "es": "Para $(3,2)$ el costo es 13, así que queda fuera."
+          "es": "Para $(3,2)$ el costo es 13, así que queda fuera.",
+          "fr": "Pour $(3,2)$, le coût est 13 : il est donc à l’extérieur."
         }
       ],
       "stepDiagram": true
@@ -189,17 +207,20 @@
       "wrong": {
         "en": "A dashed boundary includes equality.",
         "ar": "الحد المتقطّع يشمل المساواة.",
-        "es": "Una frontera discontinua incluye la igualdad."
+        "es": "Una frontera discontinua incluye la igualdad.",
+        "fr": "Une frontière en pointillés comprend l’égalité."
       },
       "right": {
         "en": "Use a solid line for $≤$ or $≥$ and a dashed line for a strict inequality.",
         "ar": "استخدم خطاً متصلاً مع $≤$ أو $≥$ وخطاً متقطّعاً مع المتباينة الصارمة.",
-        "es": "Usa una línea continua para $≤$ o $≥$ y una discontinua para una desigualdad estricta."
+        "es": "Usa una línea continua para $≤$ o $≥$ y una discontinua para una desigualdad estricta.",
+        "fr": "Utilisez un trait plein pour $≤$ ou $≥$ et des pointillés pour une inégalité stricte."
       },
       "why": {
         "en": "Along the equality line the budget is used exactly. Moving to one side lowers the total, while moving to the other raises it.",
         "ar": "على مستقيم المساواة تُستهلك الميزانية تماماً. الانتقال إلى إحدى جهتيه يخفض المجموع والانتقال إلى الجهة الأخرى يرفعه.",
-        "es": "Sobre la recta de la igualdad se gasta exactamente el presupuesto. Moverse hacia un lado baja el total y hacia el otro lo sube."
+        "es": "Sobre la recta de la igualdad se gasta exactamente el presupuesto. Moverse hacia un lado baja el total y hacia el otro lo sube.",
+        "fr": "Sur la droite d’égalité, le budget est utilisé exactement. Se déplacer d’un côté diminue le total, de l’autre il augmente."
       }
     },
     {
@@ -209,12 +230,14 @@
           "title": {
             "en": "Travel budget",
             "ar": "ميزانية سفر",
-            "es": "Presupuesto de viaje"
+            "es": "Presupuesto de viaje",
+            "fr": "Budget de voyage"
           },
           "text": {
             "en": "If each train ticket costs 3 and each bus ticket costs 2, a budget of 12 means $3x+2y≤12$.",
             "ar": "إذا كان سعر تذكرة القطار ٣ والحافلة ٢، فميزانية ١٢ تعطي $3x+2y≤12$.",
-            "es": "Si cada boleto de tren cuesta 3 y cada boleto de autobús cuesta 2, un presupuesto de 12 significa $3x+2y≤12$."
+            "es": "Si cada boleto de tren cuesta 3 y cada boleto de autobús cuesta 2, un presupuesto de 12 significa $3x+2y≤12$.",
+            "fr": "Si chaque billet de train coûte 3 et chaque billet de bus 2, un budget de 12 signifie $3x+2y≤12$."
           }
         }
       ]
@@ -224,7 +247,8 @@
       "q": {
         "en": "Which pair is allowed by $x+y<6$?",
         "ar": "أيّ زوج يحقق $x+y<6$؟",
-        "es": "¿Qué par permite $x+y<6$?"
+        "es": "¿Qué par permite $x+y<6$?",
+        "fr": "Quel couple est permis par $x+y<6$ ?"
       },
       "options": [
         "$(2,3)$",
@@ -236,7 +260,8 @@
       "explain": {
         "en": "$2+3=5<6$. The point $(2,4)$ is on the boundary and is excluded by the strict inequality.",
         "ar": "$2+3=5<6$. تقع النقطة $(2,4)$ على الحد، والمتباينة الصارمة لا تشملها.",
-        "es": "$2+3=5<6$. El punto $(2,4)$ está en la frontera y la desigualdad estricta lo excluye."
+        "es": "$2+3=5<6$. El punto $(2,4)$ está en la frontera y la desigualdad estricta lo excluye.",
+        "fr": "$2+3=5<6$. Le point $(2,4)$ est sur la frontière, exclue par l’inégalité stricte."
       }
     },
     {
@@ -244,28 +269,33 @@
       "q": {
         "en": "Why is $(2,4)$ excluded from $x+y<6$?",
         "ar": "لماذا لا تحقق $(2,4)$ المتباينة $x+y<6$؟",
-        "es": "¿Por qué se excluye $(2,4)$ de $x+y<6$?"
+        "es": "¿Por qué se excluye $(2,4)$ de $x+y<6$?",
+        "fr": "Pourquoi $(2,4)$ est-il exclu de $x+y<6$ ?"
       },
       "explain": {
         "en": "The sum equals the boundary value 6.",
         "ar": "المجموع يساوي القيمة الحدّية ٦.",
-        "es": "La suma es igual al valor de la frontera, 6."
+        "es": "La suma es igual al valor de la frontera, 6.",
+        "fr": "La somme est égale à la valeur frontière 6."
       },
       "options": [
         {
           "en": "The inequality is strict and $2+4=6$.",
           "ar": "المتباينة صارمة و$2+4=6$.",
-          "es": "La desigualdad es estricta y $2+4=6$."
+          "es": "La desigualdad es estricta y $2+4=6$.",
+          "fr": "L’inégalité est stricte et $2+4=6$."
         },
         {
           "en": "Both coordinates are positive.",
           "ar": "الإحداثيان موجبان.",
-          "es": "Ambas coordenadas son positivas."
+          "es": "Ambas coordenadas son positivas.",
+          "fr": "Les deux coordonnées sont positives."
         },
         {
           "en": "The x-coordinate is too large on its own.",
           "ar": "الإحداثي السيني وحده كبير جداً.",
-          "es": "La coordenada x es demasiado grande por sí sola."
+          "es": "La coordenada x es demasiado grande por sí sola.",
+          "fr": "L’abscisse est à elle seule trop grande."
         }
       ],
       "answer": 0
@@ -275,13 +305,15 @@
       "q": {
         "en": "For whole tickets with $3x+2y≤12$, if $x=2$, find the maximum $y$.",
         "ar": "للتذاكر الصحيحة مع $3x+2y≤12$، إذا كان $x=2$ فأوجد أكبر قيمة لـ $y$.",
-        "es": "Para boletos enteros con $3x+2y≤12$, si $x=2$, halla el máximo $y$."
+        "es": "Para boletos enteros con $3x+2y≤12$, si $x=2$, halla el máximo $y$.",
+        "fr": "Pour des nombres entiers de billets avec $3x+2y≤12$, si $x=2$, trouvez le plus grand $y$."
       },
       "answer": 3,
       "solution": {
         "en": "The remaining budget is 6, enough for three bus tickets.",
         "ar": "بقيت ٦ وحدات من الميزانية تكفي لثلاث تذاكر حافلة.",
-        "es": "El presupuesto restante es 6, suficiente para tres boletos de autobús."
+        "es": "El presupuesto restante es 6, suficiente para tres boletos de autobús.",
+        "fr": "Le budget restant est 6, assez pour trois billets de bus."
       },
       "tol": 0
     },
@@ -291,12 +323,14 @@
         {
           "en": "Along the equality line the budget is used exactly. Moving to one side lowers the total, while moving to the other raises it.",
           "ar": "على مستقيم المساواة تُستهلك الميزانية تماماً. الانتقال إلى إحدى جهتيه يخفض المجموع والانتقال إلى الجهة الأخرى يرفعه.",
-          "es": "Sobre la recta de la igualdad se gasta exactamente el presupuesto. Moverse hacia un lado baja el total y hacia el otro lo sube."
+          "es": "Sobre la recta de la igualdad se gasta exactamente el presupuesto. Moverse hacia un lado baja el total y hacia el otro lo sube.",
+          "fr": "Sur la droite d’égalité, le budget est utilisé exactement. Se déplacer d’un côté diminue le total, de l’autre il augmente."
         },
         {
           "en": "Use a solid line for $≤$ or $≥$ and a dashed line for a strict inequality.",
           "ar": "استخدم خطاً متصلاً مع $≤$ أو $≥$ وخطاً متقطّعاً مع المتباينة الصارمة.",
-          "es": "Usa una línea continua para $≤$ o $≥$ y una discontinua para una desigualdad estricta."
+          "es": "Usa una línea continua para $≤$ o $≥$ y una discontinua para una desigualdad estricta.",
+          "fr": "Utilisez un trait plein pour $≤$ ou $≥$ et des pointillés pour une inégalité stricte."
         }
       ]
     }
@@ -308,13 +342,15 @@
       "note": {
         "en": "Graph linear inequalities",
         "ar": "تمثيل المتباينات الخطية",
-        "es": "Representación de desigualdades lineales"
+        "es": "Representación de desigualdades lineales",
+        "fr": "Représenter des inéquations linéaires"
       }
     }
   ],
   "definition": {
     "en": "Graphing an inequality means showing all points that make the comparison true. For two variables, the solution can cover a region, and a strict inequality excludes points where the two sides are equal.",
     "ar": "رسم المتباينة يعني إظهار كل النقاط التي تحقّق المقارنة. ومع متغيّرين قد يغطي الحل منطقة، والمتباينة الصارمة تستثني النقاط التي يتساوى عندها الطرفان.",
-    "es": "Representar una desigualdad significa mostrar todos los puntos que hacen cierta la comparación. Con dos variables, la solución puede cubrir una región, y una desigualdad estricta excluye los puntos donde los dos lados son iguales."
+    "es": "Representar una desigualdad significa mostrar todos los puntos que hacen cierta la comparación. Con dos variables, la solución puede cubrir una región, y una desigualdad estricta excluye los puntos donde los dos lados son iguales.",
+    "fr": "Représenter une inéquation, c’est montrer tous les points qui la rendent vraie. Avec deux variables, la solution peut couvrir une région, et une inégalité stricte exclut les points où les deux membres sont égaux."
   }
 }

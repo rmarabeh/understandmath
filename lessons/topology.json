@@ -12,28 +12,33 @@
   "title": {
     "en": "Topology",
     "ar": "الطوبولوجيا",
-    "es": "Topología"
+    "es": "Topología",
+    "fr": "Topologie"
   },
   "question": {
     "en": "Why do mathematicians say a coffee mug and a doughnut are the same shape?",
     "ar": "لماذا يقول الرياضيون إن كوب القهوة والكعكة المثقوبة لهما الشكل نفسه؟",
-    "es": "¿Por qué se dice en matemáticas que una taza y una rosquilla tienen la misma forma?"
+    "es": "¿Por qué se dice en matemáticas que una taza y una rosquilla tienen la misma forma?",
+    "fr": "Pourquoi les mathématiciens disent-ils qu’une tasse à café et un donut ont la même forme ?"
   },
   "objectives": [
     {
       "en": "Understand properties that survive stretching and bending.",
       "ar": "فهم الخصائص التي تبقى بعد المدّ والثني.",
-      "es": "Entender las propiedades que sobreviven al estirar y doblar."
+      "es": "Entender las propiedades que sobreviven al estirar y doblar.",
+      "fr": "Comprendre les propriétés qui résistent à l’étirement et à la flexion."
     },
     {
       "en": "Count holes and use Euler's formula $V − E + F = 2$.",
       "ar": "عدّ الثقوب واستخدام صيغة أويلر $V − E + F = 2$.",
-      "es": "Contar agujeros y usar la fórmula de Euler $V − E + F = 2$."
+      "es": "Contar agujeros y usar la fórmula de Euler $V − E + F = 2$.",
+      "fr": "Compter les trous et utiliser la formule d’Euler $V − E + F = 2$."
     },
     {
       "en": "Meet surfaces such as the Möbius strip.",
       "ar": "التعرّف على سطوح مثل شريط موبيوس.",
-      "es": "Conocer superficies como la cinta de Möbius."
+      "es": "Conocer superficies como la cinta de Möbius.",
+      "fr": "Découvrir des surfaces comme le ruban de Möbius."
     }
   ],
   "blocks": [
@@ -42,7 +47,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -50,12 +56,14 @@
       "title": {
         "en": "A metro map",
         "ar": "خريطة المترو",
-        "es": "Un plano del metro"
+        "es": "Un plano del metro",
+        "fr": "Un plan de métro"
       },
       "text": {
         "en": "A metro map is wildly wrong about distances and directions: stations are evenly spaced and lines are straight or at neat angles. Yet it is perfect for travelling, because it keeps the one thing you need: **which stations connect to which**.",
         "ar": "خريطة المترو خاطئة تماماً في المسافات والاتجاهات: المحطات متباعدة بالتساوي والخطوط مستقيمة أو بزوايا منتظمة. ومع ذلك فهي مثالية للتنقل، لأنها تحافظ على الشيء الوحيد الذي تحتاج إليه: **أي المحطات متصلة بأيها**.",
-        "es": "Un plano del metro es totalmente inexacto en distancias y direcciones: las estaciones están espaciadas por igual y las líneas son rectas o forman ángulos limpios. Sin embargo, es perfecto para viajar, porque conserva lo único que necesitas: **qué estaciones se conectan con cuáles**."
+        "es": "Un plano del metro es totalmente inexacto en distancias y direcciones: las estaciones están espaciadas por igual y las líneas son rectas o forman ángulos limpios. Sin embargo, es perfecto para viajar, porque conserva lo único que necesitas: **qué estaciones se conectan con cuáles**.",
+        "fr": "Un plan de métro est complètement faux pour les distances et les directions : les stations sont régulièrement espacées et les lignes sont droites ou forment des angles nets. Il est pourtant parfait pour voyager, car il garde la seule chose utile : **quelles stations sont reliées entre elles**."
       }
     },
     {
@@ -64,7 +72,8 @@
       "caption": {
         "en": "The two drawings show the same route. A, B, C and D keep their order and connections even when the line bends and the distances change.",
         "ar": "يوضّح الرسمان المسار نفسه. تحافظ المحطات A وB وC وD على ترتيبها والروابط بينها رغم انحناء الخط وتغيّر المسافات.",
-        "es": "Los dos dibujos muestran la misma ruta. A, B, C y D mantienen su orden y sus conexiones aunque la línea se doble y las distancias cambien."
+        "es": "Los dos dibujos muestran la misma ruta. A, B, C y D mantienen su orden y sus conexiones aunque la línea se doble y las distancias cambien.",
+        "fr": "Les deux dessins montrent le même trajet. A, B, C et D gardent leur ordre et leurs liaisons même quand la ligne se courbe et que les distances changent."
       }
     },
     {
@@ -73,12 +82,14 @@
         {
           "en": "Property",
           "ar": "الخاصية",
-          "es": "Propiedad"
+          "es": "Propiedad",
+          "fr": "Propriété"
         },
         {
           "en": "Kept on a metro map?",
           "ar": "محفوظة في خريطة المترو؟",
-          "es": "¿Se conserva en un plano del metro?"
+          "es": "¿Se conserva en un plano del metro?",
+          "fr": "Conservée sur un plan de métro ?"
         }
       ],
       "rows": [
@@ -86,7 +97,8 @@
           {
             "en": "distances",
             "ar": "المسافات",
-            "es": "distancias"
+            "es": "distancias",
+            "fr": "distances"
           },
           "✗"
         ],
@@ -94,7 +106,8 @@
           {
             "en": "angles and shapes",
             "ar": "الزوايا والأشكال",
-            "es": "ángulos y formas"
+            "es": "ángulos y formas",
+            "fr": "angles et formes"
           },
           "✗"
         ],
@@ -102,7 +115,8 @@
           {
             "en": "order of stations on a line",
             "ar": "ترتيب المحطات على الخط",
-            "es": "orden de las estaciones en una línea"
+            "es": "orden de las estaciones en una línea",
+            "fr": "ordre des stations sur une ligne"
           },
           "✓"
         ],
@@ -110,7 +124,8 @@
           {
             "en": "which lines meet",
             "ar": "أي الخطوط تلتقي",
-            "es": "qué líneas se cruzan"
+            "es": "qué líneas se cruzan",
+            "fr": "quelles lignes se croisent"
           },
           "✓"
         ],
@@ -118,7 +133,8 @@
           {
             "en": "loops in the network",
             "ar": "الحلقات في الشبكة",
-            "es": "circuitos de la red"
+            "es": "circuitos de la red",
+            "fr": "boucles du réseau"
           },
           "✓"
         ]
@@ -126,7 +142,8 @@
       "caption": {
         "en": "Topology studies exactly the properties in the last three rows.",
         "ar": "الطوبولوجيا تدرس بالضبط الخصائص في الصفوف الثلاثة الأخيرة.",
-        "es": "La topología estudia exactamente las propiedades de las tres últimas filas."
+        "es": "La topología estudia exactamente las propiedades de las tres últimas filas.",
+        "fr": "La topologie étudie exactement les propriétés des trois dernières lignes."
       }
     },
     {
@@ -134,7 +151,8 @@
       "text": {
         "en": "**Topology** is geometry without measurement: it studies what survives stretching and bending, such as connections, holes and loops. That is why a mug and a doughnut count as the same shape: each has exactly one hole.",
         "ar": "**الطوبولوجيا** هندسة بلا قياس: تدرس ما يبقى بعد المدّ والثني، مثل الروابط والثقوب والحلقات. ولهذا يُعد الكوب والكعكة المثقوبة شكلاً واحداً: لكل منهما ثقب واحد بالضبط.",
-        "es": "La **topología** es geometría sin medidas: estudia lo que sobrevive al estirar y doblar, como las conexiones, los agujeros y los circuitos. Por eso una taza y una rosquilla cuentan como la misma forma: cada una tiene exactamente un agujero."
+        "es": "La **topología** es geometría sin medidas: estudia lo que sobrevive al estirar y doblar, como las conexiones, los agujeros y los circuitos. Por eso una taza y una rosquilla cuentan como la misma forma: cada una tiene exactamente un agujero.",
+        "fr": "La **topologie** est une géométrie sans mesure : elle étudie ce qui résiste à l’étirement et à la flexion, comme les liaisons, les trous et les boucles. C’est pourquoi une tasse et un donut ont la même forme : chacun a exactement un trou."
       }
     },
     {
@@ -146,7 +164,8 @@
           "label": {
             "en": "cube 8 − 12 + 6",
             "ar": "المكعب ٨ − ١٢ + ٦",
-            "es": "cubo 8 − 12 + 6"
+            "es": "cubo 8 − 12 + 6",
+            "fr": "cube 8 − 12 + 6"
           },
           "value": 2
         },
@@ -154,7 +173,8 @@
           "label": {
             "en": "tetrahedron 4 − 6 + 4",
             "ar": "رباعي الأوجه ٤ − ٦ + ٤",
-            "es": "tetraedro 4 − 6 + 4"
+            "es": "tetraedro 4 − 6 + 4",
+            "fr": "tétraèdre 4 − 6 + 4"
           },
           "value": 2
         },
@@ -162,7 +182,8 @@
           "label": {
             "en": "icosahedron 12 − 30 + 20",
             "ar": "عشروني الوجوه ١٢ − ٣٠ + ٢٠",
-            "es": "icosaedro 12 − 30 + 20"
+            "es": "icosaedro 12 − 30 + 20",
+            "fr": "icosaèdre 12 − 30 + 20"
           },
           "value": 2
         }
@@ -170,7 +191,8 @@
       "caption": {
         "en": "Different shapes, same answer: V − E + F = 2.",
         "ar": "أشكال مختلفة والإجابة نفسها: V − E + F = 2.",
-        "es": "Formas distintas, misma respuesta: V − E + F = 2."
+        "es": "Formas distintas, misma respuesta: V − E + F = 2.",
+        "fr": "Des formes différentes, la même réponse : V − E + F = 2."
       }
     },
     {
@@ -178,7 +200,8 @@
       "text": {
         "en": "Geometry made of rubber",
         "ar": "هندسة من المطاط",
-        "es": "Geometría de goma"
+        "es": "Geometría de goma",
+        "fr": "Une géométrie en caoutchouc"
       }
     },
     {
@@ -186,7 +209,8 @@
       "text": {
         "en": "Imagine shapes made of soft clay. You may stretch, squash and bend them, but not tear or glue. A mug can be squashed into a doughnut: both have exactly one hole (the handle). A ball cannot, because it has none. **Topology** studies what stays the same under such deformations.",
         "ar": "تخيّل أشكالاً مصنوعة من صلصال طري. يمكنك مدّها وضغطها وثنيها، لكن دون تمزيق أو لصق. يمكن تشكيل الكوب ليصبح كعكة مثقوبة: لكليهما ثقب واحد بالضبط (المقبض). أما الكرة فلا، لأنه لا ثقب فيها. و**الطوبولوجيا** تدرس ما يبقى ثابتاً تحت هذه التشوهات.",
-        "es": "Imagina figuras de arcilla blanda. Puedes estirarlas, aplastarlas y doblarlas, pero no rasgarlas ni pegarlas. Una taza se puede transformar en una rosquilla: ambas tienen exactamente un agujero (el del asa). Una pelota no puede, porque no tiene ninguno. La **topología** estudia lo que no cambia con esas deformaciones."
+        "es": "Imagina figuras de arcilla blanda. Puedes estirarlas, aplastarlas y doblarlas, pero no rasgarlas ni pegarlas. Una taza se puede transformar en una rosquilla: ambas tienen exactamente un agujero (el del asa). Una pelota no puede, porque no tiene ninguno. La **topología** estudia lo que no cambia con esas deformaciones.",
+        "fr": "Imaginez des formes en pâte à modeler. Vous pouvez les étirer, les écraser et les plier, mais ni les déchirer ni les coller. Une tasse peut être transformée en donut : toutes deux ont exactement un trou (l’anse). Une boule, non, car elle n’en a aucun. La **topologie** étudie ce qui ne change pas sous de telles déformations."
       }
     },
     {
@@ -194,7 +218,8 @@
       "text": {
         "en": "Two shapes are topologically equivalent (homeomorphic) if one can be continuously deformed into the other. Properties like the number of holes and connectedness are **topological invariants**.",
         "ar": "يكون الشكلان متكافئين طوبولوجياً إذا أمكن تشويه أحدهما باستمرار ليصبح الآخر. والخصائص مثل عدد الثقوب والاتصال **لا متغيرات طوبولوجية**.",
-        "es": "Dos figuras son topológicamente equivalentes (homeomorfas) si una se puede deformar de manera continua en la otra. Propiedades como el número de agujeros y la conexión son **invariantes topológicos**."
+        "es": "Dos figuras son topológicamente equivalentes (homeomorfas) si una se puede deformar de manera continua en la otra. Propiedades como el número de agujeros y la conexión son **invariantes topológicos**.",
+        "fr": "Deux formes sont topologiquement équivalentes (homéomorphes) si l’on peut passer continûment de l’une à l’autre dans les deux sens. Des propriétés comme le nombre de trous et la connexité sont des **invariants topologiques**."
       }
     },
     {
@@ -241,17 +266,20 @@
       "note": {
         "en": "stretch and bend",
         "ar": "مدّ وثنِ",
-        "es": "estirar y doblar"
+        "es": "estirar y doblar",
+        "fr": "étirer et plier"
       },
       "note2": {
         "en": "no tearing, no gluing",
         "ar": "دون تمزيق ولا لصق",
-        "es": "sin rasgar ni pegar"
+        "es": "sin rasgar ni pegar",
+        "fr": "sans déchirer ni coller"
       },
       "caption": {
         "en": "Topology keeps only what survives stretching: neighbours stay neighbours even when lengths and angles change.",
         "ar": "الطوبولوجيا تحتفظ فقط بما يبقى بعد المدّ: الجيران يبقون جيراناً حتى لو تغيرت الأطوال والزوايا.",
-        "es": "La topología conserva solo lo que sobrevive al estirar: los vecinos siguen siendo vecinos aunque cambien las longitudes y los ángulos."
+        "es": "La topología conserva solo lo que sobrevive al estirar: los vecinos siguen siendo vecinos aunque cambien las longitudes y los ángulos.",
+        "fr": "La topologie ne garde que ce qui résiste à l’étirement : les voisins restent voisins même quand les longueurs et les angles changent."
       }
     },
     {
@@ -259,7 +287,8 @@
       "tex": {
         "en": "V − E + F = 2   (any convex polyhedron)",
         "ar": "V − E + F = 2   (any convex polyhedron)",
-        "es": "V − E + F = 2   (cualquier poliedro convexo)"
+        "es": "V − E + F = 2   (cualquier poliedro convexo)",
+        "fr": "V − E + F = 2   (tout polyèdre convexe)"
       }
     },
     {
@@ -267,7 +296,8 @@
       "text": {
         "en": "Count vertices, edges and faces of a cube: $8 − 12 + 6 = 2$. A tetrahedron: $4 − 6 + 4 = 2$. Any shape you can inflate into a ball gives 2, whatever its geometry, because the count does not change under stretching. A surface with one hole, like a doughnut, gives 0 instead.",
         "ar": "اعدد رؤوس المكعب وأحرفه وأوجهه: $8 − 12 + 6 = 2$. ورباعي الأوجه: $4 − 6 + 4 = 2$. أي شكل يمكن نفخه ليصبح كرة يعطي ٢ مهما كانت هندسته، لأن العدّ لا يتغير بالمدّ. أما السطح الذي فيه ثقب واحد مثل الكعكة المثقوبة فيعطي صفراً.",
-        "es": "Cuenta los vértices, aristas y caras de un cubo: $8 − 12 + 6 = 2$. De un tetraedro: $4 − 6 + 4 = 2$. Cualquier figura que puedas inflar hasta formar una pelota da 2, sea cual sea su geometría, porque el recuento no cambia al estirar. En cambio, una superficie con un agujero, como una rosquilla, da 0."
+        "es": "Cuenta los vértices, aristas y caras de un cubo: $8 − 12 + 6 = 2$. De un tetraedro: $4 − 6 + 4 = 2$. Cualquier figura que puedas inflar hasta formar una pelota da 2, sea cual sea su geometría, porque el recuento no cambia al estirar. En cambio, una superficie con un agujero, como una rosquilla, da 0.",
+        "fr": "Comptez les sommets ($V$), les arêtes ($E$) et les faces ($F$) d’un cube : $8 − 12 + 6 = 2$. D’un tétraèdre : $4 − 6 + 4 = 2$. Toute forme que l’on peut gonfler en boule donne 2, quelle que soit sa géométrie, car l’étirement ne change pas le compte. Une surface avec un trou, comme un donut, donne 0."
       }
     },
     {
@@ -275,23 +305,27 @@
       "title": {
         "en": "A Möbius strip",
         "ar": "شريط موبيوس",
-        "es": "Una cinta de Möbius"
+        "es": "Una cinta de Möbius",
+        "fr": "Un ruban de Möbius"
       },
       "steps": [
         {
           "en": "Take a paper strip, give it a half twist and tape the ends.",
           "ar": "خذ شريطاً من الورق، وأعطه نصف لفّة، ثم ألصق طرفيه.",
-          "es": "Toma una tira de papel, dale media vuelta y pega los extremos."
+          "es": "Toma una tira de papel, dale media vuelta y pega los extremos.",
+          "fr": "Prenez une bande de papier, donnez-lui un demi-tour de torsion et collez les extrémités."
         },
         {
           "en": "Draw a line along the middle. Without lifting the pen, you can pass through both faces of the original flat paper and return to the starting point.",
           "ar": "ارسم خطًا في منتصف الشريط. دون رفع القلم، يمكنك المرور على وجهي الورقة قبل لصقها ثم العودة إلى نقطة البداية.",
-          "es": "Dibuja una línea por el centro. Sin levantar el lápiz, puedes pasar por las dos caras del papel plano original y volver al punto de partida."
+          "es": "Dibuja una línea por el centro. Sin levantar el lápiz, puedes pasar por las dos caras del papel plano original y volver al punto de partida.",
+          "fr": "Tracez une ligne au milieu. Sans lever le stylo, vous passez par les deux faces du papier plat de départ et revenez au point de départ."
         },
         {
           "en": "Cut along the middle line. The strip remains in one piece and makes a loop twice as long.",
           "ar": "اقطع على طول خط المنتصف. يبقى الشريط قطعةً واحدة ويصبح حلقةً طولها ضعف الطول الأصلي.",
-          "es": "Corta por la línea central. La tira sigue siendo una sola pieza y forma un lazo el doble de largo."
+          "es": "Corta por la línea central. La tira sigue siendo una sola pieza y forma un lazo el doble de largo.",
+          "fr": "Coupez le long de la ligne du milieu. Le ruban reste d’un seul tenant et forme une boucle deux fois plus longue."
         }
       ],
       "stepDiagram": true
@@ -302,7 +336,8 @@
       "caption": {
         "en": "One half twist swaps the long edges before the ends are joined. Follow the dashed centerline around the strip.",
         "ar": "نصف لفة يبدّل الحافتين الطويلتين قبل وصل الطرفين. تتبّع خط المنتصف المتقطّع حول الشريط.",
-        "es": "Una media vuelta intercambia los bordes largos antes de unir los extremos. Sigue la línea central discontinua alrededor de la cinta."
+        "es": "Una media vuelta intercambia los bordes largos antes de unir los extremos. Sigue la línea central discontinua alrededor de la cinta.",
+        "fr": "Un demi-tour de torsion échange les deux longs bords avant de joindre les extrémités. Suivez la ligne médiane en pointillés tout autour du ruban."
       }
     },
     {
@@ -310,17 +345,20 @@
       "wrong": {
         "en": "Topology does not care about anything, so it is useless.",
         "ar": "الطوبولوجيا لا تهتم بأي شيء، لذا فهي عديمة الفائدة.",
-        "es": "A la topología no le importa nada, así que es inútil."
+        "es": "A la topología no le importa nada, así que es inútil.",
+        "fr": "La topologie ne tient compte de rien, elle est donc inutile."
       },
       "right": {
         "en": "By ignoring size and angle, it captures the deepest properties: connection, holes, knots.",
         "ar": "بإهمال الحجم والزاوية تلتقط أعمق الخصائص: الاتصال والثقوب والعُقد.",
-        "es": "Al ignorar el tamaño y el ángulo, capta las propiedades más profundas: conexión, agujeros, nudos."
+        "es": "Al ignorar el tamaño y el ángulo, capta las propiedades más profundas: conexión, agujeros, nudos.",
+        "fr": "En ignorant la taille et les angles, elle saisit les propriétés les plus profondes : liaisons, trous, nœuds."
       },
       "why": {
         "en": "A metro map ignores distances precisely because connections are what you need.",
         "ar": "خريطة المترو تتجاهل المسافات تحديداً لأن الروابط هي ما تحتاج إليه.",
-        "es": "Un plano del metro ignora las distancias precisamente porque lo que necesitas son las conexiones."
+        "es": "Un plano del metro ignora las distancias precisamente porque lo que necesitas son las conexiones.",
+        "fr": "Un plan de métro ignore les distances précisément parce que ce sont les liaisons qui comptent."
       }
     },
     {
@@ -330,36 +368,42 @@
           "title": {
             "en": "Networks",
             "ar": "الشبكات",
-            "es": "Redes"
+            "es": "Redes",
+            "fr": "Réseaux"
           },
           "text": {
             "en": "Topology tells engineers whether a network stays connected when links fail.",
             "ar": "تخبر الطوبولوجيا المهندسين ما إذا كانت الشبكة تبقى متصلة عند تعطل بعض الروابط.",
-            "es": "La topología indica a los equipos de ingeniería si una red sigue conectada cuando fallan enlaces."
+            "es": "La topología indica a los equipos de ingeniería si una red sigue conectada cuando fallan enlaces.",
+            "fr": "La topologie dit aux ingénieurs si un réseau reste connecté quand des liaisons tombent en panne."
           }
         },
         {
           "title": {
             "en": "Biology",
             "ar": "الأحياء",
-            "es": "Biología"
+            "es": "Biología",
+            "fr": "Biologie"
           },
           "text": {
             "en": "Knot theory helps explain how enzymes untangle DNA.",
             "ar": "تساعد نظرية العُقد على تفسير كيف تفك الإنزيمات تشابك الحمض النووي.",
-            "es": "La teoría de nudos ayuda a explicar cómo las enzimas desenredan el ADN."
+            "es": "La teoría de nudos ayuda a explicar cómo las enzimas desenredan el ADN.",
+            "fr": "La théorie des nœuds aide à expliquer comment des enzymes démêlent l’ADN."
           }
         },
         {
           "title": {
             "en": "Data analysis",
             "ar": "تحليل البيانات",
-            "es": "Análisis de datos"
+            "es": "Análisis de datos",
+            "fr": "Analyse de données"
           },
           "text": {
             "en": "Topological data analysis finds the \"shape\" of complex data sets.",
             "ar": "يكشف تحليل البيانات الطوبولوجي «شكل» مجموعات البيانات المعقدة.",
-            "es": "El análisis topológico de datos halla la «forma» de conjuntos de datos complejos."
+            "es": "El análisis topológico de datos halla la «forma» de conjuntos de datos complejos.",
+            "fr": "L’analyse topologique des données trouve la « forme » de jeux de données complexes."
           }
         }
       ]
@@ -370,7 +414,8 @@
       "text": {
         "en": "Euler's 1736 solution of the Königsberg bridges problem and his polyhedron formula (1750s) are early topological results. Henri Poincaré founded algebraic topology around 1895, and his famous conjecture about 3-dimensional spheres was proved by Grigori Perelman in 2003.",
         "ar": "يُعد حل أويلر لمسألة جسور كونيغسبرغ عام ١٧٣٦ وصيغته للمجسمات (خمسينيات القرن الثامن عشر) من أولى النتائج الطوبولوجية. وأسس هنري بوانكاريه الطوبولوجيا الجبرية نحو عام ١٨٩٥، وقد برهن غريغوري بيرلمان حدسيته الشهيرة عن الكرات ثلاثية الأبعاد عام ٢٠٠٣.",
-        "es": "La solución de Euler al problema de los puentes de Königsberg (1736) y su fórmula de los poliedros (década de 1750) son resultados topológicos tempranos. Henri Poincaré fundó la topología algebraica hacia 1895, y Grigori Perelman demostró en 2003 su famosa conjetura sobre las esferas de dimensión 3."
+        "es": "La solución de Euler al problema de los puentes de Königsberg (1736) y su fórmula de los poliedros (década de 1750) son resultados topológicos tempranos. Henri Poincaré fundó la topología algebraica hacia 1895, y Grigori Perelman demostró en 2003 su famosa conjetura sobre las esferas de dimensión 3.",
+        "fr": "La solution d’Euler au problème des ponts de Königsberg (1736) et sa formule des polyèdres (années 1750) sont parmi les premiers résultats topologiques. Henri Poincaré fonda la topologie algébrique vers 1895, et sa célèbre conjecture sur les sphères de dimension 3 fut démontrée par Grigori Perelman en 2003."
       }
     },
     {
@@ -378,13 +423,15 @@
       "title": {
         "en": "Why connectedness survives",
         "ar": "لماذا يبقى الاتّصال؟",
-        "es": "Por qué sobrevive la conexión"
+        "es": "Por qué sobrevive la conexión",
+        "fr": "Pourquoi la connexité se conserve"
       },
       "steps": [
         {
           "en": "Suppose the continuous image of a connected space could be split into two nonempty disjoint open pieces. The inverse images of those pieces would be a separation of the original space. This contradiction proves that the image stays connected.",
           "ar": "لو أمكن فصل صورة فضاء متّصل بدالة متصلة إلى جزأين مفتوحين غير فارغين ومتباينين، لفصلت صورهما العكسية الفضاء الأصلي. وهذا تناقض يثبت بقاء الاتّصال.",
-          "es": "Supón que la imagen continua de un espacio conexo se pudiera dividir en dos partes abiertas, disjuntas y no vacías. Las imágenes inversas de esas partes serían una separación del espacio original. Esta contradicción demuestra que la imagen sigue siendo conexa."
+          "es": "Supón que la imagen continua de un espacio conexo se pudiera dividir en dos partes abiertas, disjuntas y no vacías. Las imágenes inversas de esas partes serían una separación del espacio original. Esta contradicción demuestra que la imagen sigue siendo conexa.",
+          "fr": "Supposons que l’image continue d’un espace connexe se partage en deux ouverts disjoints non vides. Les images réciproques de ces morceaux sépareraient l’espace de départ. Cette contradiction prouve que l’image reste connexe."
         }
       ]
     },
@@ -393,18 +440,21 @@
       "title": {
         "en": "A segment and two separated segments",
         "ar": "قطعة مستقيمة وقطعتان منفصلتان",
-        "es": "Un segmento y dos segmentos separados"
+        "es": "Un segmento y dos segmentos separados",
+        "fr": "Un segment et deux segments séparés"
       },
       "steps": [
         {
           "en": "An interval is connected. Two disjoint closed intervals separated by a gap form a disconnected union.",
           "ar": "الفترة متصلة. واتحاد فترتين مغلقتين منفصلتين بفجوة غير متصل.",
-          "es": "Un intervalo es conexo. Dos intervalos cerrados disjuntos separados por un hueco forman una unión no conexa."
+          "es": "Un intervalo es conexo. Dos intervalos cerrados disjuntos separados por un hueco forman una unión no conexa.",
+          "fr": "Un intervalle est connexe. Deux intervalles fermés disjoints, séparés par un écart, forment une réunion non connexe."
         },
         {
           "en": "A homeomorphism between them would preserve connectedness, so none exists.",
           "ar": "يحافظ التماثل الطوبولوجي بينهما على الاتّصال، ولذلك لا يوجد تماثل كهذا.",
-          "es": "Un homeomorfismo entre ellos conservaría la conexión, así que no existe ninguno."
+          "es": "Un homeomorfismo entre ellos conservaría la conexión, así que no existe ninguno.",
+          "fr": "Un homéomorphisme entre les deux conserverait la connexité : il n’en existe donc pas."
         }
       ],
       "stepDiagram": true
@@ -414,28 +464,33 @@
       "q": {
         "en": "Which property can distinguish the interval and the separated union?",
         "ar": "أي خاصية تميّز الفترة عن الاتحاد المنفصل؟",
-        "es": "¿Qué propiedad puede distinguir el intervalo de la unión separada?"
+        "es": "¿Qué propiedad puede distinguir el intervalo de la unión separada?",
+        "fr": "Quelle propriété permet de distinguer l’intervalle de la réunion séparée ?"
       },
       "explain": {
         "en": "Bending and stretching continuously preserve connectedness.",
         "ar": "يحافظ الثني والمدّ المستمران على الاتّصال.",
-        "es": "Doblar y estirar de forma continua conserva la conexión."
+        "es": "Doblar y estirar de forma continua conserva la conexión.",
+        "fr": "Plier et étirer continûment conservent la connexité."
       },
       "options": [
         {
           "en": "Connectedness",
           "ar": "الاتّصال",
-          "es": "La conexión"
+          "es": "La conexión",
+          "fr": "La connexité"
         },
         {
           "en": "Total drawn length",
           "ar": "الطول الكلّي في الرسم",
-          "es": "La longitud total dibujada"
+          "es": "La longitud total dibujada",
+          "fr": "La longueur totale tracée"
         },
         {
           "en": "Colour",
           "ar": "اللون",
-          "es": "El color"
+          "es": "El color",
+          "fr": "La couleur"
         }
       ],
       "answer": 0
@@ -445,13 +500,15 @@
       "q": {
         "en": "How many connected components does the union of [0,1] and [2,3] have?",
         "ar": "كم مكوّناً متّصلاً في اتحاد [0,1] و[2,3]؟",
-        "es": "¿Cuántas componentes conexas tiene la unión de [0,1] y [2,3]?"
+        "es": "¿Cuántas componentes conexas tiene la unión de [0,1] y [2,3]?",
+        "fr": "Combien de composantes connexes la réunion de [0,1] et [2,3] a-t-elle ?"
       },
       "answer": 2,
       "solution": {
         "en": "Each interval is one component, and the gap separates them.",
         "ar": "كل فترة مكوّن واحد، وتفصلهما فجوة.",
-        "es": "Cada intervalo es una componente, y el hueco las separa."
+        "es": "Cada intervalo es una componente, y el hueco las separa.",
+        "fr": "Chaque intervalle est une composante, et l’écart les sépare."
       },
       "tol": 0
     },
@@ -460,35 +517,41 @@
       "q": {
         "en": "Which is topologically the same as a doughnut?",
         "ar": "أيٌّ مما يلي مكافئ طوبولوجياً للكعكة المثقوبة؟",
-        "es": "¿Qué es topológicamente lo mismo que una rosquilla?"
+        "es": "¿Qué es topológicamente lo mismo que una rosquilla?",
+        "fr": "Lequel est topologiquement identique à un donut ?"
       },
       "options": [
         {
           "en": "A mug with one handle",
           "ar": "كوب بمقبض واحد",
-          "es": "Una taza con un asa"
+          "es": "Una taza con un asa",
+          "fr": "Une tasse à une anse"
         },
         {
           "en": "A ball",
           "ar": "كرة",
-          "es": "Una pelota"
+          "es": "Una pelota",
+          "fr": "Une boule"
         },
         {
           "en": "A cup with two handles",
           "ar": "كوب بمقبضين",
-          "es": "Una taza con dos asas"
+          "es": "Una taza con dos asas",
+          "fr": "Une tasse à deux anses"
         },
         {
           "en": "A plate",
           "ar": "صحن",
-          "es": "Un plato"
+          "es": "Un plato",
+          "fr": "Une assiette"
         }
       ],
       "answer": 0,
       "explain": {
         "en": "Both have exactly one hole.",
         "ar": "لكليهما ثقب واحد بالضبط.",
-        "es": "Ambas tienen exactamente un agujero."
+        "es": "Ambas tienen exactamente un agujero.",
+        "fr": "Les deux ont exactement un trou."
       }
     },
     {
@@ -496,14 +559,16 @@
       "q": {
         "en": "A polyhedron has 12 vertices and 30 edges. Using $V − E + F = 2$, how many faces does it have?",
         "ar": "مجسم له ١٢ رأساً و٣٠ حرفاً. باستخدام $V − E + F = 2$، كم وجهاً له؟",
-        "es": "Un poliedro tiene 12 vértices y 30 aristas. Con $V − E + F = 2$, ¿cuántas caras tiene?"
+        "es": "Un poliedro tiene 12 vértices y 30 aristas. Con $V − E + F = 2$, ¿cuántas caras tiene?",
+        "fr": "Un polyèdre a 12 sommets et 30 arêtes. Avec $V − E + F = 2$ ($V$ sommets, $E$ arêtes, $F$ faces), combien de faces a-t-il ?"
       },
       "answer": 20,
       "tol": 0,
       "solution": {
         "en": "$12 − 30 + F = 2 ⇒ F = 20$ (the icosahedron).",
         "ar": "$12 − 30 + F = 2 ⇒ F = 20$ (عشروني الوجوه).",
-        "es": "$12 − 30 + F = 2 ⇒ F = 20$ (el icosaedro)."
+        "es": "$12 − 30 + F = 2 ⇒ F = 20$ (el icosaedro).",
+        "fr": "$12 − 30 + F = 2 ⇒ F = 20$ (l’icosaèdre)."
       }
     },
     {
@@ -512,17 +577,20 @@
         {
           "en": "Topology studies properties that survive stretching and bending.",
           "ar": "الطوبولوجيا تدرس الخصائص التي تبقى بعد المدّ والثني.",
-          "es": "La topología estudia propiedades que sobreviven al estirar y doblar."
+          "es": "La topología estudia propiedades que sobreviven al estirar y doblar.",
+          "fr": "La topologie étudie les propriétés qui résistent à l’étirement et à la flexion."
         },
         {
           "en": "Number of holes is an invariant: mug = doughnut.",
           "ar": "عدد الثقوب لا متغير: الكوب = الكعكة المثقوبة.",
-          "es": "El número de agujeros es un invariante: taza = rosquilla."
+          "es": "El número de agujeros es un invariante: taza = rosquilla.",
+          "fr": "Le nombre de trous est un invariant : tasse = donut."
         },
         {
           "en": "$V − E + F = 2$ for every ball-like polyhedron.",
           "ar": "$V − E + F = 2$ لكل مجسم يكافئ الكرة.",
-          "es": "$V − E + F = 2$ para todo poliedro con forma de pelota."
+          "es": "$V − E + F = 2$ para todo poliedro con forma de pelota.",
+          "fr": "$V − E + F = 2$ pour tout polyèdre semblable à une boule."
         }
       ]
     }
@@ -534,7 +602,8 @@
       "note": {
         "en": "V − E + F and surfaces with holes",
         "ar": "V − E + F والسطوح ذات الثقوب",
-        "es": "V − E + F y superficies con agujeros"
+        "es": "V − E + F y superficies con agujeros",
+        "fr": "V − E + F et les surfaces à trous"
       }
     },
     {
@@ -543,7 +612,8 @@
       "note": {
         "en": "accessible articles on topology and its applications",
         "ar": "مقالات ميسّرة عن الطوبولوجيا وتطبيقاتها",
-        "es": "artículos accesibles sobre topología y sus aplicaciones"
+        "es": "artículos accesibles sobre topología y sus aplicaciones",
+        "fr": "articles accessibles sur la topologie et ses applications"
       }
     },
     {
@@ -552,7 +622,8 @@
       "note": {
         "en": "founder of algebraic topology",
         "ar": "مؤسس الطوبولوجيا الجبرية",
-        "es": "fundador de la topología algebraica"
+        "es": "fundador de la topología algebraica",
+        "fr": "fondateur de la topologie algébrique"
       }
     },
     {
@@ -561,13 +632,15 @@
       "note": {
         "en": "intuitive articles on topology",
         "ar": "مقالات حدسية في الطوبولوجيا",
-        "es": "artículos intuitivos sobre topología"
+        "es": "artículos intuitivos sobre topología",
+        "fr": "articles intuitifs sur la topologie"
       }
     }
   ],
   "definition": {
     "en": "Topology studies properties that survive continuous stretching or bending with no tearing or gluing.",
     "ar": "الطوبولوجيا تدرس الخصائص التي تبقى عند المدّ أو الثني المتّصل دون تمزيق أو لصق.",
-    "es": "La topología estudia propiedades que sobreviven a estiramientos o dobleces continuos, sin rasgar ni pegar."
+    "es": "La topología estudia propiedades que sobreviven a estiramientos o dobleces continuos, sin rasgar ni pegar.",
+    "fr": "La topologie étudie les propriétés qui résistent à un étirement ou une flexion continus, sans déchirure ni collage."
   }
 }

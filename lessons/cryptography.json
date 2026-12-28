@@ -14,28 +14,33 @@
   "title": {
     "en": "Cryptography",
     "ar": "التشفير",
-    "es": "Criptografía"
+    "es": "Criptografía",
+    "fr": "Cryptographie"
   },
   "question": {
     "en": "How can two strangers share a secret over a channel everyone can listen to?",
     "ar": "كيف يمكن لشخصين غريبين أن يتبادلا سراً عبر قناة يستطيع الجميع الاستماع إليها؟",
-    "es": "¿Cómo pueden dos desconocidos compartir un secreto por un canal que todo el mundo puede escuchar?"
+    "es": "¿Cómo pueden dos desconocidos compartir un secreto por un canal que todo el mundo puede escuchar?",
+    "fr": "Comment deux inconnus peuvent-ils partager un secret par un canal que tout le monde peut écouter ?"
   },
   "objectives": [
     {
       "en": "Encrypt and decrypt with a shift cipher.",
       "ar": "التشفير وفك التشفير بشيفرة الإزاحة.",
-      "es": "Cifrar y descifrar con un cifrado por desplazamiento."
+      "es": "Cifrar y descifrar con un cifrado por desplazamiento.",
+      "fr": "Chiffrer et déchiffrer avec un chiffrement par décalage."
     },
     {
       "en": "Understand why frequency analysis breaks simple ciphers.",
       "ar": "فهم لماذا يكسر تحليل التكرار الشيفرات البسيطة.",
-      "es": "Entender por qué el análisis de frecuencias rompe los cifrados simples."
+      "es": "Entender por qué el análisis de frecuencias rompe los cifrados simples.",
+      "fr": "Comprendre pourquoi l’analyse des fréquences casse les chiffrements simples."
     },
     {
       "en": "Grasp the idea of public-key cryptography.",
       "ar": "استيعاب فكرة التشفير بالمفتاح العام.",
-      "es": "Captar la idea de la criptografía de clave pública."
+      "es": "Captar la idea de la criptografía de clave pública.",
+      "fr": "Saisir l’idée de la cryptographie à clé publique."
     }
   ],
   "blocks": [
@@ -44,7 +49,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -52,12 +58,14 @@
       "title": {
         "en": "Online shopping",
         "ar": "التسوق عبر الإنترنت",
-        "es": "Compras en línea"
+        "es": "Compras en línea",
+        "fr": "Achats en ligne"
       },
       "text": {
         "en": "When you pay online, your card number travels through many computers you do not control. Anyone could copy the data on the way. So your browser and the shop agree on a secret code, even though they have never met and every message between them can be seen.",
         "ar": "عندما تدفع عبر الإنترنت، يمر رقم بطاقتك عبر حواسيب كثيرة لا تتحكم فيها، ويمكن لأي أحد نسخ البيانات في الطريق. لذلك يتفق متصفحك والمتجر على رمز سري، مع أنهما لم يلتقيا قط وكل رسالة بينهما يمكن رؤيتها.",
-        "es": "Cuando pagas en línea, el número de tu tarjeta pasa por muchas computadoras que no controlas. Cualquiera podría copiar los datos por el camino. Por eso tu navegador y la tienda acuerdan un código secreto, aunque nunca se hayan encontrado y todos los mensajes entre ellos puedan verse."
+        "es": "Cuando pagas en línea, el número de tu tarjeta pasa por muchas computadoras que no controlas. Cualquiera podría copiar los datos por el camino. Por eso tu navegador y la tienda acuerdan un código secreto, aunque nunca se hayan encontrado y todos los mensajes entre ellos puedan verse.",
+        "fr": "Quand vous payez en ligne, votre numéro de carte passe par de nombreux ordinateurs que vous ne contrôlez pas. N’importe qui pourrait copier les données en chemin. Votre navigateur et la boutique conviennent donc d’un code secret, alors qu’ils ne se sont jamais rencontrés et que tous les messages échangés sont visibles."
       }
     },
     {
@@ -69,7 +77,8 @@
           "label": {
             "en": "Shopping online",
             "ar": "التسوّق عبر الإنترنت",
-            "es": "Compra en línea"
+            "es": "Compra en línea",
+            "fr": "Acheter en ligne"
           },
           "value": ""
         },
@@ -78,7 +87,8 @@
           "label": {
             "en": "Protect the message",
             "ar": "احمِ الرسالة",
-            "es": "Protege el mensaje"
+            "es": "Protege el mensaje",
+            "fr": "Protéger le message"
           },
           "value": ""
         },
@@ -87,7 +97,8 @@
           "label": {
             "en": "The shop receives it",
             "ar": "يستلمها المتجر",
-            "es": "La tienda lo recibe"
+            "es": "La tienda lo recibe",
+            "fr": "La boutique le reçoit"
           },
           "value": ""
         }
@@ -95,7 +106,8 @@
       "caption": {
         "en": "Shopping online, Protect the message, The shop receives it.",
         "ar": "التسوّق عبر الإنترنت، احمِ الرسالة، يستلمها المتجر.",
-        "es": "Compra en línea, Protege el mensaje, La tienda lo recibe."
+        "es": "Compra en línea, Protege el mensaje, La tienda lo recibe.",
+        "fr": "Acheter en ligne, protéger le message, la boutique le reçoit."
       }
     },
     {
@@ -105,23 +117,27 @@
         {
           "en": "61 and 53",
           "ar": "٦١ و٥٣",
-          "es": "61 y 53"
+          "es": "61 y 53",
+          "fr": "61 et 53"
         },
         {
           "en": "Multiply",
           "ar": "نضرب",
-          "es": "Multiplica"
+          "es": "Multiplica",
+          "fr": "Multiplier"
         },
         {
           "en": "3233",
           "ar": "٣٢٣٣",
-          "es": "3233"
+          "es": "3233",
+          "fr": "3233"
         }
       ],
       "caption": {
         "en": "Multiplying two known numbers is straightforward. Reversing the arrow means recovering the factors of 3233. This small example illustrates the factoring problem behind RSA.",
         "ar": "ضرب عددين معلومين سهل. وعكس السهم يعني استرجاع عوامل العدد ٣٢٣٣. يوضّح هذا المثال الصغير مسألة التحليل إلى عوامل التي يقوم عليها RSA.",
-        "es": "Multiplicar dos números conocidos es directo. Invertir la flecha significa recuperar los factores de 3233. Este pequeño ejemplo ilustra el problema de factorización en que se basa RSA."
+        "es": "Multiplicar dos números conocidos es directo. Invertir la flecha significa recuperar los factores de 3233. Este pequeño ejemplo ilustra el problema de factorización en que se basa RSA.",
+        "fr": "Multiplier deux nombres connus est facile. Suivre la flèche en sens inverse, c’est retrouver les facteurs de 3233. Ce petit exemple illustre le problème de factorisation sur lequel repose RSA."
       }
     },
     {
@@ -130,12 +146,14 @@
         {
           "en": "Task",
           "ar": "المهمة",
-          "es": "Tarea"
+          "es": "Tarea",
+          "fr": "Tâche"
         },
         {
           "en": "Easy or hard?",
           "ar": "سهلة أم صعبة؟",
-          "es": "¿Fácil o difícil?"
+          "es": "¿Fácil o difícil?",
+          "fr": "Facile ou difficile ?"
         }
       ],
       "rows": [
@@ -144,7 +162,8 @@
           {
             "en": "easy: 3233",
             "ar": "سهلة: ٣٢٣٣",
-            "es": "fácil: 3233"
+            "es": "fácil: 3233",
+            "fr": "facile : 3233"
           }
         ],
         [
@@ -152,38 +171,44 @@
           {
             "en": "much harder: try divisors",
             "ar": "أصعب بكثير: جرّب القواسم",
-            "es": "mucho más difícil: probar divisores"
+            "es": "mucho más difícil: probar divisores",
+            "fr": "bien plus difficile : essayer des diviseurs"
           }
         ],
         [
           {
             "en": "multiply two 300-digit primes",
             "ar": "ضرب عددين أوليين من ٣٠٠ رقم",
-            "es": "multiplicar dos primos de 300 cifras"
+            "es": "multiplicar dos primos de 300 cifras",
+            "fr": "multiplier deux nombres premiers de 300 chiffres"
           },
           {
             "en": "easy for a computer",
             "ar": "سهل للحاسوب",
-            "es": "fácil para una computadora"
+            "es": "fácil para una computadora",
+            "fr": "facile pour un ordinateur"
           }
         ],
         [
           {
             "en": "split that product back",
             "ar": "تحليل الناتج رجوعاً",
-            "es": "volver a separar ese producto"
+            "es": "volver a separar ese producto",
+            "fr": "décomposer ce produit"
           },
           {
             "en": "practically impossible",
             "ar": "مستحيل عملياً",
-            "es": "prácticamente imposible"
+            "es": "prácticamente imposible",
+            "fr": "pratiquement impossible"
           }
         ]
       ],
       "caption": {
         "en": "Multiplying is easy, un-multiplying is hard: a mathematical one-way street.",
         "ar": "الضرب سهل، أما عكسه فصعب: طريق رياضي باتجاه واحد.",
-        "es": "Multiplicar es fácil, «desmultiplicar» es difícil: una calle matemática de un solo sentido."
+        "es": "Multiplicar es fácil, «desmultiplicar» es difícil: una calle matemática de un solo sentido.",
+        "fr": "Multiplier est facile, « démultiplier » est difficile : une rue à sens unique mathématique."
       }
     },
     {
@@ -191,7 +216,8 @@
       "text": {
         "en": "Modern **cryptography** is built on such one-way problems. The shop publishes a key based on a huge product of two primes; anyone can lock a message with it, but only the shop, which knows the primes, can unlock it.",
         "ar": "يقوم **التشفير** الحديث على مثل هذه المسائل ذات الاتجاه الواحد. ينشر المتجر مفتاحاً مبنياً على حاصل ضرب ضخم لعددين أوليين، فيستطيع أي شخص قفل رسالة به، لكن المتجر وحده، الذي يعرف العددين الأوليين، يستطيع فتحها.",
-        "es": "La **criptografía** moderna se construye sobre estos problemas de un solo sentido. La tienda publica una clave basada en el producto enorme de dos primos; cualquiera puede cerrar un mensaje con ella, pero solo la tienda, que conoce los primos, puede abrirlo."
+        "es": "La **criptografía** moderna se construye sobre estos problemas de un solo sentido. La tienda publica una clave basada en el producto enorme de dos primos; cualquiera puede cerrar un mensaje con ella, pero solo la tienda, que conoce los primos, puede abrirlo.",
+        "fr": "La **cryptographie** moderne repose sur de tels problèmes à sens unique. La boutique publie une clé fondée sur un énorme produit de deux nombres premiers ; tout le monde peut verrouiller un message avec elle, mais seule la boutique, qui connaît les nombres premiers, peut le déverrouiller."
       }
     },
     {
@@ -199,7 +225,8 @@
       "text": {
         "en": "Hiding messages",
         "ar": "إخفاء الرسائل",
-        "es": "Ocultar mensajes"
+        "es": "Ocultar mensajes",
+        "fr": "Cacher des messages"
       }
     },
     {
@@ -207,7 +234,8 @@
       "text": {
         "en": "Shift every letter 3 places along the alphabet and \"CAT\" becomes \"FDW\". It looks scrambled, but anyone who tries all 26 shifts will crack it in minutes. Modern cryptography is built on mathematical problems that would take even the fastest computers longer than the age of the universe to reverse.",
         "ar": "أزِح كل حرف ٣ مواضع في الأبجدية فتصبح \"CAT\" هي \"FDW\". تبدو الرسالة مشوشة، لكن من يجرّب الإزاحات الـ ٢٦ كلها سيكسرها في دقائق. أما التشفير الحديث فمبني على مسائل رياضية يحتاج عكسها، حتى بأسرع الحواسيب، إلى وقت أطول من عمر الكون.",
-        "es": "Desplaza cada letra 3 lugares en el alfabeto y «CAT» se convierte en «FDW». Parece ilegible, pero quien pruebe los 26 desplazamientos lo descifrará en minutos. La criptografía moderna se basa en problemas matemáticos que incluso las computadoras más rápidas tardarían en invertir más que la edad del universo."
+        "es": "Desplaza cada letra 3 lugares en el alfabeto y «CAT» se convierte en «FDW». Parece ilegible, pero quien pruebe los 26 desplazamientos lo descifrará en minutos. La criptografía moderna se basa en problemas matemáticos que incluso las computadoras más rápidas tardarían en invertir más que la edad del universo.",
+        "fr": "Décalez chaque lettre de 3 places dans l’alphabet et « CHAT » devient « FKDW ». Cela paraît brouillé, mais quiconque essaie les 26 décalages le déchiffre en quelques minutes. La cryptographie moderne repose sur des problèmes mathématiques que même les ordinateurs les plus rapides mettraient plus que l’âge de l’univers à inverser."
       }
     },
     {
@@ -215,7 +243,8 @@
       "text": {
         "en": "A **shift (Caesar) cipher** with key $k$ maps letter number $x$ to $(x + k) \\bmod 26$. In **public-key** cryptography such as RSA, anyone can encrypt with a public key, but only the holder of the private key can decrypt.",
         "ar": "**شيفرة الإزاحة (قيصر)** بمفتاح $k$ تحوّل الحرف ذا الرقم $x$ إلى $(x + k) \\bmod 26$. وفي التشفير **بالمفتاح العام** مثل RSA يستطيع أي شخص التشفير بمفتاح عام، لكن صاحب المفتاح الخاص وحده يستطيع فك التشفير.",
-        "es": "Un **cifrado por desplazamiento (César)** con clave $k$ lleva la letra número $x$ a $(x + k) \\bmod 26$. En la criptografía de **clave pública**, como RSA, cualquiera puede cifrar con una clave pública, pero solo quien tiene la clave privada puede descifrar."
+        "es": "Un **cifrado por desplazamiento (César)** con clave $k$ lleva la letra número $x$ a $(x + k) \\bmod 26$. En la criptografía de **clave pública**, como RSA, cualquiera puede cifrar con una clave pública, pero solo quien tiene la clave privada puede descifrar.",
+        "fr": "Un **chiffrement par décalage (de César)** de clé $k$ envoie la lettre numéro $x$ sur $(x + k) \\bmod 26$. En cryptographie à **clé publique**, comme RSA, tout le monde peut chiffrer avec une clé publique, mais seul le détenteur de la clé privée peut déchiffrer."
       }
     },
     {
@@ -254,7 +283,8 @@
       "caption": {
         "en": "A Caesar cipher shifts every letter by the same amount: A → D, B → E, C → F. Shifting back by 3 decodes the message.",
         "ar": "شيفرة قيصر تزيح كل حرف بالمقدار نفسه: $A → D$ و $B → E$ و $C → F$. والإزاحة 3 إلى الخلف تفك الرسالة.",
-        "es": "El cifrado César desplaza todas las letras la misma cantidad: A → D, B → E, C → F. Desplazar 3 hacia atrás descifra el mensaje."
+        "es": "El cifrado César desplaza todas las letras la misma cantidad: A → D, B → E, C → F. Desplazar 3 hacia atrás descifra el mensaje.",
+        "fr": "Le chiffre de César décale toutes les lettres du même nombre : A → D, B → E, C → F. Un décalage de 3 en arrière décode le message."
       }
     },
     {
@@ -262,7 +292,8 @@
       "tex": {
         "en": "encrypt: E(x) = (x + k) mod 26        decrypt: D(y) = (y − k) mod 26",
         "ar": "encrypt: E(x) = (x + k) mod 26        decrypt: D(y) = (y − k) mod 26",
-        "es": "cifrar: E(x) = (x + k) mod 26        descifrar: D(y) = (y − k) mod 26"
+        "es": "cifrar: E(x) = (x + k) mod 26        descifrar: D(y) = (y − k) mod 26",
+        "fr": "chiffrer : E(x) = (x + k) mod 26        déchiffrer : D(y) = (y − k) mod 26"
       }
     },
     {
@@ -270,7 +301,8 @@
       "text": {
         "en": "RSA relies on a one-way street: multiplying two large primes is easy, but recovering them from the product is extremely hard. The public key contains the product; the private key depends on knowing the primes. Modular arithmetic makes the encryption reversible only with that secret knowledge.",
         "ar": "يعتمد RSA على طريق باتجاه واحد: ضرب عددين أوليين كبيرين سهل، لكن استرجاعهما من حاصل الضرب صعب للغاية. المفتاح العام يحتوي على حاصل الضرب، والمفتاح الخاص يعتمد على معرفة العددين الأوليين. والحساب المعياري يجعل التشفير قابلاً للعكس فقط بتلك المعرفة السرية.",
-        "es": "RSA se apoya en una calle de un solo sentido: multiplicar dos primos grandes es fácil, pero recuperarlos a partir del producto es extremadamente difícil. La clave pública contiene el producto; la clave privada depende de conocer los primos. La aritmética modular hace que el cifrado solo sea reversible con ese conocimiento secreto."
+        "es": "RSA se apoya en una calle de un solo sentido: multiplicar dos primos grandes es fácil, pero recuperarlos a partir del producto es extremadamente difícil. La clave pública contiene el producto; la clave privada depende de conocer los primos. La aritmética modular hace que el cifrado solo sea reversible con ese conocimiento secreto.",
+        "fr": "RSA repose sur une rue à sens unique : multiplier deux grands nombres premiers est facile, mais les retrouver à partir du produit est extrêmement difficile. La clé publique contient le produit ; la clé privée dépend de la connaissance des nombres premiers. L’arithmétique modulaire ne rend le chiffrement réversible qu’avec cette connaissance secrète."
       }
     },
     {
@@ -278,18 +310,21 @@
       "title": {
         "en": "Encrypt \"MATH\" with shift 3",
         "ar": "شفّر \"MATH\" بإزاحة ٣",
-        "es": "Cifra «MATH» con desplazamiento 3"
+        "es": "Cifra «MATH» con desplazamiento 3",
+        "fr": "Chiffrer « MATH » avec un décalage de 3"
       },
       "steps": [
         {
           "en": "M→P, A→D, T→W, H→K.",
           "ar": "نزيح كل حرف ثلاثة مواضع إلى الأمام في الأبجدية الإنجليزية. يبيّن الجدول الحرف الأصلي والحرف الذي يحلّ محلّه.",
-          "es": "M→P, A→D, T→W, H→K."
+          "es": "M→P, A→D, T→W, H→K.",
+          "fr": "M→P, A→D, T→W, H→K."
         },
         {
           "en": "Ciphertext: \"PDWK\". Decrypt by shifting back 3.",
           "ar": "النص المشفر: \"PDWK\". ولفك التشفير نزيح ٣ إلى الوراء.",
-          "es": "Texto cifrado: «PDWK». Descifra desplazando 3 hacia atrás."
+          "es": "Texto cifrado: «PDWK». Descifra desplazando 3 hacia atrás.",
+          "fr": "Message chiffré : « PDWK ». On déchiffre en décalant de 3 en arrière."
         }
       ],
       "stepDiagram": true,
@@ -298,7 +333,8 @@
           {
             "en": "Original letter",
             "ar": "الحرف الأصلي",
-            "es": "Letra original"
+            "es": "Letra original",
+            "fr": "Lettre de départ"
           },
           "M",
           "A",
@@ -310,7 +346,8 @@
             {
               "en": "After the shift",
               "ar": "بعد الإزاحة",
-              "es": "Después del desplazamiento"
+              "es": "Después del desplazamiento",
+              "fr": "Après le décalage"
             },
             "P",
             "D",
@@ -325,17 +362,20 @@
       "wrong": {
         "en": "Keeping the method secret makes a cipher secure.",
         "ar": "إبقاء الطريقة سرية يجعل الشيفرة آمنة.",
-        "es": "Mantener en secreto el método hace seguro un cifrado."
+        "es": "Mantener en secreto el método hace seguro un cifrado.",
+        "fr": "Un chiffrement est sûr si l’on garde la méthode secrète."
       },
       "right": {
         "en": "Good systems stay secure even when the method is public; only the key must be secret.",
         "ar": "الأنظمة الجيدة تبقى آمنة حتى لو كانت الطريقة معلنة، والسر الوحيد هو المفتاح.",
-        "es": "Los buenos sistemas siguen siendo seguros aunque el método sea público; solo la clave debe ser secreta."
+        "es": "Los buenos sistemas siguen siendo seguros aunque el método sea público; solo la clave debe ser secreta.",
+        "fr": "Les bons systèmes restent sûrs même si la méthode est publique ; seule la clé doit être secrète."
       },
       "why": {
         "en": "Methods leak; keys can be changed. This is Kerckhoffs's principle.",
         "ar": "الطرق تتسرب، أما المفاتيح فيمكن تغييرها. وهذا مبدأ كيركهوفس.",
-        "es": "Los métodos se filtran; las claves se pueden cambiar. Es el principio de Kerckhoffs."
+        "es": "Los métodos se filtran; las claves se pueden cambiar. Es el principio de Kerckhoffs.",
+        "fr": "Les méthodes finissent par se savoir ; les clés, elles, peuvent être changées. C’est le principe de Kerckhoffs."
       }
     },
     {
@@ -345,36 +385,42 @@
           "title": {
             "en": "Web browsing",
             "ar": "تصفح الويب",
-            "es": "Navegación web"
+            "es": "Navegación web",
+            "fr": "Navigation sur le web"
           },
           "text": {
             "en": "The padlock in your browser means public-key cryptography protected the connection.",
             "ar": "القفل في متصفحك يعني أن التشفير بالمفتاح العام حمى الاتصال.",
-            "es": "El candado del navegador significa que la criptografía de clave pública protegió la conexión."
+            "es": "El candado del navegador significa que la criptografía de clave pública protegió la conexión.",
+            "fr": "Le cadenas de votre navigateur signifie que la cryptographie à clé publique a protégé la connexion."
           }
         },
         {
           "title": {
             "en": "Messaging",
             "ar": "المراسلة",
-            "es": "Mensajería"
+            "es": "Mensajería",
+            "fr": "Messagerie"
           },
           "text": {
             "en": "End-to-end encrypted apps let only the sender and receiver read messages.",
             "ar": "تطبيقات التشفير من طرف إلى طرف تجعل المرسل والمستقبل فقط قادرَين على قراءة الرسائل.",
-            "es": "Las aplicaciones con cifrado de extremo a extremo permiten que solo quien envía y quien recibe lean los mensajes."
+            "es": "Las aplicaciones con cifrado de extremo a extremo permiten que solo quien envía y quien recibe lean los mensajes.",
+            "fr": "Avec les applications chiffrées de bout en bout, seuls l’expéditeur et le destinataire peuvent lire les messages."
           }
         },
         {
           "title": {
             "en": "Banking",
             "ar": "المصارف",
-            "es": "Banca"
+            "es": "Banca",
+            "fr": "Banque"
           },
           "text": {
             "en": "Card payments and online banking rely on cryptographic protocols.",
             "ar": "تعتمد مدفوعات البطاقات والخدمات المصرفية الإلكترونية على بروتوكولات التشفير.",
-            "es": "Los pagos con tarjeta y la banca en línea dependen de protocolos criptográficos."
+            "es": "Los pagos con tarjeta y la banca en línea dependen de protocolos criptográficos.",
+            "fr": "Les paiements par carte et la banque en ligne reposent sur des protocoles cryptographiques."
           }
         }
       ]
@@ -385,7 +431,8 @@
       "text": {
         "en": "In the 9th century the scholar al-Kindi wrote the earliest known description of frequency analysis: in a long text the most common symbols probably stand for the most common letters. Public-key cryptography was published by Diffie and Hellman in 1976, and RSA by Rivest, Shamir and Adleman in 1977.",
         "ar": "في القرن التاسع كتب العالم الكندي أقدم وصف معروف لتحليل التكرار: في نص طويل تمثّل الرموز الأكثر شيوعاً على الأرجح الحروف الأكثر شيوعاً. ونُشر التشفير بالمفتاح العام على يد ديفي وهيلمان عام ١٩٧٦، وخوارزمية RSA على يد ريفست وشامير وأدلمان عام ١٩٧٧.",
-        "es": "En el siglo IX, el sabio al-Kindi escribió la descripción más antigua que se conoce del análisis de frecuencias: en un texto largo, los símbolos más comunes probablemente representan las letras más comunes. Diffie y Hellman publicaron la criptografía de clave pública en 1976, y Rivest, Shamir y Adleman, el RSA en 1977."
+        "es": "En el siglo IX, el sabio al-Kindi escribió la descripción más antigua que se conoce del análisis de frecuencias: en un texto largo, los símbolos más comunes probablemente representan las letras más comunes. Diffie y Hellman publicaron la criptografía de clave pública en 1976, y Rivest, Shamir y Adleman, el RSA en 1977.",
+        "fr": "Au IXe siècle, le savant al-Kindi rédigea la plus ancienne description connue de l’analyse des fréquences : dans un long texte, les symboles les plus fréquents représentent probablement les lettres les plus courantes. La cryptographie à clé publique fut publiée par Diffie et Hellman en 1976, et RSA par Rivest, Shamir et Adleman en 1977."
       }
     },
     {
@@ -393,12 +440,14 @@
       "text": {
         "en": "Internet security",
         "ar": "أمن الإنترنت",
-        "es": "Seguridad en internet"
+        "es": "Seguridad en internet",
+        "fr": "Sécurité sur Internet"
       },
       "searchText": {
         "en": "Every padlock in your browser is protected by prime numbers.",
         "ar": "كل قفل في متصفحك محمي بالأعداد الأولية.",
-        "es": "Cada candado de tu navegador está protegido por números primos."
+        "es": "Cada candado de tu navegador está protegido por números primos.",
+        "fr": "Chaque cadenas de votre navigateur est protégé par des nombres premiers."
       }
     },
     {
@@ -406,7 +455,8 @@
       "text": {
         "en": "When you pay online, your browser and the shop agree on a secret key in public. It works because **multiplying** two large primes is easy, but **un-multiplying** the result is practically impossible.",
         "ar": "عندما تدفع عبر الإنترنت يتفق متصفحك والمتجر على مفتاح سري علناً. وينجح ذلك لأن **ضرب** عددين أوليين كبيرين سهل، أما **تحليل** الناتج رجوعاً فمستحيل عملياً.",
-        "es": "Cuando pagas en línea, tu navegador y la tienda acuerdan una clave secreta en público. Funciona porque **multiplicar** dos primos grandes es fácil, pero **desmultiplicar** el resultado es prácticamente imposible."
+        "es": "Cuando pagas en línea, tu navegador y la tienda acuerdan una clave secreta en público. Funciona porque **multiplicar** dos primos grandes es fácil, pero **desmultiplicar** el resultado es prácticamente imposible.",
+        "fr": "Quand vous payez en ligne, votre navigateur et la boutique conviennent d’une clé secrète en public. Cela marche parce que **multiplier** deux grands nombres premiers est facile, mais que **défaire** cette multiplication est pratiquement impossible."
       }
     },
     {
@@ -434,7 +484,8 @@
       "caption": {
         "en": "An old idea: shift every letter by 3 (M → P). Modern codes use far bigger, cleverer \"shifts\" built on primes.",
         "ar": "فكرة قديمة: أزِح كل حرف ٣ مواضع ($M → P$). أما الشيفرات الحديثة فتستخدم «إزاحات» أكبر وأذكى بكثير مبنية على الأعداد الأولية.",
-        "es": "Una idea antigua: desplazar cada letra 3 lugares (M → P). Los códigos modernos usan «desplazamientos» mucho mayores e ingeniosos, basados en primos."
+        "es": "Una idea antigua: desplazar cada letra 3 lugares (M → P). Los códigos modernos usan «desplazamientos» mucho mayores e ingeniosos, basados en primos.",
+        "fr": "Une vieille idée : décaler chaque lettre de 3 (M → P). Les codes modernes utilisent des « décalages » bien plus grands et plus astucieux, fondés sur les nombres premiers."
       }
     },
     {
@@ -443,12 +494,14 @@
         {
           "en": "Prime numbers and factorisation.",
           "ar": "الأعداد الأولية والتحليل إلى العوامل.",
-          "es": "Números primos y factorización."
+          "es": "Números primos y factorización.",
+          "fr": "Nombres premiers et décomposition en facteurs."
         },
         {
           "en": "Modular (clock) arithmetic keeps huge numbers manageable.",
           "ar": "الحساب المعياري (حساب الساعة) يجعل الأعداد الضخمة قابلة للتعامل.",
-          "es": "La aritmética modular (del reloj) hace manejables los números enormes."
+          "es": "La aritmética modular (del reloj) hace manejables los números enormes.",
+          "fr": "L’arithmétique modulaire (de l’horloge) rend maniables des nombres énormes."
         }
       ]
     },
@@ -457,18 +510,21 @@
       "title": {
         "en": "Easy one way, hard the other",
         "ar": "سهل باتجاه وصعب بالعكس",
-        "es": "Fácil en un sentido, difícil en el otro"
+        "es": "Fácil en un sentido, difícil en el otro",
+        "fr": "Facile dans un sens, difficile dans l’autre"
       },
       "steps": [
         {
           "en": "$61 × 53 = 3233$: a few seconds.",
           "ar": "$61 × 53 = 3233$: بضع ثوانٍ.",
-          "es": "$61 × 53 = 3233$: unos segundos."
+          "es": "$61 × 53 = 3233$: unos segundos.",
+          "fr": "$61 × 53 = 3233$ : quelques secondes."
         },
         {
           "en": "Given only 3233, finding 61 and 53 means trying divisor after divisor; with 600-digit numbers, no computer can do it in time.",
           "ar": "إذا أُعطيت ٣٢٣٣ فقط، فإيجاد ٦١ و٥٣ يعني تجريب قاسم بعد قاسم، ومع أعداد من ٦٠٠ رقم لا يستطيع أي حاسوب فعل ذلك في وقت معقول.",
-          "es": "Si solo se conoce 3233, hallar 61 y 53 significa probar divisor tras divisor; con números de 600 cifras, ninguna computadora puede hacerlo a tiempo."
+          "es": "Si solo se conoce 3233, hallar 61 y 53 significa probar divisor tras divisor; con números de 600 cifras, ninguna computadora puede hacerlo a tiempo.",
+          "fr": "En ne connaissant que 3233, trouver 61 et 53 demande d’essayer diviseur après diviseur ; avec des nombres de 600 chiffres, aucun ordinateur ne peut y arriver à temps."
         }
       ],
       "stepDiagram": true
@@ -478,7 +534,8 @@
       "q": {
         "en": "Decrypt \"KHOOR\" (shift 3).",
         "ar": "فك تشفير \"KHOOR\" (إزاحة ٣).",
-        "es": "Descifra «KHOOR» (desplazamiento 3)."
+        "es": "Descifra «KHOOR» (desplazamiento 3).",
+        "fr": "Déchiffrez « KHOOR » (décalage de 3)."
       },
       "options": [
         "HELLO",
@@ -490,7 +547,8 @@
       "explain": {
         "en": "Shift each letter back 3: K→H, H→E, O→L, O→L, R→O.",
         "ar": "أزِح كل حرف ٣ إلى الوراء: $K → H$، $H → E$، $O → L$، $O → L$، $R → O$.",
-        "es": "Desplaza cada letra 3 hacia atrás: K→H, H→E, O→L, O→L, R→O."
+        "es": "Desplaza cada letra 3 hacia atrás: K→H, H→E, O→L, O→L, R→O.",
+        "fr": "Décalez chaque lettre de 3 en arrière : K→H, H→E, O→L, O→L, R→O."
       }
     },
     {
@@ -498,14 +556,16 @@
       "q": {
         "en": "With letters numbered A = 0 … Z = 25, encrypt Y (24) with shift 5. What number do you get?",
         "ar": "بترقيم الحروف A = 0 … Z = 25، شفّر الحرف Y (٢٤) بإزاحة ٥. ما الرقم الناتج؟",
-        "es": "Con las letras numeradas de A = 0 a Z = 25, cifra la Y (24) con desplazamiento 5. ¿Qué número obtienes?"
+        "es": "Con las letras numeradas de A = 0 a Z = 25, cifra la Y (24) con desplazamiento 5. ¿Qué número obtienes?",
+        "fr": "Les lettres étant numérotées A = 0 … Z = 25, chiffrez Y (24) avec un décalage de 5. Quel nombre obtenez-vous ?"
       },
       "answer": 3,
       "tol": 0,
       "solution": {
         "en": "$(24 + 5) \\bmod 26 = 29 − 26 = 3$, which is D.",
         "ar": "$(24 + 5) \\bmod 26 = 29 − 26 = 3$، وهو الحرف D.",
-        "es": "$(24 + 5) \\bmod 26 = 29 − 26 = 3$, que es la D."
+        "es": "$(24 + 5) \\bmod 26 = 29 − 26 = 3$, que es la D.",
+        "fr": "$(24 + 5) \\bmod 26 = 29 − 26 = 3$, c’est-à-dire D."
       }
     },
     {
@@ -513,14 +573,16 @@
       "q": {
         "en": "In a Caesar shift of 3 with A numbered 0, the ciphertext number is 0. What plaintext number was encoded?",
         "ar": "في إزاحة قيصر بمقدار ٣ مع ترقيم A بالصفر، رقم الرمز المشفّر ٠. ما رقم الرمز الأصلي؟",
-        "es": "En un cifrado César de desplazamiento 3 con la A numerada como 0, el número cifrado es 0. ¿Qué número original se codificó?"
+        "es": "En un cifrado César de desplazamiento 3 con la A numerada como 0, el número cifrado es 0. ¿Qué número original se codificó?",
+        "fr": "Dans un chiffre de César de décalage 3, avec A numéroté 0, le nombre chiffré est 0. Quel nombre du message en clair a été codé ?"
       },
       "answer": 23,
       "tol": 0,
       "solution": {
         "en": "Undo the shift: $0−3=−3$ is equivalent to 23 modulo 26.",
         "ar": "اعكس الإزاحة: $0−3=−3$ يكافئ ٢٣ بترديد ٢٦.",
-        "es": "Deshaz el desplazamiento: $0−3=−3$ equivale a 23 módulo 26."
+        "es": "Deshaz el desplazamiento: $0−3=−3$ equivale a 23 módulo 26.",
+        "fr": "Annulez le décalage : $0−3=−3$ est congru à 23 modulo 26."
       }
     },
     {
@@ -529,17 +591,20 @@
         {
           "en": "Simple ciphers fall to brute force or frequency analysis.",
           "ar": "الشيفرات البسيطة تنكسر بالتجربة الشاملة أو بتحليل التكرار.",
-          "es": "Los cifrados simples caen ante la fuerza bruta o el análisis de frecuencias."
+          "es": "Los cifrados simples caen ante la fuerza bruta o el análisis de frecuencias.",
+          "fr": "Les chiffrements simples cèdent à la force brute ou à l’analyse des fréquences."
         },
         {
           "en": "Public-key systems use easy-one-way, hard-backwards mathematics.",
           "ar": "أنظمة المفتاح العام تستخدم رياضيات سهلة باتجاه وصعبة بالعكس.",
-          "es": "Los sistemas de clave pública usan matemáticas fáciles en un sentido y difíciles en el contrario."
+          "es": "Los sistemas de clave pública usan matemáticas fáciles en un sentido y difíciles en el contrario.",
+          "fr": "Les systèmes à clé publique utilisent des opérations faciles dans un sens et difficiles à inverser."
         },
         {
           "en": "Security rests on secret keys, not secret methods.",
           "ar": "الأمن يقوم على سرية المفاتيح لا سرية الطرق.",
-          "es": "La seguridad se apoya en claves secretas, no en métodos secretos."
+          "es": "La seguridad se apoya en claves secretas, no en métodos secretos.",
+          "fr": "La sécurité repose sur le secret des clés, pas sur celui des méthodes."
         }
       ]
     }
@@ -551,7 +616,8 @@
       "note": {
         "en": "the first description of frequency analysis",
         "ar": "أول وصف لتحليل التكرار",
-        "es": "la primera descripción del análisis de frecuencias"
+        "es": "la primera descripción del análisis de frecuencias",
+        "fr": "la première description de l’analyse des fréquences"
       }
     },
     {
@@ -560,7 +626,8 @@
       "note": {
         "en": "articles on al-Kindi and the history of cryptology",
         "ar": "مقالات عن الكندي وتاريخ علم التعمية",
-        "es": "artículos sobre al-Kindi y la historia de la criptología"
+        "es": "artículos sobre al-Kindi y la historia de la criptología",
+        "fr": "articles sur al-Kindi et l’histoire de la cryptologie"
       }
     },
     {
@@ -569,13 +636,15 @@
       "note": {
         "en": "the arithmetic behind RSA",
         "ar": "الحساب الذي يقوم عليه RSA",
-        "es": "la aritmética detrás de RSA"
+        "es": "la aritmética detrás de RSA",
+        "fr": "l’arithmétique derrière RSA"
       }
     }
   ],
   "definition": {
     "en": "Cryptography uses mathematical rules and keys to protect information, for example by making a message unreadable without the appropriate key.",
     "ar": "التشفير يستخدم قواعد رياضية ومفاتيح لحماية المعلومات، مثل تحويل رسالة إلى صيغة لا تُقرأ دون المفتاح المناسب.",
-    "es": "La criptografía usa reglas matemáticas y claves para proteger la información; por ejemplo, haciendo que un mensaje sea ilegible sin la clave adecuada."
+    "es": "La criptografía usa reglas matemáticas y claves para proteger la información; por ejemplo, haciendo que un mensaje sea ilegible sin la clave adecuada.",
+    "fr": "La cryptographie utilise des règles mathématiques et des clés pour protéger l’information, par exemple en rendant un message illisible sans la bonne clé."
   }
 }

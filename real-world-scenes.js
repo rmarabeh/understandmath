@@ -25,9 +25,9 @@ function vMessageTree(P) {
   const heights = [35, 104, 184];
   const colours = ['var(--primary-text)', 'var(--predict-ink)', 'var(--primary-text)'];
   const labels = [
-    T('Sender', 'المرسل', 'Remitente'),
-    T('Day 1: 3 recipients', 'اليوم الأول: ٣ مستلمين', 'Día 1: 3 destinatarios'),
-    T('Day 2: 9 recipients', 'اليوم الثاني: ٩ مستلمين', 'Día 2: 9 personas')
+    T('Sender', 'المرسل', 'Remitente', 'Expéditeur'),
+    T('Day 1: 3 recipients', 'اليوم الأول: ٣ مستلمين', 'Día 1: 3 destinatarios', 'Jour 1 : 3 destinataires'),
+    T('Day 2: 9 recipients', 'اليوم الثاني: ٩ مستلمين', 'Día 2: 9 personas', 'Jour 2 : 9 destinataires')
   ];
   let svg = '';
   stages.forEach((row, day) => {
@@ -58,7 +58,7 @@ function vEvenShares(P) {
     </g>`;
   const draw = (total, top, start) => {
     let svg = vText(320, top + 23, total === 14
-      ? T('14 apples: even', '١٤ تفاحة: زوجي', '14 manzanas: par') : T('15 apples: odd', '١٥ تفاحة: فردي', '15 manzanas: impar'), 'var(--ink)', 23);
+      ? T('14 apples: even', '١٤ تفاحة: زوجي', '14 manzanas: par', '14 pommes : pair') : T('15 apples: odd', '١٥ تفاحة: فردي', '15 manzanas: impar', '15 pommes : impair'), 'var(--ink)', 23);
     const baskets = [20, 252];
     for (const [index, x] of baskets.entries()) {
       svg += `<rect x="${x}" y="${top + 35}" width="220" height="48" rx="14" fill="var(--soft)" stroke="var(--line)"/>`;
@@ -70,7 +70,7 @@ function vEvenShares(P) {
     const visible = vPhase(P, start + .43, start + .55);
     svg += `<g data-leftover="${leftover}" opacity="${visible}">` +
       (leftover ? apple(552, top + 60, 1) : '') +
-      vText(552, top + 106, leftover ? T('1 left', 'تبقّت ١', 'Sobra 1') : T('None left', 'لم يتبقّ شيء', 'No sobra ninguna'), 'var(--ink)', 18) + '</g>';
+      vText(552, top + 106, leftover ? T('1 left', 'تبقّت ١', 'Sobra 1', 'Il en reste 1') : T('None left', 'لم يتبقّ شيء', 'No sobra ninguna', 'Il n’en reste pas'), 'var(--ink)', 18) + '</g>';
     return svg;
   };
   return { h: 242, svg: draw(14, 4, 0) + draw(15, 123, .42) };
@@ -99,10 +99,10 @@ function vLemonadePour(P) {
     const level = .4 * juiceProgress + .6 * waterProgress;
     const fillBottom = bottom - 5, fillTop = fillBottom - (height - 17) * level;
     let svg = `<g data-recipe="${servings}"><rect x="${left}" y="9" width="290" height="278" rx="17" fill="var(--card)" stroke="var(--line)"/>` +
-      vText(centre, 35, servings === 1 ? T('One pitcher', 'إبريق واحد', 'Una jarra') : T('Double the recipe', 'ضاعف الوصفة', 'El doble de la receta'), glass, 22);
+      vText(centre, 35, servings === 1 ? T('One pitcher', 'إبريق واحد', 'Una jarra', 'Une carafe') : T('Double the recipe', 'ضاعف الوصفة', 'El doble de la receta', 'Doubler la recette'), glass, 22);
     for (const [row, count, color] of [[0, 2 * servings, lemon], [1, 3 * servings, water]]) {
       const y = 65 + 37 * row;
-      const label = row === 0 ? T('Lemon juice', 'عصير الليمون', 'Jugo de limón') : T('Water', 'الماء', 'Agua');
+      const label = row === 0 ? T('Lemon juice', 'عصير الليمون', 'Jugo de limón', 'Jus de citron') : T('Water', 'الماء', 'Agua', 'Eau');
       svg += vText(left + 60, y + 5, label, glass, 17);
       for (let i = 0; i < count; i++) {
         svg += `<g data-ingredient="${row === 0 ? 'juice' : 'water'}" transform="translate(${left + 116 + i * 28} ${y})">${cup(color)}</g>`;
@@ -129,7 +129,7 @@ function vPizzaSharing(P) {
     `<path d="M0 0 H${radius} A${radius} ${radius} 0 0 1 0 ${radius} Z"
       transform="rotate(${90 * index})" fill="${colours[index]}" stroke="#754723" stroke-width="2"/>
       <circle cx="${radius * .42}" cy="${radius * .42}" r="${radius * .11}" fill="#a53732" transform="rotate(${90 * index})"/>`;
-  let svg = vText(320, 22, T('Cut three pizzas into quarters', 'قسّم ثلاث بيتزا إلى أرباع', 'Corta tres pizzas en cuartos'), 'var(--ink)', 22);
+  let svg = vText(320, 22, T('Cut three pizzas into quarters', 'قسّم ثلاث بيتزا إلى أرباع', 'Corta tres pizzas en cuartos', 'Couper trois pizzas en quarts'), 'var(--ink)', 22);
   for (const x of [172, 320, 468]) {
     svg += `<g transform="translate(${x} 68)"><circle r="32" fill="#e8b242" stroke="#754723" stroke-width="3"/>
       <g opacity="${cut}">${colours.map((_, i) => slice(i, 32)).join('')}</g></g>`;
@@ -154,8 +154,8 @@ function vParkShortcut(P) {
     route('M250 219 L389 34', 'var(--predict-ink)', shortcut) +
     '<path d="M373 219 v-16 h16" fill="none" stroke="var(--ink)" stroke-width="2"/>' +
     '<circle cx="250" cy="219" r="6" fill="var(--ink)"/><circle cx="389" cy="34" r="6" fill="var(--ink)"/>' +
-    vText(242, 250, T('Start', 'البداية', 'Inicio'), 'var(--ink)', 19) +
-    vText(418, 37, T('School', 'المدرسة', 'Escuela'), 'var(--ink)', 19, 'start') +
+    vText(242, 250, T('Start', 'البداية', 'Inicio', 'Départ'), 'var(--ink)', 19) +
+    vText(418, 37, T('School', 'المدرسة', 'Escuela', 'École'), 'var(--ink)', 19, 'start') +
     vText(324, 245, '300 m', 'var(--primary-text)', 20) +
     vText(411, 135, '400 m', 'var(--primary-text)', 20, 'start') +
     vText(302, 124, '? m', 'var(--predict-ink)', 23);
@@ -178,8 +178,8 @@ function vFerrisWheelScene(P) {
     <circle cx="${cx}" cy="${cy}" r="5" fill="var(--primary-text)"/>` +
     vText(210, 151, '12 m', 'var(--ink)', 20) +
     vText(349, 82, '10 m', 'var(--primary-text)', 17) +
-    vText(485, 143, T('Cabin height', 'ارتفاع العربة', 'Altura de la cabina'), 'var(--predict-ink)', 17, 'start') +
-    vText(cx, 229, T('Ground', 'الأرض', 'Suelo'), 'var(--ink)', 19);
+    vText(485, 143, T('Cabin height', 'ارتفاع العربة', 'Altura de la cabina', 'Hauteur de la cabine'), 'var(--predict-ink)', 17, 'start') +
+    vText(cx, 229, T('Ground', 'الأرض', 'Suelo', 'Sol'), 'var(--ink)', 19);
   return { h: 246, svg };
 }
 
@@ -223,8 +223,8 @@ function vMatchstickSquares(P) {
 function vShadowTriangles(P) {
   const ground = 187, ray = 'var(--predict-ink)', shadow = 'var(--primary-text)';
   const diagrams = [
-    { x: 85, height: 84, title: T('Pole', 'العمود', 'Poste'), rise: T('1 m', '١ م', '1 m'), run: T('Shadow · 1.5 m', 'الظل · ١٫٥ م', 'Sombra · 1.5 m') },
-    { x: 329, height: 130, title: T('Tree', 'الشجرة', 'Árbol'), rise: T('? m', '؟ م', '? m'), run: T('Shadow · 12 m', 'الظل · ١٢ م', 'Sombra · 12 m'), tree: true }
+    { x: 85, height: 84, title: T('Pole', 'العمود', 'Poste', 'Poteau'), rise: T('1 m', '١ م', '1 m', '1 m'), run: T('Shadow · 1.5 m', 'الظل · ١٫٥ م', 'Sombra · 1.5 m', 'Ombre · 1.5 m') },
+    { x: 329, height: 130, title: T('Tree', 'الشجرة', 'Árbol', 'Arbre'), rise: T('? m', '؟ م', '? m', '? m'), run: T('Shadow · 12 m', 'الظل · ١٢ م', 'Sombra · 12 m', 'Ombre · 12 m'), tree: true }
   ];
   const svg = diagrams.map(({ x, height, title, rise, run, tree }) => {
     const tip = x + 1.5 * height, top = ground - height;

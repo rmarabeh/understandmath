@@ -4,12 +4,14 @@
   "title": {
     "en": "Conditional probability and Bayes",
     "ar": "الاحتمال الشرطي وقاعدة بايز",
-    "es": "Probabilidad condicional y Bayes"
+    "es": "Probabilidad condicional y Bayes",
+    "fr": "Probabilités conditionnelles et Bayes"
   },
   "question": {
     "en": "How does a new clue change what you should expect?",
     "ar": "كيف تغيّر معلومة جديدة ما تتوقّعه؟",
-    "es": "¿Cómo cambia una nueva pista lo que deberías esperar?"
+    "es": "¿Cómo cambia una nueva pista lo que deberías esperar?",
+    "fr": "Comment un nouvel indice change-t-il ce à quoi il faut s’attendre ?"
   },
   "prereq": [
     "probability",
@@ -24,12 +26,14 @@
     {
       "en": "Conditional probability restricts the sample to outcomes matching the evidence. Bayes’ rule finds the probability of a cause after observing that evidence.",
       "ar": "يحصر الاحتمال الشرطي العيّنة في النتائج التي توافق المعلومة الجديدة. وتحسب قاعدة بايز احتمال سبب بعد ملاحظة تلك المعلومة.",
-      "es": "La probabilidad condicional limita la muestra a los resultados que coinciden con la evidencia. La regla de Bayes halla la probabilidad de una causa después de observar esa evidencia."
+      "es": "La probabilidad condicional limita la muestra a los resultados que coinciden con la evidencia. La regla de Bayes halla la probabilidad de una causa después de observar esa evidencia.",
+      "fr": "Une probabilité conditionnelle restreint l’univers aux issues compatibles avec l’observation. La formule de Bayes donne la probabilité d’une cause après cette observation."
     },
     {
       "en": "When reviewing flagged items, combine the flag rates with each workshop’s production share.",
       "ar": "عند مراجعة القطع المعلّمة اجمع بين نسب ظهور العلامة وحصّة الإنتاج لكل ورشة.",
-      "es": "Al revisar artículos señalados, combina las tasas de señalamiento con la parte de la producción de cada taller."
+      "es": "Al revisar artículos señalados, combina las tasas de señalamiento con la parte de la producción de cada taller.",
+      "fr": "Pour examiner des articles signalés, combinez les taux de signalement avec la part de production de chaque atelier."
     }
   ],
   "blocks": [
@@ -38,12 +42,14 @@
       "title": {
         "en": "Which workshop made the item?",
         "ar": "أيّ ورشة صنعت القطعة؟",
-        "es": "¿Qué taller hizo el artículo?"
+        "es": "¿Qué taller hizo el artículo?",
+        "fr": "Quel atelier a fabriqué l’article ?"
       },
       "text": {
         "en": "Workshop A makes 80 of 100 items and flags 4 of its items. Workshop B makes 20 and flags 6. An item is chosen uniformly at random from the flagged items. Where did it come from?",
         "ar": "تصنع الورشة أ ٨٠ قطعة من أصل ١٠٠ وتضع علامة على ٤ من قطعها. وتصنع الورشة ب ٢٠ وتضع علامة على ٦. اختيرت قطعة عشوائياً من القطع المعلّمة. من أيّ ورشة جاءت؟",
-        "es": "El taller A hace 80 de cada 100 artículos y 4 de los suyos quedan señalados. El taller B hace 20 y 6 quedan señalados. Se elige al azar uno de los artículos señalados. ¿De dónde vino?"
+        "es": "El taller A hace 80 de cada 100 artículos y 4 de los suyos quedan señalados. El taller B hace 20 y 6 quedan señalados. Se elige al azar uno de los artículos señalados. ¿De dónde vino?",
+        "fr": "L’atelier A fabrique 80 articles sur 100, dont 4 sont signalés. L’atelier B en fabrique 20, dont 6 sont signalés. On choisit au hasard, uniformément, l’un des articles signalés. D’où vient-il ?"
       }
     },
     {
@@ -52,18 +58,21 @@
       "start": {
         "en": "Item",
         "ar": "قطعة",
-        "es": "Artículo"
+        "es": "Artículo",
+        "fr": "Article"
       },
       "stages": [
         {
           "en": "Workshop",
           "ar": "الورشة",
-          "es": "Taller"
+          "es": "Taller",
+          "fr": "Atelier"
         },
         {
           "en": "Flag",
           "ar": "العلامة",
-          "es": "Señal"
+          "es": "Señal",
+          "fr": "Signalement"
         }
       ],
       "children": [
@@ -78,7 +87,8 @@
               "label": {
                 "en": "Flagged",
                 "ar": "معلّمة",
-                "es": "Señalado"
+                "es": "Señalado",
+                "fr": "Signalé"
               },
               "chance": [
                 4,
@@ -89,7 +99,8 @@
               "label": {
                 "en": "Unflagged",
                 "ar": "بلا علامة",
-                "es": "No señalado"
+                "es": "No señalado",
+                "fr": "Non signalé"
               },
               "chance": [
                 76,
@@ -109,7 +120,8 @@
               "label": {
                 "en": "Flagged",
                 "ar": "معلّمة",
-                "es": "Señalado"
+                "es": "Señalado",
+                "fr": "Signalé"
               },
               "chance": [
                 6,
@@ -121,7 +133,8 @@
               "label": {
                 "en": "Unflagged",
                 "ar": "بلا علامة",
-                "es": "No señalado"
+                "es": "No señalado",
+                "fr": "Non signalé"
               },
               "chance": [
                 14,
@@ -134,7 +147,8 @@
       "caption": {
         "en": "Both workshops contribute flagged items. Restrict the final sample to those two leaves.",
         "ar": "تساهم الورشتان بقطع معلّمة. احصر العيّنة النهائية في هذين الفرعين.",
-        "es": "Ambos talleres aportan artículos señalados. Limita la muestra final a esas dos hojas."
+        "es": "Ambos talleres aportan artículos señalados. Limita la muestra final a esas dos hojas.",
+        "fr": "Les deux ateliers ont des articles signalés. Restreignez l’univers final à ces deux feuilles."
       }
     },
     {
@@ -142,7 +156,8 @@
       "text": {
         "en": "Conditional probability restricts the sample to outcomes matching the evidence. Bayes’ rule finds the probability of a cause after observing that evidence.",
         "ar": "يحصر الاحتمال الشرطي العيّنة في النتائج التي توافق المعلومة الجديدة. وتحسب قاعدة بايز احتمال سبب بعد ملاحظة تلك المعلومة.",
-        "es": "La probabilidad condicional limita la muestra a los resultados que coinciden con la evidencia. La regla de Bayes halla la probabilidad de una causa después de observar esa evidencia."
+        "es": "La probabilidad condicional limita la muestra a los resultados que coinciden con la evidencia. La regla de Bayes halla la probabilidad de una causa después de observar esa evidencia.",
+        "fr": "Une probabilité conditionnelle restreint l’univers aux issues compatibles avec l’observation. La formule de Bayes donne la probabilité d’une cause après cette observation."
       }
     },
     {
@@ -150,7 +165,8 @@
       "text": {
         "en": "The numerator is one joint path. The denominator is the total probability of the evidence, obtained by adding all disjoint paths that produce it.",
         "ar": "البسط احتمال مسار مشترك واحد. والمقام احتمال المعلومة الجديدة، ويُحسب بجمع احتمالات كل المسارات المنفصلة التي تؤدّي إليها.",
-        "es": "El numerador es un solo camino conjunto. El denominador es la probabilidad total de la evidencia, que se obtiene sumando todos los caminos disjuntos que la producen."
+        "es": "El numerador es un solo camino conjunto. El denominador es la probabilidad total de la evidencia, que se obtiene sumando todos los caminos disjuntos que la producen.",
+        "fr": "Le numérateur est un seul chemin conjoint. Le dénominateur est la probabilité totale de l’observation, obtenue en additionnant tous les chemins disjoints qui y mènent."
       }
     },
     {
@@ -162,30 +178,35 @@
       "title": {
         "en": "A flagged item from B",
         "ar": "قطعة معلّمة من ب",
-        "es": "Un artículo señalado del taller B"
+        "es": "Un artículo señalado del taller B",
+        "fr": "Un article signalé venant de B"
       },
       "steps": [
         {
           "en": "There are $4+6=10$ flagged items; $6$ came from B.",
           "ar": "هناك $4+6=10$ قطع معلّمة، منها $6$ من الورشة ب.",
-          "es": "Hay $4+6=10$ artículos señalados; $6$ vinieron de B."
+          "es": "Hay $4+6=10$ artículos señalados; $6$ vinieron de B.",
+          "fr": "Il y a $4+6=10$ articles signalés ; $6$ viennent de B."
         },
         {
           "en": "Once we know the item is flagged, we choose among those 10. The chance it came from B is $6/10=60%$.",
           "ar": "بعد معرفة أن القطعة معلّمة، نحصر الاختيار في القطع العشر. احتمال أن تكون من ب هو $6/10=60%$.",
-          "es": "Una vez que sabemos que el artículo está señalado, elegimos entre esos 10. La probabilidad de que viniera de B es $6/10=60%$."
+          "es": "Una vez que sabemos que el artículo está señalado, elegimos entre esos 10. La probabilidad de que viniera de B es $6/10=60%$.",
+          "fr": "Une fois que l’on sait l’article signalé, on choisit parmi ces 10. La probabilité qu’il vienne de B est $6/10=60%$."
         },
         {
           "en": "Workshop B supplies 20% of all items but flags a larger share of its own output.",
           "ar": "تصنع ب ٢٠٪ من جميع القطع، لكن نسبة القطع المعلّمة بين منتجاتها أعلى.",
-          "es": "El taller B aporta el 20% de todos los artículos, pero una parte mayor de los suyos queda señalada."
+          "es": "El taller B aporta el 20% de todos los artículos, pero una parte mayor de los suyos queda señalada.",
+          "fr": "L’atelier B fournit 20 % de tous les articles, mais une plus grande part de sa production est signalée."
         }
       ],
       "stepDiagram": true,
       "intro": {
         "en": "Of 100 items, A makes 80 and flags 4 of them. B makes 20 and flags 6 of them.",
         "ar": "من كل ١٠٠ قطعة، تصنع أ ٨٠ وتعلّم ٤ منها، وتصنع ب ٢٠ وتعلّم ٦ منها.",
-        "es": "De 100 artículos, A hace 80 y 4 de ellos quedan señalados. B hace 20 y 6 de ellos quedan señalados."
+        "es": "De 100 artículos, A hace 80 y 4 de ellos quedan señalados. B hace 20 y 6 de ellos quedan señalados.",
+        "fr": "Sur 100 articles, A en fabrique 80, dont 4 signalés. B en fabrique 20, dont 6 signalés."
       }
     },
     {
@@ -193,25 +214,29 @@
       "title": {
         "en": "An unflagged item from B",
         "ar": "قطعة بلا علامة من ب",
-        "es": "Un artículo no señalado del taller B"
+        "es": "Un artículo no señalado del taller B",
+        "fr": "Un article non signalé venant de B"
       },
       "steps": [
         {
           "en": "Workshop A makes $80−4=76$ unflagged items and B makes $20−6=14$.",
           "ar": "تصنع أ $80−4=76$ قطعة بلا علامة، وتصنع ب $20−6=14$ قطعة بلا علامة.",
-          "es": "El taller A hace $80−4=76$ artículos no señalados y B hace $20−6=14$."
+          "es": "El taller A hace $80−4=76$ artículos no señalados y B hace $20−6=14$.",
+          "fr": "L’atelier A fabrique $80−4=76$ articles non signalés et B en fabrique $20−6=14$."
         },
         {
           "en": "Among the $76+14=90$ unflagged items, $14$ came from B. The conditional probability is $14/90≈15.6%$.",
           "ar": "من بين $76+14=90$ قطعة بلا علامة، جاءت $14$ من ب. الاحتمال الشرطي هو $14/90≈15.6%$.",
-          "es": "Entre los $76+14=90$ artículos no señalados, $14$ vinieron de B. La probabilidad condicional es $14/90≈15.6%$."
+          "es": "Entre los $76+14=90$ artículos no señalados, $14$ vinieron de B. La probabilidad condicional es $14/90≈15.6%$.",
+          "fr": "Parmi les $76+14=90$ articles non signalés, $14$ viennent de B. La probabilité conditionnelle est $14/90≈15.6%$."
         }
       ],
       "stepDiagram": true,
       "intro": {
         "en": "Of 100 items, A makes 80 and flags 4 of them. B makes 20 and flags 6 of them.",
         "ar": "من كل ١٠٠ قطعة، تصنع أ ٨٠ وتعلّم ٤ منها، وتصنع ب ٢٠ وتعلّم ٦ منها.",
-        "es": "De 100 artículos, A hace 80 y 4 de ellos quedan señalados. B hace 20 y 6 de ellos quedan señalados."
+        "es": "De 100 artículos, A hace 80 y 4 de ellos quedan señalados. B hace 20 y 6 de ellos quedan señalados.",
+        "fr": "Sur 100 articles, A en fabrique 80, dont 4 signalés. B en fabrique 20, dont 6 signalés."
       }
     },
     {
@@ -219,17 +244,20 @@
       "wrong": {
         "en": "“From B given flagged” equals “flagged given B”.",
         "ar": "«من ب بشرط العلامة» يساوي «معلّمة بشرط أنها من ب».",
-        "es": "«De B, dado que está señalado» es igual a «señalado, dado que es de B»."
+        "es": "«De B, dado que está señalado» es igual a «señalado, dado que es de B».",
+        "fr": "« Venant de B sachant signalé » est égal à « signalé sachant venant de B »."
       },
       "right": {
         "en": "The first divides by 10 flagged items. The second divides by 20 B items.",
         "ar": "الأول يقسم على ١٠ قطع معلّمة. والثاني يقسم على ٢٠ قطعة من ب.",
-        "es": "La primera divide entre 10 artículos señalados. La segunda divide entre 20 artículos de B."
+        "es": "La primera divide entre 10 artículos señalados. La segunda divide entre 20 artículos de B.",
+        "fr": "Le premier divise par 10 articles signalés. Le second divise par 20 articles de B."
       },
       "why": {
         "en": "The numerator is one joint path. The denominator is the total probability of the evidence, obtained by adding all disjoint paths that produce it.",
         "ar": "البسط احتمال مسار مشترك واحد. والمقام احتمال المعلومة الجديدة، ويُحسب بجمع احتمالات كل المسارات المنفصلة التي تؤدّي إليها.",
-        "es": "El numerador es un solo camino conjunto. El denominador es la probabilidad total de la evidencia, que se obtiene sumando todos los caminos disjuntos que la producen."
+        "es": "El numerador es un solo camino conjunto. El denominador es la probabilidad total de la evidencia, que se obtiene sumando todos los caminos disjuntos que la producen.",
+        "fr": "Le numérateur est un seul chemin conjoint. Le dénominateur est la probabilité totale de l’observation, obtenue en additionnant tous les chemins disjoints qui y mènent."
       }
     },
     {
@@ -239,12 +267,14 @@
           "title": {
             "en": "Quality control",
             "ar": "ضبط الجودة",
-            "es": "Control de calidad"
+            "es": "Control de calidad",
+            "fr": "Contrôle de qualité"
           },
           "text": {
             "en": "When reviewing flagged items, combine the flag rates with each workshop’s production share.",
             "ar": "عند مراجعة القطع المعلّمة اجمع بين نسب ظهور العلامة وحصّة الإنتاج لكل ورشة.",
-            "es": "Al revisar artículos señalados, combina las tasas de señalamiento con la parte de la producción de cada taller."
+            "es": "Al revisar artículos señalados, combina las tasas de señalamiento con la parte de la producción de cada taller.",
+            "fr": "Pour examiner des articles signalés, combinez les taux de signalement avec la part de production de chaque atelier."
           }
         }
       ]
@@ -254,13 +284,15 @@
       "q": {
         "en": "Among flagged items, what percent came from A?",
         "ar": "كم في المئة من القطع المعلّمة جاءت من أ؟",
-        "es": "Entre los artículos señalados, ¿qué porcentaje vino de A?"
+        "es": "Entre los artículos señalados, ¿qué porcentaje vino de A?",
+        "fr": "Parmi les articles signalés, quel pourcentage vient de A ?"
       },
       "answer": 40,
       "solution": {
         "en": "$4/10=40%$.",
         "ar": "$4/10=40%$.",
-        "es": "$4/10=40%$."
+        "es": "$4/10=40%$.",
+        "fr": "$4/10=40%$."
       },
       "tol": 0,
       "answerUnit": "percent"
@@ -270,13 +302,15 @@
       "q": {
         "en": "Among items made by B, what percent were flagged?",
         "ar": "كم في المئة من قطع الورشة ب كانت معلّمة؟",
-        "es": "Entre los artículos hechos por B, ¿qué porcentaje quedó señalado?"
+        "es": "Entre los artículos hechos por B, ¿qué porcentaje quedó señalado?",
+        "fr": "Parmi les articles fabriqués par B, quel pourcentage a été signalé ?"
       },
       "answer": 30,
       "solution": {
         "en": "$6/20=30%$.",
         "ar": "$6/20=30%$.",
-        "es": "$6/20=30%$."
+        "es": "$6/20=30%$.",
+        "fr": "$6/20=30%$."
       },
       "tol": 0,
       "answerUnit": "percent"
@@ -286,28 +320,33 @@
       "q": {
         "en": "Which paths make up the denominator for an item known to be flagged?",
         "ar": "أيّ مسارات تكوّن المقام لقطعة نعرف أنها معلّمة؟",
-        "es": "¿Qué caminos forman el denominador para un artículo que se sabe que está señalado?"
+        "es": "¿Qué caminos forman el denominador para un artículo que se sabe que está señalado?",
+        "fr": "Quels chemins forment le dénominateur pour un article que l’on sait signalé ?"
       },
       "explain": {
         "en": "Include flagged items from every workshop.",
         "ar": "أدرج القطع المعلّمة من كل الورش.",
-        "es": "Incluye los artículos señalados de todos los talleres."
+        "es": "Incluye los artículos señalados de todos los talleres.",
+        "fr": "Comptez les articles signalés de tous les ateliers."
       },
       "options": [
         {
           "en": "Both flagged paths",
           "ar": "مسارا القطع المعلّمة",
-          "es": "Los dos caminos señalados"
+          "es": "Los dos caminos señalados",
+          "fr": "Les deux chemins « signalé »"
         },
         {
           "en": "All paths from B",
           "ar": "كل مسارات ب",
-          "es": "Todos los caminos de B"
+          "es": "Todos los caminos de B",
+          "fr": "Tous les chemins de B"
         },
         {
           "en": "Only the highlighted path",
           "ar": "المسار الملوّن وحده",
-          "es": "Solo el camino resaltado"
+          "es": "Solo el camino resaltado",
+          "fr": "Seulement le chemin mis en évidence"
         }
       ],
       "answer": 0
@@ -318,12 +357,14 @@
         {
           "en": "Conditional probability restricts the sample to outcomes matching the evidence. Bayes’ rule finds the probability of a cause after observing that evidence.",
           "ar": "يحصر الاحتمال الشرطي العيّنة في النتائج التي توافق المعلومة الجديدة. وتحسب قاعدة بايز احتمال سبب بعد ملاحظة تلك المعلومة.",
-          "es": "La probabilidad condicional limita la muestra a los resultados que coinciden con la evidencia. La regla de Bayes halla la probabilidad de una causa después de observar esa evidencia."
+          "es": "La probabilidad condicional limita la muestra a los resultados que coinciden con la evidencia. La regla de Bayes halla la probabilidad de una causa después de observar esa evidencia.",
+          "fr": "Une probabilité conditionnelle restreint l’univers aux issues compatibles avec l’observation. La formule de Bayes donne la probabilité d’une cause après cette observation."
         },
         {
           "en": "The first divides by 10 flagged items. The second divides by 20 B items.",
           "ar": "الأول يقسم على ١٠ قطع معلّمة. والثاني يقسم على ٢٠ قطعة من ب.",
-          "es": "La primera divide entre 10 artículos señalados. La segunda divide entre 20 artículos de B."
+          "es": "La primera divide entre 10 artículos señalados. La segunda divide entre 20 artículos de B.",
+          "fr": "Le premier divise par 10 articles signalés. Le second divise par 20 articles de B."
         }
       ]
     }
@@ -341,6 +382,7 @@
   "definition": {
     "en": "Conditional probability restricts the sample to outcomes matching the evidence. Bayes’ rule finds the probability of a cause after observing that evidence.",
     "ar": "يحصر الاحتمال الشرطي العيّنة في النتائج التي توافق المعلومة الجديدة. وتحسب قاعدة بايز احتمال سبب بعد ملاحظة تلك المعلومة.",
-    "es": "La probabilidad condicional limita la muestra a los resultados que coinciden con la evidencia. La regla de Bayes halla la probabilidad de una causa después de observar esa evidencia."
+    "es": "La probabilidad condicional limita la muestra a los resultados que coinciden con la evidencia. La regla de Bayes halla la probabilidad de una causa después de observar esa evidencia.",
+    "fr": "Une probabilité conditionnelle restreint l’univers aux issues compatibles avec l’observation. La formule de Bayes donne la probabilité d’une cause après cette observation."
   }
 }

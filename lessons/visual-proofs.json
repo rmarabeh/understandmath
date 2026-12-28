@@ -12,28 +12,33 @@
   "title": {
     "en": "Visual proofs",
     "ar": "البراهين البصرية",
-    "es": "Demostraciones visuales"
+    "es": "Demostraciones visuales",
+    "fr": "Preuves visuelles"
   },
   "question": {
     "en": "Can a picture prove a mathematical fact, so that you can see why it must be true?",
     "ar": "هل يمكن لصورة أن تبرهن حقيقة رياضية، فترى بعينك لماذا يجب أن تكون صحيحة؟",
-    "es": "¿Puede un dibujo demostrar un hecho matemático, de modo que veas por qué tiene que ser cierto?"
+    "es": "¿Puede un dibujo demostrar un hecho matemático, de modo que veas por qué tiene que ser cierto?",
+    "fr": "Une image peut-elle prouver un fait mathématique, au point de voir pourquoi il est forcément vrai ?"
   },
   "objectives": [
     {
       "en": "Read a picture as an argument.",
       "ar": "قراءة الصورة على أنها حجة.",
-      "es": "Leer un dibujo como un argumento."
+      "es": "Leer un dibujo como un argumento.",
+      "fr": "Lire une image comme un raisonnement."
     },
     {
       "en": "See why $1 + 3 + 5 + ⋯$ gives square numbers.",
       "ar": "رؤية لماذا يعطي $1 + 3 + 5 + ⋯$ أعداداً مربعة.",
-      "es": "Ver por qué $1 + 3 + 5 + ⋯$ da números cuadrados."
+      "es": "Ver por qué $1 + 3 + 5 + ⋯$ da números cuadrados.",
+      "fr": "Voir pourquoi $1 + 3 + 5 + ⋯$ donne des nombres carrés."
     },
     {
       "en": "Turn a visual idea into algebra.",
       "ar": "تحويل الفكرة البصرية إلى جبر.",
-      "es": "Convertir una idea visual en álgebra."
+      "es": "Convertir una idea visual en álgebra.",
+      "fr": "Traduire une idée visuelle en algèbre."
     }
   ],
   "blocks": [
@@ -42,7 +47,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -50,12 +56,14 @@
       "title": {
         "en": "Tiling a square floor",
         "ar": "تبليط أرضية مربعة",
-        "es": "Embaldosar un piso cuadrado"
+        "es": "Embaldosar un piso cuadrado",
+        "fr": "Carreler un sol carré"
       },
       "text": {
         "en": "Start with one tile. Add an L-shaped border around it to make a 2 × 2 square: that border has 3 tiles. Add another L-shaped border to make 3 × 3: 5 tiles. Then 7, then 9… Each border is the next odd number.",
         "ar": "ابدأ ببلاطة واحدة. أضف حولها إطاراً على شكل حرف L لتصنع مربعاً ٢ × ٢: في هذا الإطار ٣ بلاطات. أضف إطاراً آخر لتصنع ٣ × ٣: ٥ بلاطات. ثم ٧، ثم ٩… كل إطار هو العدد الفردي التالي.",
-        "es": "Empieza con una baldosa. Añade alrededor un borde en forma de L para hacer un cuadrado de 2 × 2: ese borde tiene 3 baldosas. Añade otro borde en L para hacer 3 × 3: 5 baldosas. Luego 7, luego 9… Cada borde es el siguiente número impar."
+        "es": "Empieza con una baldosa. Añade alrededor un borde en forma de L para hacer un cuadrado de 2 × 2: ese borde tiene 3 baldosas. Añade otro borde en L para hacer 3 × 3: 5 baldosas. Luego 7, luego 9… Cada borde es el siguiente número impar.",
+        "fr": "Commencez par un carreau. Ajoutez autour une bordure en L pour former un carré 2 × 2 : cette bordure a 3 carreaux. Ajoutez une autre bordure en L pour obtenir 3 × 3 : 5 carreaux. Puis 7, puis 9… Chaque bordure est le nombre impair suivant."
       }
     },
     {
@@ -67,7 +75,8 @@
           "label": {
             "en": "Start with one tile",
             "ar": "ابدأ ببلاطة واحدة",
-            "es": "Empieza con una baldosa"
+            "es": "Empieza con una baldosa",
+            "fr": "Commencer par un carreau"
           },
           "value": "1"
         },
@@ -76,7 +85,8 @@
           "label": {
             "en": "Add an L of 3 tiles",
             "ar": "أضف ٣ بلاطات على شكل زاوية",
-            "es": "Añade una L de 3 baldosas"
+            "es": "Añade una L de 3 baldosas",
+            "fr": "Ajouter un L de 3 carreaux"
           },
           "value": "1 + 3 = 4"
         },
@@ -85,7 +95,8 @@
           "label": {
             "en": "Add another L of 5",
             "ar": "أضف ٥ بلاطات أخرى",
-            "es": "Añade otra L de 5"
+            "es": "Añade otra L de 5",
+            "fr": "Ajouter un autre L de 5"
           },
           "value": "4 + 5 = 9"
         }
@@ -93,7 +104,8 @@
       "caption": {
         "en": "Start with one tile (1), Add an L of 3 tiles (1 + 3 = 4), Add another L of 5 (4 + 5 = 9).",
         "ar": "ابدأ ببلاطة واحدة (1)، أضف ٣ بلاطات على شكل زاوية (1 + 3 = 4)، أضف ٥ بلاطات أخرى (4 + 5 = 9).",
-        "es": "Empieza con una baldosa (1), Añade una L de 3 baldosas (1 + 3 = 4), Añade otra L de 5 (4 + 5 = 9)."
+        "es": "Empieza con una baldosa (1), Añade una L de 3 baldosas (1 + 3 = 4), Añade otra L de 5 (4 + 5 = 9).",
+        "fr": "Commencer par un carreau (1), ajouter un L de 3 carreaux (1 + 3 = 4), ajouter un autre L de 5 (4 + 5 = 9)."
       }
     },
     {
@@ -121,7 +133,8 @@
       "caption": {
         "en": "The sums are 1, 4, 9, 16: the square numbers.",
         "ar": "المجاميع ١، ٤، ٩، ١٦: الأعداد المربعة.",
-        "es": "Las sumas son 1, 4, 9, 16: los números cuadrados."
+        "es": "Las sumas son 1, 4, 9, 16: los números cuadrados.",
+        "fr": "Les sommes sont 1, 4, 9, 16 : les nombres carrés."
       }
     },
     {
@@ -130,17 +143,20 @@
         {
           "en": "Borders added",
           "ar": "الإطارات المضافة",
-          "es": "Bordes añadidos"
+          "es": "Bordes añadidos",
+          "fr": "Bordures ajoutées"
         },
         {
           "en": "Sum of odd numbers",
           "ar": "مجموع الأعداد الفردية",
-          "es": "Suma de números impares"
+          "es": "Suma de números impares",
+          "fr": "Somme des nombres impairs"
         },
         {
           "en": "Square formed",
           "ar": "المربع الناتج",
-          "es": "Cuadrado formado"
+          "es": "Cuadrado formado",
+          "fr": "Carré formé"
         }
       ],
       "rows": [
@@ -173,7 +189,8 @@
       "caption": {
         "en": "Each L-shaped border turns an n × n square into an (n + 1) × (n + 1) square.",
         "ar": "كل إطار على شكل L يحوّل المربع n × n إلى مربع (n + 1) × (n + 1).",
-        "es": "Cada borde en forma de L convierte un cuadrado n × n en uno de (n + 1) × (n + 1)."
+        "es": "Cada borde en forma de L convierte un cuadrado n × n en uno de (n + 1) × (n + 1).",
+        "fr": "Chaque bordure en L transforme un carré n × n en un carré (n + 1) × (n + 1)."
       }
     },
     {
@@ -181,7 +198,8 @@
       "text": {
         "en": "The picture does more than show examples: it shows **why** the pattern continues forever. To grow an $n × n$ square by one, you always add $n$ tiles along one side, $n$ along the other, and 1 in the corner: $2n + 1$ tiles, the next odd number.",
         "ar": "الصورة تفعل أكثر من عرض أمثلة: إنها تبيّن **لماذا** يستمر النمط إلى الأبد. لتكبير مربع $n × n$ بمقدار واحد تضيف دائماً $n$ بلاطة على جانب، و $n$ على الجانب الآخر، و١ في الزاوية: أي $2n + 1$ بلاطة، وهو العدد الفردي التالي.",
-        "es": "El dibujo hace más que mostrar ejemplos: muestra **por qué** el patrón continúa para siempre. Para ampliar en uno un cuadrado $n × n$, siempre añades $n$ baldosas en un lado, $n$ en el otro y 1 en la esquina: $2n + 1$ baldosas, el siguiente número impar."
+        "es": "El dibujo hace más que mostrar ejemplos: muestra **por qué** el patrón continúa para siempre. Para ampliar en uno un cuadrado $n × n$, siempre añades $n$ baldosas en un lado, $n$ en el otro y 1 en la esquina: $2n + 1$ baldosas, el siguiente número impar.",
+        "fr": "L’image fait plus que montrer des exemples : elle montre **pourquoi** la régularité continue sans fin. Pour agrandir de un un carré $n × n$, on ajoute toujours $n$ carreaux le long d’un côté, $n$ le long de l’autre et 1 dans le coin : $2n + 1$ carreaux, le nombre impair suivant."
       }
     },
     {
@@ -193,7 +211,8 @@
       "text": {
         "en": "A **visual proof** (or proof without words) is a diagram arranged so that a general fact becomes evident. To count as a proof, the picture must work for every case, not only the one drawn.",
         "ar": "**البرهان البصري** (أو البرهان بلا كلمات) رسم مرتّب بحيث تصبح حقيقة عامة واضحة. ولكي يُعد برهاناً، يجب أن تصلح الصورة لكل حالة، لا للحالة المرسومة فقط.",
-        "es": "Una **demostración visual** (o demostración sin palabras) es un diagrama dispuesto de modo que un hecho general se haga evidente. Para que cuente como demostración, el dibujo debe servir para todos los casos, no solo para el que se dibuja."
+        "es": "Una **demostración visual** (o demostración sin palabras) es un diagrama dispuesto de modo que un hecho general se haga evidente. Para que cuente como demostración, el dibujo debe servir para todos los casos, no solo para el que se dibuja.",
+        "fr": "Une **preuve visuelle** (ou preuve sans mots) est un schéma disposé de façon à rendre évident un fait général. Pour valoir preuve, l’image doit marcher dans tous les cas, pas seulement dans celui qui est dessiné."
       }
     },
     {
@@ -201,23 +220,27 @@
       "title": {
         "en": "Adding 1 + 2 + ⋯ + n with a staircase",
         "ar": "جمع 1 + 2 + ⋯ + n بدرج",
-        "es": "Sumar 1 + 2 + ⋯ + n con una escalera"
+        "es": "Sumar 1 + 2 + ⋯ + n con una escalera",
+        "fr": "Additionner 1 + 2 + ⋯ + n avec un escalier"
       },
       "steps": [
         {
           "en": "Draw columns of 1, 2, 3, …, $n$ squares: a staircase.",
           "ar": "ارسم أعمدة من ١، ٢، ٣، …، $n$ مربعاً: درج.",
-          "es": "Dibuja columnas de 1, 2, 3, …, $n$ cuadrados: una escalera."
+          "es": "Dibuja columnas de 1, 2, 3, …, $n$ cuadrados: una escalera.",
+          "fr": "Dessinez des colonnes de 1, 2, 3, …, $n$ carrés : un escalier."
         },
         {
           "en": "Make a copy, turn it upside down and fit it on top: together they form an $n × (n + 1)$ rectangle.",
           "ar": "اصنع نسخة واقلبها وضعها فوقه: معاً يكوّنان مستطيلاً $n × (n + 1)$.",
-          "es": "Haz una copia, dale la vuelta y encájala encima: juntas forman un rectángulo de $n × (n + 1)$."
+          "es": "Haz una copia, dale la vuelta y encájala encima: juntas forman un rectángulo de $n × (n + 1)$.",
+          "fr": "Faites-en une copie, retournez-la et posez-la au-dessus : ensemble, elles forment un rectangle $n × (n + 1)$."
         },
         {
           "en": "One staircase is half the rectangle: $1 + 2 + ⋯ + n = [[n(n + 1)|2]]$.",
           "ar": "الدرج الواحد نصف المستطيل: $1 + 2 + ⋯ + n = [[n(n + 1)|2]]$.",
-          "es": "Una escalera es la mitad del rectángulo: $1 + 2 + ⋯ + n = [[n(n + 1)|2]]$."
+          "es": "Una escalera es la mitad del rectángulo: $1 + 2 + ⋯ + n = [[n(n + 1)|2]]$.",
+          "fr": "Un escalier est la moitié du rectangle : $1 + 2 + ⋯ + n = [[n(n + 1)|2]]$."
         }
       ],
       "stepDiagram": true
@@ -234,7 +257,8 @@
       "caption": {
         "en": "A proof you can see: the square $(a + b)^2$ is made of $a^2$, $b^2$ and two rectangles $ab$.",
         "ar": "برهان تراه بعينك: المربع $(a + b)^2$ مكوّن من $a^2$ و $b^2$ ومستطيلين $ab$.",
-        "es": "Una demostración que puedes ver: el cuadrado $(a + b)^2$ está hecho de $a^2$, $b^2$ y dos rectángulos $ab$."
+        "es": "Una demostración que puedes ver: el cuadrado $(a + b)^2$ está hecho de $a^2$, $b^2$ y dos rectángulos $ab$.",
+        "fr": "Une preuve qui se voit : le carré $(a + b)^2$ est formé de $a^2$, de $b^2$ et de deux rectangles $ab$."
       }
     },
     {
@@ -246,7 +270,8 @@
       "caption": {
         "en": "Squares on the sides of a right triangle: 9 + 16 = 25.",
         "ar": "مربعات على أضلاع مثلث قائم: 9 + 16 = 25.",
-        "es": "Cuadrados sobre los lados de un triángulo rectángulo: 9 + 16 = 25."
+        "es": "Cuadrados sobre los lados de un triángulo rectángulo: 9 + 16 = 25.",
+        "fr": "Carrés sur les côtés d’un triangle rectangle : 9 + 16 = 25."
       }
     },
     {
@@ -254,17 +279,20 @@
       "wrong": {
         "en": "A picture of one case proves the general statement.",
         "ar": "صورة لحالة واحدة تبرهن العبارة العامة.",
-        "es": "El dibujo de un caso demuestra el enunciado general."
+        "es": "El dibujo de un caso demuestra el enunciado general.",
+        "fr": "L’image d’un seul cas prouve l’énoncé général."
       },
       "right": {
         "en": "The picture must show a construction that works for every $n$.",
         "ar": "يجب أن تُظهر الصورة طريقة بناء تصلح لكل $n$.",
-        "es": "El dibujo debe mostrar una construcción que funcione para todo $n$."
+        "es": "El dibujo debe mostrar una construcción que funcione para todo $n$.",
+        "fr": "L’image doit montrer une construction qui marche pour tout $n$."
       },
       "why": {
         "en": "Pictures can mislead (slightly wrong angles, hidden gaps); a good visual proof explains a step that always works.",
         "ar": "الصور قد تضلّل (زوايا خاطئة قليلاً أو فجوات خفية)، والبرهان البصري الجيد يشرح خطوة تنجح دائماً.",
-        "es": "Los dibujos pueden engañar (ángulos ligeramente incorrectos, huecos ocultos); una buena demostración visual explica un paso que siempre funciona."
+        "es": "Los dibujos pueden engañar (ángulos ligeramente incorrectos, huecos ocultos); una buena demostración visual explica un paso que siempre funciona.",
+        "fr": "Les images peuvent tromper (angles légèrement faux, écarts cachés) ; une bonne preuve visuelle explique une étape toujours valable."
       }
     },
     {
@@ -274,36 +302,42 @@
           "title": {
             "en": "Teaching",
             "ar": "التعليم",
-            "es": "Enseñanza"
+            "es": "Enseñanza",
+            "fr": "Enseignement"
           },
           "text": {
             "en": "Visual proofs help learners see the reason behind formulas instead of memorising them.",
             "ar": "البراهين البصرية تساعد المتعلمين على رؤية سبب الصيغ بدلاً من حفظها.",
-            "es": "Las demostraciones visuales ayudan a ver la razón de las fórmulas en lugar de memorizarlas."
+            "es": "Las demostraciones visuales ayudan a ver la razón de las fórmulas en lugar de memorizarlas.",
+            "fr": "Les preuves visuelles aident les élèves à voir la raison des formules au lieu de les apprendre par cœur."
           }
         },
         {
           "title": {
             "en": "Design",
             "ar": "التصميم",
-            "es": "Diseño"
+            "es": "Diseño",
+            "fr": "Design"
           },
           "text": {
             "en": "Tiling and packing problems are solved by rearranging shapes, the same idea.",
             "ar": "مسائل التبليط والتعبئة تُحل بإعادة ترتيب الأشكال، وهي الفكرة نفسها.",
-            "es": "Los problemas de embaldosar y empaquetar se resuelven reordenando figuras: la misma idea."
+            "es": "Los problemas de embaldosar y empaquetar se resuelven reordenando figuras: la misma idea.",
+            "fr": "On résout les problèmes de pavage et de rangement en réorganisant des formes : c’est la même idée."
           }
         },
         {
           "title": {
             "en": "Research",
             "ar": "البحث",
-            "es": "Investigación"
+            "es": "Investigación",
+            "fr": "Recherche"
           },
           "text": {
             "en": "Mathematicians often find a proof by drawing first and writing the algebra afterwards.",
             "ar": "كثيراً ما يجد الرياضيون البرهان بالرسم أولاً ثم كتابة الجبر بعد ذلك.",
-            "es": "En matemáticas es frecuente hallar una demostración dibujando primero y escribiendo el álgebra después."
+            "es": "En matemáticas es frecuente hallar una demostración dibujando primero y escribiendo el álgebra después.",
+            "fr": "Les mathématiciens trouvent souvent une preuve en dessinant d’abord, puis en écrivant l’algèbre."
           }
         }
       ]
@@ -314,7 +348,8 @@
       "text": {
         "en": "Diagrams have been used as arguments for thousands of years: the Chinese Zhoubi Suanjing explains the right-triangle rule with a square diagram, and Greek mathematicians studied \"figurate numbers\" (triangular and square numbers made of dots). Roger Nelsen's books Proofs Without Words collect hundreds of modern examples.",
         "ar": "استُخدمت الرسوم حججاً منذ آلاف السنين: فالكتاب الصيني «تشوبي سوانجينغ» يشرح قاعدة المثلث القائم برسم مربع، ودرس الرياضيون الإغريق «الأعداد الشكلية» (أعداد مثلثية ومربعة مكوّنة من نقاط). وتجمع كتب روجر نلسن «براهين بلا كلمات» مئات الأمثلة الحديثة.",
-        "es": "Los diagramas se usan como argumentos desde hace miles de años: el texto chino Zhoubi Suanjing explica la regla del triángulo rectángulo con un diagrama cuadrado, y los matemáticos griegos estudiaron los «números figurados» (números triangulares y cuadrados hechos con puntos). Los libros de Roger Nelsen Proofs Without Words reúnen cientos de ejemplos modernos."
+        "es": "Los diagramas se usan como argumentos desde hace miles de años: el texto chino Zhoubi Suanjing explica la regla del triángulo rectángulo con un diagrama cuadrado, y los matemáticos griegos estudiaron los «números figurados» (números triangulares y cuadrados hechos con puntos). Los libros de Roger Nelsen Proofs Without Words reúnen cientos de ejemplos modernos.",
+        "fr": "Les schémas servent d’arguments depuis des millénaires : le Zhoubi Suanjing chinois explique la règle du triangle rectangle avec un schéma carré, et les mathématiciens grecs étudiaient les « nombres figurés » (nombres triangulaires et carrés formés de points). Les livres Proofs Without Words de Roger Nelsen réunissent des centaines d’exemples modernes."
       }
     },
     {
@@ -322,7 +357,8 @@
       "q": {
         "en": "What is $1 + 3 + 5 + ⋯ + 19$ (the first 10 odd numbers)?",
         "ar": "ما قيمة $1 + 3 + 5 + ⋯ + 19$ (أول ١٠ أعداد فردية)؟",
-        "es": "¿Cuánto es $1 + 3 + 5 + ⋯ + 19$ (los primeros 10 números impares)?"
+        "es": "¿Cuánto es $1 + 3 + 5 + ⋯ + 19$ (los primeros 10 números impares)?",
+        "fr": "Que vaut $1 + 3 + 5 + ⋯ + 19$ (les 10 premiers nombres impairs) ?"
       },
       "options": [
         "100",
@@ -334,7 +370,8 @@
       "explain": {
         "en": "The first $n$ odd numbers add to $n^2 = 10^2 = 100$.",
         "ar": "مجموع أول $n$ من الأعداد الفردية يساوي $n^2 = 10^2 = 100$.",
-        "es": "Los primeros $n$ números impares suman $n^2 = 10^2 = 100$."
+        "es": "Los primeros $n$ números impares suman $n^2 = 10^2 = 100$.",
+        "fr": "La somme des $n$ premiers nombres impairs est $n^2 = 10^2 = 100$."
       }
     },
     {
@@ -342,14 +379,16 @@
       "q": {
         "en": "Use the staircase picture to find $1 + 2 + ⋯ + 20$.",
         "ar": "استخدم صورة الدرج لإيجاد $1 + 2 + ⋯ + 20$.",
-        "es": "Usa el dibujo de la escalera para hallar $1 + 2 + ⋯ + 20$."
+        "es": "Usa el dibujo de la escalera para hallar $1 + 2 + ⋯ + 20$.",
+        "fr": "Utilisez l’image de l’escalier pour trouver $1 + 2 + ⋯ + 20$."
       },
       "answer": 210,
       "tol": 0,
       "solution": {
         "en": "$[[20 × 21|2]] = 210$.",
         "ar": "$[[20 × 21|2]] = 210$.",
-        "es": "$[[20 × 21|2]] = 210$."
+        "es": "$[[20 × 21|2]] = 210$.",
+        "fr": "$[[20 × 21|2]] = 210$."
       }
     },
     {
@@ -357,14 +396,16 @@
       "q": {
         "en": "An 8 by 8 square grows to 9 by 9. The added border is 17 tiles. How many tiles are in each of the two equal arms of the border, excluding the corner?",
         "ar": "يتسع مربع ٨ في ٨ إلى ٩ في ٩. الحافة المضافة ١٧ بلاطة. كم بلاطة في كل ذراع من الذراعين المتساويين دون الزاوية؟",
-        "es": "Un cuadrado de 8 por 8 crece a 9 por 9. El borde añadido tiene 17 baldosas. ¿Cuántas hay en cada uno de los dos brazos iguales del borde, sin contar la esquina?"
+        "es": "Un cuadrado de 8 por 8 crece a 9 por 9. El borde añadido tiene 17 baldosas. ¿Cuántas hay en cada uno de los dos brazos iguales del borde, sin contar la esquina?",
+        "fr": "Un carré de 8 sur 8 devient un carré de 9 sur 9. La bordure ajoutée compte 17 carreaux. Combien de carreaux y a-t-il dans chacun des deux bras égaux de la bordure, sans le coin ?"
       },
       "answer": 8,
       "tol": 0,
       "solution": {
         "en": "Remove the corner tile and divide the remaining 16 tiles between the two arms.",
         "ar": "احذف بلاطة الزاوية واقسم البلاطات الست عشرة المتبقية على الذراعين.",
-        "es": "Quita la baldosa de la esquina y reparte las 16 restantes entre los dos brazos."
+        "es": "Quita la baldosa de la esquina y reparte las 16 restantes entre los dos brazos.",
+        "fr": "Retirez le carreau du coin et partagez les 16 restants entre les deux bras."
       }
     },
     {
@@ -373,17 +414,20 @@
         {
           "en": "A good picture can show why a fact holds in every case.",
           "ar": "الصورة الجيدة يمكن أن تبيّن لماذا تصح الحقيقة في كل حالة.",
-          "es": "Un buen dibujo puede mostrar por qué un hecho vale en todos los casos."
+          "es": "Un buen dibujo puede mostrar por qué un hecho vale en todos los casos.",
+          "fr": "Une bonne image peut montrer pourquoi un fait est vrai dans tous les cas."
         },
         {
           "en": "Odd numbers build squares: $1 + 3 + ⋯ + (2n − 1) = n^2$.",
           "ar": "الأعداد الفردية تبني مربعات: $1 + 3 + ⋯ + (2n − 1) = n^2$.",
-          "es": "Los números impares construyen cuadrados: $1 + 3 + ⋯ + (2n − 1) = n^2$."
+          "es": "Los números impares construyen cuadrados: $1 + 3 + ⋯ + (2n − 1) = n^2$.",
+          "fr": "Les nombres impairs construisent des carrés : $1 + 3 + ⋯ + (2n − 1) = n^2$."
         },
         {
           "en": "Two staircases make a rectangle: $1 + ⋯ + n = [[n(n + 1)|2]]$.",
           "ar": "درجان يكوّنان مستطيلاً: $1 + ⋯ + n = [[n(n + 1)|2]]$.",
-          "es": "Dos escaleras forman un rectángulo: $1 + ⋯ + n = [[n(n + 1)|2]]$."
+          "es": "Dos escaleras forman un rectángulo: $1 + ⋯ + n = [[n(n + 1)|2]]$.",
+          "fr": "Deux escaliers forment un rectangle : $1 + ⋯ + n = [[n(n + 1)|2]]$."
         }
       ]
     }
@@ -395,7 +439,8 @@
       "note": {
         "en": "many proofs without words",
         "ar": "براهين كثيرة بلا كلمات",
-        "es": "muchas demostraciones sin palabras"
+        "es": "muchas demostraciones sin palabras",
+        "fr": "de nombreuses preuves sans mots"
       }
     },
     {
@@ -404,7 +449,8 @@
       "note": {
         "en": "short animated proofs",
         "ar": "براهين متحركة قصيرة",
-        "es": "demostraciones breves animadas"
+        "es": "demostraciones breves animadas",
+        "fr": "courtes preuves animées"
       }
     },
     {
@@ -413,13 +459,15 @@
       "note": {
         "en": "the algebra of these sums",
         "ar": "جبر هذه المجاميع",
-        "es": "el álgebra de estas sumas"
+        "es": "el álgebra de estas sumas",
+        "fr": "l’algèbre de ces sommes"
       }
     }
   ],
   "definition": {
     "en": "A visual proof uses a diagram to show why a statement must hold for all cases covered by its reasoning.",
     "ar": "البرهان البصري يستخدم رسماً يبيّن لماذا تصحّ العبارة في جميع الحالات التي يشملها الاستدلال.",
-    "es": "Una demostración visual usa un diagrama para mostrar por qué un enunciado debe cumplirse en todos los casos que abarca su razonamiento."
+    "es": "Una demostración visual usa un diagrama para mostrar por qué un enunciado debe cumplirse en todos los casos que abarca su razonamiento.",
+    "fr": "Une preuve visuelle utilise un schéma pour montrer pourquoi un énoncé est forcément vrai dans tous les cas couverts par son raisonnement."
   }
 }

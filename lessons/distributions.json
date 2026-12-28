@@ -12,28 +12,33 @@
   "title": {
     "en": "Probability distributions",
     "ar": "التوزيعات الاحتمالية",
-    "es": "Distribuciones de probabilidad"
+    "es": "Distribuciones de probabilidad",
+    "fr": "Lois de probabilité"
   },
   "question": {
     "en": "Why do so many measurements form a bell-shaped curve?",
     "ar": "لماذا تتخذ قياسات كثيرة شكل منحنى الجرس؟",
-    "es": "¿Por qué tantas mediciones forman una curva en forma de campana?"
+    "es": "¿Por qué tantas mediciones forman una curva en forma de campana?",
+    "fr": "Pourquoi tant de mesures forment-elles une courbe en cloche ?"
   },
   "objectives": [
     {
       "en": "Describe a distribution as the pattern of probabilities of all outcomes.",
       "ar": "وصف التوزيع بأنه نمط احتمالات جميع النواتج.",
-      "es": "Describir una distribución como el patrón de probabilidades de todos los resultados."
+      "es": "Describir una distribución como el patrón de probabilidades de todos los resultados.",
+      "fr": "Décrire une loi de probabilité comme la répartition des probabilités de toutes les issues."
     },
     {
       "en": "Recognise binomial and normal distributions.",
       "ar": "تمييز توزيع ذي الحدين والتوزيع الطبيعي.",
-      "es": "Reconocer las distribuciones binomial y normal."
+      "es": "Reconocer las distribuciones binomial y normal.",
+      "fr": "Reconnaître les lois binomiale et normale."
     },
     {
       "en": "Use the 68–95–99.7 rule.",
       "ar": "استخدام قاعدة ٦٨–٩٥–٩٩٫٧.",
-      "es": "Usar la regla 68–95–99.7."
+      "es": "Usar la regla 68–95–99.7.",
+      "fr": "Utiliser la règle 68–95–99.7."
     }
   ],
   "blocks": [
@@ -42,7 +47,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -50,12 +56,14 @@
       "title": {
         "en": "Weighing bread loaves",
         "ar": "وزن أرغفة الخبز",
-        "es": "Pesar panes"
+        "es": "Pesar panes",
+        "fr": "Peser des pains"
       },
       "text": {
         "en": "A bakery aims for 500 g loaves. The machine is good but not perfect, so weights vary a little. Weigh 1000 loaves and count how many fall in each weight band.",
         "ar": "يستهدف مخبز أرغفة وزنها ٥٠٠ غ. الآلة جيدة لكنها ليست مثالية، فتتفاوت الأوزان قليلاً. زِن ١٠٠٠ رغيف واعدد كم منها يقع في كل فئة وزن.",
-        "es": "Una panadería quiere panes de 500 g. La máquina es buena, pero no perfecta, así que los pesos varían un poco. Pesa 1000 panes y cuenta cuántos caen en cada intervalo de peso."
+        "es": "Una panadería quiere panes de 500 g. La máquina es buena, pero no perfecta, así que los pesos varían un poco. Pesa 1000 panes y cuenta cuántos caen en cada intervalo de peso.",
+        "fr": "Une boulangerie vise des pains de 500 g. La machine est bonne mais pas parfaite, donc les masses varient un peu. Pesez 1000 pains et comptez combien tombent dans chaque tranche de masse."
       }
     },
     {
@@ -67,7 +75,8 @@
           "label": {
             "en": "Target per loaf",
             "ar": "الوزن المستهدف للرغيف",
-            "es": "Objetivo por pan"
+            "es": "Objetivo por pan",
+            "fr": "Cible par pain"
           },
           "value": "500 g"
         },
@@ -76,7 +85,8 @@
           "label": {
             "en": "Loaves weighed",
             "ar": "عدد الأرغفة الموزونة",
-            "es": "Panes pesados"
+            "es": "Panes pesados",
+            "fr": "Pains pesés"
           },
           "value": "1000"
         },
@@ -85,7 +95,8 @@
           "label": {
             "en": "Count in each weight band",
             "ar": "عدّ الأرغفة في كل فئة وزن",
-            "es": "Recuento en cada intervalo"
+            "es": "Recuento en cada intervalo",
+            "fr": "Nombre dans chaque tranche"
           },
           "value": ""
         }
@@ -93,7 +104,8 @@
       "caption": {
         "en": "Target per loaf (500 g), Loaves weighed (1000), Count in each weight band.",
         "ar": "الوزن المستهدف للرغيف (500 g)، عدد الأرغفة الموزونة (1000)، عدّ الأرغفة في كل فئة وزن.",
-        "es": "Objetivo por pan (500 g), Panes pesados (1000), Recuento en cada intervalo."
+        "es": "Objetivo por pan (500 g), Panes pesados (1000), Recuento en cada intervalo.",
+        "fr": "Cible par pain (500 g), pains pesés (1000), nombre dans chaque tranche."
       }
     },
     {
@@ -129,7 +141,8 @@
       "caption": {
         "en": "Number of loaves in each weight band (g): most near 500 g, few far away.",
         "ar": "عدد الأرغفة في كل فئة وزن (غ): معظمها قرب ٥٠٠ غ، وقليل منها بعيد.",
-        "es": "Número de panes en cada intervalo de peso (g): la mayoría cerca de 500 g, pocos lejos."
+        "es": "Número de panes en cada intervalo de peso (g): la mayoría cerca de 500 g, pocos lejos.",
+        "fr": "Nombre de pains dans chaque tranche de masse (g) : la plupart près de 500 g, peu très loin."
       }
     },
     {
@@ -138,7 +151,8 @@
         {
           "en": "Weight (g)",
           "ar": "الوزن (غ)",
-          "es": "Peso (g)"
+          "es": "Peso (g)",
+          "fr": "Masse (g)"
         },
         "485–490",
         "490–495",
@@ -152,7 +166,8 @@
           {
             "en": "Loaves",
             "ar": "الأرغفة",
-            "es": "Panes"
+            "es": "Panes",
+            "fr": "Pains"
           },
           "21",
           "136",
@@ -165,7 +180,8 @@
       "caption": {
         "en": "Most loaves are close to 500 g; few are far away. The counts form a symmetric hump.",
         "ar": "معظم الأرغفة قريبة من ٥٠٠ غ، وقليل منها بعيد. الأعداد تكوّن سناماً متماثلاً.",
-        "es": "La mayoría de los panes está cerca de 500 g; pocos están lejos. Los recuentos forman una joroba simétrica."
+        "es": "La mayoría de los panes está cerca de 500 g; pocos están lejos. Los recuentos forman una joroba simétrica.",
+        "fr": "La plupart des pains sont proches de 500 g ; peu en sont loin. Les effectifs forment une bosse symétrique."
       }
     },
     {
@@ -173,7 +189,8 @@
       "text": {
         "en": "This pattern of how often each value occurs is a **distribution**. Because many small random effects add up (dough, oven, cutting), the shape is the famous bell curve, the **normal distribution**. Knowing it lets the bakery predict, for example, what fraction of loaves will be under 490 g.",
         "ar": "هذا النمط لمدى تكرار كل قيمة هو **التوزيع**. ولأن مؤثرات عشوائية صغيرة كثيرة تجتمع (العجين والفرن والتقطيع) يكون الشكل منحنى الجرس الشهير، أي **التوزيع الطبيعي**. ومعرفته تمكّن المخبز من التنبؤ مثلاً بنسبة الأرغفة التي يقل وزنها عن ٤٩٠ غ.",
-        "es": "Este patrón de la frecuencia de cada valor es una **distribución**. Como se suman muchos efectos aleatorios pequeños (la masa, el horno, el corte), la forma es la famosa curva de campana, la **distribución normal**. Conocerla permite a la panadería predecir, por ejemplo, qué fracción de los panes pesará menos de 490 g."
+        "es": "Este patrón de la frecuencia de cada valor es una **distribución**. Como se suman muchos efectos aleatorios pequeños (la masa, el horno, el corte), la forma es la famosa curva de campana, la **distribución normal**. Conocerla permite a la panadería predecir, por ejemplo, qué fracción de los panes pesará menos de 490 g.",
+        "fr": "Cette répartition de la fréquence de chaque valeur est une **distribution**. Comme beaucoup de petits effets aléatoires s’additionnent (pâte, four, découpe), sa forme est la fameuse courbe en cloche, la **loi normale**. La connaître permet par exemple à la boulangerie de prévoir quelle proportion de pains pèsera moins de 490 g."
       }
     },
     {
@@ -181,7 +198,8 @@
       "text": {
         "en": "From one toss to many",
         "ar": "من رمية واحدة إلى رميات كثيرة",
-        "es": "De un lanzamiento a muchos"
+        "es": "De un lanzamiento a muchos",
+        "fr": "D’un lancer à beaucoup de lancers"
       }
     },
     {
@@ -189,7 +207,8 @@
       "text": {
         "en": "Toss 10 coins and count the heads. Getting 5 is most likely, 4 or 6 a bit less, and 0 or 10 very rare. Repeat many times and draw the counts: you see a hump in the middle. That pattern of probabilities is a **distribution**. Add up enough small random effects and the hump becomes the famous **bell curve**.",
         "ar": "ارمِ ١٠ قطع نقدية واعدد الصور. الحصول على ٥ هو الأرجح، ثم ٤ أو ٦ بدرجة أقل، أما ٠ أو ١٠ فنادر جداً. كرّر ذلك مرات كثيرة وارسم الأعداد: سترى سناماً في الوسط. هذا النمط من الاحتمالات هو **التوزيع**. وإذا جمعت عدداً كافياً من المؤثرات العشوائية الصغيرة أصبح السنام **منحنى الجرس** الشهير.",
-        "es": "Lanza 10 monedas y cuenta las caras. Obtener 5 es lo más probable, 4 o 6 un poco menos, y 0 o 10 es muy raro. Repite muchas veces y dibuja los recuentos: verás una joroba en el centro. Ese patrón de probabilidades es una **distribución**. Suma suficientes efectos aleatorios pequeños y la joroba se convierte en la famosa **curva de campana**."
+        "es": "Lanza 10 monedas y cuenta las caras. Obtener 5 es lo más probable, 4 o 6 un poco menos, y 0 o 10 es muy raro. Repite muchas veces y dibuja los recuentos: verás una joroba en el centro. Ese patrón de probabilidades es una **distribución**. Suma suficientes efectos aleatorios pequeños y la joroba se convierte en la famosa **curva de campana**.",
+        "fr": "Lancez 10 pièces et comptez les faces. Obtenir 5 est le plus probable, 4 ou 6 un peu moins, et 0 ou 10 très rare. Répétez de nombreuses fois et tracez les effectifs : une bosse apparaît au milieu. Cette répartition des probabilités est une **distribution**. En additionnant assez de petits effets aléatoires, la bosse devient la fameuse **courbe en cloche**."
       }
     },
     {
@@ -201,7 +220,8 @@
       "text": {
         "en": "A **probability distribution** gives the probability of each possible value. The **binomial** distribution counts successes in $n$ independent trials with success probability $p$. The **normal** distribution is the symmetric bell curve described by its mean $μ$ and standard deviation $σ$.",
         "ar": "**التوزيع الاحتمالي** يعطي احتمال كل قيمة ممكنة. و**توزيع ذي الحدين** يعدّ مرات النجاح في $n$ من المحاولات المستقلة باحتمال نجاح $p$. و**التوزيع الطبيعي** منحنى الجرس المتماثل الذي يحدده المتوسط $μ$ والانحراف المعياري $σ$.",
-        "es": "Una **distribución de probabilidad** da la probabilidad de cada valor posible. La distribución **binomial** cuenta los éxitos en $n$ ensayos independientes con probabilidad de éxito $p$. La distribución **normal** es la curva de campana simétrica descrita por su media $μ$ y su desviación estándar $σ$."
+        "es": "Una **distribución de probabilidad** da la probabilidad de cada valor posible. La distribución **binomial** cuenta los éxitos en $n$ ensayos independientes con probabilidad de éxito $p$. La distribución **normal** es la curva de campana simétrica descrita por su media $μ$ y su desviación estándar $σ$.",
+        "fr": "Une **loi de probabilité** donne la probabilité de chaque valeur possible. La loi **binomiale** compte les succès en $n$ essais indépendants de probabilité de succès $p$. La loi **normale** est la courbe en cloche symétrique décrite par sa moyenne $μ$ et son écart-type $σ$."
       }
     },
     {
@@ -224,7 +244,8 @@
           "label": {
             "en": "normal curve",
             "ar": "المنحنى الطبيعي",
-            "es": "curva normal"
+            "es": "curva normal",
+            "fr": "courbe normale"
           },
           "lx": 1.9
         }
@@ -247,7 +268,8 @@
       "caption": {
         "en": "In a normal distribution about 68% of values lie within one standard deviation of the mean (shaded).",
         "ar": "في التوزيع الطبيعي يقع نحو 68% من القيم ضمن انحراف معياري واحد من المتوسط (المظلل).",
-        "es": "En una distribución normal, alrededor del 68% de los valores está a menos de una desviación estándar de la media (zona sombreada)."
+        "es": "En una distribución normal, alrededor del 68% de los valores está a menos de una desviación estándar de la media (zona sombreada).",
+        "fr": "Dans une loi normale, environ 68 % des valeurs sont à moins d’un écart-type de la moyenne (zone colorée)."
       }
     },
     {
@@ -255,7 +277,8 @@
       "tex": {
         "en": "P(X = k) = C(n, k) pᵏ (1 − p)ⁿ⁻ᵏ        normal: about 68% within μ ± σ, 95% within μ ± 2σ",
         "ar": "P(X = k) = C(n, k) pᵏ (1 − p)ⁿ⁻ᵏ        normal: about 68% within μ ± σ, 95% within μ ± 2σ",
-        "es": "P(X = k) = C(n, k) pᵏ (1 − p)ⁿ⁻ᵏ        normal: cerca del 68% en μ ± σ, 95% en μ ± 2σ"
+        "es": "P(X = k) = C(n, k) pᵏ (1 − p)ⁿ⁻ᵏ        normal: cerca del 68% en μ ± σ, 95% en μ ± 2σ",
+        "fr": "P(X = k) = C(n, k) pᵏ (1 − p)ⁿ⁻ᵏ        normale : environ 68% entre μ ± σ, 95% entre μ ± 2σ"
       }
     },
     {
@@ -263,7 +286,8 @@
       "text": {
         "en": "The central limit theorem says that the sum or average of many independent random effects is approximately normal, whatever the individual effects look like. Height depends on many genes and environmental factors added together, so heights are roughly bell-shaped.",
         "ar": "تنص مبرهنة النهاية المركزية على أن مجموع مؤثرات عشوائية مستقلة كثيرة أو متوسطها يقترب من التوزيع الطبيعي، مهما كان شكل كل مؤثر منفرد. والطول يعتمد على جينات وعوامل بيئية كثيرة مجتمعة، لذا تتخذ الأطوال تقريباً شكل الجرس.",
-        "es": "El teorema del límite central dice que la suma o el promedio de muchos efectos aleatorios independientes es aproximadamente normal, sea cual sea la forma de los efectos individuales. La estatura depende de la suma de muchos genes y factores ambientales, así que las estaturas forman aproximadamente una campana."
+        "es": "El teorema del límite central dice que la suma o el promedio de muchos efectos aleatorios independientes es aproximadamente normal, sea cual sea la forma de los efectos individuales. La estatura depende de la suma de muchos genes y factores ambientales, así que las estaturas forman aproximadamente una campana.",
+        "fr": "Le théorème central limite dit que la somme ou la moyenne de nombreux effets aléatoires indépendants suit à peu près une loi normale, quelle que soit l’allure de chaque effet. La taille dépend de nombreux gènes et facteurs environnementaux qui s’additionnent, donc les tailles forment à peu près une cloche."
       }
     },
     {
@@ -271,18 +295,21 @@
       "title": {
         "en": "Heights",
         "ar": "الأطوال",
-        "es": "Estaturas"
+        "es": "Estaturas",
+        "fr": "Tailles"
       },
       "steps": [
         {
           "en": "Adult heights in a group: mean 170 cm, standard deviation 7 cm, roughly normal.",
           "ar": "أطوال البالغين في مجموعة: المتوسط ١٧٠ سم، والانحراف المعياري ٧ سم، والتوزيع طبيعي تقريباً.",
-          "es": "Estatura de los adultos de un grupo: media de 170 cm, desviación estándar de 7 cm, aproximadamente normal."
+          "es": "Estatura de los adultos de un grupo: media de 170 cm, desviación estándar de 7 cm, aproximadamente normal.",
+          "fr": "Tailles d’adultes dans un groupe : moyenne 170 cm, écart-type 7 cm, à peu près normales."
         },
         {
           "en": "About 68% are between 163 and 177 cm; about 95% between 156 and 184 cm.",
           "ar": "نحو ٦٨٪ منهم بين ١٦٣ و١٧٧ سم، ونحو ٩٥٪ بين ١٥٦ و١٨٤ سم.",
-          "es": "Alrededor del 68% mide entre 163 y 177 cm; alrededor del 95%, entre 156 y 184 cm."
+          "es": "Alrededor del 68% mide entre 163 y 177 cm; alrededor del 95%, entre 156 y 184 cm.",
+          "fr": "Environ 68 % sont entre 163 et 177 cm ; environ 95 % entre 156 et 184 cm."
         }
       ],
       "stepDiagram": true
@@ -292,17 +319,20 @@
       "wrong": {
         "en": "All data is normally distributed.",
         "ar": "كل البيانات تتبع التوزيع الطبيعي.",
-        "es": "Todos los datos siguen una distribución normal."
+        "es": "Todos los datos siguen una distribución normal.",
+        "fr": "Toutes les données suivent une loi normale."
       },
       "right": {
         "en": "Incomes, waiting times and many others are skewed.",
         "ar": "الدخول وأوقات الانتظار وغيرها كثير بيانات ملتوية.",
-        "es": "Los ingresos, los tiempos de espera y muchos otros datos son asimétricos."
+        "es": "Los ingresos, los tiempos de espera y muchos otros datos son asimétricos.",
+        "fr": "Les revenus, les temps d’attente et bien d’autres données sont asymétriques."
       },
       "why": {
         "en": "Check the shape (e.g. with a histogram) before using normal-curve rules.",
         "ar": "افحص الشكل (بمدرّج تكراري مثلاً) قبل استخدام قواعد المنحنى الطبيعي.",
-        "es": "Comprueba la forma (p. ej., con un histograma) antes de usar las reglas de la curva normal."
+        "es": "Comprueba la forma (p. ej., con un histograma) antes de usar las reglas de la curva normal.",
+        "fr": "Vérifiez la forme (par ex. avec un histogramme) avant d’utiliser les règles de la courbe normale."
       }
     },
     {
@@ -310,7 +340,8 @@
       "text": {
         "en": "Expected value is a long-run average",
         "ar": "القيمة المتوقّعة متوسط على المدى الطويل",
-        "es": "El valor esperado es un promedio a largo plazo"
+        "es": "El valor esperado es un promedio a largo plazo",
+        "fr": "L’espérance est une moyenne à long terme"
       }
     },
     {
@@ -318,7 +349,8 @@
       "text": {
         "en": "The **expected value** of a discrete outcome is the average predicted over many repeats. Multiply each possible value by its probability, then add the products.",
         "ar": "**القيمة المتوقّعة** لمتغيّر عشوائي متقطّع هي المتوسط الذي نتوقّعه بعد تكرار التجربة مرات كثيرة. نضرب كل قيمة ممكنة في احتمالها ثم نجمع النواتج.",
-        "es": "El **valor esperado** de un resultado discreto es el promedio que se predice tras muchas repeticiones. Multiplica cada valor posible por su probabilidad y suma los productos."
+        "es": "El **valor esperado** de un resultado discreto es el promedio que se predice tras muchas repeticiones. Multiplica cada valor posible por su probabilidad y suma los productos.",
+        "fr": "L’**espérance** d’une variable discrète est la moyenne prévue sur de nombreuses répétitions. Multipliez chaque valeur possible par sa probabilité, puis additionnez les produits."
       }
     },
     {
@@ -326,7 +358,8 @@
       "text": {
         "en": "A fair spinner has four equal sectors. Three award 0 points and one awards 6 points. How many points would you average per spin if you played many times?",
         "ar": "قرص دوّار منتظم مقسّم إلى أربعة قطاعات متساوية. ثلاثة تعطي صفر نقطة وقطاع واحد يعطي ٦ نقاط. كم نقطة ستحصل عليها في المتوسط لكل دورة بعد اللعب مرات كثيرة؟",
-        "es": "Una ruleta justa tiene cuatro sectores iguales. Tres dan 0 puntos y uno da 6 puntos. ¿Cuántos puntos promediarías por giro si jugaras muchas veces?"
+        "es": "Una ruleta justa tiene cuatro sectores iguales. Tres dan 0 puntos y uno da 6 puntos. ¿Cuántos puntos promediarías por giro si jugaras muchas veces?",
+        "fr": "Une roulette équilibrée a quatre secteurs égaux. Trois donnent 0 point et un donne 6 points. Combien de points obtiendriez-vous en moyenne par tour en jouant de nombreuses fois ?"
       }
     },
     {
@@ -338,7 +371,8 @@
           "label": {
             "en": "0 points",
             "ar": "٠ نقطة",
-            "es": "0 puntos"
+            "es": "0 puntos",
+            "fr": "0 point"
           },
           "value": 75,
           "text": "75%",
@@ -348,7 +382,8 @@
           "label": {
             "en": "6 points",
             "ar": "٦ نقاط",
-            "es": "6 puntos"
+            "es": "6 puntos",
+            "fr": "6 points"
           },
           "value": 25,
           "text": "25%",
@@ -358,7 +393,8 @@
       "caption": {
         "en": "Each bar shows the probability of a score. The less frequent score of 6 still contributes to the average.",
         "ar": "يمثّل كل عمود احتمال نتيجة. وتساهم نتيجة ٦ نقاط في المتوسط رغم أنها الأقل تكراراً.",
-        "es": "Cada barra muestra la probabilidad de una puntuación. La puntuación 6, menos frecuente, también contribuye al promedio."
+        "es": "Cada barra muestra la probabilidad de una puntuación. La puntuación 6, menos frecuente, también contribuye al promedio.",
+        "fr": "Chaque barre montre la probabilité d’un score. Le score 6, moins fréquent, contribue tout de même à la moyenne."
       }
     },
     {
@@ -366,7 +402,8 @@
       "text": {
         "en": "The expected value is $0 × [[3|4]] + 6 × [[1|4]] = 1.5$ points per spin. Every spin gives 0 or 6. The 1.5 describes the average across many spins.",
         "ar": "القيمة المتوقّعة هي $0 × [[3|4]] + 6 × [[1|4]] = 1.5$ نقطة لكل دورة. تعطي الدورة الواحدة ٠ أو ٦، ويمثّل العدد ١٫٥ متوسط عدد النقاط عبر دورات كثيرة.",
-        "es": "El valor esperado es $0 × [[3|4]] + 6 × [[1|4]] = 1.5$ puntos por giro. Cada giro da 0 o 6. El 1.5 describe el promedio de muchos giros."
+        "es": "El valor esperado es $0 × [[3|4]] + 6 × [[1|4]] = 1.5$ puntos por giro. Cada giro da 0 o 6. El 1.5 describe el promedio de muchos giros.",
+        "fr": "L’espérance est $0 × [[3|4]] + 6 × [[1|4]] = 1.5$ point par tour. Chaque tour donne 0 ou 6. Le 1.5 décrit la moyenne sur de nombreux tours."
       }
     },
     {
@@ -376,36 +413,42 @@
           "title": {
             "en": "Quality control",
             "ar": "ضبط الجودة",
-            "es": "Control de calidad"
+            "es": "Control de calidad",
+            "fr": "Contrôle de qualité"
           },
           "text": {
             "en": "Factories flag products more than 3σ from the target.",
             "ar": "تنبّه المصانع إلى المنتجات التي تبعد أكثر من 3σ عن القيمة المستهدفة.",
-            "es": "Las fábricas señalan los productos que se alejan más de 3σ del objetivo."
+            "es": "Las fábricas señalan los productos que se alejan más de 3σ del objetivo.",
+            "fr": "Les usines signalent les produits à plus de 3σ de la cible."
           }
         },
         {
           "title": {
             "en": "Medicine",
             "ar": "الطب",
-            "es": "Medicina"
+            "es": "Medicina",
+            "fr": "Médecine"
           },
           "text": {
             "en": "\"Normal ranges\" in blood tests usually cover the middle 95% of healthy people.",
             "ar": "«المعدلات الطبيعية» في تحاليل الدم تغطي عادةً الـ ٩٥٪ الوسطى من الأصحاء.",
-            "es": "Los «rangos normales» de los análisis de sangre suelen abarcar el 95% central de las personas sanas."
+            "es": "Los «rangos normales» de los análisis de sangre suelen abarcar el 95% central de las personas sanas.",
+            "fr": "Les « valeurs normales » des analyses de sang couvrent en général les 95 % centraux des personnes en bonne santé."
           }
         },
         {
           "title": {
             "en": "Exams",
             "ar": "الاختبارات",
-            "es": "Exámenes"
+            "es": "Exámenes",
+            "fr": "Examens"
           },
           "text": {
             "en": "Standardised scores are often scaled to a chosen mean and standard deviation.",
             "ar": "تُعاير الدرجات المعيارية غالباً على متوسط وانحراف معياري محددين.",
-            "es": "Las puntuaciones estandarizadas suelen ajustarse a una media y una desviación estándar elegidas."
+            "es": "Las puntuaciones estandarizadas suelen ajustarse a una media y una desviación estándar elegidas.",
+            "fr": "Les notes standardisées sont souvent ramenées à une moyenne et un écart-type choisis."
           }
         }
       ]
@@ -416,7 +459,8 @@
       "text": {
         "en": "Abraham de Moivre found the bell curve in 1733 as an approximation to coin-tossing counts. Carl Friedrich Gauss used it to describe measurement errors in astronomy, which is why it is also called the Gaussian distribution.",
         "ar": "اكتشف أبراهام دي موافر منحنى الجرس عام ١٧٣٣ تقريباً لأعداد الصور في رمي القطع النقدية. واستخدمه كارل فريدريش غاوس لوصف أخطاء القياس في الفلك، ولذلك يُسمى أيضاً التوزيع الغاوسي.",
-        "es": "Abraham de Moivre halló la curva de campana en 1733 como aproximación a los recuentos de lanzamientos de monedas. Carl Friedrich Gauss la usó para describir errores de medición en astronomía; por eso también se llama distribución gaussiana."
+        "es": "Abraham de Moivre halló la curva de campana en 1733 como aproximación a los recuentos de lanzamientos de monedas. Carl Friedrich Gauss la usó para describir errores de medición en astronomía; por eso también se llama distribución gaussiana.",
+        "fr": "Abraham de Moivre trouva la courbe en cloche en 1733 comme approximation du nombre de faces dans des lancers de pièces. Carl Friedrich Gauss l’utilisa pour décrire les erreurs de mesure en astronomie ; c’est pourquoi on parle aussi de loi de Gauss."
       }
     },
     {
@@ -424,7 +468,8 @@
       "q": {
         "en": "In a normal distribution, roughly what percentage lies within 2 standard deviations of the mean?",
         "ar": "في التوزيع الطبيعي، ما النسبة المئوية التقريبية للبيانات الواقعة ضمن انحرافين معياريين من المتوسط؟",
-        "es": "En una distribución normal, ¿qué porcentaje aproximado está a menos de 2 desviaciones estándar de la media?"
+        "es": "En una distribución normal, ¿qué porcentaje aproximado está a menos de 2 desviaciones estándar de la media?",
+        "fr": "Dans une loi normale, quel pourcentage environ se trouve à moins de 2 écarts-types de la moyenne ?"
       },
       "options": [
         "95%",
@@ -436,7 +481,8 @@
       "explain": {
         "en": "68% within 1σ, 95% within 2σ, 99.7% within 3σ.",
         "ar": "٦٨٪ ضمن 1σ، و٩٥٪ ضمن 2σ، و٩٩٫٧٪ ضمن 3σ.",
-        "es": "68% a menos de 1σ, 95% a menos de 2σ, 99.7% a menos de 3σ."
+        "es": "68% a menos de 1σ, 95% a menos de 2σ, 99.7% a menos de 3σ.",
+        "fr": "68 % à moins de 1σ, 95 % à moins de 2σ, 99.7 % à moins de 3σ."
       }
     },
     {
@@ -444,30 +490,35 @@
       "q": {
         "en": "Why can the expected score of 1.5 be useful even though a spin gives 0 or 6?",
         "ar": "لماذا تفيدنا القيمة المتوقّعة ١٫٥ مع أن الدورة الواحدة تعطي ٠ أو ٦؟",
-        "es": "¿Por qué puede ser útil la puntuación esperada de 1.5 si un giro da 0 o 6?"
+        "es": "¿Por qué puede ser útil la puntuación esperada de 1.5 si un giro da 0 o 6?",
+        "fr": "Pourquoi l’espérance de 1.5 est-elle utile alors qu’un tour donne 0 ou 6 ?"
       },
       "options": [
         {
           "en": "It describes the score per spin averaged over many spins.",
           "ar": "تصف عدد النقاط لكل دورة في المتوسط عبر دورات كثيرة.",
-          "es": "Describe la puntuación por giro promediada en muchos giros."
+          "es": "Describe la puntuación por giro promediada en muchos giros.",
+          "fr": "Elle décrit le score moyen par tour sur de nombreux tours."
         },
         {
           "en": "It is the most likely single score.",
           "ar": "إنها النتيجة الأرجح في دورة واحدة.",
-          "es": "Es la puntuación individual más probable."
+          "es": "Es la puntuación individual más probable.",
+          "fr": "C’est le score le plus probable."
         },
         {
           "en": "It guarantees the score of the next spin.",
           "ar": "تضمن نتيجة الدورة التالية.",
-          "es": "Garantiza la puntuación del próximo giro."
+          "es": "Garantiza la puntuación del próximo giro.",
+          "fr": "Elle garantit le score du prochain tour."
         }
       ],
       "answer": 0,
       "explain": {
         "en": "Expected value weights each possible score by its probability. An average can lie between possible outcomes.",
         "ar": "تَزِن القيمة المتوقّعة كل نتيجة باحتمالها. ويمكن للمتوسط أن يقع بين النتائج الممكنة.",
-        "es": "El valor esperado pondera cada puntuación posible con su probabilidad. Un promedio puede estar entre los resultados posibles."
+        "es": "El valor esperado pondera cada puntuación posible con su probabilidad. Un promedio puede estar entre los resultados posibles.",
+        "fr": "L’espérance pondère chaque score possible par sa probabilité. Une moyenne peut se trouver entre les issues possibles."
       }
     },
     {
@@ -475,14 +526,16 @@
       "q": {
         "en": "Toss 3 fair coins. What is the probability of exactly 2 heads (decimal)?",
         "ar": "ارمِ ٣ قطع نقدية منتظمة. ما احتمال ظهور صورتين بالضبط (عدد عشري)؟",
-        "es": "Lanza 3 monedas equilibradas. ¿Cuál es la probabilidad de obtener exactamente 2 caras (en decimal)?"
+        "es": "Lanza 3 monedas equilibradas. ¿Cuál es la probabilidad de obtener exactamente 2 caras (en decimal)?",
+        "fr": "Lancez 3 pièces équilibrées. Quelle est la probabilité d’obtenir exactement 2 faces (forme décimale) ?"
       },
       "answer": 0.375,
       "tol": 0.0005,
       "solution": {
         "en": "HHT, HTH, THH: 3 of 8 outcomes, $[[3|8]] = 0.375$.",
         "ar": "ص ص ك، ص ك ص، ك ص ص: ٣ من ٨ نواتج، $[[3|8]] = 0.375$.",
-        "es": "CCX, CXC, XCC (C = cara, X = cruz): 3 de 8 resultados, $[[3|8]] = 0.375$."
+        "es": "CCX, CXC, XCC (C = cara, X = cruz): 3 de 8 resultados, $[[3|8]] = 0.375$.",
+        "fr": "FFP, FPF, PFF : 3 issues sur 8, $[[3|8]] = 0.375$."
       }
     },
     {
@@ -491,17 +544,20 @@
         {
           "en": "A distribution lists how likely each value is.",
           "ar": "التوزيع يبيّن مدى احتمال كل قيمة.",
-          "es": "Una distribución indica cuán probable es cada valor."
+          "es": "Una distribución indica cuán probable es cada valor.",
+          "fr": "Une loi de probabilité indique les chances de chaque valeur."
         },
         {
           "en": "Binomial: number of successes in repeated trials.",
           "ar": "ذو الحدين: عدد مرات النجاح في محاولات متكررة.",
-          "es": "Binomial: número de éxitos en ensayos repetidos."
+          "es": "Binomial: número de éxitos en ensayos repetidos.",
+          "fr": "Binomiale : nombre de succès dans des essais répétés."
         },
         {
           "en": "Normal: bell curve from many added effects; 68–95–99.7 rule.",
           "ar": "الطبيعي: منحنى جرس ناتج عن مؤثرات كثيرة مجتمعة؛ قاعدة ٦٨–٩٥–٩٩٫٧.",
-          "es": "Normal: curva de campana que surge de sumar muchos efectos; regla 68–95–99.7."
+          "es": "Normal: curva de campana que surge de sumar muchos efectos; regla 68–95–99.7.",
+          "fr": "Normale : courbe en cloche née de nombreux effets additionnés ; règle 68–95–99.7."
         }
       ]
     }
@@ -513,7 +569,8 @@
       "note": {
         "en": "counting successes in repeated trials",
         "ar": "عدّ مرات النجاح في محاولات متكررة",
-        "es": "contar éxitos en ensayos repetidos"
+        "es": "contar éxitos en ensayos repetidos",
+        "fr": "compter les succès dans des essais répétés"
       }
     },
     {
@@ -522,7 +579,8 @@
       "note": {
         "en": "z-scores and the 68–95–99.7 rule",
         "ar": "الدرجات المعيارية وقاعدة ٦٨–٩٥–٩٩٫٧",
-        "es": "puntuaciones z y la regla 68–95–99.7"
+        "es": "puntuaciones z y la regla 68–95–99.7",
+        "fr": "cotes z et règle 68–95–99.7"
       }
     },
     {
@@ -531,7 +589,8 @@
       "note": {
         "en": "bell curve explained with pictures",
         "ar": "منحنى الجرس مشروحاً بالصور",
-        "es": "la curva de campana explicada con dibujos"
+        "es": "la curva de campana explicada con dibujos",
+        "fr": "la courbe en cloche expliquée en images"
       }
     },
     {
@@ -540,7 +599,8 @@
       "note": {
         "en": "discovery of the bell curve",
         "ar": "اكتشاف منحنى الجرس",
-        "es": "el descubrimiento de la curva de campana"
+        "es": "el descubrimiento de la curva de campana",
+        "fr": "découverte de la courbe en cloche"
       }
     },
     {
@@ -549,13 +609,15 @@
       "note": {
         "en": "visual probability experiments",
         "ar": "تجارب بصرية في الاحتمالات",
-        "es": "experimentos visuales de probabilidad"
+        "es": "experimentos visuales de probabilidad",
+        "fr": "expériences visuelles de probabilité"
       }
     }
   ],
   "definition": {
     "en": "A distribution shows how often different values occur or how likely they are.",
     "ar": "التوزيع يبيّن مدى تكرار القيم المختلفة أو احتمال ظهورها.",
-    "es": "Una distribución muestra con qué frecuencia aparecen los distintos valores o cuán probables son."
+    "es": "Una distribución muestra con qué frecuencia aparecen los distintos valores o cuán probables son.",
+    "fr": "Une distribution montre à quelle fréquence différentes valeurs apparaissent ou quelles sont leurs chances."
   }
 }

@@ -13,28 +13,33 @@
   "title": {
     "en": "Trigonometric functions",
     "ar": "الدوال المثلثية",
-    "es": "Funciones trigonométricas"
+    "es": "Funciones trigonométricas",
+    "fr": "Fonctions trigonométriques"
   },
   "question": {
     "en": "If we enlarge a right triangle without changing its angle, does the ratio of the opposite side to the hypotenuse change?",
     "ar": "إذا كبّرنا مثلثًا قائمًا مع تثبيت الزاوية، فهل تتغيّر نسبة الضلع المقابل إلى الوتر؟",
-    "es": "Si ampliamos un triángulo rectángulo sin cambiar su ángulo, ¿cambia la razón entre el lado opuesto y la hipotenusa?"
+    "es": "Si ampliamos un triángulo rectángulo sin cambiar su ángulo, ¿cambia la razón entre el lado opuesto y la hipotenusa?",
+    "fr": "Si l’on agrandit un triangle rectangle sans changer son angle, le rapport du côté opposé à l’hypoténuse change-t-il ?"
   },
   "objectives": [
     {
       "en": "Define sine, cosine and tangent as ratios in a right triangle.",
       "ar": "تعريف الجيب وجيب التمام والظل كنسب في مثلث قائم.",
-      "es": "Definir seno, coseno y tangente como razones en un triángulo rectángulo."
+      "es": "Definir seno, coseno y tangente como razones en un triángulo rectángulo.",
+      "fr": "Définir le sinus, le cosinus et la tangente comme des rapports dans un triangle rectangle."
     },
     {
       "en": "Connect the ratios to coordinates on the unit circle and to waves.",
       "ar": "ربط النسب بإحداثيات دائرة الوحدة وبالموجات.",
-      "es": "Conectar las razones con coordenadas en la circunferencia unitaria y con ondas."
+      "es": "Conectar las razones con coordenadas en la circunferencia unitaria y con ondas.",
+      "fr": "Relier ces rapports aux coordonnées sur le cercle trigonométrique et aux ondes."
     },
     {
       "en": "Explain $\\sin²θ + \\cos²θ = 1$ and use radians.",
       "ar": "تفسير العلاقة $\\sin²θ + \\cos²θ = 1$ واستخدام الراديان.",
-      "es": "Explicar $\\sin²θ + \\cos²θ = 1$ y usar radianes."
+      "es": "Explicar $\\sin²θ + \\cos²θ = 1$ y usar radianes.",
+      "fr": "Expliquer $\\sin²θ + \\cos²θ = 1$ et utiliser les radians."
     }
   ],
   "blocks": [
@@ -43,7 +48,8 @@
       "text": {
         "en": "Read the three ratios in a right triangle",
         "ar": "اقرأ النسب الثلاث في المثلث القائم",
-        "es": "Lee las tres razones en un triángulo rectángulo"
+        "es": "Lee las tres razones en un triángulo rectángulo",
+        "fr": "Lire les trois rapports dans un triangle rectangle"
       }
     },
     {
@@ -51,7 +57,8 @@
       "text": {
         "en": "Choose an acute angle $θ$. The **opposite** leg is across from $θ$, the **adjacent** leg touches $θ$, and the **hypotenuse** is across from the right angle. In the picture their lengths are $a$, $b$, and $c$.",
         "ar": "اختر زاوية حادّة $θ$. الضلع **المقابل** يقع أمام $θ$، والضلع **المجاور** يلامسها، و**الوتر** يقابل الزاوية القائمة. في الرسم أطوالها هي $a$ و$b$ و$c$، بالترتيب.",
-        "es": "Elige un ángulo agudo $θ$. El cateto **opuesto** está enfrente de $θ$, el cateto **adyacente** toca $θ$ y la **hipotenusa** está enfrente del ángulo recto. En el dibujo sus longitudes son $a$, $b$ y $c$."
+        "es": "Elige un ángulo agudo $θ$. El cateto **opuesto** está enfrente de $θ$, el cateto **adyacente** toca $θ$ y la **hipotenusa** está enfrente del ángulo recto. En el dibujo sus longitudes son $a$, $b$ y $c$.",
+        "fr": "Choisissez un angle aigu $θ$. Le côté **opposé** fait face à $θ$, le côté **adjacent** touche $θ$ et l’**hypoténuse** fait face à l’angle droit. Sur la figure, leurs longueurs sont $a$, $b$ et $c$."
       }
     },
     {
@@ -60,7 +67,8 @@
       "caption": {
         "en": "The blue side is opposite $θ$, the green side is adjacent to $θ$, and the side across from the right angle is the hypotenuse.",
         "ar": "الضلع الأزرق مقابل للزاوية $θ$، والأخضر مجاور لها، والضلع المقابل للزاوية القائمة هو الوتر.",
-        "es": "El lado azul es opuesto a $θ$, el verde es adyacente a $θ$ y el lado enfrente del ángulo recto es la hipotenusa."
+        "es": "El lado azul es opuesto a $θ$, el verde es adyacente a $θ$ y el lado enfrente del ángulo recto es la hipotenusa.",
+        "fr": "Le côté bleu est opposé à $θ$, le côté vert est adjacent à $θ$, et le côté en face de l’angle droit est l’hypoténuse."
       }
     },
     {
@@ -68,7 +76,8 @@
       "text": {
         "en": "For an acute angle, each trigonometric function is a **ratio of two side lengths**. **Sine** is opposite over hypotenuse, **cosine** is adjacent over hypotenuse, and **tangent** is opposite over adjacent.",
         "ar": "للزاوية الحادّة، كل دالة مثلثية هي **نسبة بين طولَي ضلعين**. **الجيب** هو المقابل على الوتر، و**جيب التمام** هو المجاور على الوتر، و**الظل** هو المقابل على المجاور.",
-        "es": "Para un ángulo agudo, cada función trigonométrica es una **razón entre dos longitudes**. El **seno** es opuesto entre hipotenusa, el **coseno** es adyacente entre hipotenusa y la **tangente** es opuesto entre adyacente."
+        "es": "Para un ángulo agudo, cada función trigonométrica es una **razón entre dos longitudes**. El **seno** es opuesto entre hipotenusa, el **coseno** es adyacente entre hipotenusa y la **tangente** es opuesto entre adyacente.",
+        "fr": "Pour un angle aigu, chaque fonction trigonométrique est un **rapport de deux longueurs de côtés**. Le **sinus** est le côté opposé sur l’hypoténuse, le **cosinus** le côté adjacent sur l’hypoténuse, et la **tangente** le côté opposé sur le côté adjacent."
       }
     },
     {
@@ -76,7 +85,8 @@
       "tex": {
         "en": "sin θ = [[a|c]]        cos θ = [[b|c]]        tan θ = [[a|b]]",
         "ar": "sin θ = [[a|c]]        cos θ = [[b|c]]        tan θ = [[a|b]]",
-        "es": "sen θ = [[a|c]]        cos θ = [[b|c]]        tan θ = [[a|b]]"
+        "es": "sen θ = [[a|c]]        cos θ = [[b|c]]        tan θ = [[a|b]]",
+        "fr": "sin θ = [[a|c]]        cos θ = [[b|c]]        tan θ = [[a|b]]"
       }
     },
     {
@@ -84,7 +94,8 @@
       "text": {
         "en": "Enlarge the triangle while keeping $θ$ fixed. Every side length is multiplied by the same factor, so the ratios stay the same. For example, $[[3|5]] = [[6|10]]$. That is why each ratio depends on the angle.",
         "ar": "كبّر المثلث مع تثبيت $θ$. يُضرب طول كل ضلع في العامل نفسه، فتبقى النسب كما هي. مثلاً، $[[3|5]] = [[6|10]]$. لهذا تعتمد كل نسبة على الزاوية.",
-        "es": "Amplía el triángulo manteniendo fijo $θ$. Todos los lados se multiplican por el mismo factor, así que las razones no cambian. Por ejemplo, $[[3|5]] = [[6|10]]$. Por eso cada razón depende del ángulo."
+        "es": "Amplía el triángulo manteniendo fijo $θ$. Todos los lados se multiplican por el mismo factor, así que las razones no cambian. Por ejemplo, $[[3|5]] = [[6|10]]$. Por eso cada razón depende del ángulo.",
+        "fr": "Agrandissez le triangle en gardant $θ$ fixe. Toutes les longueurs sont multipliées par le même facteur, donc les rapports ne changent pas. Par exemple, $[[3|5]] = [[6|10]]$. C’est pourquoi chaque rapport dépend de l’angle."
       }
     },
     {
@@ -92,7 +103,8 @@
       "text": {
         "en": "Quick check. Choose the ratio",
         "ar": "اختبر نفسك واختر النسبة",
-        "es": "Comprobación rápida. Elige la razón"
+        "es": "Comprobación rápida. Elige la razón",
+        "fr": "Vérification rapide. Choisissez le rapport"
       }
     },
     {
@@ -101,30 +113,35 @@
       "q": {
         "en": "Which ratio gives the sine of $θ$?",
         "ar": "أيّ نسبة تعطي جيب الزاوية $θ$؟",
-        "es": "¿Qué razón da el seno de $θ$?"
+        "es": "¿Qué razón da el seno de $θ$?",
+        "fr": "Quel rapport donne le sinus de $θ$ ?"
       },
       "options": [
         {
           "en": "$[[opposite|hypotenuse]]$",
           "ar": "$[[المقابل|الوتر]]$",
-          "es": "$[[opuesto|hipotenusa]]$"
+          "es": "$[[opuesto|hipotenusa]]$",
+          "fr": "$[[opposé|hypoténuse]]$"
         },
         {
           "en": "$[[adjacent|hypotenuse]]$",
           "ar": "$[[المجاور|الوتر]]$",
-          "es": "$[[adyacente|hipotenusa]]$"
+          "es": "$[[adyacente|hipotenusa]]$",
+          "fr": "$[[adjacent|hypoténuse]]$"
         },
         {
           "en": "$[[opposite|adjacent]]$",
           "ar": "$[[المقابل|المجاور]]$",
-          "es": "$[[opuesto|adyacente]]$"
+          "es": "$[[opuesto|adyacente]]$",
+          "fr": "$[[opposé|adjacent]]$"
         }
       ],
       "answer": 0,
       "explain": {
         "en": "Sine compares the side across from $θ$ with the hypotenuse, so $sin θ = [[a|c]]$.",
         "ar": "يقارن الجيب الضلع المقابل لـ $θ$ بالوتر، لذا $sin θ = [[a|c]]$.",
-        "es": "El seno compara el lado enfrente de $θ$ con la hipotenusa, así que $sen θ = [[a|c]]$."
+        "es": "El seno compara el lado enfrente de $θ$ con la hipotenusa, así que $sen θ = [[a|c]]$.",
+        "fr": "Le sinus compare le côté en face de $θ$ à l’hypoténuse, donc $sin θ = [[a|c]]$."
       }
     },
     {
@@ -133,30 +150,35 @@
       "q": {
         "en": "Which ratio gives the cosine of $θ$?",
         "ar": "أيّ نسبة تعطي جيب تمام الزاوية $θ$؟",
-        "es": "¿Qué razón da el coseno de $θ$?"
+        "es": "¿Qué razón da el coseno de $θ$?",
+        "fr": "Quel rapport donne le cosinus de $θ$ ?"
       },
       "options": [
         {
           "en": "$[[adjacent|hypotenuse]]$",
           "ar": "$[[المجاور|الوتر]]$",
-          "es": "$[[adyacente|hipotenusa]]$"
+          "es": "$[[adyacente|hipotenusa]]$",
+          "fr": "$[[adjacent|hypoténuse]]$"
         },
         {
           "en": "$[[opposite|hypotenuse]]$",
           "ar": "$[[المقابل|الوتر]]$",
-          "es": "$[[opuesto|hipotenusa]]$"
+          "es": "$[[opuesto|hipotenusa]]$",
+          "fr": "$[[opposé|hypoténuse]]$"
         },
         {
           "en": "$[[hypotenuse|adjacent]]$",
           "ar": "$[[الوتر|المجاور]]$",
-          "es": "$[[hipotenusa|adyacente]]$"
+          "es": "$[[hipotenusa|adyacente]]$",
+          "fr": "$[[hypoténuse|adjacent]]$"
         }
       ],
       "answer": 0,
       "explain": {
         "en": "Cosine compares the leg touching $θ$ with the hypotenuse, so $cos θ = [[b|c]]$.",
         "ar": "يقارن جيب التمام الضلع القائم الملاصق لـ $θ$ بالوتر، لذا $cos θ = [[b|c]]$.",
-        "es": "El coseno compara el cateto que toca $θ$ con la hipotenusa, así que $cos θ = [[b|c]]$."
+        "es": "El coseno compara el cateto que toca $θ$ con la hipotenusa, así que $cos θ = [[b|c]]$.",
+        "fr": "Le cosinus compare le côté qui touche $θ$ à l’hypoténuse, donc $cos θ = [[b|c]]$."
       }
     },
     {
@@ -165,30 +187,35 @@
       "q": {
         "en": "Which ratio gives the tangent of $θ$?",
         "ar": "أيّ نسبة تعطي ظل الزاوية $θ$؟",
-        "es": "¿Qué razón da la tangente de $θ$?"
+        "es": "¿Qué razón da la tangente de $θ$?",
+        "fr": "Quel rapport donne la tangente de $θ$ ?"
       },
       "options": [
         {
           "en": "$[[opposite|adjacent]]$",
           "ar": "$[[المقابل|المجاور]]$",
-          "es": "$[[opuesto|adyacente]]$"
+          "es": "$[[opuesto|adyacente]]$",
+          "fr": "$[[opposé|adjacent]]$"
         },
         {
           "en": "$[[adjacent|opposite]]$",
           "ar": "$[[المجاور|المقابل]]$",
-          "es": "$[[adyacente|opuesto]]$"
+          "es": "$[[adyacente|opuesto]]$",
+          "fr": "$[[adjacent|opposé]]$"
         },
         {
           "en": "$[[opposite|hypotenuse]]$",
           "ar": "$[[المقابل|الوتر]]$",
-          "es": "$[[opuesto|hipotenusa]]$"
+          "es": "$[[opuesto|hipotenusa]]$",
+          "fr": "$[[opposé|hypoténuse]]$"
         }
       ],
       "answer": 0,
       "explain": {
         "en": "Tangent compares the two legs, with the opposite leg on top, so $tan θ = [[a|b]]$.",
         "ar": "يقارن الظل بين الضلعين القائمين، ويكون المقابل في البسط، لذا $tan θ = [[a|b]]$.",
-        "es": "La tangente compara los dos catetos, con el opuesto arriba, así que $tan θ = [[a|b]]$."
+        "es": "La tangente compara los dos catetos, con el opuesto arriba, así que $tan θ = [[a|b]]$.",
+        "fr": "La tangente compare les deux côtés de l’angle droit, avec le côté opposé en haut, donc $tan θ = [[a|b]]$."
       }
     },
     {
@@ -196,7 +223,8 @@
       "text": {
         "en": "Why do the two squares add to 1?",
         "ar": "لماذا يساوي مجموع المربعين ١؟",
-        "es": "¿Por qué los dos cuadrados suman 1?"
+        "es": "¿Por qué los dos cuadrados suman 1?",
+        "fr": "Pourquoi la somme des deux carrés vaut-elle 1 ?"
       }
     },
     {
@@ -204,23 +232,27 @@
       "title": {
         "en": "Pythagoras gives $sin²θ + cos²θ = 1$",
         "ar": "من فيثاغورس نحصل على $sin²θ + cos²θ = 1$",
-        "es": "Pitágoras da $sen²θ + cos²θ = 1$"
+        "es": "Pitágoras da $sen²θ + cos²θ = 1$",
+        "fr": "Pythagore donne $sin²θ + cos²θ = 1$"
       },
       "steps": [
         {
           "en": "Look at the labeled triangle above. By Pythagoras, the square on the opposite side plus the square on the adjacent side equals the square on the hypotenuse, so $a²+b²=c²$.",
           "ar": "انظر إلى المثلث المرسوم أعلاه. بحسب فيثاغورس، مجموع مربّعي طولي الضلعين المقابل والمجاور يساوي مربّع طول الوتر، أي $a²+b²=c²$.",
-          "es": "Mira el triángulo rotulado de arriba. Por Pitágoras, el cuadrado del lado opuesto más el cuadrado del adyacente es igual al cuadrado de la hipotenusa, así que $a²+b²=c²$."
+          "es": "Mira el triángulo rotulado de arriba. Por Pitágoras, el cuadrado del lado opuesto más el cuadrado del adyacente es igual al cuadrado de la hipotenusa, así que $a²+b²=c²$.",
+          "fr": "Regardez le triangle légendé ci-dessus. D’après Pythagore, le carré du côté opposé plus le carré du côté adjacent est égal au carré de l’hypoténuse, donc $a²+b²=c²$."
         },
         {
           "en": "Divide every term by the square of the hypotenuse, $c²$. This gives $([[a|c]])² + ([[b|c]])² = 1$.",
           "ar": "اقسم كل حد على مربّع طول الوتر $c²$، فتحصل على $([[a|c]])² + ([[b|c]])² = 1$.",
-          "es": "Divide cada término entre el cuadrado de la hipotenusa, $c²$. Esto da $([[a|c]])² + ([[b|c]])² = 1$."
+          "es": "Divide cada término entre el cuadrado de la hipotenusa, $c²$. Esto da $([[a|c]])² + ([[b|c]])² = 1$.",
+          "fr": "Divisez chaque terme par le carré de l’hypoténuse, $c²$. On obtient $([[a|c]])² + ([[b|c]])² = 1$."
         },
         {
           "en": "Replace $[[a|c]]$ with $sin θ$ and $[[b|c]]$ with $cos θ$. So $sin²θ + cos²θ = 1$. The square applies to each ratio.",
           "ar": "عوّض عن $[[a|c]]$ بـ $sin θ$ وعن $[[b|c]]$ بـ $cos θ$، فينتج $sin²θ + cos²θ = 1$. التربيع هنا للنسبة نفسها.",
-          "es": "Sustituye $[[a|c]]$ por $sen θ$ y $[[b|c]]$ por $cos θ$. Entonces $sen²θ + cos²θ = 1$. El cuadrado se aplica a cada razón."
+          "es": "Sustituye $[[a|c]]$ por $sen θ$ y $[[b|c]]$ por $cos θ$. Entonces $sen²θ + cos²θ = 1$. El cuadrado se aplica a cada razón.",
+          "fr": "Remplacez $[[a|c]]$ par $sin θ$ et $[[b|c]]$ par $cos θ$. Donc $sin²θ + cos²θ = 1$. Le carré porte sur chaque rapport."
         }
       ]
     },
@@ -229,7 +261,8 @@
       "text": {
         "en": "From the triangle to the unit circle",
         "ar": "من المثلث إلى دائرة الوحدة",
-        "es": "Del triángulo a la circunferencia unitaria"
+        "es": "Del triángulo a la circunferencia unitaria",
+        "fr": "Du triangle au cercle trigonométrique"
       }
     },
     {
@@ -237,7 +270,8 @@
       "text": {
         "en": "Scale the right triangle until its hypotenuse is 1. Place $θ$ at the origin with the adjacent leg on the positive horizontal axis. The endpoint now has coordinates $(cos θ, sin θ)$, because dividing both legs by 1 gives their lengths. Measure a turn from the positive horizontal axis, counterclockwise for positive angles. This extends the same coordinate rule to any angle. Left and below the centre give negative coordinates. Pythagoras still gives $x²+y²=1$ because every point is 1 unit from the centre. Tangent is $[[sin θ|cos θ]]$ wherever $cos θ ≠ 0$.",
         "ar": "غيّر حجم المثلث القائم حتى يصبح وتره ١. ضع $θ$ عند نقطة الأصل والضلع المجاور على المحور الأفقي الموجب. تصبح إحداثيات الطرف $(cos θ, sin θ)$ لأن قسمة طول كل ضلع على ١ تعطي طوله نفسه. قِس الدوران من المحور الأفقي الموجب. الدوران عكس عقارب الساعة يعطي زاوية موجبة. هكذا تمتدّ قاعدة الإحداثيات لأي زاوية. يكون الإحداثي سالباً إلى يسار المركز أو تحته بحسب المحور. وتبقى علاقة فيثاغورس $x²+y²=1$ صحيحة لأن كل نقطة تبعد وحدة واحدة عن المركز. والظل يساوي $[[sin θ|cos θ]]$ حيث $cos θ ≠ 0$.",
-        "es": "Escala el triángulo rectángulo hasta que su hipotenusa sea 1. Coloca $θ$ en el origen, con el cateto adyacente sobre el semieje horizontal positivo. El extremo tiene ahora coordenadas $(cos θ, sen θ)$, porque dividir ambos catetos entre 1 da sus longitudes. Mide el giro desde el semieje horizontal positivo, en sentido antihorario para ángulos positivos. Así la misma regla de coordenadas se extiende a cualquier ángulo. A la izquierda y por debajo del centro las coordenadas son negativas. Pitágoras sigue dando $x²+y²=1$ porque todo punto está a 1 unidad del centro. La tangente es $[[sen θ|cos θ]]$ siempre que $cos θ ≠ 0$."
+        "es": "Escala el triángulo rectángulo hasta que su hipotenusa sea 1. Coloca $θ$ en el origen, con el cateto adyacente sobre el semieje horizontal positivo. El extremo tiene ahora coordenadas $(cos θ, sen θ)$, porque dividir ambos catetos entre 1 da sus longitudes. Mide el giro desde el semieje horizontal positivo, en sentido antihorario para ángulos positivos. Así la misma regla de coordenadas se extiende a cualquier ángulo. A la izquierda y por debajo del centro las coordenadas son negativas. Pitágoras sigue dando $x²+y²=1$ porque todo punto está a 1 unidad del centro. La tangente es $[[sen θ|cos θ]]$ siempre que $cos θ ≠ 0$.",
+        "fr": "Changez l’échelle du triangle rectangle jusqu’à ce que son hypoténuse mesure 1. Placez $θ$ à l’origine, avec le côté adjacent sur le demi-axe horizontal positif. L’extrémité a maintenant pour coordonnées $(cos θ, sin θ)$, car diviser les deux côtés par 1 redonne leurs longueurs. Mesurez une rotation à partir du demi-axe horizontal positif, dans le sens antihoraire pour les angles positifs. La même règle de coordonnées s’étend ainsi à tout angle. À gauche et au-dessous du centre, les coordonnées sont négatives. Pythagore donne toujours $x²+y²=1$, car chaque point est à 1 unité du centre. La tangente vaut $[[sin θ|cos θ]]$ partout où $cos θ ≠ 0$."
       }
     },
     {
@@ -249,23 +283,27 @@
       "title": {
         "en": "Read $\\sin 150°$ and $\\cos 150°$ from the unit circle",
         "ar": "اقرأ $\\sin 150°$ و$\\cos 150°$ من دائرة الوحدة",
-        "es": "Lee $\\sin 150°$ y $\\cos 150°$ en la circunferencia unitaria"
+        "es": "Lee $\\sin 150°$ y $\\cos 150°$ en la circunferencia unitaria",
+        "fr": "Lire $\\sin 150°$ et $\\cos 150°$ sur le cercle trigonométrique"
       },
       "steps": [
         {
           "en": "150° is 30° short of a half turn, so its point is the mirror image of the 30° point across the $y$ axis.",
           "ar": "تنقص الزاوية $150°$ عن نصف الدورة بمقدار $30°$، لذا فنقطتها صورة نقطة $30°$ بالانعكاس في محور $y$.",
-          "es": "A 150° le faltan 30° para media vuelta, así que su punto es la imagen especular del punto de 30° respecto al eje $y$."
+          "es": "A 150° le faltan 30° para media vuelta, así que su punto es la imagen especular del punto de 30° respecto al eje $y$.",
+          "fr": "Il manque 30° à 150° pour faire un demi-tour : son point est donc le symétrique du point de 30° par rapport à l’axe $y$."
         },
         {
           "en": "The 30° point is $([[√3|2]], [[1|2]])$. The reflection changes the sign of $x$ only, giving $(−[[√3|2]], [[1|2]])$.",
           "ar": "نقطة $30°$ هي $([[√3|2]], [[1|2]])$. يغيّر الانعكاس إشارة $x$ وحدها، فنحصل على $(−[[√3|2]], [[1|2]])$.",
-          "es": "El punto de 30° es $([[√3|2]], [[1|2]])$. La reflexión solo cambia el signo de $x$ y da $(−[[√3|2]], [[1|2]])$."
+          "es": "El punto de 30° es $([[√3|2]], [[1|2]])$. La reflexión solo cambia el signo de $x$ y da $(−[[√3|2]], [[1|2]])$.",
+          "fr": "Le point de 30° est $([[√3|2]], [[1|2]])$. La symétrie change seulement le signe de $x$, ce qui donne $(−[[√3|2]], [[1|2]])$."
         },
         {
           "en": "The radius is 1, so $\\cos 150° = x = −[[√3|2]] ≈ −0.866$ and $\\sin 150° = y = [[1|2]] = 0.5$.",
           "ar": "نصف القطر ١، إذن $\\cos 150° = x = −[[√3|2]] ≈ −0.866$ و$\\sin 150° = y = [[1|2]] = 0.5$.",
-          "es": "El radio es 1, así que $\\cos 150° = x = −[[√3|2]] ≈ −0.866$ y $\\sin 150° = y = [[1|2]] = 0.5$."
+          "es": "El radio es 1, así que $\\cos 150° = x = −[[√3|2]] ≈ −0.866$ y $\\sin 150° = y = [[1|2]] = 0.5$.",
+          "fr": "Le rayon vaut 1, donc $\\cos 150° = x = −[[√3|2]] ≈ −0.866$ et $\\sin 150° = y = [[1|2]] = 0.5$."
         }
       ]
     },
@@ -274,7 +312,8 @@
       "text": {
         "en": "When the radius is not 1",
         "ar": "عندما لا يكون نصف القطر ١",
-        "es": "Cuando el radio no es 1"
+        "es": "Cuando el radio no es 1",
+        "fr": "Quand le rayon n’est pas 1"
       }
     },
     {
@@ -282,7 +321,8 @@
       "text": {
         "en": "On a circle of radius $r$, the point at angle $θ$ is $(x, y) = (r \\cos θ, r \\sin θ)$. Divide both coordinates by $r$ to return to the unit circle. This gives $\\sin θ = [[y|r]]$, $\\cos θ = [[x|r]]$ and, when $x ≠ 0$, $\\tan θ = [[y|x]]$.",
         "ar": "على دائرة نصف قطرها $r$ تكون النقطة عند الزاوية $θ$ هي $(x, y) = (r \\cos θ, r \\sin θ)$. اقسم الإحداثيين على $r$ لتعود إلى دائرة الوحدة، فتحصل على $\\sin θ = [[y|r]]$ و$\\cos θ = [[x|r]]$، و$\\tan θ = [[y|x]]$ عندما $x ≠ 0$.",
-        "es": "En una circunferencia de radio $r$, el punto del ángulo $θ$ es $(x, y) = (r \\cos θ, r \\sin θ)$. Divide ambas coordenadas entre $r$ para volver a la circunferencia unitaria. Así, $\\sin θ = [[y|r]]$, $\\cos θ = [[x|r]]$ y, cuando $x ≠ 0$, $\\tan θ = [[y|x]]$."
+        "es": "En una circunferencia de radio $r$, el punto del ángulo $θ$ es $(x, y) = (r \\cos θ, r \\sin θ)$. Divide ambas coordenadas entre $r$ para volver a la circunferencia unitaria. Así, $\\sin θ = [[y|r]]$, $\\cos θ = [[x|r]]$ y, cuando $x ≠ 0$, $\\tan θ = [[y|x]]$.",
+        "fr": "Sur un cercle de rayon $r$, le point à l’angle $θ$ est $(x, y) = (r \\cos θ, r \\sin θ)$. Divisez les deux coordonnées par $r$ pour revenir au cercle trigonométrique. On obtient $\\sin θ = [[y|r]]$, $\\cos θ = [[x|r]]$ et, quand $x ≠ 0$, $\\tan θ = [[y|x]]$."
       }
     },
     {
@@ -294,23 +334,27 @@
       "title": {
         "en": "Find the ratios from the point $(−6, 8)$",
         "ar": "أوجد النسب من النقطة $(−6, 8)$",
-        "es": "Halla las razones a partir del punto $(−6, 8)$"
+        "es": "Halla las razones a partir del punto $(−6, 8)$",
+        "fr": "Trouver les rapports à partir du point $(−6, 8)$"
       },
       "steps": [
         {
           "en": "Find the radius first: $r = √(x² + y²) = √(36 + 64) = 10$.",
           "ar": "أوجد نصف القطر أولاً: $r = √(x² + y²) = √(36 + 64) = 10$.",
-          "es": "Halla primero el radio: $r = √(x² + y²) = √(36 + 64) = 10$."
+          "es": "Halla primero el radio: $r = √(x² + y²) = √(36 + 64) = 10$.",
+          "fr": "Trouvez d’abord le rayon : $r = √(x² + y²) = √(36 + 64) = 10$."
         },
         {
           "en": "$\\sin θ = [[y|r]] = [[8|10]] = 0.8$ and $\\cos θ = [[x|r]] = [[−6|10]] = −0.6$.",
           "ar": "$\\sin θ = [[y|r]] = [[8|10]] = 0.8$ و$\\cos θ = [[x|r]] = [[−6|10]] = −0.6$.",
-          "es": "$\\sin θ = [[y|r]] = [[8|10]] = 0.8$ y $\\cos θ = [[x|r]] = [[−6|10]] = −0.6$."
+          "es": "$\\sin θ = [[y|r]] = [[8|10]] = 0.8$ y $\\cos θ = [[x|r]] = [[−6|10]] = −0.6$.",
+          "fr": "$\\sin θ = [[y|r]] = [[8|10]] = 0.8$ et $\\cos θ = [[x|r]] = [[−6|10]] = −0.6$."
         },
         {
           "en": "$\\tan θ = [[y|x]] = [[8|−6]] = −[[4|3]]$. The point is up and to the left, so sine is positive and cosine is negative.",
           "ar": "$\\tan θ = [[y|x]] = [[8|−6]] = −[[4|3]]$. تقع النقطة فوق المركز وإلى يساره، لذا فالجيب موجب وجيب التمام سالب.",
-          "es": "$\\tan θ = [[y|x]] = [[8|−6]] = −[[4|3]]$. El punto está arriba y a la izquierda, así que el seno es positivo y el coseno es negativo."
+          "es": "$\\tan θ = [[y|x]] = [[8|−6]] = −[[4|3]]$. El punto está arriba y a la izquierda, así que el seno es positivo y el coseno es negativo.",
+          "fr": "$\\tan θ = [[y|x]] = [[8|−6]] = −[[4|3]]$. Le point est en haut à gauche, donc le sinus est positif et le cosinus est négatif."
         }
       ]
     },
@@ -319,7 +363,8 @@
       "text": {
         "en": "A real situation. Height on a Ferris wheel",
         "ar": "موقف من الواقع. الارتفاع على العجلة الدوّارة",
-        "es": "Una situación real. La altura en una noria"
+        "es": "Una situación real. La altura en una noria",
+        "fr": "Une situation réelle : la hauteur sur une grande roue"
       }
     },
     {
@@ -327,12 +372,14 @@
       "title": {
         "en": "Riding a Ferris wheel",
         "ar": "ركوب العجلة الدوّارة",
-        "es": "Un paseo en la noria"
+        "es": "Un paseo en la noria",
+        "fr": "Un tour de grande roue"
       },
       "text": {
         "en": "A Ferris wheel has radius 10 m and its centre is 12 m above the ground. You start level with the centre, on the right, and the wheel turns anticlockwise. How high are you after the wheel has turned 30°, 90°, 180°, …?",
         "ar": "عجلة دوّارة نصف قطرها ١٠ أمتار، ومركزها على ارتفاع ١٢ متراً عن الأرض. تبدأ في مستوى المركز على الجهة اليمنى، وتدور العجلة عكس اتجاه عقارب الساعة. كم يكون ارتفاعك بعد أن تدور العجلة $30°$ و $90°$ و $180°$ …؟",
-        "es": "Una noria tiene un radio de 10 m y su centro está a 12 m del suelo. Empiezas a la altura del centro, a la derecha, y la noria gira en sentido antihorario. ¿A qué altura estás después de que haya girado 30°, 90°, 180°, …?"
+        "es": "Una noria tiene un radio de 10 m y su centro está a 12 m del suelo. Empiezas a la altura del centro, a la derecha, y la noria gira en sentido antihorario. ¿A qué altura estás después de que haya girado 30°, 90°, 180°, …?",
+        "fr": "Une grande roue a un rayon de 10 m et son centre est à 12 m du sol. Vous partez au niveau du centre, à droite, et la roue tourne dans le sens antihoraire. À quelle hauteur êtes-vous après une rotation de 30°, 90°, 180°, … ?"
       }
     },
     {
@@ -342,7 +389,8 @@
       "caption": {
         "en": "The cabin starts level with the wheel’s centre, 12 m above the ground. After a 30° turn, it rises by half the radius, or 5 m. Its height above ground is 17 m.",
         "ar": "تبدأ العربة على مستوى مركز العجلة، على ارتفاع ١٢ متراً عن الأرض. وبعد دوران ٣٠° ترتفع نصف نصف القطر، أي ٥ أمتار. فيصبح ارتفاعها عن الأرض ١٧ متراً.",
-        "es": "La cabina empieza a la altura del centro de la noria, a 12 m del suelo. Tras un giro de 30°, sube la mitad del radio, es decir, 5 m. Queda a 17 m del suelo."
+        "es": "La cabina empieza a la altura del centro de la noria, a 12 m del suelo. Tras un giro de 30°, sube la mitad del radio, es decir, 5 m. Queda a 17 m del suelo.",
+        "fr": "La cabine part au niveau du centre de la roue, à 12 m du sol. Après une rotation de 30°, elle monte de la moitié du rayon, soit 5 m. Elle est alors à 17 m du sol."
       }
     },
     {
@@ -374,7 +422,8 @@
       "caption": {
         "en": "Height above the ground (m) as the wheel turns: up, down, and back again.",
         "ar": "الارتفاع عن الأرض (م) مع دوران العجلة: صعود ثم نزول ثم عودة.",
-        "es": "Altura sobre el suelo (m) mientras la noria gira: sube, baja y vuelve a empezar."
+        "es": "Altura sobre el suelo (m) mientras la noria gira: sube, baja y vuelve a empezar.",
+        "fr": "Hauteur au-dessus du sol (m) pendant que la roue tourne : on monte, on descend, puis on revient."
       }
     },
     {
@@ -383,17 +432,20 @@
         {
           "en": "Angle turned",
           "ar": "زاوية الدوران",
-          "es": "Ángulo girado"
+          "es": "Ángulo girado",
+          "fr": "Angle parcouru"
         },
         {
           "en": "Height above centre",
           "ar": "الارتفاع فوق المركز",
-          "es": "Altura sobre el centro"
+          "es": "Altura sobre el centro",
+          "fr": "Hauteur au-dessus du centre"
         },
         {
           "en": "Height above ground",
           "ar": "الارتفاع عن الأرض",
-          "es": "Altura sobre el suelo"
+          "es": "Altura sobre el suelo",
+          "fr": "Hauteur au-dessus du sol"
         }
       ],
       "rows": [
@@ -431,7 +483,8 @@
       "caption": {
         "en": "The heights repeat every full turn: up, down, and back again.",
         "ar": "الارتفاعات تتكرر مع كل دورة كاملة: صعود ثم نزول ثم عودة.",
-        "es": "Las alturas se repiten en cada vuelta completa: suben, bajan y vuelven a empezar."
+        "es": "Las alturas se repiten en cada vuelta completa: suben, bajan y vuelven a empezar.",
+        "fr": "Les hauteurs se répètent à chaque tour complet : on monte, on descend, puis on revient."
       }
     },
     {
@@ -439,7 +492,8 @@
       "text": {
         "en": "Your height above the centre is $10 × (\\text{something that depends only on the angle})$. That \"something\" is 0 at the start, $[[1|2]]$ at 30°, 1 at the top, 0 again at 180° and $−1$ at the bottom. It is called the **sine** of the angle, so height $= 12 + 10\\sin θ$. Your horizontal position is given in the same way by the **cosine**. Plotting height against angle gives a smooth repeating wave.",
         "ar": "ارتفاعك فوق المركز يساوي $10 × ($شيء يعتمد على الزاوية فقط$)$. هذا «الشيء» يساوي ٠ في البداية، و $[[1|2]]$ عند $30°$، و١ في القمة، و٠ مجدداً عند $180°$، و $−1$ في القاع. ويُسمى **جيب** الزاوية، لذا فالارتفاع $= 12 + 10\\sin θ$. وموضعك الأفقي يعطيه **جيب التمام** بالطريقة نفسها. ورسم الارتفاع مقابل الزاوية يعطي موجة ملساء متكررة.",
-        "es": "Tu altura sobre el centro es $10 × (\\text{algo que depende solo del ángulo})$. Ese «algo» es 0 al principio, $[[1|2]]$ a 30°, 1 en lo más alto, 0 otra vez a 180° y $−1$ en lo más bajo. Se llama **seno** del ángulo, así que la altura es $= 12 + 10\\sin θ$. Tu posición horizontal viene dada del mismo modo por el **coseno**. Al representar la altura según el ángulo se obtiene una onda suave que se repite."
+        "es": "Tu altura sobre el centro es $10 × (\\text{algo que depende solo del ángulo})$. Ese «algo» es 0 al principio, $[[1|2]]$ a 30°, 1 en lo más alto, 0 otra vez a 180° y $−1$ en lo más bajo. Se llama **seno** del ángulo, así que la altura es $= 12 + 10\\sin θ$. Tu posición horizontal viene dada del mismo modo por el **coseno**. Al representar la altura según el ángulo se obtiene una onda suave que se repite.",
+        "fr": "Votre hauteur au-dessus du centre est $10 × (\\text{une quantité qui ne dépend que de l’angle})$. Cette « quantité » vaut 0 au départ, $[[1|2]]$ à 30°, 1 en haut, de nouveau 0 à 180° et $−1$ en bas. On l’appelle le **sinus** de l’angle : la hauteur est donc $12 + 10\\sin θ$. Votre position horizontale est donnée de la même façon par le **cosinus**. En représentant la hauteur en fonction de l’angle, on obtient une onde lisse et répétitive."
       }
     },
     {
@@ -447,7 +501,8 @@
       "text": {
         "en": "A point going round",
         "ar": "نقطة تدور",
-        "es": "Un punto que da vueltas"
+        "es": "Un punto que da vueltas",
+        "fr": "Un point qui tourne"
       }
     },
     {
@@ -455,7 +510,8 @@
       "text": {
         "en": "Imagine a point moving around a circle of radius 1. Its height above the centre rises and falls, again and again. Plot that height against the angle and you get a wave: the sine curve. Press play and watch.",
         "ar": "تخيّل نقطة تتحرك على دائرة نصف قطرها ١. يرتفع بعدها عن المركز وينخفض مرة بعد مرة. إذا رسمت هذا الارتفاع مقابل الزاوية حصلت على موجة هي منحنى الجيب. اضغط تشغيل وراقب.",
-        "es": "Imagina un punto que se mueve por una circunferencia de radio 1. Su altura sobre el centro sube y baja, una y otra vez. Representa esa altura según el ángulo y obtendrás una onda: la curva del seno. Pulsa reproducir y observa."
+        "es": "Imagina un punto que se mueve por una circunferencia de radio 1. Su altura sobre el centro sube y baja, una y otra vez. Representa esa altura según el ángulo y obtendrás una onda: la curva del seno. Pulsa reproducir y observa.",
+        "fr": "Imaginez un point qui parcourt un cercle de rayon 1. Sa hauteur au-dessus du centre monte et descend, encore et encore. Représentez cette hauteur en fonction de l’angle et vous obtenez une onde : la courbe du sinus. Lancez l’animation et observez."
       }
     },
     {
@@ -493,7 +549,8 @@
       "caption": {
         "en": "As the point goes round the unit circle, its height traces $\\sin x$ and its horizontal position traces $\\cos x$: the same wave shifted by a quarter turn.",
         "ar": "بينما تدور النقطة على دائرة الوحدة، يرسم ارتفاعها $\\sin x$ ويرسم موضعها الأفقي $\\cos x$: الموجة نفسها مزاحة بربع دورة.",
-        "es": "Mientras el punto recorre la circunferencia unitaria, su altura traza $\\sin x$ y su posición horizontal traza $\\cos x$: la misma onda desplazada un cuarto de vuelta."
+        "es": "Mientras el punto recorre la circunferencia unitaria, su altura traza $\\sin x$ y su posición horizontal traza $\\cos x$: la misma onda desplazada un cuarto de vuelta.",
+        "fr": "Quand le point parcourt le cercle trigonométrique, sa hauteur trace $\\sin x$ et sa position horizontale trace $\\cos x$ : la même onde, décalée d’un quart de tour."
       }
     },
     {
@@ -501,7 +558,8 @@
       "text": {
         "en": "**Radians.** An angle in radians is the length of arc it cuts on the unit circle. A full turn is $2π$, so the sine wave repeats every $2π$: its **period**.",
         "ar": "**الراديان.** قياس الزاوية بالراديان هو طول القوس الذي تقطعه على دائرة الوحدة. الدورة الكاملة تساوي $2π$، لذا تتكرر موجة الجيب كل $2π$، وهذا هو **دَورها**.",
-        "es": "**Radianes.** Un ángulo en radianes es la longitud del arco que abarca en la circunferencia unitaria. Una vuelta completa son $2π$, así que la onda del seno se repite cada $2π$: ese es su **período**."
+        "es": "**Radianes.** Un ángulo en radianes es la longitud del arco que abarca en la circunferencia unitaria. Una vuelta completa son $2π$, así que la onda del seno se repite cada $2π$: ese es su **período**.",
+        "fr": "**Radians.** Un angle en radians est la longueur de l’arc qu’il découpe sur le cercle trigonométrique. Un tour complet vaut $2π$, donc l’onde du sinus se répète tous les $2π$ : c’est sa **période**."
       }
     },
     {
@@ -509,23 +567,27 @@
       "title": {
         "en": "Why $\\sin 30° = [[1|2]]$",
         "ar": "لماذا $\\sin 30° = [[1|2]]$",
-        "es": "Por qué $\\sin 30° = [[1|2]]$"
+        "es": "Por qué $\\sin 30° = [[1|2]]$",
+        "fr": "Pourquoi $\\sin 30° = [[1|2]]$"
       },
       "steps": [
         {
           "en": "Take an equilateral triangle with sides 2 and cut it in half: you get a right triangle with angles 30°, 60°, 90°.",
           "ar": "خذ مثلثاً متساوي الأضلاع طول ضلعه ٢ واقسمه نصفين، فتحصل على مثلث قائم زواياه $30°$ و$60°$ و$90°$.",
-          "es": "Toma un triángulo equilátero de lados 2 y córtalo por la mitad: obtienes un triángulo rectángulo con ángulos de 30°, 60° y 90°."
+          "es": "Toma un triángulo equilátero de lados 2 y córtalo por la mitad: obtienes un triángulo rectángulo con ángulos de 30°, 60° y 90°.",
+          "fr": "Prenez un triangle équilatéral de côté 2 et coupez-le en deux : vous obtenez un triangle rectangle d’angles 30°, 60°, 90°."
         },
         {
           "en": "The side opposite 30° is half of 2, which is 1, and the hypotenuse is 2.",
           "ar": "الضلع المقابل للزاوية $30°$ هو نصف ٢، أي ١، والوتر ٢.",
-          "es": "El lado opuesto a 30° es la mitad de 2, es decir, 1, y la hipotenusa es 2."
+          "es": "El lado opuesto a 30° es la mitad de 2, es decir, 1, y la hipotenusa es 2.",
+          "fr": "Le côté opposé à 30° est la moitié de 2, soit 1, et l’hypoténuse vaut 2."
         },
         {
           "en": "So $\\sin 30° = [[1|2]]$.",
           "ar": "إذن $\\sin 30° = [[1|2]]$.",
-          "es": "Por tanto, $\\sin 30° = [[1|2]]$."
+          "es": "Por tanto, $\\sin 30° = [[1|2]]$.",
+          "fr": "Donc $\\sin 30° = [[1|2]]$."
         }
       ],
       "stepDiagram": true
@@ -536,7 +598,8 @@
       "caption": {
         "en": "Half the equilateral triangle gives the marked right triangle. The side opposite 30° is 1 and the hypotenuse is 2.",
         "ar": "نصف المثلث المتساوي الأضلاع يعطينا المثلث القائم المعلَّم. طول المقابل لـ٣٠° يساوي ١ وطول الوتر ٢.",
-        "es": "La mitad del triángulo equilátero da el triángulo rectángulo marcado. El lado opuesto a 30° mide 1 y la hipotenusa, 2."
+        "es": "La mitad del triángulo equilátero da el triángulo rectángulo marcado. El lado opuesto a 30° mide 1 y la hipotenusa, 2.",
+        "fr": "La moitié du triangle équilatéral donne le triangle rectangle indiqué. Le côté opposé à 30° mesure 1 et l’hypoténuse 2."
       },
       "run": 1.7320508075688772,
       "rise": 1,
@@ -550,18 +613,21 @@
       "title": {
         "en": "A Ferris wheel",
         "ar": "عجلة دوّارة",
-        "es": "Una noria"
+        "es": "Una noria",
+        "fr": "Une grande roue"
       },
       "steps": [
         {
           "en": "A wheel of radius 10 m has its centre 12 m above the ground. A seat's height is $h = 12 + 10\\sin θ$.",
           "ar": "عجلة نصف قطرها ١٠ أمتار، ومركزها على ارتفاع ١٢ متراً عن الأرض. ارتفاع المقعد $h = 12 + 10\\sin θ$.",
-          "es": "Una noria de radio 10 m tiene su centro a 12 m del suelo. La altura de un asiento es $h = 12 + 10\\sin θ$."
+          "es": "Una noria de radio 10 m tiene su centro a 12 m del suelo. La altura de un asiento es $h = 12 + 10\\sin θ$.",
+          "fr": "Une roue de rayon 10 m a son centre à 12 m du sol. La hauteur d’un siège est $h = 12 + 10\\sin θ$."
         },
         {
           "en": "At $θ = 90°$: $h = 22$ m (the top). At $θ = 270°$: $h = 2$ m (the bottom).",
           "ar": "عند $θ = 90°$: $h = 22$ متراً (القمة). وعند $θ = 270°$: $h = 2$ متر (القاع).",
-          "es": "En $θ = 90°$: $h = 22$ m (lo más alto). En $θ = 270°$: $h = 2$ m (lo más bajo)."
+          "es": "En $θ = 90°$: $h = 22$ m (lo más alto). En $θ = 270°$: $h = 2$ m (lo más bajo).",
+          "fr": "À $θ = 90°$ : $h = 22$ m (en haut). À $θ = 270°$ : $h = 2$ m (en bas)."
         }
       ],
       "stepDiagram": true
@@ -571,17 +637,20 @@
       "wrong": {
         "en": "$\\sin 30 ≈ −0.988$, so the formula is wrong.",
         "ar": "$\\sin 30 ≈ −0.988$، إذن الصيغة خاطئة.",
-        "es": "$\\sin 30 ≈ −0.988$, así que la fórmula está mal."
+        "es": "$\\sin 30 ≈ −0.988$, así que la fórmula está mal.",
+        "fr": "$\\sin 30 ≈ −0.988$, donc la formule est fausse."
       },
       "right": {
         "en": "The calculator was in radian mode: 30 rad is not 30°.",
         "ar": "كانت الآلة الحاسبة على وضع الراديان، و٣٠ راديان لا تساوي $30°$.",
-        "es": "La calculadora estaba en modo radianes: 30 rad no son 30°."
+        "es": "La calculadora estaba en modo radianes: 30 rad no son 30°.",
+        "fr": "La calculatrice était en mode radian : 30 rad n’est pas 30°."
       },
       "why": {
         "en": "Always check whether your calculator expects degrees or radians.",
         "ar": "تأكد دائماً هل تتوقع الآلة الحاسبة الدرجات أم الراديان.",
-        "es": "Comprueba siempre si tu calculadora espera grados o radianes."
+        "es": "Comprueba siempre si tu calculadora espera grados o radianes.",
+        "fr": "Vérifiez toujours si votre calculatrice attend des degrés ou des radians."
       }
     },
     {
@@ -589,17 +658,20 @@
       "wrong": {
         "en": "$\\sin(a + b) = \\sin a + \\sin b$",
         "ar": "$\\sin(a + b) = \\sin a + \\sin b$",
-        "es": "$\\sin(a + b) = \\sin a + \\sin b$"
+        "es": "$\\sin(a + b) = \\sin a + \\sin b$",
+        "fr": "$\\sin(a + b) = \\sin a + \\sin b$"
       },
       "right": {
         "en": "$\\sin(a + b) = \\sin a \\cos b + \\cos a \\sin b$",
         "ar": "$\\sin(a + b) = \\sin a \\cos b + \\cos a \\sin b$",
-        "es": "$\\sin(a + b) = \\sin a \\cos b + \\cos a \\sin b$"
+        "es": "$\\sin(a + b) = \\sin a \\cos b + \\cos a \\sin b$",
+        "fr": "$\\sin(a + b) = \\sin a \\cos b + \\cos a \\sin b$"
       },
       "why": {
         "en": "Sine is not a multiplier; try $a = b = 90°$: the left side is $\\sin 180° = 0$ but the right side would be 2.",
         "ar": "الجيب ليس عاملاً للضرب. جرّب $a = b = 90°$: الطرف الأيسر $\\sin 180° = 0$ أما الأيمن فسيكون ٢.",
-        "es": "El seno no es un multiplicador; prueba $a = b = 90°$: el lado izquierdo es $\\sin 180° = 0$, pero el derecho sería 2."
+        "es": "El seno no es un multiplicador; prueba $a = b = 90°$: el lado izquierdo es $\\sin 180° = 0$, pero el derecho sería 2.",
+        "fr": "Le sinus n’est pas un multiplicateur ; essayez $a = b = 90°$ : le membre de gauche est $\\sin 180° = 0$, mais celui de droite vaudrait 2."
       }
     },
     {
@@ -609,36 +681,42 @@
           "title": {
             "en": "Sound",
             "ar": "الصوت",
-            "es": "Sonido"
+            "es": "Sonido",
+            "fr": "Son"
           },
           "text": {
             "en": "A pure musical tone is a sine wave; pitch is its frequency.",
             "ar": "النغمة الموسيقية النقية موجة جيبية، وحدّتها هي ترددها.",
-            "es": "Un tono musical puro es una onda sinusoidal; su altura es su frecuencia."
+            "es": "Un tono musical puro es una onda sinusoidal; su altura es su frecuencia.",
+            "fr": "Un son musical pur est une onde sinusoïdale ; sa hauteur correspond à sa fréquence."
           }
         },
         {
           "title": {
             "en": "Electricity",
             "ar": "الكهرباء",
-            "es": "Electricidad"
+            "es": "Electricidad",
+            "fr": "Électricité"
           },
           "text": {
             "en": "Mains voltage alternates as a sine wave, 50 or 60 times a second.",
             "ar": "يتغير جهد الكهرباء المنزلية على شكل موجة جيبية ٥٠ أو ٦٠ مرة في الثانية.",
-            "es": "El voltaje de la red eléctrica alterna como una onda sinusoidal, 50 o 60 veces por segundo."
+            "es": "El voltaje de la red eléctrica alterna como una onda sinusoidal, 50 o 60 veces por segundo.",
+            "fr": "La tension du secteur oscille comme une onde sinusoïdale, 50 ou 60 fois par seconde."
           }
         },
         {
           "title": {
             "en": "Surveying",
             "ar": "المساحة",
-            "es": "Topografía"
+            "es": "Topografía",
+            "fr": "Topographie"
           },
           "text": {
             "en": "Heights of buildings and mountains are measured from angles and distances.",
             "ar": "تُقاس ارتفاعات المباني والجبال انطلاقاً من الزوايا والمسافات.",
-            "es": "Las alturas de edificios y montañas se miden con ángulos y distancias."
+            "es": "Las alturas de edificios y montañas se miden con ángulos y distancias.",
+            "fr": "On mesure la hauteur des bâtiments et des montagnes à partir d’angles et de distances."
           }
         }
       ]
@@ -649,7 +727,8 @@
       "text": {
         "en": "Hipparchus (2nd century BCE) is credited with the first table of chords. Indian astronomers used the half-chord, *jyā*; Arabic writers wrote it as *jība* (جيب), which was read as *jayb* (\"pocket\" or \"fold\") and translated into Latin as *sinus*, giving the word \"sine\". Al-Battani and Abu al-Wafa developed the functions further, and Nasir al-Din al-Tusi (13th century) treated trigonometry as a subject in its own right.",
         "ar": "يُنسب إلى هيبارخوس (القرن الثاني ق.م.) أول جدول للأوتار. واستخدم الفلكيون الهنود نصف الوتر وسمّوه «جيا»، فنقله العرب «جيبا» وكُتب «جيب»، ثم تُرجم إلى اللاتينية sinus، ومنه جاءت كلمة sine. وطوّر البتّاني وأبو الوفاء البوزجاني هذه الدوال، وعالج نصير الدين الطوسي (القرن الثالث عشر) علم المثلثات علماً مستقلاً.",
-        "es": "A Hiparco (siglo II a. C.) se le atribuye la primera tabla de cuerdas. Los astrónomos indios usaban la semicuerda, *jyā*; los autores árabes la escribieron como *jība* (جيب), que se leyó como *jayb* («bolsillo» o «pliegue») y se tradujo al latín como *sinus*, de donde viene la palabra «seno». Al-Battani y Abu al-Wafa desarrollaron más estas funciones, y Nasir al-Din al-Tusi (siglo XIII) trató la trigonometría como una disciplina propia."
+        "es": "A Hiparco (siglo II a. C.) se le atribuye la primera tabla de cuerdas. Los astrónomos indios usaban la semicuerda, *jyā*; los autores árabes la escribieron como *jība* (جيب), que se leyó como *jayb* («bolsillo» o «pliegue») y se tradujo al latín como *sinus*, de donde viene la palabra «seno». Al-Battani y Abu al-Wafa desarrollaron más estas funciones, y Nasir al-Din al-Tusi (siglo XIII) trató la trigonometría como una disciplina propia.",
+        "fr": "On attribue à Hipparque (IIe siècle av. J.-C.) la première table de cordes. Les astronomes indiens utilisaient la demi-corde, *jyā* ; les auteurs arabes l’écrivirent *jība* (جيب), qui fut lu *jayb* (« poche » ou « pli ») et traduit en latin par *sinus*, d’où notre mot « sinus ». Al-Battani et Abu al-Wafa développèrent ces fonctions, et Nasir al-Din al-Tusi (XIIIe siècle) traita la trigonométrie comme une discipline à part entière."
       }
     },
     {
@@ -657,7 +736,8 @@
       "q": {
         "en": "What is $\\cos 90°$?",
         "ar": "ما قيمة $\\cos 90°$؟",
-        "es": "¿Cuánto es $\\cos 90°$?"
+        "es": "¿Cuánto es $\\cos 90°$?",
+        "fr": "Combien vaut $\\cos 90°$ ?"
       },
       "options": [
         "0",
@@ -666,14 +746,16 @@
         {
           "en": "undefined",
           "ar": "غير معرّف",
-          "es": "no definida"
+          "es": "no definida",
+          "fr": "non défini"
         }
       ],
       "answer": 0,
       "explain": {
         "en": "At 90° the point on the unit circle is $(0, 1)$, so $\\cos 90° = 0$ (and $\\tan 90°$ is the one that is undefined).",
         "ar": "عند $90°$ تكون النقطة على دائرة الوحدة $(0, 1)$، لذا $\\cos 90° = 0$ (أما $\\tan 90°$ فهو غير المعرّف).",
-        "es": "A 90° el punto de la circunferencia unitaria es $(0, 1)$, así que $\\cos 90° = 0$ (y es $\\tan 90°$ la que no está definida)."
+        "es": "A 90° el punto de la circunferencia unitaria es $(0, 1)$, así que $\\cos 90° = 0$ (y es $\\tan 90°$ la que no está definida).",
+        "fr": "À 90°, le point du cercle trigonométrique est $(0, 1)$, donc $\\cos 90° = 0$ (c’est $\\tan 90°$ qui n’est pas défini)."
       }
     },
     {
@@ -681,14 +763,16 @@
       "q": {
         "en": "Give $\\sin 30°$ as a decimal.",
         "ar": "اكتب $\\sin 30°$ على صورة عدد عشري.",
-        "es": "Da $\\sin 30°$ como decimal."
+        "es": "Da $\\sin 30°$ como decimal.",
+        "fr": "Donnez $\\sin 30°$ sous forme décimale."
       },
       "answer": 0.5,
       "tol": 0.001,
       "solution": {
         "en": "$\\sin 30° = [[1|2]] = 0.5$.",
         "ar": "$\\sin 30° = [[1|2]] = 0.5$.",
-        "es": "$\\sin 30° = [[1|2]] = 0.5$."
+        "es": "$\\sin 30° = [[1|2]] = 0.5$.",
+        "fr": "$\\sin 30° = [[1|2]] = 0.5$."
       }
     },
     {
@@ -696,14 +780,16 @@
       "q": {
         "en": "If $θ$ is acute and $\\sin θ = 0.6$, what is $\\cos θ$?",
         "ar": "إذا كانت $θ$ حادة و $\\sin θ = 0.6$، فما قيمة $\\cos θ$؟",
-        "es": "Si $θ$ es agudo y $\\sin θ = 0.6$, ¿cuánto es $\\cos θ$?"
+        "es": "Si $θ$ es agudo y $\\sin θ = 0.6$, ¿cuánto es $\\cos θ$?",
+        "fr": "Si $θ$ est aigu et $\\sin θ = 0.6$, combien vaut $\\cos θ$ ?"
       },
       "answer": 0.8,
       "tol": 0.001,
       "solution": {
         "en": "$\\cos θ = √(1 − 0.36) = √0.64 = 0.8$ (positive because $θ$ is acute).",
         "ar": "$\\cos θ = √(1 − 0.36) = √0.64 = 0.8$ (موجب لأن $θ$ حادة).",
-        "es": "$\\cos θ = √(1 − 0.36) = √0.64 = 0.8$ (positivo porque $θ$ es agudo)."
+        "es": "$\\cos θ = √(1 − 0.36) = √0.64 = 0.8$ (positivo porque $θ$ es agudo).",
+        "fr": "$\\cos θ = √(1 − 0.36) = √0.64 = 0.8$ (positif car $θ$ est aigu)."
       }
     },
     {
@@ -712,27 +798,32 @@
         {
           "en": "In a right triangle, sine is opposite over hypotenuse, cosine is adjacent over hypotenuse, and tangent is opposite over adjacent.",
           "ar": "في المثلث القائم، الجيب هو المقابل على الوتر، وجيب التمام هو المجاور على الوتر، والظل هو المقابل على المجاور.",
-          "es": "En un triángulo rectángulo, el seno es opuesto entre hipotenusa, el coseno es adyacente entre hipotenusa y la tangente es opuesto entre adyacente."
+          "es": "En un triángulo rectángulo, el seno es opuesto entre hipotenusa, el coseno es adyacente entre hipotenusa y la tangente es opuesto entre adyacente.",
+          "fr": "Dans un triangle rectangle, le sinus est le côté opposé sur l’hypoténuse, le cosinus le côté adjacent sur l’hypoténuse, et la tangente le côté opposé sur le côté adjacent."
         },
         {
           "en": "$(\\cos θ, \\sin θ)$ is the point on the unit circle at angle $θ$.",
           "ar": "$(\\cos θ, \\sin θ)$ هي النقطة على دائرة الوحدة عند الزاوية $θ$.",
-          "es": "$(\\cos θ, \\sin θ)$ es el punto de la circunferencia unitaria en el ángulo $θ$."
+          "es": "$(\\cos θ, \\sin θ)$ es el punto de la circunferencia unitaria en el ángulo $θ$.",
+          "fr": "$(\\cos θ, \\sin θ)$ est le point du cercle trigonométrique à l’angle $θ$."
         },
         {
           "en": "On a circle of radius $r$, $\\sin θ = [[y|r]]$ and $\\cos θ = [[x|r]]$. When $r = 1$ these are the coordinates themselves.",
           "ar": "على دائرة نصف قطرها $r$ يكون $\\sin θ = [[y|r]]$ و$\\cos θ = [[x|r]]$. وعندما $r = 1$ تساوي النسبتان الإحداثيين نفسيهما.",
-          "es": "En una circunferencia de radio $r$, $\\sin θ = [[y|r]]$ y $\\cos θ = [[x|r]]$. Cuando $r = 1$, son las propias coordenadas."
+          "es": "En una circunferencia de radio $r$, $\\sin θ = [[y|r]]$ y $\\cos θ = [[x|r]]$. Cuando $r = 1$, son las propias coordenadas.",
+          "fr": "Sur un cercle de rayon $r$, $\\sin θ = [[y|r]]$ et $\\cos θ = [[x|r]]$. Quand $r = 1$, ce sont les coordonnées elles-mêmes."
         },
         {
           "en": "$\\sin²θ + \\cos²θ = 1$ comes from dividing the Pythagorean equation by the square of the hypotenuse.",
           "ar": "العلاقة $\\sin²θ + \\cos²θ = 1$ تنتج من قسمة معادلة فيثاغورس على مربّع طول الوتر.",
-          "es": "$\\sin²θ + \\cos²θ = 1$ se obtiene al dividir la ecuación de Pitágoras entre el cuadrado de la hipotenusa."
+          "es": "$\\sin²θ + \\cos²θ = 1$ se obtiene al dividir la ecuación de Pitágoras entre el cuadrado de la hipotenusa.",
+          "fr": "On obtient $\\sin²θ + \\cos²θ = 1$ en divisant l’égalité de Pythagore par le carré de l’hypoténuse."
         },
         {
           "en": "Sine and cosine repeat every $2π$ radians (360°), which makes them the language of waves.",
           "ar": "يتكرر الجيب وجيب التمام كل $2π$ راديان ($360°$)، ولذلك هما لغة الموجات.",
-          "es": "El seno y el coseno se repiten cada $2π$ radianes (360°), y por eso son el lenguaje de las ondas."
+          "es": "El seno y el coseno se repiten cada $2π$ radianes (360°), y por eso son el lenguaje de las ondas.",
+          "fr": "Le sinus et le cosinus se répètent tous les $2π$ radians (360°), ce qui en fait le langage des ondes."
         }
       ]
     },
@@ -748,7 +839,8 @@
       "note": {
         "en": "sine and cosine as coordinates on the unit circle",
         "ar": "الجيب وجيب التمام إحداثياتٍ على دائرة الوحدة",
-        "es": "seno y coseno como coordenadas en la circunferencia unitaria"
+        "es": "seno y coseno como coordenadas en la circunferencia unitaria",
+        "fr": "sinus et cosinus comme coordonnées sur le cercle trigonométrique"
       }
     },
     {
@@ -757,7 +849,8 @@
       "note": {
         "en": "interactive unit circle",
         "ar": "دائرة وحدة تفاعلية",
-        "es": "circunferencia unitaria interactiva"
+        "es": "circunferencia unitaria interactiva",
+        "fr": "cercle trigonométrique interactif"
       }
     },
     {
@@ -766,7 +859,8 @@
       "note": {
         "en": "how the circle becomes a wave",
         "ar": "كيف تتحول الدائرة إلى موجة",
-        "es": "cómo la circunferencia se convierte en onda"
+        "es": "cómo la circunferencia se convierte en onda",
+        "fr": "comment le cercle devient une onde"
       }
     },
     {
@@ -775,7 +869,8 @@
       "note": {
         "en": "videos and practice",
         "ar": "فيديوهات وتمارين",
-        "es": "videos y práctica"
+        "es": "videos y práctica",
+        "fr": "vidéos et exercices"
       }
     },
     {
@@ -784,7 +879,8 @@
       "note": {
         "en": "trigonometry as an independent science",
         "ar": "علم المثلثات علماً مستقلاً",
-        "es": "la trigonometría como ciencia independiente"
+        "es": "la trigonometría como ciencia independiente",
+        "fr": "la trigonométrie comme science indépendante"
       }
     },
     {
@@ -793,7 +889,8 @@
       "note": {
         "en": "interactive journey from circles to waves",
         "ar": "رحلة تفاعلية من الدائرة إلى الموجة",
-        "es": "recorrido interactivo de las circunferencias a las ondas"
+        "es": "recorrido interactivo de las circunferencias a las ondas",
+        "fr": "parcours interactif des cercles aux ondes"
       }
     },
     {
@@ -802,13 +899,15 @@
       "note": {
         "en": "graph the functions yourself and move the sliders",
         "ar": "ارسم الدوال بنفسك وحرّك المؤشرات",
-        "es": "representa tú mismo las funciones y mueve los controles"
+        "es": "representa tú mismo las funciones y mueve los controles",
+        "fr": "tracez vous-même les fonctions et déplacez les curseurs"
       }
     }
   ],
   "definition": {
     "en": "For an acute angle in a right triangle, sine is opposite over hypotenuse, cosine is adjacent over hypotenuse, and tangent is opposite over adjacent. The unit circle extends these functions to any angle.",
     "ar": "لزاوية حادّة في مثلث قائم، الجيب هو المقابل على الوتر، وجيب التمام هو المجاور على الوتر، والظل هو المقابل على المجاور. وتمتدّ هذه الدوال لأي زاوية باستخدام دائرة الوحدة.",
-    "es": "Para un ángulo agudo de un triángulo rectángulo, el seno es opuesto entre hipotenusa, el coseno es adyacente entre hipotenusa y la tangente es opuesto entre adyacente. La circunferencia unitaria extiende estas funciones a cualquier ángulo."
+    "es": "Para un ángulo agudo de un triángulo rectángulo, el seno es opuesto entre hipotenusa, el coseno es adyacente entre hipotenusa y la tangente es opuesto entre adyacente. La circunferencia unitaria extiende estas funciones a cualquier ángulo.",
+    "fr": "Pour un angle aigu d’un triangle rectangle, le sinus est le côté opposé sur l’hypoténuse, le cosinus le côté adjacent sur l’hypoténuse, et la tangente le côté opposé sur le côté adjacent. Le cercle trigonométrique étend ces fonctions à tout angle."
   }
 }

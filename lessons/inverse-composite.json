@@ -11,28 +11,33 @@
   "title": {
     "en": "Inverse and composite functions",
     "ar": "الدوال العكسية والمركبة",
-    "es": "Funciones inversas y compuestas"
+    "es": "Funciones inversas y compuestas",
+    "fr": "Fonctions réciproques et composées"
   },
   "question": {
     "en": "How do we chain two functions together, and how do we run a function backwards?",
     "ar": "كيف نربط دالتين معاً؟ وكيف نشغّل الدالة بالعكس؟",
-    "es": "¿Cómo encadenamos dos funciones y cómo hacemos funcionar una función al revés?"
+    "es": "¿Cómo encadenamos dos funciones y cómo hacemos funcionar una función al revés?",
+    "fr": "Comment enchaîner deux fonctions, et comment faire fonctionner une fonction à l’envers ?"
   },
   "objectives": [
     {
       "en": "Compose functions and read $f(g(x))$.",
       "ar": "تركيب الدوال وقراءة $f(g(x))$.",
-      "es": "Componer funciones y leer $f(g(x))$."
+      "es": "Componer funciones y leer $f(g(x))$.",
+      "fr": "Composer des fonctions et lire $f(g(x))$."
     },
     {
       "en": "Find the inverse of a simple function.",
       "ar": "إيجاد الدالة العكسية لدالة بسيطة.",
-      "es": "Hallar la inversa de una función sencilla."
+      "es": "Hallar la inversa de una función sencilla.",
+      "fr": "Trouver la réciproque d’une fonction simple."
     },
     {
       "en": "Know when an inverse exists.",
       "ar": "معرفة متى توجد الدالة العكسية.",
-      "es": "Saber cuándo existe una inversa."
+      "es": "Saber cuándo existe una inversa.",
+      "fr": "Savoir quand une réciproque existe."
     }
   ],
   "blocks": [
@@ -41,7 +46,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -49,12 +55,14 @@
       "title": {
         "en": "Buying online from abroad",
         "ar": "الشراء من الخارج عبر الإنترنت",
-        "es": "Comprar en línea en el extranjero"
+        "es": "Comprar en línea en el extranjero",
+        "fr": "Acheter en ligne à l’étranger"
       },
       "text": {
         "en": "A jacket costs 50 dollars. Step 1 converts dollars to riyals (× 3.64). Step 2 adds 5% tax (× 1.05). Doing one step after the other is a **composite** function. If you only know the final price, you can work back by undoing each step in reverse order: an **inverse** function.",
         "ar": "سعر سترة ٥٠ دولاراً. الخطوة الأولى تحوّل الدولار إلى ريال (× ٣٫٦٤)، والخطوة الثانية تضيف ضريبة ٥٪ (× ١٫٠٥). تنفيذ خطوة بعد أخرى **دالة مركبة**. وإذا عرفت السعر النهائي فقط، يمكنك الرجوع بإلغاء كل خطوة بترتيب معكوس: وهذه **دالة عكسية**.",
-        "es": "Una chaqueta cuesta 50 dólares. El paso 1 convierte dólares a riyales (× 3.64). El paso 2 añade un 5% de impuesto (× 1.05). Hacer un paso después de otro es una función **compuesta**. Si solo conoces el precio final, puedes volver atrás deshaciendo cada paso en orden inverso: una función **inversa**."
+        "es": "Una chaqueta cuesta 50 dólares. El paso 1 convierte dólares a riyales (× 3.64). El paso 2 añade un 5% de impuesto (× 1.05). Hacer un paso después de otro es una función **compuesta**. Si solo conoces el precio final, puedes volver atrás deshaciendo cada paso en orden inverso: una función **inversa**.",
+        "fr": "Une veste coûte 50 dollars. L’étape 1 convertit les dollars en riyals (× 3.64). L’étape 2 ajoute 5 % de taxe (× 1.05). Faire une étape après l’autre, c’est une fonction **composée**. Si vous ne connaissez que le prix final, vous pouvez revenir en arrière en défaisant chaque étape dans l’ordre inverse : c’est une fonction **réciproque**."
       }
     },
     {
@@ -66,7 +74,8 @@
           "label": {
             "en": "Jacket price",
             "ar": "سعر السترة",
-            "es": "Precio de la chaqueta"
+            "es": "Precio de la chaqueta",
+            "fr": "Prix de la veste"
           },
           "value": "50 USD"
         },
@@ -75,7 +84,8 @@
           "label": {
             "en": "Convert to riyals",
             "ar": "حوّل إلى الريال",
-            "es": "Convertir a riyales"
+            "es": "Convertir a riyales",
+            "fr": "Convertir en riyals"
           },
           "value": "×3.64"
         },
@@ -84,7 +94,8 @@
           "label": {
             "en": "Add tax",
             "ar": "أضف الضريبة",
-            "es": "Añadir el impuesto"
+            "es": "Añadir el impuesto",
+            "fr": "Ajouter la taxe"
           },
           "value": "×1.05"
         }
@@ -92,7 +103,8 @@
       "caption": {
         "en": "Jacket price (50 USD), Convert to riyals (×3.64), Add tax (×1.05).",
         "ar": "سعر السترة (50 USD)، حوّل إلى الريال (×3.64)، أضف الضريبة (×1.05).",
-        "es": "Precio de la chaqueta (50 USD), Convertir a riyales (×3.64), Añadir el impuesto (×1.05)."
+        "es": "Precio de la chaqueta (50 USD), Convertir a riyales (×3.64), Añadir el impuesto (×1.05).",
+        "fr": "Prix de la veste (50 USD), convertir en riyals (×3.64), ajouter la taxe (×1.05)."
       }
     },
     {
@@ -104,7 +116,8 @@
           "label": {
             "en": "50 dollars",
             "ar": "٥٠ دولاراً",
-            "es": "50 dólares"
+            "es": "50 dólares",
+            "fr": "50 dollars"
           },
           "value": 50
         },
@@ -112,7 +125,8 @@
           "label": {
             "en": "× 3.64 → riyals",
             "ar": "× ٣٫٦٤ ← ريال",
-            "es": "× 3.64 → riyales"
+            "es": "× 3.64 → riyales",
+            "fr": "× 3.64 → riyals"
           },
           "value": 182
         },
@@ -120,7 +134,8 @@
           "label": {
             "en": "× 1.05 → with tax",
             "ar": "× ١٫٠٥ ← مع الضريبة",
-            "es": "× 1.05 → total"
+            "es": "× 1.05 → total",
+            "fr": "× 1.05 → avec taxe"
           },
           "value": 191.1
         }
@@ -128,7 +143,8 @@
       "caption": {
         "en": "Forward: two steps. Backward: undo them in the opposite order.",
         "ar": "إلى الأمام: خطوتان. وإلى الخلف: نلغيهما بالترتيب المعاكس.",
-        "es": "Hacia delante: dos pasos. Hacia atrás: deshazlos en el orden contrario."
+        "es": "Hacia delante: dos pasos. Hacia atrás: deshazlos en el orden contrario.",
+        "fr": "À l’aller : deux étapes. Au retour : on les défait dans l’ordre inverse."
       }
     },
     {
@@ -137,22 +153,26 @@
         {
           "en": "Direction",
           "ar": "الاتجاه",
-          "es": "Sentido"
+          "es": "Sentido",
+          "fr": "Sens"
         },
         {
           "en": "Step 1",
           "ar": "الخطوة ١",
-          "es": "Paso 1"
+          "es": "Paso 1",
+          "fr": "Étape 1"
         },
         {
           "en": "Step 2",
           "ar": "الخطوة ٢",
-          "es": "Paso 2"
+          "es": "Paso 2",
+          "fr": "Étape 2"
         },
         {
           "en": "Result",
           "ar": "الناتج",
-          "es": "Resultado"
+          "es": "Resultado",
+          "fr": "Résultat"
         }
       ],
       "rows": [
@@ -160,7 +180,8 @@
           {
             "en": "forward",
             "ar": "إلى الأمام",
-            "es": "hacia delante"
+            "es": "hacia delante",
+            "fr": "aller"
           },
           "50 × 3.64 = 182",
           "182 × 1.05 = 191.10",
@@ -170,7 +191,8 @@
           {
             "en": "backward",
             "ar": "إلى الخلف",
-            "es": "hacia atrás"
+            "es": "hacia atrás",
+            "fr": "retour"
           },
           "191.10 ÷ 1.05 = 182",
           "182 ÷ 3.64 = 50",
@@ -180,7 +202,8 @@
       "caption": {
         "en": "To undo, reverse both the order and the operations.",
         "ar": "للإلغاء نعكس الترتيب والعمليات معاً.",
-        "es": "Para deshacer, invierte tanto el orden como las operaciones."
+        "es": "Para deshacer, invierte tanto el orden como las operaciones.",
+        "fr": "Pour défaire, inversez à la fois l’ordre et les opérations."
       }
     },
     {
@@ -188,7 +211,8 @@
       "text": {
         "en": "Like putting on socks then shoes, and taking off shoes then socks: composing applies steps in order, and the inverse peels them off in the opposite order.",
         "ar": "مثل لبس الجوارب ثم الحذاء، ثم خلع الحذاء ثم الجوارب: التركيب يطبّق الخطوات بالترتيب، والعكس ينزعها بالترتيب المعاكس.",
-        "es": "Como ponerse los calcetines y luego los zapatos, y quitarse los zapatos y luego los calcetines: componer aplica los pasos en orden, y la inversa los quita en el orden contrario."
+        "es": "Como ponerse los calcetines y luego los zapatos, y quitarse los zapatos y luego los calcetines: componer aplica los pasos en orden, y la inversa los quita en el orden contrario.",
+        "fr": "C’est comme mettre ses chaussettes puis ses chaussures, et enlever ses chaussures puis ses chaussettes : la composition applique les étapes dans l’ordre, et la réciproque les retire dans l’ordre inverse."
       }
     },
     {
@@ -196,7 +220,8 @@
       "text": {
         "en": "Steps in a recipe",
         "ar": "خطوات في وصفة",
-        "es": "Pasos de una receta"
+        "es": "Pasos de una receta",
+        "fr": "Les étapes d’une recette"
       }
     },
     {
@@ -204,7 +229,8 @@
       "text": {
         "en": "To convert a price in dollars to riyals and then add tax, you apply one rule after another: that is a **composite** function. To get back from the final price to the original, you undo each step in reverse order: remove the tax, then convert back. That is the **inverse**.",
         "ar": "لتحويل سعر بالدولار إلى ريال ثم إضافة الضريبة، تطبّق قاعدة بعد أخرى: هذه **دالة مركبة**. وللعودة من السعر النهائي إلى الأصلي تعكس كل خطوة بترتيب معكوس: تحذف الضريبة ثم تحوّل العملة رجوعاً. وهذه هي **الدالة العكسية**.",
-        "es": "Para convertir un precio de dólares a riyales y luego añadir el impuesto, aplicas una regla tras otra: eso es una función **compuesta**. Para volver del precio final al original, deshaces cada paso en orden inverso: quitas el impuesto y luego conviertes de vuelta. Eso es la **inversa**."
+        "es": "Para convertir un precio de dólares a riyales y luego añadir el impuesto, aplicas una regla tras otra: eso es una función **compuesta**. Para volver del precio final al original, deshaces cada paso en orden inverso: quitas el impuesto y luego conviertes de vuelta. Eso es la **inversa**.",
+        "fr": "Pour convertir un prix en dollars en riyals puis ajouter la taxe, on applique une règle après l’autre : c’est une fonction **composée**. Pour revenir du prix final au prix de départ, on défait chaque étape dans l’ordre inverse : retirer la taxe, puis reconvertir. C’est la **réciproque**."
       }
     },
     {
@@ -212,7 +238,8 @@
       "text": {
         "en": "The composite $f ∘ g$ is $(f ∘ g)(x) = f(g(x))$: apply $g$ first, then $f$. The inverse $f^{−1}$ undoes $f$: $f^{−1}(f(x)) = x$.",
         "ar": "الدالة المركبة $f ∘ g$ هي $(f ∘ g)(x) = f(g(x))$: نطبّق $g$ أولاً ثم $f$. والدالة العكسية $f^{−1}$ تلغي أثر $f$: $f^{−1}(f(x)) = x$.",
-        "es": "La compuesta $f ∘ g$ es $(f ∘ g)(x) = f(g(x))$: aplica primero $g$ y luego $f$. La inversa $f^{−1}$ deshace $f$: $f^{−1}(f(x)) = x$."
+        "es": "La compuesta $f ∘ g$ es $(f ∘ g)(x) = f(g(x))$: aplica primero $g$ y luego $f$. La inversa $f^{−1}$ deshace $f$: $f^{−1}(f(x)) = x$.",
+        "fr": "La composée $f ∘ g$ est $(f ∘ g)(x) = f(g(x))$ : appliquez d’abord $g$, puis $f$. La réciproque $f^{−1}$ défait $f$ : $f^{−1}(f(x)) = x$."
       }
     },
     {
@@ -266,7 +293,8 @@
       "caption": {
         "en": "An inverse undoes the function, so its graph is the mirror image in the line $y = x$: the point (1, 3) becomes (3, 1).",
         "ar": "الدالة العكسية تلغي عمل الدالة، لذا منحناها صورة مرآة في الخط $y = x$: النقطة (1, 3) تصبح (3, 1).",
-        "es": "Una inversa deshace la función, así que su gráfica es la imagen reflejada en la recta $y = x$: el punto (1, 3) pasa a ser (3, 1)."
+        "es": "Una inversa deshace la función, así que su gráfica es la imagen reflejada en la recta $y = x$: el punto (1, 3) pasa a ser (3, 1).",
+        "fr": "Une réciproque défait la fonction, donc son graphique est l’image miroir par rapport à la droite $y = x$ : le point (1, 3) devient (3, 1)."
       }
     },
     {
@@ -278,7 +306,8 @@
       "text": {
         "en": "$f$ says \"multiply by 2, then add 3\". To undo it, reverse the steps and the operations: \"subtract 3, then divide by 2\". An inverse exists only if no two inputs give the same output (the function is one-to-one); otherwise we would not know which input to return.",
         "ar": "$f$ تقول: «اضرب في ٢ ثم أضف ٣». ولإلغاء ذلك نعكس الخطوات والعمليات: «اطرح ٣ ثم اقسم على ٢». ولا توجد دالة عكسية إلا إذا لم يعطِ مدخلان المخرج نفسه (أي الدالة متباينة)، وإلا فلن نعرف أي المدخلين نعيد.",
-        "es": "$f$ dice «multiplica por 2 y luego suma 3». Para deshacerla, invierte los pasos y las operaciones: «resta 3 y luego divide entre 2». La inversa solo existe si no hay dos entradas con la misma salida (la función es inyectiva); de lo contrario, no sabríamos qué entrada devolver."
+        "es": "$f$ dice «multiplica por 2 y luego suma 3». Para deshacerla, invierte los pasos y las operaciones: «resta 3 y luego divide entre 2». La inversa solo existe si no hay dos entradas con la misma salida (la función es inyectiva); de lo contrario, no sabríamos qué entrada devolver.",
+        "fr": "$f$ dit « multiplier par 2, puis ajouter 3 ». Pour la défaire, inversez les étapes et les opérations : « soustraire 3, puis diviser par 2 ». Une réciproque n’existe que si deux entrées différentes ne donnent jamais la même sortie (la fonction est injective) ; sinon, on ne saurait pas quelle entrée rendre."
       }
     },
     {
@@ -286,18 +315,21 @@
       "title": {
         "en": "Temperature",
         "ar": "درجة الحرارة",
-        "es": "Temperatura"
+        "es": "Temperatura",
+        "fr": "Température"
       },
       "steps": [
         {
           "en": "$F(C) = 1.8C + 32$ converts Celsius to Fahrenheit.",
           "ar": "$F(C) = 1.8C + 32$ تحوّل المئوية إلى فهرنهايت.",
-          "es": "$F(C) = 1.8C + 32$ convierte grados Celsius a Fahrenheit."
+          "es": "$F(C) = 1.8C + 32$ convierte grados Celsius a Fahrenheit.",
+          "fr": "$F(C) = 1.8C + 32$ convertit les degrés Celsius en Fahrenheit."
         },
         {
           "en": "Inverse: $C = [[F − 32|1.8]]$. For 212 °F: $C = 100$ °C.",
           "ar": "العكسية: $C = [[F − 32|1.8]]$. لـ ٢١٢ فهرنهايت: $C = 100$ مئوية.",
-          "es": "Inversa: $C = [[F − 32|1.8]]$. Para 212 °F: $C = 100$ °C."
+          "es": "Inversa: $C = [[F − 32|1.8]]$. Para 212 °F: $C = 100$ °C.",
+          "fr": "Réciproque : $C = [[F − 32|1.8]]$. Pour 212 °F : $C = 100$ °C."
         }
       ],
       "stepDiagram": true
@@ -307,17 +339,20 @@
       "wrong": {
         "en": "$f^{−1}(x) = [[1|f(x)]]$",
         "ar": "$f^{−1}(x) = [[1|f(x)]]$",
-        "es": "$f^{−1}(x) = [[1|f(x)]]$"
+        "es": "$f^{−1}(x) = [[1|f(x)]]$",
+        "fr": "$f^{−1}(x) = [[1|f(x)]]$"
       },
       "right": {
         "en": "$f^{−1}$ is the function that undoes $f$, not its reciprocal.",
         "ar": "$f^{−1}$ هي الدالة التي تلغي أثر $f$، وليست مقلوبها.",
-        "es": "$f^{−1}$ es la función que deshace $f$, no su recíproco."
+        "es": "$f^{−1}$ es la función que deshace $f$, no su recíproco.",
+        "fr": "$f^{−1}$ est la fonction qui défait $f$, et non son inverse $1/f$."
       },
       "why": {
         "en": "For $f(x) = 2x + 3$: $f^{−1}(x) = [[x − 3|2]]$, but $[[1|2x + 3]]$ is something else.",
         "ar": "للدالة $f(x) = 2x + 3$: $f^{−1}(x) = [[x − 3|2]]$، أما $[[1|2x + 3]]$ فشيء آخر.",
-        "es": "Para $f(x) = 2x + 3$: $f^{−1}(x) = [[x − 3|2]]$, pero $[[1|2x + 3]]$ es otra cosa."
+        "es": "Para $f(x) = 2x + 3$: $f^{−1}(x) = [[x − 3|2]]$, pero $[[1|2x + 3]]$ es otra cosa.",
+        "fr": "Pour $f(x) = 2x + 3$ : $f^{−1}(x) = [[x − 3|2]]$, mais $[[1|2x + 3]]$ est autre chose."
       }
     },
     {
@@ -325,17 +360,20 @@
       "wrong": {
         "en": "$f(g(x)) = g(f(x))$ always.",
         "ar": "$f(g(x)) = g(f(x))$ دائماً.",
-        "es": "$f(g(x)) = g(f(x))$ siempre."
+        "es": "$f(g(x)) = g(f(x))$ siempre.",
+        "fr": "$f(g(x)) = g(f(x))$ toujours."
       },
       "right": {
         "en": "Order matters: with $f(x) = x + 1$, $g(x) = 2x$, $f(g(x)) = 2x + 1$ but $g(f(x)) = 2x + 2$.",
         "ar": "الترتيب مهم: مع $f(x) = x + 1$ و $g(x) = 2x$ يكون $f(g(x)) = 2x + 1$ بينما $g(f(x)) = 2x + 2$.",
-        "es": "El orden importa: con $f(x) = x + 1$, $g(x) = 2x$, $f(g(x)) = 2x + 1$ pero $g(f(x)) = 2x + 2$."
+        "es": "El orden importa: con $f(x) = x + 1$, $g(x) = 2x$, $f(g(x)) = 2x + 1$ pero $g(f(x)) = 2x + 2$.",
+        "fr": "L’ordre compte : avec $f(x) = x + 1$, $g(x) = 2x$, $f(g(x)) = 2x + 1$ mais $g(f(x)) = 2x + 2$."
       },
       "why": {
         "en": "Putting on socks then shoes is not the same as shoes then socks.",
         "ar": "لبس الجوارب ثم الحذاء يختلف عن لبس الحذاء ثم الجوارب.",
-        "es": "Ponerse los calcetines y luego los zapatos no es lo mismo que los zapatos y luego los calcetines."
+        "es": "Ponerse los calcetines y luego los zapatos no es lo mismo que los zapatos y luego los calcetines.",
+        "fr": "Mettre ses chaussettes puis ses chaussures n’est pas la même chose que ses chaussures puis ses chaussettes."
       }
     },
     {
@@ -345,36 +383,42 @@
           "title": {
             "en": "Encryption",
             "ar": "التشفير",
-            "es": "Cifrado"
+            "es": "Cifrado",
+            "fr": "Chiffrement"
           },
           "text": {
             "en": "Encrypting is a function; decrypting is its inverse.",
             "ar": "التشفير دالة، وفك التشفير دالتها العكسية.",
-            "es": "Cifrar es una función; descifrar es su inversa."
+            "es": "Cifrar es una función; descifrar es su inversa.",
+            "fr": "Chiffrer est une fonction ; déchiffrer est sa réciproque."
           }
         },
         {
           "title": {
             "en": "Currency",
             "ar": "العملات",
-            "es": "Moneda"
+            "es": "Moneda",
+            "fr": "Monnaies"
           },
           "text": {
             "en": "Converting there and back again should return the original amount (ignoring fees).",
             "ar": "التحويل ذهاباً وإياباً يعيد المبلغ الأصلي (بإهمال الرسوم).",
-            "es": "Convertir de ida y vuelta debería devolver la cantidad original (sin contar comisiones)."
+            "es": "Convertir de ida y vuelta debería devolver la cantidad original (sin contar comisiones).",
+            "fr": "Convertir dans un sens puis dans l’autre devrait redonner la somme de départ (sans compter les frais)."
           }
         },
         {
           "title": {
             "en": "Programming",
             "ar": "البرمجة",
-            "es": "Programación"
+            "es": "Programación",
+            "fr": "Programmation"
           },
           "text": {
             "en": "Programs are built by composing small functions.",
             "ar": "تُبنى البرامج بتركيب دوال صغيرة.",
-            "es": "Los programas se construyen componiendo funciones pequeñas."
+            "es": "Los programas se construyen componiendo funciones pequeñas.",
+            "fr": "On construit les programmes en composant de petites fonctions."
           }
         }
       ]
@@ -384,7 +428,8 @@
       "text": {
         "en": "Socks and shoes: undo in reverse order",
         "ar": "الجوارب والحذاء: تراجع بالترتيب المعاكس",
-        "es": "Calcetines y zapatos: deshacer en orden inverso"
+        "es": "Calcetines y zapatos: deshacer en orden inverso",
+        "fr": "Chaussettes et chaussures : défaire dans l’ordre inverse"
       }
     },
     {
@@ -392,7 +437,8 @@
       "text": {
         "en": "Put on socks and then shoes. To return to the starting state, remove the shoes first. Now run the input through “add 3” and then “double”.",
         "ar": "البس الجوارب ثم الحذاء. للعودة إلى البداية، اخلع الحذاء أولاً. والآن شغّل آلة الأعداد: أضف ٣ ثم ضاعف.",
-        "es": "Ponte los calcetines y luego los zapatos. Para volver al estado inicial, quítate primero los zapatos. Ahora pasa la entrada por «sumar 3» y luego por «duplicar»."
+        "es": "Ponte los calcetines y luego los zapatos. Para volver al estado inicial, quítate primero los zapatos. Ahora pasa la entrada por «sumar 3» y luego por «duplicar».",
+        "fr": "Mettez vos chaussettes puis vos chaussures. Pour revenir à l’état de départ, enlevez d’abord les chaussures. Faites maintenant passer l’entrée par « ajouter 3 » puis par « doubler »."
       }
     },
     {
@@ -404,14 +450,16 @@
       "text": {
         "en": "To undo $y=2(x+3)$, halve the output and then subtract 3. Each inverse reverses one step, starting with the most recent step.",
         "ar": "لعكس $y=2(x+3)$، اقسم الناتج على ٢ ثم اطرح ٣. تعكس كل عملية خطوة واحدة بدءاً من الخطوة الأخيرة.",
-        "es": "Para deshacer $y=2(x+3)$, divide la salida entre 2 y luego resta 3. Cada inversa revierte un paso, empezando por el más reciente."
+        "es": "Para deshacer $y=2(x+3)$, divide la salida entre 2 y luego resta 3. Cada inversa revierte un paso, empezando por el más reciente.",
+        "fr": "Pour défaire $y=2(x+3)$, prenez la moitié de la sortie puis soustrayez 3. Chaque opération inverse annule une étape, en commençant par la plus récente."
       }
     },
     {
       "q": {
         "en": "The machine outputs 20. What was its input?",
         "ar": "أعطت الآلة ناتجاً يساوي ٢٠. ما مدخلها؟",
-        "es": "La máquina da 20. ¿Cuál fue su entrada?"
+        "es": "La máquina da 20. ¿Cuál fue su entrada?",
+        "fr": "La machine affiche 20 en sortie. Quelle était son entrée ?"
       },
       "inlinePractice": true,
       "t": "num",
@@ -420,7 +468,8 @@
       "solution": {
         "en": "Halve 20 to get 10, then subtract 3 to get 7.",
         "ar": "اقسم ٢٠ على ٢ لتحصل على ١٠، ثم اطرح ٣ لتحصل على ٧.",
-        "es": "La mitad de 20 es 10; luego resta 3 para obtener 7."
+        "es": "La mitad de 20 es 10; luego resta 3 para obtener 7.",
+        "fr": "La moitié de 20 est 10 ; soustrayez ensuite 3 pour obtenir 7."
       }
     },
     {
@@ -428,7 +477,8 @@
       "q": {
         "en": "If $f(x) = x^2$ and $g(x) = x + 3$, what is $f(g(1))$?",
         "ar": "إذا كانت $f(x) = x^2$ و $g(x) = x + 3$، فما قيمة $f(g(1))$؟",
-        "es": "Si $f(x) = x^2$ y $g(x) = x + 3$, ¿cuánto vale $f(g(1))$?"
+        "es": "Si $f(x) = x^2$ y $g(x) = x + 3$, ¿cuánto vale $f(g(1))$?",
+        "fr": "Si $f(x) = x^2$ et $g(x) = x + 3$, combien vaut $f(g(1))$ ?"
       },
       "options": [
         "16",
@@ -440,7 +490,8 @@
       "explain": {
         "en": "$g(1) = 4$, then $f(4) = 16$.",
         "ar": "$g(1) = 4$ ثم $f(4) = 16$.",
-        "es": "$g(1) = 4$, luego $f(4) = 16$."
+        "es": "$g(1) = 4$, luego $f(4) = 16$.",
+        "fr": "$g(1) = 4$, puis $f(4) = 16$."
       }
     },
     {
@@ -448,14 +499,16 @@
       "q": {
         "en": "If $f(x) = 5x − 2$, find $f^{−1}(13)$.",
         "ar": "إذا كانت $f(x) = 5x − 2$، فأوجد $f^{−1}(13)$.",
-        "es": "Si $f(x) = 5x − 2$, halla $f^{−1}(13)$."
+        "es": "Si $f(x) = 5x − 2$, halla $f^{−1}(13)$.",
+        "fr": "Si $f(x) = 5x − 2$, trouvez $f^{−1}(13)$."
       },
       "answer": 3,
       "tol": 0,
       "solution": {
         "en": "Solve $5x − 2 = 13$: $x = 3$.",
         "ar": "نحل $5x − 2 = 13$: $x = 3$.",
-        "es": "Resuelve $5x − 2 = 13$: $x = 3$."
+        "es": "Resuelve $5x − 2 = 13$: $x = 3$.",
+        "fr": "Résolvez $5x − 2 = 13$ : $x = 3$."
       }
     },
     {
@@ -463,14 +516,16 @@
       "q": {
         "en": "If $f(x)=x²$ and $g(x)=x+3$, what is $g(f(2))$?",
         "ar": "إذا كانت $f(x)=x²$ و$g(x)=x+3$، فما $g(f(2))$؟",
-        "es": "Si $f(x)=x²$ y $g(x)=x+3$, ¿cuánto vale $g(f(2))$?"
+        "es": "Si $f(x)=x²$ y $g(x)=x+3$, ¿cuánto vale $g(f(2))$?",
+        "fr": "Si $f(x)=x²$ et $g(x)=x+3$, combien vaut $g(f(2))$ ?"
       },
       "answer": 7,
       "tol": 0,
       "solution": {
         "en": "Apply f first to get 4, then add 3.",
         "ar": "طبّق f أولاً فتعطي ٤، ثم أضف ٣.",
-        "es": "Aplica primero f para obtener 4 y luego suma 3."
+        "es": "Aplica primero f para obtener 4 y luego suma 3.",
+        "fr": "Appliquez d’abord f pour obtenir 4, puis ajoutez 3."
       }
     },
     {
@@ -479,17 +534,20 @@
         {
           "en": "$f(g(x))$: do $g$ first, then $f$; order matters.",
           "ar": "$f(g(x))$: نطبّق $g$ أولاً ثم $f$، والترتيب مهم.",
-          "es": "$f(g(x))$: primero $g$ y luego $f$; el orden importa."
+          "es": "$f(g(x))$: primero $g$ y luego $f$; el orden importa.",
+          "fr": "$f(g(x))$ : d’abord $g$, puis $f$ ; l’ordre compte."
         },
         {
           "en": "The inverse reverses the steps in reverse order.",
           "ar": "الدالة العكسية تعكس الخطوات بترتيب معكوس.",
-          "es": "La inversa revierte los pasos en orden contrario."
+          "es": "La inversa revierte los pasos en orden contrario.",
+          "fr": "La réciproque annule les étapes dans l’ordre inverse."
         },
         {
           "en": "Only one-to-one functions have inverses.",
           "ar": "الدوال المتباينة فقط لها دوال عكسية.",
-          "es": "Solo las funciones inyectivas tienen inversa."
+          "es": "Solo las funciones inyectivas tienen inversa.",
+          "fr": "Seules les fonctions injectives ont une réciproque sur leur image."
         }
       ]
     }
@@ -501,7 +559,8 @@
       "note": {
         "en": "combining functions step by step",
         "ar": "تركيب الدوال خطوة بخطوة",
-        "es": "combinar funciones paso a paso"
+        "es": "combinar funciones paso a paso",
+        "fr": "combiner des fonctions pas à pas"
       }
     },
     {
@@ -510,7 +569,8 @@
       "note": {
         "en": "finding and checking inverses",
         "ar": "إيجاد الدوال العكسية والتحقق منها",
-        "es": "hallar y comprobar inversas"
+        "es": "hallar y comprobar inversas",
+        "fr": "trouver et vérifier des réciproques"
       }
     },
     {
@@ -519,13 +579,15 @@
       "note": {
         "en": "graph the functions yourself and move the sliders",
         "ar": "ارسم الدوال بنفسك وحرّك المؤشرات",
-        "es": "representa tú mismo las funciones y mueve los controles"
+        "es": "representa tú mismo las funciones y mueve los controles",
+        "fr": "tracez vous-même les fonctions et déplacez les curseurs"
       }
     }
   ],
   "definition": {
     "en": "A composition feeds the output of one function into another. An inverse function undoes the original function on a domain where each output comes from exactly one input.",
     "ar": "تركيب الدوال يجعل ناتج إحدى الدوال مدخلاً لدالة أخرى. والدالة العكسية تعيد الناتج إلى مدخله الأصلي عندما يكون لكل ناتج مدخل واحد فقط.",
-    "es": "Una composición introduce la salida de una función en otra. Una función inversa deshace la función original en un dominio donde cada salida proviene de exactamente una entrada."
+    "es": "Una composición introduce la salida de una función en otra. Una función inversa deshace la función original en un dominio donde cada salida proviene de exactamente una entrada.",
+    "fr": "Une composition fait entrer la sortie d’une fonction dans une autre. Une fonction réciproque défait la fonction de départ sur un domaine où chaque sortie provient d’exactement une entrée."
   }
 }
