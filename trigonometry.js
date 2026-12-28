@@ -254,6 +254,97 @@ WIDGETS.angleIdentities = {
   }
 };
 
+Object.assign(I18N.en, {
+  'wcoord.title': 'Read cosine and sine as coordinates on the unit circle',
+  'wcoord.predict': 'The radius is 1. Choose an angle, then read the point: its $x$ coordinate is $\\cos θ$ and its $y$ coordinate is $\\sin θ$.',
+  'wratio.title': 'A circle of any radius r',
+  'wratio.predict': 'Keep the angle fixed and change $r$. The coordinates $x$ and $y$ grow, so divide them by $r$. What happens to the ratios?'
+});
+Object.assign(I18N.ar, {
+  'wcoord.title': 'اقرأ جيب التمام والجيب إحداثيين على دائرة الوحدة',
+  'wcoord.predict': 'نصف القطر يساوي ١. اختر زاوية ثم اقرأ النقطة: إحداثيها $x$ هو $\\cos θ$ وإحداثيها $y$ هو $\\sin θ$.',
+  'wratio.title': 'دائرة نصف قطرها أي عدد r',
+  'wratio.predict': 'ثبّت الزاوية وغيّر $r$. يكبر الإحداثيان $x$ و$y$، لذلك نقسمهما على $r$. ماذا يحدث للنسبتين؟'
+});
+
+/** Circle with the point (x, y) at an angle, its two coordinate legs and the known angles. */
+function trigCoordinateCircle(degrees, size, radiusLabel, pointLabel, xLabel, yLabel) {
+  const cx = 235, cy = 200, angle = trigRadians(degrees);
+  const point = trigPoint(cx, cy, size, angle), foot = [point[0], cy];
+  const below = Math.sin(angle) < -1e-9, left = Math.cos(angle) < -1e-9;
+  const text = (x, y, label, color, anchor = 'middle', fontSize = 17) =>
+    `<text x="${x}" y="${y}" text-anchor="${anchor}" fill="${color}" font-size="${fontSize}" font-weight="bold" direction="ltr" stroke="var(--card)" stroke-width="5" paint-order="stroke">${esc(label)}</text>`;
+  const marks = KNOWN_ANGLES.filter(known => known.angle !== 360).map(({ angle: value, color }) =>
+    `<circle cx="${cx + size * Math.cos(trigRadians(value))}" cy="${cy - size * Math.sin(trigRadians(value))}" r="3.5" fill="${color}"/>`).join('');
+  const hasX = Math.abs(Math.cos(angle)) > 1e-9, hasY = Math.abs(Math.sin(angle)) > 1e-9;
+  return `<path d="M35 ${cy} H435 M${cx} 25 V375" class="g-axis"/>
+    <circle cx="${cx}" cy="${cy}" r="${size}" fill="none" class="g-axis" stroke-width="1.5"/>${marks}` +
+    text(446, cy + 5, 'x', 'var(--ink)') + text(cx, 17, 'y', 'var(--ink)') +
+    (hasX ? trigLine([cx, cy], foot, trigAdjacent, 5) : '') + (hasY ? trigLine(foot, point, trigOpposite, 5) : '') +
+    trigLine([cx, cy], point, 'var(--ink)', 2.5) + trigDot(point).replace('r="4"', 'r="7"') +
+    (hasX ? text((cx + foot[0]) / 2, cy + (below ? -10 : 22), xLabel, trigAdjacent) : '') +
+    (hasY ? text(point[0] + (left ? -9 : 9), (cy + point[1]) / 2 + 6, yLabel, trigOpposite, left ? 'end' : 'start') : '') +
+    (hasX && hasY ? text((cx + point[0]) / 2 + (left ? 12 : -12), (cy + point[1]) / 2 + (below ? 16 : -6), radiusLabel, 'var(--ink)', left ? 'start' : 'end') : '') +
+    text(Math.min(355, Math.max(115, point[0] + 30 * Math.cos(angle))), point[1] + (below ? 32 : -18), pointLabel, trigPrimary, 'middle', 19);
+}
+
+const knownAnglePicks = degrees => `<div class="wctl">${seg('angle',
+  KNOWN_ANGLES.map(({ angle }) => [String(angle), angle + '°']), degrees)}</div>
+  ${slider('deg', L(T('Angle θ', 'الزاوية θ')), 0, 360, 1, degrees)}`;
+
+function chooseKnownAngle(action, value, st, el) {
+  if (action !== 'angle') return;
+  st.deg = +value;
+  el.querySelector('[data-k="deg"]').value = st.deg;
+}
+
+function showCircleExample(el, degrees, label, svgContent, rows) {
+  setOut(el, 'deg', degrees + '°');
+  setSeg(el, 'angle', degrees);
+  const svg = el.querySelector('[data-svg]');
+  svg.innerHTML = svgContent;
+  svg.setAttribute('aria-label', label);
+  el.querySelector('[data-res]').innerHTML = rows.map(row => `<div>${renderMath(row)}</div>`).join('');
+}
+
+WIDGETS.unitCoordinates = {
+  title: 'wcoord.title', predict: 'wcoord.predict', defaults: { deg: 150 }, ownSpeed: true,
+  build: st => `<svg viewBox="0 0 470 400" class="circle-coordinates" role="img" data-svg></svg>
+    <div class="steps" data-res aria-live="polite"></div>${knownAnglePicks(st.deg)}`,
+  act: chooseKnownAngle,
+  draw(el, { deg }) {
+    const known = isKnownAngle(deg);
+    const cosine = Math.cos(trigRadians(deg)), sine = Math.sin(trigRadians(deg));
+    const x = known ? exactCosine(deg) : fmt(cosine, 3), y = known ? exactSine(deg) : fmt(sine, 3);
+    showCircleExample(el, deg, `${L(T('Unit circle, angle', 'دائرة الوحدة، الزاوية'))} ${deg}°: (${x}, ${y})`,
+      trigCoordinateCircle(deg, 135, 'r = 1', `(${x}, ${y})`, 'x = cos θ', 'y = sin θ'), [
+        `x = \\cos ${deg}° ${trigValue(cosine, known ? x : undefined)}`,
+        `y = \\sin ${deg}° ${trigValue(sine, known ? y : undefined)}`,
+        `(x, y) = (\\cos θ, \\sin θ) ${known ? '=' : '≈'} (${stackFraction(x)}, ${stackFraction(y)})`
+      ]);
+  }
+};
+
+WIDGETS.radiusRatios = {
+  title: 'wratio.title', predict: 'wratio.predict', defaults: { deg: 30, r: 4 }, ownSpeed: true,
+  build: st => `<svg viewBox="0 0 470 400" class="circle-coordinates" role="img" data-svg></svg>
+    <div class="steps" data-res aria-live="polite"></div>
+    ${slider('r', L(T('Radius r', 'نصف القطر r')), 1, 5, 1, st.r)}${knownAnglePicks(st.deg)}`,
+  act: chooseKnownAngle,
+  draw(el, { deg, r }) {
+    const known = isKnownAngle(deg);
+    const cosine = Math.cos(trigRadians(deg)), sine = Math.sin(trigRadians(deg));
+    const x = fmt(r * cosine, 3), y = fmt(r * sine, 3);
+    setOut(el, 'r', r);
+    const unitCircle = r === 1 ? '' : '<circle cx="235" cy="200" r="29" fill="none" stroke="var(--predict-ink)" stroke-width="1.5" stroke-dasharray="4 4"/>';
+    showCircleExample(el, deg, `${L(T('Circle of radius', 'دائرة نصف قطرها'))} ${r}, θ = ${deg}°: (${x}, ${y})`,
+      unitCircle + trigCoordinateCircle(deg, 29 * r, `r = ${r}`, `(${x}, ${y})`, 'x', 'y'), [
+        `\\sin θ = [[y|r]] = [[${y}|${r}]] ${trigValue(sine, known ? exactSine(deg) : undefined)}`,
+        `\\cos θ = [[x|r]] = [[${x}|${r}]] ${trigValue(cosine, known ? exactCosine(deg) : undefined)}`
+      ]);
+  }
+};
+
 function trigRatioTriangle() {
   const opposite = trigOpposite, adjacent = trigAdjacent;
   const label = (name, symbol) => L(name) + ' · ' + symbol;

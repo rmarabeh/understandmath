@@ -33,5 +33,9 @@
 }
 [data-resume-lesson][hidden] { display: none; }
 .trig-projection-key { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1rem; font-size: .9rem; }
+.trig-values { display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem 1.6rem; margin-top: .4rem; font-size: 1.15em; direction: ltr; }
+.widget .circle-wave { max-height: none; }
+.widget .circle-coordinates { max-height: none; }
+.circle-coordinates { display: block; width: 100%; max-width: 470px; margin-inline: auto; }
 .trig-projection-key span:first-child { color: var(--trig-opposite); }
 .trig-projection-key span:nth-child(2) { color: var(--trig-adjacent); }

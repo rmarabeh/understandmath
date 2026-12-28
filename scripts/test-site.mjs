@@ -128,6 +128,31 @@ try {
     await page.waitForURL(url => url.hash === '#lesson/exponential-logarithmic');
   }
 
+  await page.goto(`${origin}/Understand_Math.html?lang=ar#lesson/trigonometric-functions`);
+  const wave = page.locator('[data-widget=unitcircle]');
+  await wave.waitFor();
+  assert.deepEqual(await wave.locator('[data-graph=wave] text').evaluateAll(labels =>
+    labels.map(label => [...label.children].map(part => part.textContent).join(' '))), [
+    '0° 0', '30° 1/2', '45° √2/2', '60° √3/2', '90° 1', '120° √3/2', '135° √2/2', '150° 1/2', '180° 0',
+    '210° −1/2', '225° −√2/2', '240° −√3/2', '270° −1', '300° −√3/2', '315° −√2/2', '330° −1/2', '360° 0']);
+  assert.ok(await page.evaluate(() => KNOWN_ANGLES.every(({ angle }) => {
+    const value = text => { const [top, bottom = '1'] = text.replace('−', '-').split('/');
+      return (top.startsWith('-') ? -1 : 1) * (top.includes('√') ? Math.sqrt(top.split('√')[1]) : Math.abs(top)) / bottom; };
+    const theta = angle * Math.PI / 180, tangent = exactTangent(angle);
+    return Math.abs(value(exactSine(angle)) - Math.sin(theta)) < 1e-9 &&
+      Math.abs(value(exactCosine(angle)) - Math.cos(theta)) < 1e-9 &&
+      (tangent === undefined ? angle % 180 === 90 : Math.abs(value(tangent) - Math.tan(theta)) < 1e-9);
+  })));
+  const coordinates = page.locator('[data-widget=unitCoordinates]');
+  await coordinates.locator('[data-act=angle][data-v="210"]').click();
+  assert.match(await coordinates.locator('svg').innerHTML(), /\(−√3\/2, −1\/2\)/);
+  const ratios = page.locator('[data-widget=radiusRatios]');
+  for (const [r, y] of [[2, '1'], [4, '2']]) {
+    await ratios.locator('[data-k=r]').fill(String(r));
+    const sine = (await ratios.locator('[data-res] > div').first().innerText()).replace(/\s+/g, '');
+    assert.ok(sine.includes(`=${y}${r}=12=0.5`), sine);
+  }
+
   for (const [lang, queries, resultName, heading] of [
     ['ar', ['اكتشف العدد', 'الدائرة'], 'اكتشف العدد π', 'الدائرة'],
     ['en', ['Discover π', 'Circles'], 'Discover π', 'Circles']
