@@ -356,6 +356,18 @@ details.proof ol{margin:10px 0 0}
   .tools .btn{padding-inline:8px}
   .iconbtn{width:33px;height:33px}
 }
+#math-games{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.math-game{min-width:0;display:flex;flex-direction:column}
+.math-game .actions{margin-top:auto}
+.game-dots{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;width:min(100%,216px);padding:7px;border-radius:8px;background:var(--soft);margin-block:8px}
+.game-dots span{aspect-ratio:1;border-radius:50%;border:1px solid var(--muted)}
+.game-dots .filled{background:var(--btn);border-color:var(--btn)}
+.game-choices,.game-parts{display:flex;gap:6px;flex-wrap:wrap;margin-block:10px}
+.game-choices .btn,.game-parts .btn{min-width:42px;min-height:44px;padding:6px 10px}
+.game-parts .btn{flex:1 0 42px}
+.math-game [aria-pressed=true]{background:var(--btn);color:var(--btn-ink)}
+.game-fraction,.game-pattern{font-size:1.4rem;margin-block:8px}
+.game-feedback{min-height:1.6em;margin-top:0}
 </style>
 <link rel="stylesheet" href="conceptual.css">
 <link rel="stylesheet" href="history.css">
@@ -370,6 +382,7 @@ details.proof ol{margin:10px 0 0}
     <nav class="links" id="navlinks" data-i18n-aria="nav.label" aria-label="Main">
       <a href="#about" data-i18n="nav.about">About</a>
       <a href="#lessons" data-i18n="nav.lessons">Lessons</a>
+      <a href="#games" data-i18n="nav.games">Math games</a>
       <a href="#history" data-i18n="nav.history">History</a>
       <a href="#resources" data-i18n="nav.resources">Resources</a>
     </nav>
@@ -492,6 +505,11 @@ details.proof ol{margin:10px 0 0}
   </section>
 
   <section id="detail" aria-labelledby="detailtitle" hidden></section>
+
+  <section id="games" hidden>
+    <h2 tabindex="-1" data-i18n="nav.games">Math games</h2>
+    <div id="math-games"></div>
+  </section>
 
   <section id="history" hidden>
     <div class="eyebrow" data-i18n="hist.eyebrow">Ideas across civilizations</div>
@@ -672,7 +690,7 @@ const LANGS = { en: { dir: 'ltr', name: 'English' }, ar: { dir: 'rtl', name: 'ا
 const I18N = {
   en: {
     'brand': 'Understand Math', 'skip': 'Skip to content', 'menu': 'Menu', 'nav.label': 'Main',
-    'nav.about': 'About', 'nav.history': 'History',
+    'nav.about': 'About', 'nav.games': 'Math games', 'nav.history': 'History',
     'theme.toDark': 'Switch to dark mode', 'theme.toLight': 'Switch to light mode', 'lang.aria': 'Language',
     'hero.eyebrow': 'An interactive learning site',
     'hero.title': 'Understand mathematics, don’t memorise it.',
@@ -800,7 +818,7 @@ const I18N = {
   },
   ar: {
     'brand': 'افهم الرياضيات', 'skip': 'تخطَّ إلى المحتوى', 'menu': 'القائمة', 'nav.label': 'التنقل الرئيسي',
-    'nav.about': 'عن الموقع', 'nav.history': 'التاريخ',
+    'nav.about': 'عن الموقع', 'nav.games': 'الألعاب الرياضية', 'nav.history': 'التاريخ',
     'theme.toDark': 'التبديل إلى الوضع الداكن', 'theme.toLight': 'التبديل إلى الوضع الفاتح', 'lang.aria': 'اللغة',
     'hero.eyebrow': 'موقع تعليمي تفاعلي',
     'hero.title': 'افهم الرياضيات، لا تحفظها.',
@@ -933,7 +951,7 @@ const I18N = {
     'menu': 'Menú',
     'nav.label': 'Principal',
     'nav.about': 'Acerca de',
-    'nav.history': 'Historia',
+    'nav.games': 'Juegos matemáticos', 'nav.history': 'Historia',
     'theme.toDark': 'Cambiar al modo oscuro',
     'theme.toLight': 'Cambiar al modo claro',
     'lang.aria': 'Idioma',
@@ -2349,7 +2367,7 @@ function renderRoute() {
   const r = currentRoute();
   const inLesson = !!r.lesson;
   const section = r.section?.startsWith('person-') ? 'history' : r.section;
-  const pages = ['lessons', 'history', 'resources'];
+  const pages = ['lessons', 'games', 'history', 'resources'];
   const inTopic = r.selectedTopic !== undefined;
   $('homeview').hidden = inLesson || pages.includes(section);
   pages.forEach(id => { $(id).hidden = section !== id || inTopic; });
@@ -3921,7 +3939,7 @@ function renderAll() {
   INDEX = buildIndex();
   TOPIC_HAY = topicSearchText();
   if (!$('results').classList.contains('hidden')) renderSearch();
-  renderStories(); renderLessonGrid(); renderResources(); renderUpdates();
+  renderStories(); renderLessonGrid(); renderResources(); renderUpdates(); renderMathGames();
   fraction(); pyth(); labelQuadControls(); quadratic(); coin();
   renderRoute();
 }
@@ -3930,6 +3948,7 @@ function init() {
   document.querySelector('[data-static-lesson]')?.remove();
   RESOURCE_CATALOG = buildResourceCatalog();
   buildQuadControls();
+  $('math-games').addEventListener('click', handleMathGameClick);
   // Theme: saved choice, otherwise the operating-system preference.
   setTheme(recall('um-theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'), false);
   $('theme').addEventListener('click', () => setTheme(currentTheme() === 'dark' ? 'light' : 'dark', true));
@@ -4014,6 +4033,7 @@ function init() {
 <script src="line-angles.js"></script>
 <script src="practical.js"></script>
 <script src="history.js"></script>
+<script src="math-games.js"></script>
 <script src="practice-questions.js"></script>
 <script src="trigonometry.js"></script>
 <script src="site-services.js"></script>
