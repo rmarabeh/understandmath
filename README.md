@@ -44,3 +44,15 @@ The suggestion box sends feedback directly to the configured inbox through Googl
 5. On the live HTTPS site, visit from a new tab to verify the count and send a test message to confirm receipt.
 
 The shared count measures visits, typically one per tab session. Feedback is sent as plain text with an optional reply-to address. The script caps submissions at 30 emails per UTC day.
+
+## Latest updates and newsletter
+
+The home page lists the five newest entries in `site-updates.js`. Add an entry at the top, in every language, when something new is published.
+
+Visitors can leave an email address in the box beside the list. [Netlify Forms](https://docs.netlify.com/manage/forms/setup/) collects the addresses. The box stays hidden until this is switched on:
+
+1. In the Netlify project, open **Forms** and select **Enable form detection**.
+2. Deploy the site again.
+3. Subscribe with your own address and confirm that it appears under **Forms → newsletter**.
+
+The site only collects addresses. To send a newsletter, select **Download as CSV** and import the list into an email service. Delete an address from the list when its owner asks.
