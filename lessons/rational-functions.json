@@ -12,16 +12,19 @@
   ],
   "title": {
     "en": "Rational functions: holes and asymptotes",
-    "ar": "الدوال الكسرية: الثقوب وخطوط التقارب"
+    "ar": "الدوال الكسرية: الثقوب وخطوط التقارب",
+    "es": "Funciones racionales: huecos y asíntotas"
   },
   "question": {
     "en": "Why can an excluded input make a single missing point or an unbounded graph?",
-    "ar": "لماذا قد يؤدي استبعاد مدخل إلى ثقب واحد أو إلى رسم يتزايد بلا حد؟"
+    "ar": "لماذا قد يؤدي استبعاد مدخل إلى ثقب واحد أو إلى رسم يتزايد بلا حد؟",
+    "es": "¿Por qué una entrada excluida puede producir un solo punto ausente o una gráfica no acotada?"
   },
   "objectives": [
     {
       "en": "Keep denominator restrictions and distinguish holes from vertical asymptotes.",
-      "ar": "حافظ على قيود المقام وميّز بين الثقوب وخطوط التقارب الرأسية."
+      "ar": "حافظ على قيود المقام وميّز بين الثقوب وخطوط التقارب الرأسية.",
+      "es": "Conservar las restricciones del denominador y distinguir los huecos de las asíntotas verticales."
     }
   ],
   "blocks": [
@@ -29,14 +32,16 @@
       "t": "h",
       "text": {
         "en": "Driving 120 km: two asymptotes",
-        "ar": "رحلة ١٢٠ كم وخطّا التقارب"
+        "ar": "رحلة ١٢٠ كم وخطّا التقارب",
+        "es": "Conducir 120 km: dos asíntotas"
       }
     },
     {
       "t": "p",
       "text": {
         "en": "At a constant speed $v$ km/h, the time to travel 120 km is $t=120/v$ hours. Try speeds 120, 60, 10, and 1.",
-        "ar": "عند سرعة ثابتة $v$ كم/س، زمن قطع ١٢٠ كم هو $t=120/v$ ساعة. جرّب السرعات ١٢٠ و٦٠ و١٠ و١."
+        "ar": "عند سرعة ثابتة $v$ كم/س، زمن قطع ١٢٠ كم هو $t=120/v$ ساعة. جرّب السرعات ١٢٠ و٦٠ و١٠ و١.",
+        "es": "A una velocidad constante de $v$ km/h, el tiempo para recorrer 120 km es $t=120/v$ horas. Prueba velocidades de 120, 60, 10 y 1."
       }
     },
     {
@@ -47,33 +52,39 @@
       "t": "why",
       "text": {
         "en": "As $v$ approaches 0 from above, $t$ grows without bound. As $v$ grows without bound, $t$ approaches 0 and stays positive. These are the vertical and horizontal asymptotes.",
-        "ar": "عندما تقترب $v$ من الصفر من جهة القيم الموجبة، يزيد $t$ بلا حدّ. وعندما تزيد $v$ بلا حدّ، يقترب $t$ من الصفر ويبقى موجباً. هذان هما خطّا التقارب الرأسي والأفقي."
+        "ar": "عندما تقترب $v$ من الصفر من جهة القيم الموجبة، يزيد $t$ بلا حدّ. وعندما تزيد $v$ بلا حدّ، يقترب $t$ من الصفر ويبقى موجباً. هذان هما خطّا التقارب الرأسي والأفقي.",
+        "es": "Cuando $v$ se acerca a 0 por la derecha, $t$ crece sin límite. Cuando $v$ crece sin límite, $t$ se acerca a 0 y sigue siendo positivo. Estas son las asíntotas vertical y horizontal."
       }
     },
     {
       "q": {
         "en": "Can the model give zero hours at a finite positive speed?",
-        "ar": "هل يمكن أن يعطي النموذج صفر ساعة عند سرعة موجبة محدودة؟"
+        "ar": "هل يمكن أن يعطي النموذج صفر ساعة عند سرعة موجبة محدودة؟",
+        "es": "¿Puede el modelo dar cero horas con una velocidad positiva finita?"
       },
       "inlinePractice": true,
       "t": "mcq",
       "answer": 0,
       "explain": {
         "en": "No. Dividing 120 by any finite positive speed gives a positive result.",
-        "ar": "لا. قسمة ١٢٠ على أي سرعة موجبة محدودة تعطي نتيجة موجبة."
+        "ar": "لا. قسمة ١٢٠ على أي سرعة موجبة محدودة تعطي نتيجة موجبة.",
+        "es": "No. Dividir 120 entre cualquier velocidad positiva finita da un resultado positivo."
       },
       "options": [
         {
           "en": "No",
-          "ar": "لا"
+          "ar": "لا",
+          "es": "No"
         },
         {
           "en": "Yes",
-          "ar": "نعم"
+          "ar": "نعم",
+          "es": "Sí"
         },
         {
           "en": "It depends on the distance",
-          "ar": "يعتمد على المسافة"
+          "ar": "يعتمد على المسافة",
+          "es": "Depende de la distancia"
         }
       ]
     },
@@ -81,11 +92,13 @@
       "t": "model",
       "title": {
         "en": "Sharing a fixed cost",
-        "ar": "تقاسم تكلفة ثابتة"
+        "ar": "تقاسم تكلفة ثابتة",
+        "es": "Repartir un costo fijo"
       },
       "text": {
         "en": "If a group shares a $60$-riyal booking, each share is $60/n$ for $n$ positive participants.",
-        "ar": "إذا تقاسم أفراد مجموعة حجزاً بقيمة ٦٠ ريالاً، فنصيب الفرد $60/n$ عندما يكون عدد المشاركين $n$ موجباً."
+        "ar": "إذا تقاسم أفراد مجموعة حجزاً بقيمة ٦٠ ريالاً، فنصيب الفرد $60/n$ عندما يكون عدد المشاركين $n$ موجباً.",
+        "es": "Si un grupo comparte una reserva de $60$ riyales, cada parte es $60/n$ para $n$ participantes, con $n$ positivo."
       }
     },
     {
@@ -96,7 +109,8 @@
           "icon": "◌",
           "label": {
             "en": "Cancel the factor: a hole",
-            "ar": "اختصار العامل: ثقب"
+            "ar": "اختصار العامل: ثقب",
+            "es": "Cancela el factor: un hueco"
           },
           "value": "(2, 3)"
         },
@@ -104,37 +118,43 @@
           "icon": "↕",
           "label": {
             "en": "Divide near zero: unbounded",
-            "ar": "القسمة قرب الصفر: قيم غير محدودة"
+            "ar": "القسمة قرب الصفر: قيم غير محدودة",
+            "es": "Divide cerca de cero: no acotada"
           },
           "value": "x = 2"
         }
       ],
       "caption": {
         "en": "Cancel the factor: a hole ((2, 3)), Divide near zero: unbounded (x = 2).",
-        "ar": "اختصار العامل: ثقب ((2, 3))، القسمة قرب الصفر: قيم غير محدودة (x = 2)."
+        "ar": "اختصار العامل: ثقب ((2, 3))، القسمة قرب الصفر: قيم غير محدودة (x = 2).",
+        "es": "Cancela el factor: un hueco ((2, 3)), Divide cerca de cero: no acotada (x = 2)."
       }
     },
     {
       "t": "def",
       "text": {
         "en": "A rational function is a quotient of polynomials. List the zeros of the original denominator before simplifying. These inputs are excluded.",
-        "ar": "الدالة الكسرية هي حاصل قسمة كثيرتي حدود. حدّد أصفار المقام الأصلي قبل التبسيط. هذه المدخلات مستبعدة."
+        "ar": "الدالة الكسرية هي حاصل قسمة كثيرتي حدود. حدّد أصفار المقام الأصلي قبل التبسيط. هذه المدخلات مستبعدة.",
+        "es": "Una función racional es un cociente de polinomios. Anota los ceros del denominador original antes de simplificar. Esas entradas están excluidas."
       }
     },
     {
       "t": "example",
       "title": {
         "en": "Same excluded input, different graphs",
-        "ar": "المدخل المستبعد نفسه ورسمان مختلفان"
+        "ar": "المدخل المستبعد نفسه ورسمان مختلفان",
+        "es": "La misma entrada excluida, gráficas distintas"
       },
       "steps": [
         {
           "en": "$[[(x−2)(x+1)|x−2]]=x+1$ for $x≠2$. At $x=2$ the simplified line would have height 3, so draw a hole at $(2,3)$.",
-          "ar": "$[[(x−2)(x+1)|x−2]]=x+1$ عندما $x≠2$. عند $x=2$ يكون ارتفاع المستقيم المبسّط ٣، فارسم ثقباً عند $(2,3)$."
+          "ar": "$[[(x−2)(x+1)|x−2]]=x+1$ عندما $x≠2$. عند $x=2$ يكون ارتفاع المستقيم المبسّط ٣، فارسم ثقباً عند $(2,3)$.",
+          "es": "$[[(x−2)(x+1)|x−2]]=x+1$ para $x≠2$. En $x=2$ la recta simplificada tendría altura 3, así que dibuja un hueco en $(2,3)$."
         },
         {
           "en": "In $[[1|x−2]]$, values near 2 become very large in magnitude because the nonzero numerator is divided by a number close to zero. The line $x=2$ is a vertical asymptote.",
-          "ar": "في $[[1|x−2]]$ تكبر القيمة المطلقة للناتج قرب ٢ لأننا نقسم بسطاً غير صفري على عدد قريب من الصفر. المستقيم $x=2$ خط تقارب رأسي."
+          "ar": "في $[[1|x−2]]$ تكبر القيمة المطلقة للناتج قرب ٢ لأننا نقسم بسطاً غير صفري على عدد قريب من الصفر. المستقيم $x=2$ خط تقارب رأسي.",
+          "es": "En $[[1|x−2]]$, los valores cercanos a 2 dan resultados de magnitud muy grande porque el numerador, distinto de cero, se divide entre un número cercano a cero. La recta $x=2$ es una asíntota vertical."
         }
       ]
     },
@@ -184,30 +204,35 @@
       ],
       "caption": {
         "en": "The line has an open circle at (2, 3). The reciprocal branches approach the dashed vertical line as their heights grow in magnitude.",
-        "ar": "للمستقيم دائرة مفتوحة عند (2, 3). يقترب فرعا دالة المقلوب من الخط الرأسي المتقطع بينما تزداد القيمة المطلقة لارتفاعهما."
+        "ar": "للمستقيم دائرة مفتوحة عند (2, 3). يقترب فرعا دالة المقلوب من الخط الرأسي المتقطع بينما تزداد القيمة المطلقة لارتفاعهما.",
+        "es": "La recta tiene un círculo hueco en (2, 3). Las ramas del recíproco se acercan a la recta vertical discontinua mientras crece la magnitud de sus alturas."
       }
     },
     {
       "t": "why",
       "text": {
         "en": "The original denominator determines excluded inputs. A matching numerator factor can cancel and leave a hole. An uncancelled zero in the denominator can give a vertical asymptote.",
-        "ar": "المقام الأصلي يحدّد المدخلات المستبعدة. قد يُختصر عامل مشترك مع البسط فيبقى ثقب. وإذا بقي سبب انعدام المقام فقد يظهر خط تقارب رأسي."
+        "ar": "المقام الأصلي يحدّد المدخلات المستبعدة. قد يُختصر عامل مشترك مع البسط فيبقى ثقب. وإذا بقي سبب انعدام المقام فقد يظهر خط تقارب رأسي.",
+        "es": "El denominador original determina las entradas excluidas. Un factor igual en el numerador puede cancelarse y dejar un hueco. Un cero del denominador que no se cancela puede dar una asíntota vertical."
       }
     },
     {
       "t": "example",
       "title": {
         "en": "Predict the missing point",
-        "ar": "توقّع موضع النقطة المفقودة"
+        "ar": "توقّع موضع النقطة المفقودة",
+        "es": "Predice el punto ausente"
       },
       "steps": [
         {
           "en": "In $[[x²−4|x−2]]$, cancel $x−2$ for $x≠2$.",
-          "ar": "في $[[x²−4|x−2]]$ اختصر $x−2$ عندما $x≠2$."
+          "ar": "في $[[x²−4|x−2]]$ اختصر $x−2$ عندما $x≠2$.",
+          "es": "En $[[x²−4|x−2]]$, cancela $x−2$ para $x≠2$."
         },
         {
           "en": "The visible line is $y=x+2$. Its hole is at $(2,4)$.",
-          "ar": "الرسم الظاهر هو $y=x+2$ مع ثقب عند $(2,4)$."
+          "ar": "الرسم الظاهر هو $y=x+2$ مع ثقب عند $(2,4)$.",
+          "es": "La recta visible es $y=x+2$. Su hueco está en $(2,4)$."
         }
       ],
       "stepDiagram": true
@@ -216,15 +241,18 @@
       "t": "mistake",
       "wrong": {
         "en": "Cancellation restores the missing input.",
-        "ar": "الاختصار يعيد المدخل المستبعد."
+        "ar": "الاختصار يعيد المدخل المستبعد.",
+        "es": "Cancelar recupera la entrada ausente."
       },
       "right": {
         "en": "Keep the original domain after simplifying.",
-        "ar": "احتفظ بالمجال الأصلي بعد التبسيط."
+        "ar": "احتفظ بالمجال الأصلي بعد التبسيط.",
+        "es": "Conserva el dominio original después de simplificar."
       },
       "why": {
         "en": "The original denominator determines excluded inputs. A matching numerator factor can cancel and leave a hole. An uncancelled zero in the denominator can give a vertical asymptote.",
-        "ar": "المقام الأصلي يحدّد المدخلات المستبعدة. قد يُختصر عامل مشترك مع البسط فيبقى ثقب. وإذا بقي سبب انعدام المقام فقد يظهر خط تقارب رأسي."
+        "ar": "المقام الأصلي يحدّد المدخلات المستبعدة. قد يُختصر عامل مشترك مع البسط فيبقى ثقب. وإذا بقي سبب انعدام المقام فقد يظهر خط تقارب رأسي.",
+        "es": "El denominador original determina las entradas excluidas. Un factor igual en el numerador puede cancelarse y dejar un hueco. Un cero del denominador que no se cancela puede dar una asíntota vertical."
       }
     },
     {
@@ -233,11 +261,13 @@
         {
           "title": {
             "en": "Sharing a fixed cost",
-            "ar": "تقاسم تكلفة ثابتة"
+            "ar": "تقاسم تكلفة ثابتة",
+            "es": "Repartir un costo fijo"
           },
           "text": {
             "en": "If a group shares a $60$-riyal booking, each share is $60/n$ for $n$ positive participants.",
-            "ar": "إذا تقاسم أفراد مجموعة حجزاً بقيمة ٦٠ ريالاً، فنصيب الفرد $60/n$ عندما يكون عدد المشاركين $n$ موجباً."
+            "ar": "إذا تقاسم أفراد مجموعة حجزاً بقيمة ٦٠ ريالاً، فنصيب الفرد $60/n$ عندما يكون عدد المشاركين $n$ موجباً.",
+            "es": "Si un grupo comparte una reserva de $60$ riyales, cada parte es $60/n$ para $n$ participantes, con $n$ positivo."
           }
         }
       ]
@@ -246,54 +276,65 @@
       "t": "mcq",
       "q": {
         "en": "What does $[[x^2−9|x−3]]$ have at $x=3$?",
-        "ar": "ماذا يحدث للدالة $[[x^2−9|x−3]]$ عند $x=3$؟"
+        "ar": "ماذا يحدث للدالة $[[x^2−9|x−3]]$ عند $x=3$؟",
+        "es": "¿Qué tiene $[[x^2−9|x−3]]$ en $x=3$?"
       },
       "options": [
         {
           "en": "A hole at (3, 6)",
-          "ar": "ثقب عند (3, 6)"
+          "ar": "ثقب عند (3, 6)",
+          "es": "Un hueco en (3, 6)"
         },
         {
           "en": "A vertical asymptote",
-          "ar": "خط تقارب رأسي"
+          "ar": "خط تقارب رأسي",
+          "es": "Una asíntota vertical"
         },
         {
           "en": "A filled point at (3, 6)",
-          "ar": "نقطة مملوءة عند (3, 6)"
+          "ar": "نقطة مملوءة عند (3, 6)",
+          "es": "Un punto relleno en (3, 6)"
         },
         {
           "en": "A hole at (3, 0)",
-          "ar": "ثقب عند (3, 0)"
+          "ar": "ثقب عند (3, 0)",
+          "es": "Un hueco en (3, 0)"
         }
       ],
       "answer": 0,
       "explain": {
         "en": "Cancel $x−3$ to get $x+3$ for $x≠3$. The original denominator still excludes 3.",
-        "ar": "اختصر $x−3$ لتحصل على $x+3$ عندما $x≠3$. لا يزال المقام الأصلي يستبعد ٣."
+        "ar": "اختصر $x−3$ لتحصل على $x+3$ عندما $x≠3$. لا يزال المقام الأصلي يستبعد ٣.",
+        "es": "Cancela $x−3$ para obtener $x+3$ con $x≠3$. El denominador original sigue excluyendo el 3."
       }
     },
     {
       "t": "mcq",
       "q": {
         "en": "Why is 2 excluded after simplifying $[[x²−4|x−2]]$?",
-        "ar": "لماذا يبقى ٢ مستبعداً بعد تبسيط $[[x²−4|x−2]]$؟"
+        "ar": "لماذا يبقى ٢ مستبعداً بعد تبسيط $[[x²−4|x−2]]$؟",
+        "es": "¿Por qué se excluye el 2 después de simplificar $[[x²−4|x−2]]$?"
       },
       "explain": {
         "en": "At 2 the original denominator is zero.",
-        "ar": "عند ٢ يساوي المقام الأصلي صفراً."
+        "ar": "عند ٢ يساوي المقام الأصلي صفراً.",
+        "es": "En 2 el denominador original es cero."
       },
       "options": [
         {
           "en": "The original fraction is undefined there.",
-          "ar": "الكسر الأصلي غير معرّف عنده."
+          "ar": "الكسر الأصلي غير معرّف عنده.",
+          "es": "La fracción original no está definida ahí."
         },
         {
           "en": "The simplified line is vertical.",
-          "ar": "الخط المبسّط رأسي."
+          "ar": "الخط المبسّط رأسي.",
+          "es": "La recta simplificada es vertical."
         },
         {
           "en": "The numerator cannot equal zero.",
-          "ar": "لا يجوز أن يساوي البسط صفراً."
+          "ar": "لا يجوز أن يساوي البسط صفراً.",
+          "es": "El numerador no puede ser cero."
         }
       ],
       "answer": 0
@@ -302,12 +343,14 @@
       "t": "num",
       "q": {
         "en": "Give the y-coordinate of the hole in $[[x²−16|x−4]]$.",
-        "ar": "أعطِ الإحداثي الصادي لثقب الدالة $[[x²−16|x−4]]$."
+        "ar": "أعطِ الإحداثي الصادي لثقب الدالة $[[x²−16|x−4]]$.",
+        "es": "Da la coordenada y del hueco de $[[x²−16|x−4]]$."
       },
       "answer": 8,
       "solution": {
         "en": "The line is $x+4$ with $x=4$ excluded.",
-        "ar": "المستقيم هو $x+4$ مع استبعاد $x=4$."
+        "ar": "المستقيم هو $x+4$ مع استبعاد $x=4$.",
+        "es": "La recta es $x+4$ con $x=4$ excluido."
       },
       "tol": 0
     },
@@ -316,11 +359,13 @@
       "items": [
         {
           "en": "The original denominator determines excluded inputs. A matching numerator factor can cancel and leave a hole. An uncancelled zero in the denominator can give a vertical asymptote.",
-          "ar": "المقام الأصلي يحدّد المدخلات المستبعدة. قد يُختصر عامل مشترك مع البسط فيبقى ثقب. وإذا بقي سبب انعدام المقام فقد يظهر خط تقارب رأسي."
+          "ar": "المقام الأصلي يحدّد المدخلات المستبعدة. قد يُختصر عامل مشترك مع البسط فيبقى ثقب. وإذا بقي سبب انعدام المقام فقد يظهر خط تقارب رأسي.",
+          "es": "El denominador original determina las entradas excluidas. Un factor igual en el numerador puede cancelarse y dejar un hueco. Un cero del denominador que no se cancela puede dar una asíntota vertical."
         },
         {
           "en": "Keep the original domain after simplifying.",
-          "ar": "احتفظ بالمجال الأصلي بعد التبسيط."
+          "ar": "احتفظ بالمجال الأصلي بعد التبسيط.",
+          "es": "Conserva el dominio original después de simplificar."
         }
       ]
     }
@@ -331,12 +376,14 @@
       "url": "https://www.ixl.com/math/algebra-2/rational-functions-asymptotes-and-excluded-values",
       "note": {
         "en": "Asymptotes and excluded values",
-        "ar": "خطوط التقارب والقيم المستبعدة"
+        "ar": "خطوط التقارب والقيم المستبعدة",
+        "es": "Asíntotas y valores excluidos"
       }
     }
   ],
   "definition": {
     "en": "A rational function is a quotient of two polynomials. Its domain excludes every value that makes the denominator zero.",
-    "ar": "الدالة الكسرية الجبرية هي حاصل قسمة كثيرتي حدود. ويستثني مجالها كل قيمة تجعل المقام صفراً."
+    "ar": "الدالة الكسرية الجبرية هي حاصل قسمة كثيرتي حدود. ويستثني مجالها كل قيمة تجعل المقام صفراً.",
+    "es": "Una función racional es un cociente de dos polinomios. Su dominio excluye todos los valores que hacen cero el denominador."
   }
 }

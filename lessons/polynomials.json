@@ -10,24 +10,29 @@
   ],
   "title": {
     "en": "Polynomials",
-    "ar": "كثيرات الحدود"
+    "ar": "كثيرات الحدود",
+    "es": "Polinomios"
   },
   "question": {
     "en": "What do the roots of a polynomial tell us about its factors?",
-    "ar": "ماذا تخبرنا جذور كثيرة الحدود عن عواملها؟"
+    "ar": "ماذا تخبرنا جذور كثيرة الحدود عن عواملها؟",
+    "es": "¿Qué nos dicen las raíces de un polinomio sobre sus factores?"
   },
   "objectives": [
     {
       "en": "Identify the degree and coefficients of a polynomial.",
-      "ar": "تحديد درجة كثيرة الحدود ومعاملاتها."
+      "ar": "تحديد درجة كثيرة الحدود ومعاملاتها.",
+      "es": "Identificar el grado y los coeficientes de un polinomio."
     },
     {
       "en": "Add, multiply and factor simple polynomials.",
-      "ar": "جمع كثيرات حدود بسيطة وضربها وتحليلها."
+      "ar": "جمع كثيرات حدود بسيطة وضربها وتحليلها.",
+      "es": "Sumar, multiplicar y factorizar polinomios sencillos."
     },
     {
       "en": "Use the factor theorem.",
-      "ar": "استخدام مبرهنة العوامل."
+      "ar": "استخدام مبرهنة العوامل.",
+      "es": "Usar el teorema del factor."
     }
   ],
   "blocks": [
@@ -35,18 +40,21 @@
       "t": "h",
       "text": {
         "en": "Start with a real situation",
-        "ar": "لنبدأ بموقف من الواقع"
+        "ar": "لنبدأ بموقف من الواقع",
+        "es": "Empieza con una situación real"
       }
     },
     {
       "t": "model",
       "title": {
         "en": "Making an open box",
-        "ar": "صنع صندوق مفتوح"
+        "ar": "صنع صندوق مفتوح",
+        "es": "Hacer una caja abierta"
       },
       "text": {
         "en": "From a 20 cm × 20 cm sheet of card, cut a square of side $x$ from each corner and fold up the sides. The box has base $(20 − 2x)$ by $(20 − 2x)$ and height $x$, so its volume is $V = x(20 − 2x)^2$. Expanded, that is $4x^3 − 80x^2 + 400x$: a **polynomial**.",
-        "ar": "من ورقة مقوّاة مقاسها ٢٠ سم × ٢٠ سم، اقطع مربعاً طول ضلعه $x$ من كل زاوية واطوِ الجوانب إلى الأعلى. قاعدة الصندوق $(20 − 2x)$ في $(20 − 2x)$ وارتفاعه $x$، فحجمه $V = x(20 − 2x)^2$. وبعد الفك يصبح $4x^3 − 80x^2 + 400x$: وهذه **كثيرة حدود**."
+        "ar": "من ورقة مقوّاة مقاسها ٢٠ سم × ٢٠ سم، اقطع مربعاً طول ضلعه $x$ من كل زاوية واطوِ الجوانب إلى الأعلى. قاعدة الصندوق $(20 − 2x)$ في $(20 − 2x)$ وارتفاعه $x$، فحجمه $V = x(20 − 2x)^2$. وبعد الفك يصبح $4x^3 − 80x^2 + 400x$: وهذه **كثيرة حدود**.",
+        "es": "En una hoja de cartulina de 20 cm × 20 cm, corta un cuadrado de lado $x$ en cada esquina y dobla los lados hacia arriba. La caja tiene base de $(20 − 2x)$ por $(20 − 2x)$ y altura $x$, así que su volumen es $V = x(20 − 2x)^2$. Desarrollado, es $4x^3 − 80x^2 + 400x$: un **polinomio**."
       }
     },
     {
@@ -57,7 +65,8 @@
           "icon": "▧",
           "label": {
             "en": "Card sheet",
-            "ar": "ورقة مقوّاة"
+            "ar": "ورقة مقوّاة",
+            "es": "Hoja de cartulina"
           },
           "value": "20 × 20 cm"
         },
@@ -65,7 +74,8 @@
           "icon": "✂️",
           "label": {
             "en": "Cut each corner",
-            "ar": "اقطع الأركان الأربعة"
+            "ar": "اقطع الأركان الأربعة",
+            "es": "Corta cada esquina"
           },
           "value": "x × x"
         },
@@ -73,14 +83,16 @@
           "icon": "📦",
           "label": {
             "en": "Fold up the sides",
-            "ar": "اطوِ الجوانب"
+            "ar": "اطوِ الجوانب",
+            "es": "Dobla los lados"
           },
           "value": "(20 − 2x)² × x"
         }
       ],
       "caption": {
         "en": "Card sheet (20 × 20 cm), Cut each corner (x × x), Fold up the sides ((20 − 2x)² × x).",
-        "ar": "ورقة مقوّاة (20 × 20 cm)، اقطع الأركان الأربعة (x × x)، اطوِ الجوانب ((20 − 2x)² × x)."
+        "ar": "ورقة مقوّاة (20 × 20 cm)، اقطع الأركان الأربعة (x × x)، اطوِ الجوانب ((20 − 2x)² × x).",
+        "es": "Hoja de cartulina (20 × 20 cm), Corta cada esquina (x × x), Dobla los lados ((20 − 2x)² × x)."
       }
     },
     {
@@ -111,7 +123,8 @@
       ],
       "caption": {
         "en": "Box volume (cm³) for different cuts: it rises, peaks near $x = 3$, then falls.",
-        "ar": "حجم الصندوق (سم³) لقطوع مختلفة: يزداد، ويبلغ ذروته قرب $x = 3$، ثم يتناقص."
+        "ar": "حجم الصندوق (سم³) لقطوع مختلفة: يزداد، ويبلغ ذروته قرب $x = 3$، ثم يتناقص.",
+        "es": "Volumen de la caja (cm³) con distintos cortes: sube, llega al máximo cerca de $x = 3$ y luego baja."
       }
     },
     {
@@ -119,7 +132,8 @@
       "head": [
         {
           "en": "Cut $x$ (cm)",
-          "ar": "القطع $x$ (سم)"
+          "ar": "القطع $x$ (سم)",
+          "es": "Corte $x$ (cm)"
         },
         "0",
         "2",
@@ -132,7 +146,8 @@
         [
           {
             "en": "Volume (cm³)",
-            "ar": "الحجم (سم³)"
+            "ar": "الحجم (سم³)",
+            "es": "Volumen (cm³)"
           },
           "0",
           "512",
@@ -144,14 +159,16 @@
       ],
       "caption": {
         "en": "The volume is 0 when $x = 0$ or $x = 10$: these are roots, and they show up as factors $x$ and $(20 − 2x)$.",
-        "ar": "الحجم صفر عندما $x = 0$ أو $x = 10$: وهذان جذران، ويظهران عاملَين $x$ و $(20 − 2x)$."
+        "ar": "الحجم صفر عندما $x = 0$ أو $x = 10$: وهذان جذران، ويظهران عاملَين $x$ و $(20 − 2x)$.",
+        "es": "El volumen es 0 cuando $x = 0$ o $x = 10$: son raíces, y aparecen como los factores $x$ y $(20 − 2x)$."
       }
     },
     {
       "t": "p",
       "text": {
         "en": "Polynomials appear whenever lengths are multiplied together. Notice the link between the **factored** form and the **roots**: the volume is zero exactly when one of the factors is zero. That link, the factor theorem, is the key idea of this lesson.",
-        "ar": "تظهر كثيرات الحدود كلما ضُربت أطوال في بعضها. ولاحظ الصلة بين الصورة **المحللة** و**الجذور**: الحجم صفر تماماً عندما يكون أحد العوامل صفراً. وهذه الصلة، أي مبرهنة العوامل، هي الفكرة الأساسية في هذا الدرس."
+        "ar": "تظهر كثيرات الحدود كلما ضُربت أطوال في بعضها. ولاحظ الصلة بين الصورة **المحللة** و**الجذور**: الحجم صفر تماماً عندما يكون أحد العوامل صفراً. وهذه الصلة، أي مبرهنة العوامل، هي الفكرة الأساسية في هذا الدرس.",
+        "es": "Los polinomios aparecen siempre que se multiplican longitudes. Observa la relación entre la forma **factorizada** y las **raíces**: el volumen es cero exactamente cuando uno de los factores es cero. Esa relación, el teorema del factor, es la idea clave de esta lección."
       }
     },
     {
@@ -181,7 +198,8 @@
           "y": 592.6,
           "label": {
             "en": "largest box, x ≈ 3.3",
-            "ar": "أكبر صندوق، x ≈ 3.3"
+            "ar": "أكبر صندوق، x ≈ 3.3",
+            "es": "caja más grande, x ≈ 3.3"
           }
         },
         {
@@ -200,42 +218,48 @@
       ],
       "caption": {
         "en": "The same polynomial as a graph: zero at the roots $x = 0$ and $x = 10$, with the biggest volume in between.",
-        "ar": "كثيرة الحدود نفسها رسماً: صفر عند الجذرين $x = 0$ و $x = 10$، وأكبر حجم بينهما."
+        "ar": "كثيرة الحدود نفسها رسماً: صفر عند الجذرين $x = 0$ و $x = 10$، وأكبر حجم بينهما.",
+        "es": "El mismo polinomio como gráfica: cero en las raíces $x = 0$ y $x = 10$, con el mayor volumen entre ellas."
       }
     },
     {
       "t": "h",
       "text": {
         "en": "Building blocks of curves",
-        "ar": "لبنات بناء المنحنيات"
+        "ar": "لبنات بناء المنحنيات",
+        "es": "Piezas para construir curvas"
       }
     },
     {
       "t": "p",
       "text": {
         "en": "Lines ($2x + 1$) and parabolas ($x^2 − 3x$) belong to one family: sums of powers of $x$ with number coefficients. These **polynomials** are easy to compute, so they are used everywhere, from computer graphics to approximating other functions.",
-        "ar": "المستقيمات ($2x + 1$) والقطوع المكافئة ($x^2 − 3x$) تنتمي إلى عائلة واحدة: مجاميع قوى $x$ مع معاملات عددية. و**كثيرات الحدود** هذه سهلة الحساب، لذا تُستخدم في كل مكان، من رسوميات الحاسوب إلى تقريب الدوال الأخرى."
+        "ar": "المستقيمات ($2x + 1$) والقطوع المكافئة ($x^2 − 3x$) تنتمي إلى عائلة واحدة: مجاميع قوى $x$ مع معاملات عددية. و**كثيرات الحدود** هذه سهلة الحساب، لذا تُستخدم في كل مكان، من رسوميات الحاسوب إلى تقريب الدوال الأخرى.",
+        "es": "Las rectas ($2x + 1$) y las parábolas ($x^2 − 3x$) pertenecen a una misma familia: sumas de potencias de $x$ con coeficientes numéricos. Estos **polinomios** son fáciles de calcular, así que se usan en todas partes, desde los gráficos por computadora hasta la aproximación de otras funciones."
       }
     },
     {
       "t": "def",
       "text": {
         "en": "A **polynomial** in $x$ is an expression $a_n x^n + … + a_1 x + a_0$ with constant coefficients and whole-number powers. If $a_n ≠ 0$, its **degree** is $n$.",
-        "ar": "**كثيرة الحدود** في $x$ تعبير على الصورة $a_n x^n + … + a_1 x + a_0$ معاملاته ثابتة وأسسه أعداد صحيحة غير سالبة. وإذا كان $a_n ≠ 0$ فإن **درجتها** $n$."
+        "ar": "**كثيرة الحدود** في $x$ تعبير على الصورة $a_n x^n + … + a_1 x + a_0$ معاملاته ثابتة وأسسه أعداد صحيحة غير سالبة. وإذا كان $a_n ≠ 0$ فإن **درجتها** $n$.",
+        "es": "Un **polinomio** en $x$ es una expresión $a_n x^n + … + a_1 x + a_0$ con coeficientes constantes y exponentes naturales. Si $a_n ≠ 0$, su **grado** es $n$."
       }
     },
     {
       "t": "h",
       "text": {
         "en": "Adding and subtracting: group like terms",
-        "ar": "الجمع والطرح: جمّع الحدود المتشابهة"
+        "ar": "الجمع والطرح: جمّع الحدود المتشابهة",
+        "es": "Sumar y restar: agrupa términos semejantes"
       }
     },
     {
       "t": "p",
       "text": {
         "en": "Each power of $x$ is a different kind of object, like squares, sticks and small cubes. To add two polynomials, pour them into one box and group the same kinds: $x^2$ with $x^2$, $x$ with $x$, numbers with numbers.",
-        "ar": "كل قوة من قوى $x$ نوع مختلف من الأشياء، مثل المربعات والعصيّ والمكعبات الصغيرة. لجمع كثيرتي حدود، ضعهما في صندوق واحد وجمّع الأنواع المتماثلة: $x^2$ مع $x^2$، و $x$ مع $x$، والأعداد مع الأعداد."
+        "ar": "كل قوة من قوى $x$ نوع مختلف من الأشياء، مثل المربعات والعصيّ والمكعبات الصغيرة. لجمع كثيرتي حدود، ضعهما في صندوق واحد وجمّع الأنواع المتماثلة: $x^2$ مع $x^2$، و $x$ مع $x$، والأعداد مع الأعداد.",
+        "es": "Cada potencia de $x$ es un tipo distinto de objeto, como cuadrados, barras y cubitos. Para sumar dos polinomios, ponlos en una misma caja y agrupa los del mismo tipo: $x^2$ con $x^2$, $x$ con $x$, números con números."
       }
     },
     {
@@ -263,14 +287,16 @@
       "result": "(2x² + 3x − 1) + (x² − x + 4) = 3x² + 2x + 3",
       "caption": {
         "en": "Big squares are $x^2$, bars are $x$, small squares are 1. Dashed red tiles are negative; a positive and a negative tile of the same kind cancel.",
-        "ar": "المربعات الكبيرة $x^2$، والأعمدة $x$، والمربعات الصغيرة 1. والبلاطات الحمراء المتقطعة سالبة، وتلغي البلاطةُ الموجبة البلاطةَ السالبة من النوع نفسه."
+        "ar": "المربعات الكبيرة $x^2$، والأعمدة $x$، والمربعات الصغيرة 1. والبلاطات الحمراء المتقطعة سالبة، وتلغي البلاطةُ الموجبة البلاطةَ السالبة من النوع نفسه.",
+        "es": "Los cuadrados grandes son $x^2$, las barras son $x$ y los cuadrados pequeños son 1. Las fichas rojas discontinuas son negativas; una ficha positiva y otra negativa del mismo tipo se cancelan."
       }
     },
     {
       "t": "p",
       "text": {
         "en": "Subtracting a polynomial means taking away **every** term, so each sign in the second bracket flips: $(3x^2 + 2x) − (x^2 − x + 2) = 3x^2 + 2x − x^2 + x − 2$.",
-        "ar": "طرح كثيرة حدود يعني إزالة **كل** حدودها، لذا تنقلب كل إشارة في القوس الثاني: $(3x^2 + 2x) − (x^2 − x + 2) = 3x^2 + 2x − x^2 + x − 2$."
+        "ar": "طرح كثيرة حدود يعني إزالة **كل** حدودها، لذا تنقلب كل إشارة في القوس الثاني: $(3x^2 + 2x) − (x^2 − x + 2) = 3x^2 + 2x − x^2 + x − 2$.",
+        "es": "Restar un polinomio significa quitar **todos** sus términos, así que cambian todos los signos del segundo paréntesis: $(3x^2 + 2x) − (x^2 − x + 2) = 3x^2 + 2x − x^2 + x − 2$."
       }
     },
     {
@@ -298,45 +324,53 @@
       "result": "3x² + 2x − x² + x − 2 = 2x² + 3x − 2",
       "caption": {
         "en": "After flipping the signs, group and cancel exactly as in addition.",
-        "ar": "بعد قلب الإشارات، جمّع وألغِ تماماً كما في الجمع."
+        "ar": "بعد قلب الإشارات، جمّع وألغِ تماماً كما في الجمع.",
+        "es": "Tras cambiar los signos, agrupa y cancela igual que en la suma."
       }
     },
     {
       "t": "thm",
       "title": {
         "en": "Factor theorem",
-        "ar": "مبرهنة العوامل"
+        "ar": "مبرهنة العوامل",
+        "es": "Teorema del factor"
       },
       "text": {
         "en": "For a polynomial $p(x)$, the number $r$ is a root ($p(r) = 0$) exactly when $(x − r)$ is a factor of $p(x)$.",
-        "ar": "لكثيرة الحدود $p(x)$ يكون العدد $r$ جذراً ($p(r) = 0$) إذا وفقط إذا كان $(x − r)$ عاملاً من عوامل $p(x)$."
+        "ar": "لكثيرة الحدود $p(x)$ يكون العدد $r$ جذراً ($p(r) = 0$) إذا وفقط إذا كان $(x − r)$ عاملاً من عوامل $p(x)$.",
+        "es": "Para un polinomio $p(x)$, el número $r$ es una raíz ($p(r) = 0$) exactamente cuando $(x − r)$ es un factor de $p(x)$."
       }
     },
     {
       "t": "why",
       "text": {
         "en": "Dividing $p(x)$ by $(x − r)$ gives $p(x) = (x − r)q(x) + R$ with a constant remainder $R$. Put $x = r$: $p(r) = R$. So the remainder is zero exactly when $p(r) = 0$.",
-        "ar": "قسمة $p(x)$ على $(x − r)$ تعطي $p(x) = (x − r)q(x) + R$ حيث الباقي $R$ ثابت. نعوّض $x = r$ فنحصل على $p(r) = R$. إذن يكون الباقي صفراً تماماً عندما $p(r) = 0$."
+        "ar": "قسمة $p(x)$ على $(x − r)$ تعطي $p(x) = (x − r)q(x) + R$ حيث الباقي $R$ ثابت. نعوّض $x = r$ فنحصل على $p(r) = R$. إذن يكون الباقي صفراً تماماً عندما $p(r) = 0$.",
+        "es": "Al dividir $p(x)$ entre $(x − r)$ se obtiene $p(x) = (x − r)q(x) + R$ con un resto constante $R$. Pon $x = r$: $p(r) = R$. Así, el resto es cero exactamente cuando $p(r) = 0$."
       }
     },
     {
       "t": "example",
       "title": {
         "en": "Factor $p(x) = x^3 − 6x^2 + 11x − 6$",
-        "ar": "حلّل $p(x) = x^3 − 6x^2 + 11x − 6$"
+        "ar": "حلّل $p(x) = x^3 − 6x^2 + 11x − 6$",
+        "es": "Factoriza $p(x) = x^3 − 6x^2 + 11x − 6$"
       },
       "steps": [
         {
           "en": "Try small divisors of 6: $p(1) = 1 − 6 + 11 − 6 = 0$, so $(x − 1)$ is a factor.",
-          "ar": "جرّب قواسم ٦ الصغيرة: $p(1) = 1 − 6 + 11 − 6 = 0$، إذن $(x − 1)$ عامل."
+          "ar": "جرّب قواسم ٦ الصغيرة: $p(1) = 1 − 6 + 11 − 6 = 0$، إذن $(x − 1)$ عامل.",
+          "es": "Prueba divisores pequeños de 6: $p(1) = 1 − 6 + 11 − 6 = 0$, así que $(x − 1)$ es un factor."
         },
         {
           "en": "Divide: $p(x) = (x − 1)(x^2 − 5x + 6)$.",
-          "ar": "بالقسمة: $p(x) = (x − 1)(x^2 − 5x + 6)$."
+          "ar": "بالقسمة: $p(x) = (x − 1)(x^2 − 5x + 6)$.",
+          "es": "Divide: $p(x) = (x − 1)(x^2 − 5x + 6)$."
         },
         {
           "en": "Factor the quadratic: $p(x) = (x − 1)(x − 2)(x − 3)$. Roots 1, 2, 3.",
-          "ar": "حلّل العامل التربيعي: $p(x) = (x − 1)(x − 2)(x − 3)$. الجذور ١ و٢ و٣."
+          "ar": "حلّل العامل التربيعي: $p(x) = (x − 1)(x − 2)(x − 3)$. الجذور ١ و٢ و٣.",
+          "es": "Factoriza la cuadrática: $p(x) = (x − 1)(x − 2)(x − 3)$. Raíces: 1, 2, 3."
         }
       ],
       "stepDiagram": true
@@ -384,14 +418,16 @@
       ],
       "caption": {
         "en": "The graph of $p(x) = (x − 1)(x − 2)(x − 3)$ crosses the x-axis exactly at the roots 1, 2 and 3: one root for each factor.",
-        "ar": "منحنى $p(x) = (x − 1)(x − 2)(x − 3)$ يقطع محور x عند الجذور 1 و2 و3 تماماً: جذر لكل عامل."
+        "ar": "منحنى $p(x) = (x − 1)(x − 2)(x − 3)$ يقطع محور x عند الجذور 1 و2 و3 تماماً: جذر لكل عامل.",
+        "es": "La gráfica de $p(x) = (x − 1)(x − 2)(x − 3)$ corta el eje x exactamente en las raíces 1, 2 y 3: una raíz por cada factor."
       }
     },
     {
       "t": "h",
       "text": {
         "en": "Multiplying: think of area",
-        "ar": "الضرب: فكّر في المساحة"
+        "ar": "الضرب: فكّر في المساحة",
+        "es": "Multiplicar: piensa en áreas"
       }
     },
     {
@@ -407,7 +443,8 @@
       "dur": 3200,
       "caption": {
         "en": "$(x + 2)(x + 3)$ is the area of a rectangle with sides $x + 2$ and $x + 3$. It splits into four pieces: $x^2$, $2x$, $3x$ and $6$.",
-        "ar": "$(x + 2)(x + 3)$ هي مساحة مستطيل ضلعاه $x + 2$ و $x + 3$. وتنقسم إلى أربع قطع: $x^2$ و $2x$ و $3x$ و $6$."
+        "ar": "$(x + 2)(x + 3)$ هي مساحة مستطيل ضلعاه $x + 2$ و $x + 3$. وتنقسم إلى أربع قطع: $x^2$ و $2x$ و $3x$ و $6$.",
+        "es": "$(x + 2)(x + 3)$ es el área de un rectángulo de lados $x + 2$ y $x + 3$. Se divide en cuatro piezas: $x^2$, $2x$, $3x$ y $6$."
       }
     },
     {
@@ -421,7 +458,8 @@
       "dur": 3000,
       "caption": {
         "en": "$(x + 2)^2 = x^2 + 4x + 4$: the square has two equal rectangles $2x$.",
-        "ar": "$(x + 2)^2 = x^2 + 4x + 4$: في المربع مستطيلان متساويان مساحة كل منهما $2x$."
+        "ar": "$(x + 2)^2 = x^2 + 4x + 4$: في المربع مستطيلان متساويان مساحة كل منهما $2x$.",
+        "es": "$(x + 2)^2 = x^2 + 4x + 4$: el cuadrado tiene dos rectángulos iguales $2x$."
       }
     },
     {
@@ -435,22 +473,26 @@
       "dur": 3600,
       "caption": {
         "en": "$(x − 2)^2 = x^2 − 4x + 4$: cut two strips $2x$ off $x^2$, then add back the corner 4 that was cut twice.",
-        "ar": "$(x − 2)^2 = x^2 − 4x + 4$: اقطع شريطين $2x$ من $x^2$، ثم أعد الركن 4 الذي قُطع مرتين."
+        "ar": "$(x − 2)^2 = x^2 − 4x + 4$: اقطع شريطين $2x$ من $x^2$، ثم أعد الركن 4 الذي قُطع مرتين.",
+        "es": "$(x − 2)^2 = x^2 − 4x + 4$: quita dos franjas $2x$ de $x^2$ y luego suma la esquina 4, que se quitó dos veces."
       }
     },
     {
       "t": "mistake",
       "wrong": {
         "en": "$(x + 2)(x + 3) = x^2 + 6$",
-        "ar": "$(x + 2)(x + 3) = x^2 + 6$"
+        "ar": "$(x + 2)(x + 3) = x^2 + 6$",
+        "es": "$(x + 2)(x + 3) = x^2 + 6$"
       },
       "right": {
         "en": "$x^2 + 5x + 6$",
-        "ar": "$x^2 + 5x + 6$"
+        "ar": "$x^2 + 5x + 6$",
+        "es": "$x^2 + 5x + 6$"
       },
       "why": {
         "en": "Each term of the first bracket multiplies each term of the second: four products.",
-        "ar": "كل حد في القوس الأول يُضرب في كل حد في القوس الثاني: أربعة نواتج ضرب."
+        "ar": "كل حد في القوس الأول يُضرب في كل حد في القوس الثاني: أربعة نواتج ضرب.",
+        "es": "Cada término del primer paréntesis multiplica a cada término del segundo: cuatro productos."
       }
     },
     {
@@ -459,21 +501,25 @@
         {
           "title": {
             "en": "Graphics",
-            "ar": "الرسوميات"
+            "ar": "الرسوميات",
+            "es": "Gráficos"
           },
           "text": {
             "en": "Smooth curves in fonts and design software are made of cubic polynomial pieces.",
-            "ar": "المنحنيات الملساء في الخطوط وبرامج التصميم مكوّنة من قطع كثيرات حدود تكعيبية."
+            "ar": "المنحنيات الملساء في الخطوط وبرامج التصميم مكوّنة من قطع كثيرات حدود تكعيبية.",
+            "es": "Las curvas suaves de las tipografías y los programas de diseño están hechas de trozos de polinomios cúbicos."
           }
         },
         {
           "title": {
             "en": "Approximation",
-            "ar": "التقريب"
+            "ar": "التقريب",
+            "es": "Aproximación"
           },
           "text": {
             "en": "Calculators approximate functions like $\\sin x$ with polynomials.",
-            "ar": "تقرّب الآلات الحاسبة دوالَّ مثل $\\sin x$ بكثيرات حدود."
+            "ar": "تقرّب الآلات الحاسبة دوالَّ مثل $\\sin x$ بكثيرات حدود.",
+            "es": "Las calculadoras aproximan funciones como $\\sin x$ con polinomios."
           }
         }
       ]
@@ -483,14 +529,16 @@
       "evidence": "documented",
       "text": {
         "en": "Al-Karaji (about 1000 CE) developed the arithmetic of polynomials, and al-Samaw'al (12th century) extended it, including division. Omar Khayyam classified cubic equations and solved them geometrically with intersecting conic sections.",
-        "ar": "طوّر الكرجي (نحو ١٠٠٠م) حساب كثيرات الحدود، ووسّعه السموأل المغربي (القرن الثاني عشر) بما في ذلك القسمة. وصنّف عمر الخيام المعادلات التكعيبية وحلّها هندسياً بتقاطع القطوع المخروطية."
+        "ar": "طوّر الكرجي (نحو ١٠٠٠م) حساب كثيرات الحدود، ووسّعه السموأل المغربي (القرن الثاني عشر) بما في ذلك القسمة. وصنّف عمر الخيام المعادلات التكعيبية وحلّها هندسياً بتقاطع القطوع المخروطية.",
+        "es": "Al-Karaji (hacia el año 1000) desarrolló la aritmética de los polinomios, y al-Samawal (siglo XII) la amplió, incluida la división. Omar Jayam clasificó las ecuaciones cúbicas y las resolvió geométricamente con secciones cónicas que se cortan."
       }
     },
     {
       "t": "mcq",
       "q": {
         "en": "What is the degree of $4x^3 − x^5 + 2$?",
-        "ar": "ما درجة $4x^3 − x^5 + 2$؟"
+        "ar": "ما درجة $4x^3 − x^5 + 2$؟",
+        "es": "¿Cuál es el grado de $4x^3 − x^5 + 2$?"
       },
       "options": [
         "5",
@@ -501,33 +549,38 @@
       "answer": 0,
       "explain": {
         "en": "The highest power with a non-zero coefficient is $x^5$.",
-        "ar": "أعلى قوة معاملها غير صفري هي $x^5$."
+        "ar": "أعلى قوة معاملها غير صفري هي $x^5$.",
+        "es": "La mayor potencia con coeficiente distinto de cero es $x^5$."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "Find the remainder when $x^3 + 2x − 5$ is divided by $(x − 2)$.",
-        "ar": "أوجد الباقي عند قسمة $x^3 + 2x − 5$ على $(x − 2)$."
+        "ar": "أوجد الباقي عند قسمة $x^3 + 2x − 5$ على $(x − 2)$.",
+        "es": "Halla el resto de dividir $x^3 + 2x − 5$ entre $(x − 2)$."
       },
       "answer": 7,
       "tol": 0,
       "solution": {
         "en": "Remainder $= p(2) = 8 + 4 − 5 = 7$.",
-        "ar": "الباقي $= p(2) = 8 + 4 − 5 = 7$."
+        "ar": "الباقي $= p(2) = 8 + 4 − 5 = 7$.",
+        "es": "Resto $= p(2) = 8 + 4 − 5 = 7$."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "Find the remainder when $x^2−9$ is divided by $x+3$.",
-        "ar": "أوجد الباقي عند قسمة $x^2−9$ على $x+3$."
+        "ar": "أوجد الباقي عند قسمة $x^2−9$ على $x+3$.",
+        "es": "Halla el resto de dividir $x^2−9$ entre $x+3$."
       },
       "answer": 0,
       "tol": 0,
       "solution": {
         "en": "Evaluate at $x=−3$, the root of the divisor. The result is 0.",
-        "ar": "عوّض بـ $x=−3$، جذر المقسوم عليه، فتحصل على صفر."
+        "ar": "عوّض بـ $x=−3$، جذر المقسوم عليه، فتحصل على صفر.",
+        "es": "Evalúa en $x=−3$, la raíz del divisor. El resultado es 0."
       }
     },
     {
@@ -535,15 +588,18 @@
       "items": [
         {
           "en": "Polynomials are sums of whole-number powers of $x$ with coefficients.",
-          "ar": "كثيرات الحدود مجاميع قوى صحيحة لـ $x$ مع معاملات."
+          "ar": "كثيرات الحدود مجاميع قوى صحيحة لـ $x$ مع معاملات.",
+          "es": "Los polinomios son sumas de potencias naturales de $x$ con coeficientes."
         },
         {
           "en": "$r$ is a root ⇔ $(x − r)$ is a factor.",
-          "ar": "$r$ جذر ⇔ $(x − r)$ عامل."
+          "ar": "$r$ جذر ⇔ $(x − r)$ عامل.",
+          "es": "$r$ es una raíz ⇔ $(x − r)$ es un factor."
         },
         {
           "en": "The remainder on division by $(x − r)$ is $p(r)$.",
-          "ar": "باقي القسمة على $(x − r)$ يساوي $p(r)$."
+          "ar": "باقي القسمة على $(x − r)$ يساوي $p(r)$.",
+          "es": "El resto al dividir entre $(x − r)$ es $p(r)$."
         }
       ]
     }
@@ -554,7 +610,8 @@
       "url": "https://openstax.org/books/elementary-algebra-2e/pages/6-1-add-and-subtract-polynomials",
       "note": {
         "en": "terms, degree and basic operations",
-        "ar": "الحدود والدرجة والعمليات الأساسية"
+        "ar": "الحدود والدرجة والعمليات الأساسية",
+        "es": "términos, grado y operaciones básicas"
       }
     },
     {
@@ -562,7 +619,8 @@
       "url": "https://openstax.org/books/college-algebra-2e/pages/5-5-zeros-of-polynomial-functions",
       "note": {
         "en": "the factor theorem and finding roots",
-        "ar": "مبرهنة العوامل وإيجاد الجذور"
+        "ar": "مبرهنة العوامل وإيجاد الجذور",
+        "es": "el teorema del factor y cómo hallar raíces"
       }
     },
     {
@@ -570,7 +628,8 @@
       "url": "https://www.mathsisfun.com/algebra/polynomials.html",
       "note": {
         "en": "simple introduction",
-        "ar": "مدخل مبسّط"
+        "ar": "مدخل مبسّط",
+        "es": "introducción sencilla"
       }
     },
     {
@@ -578,7 +637,8 @@
       "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Karaji/",
       "note": {
         "en": "early algebra of polynomials",
-        "ar": "جبر كثيرات الحدود المبكر"
+        "ar": "جبر كثيرات الحدود المبكر",
+        "es": "los inicios del álgebra de polinomios"
       }
     },
     {
@@ -586,12 +646,14 @@
       "url": "https://www.desmos.com/",
       "note": {
         "en": "graph the functions yourself and move the sliders",
-        "ar": "ارسم الدوال بنفسك وحرّك المؤشرات"
+        "ar": "ارسم الدوال بنفسك وحرّك المؤشرات",
+        "es": "representa tú mismo las funciones y mueve los controles"
       }
     }
   ],
   "definition": {
     "en": "A polynomial is a sum of terms formed from numbers and variables raised to nonnegative whole-number powers.",
-    "ar": "كثيرة الحدود مجموع حدود تتكوّن من أعداد ومتغيّرات مرفوعة إلى أُسس صحيحة غير سالبة."
+    "ar": "كثيرة الحدود مجموع حدود تتكوّن من أعداد ومتغيّرات مرفوعة إلى أُسس صحيحة غير سالبة.",
+    "es": "Un polinomio es una suma de términos formados por números y variables elevadas a exponentes naturales (incluido el cero)."
   }
 }

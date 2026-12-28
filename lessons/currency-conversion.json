@@ -12,24 +12,29 @@
   ],
   "title": {
     "en": "Currency conversion",
-    "ar": "تحويل العملات"
+    "ar": "تحويل العملات",
+    "es": "Conversión de monedas"
   },
   "question": {
     "en": "How do you know what something really costs in another country, and why do you get less money back when you change it back?",
-    "ar": "كيف تعرف كم يكلف شيء ما فعلاً في بلد آخر؟ ولماذا تحصل على مال أقل عندما تعيد تحويله؟"
+    "ar": "كيف تعرف كم يكلف شيء ما فعلاً في بلد آخر؟ ولماذا تحصل على مال أقل عندما تعيد تحويله؟",
+    "es": "¿Cómo sabes cuánto cuesta realmente algo en otro país y por qué recibes menos dinero al volver a cambiarlo?"
   },
   "objectives": [
     {
       "en": "Use an exchange rate as a conversion factor in both directions.",
-      "ar": "استخدام سعر الصرف معاملَ تحويل في الاتجاهين."
+      "ar": "استخدام سعر الصرف معاملَ تحويل في الاتجاهين.",
+      "es": "Usar un tipo de cambio como factor de conversión en ambos sentidos."
     },
     {
       "en": "Understand buying and selling rates and fees.",
-      "ar": "فهم سعري الشراء والبيع والرسوم."
+      "ar": "فهم سعري الشراء والبيع والرسوم.",
+      "es": "Entender los precios de compra y de venta y las comisiones."
     },
     {
       "en": "Compare prices across currencies.",
-      "ar": "مقارنة الأسعار بين العملات."
+      "ar": "مقارنة الأسعار بين العملات.",
+      "es": "Comparar precios en distintas monedas."
     }
   ],
   "blocks": [
@@ -37,18 +42,21 @@
       "t": "h",
       "text": {
         "en": "Start with a real situation",
-        "ar": "لنبدأ بموقف من الواقع"
+        "ar": "لنبدأ بموقف من الواقع",
+        "es": "Empieza con una situación real"
       }
     },
     {
       "t": "model",
       "title": {
         "en": "A trip abroad",
-        "ar": "رحلة إلى الخارج"
+        "ar": "رحلة إلى الخارج",
+        "es": "Un viaje al extranjero"
       },
       "text": {
         "en": "A family from Doha is planning a trip. The Qatari riyal is pegged to the US dollar at **1 USD = 3.64 QAR**. A hotel costs 150 dollars a night. How much is that in riyals, and how many dollars do 1000 riyals buy?",
-        "ar": "تخطط عائلة من الدوحة لرحلة. الريال القطري مربوط بالدولار الأمريكي عند **١ دولار = ٣٫٦٤ ريال**. سعر الفندق ١٥٠ دولاراً لليلة. كم يساوي ذلك بالريال؟ وكم دولاراً تشتري ١٠٠٠ ريال؟"
+        "ar": "تخطط عائلة من الدوحة لرحلة. الريال القطري مربوط بالدولار الأمريكي عند **١ دولار = ٣٫٦٤ ريال**. سعر الفندق ١٥٠ دولاراً لليلة. كم يساوي ذلك بالريال؟ وكم دولاراً تشتري ١٠٠٠ ريال؟",
+        "es": "Una familia de Doha planea un viaje. El riyal catarí está vinculado al dólar estadounidense a **1 USD = 3.64 QAR**. Un hotel cuesta 150 dólares la noche. ¿Cuánto es en riyales y cuántos dólares se compran con 1000 riyales?"
       }
     },
     {
@@ -59,7 +67,8 @@
           "icon": "🏨",
           "label": {
             "en": "One hotel night",
-            "ar": "ليلة في الفندق"
+            "ar": "ليلة في الفندق",
+            "es": "Una noche de hotel"
           },
           "value": "150 USD"
         },
@@ -67,7 +76,8 @@
           "icon": "💱",
           "label": {
             "en": "Riyals per dollar",
-            "ar": "ريالات لكل دولار"
+            "ar": "ريالات لكل دولار",
+            "es": "Riyales por dólar"
           },
           "value": "3.64"
         },
@@ -75,14 +85,16 @@
           "icon": "🧾",
           "label": {
             "en": "Price in riyals",
-            "ar": "السعر بالريال"
+            "ar": "السعر بالريال",
+            "es": "Precio en riyales"
           },
           "value": "? QAR"
         }
       ],
       "caption": {
         "en": "One hotel night (150 USD), Riyals per dollar (3.64), Price in riyals (? QAR).",
-        "ar": "ليلة في الفندق (150 USD)، ريالات لكل دولار (3.64)، السعر بالريال (? QAR)."
+        "ar": "ليلة في الفندق (150 USD)، ريالات لكل دولار (3.64)، السعر بالريال (? QAR).",
+        "es": "Una noche de hotel (150 USD), Riyales por dólar (3.64), Precio en riyales (? QAR)."
       }
     },
     {
@@ -94,12 +106,14 @@
       "partLabel": "182",
       "totalLabel": {
         "en": "150 USD = 546 QAR",
-        "ar": "150 دولاراً = 546 ريالاً"
+        "ar": "150 دولاراً = 546 ريالاً",
+        "es": "150 USD = 546 QAR"
       },
       "color": "#16a34a",
       "caption": {
         "en": "Each 50 dollars is 182 riyals; three of them make the hotel's 150 dollars.",
-        "ar": "كل ٥٠ دولاراً تساوي ١٨٢ ريالاً، وثلاثة منها تكوّن سعر الفندق ١٥٠ دولاراً."
+        "ar": "كل ٥٠ دولاراً تساوي ١٨٢ ريالاً، وثلاثة منها تكوّن سعر الفندق ١٥٠ دولاراً.",
+        "es": "Cada 50 dólares son 182 riyales; tres veces eso son los 150 dólares del hotel."
       }
     },
     {
@@ -107,7 +121,8 @@
       "head": [
         {
           "en": "US dollars",
-          "ar": "دولار أمريكي"
+          "ar": "دولار أمريكي",
+          "es": "Dólares estadounidenses"
         },
         "1",
         "10",
@@ -119,7 +134,8 @@
         [
           {
             "en": "Qatari riyals",
-            "ar": "ريال قطري"
+            "ar": "ريال قطري",
+            "es": "Riyales cataríes"
           },
           "3.64",
           "36.40",
@@ -130,14 +146,16 @@
       ],
       "caption": {
         "en": "Multiply by 3.64 to go from dollars to riyals; divide by 3.64 to go back.",
-        "ar": "اضرب في ٣٫٦٤ للتحويل من الدولار إلى الريال، واقسم على ٣٫٦٤ للعودة."
+        "ar": "اضرب في ٣٫٦٤ للتحويل من الدولار إلى الريال، واقسم على ٣٫٦٤ للعودة.",
+        "es": "Multiplica por 3.64 para pasar de dólares a riyales; divide entre 3.64 para volver."
       }
     },
     {
       "t": "p",
       "text": {
         "en": "An exchange rate is just a conversion factor between two kinds of money: $[[3.64 \\text{ QAR}|1 \\text{ USD}]]$ or, upside down, $[[1 \\text{ USD}|3.64 \\text{ QAR}]]$. The hotel costs $150 × 3.64 = 546$ riyals, and 1000 riyals buy $1000 ÷ 3.64 ≈ 274.73$ dollars.",
-        "ar": "سعر الصرف مجرد معامل تحويل بين نوعين من النقود: $[[3.64 \\text{ QAR}|1 \\text{ USD}]]$ أو مقلوبه $[[1 \\text{ USD}|3.64 \\text{ QAR}]]$. الفندق يكلف $150 × 3.64 = 546$ ريالاً، و١٠٠٠ ريال تشتري $1000 ÷ 3.64 ≈ 274.73$ دولاراً."
+        "ar": "سعر الصرف مجرد معامل تحويل بين نوعين من النقود: $[[3.64 \\text{ QAR}|1 \\text{ USD}]]$ أو مقلوبه $[[1 \\text{ USD}|3.64 \\text{ QAR}]]$. الفندق يكلف $150 × 3.64 = 546$ ريالاً، و١٠٠٠ ريال تشتري $1000 ÷ 3.64 ≈ 274.73$ دولاراً.",
+        "es": "Un tipo de cambio no es más que un factor de conversión entre dos clases de dinero: $[[3.64 \\text{ QAR}|1 \\text{ USD}]]$ o, al revés, $[[1 \\text{ USD}|3.64 \\text{ QAR}]]$. El hotel cuesta $150 × 3.64 = 546$ riyales, y con 1000 riyales se compran $1000 ÷ 3.64 ≈ 274.73$ dólares."
       }
     },
     {
@@ -148,45 +166,56 @@
       "t": "key",
       "text": {
         "en": "Exchange rate = conversion factor. Unit you have on the bottom, unit you want on top.",
-        "ar": "سعر الصرف = معامل تحويل. العملة التي معك في المقام، والتي تريدها في البسط."
+        "ar": "سعر الصرف = معامل تحويل. العملة التي معك في المقام، والتي تريدها في البسط.",
+        "es": "Tipo de cambio = factor de conversión. La unidad que tienes, abajo; la que quieres, arriba."
       }
     },
     {
       "t": "def",
       "text": {
         "en": "An **exchange rate** tells how much of one currency equals one unit of another. Banks and exchange offices **buy** foreign money from you at a lower rate and **sell** it to you at a higher rate; the difference (the **spread**) plus any fee is how they earn money.",
-        "ar": "**سعر الصرف** يبيّن كم من عملة يساوي وحدة واحدة من عملة أخرى. والمصارف ومكاتب الصرافة **تشتري** منك العملة الأجنبية بسعر أقل و**تبيعها** لك بسعر أعلى، والفرق (**الهامش**) مع أي رسوم هو مصدر ربحها."
+        "ar": "**سعر الصرف** يبيّن كم من عملة يساوي وحدة واحدة من عملة أخرى. والمصارف ومكاتب الصرافة **تشتري** منك العملة الأجنبية بسعر أقل و**تبيعها** لك بسعر أعلى، والفرق (**الهامش**) مع أي رسوم هو مصدر ربحها.",
+        "es": "Un **tipo de cambio** indica qué cantidad de una moneda equivale a una unidad de otra. Los bancos y las casas de cambio te **compran** moneda extranjera a un precio más bajo y te la **venden** a uno más alto; con la diferencia (el **margen**) y las comisiones ganan dinero."
       }
     },
     {
       "t": "eq",
-      "tex": "amount in QAR = amount in USD × 3.64        amount in USD = [[amount in QAR|3.64]]"
+      "tex": {
+        "en": "amount in QAR = amount in USD × 3.64        amount in USD = [[amount in QAR|3.64]]",
+        "ar": "amount in QAR = amount in USD × 3.64        amount in USD = [[amount in QAR|3.64]]",
+        "es": "monto en QAR = monto en USD × 3.64        monto en USD = [[monto en QAR|3.64]]"
+      }
     },
     {
       "t": "why",
       "text": {
         "en": "A rate like 3.64 means \"3.64 riyals per dollar\", a ratio. Like any proportion, doubling the dollars doubles the riyals, so the graph of riyals against dollars is a straight line through 0 with slope 3.64. Converting back divides by the same number, so without fees you would get exactly your money back.",
-        "ar": "سعر مثل ٣٫٦٤ يعني «٣٫٦٤ ريال لكل دولار»، أي نسبة. ومثل أي تناسب، مضاعفة الدولارات تضاعف الريالات، لذا فرسم الريالات مقابل الدولارات خط مستقيم يمر بالصفر ميله ٣٫٦٤. والتحويل العكسي يقسم على العدد نفسه، لذا كنت ستستعيد مالك كاملاً لولا الرسوم."
+        "ar": "سعر مثل ٣٫٦٤ يعني «٣٫٦٤ ريال لكل دولار»، أي نسبة. ومثل أي تناسب، مضاعفة الدولارات تضاعف الريالات، لذا فرسم الريالات مقابل الدولارات خط مستقيم يمر بالصفر ميله ٣٫٦٤. والتحويل العكسي يقسم على العدد نفسه، لذا كنت ستستعيد مالك كاملاً لولا الرسوم.",
+        "es": "Un tipo como 3.64 significa «3.64 riyales por dólar», una razón. Como en cualquier proporción, duplicar los dólares duplica los riyales, así que la gráfica de riyales frente a dólares es una recta que pasa por 0 con pendiente 3.64. Para volver se divide entre el mismo número, así que sin comisiones recuperarías exactamente tu dinero."
       }
     },
     {
       "t": "example",
       "title": {
         "en": "Why you lose money changing back and forth",
-        "ar": "لماذا تخسر مالاً عند التحويل ذهاباً وإياباً"
+        "ar": "لماذا تخسر مالاً عند التحويل ذهاباً وإياباً",
+        "es": "Por qué pierdes dinero al cambiar de ida y vuelta"
       },
       "steps": [
         {
           "en": "An office sells dollars at 3.70 QAR and buys them back at 3.58 QAR.",
-          "ar": "مكتب يبيع الدولار بسعر ٣٫٧٠ ريال ويشتريه بسعر ٣٫٥٨ ريال."
+          "ar": "مكتب يبيع الدولار بسعر ٣٫٧٠ ريال ويشتريه بسعر ٣٫٥٨ ريال.",
+          "es": "Una casa de cambio vende dólares a 3.70 QAR y los compra a 3.58 QAR."
         },
         {
           "en": "1000 QAR buys $1000 ÷ 3.70 ≈ 270.27$ USD.",
-          "ar": "١٠٠٠ ريال تشتري $1000 ÷ 3.70 ≈ 270.27$ دولاراً."
+          "ar": "١٠٠٠ ريال تشتري $1000 ÷ 3.70 ≈ 270.27$ دولاراً.",
+          "es": "Con 1000 QAR se compran $1000 ÷ 3.70 ≈ 270.27$ USD."
         },
         {
           "en": "Changing straight back: $270.27 × 3.58 ≈ 967.57$ QAR. You lost about 32 riyals, 3.2%, to the spread.",
-          "ar": "إعادة التحويل فوراً: $270.27 × 3.58 ≈ 967.57$ ريالاً. خسرت نحو ٣٢ ريالاً، أي ٣٫٢٪، بسبب الهامش."
+          "ar": "إعادة التحويل فوراً: $270.27 × 3.58 ≈ 967.57$ ريالاً. خسرت نحو ٣٢ ريالاً، أي ٣٫٢٪، بسبب الهامش.",
+          "es": "Si los cambias de vuelta enseguida: $270.27 × 3.58 ≈ 967.57$ QAR. Perdiste unos 32 riyales, un 3.2%, por el margen."
         }
       ],
       "stepDiagram": true
@@ -199,7 +228,8 @@
         {
           "label": {
             "en": "start",
-            "ar": "البداية"
+            "ar": "البداية",
+            "es": "inicio"
           },
           "value": 1000,
           "text": "1000 QAR"
@@ -207,7 +237,8 @@
         {
           "label": {
             "en": "after changing back",
-            "ar": "بعد إعادة التحويل"
+            "ar": "بعد إعادة التحويل",
+            "es": "tras volver a cambiar"
           },
           "value": 967.57,
           "color": "#e11d48",
@@ -216,23 +247,27 @@
       ],
       "caption": {
         "en": "The buy–sell spread quietly takes a slice each time you change money.",
-        "ar": "هامش الشراء والبيع يأخذ شريحة بهدوء في كل مرة تحوّل فيها المال."
+        "ar": "هامش الشراء والبيع يأخذ شريحة بهدوء في كل مرة تحوّل فيها المال.",
+        "es": "El margen entre compra y venta se queda discretamente con una parte cada vez que cambias dinero."
       }
     },
     {
       "t": "example",
       "title": {
         "en": "Comparing prices",
-        "ar": "مقارنة الأسعار"
+        "ar": "مقارنة الأسعار",
+        "es": "Comparar precios"
       },
       "steps": [
         {
           "en": "The same phone costs 3299 QAR in Doha or 899 USD online (plus 30 USD shipping).",
-          "ar": "الهاتف نفسه سعره ٣٢٩٩ ريالاً في الدوحة أو ٨٩٩ دولاراً عبر الإنترنت (و٣٠ دولاراً للشحن)."
+          "ar": "الهاتف نفسه سعره ٣٢٩٩ ريالاً في الدوحة أو ٨٩٩ دولاراً عبر الإنترنت (و٣٠ دولاراً للشحن).",
+          "es": "El mismo teléfono cuesta 3299 QAR en Doha u 899 USD en línea (más 30 USD de envío)."
         },
         {
           "en": "Online: $929 × 3.64 ≈ 3381.56$ QAR, so buying locally is cheaper.",
-          "ar": "عبر الإنترنت: $929 × 3.64 ≈ 3381.56$ ريالاً، إذن الشراء محلياً أرخص."
+          "ar": "عبر الإنترنت: $929 × 3.64 ≈ 3381.56$ ريالاً، إذن الشراء محلياً أرخص.",
+          "es": "En línea: $929 × 3.64 ≈ 3381.56$ QAR, así que es más barato comprarlo en Doha."
         }
       ],
       "stepDiagram": true
@@ -241,22 +276,26 @@
       "t": "mistake",
       "wrong": {
         "en": "To change 1000 QAR into dollars, multiply by 3.64.",
-        "ar": "لتحويل ١٠٠٠ ريال إلى دولارات اضرب في ٣٫٦٤."
+        "ar": "لتحويل ١٠٠٠ ريال إلى دولارات اضرب في ٣٫٦٤.",
+        "es": "Para cambiar 1000 QAR a dólares, multiplica por 3.64."
       },
       "right": {
         "en": "Divide by 3.64: about 274.73 dollars.",
-        "ar": "اقسم على ٣٫٦٤: نحو ٢٧٤٫٧٣ دولاراً."
+        "ar": "اقسم على ٣٫٦٤: نحو ٢٧٤٫٧٣ دولاراً.",
+        "es": "Divide entre 3.64: unos 274.73 dólares."
       },
       "why": {
         "en": "A dollar is worth more than a riyal, so you get **fewer** dollars. Write the factor with units: $1000 \\text{ QAR} × [[1 \\text{ USD}|3.64 \\text{ QAR}]]$.",
-        "ar": "الدولار قيمته أكبر من الريال، لذا تحصل على دولارات **أقل**. اكتب المعامل بالوحدات: $1000 \\text{ QAR} × [[1 \\text{ USD}|3.64 \\text{ QAR}]]$."
+        "ar": "الدولار قيمته أكبر من الريال، لذا تحصل على دولارات **أقل**. اكتب المعامل بالوحدات: $1000 \\text{ QAR} × [[1 \\text{ USD}|3.64 \\text{ QAR}]]$.",
+        "es": "Un dólar vale más que un riyal, así que recibes **menos** dólares. Escribe el factor con unidades: $1000 \\text{ QAR} × [[1 \\text{ USD}|3.64 \\text{ QAR}]]$."
       }
     },
     {
       "t": "tip",
       "text": {
         "en": "Gulf currencies (QAR 3.64, SAR 3.75, AED 3.6725) and the Jordanian dinar (0.709) are pegged to the US dollar, so these rates hardly change. Rates such as euro or pound change every day; always check today's rate.",
-        "ar": "عملات الخليج (الريال القطري ٣٫٦٤، والريال السعودي ٣٫٧٥، والدرهم الإماراتي ٣٫٦٧٢٥) والدينار الأردني (٠٫٧٠٩) مربوطة بالدولار الأمريكي، لذا تكاد هذه الأسعار لا تتغير. أما أسعار مثل اليورو والجنيه فتتغير يومياً، فراجع دائماً سعر اليوم."
+        "ar": "عملات الخليج (الريال القطري ٣٫٦٤، والريال السعودي ٣٫٧٥، والدرهم الإماراتي ٣٫٦٧٢٥) والدينار الأردني (٠٫٧٠٩) مربوطة بالدولار الأمريكي، لذا تكاد هذه الأسعار لا تتغير. أما أسعار مثل اليورو والجنيه فتتغير يومياً، فراجع دائماً سعر اليوم.",
+        "es": "Las monedas del Golfo (QAR 3.64, SAR 3.75, AED 3.6725) y el dinar jordano (0.709) están vinculadas al dólar estadounidense, así que estos tipos apenas cambian. Los del euro o la libra cambian todos los días; consulta siempre el tipo de hoy."
       }
     },
     {
@@ -265,31 +304,37 @@
         {
           "title": {
             "en": "Travel",
-            "ar": "السفر"
+            "ar": "السفر",
+            "es": "Viajes"
           },
           "text": {
             "en": "Estimate prices quickly: in Qatar, roughly \"dollars × 3.6\" gives riyals.",
-            "ar": "قدّر الأسعار بسرعة: في قطر، «الدولارات × ٣٫٦» يعطي الريالات تقريباً."
+            "ar": "قدّر الأسعار بسرعة: في قطر، «الدولارات × ٣٫٦» يعطي الريالات تقريباً.",
+            "es": "Estima precios rápido: en Catar, aproximadamente «dólares × 3.6» da riyales."
           }
         },
         {
           "title": {
             "en": "Online shopping",
-            "ar": "التسوق الإلكتروني"
+            "ar": "التسوق الإلكتروني",
+            "es": "Compras en línea"
           },
           "text": {
             "en": "Card payments abroad often add a 1–3% foreign transaction fee.",
-            "ar": "غالباً ما تضيف المدفوعات بالبطاقة في الخارج رسماً بنسبة ١–٣٪ على المعاملات الأجنبية."
+            "ar": "غالباً ما تضيف المدفوعات بالبطاقة في الخارج رسماً بنسبة ١–٣٪ على المعاملات الأجنبية.",
+            "es": "Los pagos con tarjeta en el extranjero suelen añadir una comisión del 1–3% por operación en moneda extranjera."
           }
         },
         {
           "title": {
             "en": "Business",
-            "ar": "الأعمال"
+            "ar": "الأعمال",
+            "es": "Negocios"
           },
           "text": {
             "en": "Companies that import goods track exchange rates because they change costs and profits.",
-            "ar": "الشركات المستوردة تتابع أسعار الصرف لأنها تغيّر التكاليف والأرباح."
+            "ar": "الشركات المستوردة تتابع أسعار الصرف لأنها تغيّر التكاليف والأرباح.",
+            "es": "Las empresas que importan productos siguen los tipos de cambio porque alteran sus costos y ganancias."
           }
         }
       ]
@@ -298,7 +343,8 @@
       "t": "mcq",
       "q": {
         "en": "With 1 USD = 3.75 SAR, how many riyals is 40 USD?",
-        "ar": "إذا كان الدولار = ٣٫٧٥ ريال سعودي، فكم ريالاً تساوي ٤٠ دولاراً؟"
+        "ar": "إذا كان الدولار = ٣٫٧٥ ريال سعودي، فكم ريالاً تساوي ٤٠ دولاراً؟",
+        "es": "Con 1 USD = 3.75 SAR, ¿cuántos riyales son 40 USD?"
       },
       "options": [
         "150",
@@ -309,33 +355,38 @@
       "answer": 0,
       "explain": {
         "en": "$40 × 3.75 = 150$ SAR.",
-        "ar": "$40 × 3.75 = 150$ ريالاً."
+        "ar": "$40 × 3.75 = 150$ ريالاً.",
+        "es": "$40 × 3.75 = 150$ SAR."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "With 1 USD = 3.64 QAR, how many dollars is 182 QAR?",
-        "ar": "إذا كان الدولار = ٣٫٦٤ ريال قطري، فكم دولاراً تساوي ١٨٢ ريالاً؟"
+        "ar": "إذا كان الدولار = ٣٫٦٤ ريال قطري، فكم دولاراً تساوي ١٨٢ ريالاً؟",
+        "es": "Con 1 USD = 3.64 QAR, ¿cuántos dólares son 182 QAR?"
       },
       "answer": 50,
       "tol": 0.01,
       "solution": {
         "en": "$182 ÷ 3.64 = 50$ USD.",
-        "ar": "$182 ÷ 3.64 = 50$ دولاراً."
+        "ar": "$182 ÷ 3.64 = 50$ دولاراً.",
+        "es": "$182 ÷ 3.64 = 50$ USD."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "With 1 USD = 3.64 QAR, how many QAR equal 10 USD before fees?",
-        "ar": "إذا كان الدولار يساوي ٣٫٦٤ ريالاً قطرياً، فكم ريالاً قطرياً مقابل ١٠ دولارات قبل الرسوم؟"
+        "ar": "إذا كان الدولار يساوي ٣٫٦٤ ريالاً قطرياً، فكم ريالاً قطرياً مقابل ١٠ دولارات قبل الرسوم؟",
+        "es": "Con 1 USD = 3.64 QAR, ¿cuántos QAR equivalen a 10 USD antes de comisiones?"
       },
       "answer": 36.4,
       "tol": 0,
       "solution": {
         "en": "Multiply the dollars by 3.64 QAR per dollar.",
-        "ar": "اضرب الدولارات في ٣٫٦٤ ريال لكل دولار."
+        "ar": "اضرب الدولارات في ٣٫٦٤ ريال لكل دولار.",
+        "es": "Multiplica los dólares por 3.64 QAR por dólar."
       }
     },
     {
@@ -343,15 +394,18 @@
       "items": [
         {
           "en": "An exchange rate is a conversion factor between currencies.",
-          "ar": "سعر الصرف معامل تحويل بين العملات."
+          "ar": "سعر الصرف معامل تحويل بين العملات.",
+          "es": "Un tipo de cambio es un factor de conversión entre monedas."
         },
         {
           "en": "Multiply to get the currency worth less per unit; divide for the one worth more.",
-          "ar": "اضرب للحصول على العملة الأقل قيمة للوحدة، واقسم للعملة الأعلى قيمة."
+          "ar": "اضرب للحصول على العملة الأقل قيمة للوحدة، واقسم للعملة الأعلى قيمة.",
+          "es": "Multiplica para pasar a la moneda que vale menos por unidad; divide para pasar a la que vale más."
         },
         {
           "en": "Spreads and fees mean changing money back and forth costs you.",
-          "ar": "الهوامش والرسوم تعني أن التحويل ذهاباً وإياباً يكلّفك."
+          "ar": "الهوامش والرسوم تعني أن التحويل ذهاباً وإياباً يكلّفك.",
+          "es": "Por los márgenes y las comisiones, cambiar dinero de ida y vuelta te cuesta."
         }
       ]
     }
@@ -362,7 +416,8 @@
       "url": "https://www.qcb.gov.qa/",
       "note": {
         "en": "official information on the riyal and its peg",
-        "ar": "معلومات رسمية عن الريال وربطه"
+        "ar": "معلومات رسمية عن الريال وربطه",
+        "es": "información oficial sobre el riyal y su vinculación"
       }
     },
     {
@@ -370,7 +425,8 @@
       "url": "https://openstax.org/books/prealgebra-2e/pages/6-5-solve-proportions-and-their-applications",
       "note": {
         "en": "rates and proportions, the maths behind exchange rates",
-        "ar": "المعدلات والتناسبات، الرياضيات وراء أسعار الصرف"
+        "ar": "المعدلات والتناسبات، الرياضيات وراء أسعار الصرف",
+        "es": "tasas y proporciones, las matemáticas de los tipos de cambio"
       }
     },
     {
@@ -378,12 +434,14 @@
       "url": "https://www.mathsisfun.com/percentage.html",
       "note": {
         "en": "for working out fees and spreads",
-        "ar": "لحساب الرسوم والهوامش"
+        "ar": "لحساب الرسوم والهوامش",
+        "es": "para calcular comisiones y márgenes"
       }
     }
   ],
   "definition": {
     "en": "An exchange rate tells how much of one currency corresponds to one unit of another currency.",
-    "ar": "سعر الصرف يبيّن مقدار ما يقابل وحدة واحدة من عملة ما بعملة أخرى."
+    "ar": "سعر الصرف يبيّن مقدار ما يقابل وحدة واحدة من عملة ما بعملة أخرى.",
+    "es": "Un tipo de cambio indica qué cantidad de una moneda corresponde a una unidad de otra."
   }
 }

@@ -11,24 +11,29 @@
   ],
   "title": {
     "en": "Quadratic functions",
-    "ar": "الدوال التربيعية"
+    "ar": "الدوال التربيعية",
+    "es": "Funciones cuadráticas"
   },
   "question": {
     "en": "Why does a thrown ball trace a parabola, and what do $a$, $b$ and $c$ control?",
-    "ar": "لماذا يرسم الكرة المقذوفة مساراً على شكل قطع مكافئ؟ وماذا تتحكم فيه المعاملات $a$ و $b$ و $c$؟"
+    "ar": "لماذا يرسم الكرة المقذوفة مساراً على شكل قطع مكافئ؟ وماذا تتحكم فيه المعاملات $a$ و $b$ و $c$؟",
+    "es": "¿Por qué una pelota lanzada describe una parábola, y qué controlan $a$, $b$ y $c$?"
   },
   "objectives": [
     {
       "en": "Describe how $a$, $b$ and $c$ change the graph of $y = ax² + bx + c$.",
-      "ar": "وصف تأثير $a$ و $b$ و $c$ في منحنى $y = ax² + bx + c$."
+      "ar": "وصف تأثير $a$ و $b$ و $c$ في منحنى $y = ax² + bx + c$.",
+      "es": "Describir cómo $a$, $b$ y $c$ cambian la gráfica de $y = ax² + bx + c$."
     },
     {
       "en": "Find the vertex by completing the square.",
-      "ar": "إيجاد الرأس بإكمال المربع."
+      "ar": "إيجاد الرأس بإكمال المربع.",
+      "es": "Hallar el vértice completando el cuadrado."
     },
     {
       "en": "Use the discriminant to count real roots and solve with the formula.",
-      "ar": "استخدام المميّز لمعرفة عدد الجذور الحقيقية، والحل بالقانون العام."
+      "ar": "استخدام المميّز لمعرفة عدد الجذور الحقيقية، والحل بالقانون العام.",
+      "es": "Usar el discriminante para contar raíces reales y resolver con la fórmula."
     }
   ],
   "blocks": [
@@ -36,18 +41,21 @@
       "t": "h",
       "text": {
         "en": "Start with a real situation",
-        "ar": "لنبدأ بموقف من الواقع"
+        "ar": "لنبدأ بموقف من الواقع",
+        "es": "Empieza con una situación real"
       }
     },
     {
       "t": "model",
       "title": {
         "en": "A ball thrown upward",
-        "ar": "كرة مقذوفة إلى الأعلى"
+        "ar": "كرة مقذوفة إلى الأعلى",
+        "es": "Una pelota lanzada hacia arriba"
       },
       "text": {
         "en": "A ball is thrown straight up at 20 m/s. A camera records its height every second (taking $g ≈ 10$ m/s² and ignoring air resistance). Is this a linear relationship like the phone plan?",
-        "ar": "قُذفت كرة إلى الأعلى مباشرة بسرعة ٢٠ م/ث، وسجّلت كاميرا ارتفاعها كل ثانية (باعتبار $g ≈ 10$ م/ث² وإهمال مقاومة الهواء). هل هذه علاقة خطية مثل باقة الهاتف؟"
+        "ar": "قُذفت كرة إلى الأعلى مباشرة بسرعة ٢٠ م/ث، وسجّلت كاميرا ارتفاعها كل ثانية (باعتبار $g ≈ 10$ م/ث² وإهمال مقاومة الهواء). هل هذه علاقة خطية مثل باقة الهاتف؟",
+        "es": "Se lanza una pelota verticalmente hacia arriba a 20 m/s. Una cámara registra su altura cada segundo (con $g ≈ 10$ m/s² y sin resistencia del aire). ¿Es una relación lineal como la del plan telefónico?"
       }
     },
     {
@@ -59,19 +67,23 @@
       "head": [
         {
           "en": "Time $t$ (s)",
-          "ar": "الزمن $t$ (ث)"
+          "ar": "الزمن $t$ (ث)",
+          "es": "Tiempo $t$ (s)"
         },
         {
           "en": "Height $h$ (m)",
-          "ar": "الارتفاع $h$ (م)"
+          "ar": "الارتفاع $h$ (م)",
+          "es": "Altura $h$ (m)"
         },
         {
           "en": "First change",
-          "ar": "التغيّر الأول"
+          "ar": "التغيّر الأول",
+          "es": "Primer cambio"
         },
         {
           "en": "Change of the change",
-          "ar": "تغيّر التغيّر"
+          "ar": "تغيّر التغيّر",
+          "es": "Cambio del cambio"
         }
       ],
       "rows": [
@@ -108,28 +120,32 @@
       ],
       "caption": {
         "en": "The changes are not constant, but the change of the changes is: that is the signature of a quadratic.",
-        "ar": "التغيّرات ليست ثابتة، لكن تغيّر التغيّرات ثابت: وهذه بصمة الدالة التربيعية."
+        "ar": "التغيّرات ليست ثابتة، لكن تغيّر التغيّرات ثابت: وهذه بصمة الدالة التربيعية.",
+        "es": "Los cambios no son constantes, pero el cambio de los cambios sí: esa es la marca de una función cuadrática."
       }
     },
     {
       "t": "p",
       "text": {
         "en": "The heights rise and then fall, symmetrically around $t = 2$. The first changes are not constant, so the model is **not** linear. But they drop by the same 10 every second, because gravity reduces the speed by the same amount each second. When the \"change of the change\" is constant, the model is **quadratic**: here $h = 20t − 5t²$. Its graph is a parabola, its highest point (the **vertex**) is at $t = 2$, and it lands again (a **root**) at $t = 4$.",
-        "ar": "الارتفاعات تزداد ثم تتناقص، بتماثل حول $t = 2$. التغيّرات الأولى ليست ثابتة، فالنموذج **ليس** خطياً. لكنها تنقص بالمقدار نفسه ١٠ كل ثانية، لأن الجاذبية تنقص السرعة بالمقدار نفسه كل ثانية. وعندما يكون «تغيّر التغيّر» ثابتاً يكون النموذج **تربيعياً**: وهو هنا $h = 20t − 5t²$. منحناه قطع مكافئ، وأعلى نقطة فيه (**الرأس**) عند $t = 2$، ويعود إلى الأرض (**جذر**) عند $t = 4$."
+        "ar": "الارتفاعات تزداد ثم تتناقص، بتماثل حول $t = 2$. التغيّرات الأولى ليست ثابتة، فالنموذج **ليس** خطياً. لكنها تنقص بالمقدار نفسه ١٠ كل ثانية، لأن الجاذبية تنقص السرعة بالمقدار نفسه كل ثانية. وعندما يكون «تغيّر التغيّر» ثابتاً يكون النموذج **تربيعياً**: وهو هنا $h = 20t − 5t²$. منحناه قطع مكافئ، وأعلى نقطة فيه (**الرأس**) عند $t = 2$، ويعود إلى الأرض (**جذر**) عند $t = 4$.",
+        "es": "Las alturas suben y luego bajan, de forma simétrica alrededor de $t = 2$. Los primeros cambios no son constantes, así que el modelo **no** es lineal. Pero bajan los mismos 10 cada segundo, porque la gravedad reduce la velocidad en la misma cantidad cada segundo. Cuando el «cambio del cambio» es constante, el modelo es **cuadrático**: aquí $h = 20t − 5t²$. Su gráfica es una parábola, su punto más alto (el **vértice**) está en $t = 2$, y vuelve al suelo (una **raíz**) en $t = 4$."
       }
     },
     {
       "t": "h",
       "text": {
         "en": "Explore the shape",
-        "ar": "استكشف الشكل"
+        "ar": "استكشف الشكل",
+        "es": "Explora la forma"
       }
     },
     {
       "t": "p",
       "text": {
         "en": "Change one coefficient at a time. Notice that $a$ controls how the curve opens and how narrow it is, $c$ moves it up and down, and changing $b$ slides the vertex along a curved path.",
-        "ar": "غيّر معاملاً واحداً في كل مرة. لاحظ أن $a$ يحدد اتجاه فتحة المنحنى ومدى ضيقه، وأن $c$ يحركه إلى الأعلى والأسفل، وأن تغيير $b$ يحرك الرأس على مسار منحنٍ."
+        "ar": "غيّر معاملاً واحداً في كل مرة. لاحظ أن $a$ يحدد اتجاه فتحة المنحنى ومدى ضيقه، وأن $c$ يحركه إلى الأعلى والأسفل، وأن تغيير $b$ يحرك الرأس على مسار منحنٍ.",
+        "es": "Cambia un coeficiente a la vez. Observa que $a$ controla hacia dónde se abre la curva y lo estrecha que es, $c$ la sube y la baja, y al cambiar $b$ el vértice se desliza por un camino curvo."
       }
     },
     {
@@ -140,7 +156,8 @@
       "t": "def",
       "text": {
         "en": "A **quadratic function** has the form $f(x) = ax² + bx + c$ with $a ≠ 0$. Its graph is a parabola that opens upward if $a > 0$ and downward if $a < 0$.",
-        "ar": "**الدالة التربيعية** على الصورة $f(x) = ax² + bx + c$ حيث $a ≠ 0$، ومنحناها قطع مكافئ مفتوح إلى الأعلى إذا كان $a > 0$ وإلى الأسفل إذا كان $a < 0$."
+        "ar": "**الدالة التربيعية** على الصورة $f(x) = ax² + bx + c$ حيث $a ≠ 0$، ومنحناها قطع مكافئ مفتوح إلى الأعلى إذا كان $a > 0$ وإلى الأسفل إذا كان $a < 0$.",
+        "es": "Una **función cuadrática** tiene la forma $f(x) = ax² + bx + c$ con $a ≠ 0$. Su gráfica es una parábola que se abre hacia arriba si $a > 0$ y hacia abajo si $a < 0$."
       }
     },
     {
@@ -170,7 +187,8 @@
           "y": -4,
           "label": {
             "en": "vertex (1, −4)",
-            "ar": "الرأس (1, −4)"
+            "ar": "الرأس (1, −4)",
+            "es": "vértice (1, −4)"
           },
           "color": "#d97706"
         },
@@ -193,13 +211,15 @@
           "x": 1,
           "label": {
             "en": "line of symmetry",
-            "ar": "محور التماثل"
+            "ar": "محور التماثل",
+            "es": "eje de simetría"
           }
         }
       ],
       "caption": {
         "en": "A parabola is symmetric about a vertical line through its vertex; the roots are where it crosses the x-axis, equally far from that line.",
-        "ar": "القطع المكافئ متماثل حول خط رأسي يمر برأسه، والجذران حيث يقطع محور x، على بعدين متساويين من ذلك الخط."
+        "ar": "القطع المكافئ متماثل حول خط رأسي يمر برأسه، والجذران حيث يقطع محور x، على بعدين متساويين من ذلك الخط.",
+        "es": "Una parábola es simétrica respecto a la recta vertical que pasa por su vértice; las raíces son los puntos donde corta el eje x, a igual distancia de esa recta."
       }
     },
     {
@@ -243,7 +263,8 @@
       ],
       "caption": {
         "en": "The number in front of $x^2$ controls the shape: bigger means narrower, between 0 and 1 means wider, negative turns it upside down.",
-        "ar": "العدد أمام $x^2$ يتحكم في الشكل: الأكبر يعني أضيق، وبين 0 و1 يعني أعرض، والسالب يقلبه رأساً على عقب."
+        "ar": "العدد أمام $x^2$ يتحكم في الشكل: الأكبر يعني أضيق، وبين 0 و1 يعني أعرض، والسالب يقلبه رأساً على عقب.",
+        "es": "El número que multiplica a $x^2$ controla la forma: si es mayor, es más estrecha; entre 0 y 1, más ancha; si es negativo, se da la vuelta."
       }
     },
     {
@@ -254,24 +275,29 @@
       "t": "proof",
       "title": {
         "en": "Completing the square",
-        "ar": "إكمال المربع"
+        "ar": "إكمال المربع",
+        "es": "Completar el cuadrado"
       },
       "steps": [
         {
           "en": "Factor out $a$: $ax² + bx + c = a(x² + [[b|a]]x) + c$.",
-          "ar": "نُخرج $a$ عاملاً مشتركاً: $ax² + bx + c = a(x² + [[b|a]]x) + c$."
+          "ar": "نُخرج $a$ عاملاً مشتركاً: $ax² + bx + c = a(x² + [[b|a]]x) + c$.",
+          "es": "Saca factor común $a$: $ax² + bx + c = a(x² + [[b|a]]x) + c$."
         },
         {
           "en": "Add and subtract $([[b|2a]])²$ inside the bracket: $a((x + [[b|2a]])² − [[b²|4a²]]) + c$.",
-          "ar": "نضيف $([[b|2a]])²$ ونطرحه داخل القوس: $a((x + [[b|2a]])² − [[b²|4a²]]) + c$."
+          "ar": "نضيف $([[b|2a]])²$ ونطرحه داخل القوس: $a((x + [[b|2a]])² − [[b²|4a²]]) + c$.",
+          "es": "Suma y resta $([[b|2a]])²$ dentro del paréntesis: $a((x + [[b|2a]])² − [[b²|4a²]]) + c$."
         },
         {
           "en": "Simplify: $a(x + [[b|2a]])² + c − [[b²|4a]]$.",
-          "ar": "بالتبسيط: $a(x + [[b|2a]])² + c − [[b²|4a]]$."
+          "ar": "بالتبسيط: $a(x + [[b|2a]])² + c − [[b²|4a]]$.",
+          "es": "Simplifica: $a(x + [[b|2a]])² + c − [[b²|4a]]$."
         },
         {
           "en": "A square is never negative, so (for $a > 0$) the smallest value occurs when $x = −[[b|2a]]$. That point is the vertex.",
-          "ar": "المربع لا يكون سالباً أبداً، لذا (عندما $a > 0$) تكون أصغر قيمة عند $x = −[[b|2a]]$، وهذه النقطة هي الرأس."
+          "ar": "المربع لا يكون سالباً أبداً، لذا (عندما $a > 0$) تكون أصغر قيمة عند $x = −[[b|2a]]$، وهذه النقطة هي الرأس.",
+          "es": "Un cuadrado nunca es negativo, así que (para $a > 0$) el valor mínimo se da cuando $x = −[[b|2a]]$. Ese punto es el vértice."
         }
       ]
     },
@@ -279,38 +305,45 @@
       "t": "why",
       "text": {
         "en": "Setting the completed square equal to zero and solving gives the quadratic formula. The quantity under the square root, the **discriminant** $Δ = b² − 4ac$, decides how many times the parabola meets the x-axis: twice if $Δ > 0$, once if $Δ = 0$, never if $Δ < 0$.",
-        "ar": "بمساواة الصورة المربعة بالصفر وحلها نحصل على القانون العام. والمقدار تحت الجذر، أي **المميّز** $Δ = b² − 4ac$، يحدد عدد مرات التقاء القطع المكافئ بالمحور السيني: مرتين إذا كان $Δ > 0$، ومرة واحدة إذا كان $Δ = 0$، ولا يلتقي به إذا كان $Δ < 0$."
+        "ar": "بمساواة الصورة المربعة بالصفر وحلها نحصل على القانون العام. والمقدار تحت الجذر، أي **المميّز** $Δ = b² − 4ac$، يحدد عدد مرات التقاء القطع المكافئ بالمحور السيني: مرتين إذا كان $Δ > 0$، ومرة واحدة إذا كان $Δ = 0$، ولا يلتقي به إذا كان $Δ < 0$.",
+        "es": "Igualar a cero el cuadrado completado y resolver da la fórmula cuadrática. La cantidad bajo la raíz cuadrada, el **discriminante** $Δ = b² − 4ac$, decide cuántas veces corta la parábola el eje x: dos si $Δ > 0$, una si $Δ = 0$, ninguna si $Δ < 0$."
       }
     },
     {
       "t": "example",
       "title": {
         "en": "Complete the square by filling a corner",
-        "ar": "أكمل المربّع بملء الزاوية"
+        "ar": "أكمل المربّع بملء الزاوية",
+        "es": "Completa el cuadrado rellenando una esquina"
       },
       "steps": [
         {
           "en": "Start with $x² + 6x + 5 = 0$. Move 5 to the other side. Picture $x² + 6x$ as an $x$-by-$x$ square plus two strips of size $3$ by $x$.",
-          "ar": "ابدأ بـ $x² + 6x + 5 = 0$. انقل العدد ٥ إلى الطرف الآخر. تخيّل $x² + 6x$ على هيئة مربّع ضلعه $x$ وشريطين أبعادهما $3$ و$x$."
+          "ar": "ابدأ بـ $x² + 6x + 5 = 0$. انقل العدد ٥ إلى الطرف الآخر. تخيّل $x² + 6x$ على هيئة مربّع ضلعه $x$ وشريطين أبعادهما $3$ و$x$.",
+          "es": "Empieza con $x² + 6x + 5 = 0$. Pasa el 5 al otro lado. Imagina $x² + 6x$ como un cuadrado de $x$ por $x$ más dos franjas de $3$ por $x$."
         },
         {
           "en": "Place the strips along adjacent sides of the square. Filling the $3$-by-$3$ corner adds $9$. Add $9$ to both sides to get $(x + 3)² = 4$.",
-          "ar": "ضع الشريطين على ضلعين متجاورين. ملء الزاوية الناقصة بمربّع أبعاده $3$ و$3$ يضيف $9$. أضف $9$ إلى الطرفين فتحصل على $(x + 3)² = 4$."
+          "ar": "ضع الشريطين على ضلعين متجاورين. ملء الزاوية الناقصة بمربّع أبعاده $3$ و$3$ يضيف $9$. أضف $9$ إلى الطرفين فتحصل على $(x + 3)² = 4$.",
+          "es": "Coloca las franjas en lados contiguos del cuadrado. Rellenar la esquina de $3$ por $3$ añade $9$. Suma $9$ en ambos lados para obtener $(x + 3)² = 4$."
         },
         {
           "en": "Both $2$ and $−2$ square to $4$, so $x + 3 = ±2$ and the solutions are $−1$ and $−5$. The area picture explains the identity, and the algebra works for negative values of $x$ too.",
-          "ar": "مربّع كلٍّ من $2$ و$−2$ يساوي $4$، لذلك $x + 3 = ±2$ والحلّان هما $−1$ و$−5$. يوضّح رسم المساحة المتطابقة، وتصح الخطوات الجبرية حتى عندما تكون قيمة $x$ سالبة."
+          "ar": "مربّع كلٍّ من $2$ و$−2$ يساوي $4$، لذلك $x + 3 = ±2$ والحلّان هما $−1$ و$−5$. يوضّح رسم المساحة المتطابقة، وتصح الخطوات الجبرية حتى عندما تكون قيمة $x$ سالبة.",
+          "es": "El cuadrado de $2$ y el de $−2$ son $4$, así que $x + 3 = ±2$ y las soluciones son $−1$ y $−5$. El dibujo de áreas explica la identidad, y el álgebra también funciona para valores negativos de $x$."
         },
         {
           "en": "The quadratic formula uses the same steps for $ax² + bx + c = 0$: divide by $a$ (with $a ≠ 0$), move the constant, and add the square of half the linear coefficient to each side.",
-          "ar": "يتبع القانون العام الخطوات نفسها مع $ax² + bx + c = 0$: اقسم على $a$ (حيث $a ≠ 0$)، وانقل الحد الثابت، ثم أضف مربّع نصف معامل الحد الخطي إلى الطرفين."
+          "ar": "يتبع القانون العام الخطوات نفسها مع $ax² + bx + c = 0$: اقسم على $a$ (حيث $a ≠ 0$)، وانقل الحد الثابت، ثم أضف مربّع نصف معامل الحد الخطي إلى الطرفين.",
+          "es": "La fórmula cuadrática usa los mismos pasos para $ax² + bx + c = 0$: divide entre $a$ (con $a ≠ 0$), pasa la constante y suma en cada lado el cuadrado de la mitad del coeficiente lineal."
         }
       ],
       "figure": {
         "kind": "square-corner-example",
         "caption": {
           "en": "Place a strip of area 3x on each of two adjacent sides of the x² square. The missing corner is 3 by 3, so adding 9 completes the square. The diagram shows x as a positive length.",
-          "ar": "ضع شريطًا مساحته 3x على كلٍّ من ضلعين متجاورين لمربّع مساحته x². أبعاد الزاوية الناقصة ٣ في ٣، فإضافة ٩ تُكمل المربّع. يمثّل x في الرسم طولًا موجبًا."
+          "ar": "ضع شريطًا مساحته 3x على كلٍّ من ضلعين متجاورين لمربّع مساحته x². أبعاد الزاوية الناقصة ٣ في ٣، فإضافة ٩ تُكمل المربّع. يمثّل x في الرسم طولًا موجبًا.",
+          "es": "Coloca una franja de área 3x en cada uno de dos lados contiguos del cuadrado x². La esquina que falta es de 3 por 3, así que sumar 9 completa el cuadrado. El diagrama muestra x como una longitud positiva."
         }
       }
     },
@@ -322,20 +355,24 @@
       "t": "example",
       "title": {
         "en": "Analyse $f(x) = x² − 6x + 5$",
-        "ar": "حلّل الدالة $f(x) = x² − 6x + 5$"
+        "ar": "حلّل الدالة $f(x) = x² − 6x + 5$",
+        "es": "Analiza $f(x) = x² − 6x + 5$"
       },
       "steps": [
         {
           "en": "Vertex: $h = −[[−6|2]] = 3$, $k = 9 − 18 + 5 = −4$, so the vertex is $(3, −4)$.",
-          "ar": "الرأس: $h = −[[−6|2]] = 3$، و $k = 9 − 18 + 5 = −4$، إذن الرأس $(3, −4)$."
+          "ar": "الرأس: $h = −[[−6|2]] = 3$، و $k = 9 − 18 + 5 = −4$، إذن الرأس $(3, −4)$.",
+          "es": "Vértice: $h = −[[−6|2]] = 3$, $k = 9 − 18 + 5 = −4$, así que el vértice es $(3, −4)$."
         },
         {
           "en": "$Δ = 36 − 20 = 16 > 0$: two roots.",
-          "ar": "$Δ = 36 − 20 = 16 > 0$: جذران."
+          "ar": "$Δ = 36 − 20 = 16 > 0$: جذران.",
+          "es": "$Δ = 36 − 20 = 16 > 0$: dos raíces."
         },
         {
           "en": "$x = [[6 ± 4|2]]$, so $x = 1$ or $x = 5$.",
-          "ar": "$x = [[6 ± 4|2]]$، أي $x = 1$ أو $x = 5$."
+          "ar": "$x = [[6 ± 4|2]]$، أي $x = 1$ أو $x = 5$.",
+          "es": "$x = [[6 ± 4|2]]$, así que $x = 1$ o $x = 5$."
         }
       ],
       "stepDiagram": true
@@ -344,20 +381,24 @@
       "t": "example",
       "title": {
         "en": "A ball thrown upward",
-        "ar": "كرة مقذوفة إلى الأعلى"
+        "ar": "كرة مقذوفة إلى الأعلى",
+        "es": "Una pelota lanzada hacia arriba"
       },
       "steps": [
         {
           "en": "A ball thrown up at 20 m/s has height $h(t) = 20t − 5t²$ metres (taking $g ≈ 10$ m/s² and ignoring air resistance).",
-          "ar": "كرة قُذفت إلى الأعلى بسرعة ٢٠ م/ث، ارتفاعها $h(t) = 20t − 5t²$ متراً (باعتبار $g ≈ 10$ م/ث² وإهمال مقاومة الهواء)."
+          "ar": "كرة قُذفت إلى الأعلى بسرعة ٢٠ م/ث، ارتفاعها $h(t) = 20t − 5t²$ متراً (باعتبار $g ≈ 10$ م/ث² وإهمال مقاومة الهواء).",
+          "es": "Una pelota lanzada hacia arriba a 20 m/s tiene altura $h(t) = 20t − 5t²$ metros (con $g ≈ 10$ m/s² y sin resistencia del aire)."
         },
         {
           "en": "Vertex at $t = −[[20|2 × (−5)]] = 2$ s, height $h(2) = 40 − 20 = 20$ m.",
-          "ar": "الرأس عند $t = −[[20|2 × (−5)]] = 2$ ثانية، والارتفاع $h(2) = 40 − 20 = 20$ متراً."
+          "ar": "الرأس عند $t = −[[20|2 × (−5)]] = 2$ ثانية، والارتفاع $h(2) = 40 − 20 = 20$ متراً.",
+          "es": "Vértice en $t = −[[20|2 × (−5)]] = 2$ s, altura $h(2) = 40 − 20 = 20$ m."
         },
         {
           "en": "It lands when $h = 0$: $5t(4 − t) = 0$, so at $t = 4$ s.",
-          "ar": "تعود إلى الأرض عندما $h = 0$: $5t(4 − t) = 0$، أي عند $t = 4$ ثوانٍ."
+          "ar": "تعود إلى الأرض عندما $h = 0$: $5t(4 − t) = 0$، أي عند $t = 4$ ثوانٍ.",
+          "es": "Llega al suelo cuando $h = 0$: $5t(4 − t) = 0$, es decir, en $t = 4$ s."
         }
       ]
     },
@@ -394,37 +435,44 @@
       ],
       "caption": {
         "en": "The ball reaches 20 m at 2 s, then lands at 4 s. The two parts of the parabola mirror each other about t = 2.",
-        "ar": "تصل الكرة إلى ارتفاع ٢٠ متراً في ثانيتين، ثم تهبط عند ٤ ثوانٍ. يتناظر جزآ القطع المكافئ حول الزمن ٢."
+        "ar": "تصل الكرة إلى ارتفاع ٢٠ متراً في ثانيتين، ثم تهبط عند ٤ ثوانٍ. يتناظر جزآ القطع المكافئ حول الزمن ٢.",
+        "es": "La pelota alcanza 20 m a los 2 s y llega al suelo a los 4 s. Las dos partes de la parábola son simétricas respecto a t = 2."
       }
     },
     {
       "t": "mistake",
       "wrong": {
         "en": "$y = (x − 3)²$ is shifted 3 units left.",
-        "ar": "المنحنى $y = (x − 3)²$ مُزاح ٣ وحدات إلى اليسار."
+        "ar": "المنحنى $y = (x − 3)²$ مُزاح ٣ وحدات إلى اليسار.",
+        "es": "$y = (x − 3)²$ está desplazada 3 unidades a la izquierda."
       },
       "right": {
         "en": "It is shifted 3 units **right**: the vertex is at $x = 3$.",
-        "ar": "إنه مُزاح ٣ وحدات إلى **اليمين**: الرأس عند $x = 3$."
+        "ar": "إنه مُزاح ٣ وحدات إلى **اليمين**: الرأس عند $x = 3$.",
+        "es": "Está desplazada 3 unidades a la **derecha**: el vértice está en $x = 3$."
       },
       "why": {
         "en": "The expression in the bracket is zero when $x = 3$, which is where the minimum is.",
-        "ar": "المقدار داخل القوس يساوي صفراً عندما $x = 3$، وهناك تقع القيمة الصغرى."
+        "ar": "المقدار داخل القوس يساوي صفراً عندما $x = 3$، وهناك تقع القيمة الصغرى.",
+        "es": "La expresión del paréntesis es cero cuando $x = 3$, que es donde está el mínimo."
       }
     },
     {
       "t": "mistake",
       "wrong": {
         "en": "$x² = 9 ⇒ x = 3$",
-        "ar": "$x² = 9 ⇒ x = 3$"
+        "ar": "$x² = 9 ⇒ x = 3$",
+        "es": "$x² = 9 ⇒ x = 3$"
       },
       "right": {
         "en": "$x = 3$ or $x = −3$",
-        "ar": "$x = 3$ أو $x = −3$"
+        "ar": "$x = 3$ أو $x = −3$",
+        "es": "$x = 3$ o $x = −3$"
       },
       "why": {
         "en": "Both $3²$ and $(−3)²$ equal 9. That is why the formula has a ±.",
-        "ar": "كل من $3²$ و $(−3)²$ يساوي ٩، ولهذا يحتوي القانون العام على ±."
+        "ar": "كل من $3²$ و $(−3)²$ يساوي ٩، ولهذا يحتوي القانون العام على ±.",
+        "es": "Tanto $3²$ como $(−3)²$ son iguales a 9. Por eso la fórmula lleva ±."
       }
     },
     {
@@ -433,31 +481,37 @@
         {
           "title": {
             "en": "Projectiles",
-            "ar": "المقذوفات"
+            "ar": "المقذوفات",
+            "es": "Proyectiles"
           },
           "text": {
             "en": "Without air resistance, height is a quadratic function of time.",
-            "ar": "عند إهمال مقاومة الهواء يكون الارتفاع دالة تربيعية في الزمن."
+            "ar": "عند إهمال مقاومة الهواء يكون الارتفاع دالة تربيعية في الزمن.",
+            "es": "Sin resistencia del aire, la altura es una función cuadrática del tiempo."
           }
         },
         {
           "title": {
             "en": "Largest area",
-            "ar": "أكبر مساحة"
+            "ar": "أكبر مساحة",
+            "es": "Área máxima"
           },
           "text": {
             "en": "With 40 m of fence, a rectangle of width $x$ has area $x(20 − x)$, which is largest when $x = 10$.",
-            "ar": "بسياج طوله ٤٠ متراً تكون مساحة المستطيل الذي عرضه $x$ هي $x(20 − x)$، وتكون أكبر ما يمكن عندما $x = 10$."
+            "ar": "بسياج طوله ٤٠ متراً تكون مساحة المستطيل الذي عرضه $x$ هي $x(20 − x)$، وتكون أكبر ما يمكن عندما $x = 10$.",
+            "es": "Con 40 m de cerca, un rectángulo de ancho $x$ tiene área $x(20 − x)$, que es máxima cuando $x = 10$."
           }
         },
         {
           "title": {
             "en": "Dishes and headlights",
-            "ar": "الأطباق والمصابيح"
+            "ar": "الأطباق والمصابيح",
+            "es": "Antenas y faros"
           },
           "text": {
             "en": "A parabolic reflector sends parallel rays through a single focus.",
-            "ar": "العاكس المكافئ يجمع الأشعة المتوازية في بؤرة واحدة."
+            "ar": "العاكس المكافئ يجمع الأشعة المتوازية في بؤرة واحدة.",
+            "es": "Un reflector parabólico envía los rayos paralelos a un único foco."
           }
         }
       ]
@@ -467,21 +521,24 @@
       "evidence": "documented",
       "text": {
         "en": "Babylonian scribes solved problems equivalent to quadratic equations around 1800 BCE. Al-Khwarizmi (about 820 CE) justified the solution geometrically by literally completing a square, and Brahmagupta (628 CE) stated a rule equivalent to the formula for one root.",
-        "ar": "حلّ الكتبة البابليون مسائل تكافئ المعادلات التربيعية نحو عام ١٨٠٠ ق.م. وبرّر الخوارزمي (نحو ٨٢٠م) الحل هندسياً بإكمال مربع فعلياً، ونصّ براهماغوبتا (٦٢٨م) على قاعدة تكافئ القانون العام لإيجاد أحد الجذرين."
+        "ar": "حلّ الكتبة البابليون مسائل تكافئ المعادلات التربيعية نحو عام ١٨٠٠ ق.م. وبرّر الخوارزمي (نحو ٨٢٠م) الحل هندسياً بإكمال مربع فعلياً، ونصّ براهماغوبتا (٦٢٨م) على قاعدة تكافئ القانون العام لإيجاد أحد الجذرين.",
+        "es": "Los escribas babilonios resolvían problemas equivalentes a ecuaciones cuadráticas hacia 1800 a. C. Al-Juarismi (hacia 820 d. C.) justificó la solución geométricamente completando literalmente un cuadrado, y Brahmagupta (628 d. C.) enunció una regla equivalente a la fórmula para una raíz."
       }
     },
     {
       "t": "h",
       "text": {
         "en": "Completing the square is a picture",
-        "ar": "إكمال المربّع فكرة تُرى"
+        "ar": "إكمال المربّع فكرة تُرى",
+        "es": "Completar el cuadrado es un dibujo"
       }
     },
     {
       "t": "p",
       "text": {
         "en": "Solve $x²+10x=39$. Start with a square of side $x$ and split the area $10x$ into two strips of width 5. Place them on adjacent sides of the square. What area is missing in the corner?",
-        "ar": "حلّ $x²+10x=39$. ابدأ بمربّع طول ضلعه $x$، وقسّم مساحة $10x$ إلى شريطين عرض كلٍّ منهما ٥. ضع الشريطين على ضلعين متجاورين. ما مساحة الركن الناقص؟"
+        "ar": "حلّ $x²+10x=39$. ابدأ بمربّع طول ضلعه $x$، وقسّم مساحة $10x$ إلى شريطين عرض كلٍّ منهما ٥. ضع الشريطين على ضلعين متجاورين. ما مساحة الركن الناقص؟",
+        "es": "Resuelve $x²+10x=39$. Empieza con un cuadrado de lado $x$ y divide el área $10x$ en dos franjas de ancho 5. Colócalas en lados contiguos del cuadrado. ¿Qué área falta en la esquina?"
       }
     },
     {
@@ -492,16 +549,19 @@
       "t": "example",
       "title": {
         "en": "From the missing corner to the roots",
-        "ar": "من الركن الناقص إلى الجذور"
+        "ar": "من الركن الناقص إلى الجذور",
+        "es": "De la esquina que falta a las raíces"
       },
       "steps": [
         {
           "en": "The gap is a square of side 5, so add its area $5²=25$ to both sides. The completed square has side $x+5$, and $(x+5)²=39+25=64$.",
-          "ar": "الفراغ مربّع طول ضلعه ٥. أضف مساحته $5²=25$ إلى طرفَي المعادلة. يصبح ضلع المربّع الكامل $x+5$، ونحصل على $(x+5)²=39+25=64$."
+          "ar": "الفراغ مربّع طول ضلعه ٥. أضف مساحته $5²=25$ إلى طرفَي المعادلة. يصبح ضلع المربّع الكامل $x+5$، ونحصل على $(x+5)²=39+25=64$.",
+          "es": "El hueco es un cuadrado de lado 5, así que suma su área $5²=25$ en ambos lados. El cuadrado completo tiene lado $x+5$, y $(x+5)²=39+25=64$."
         },
         {
           "en": "If $x$ represents a length, take $x+5=8$ to get $x=3$. Algebra also allows $x+5=−8$, so the original equation has another root, $x=−13$. Completing the square in the general quadratic gives the quadratic formula.",
-          "ar": "إذا مثّل $x$ طولاً، فاختر $x+5=8$ لتحصل على $x=3$. ويسمح الجبر أيضاً بـ $x+5=−8$، فللمعادلة الأصلية جذر آخر هو $x=−13$. وبإكمال المربّع في المعادلة التربيعية العامّة نحصل على القانون العام."
+          "ar": "إذا مثّل $x$ طولاً، فاختر $x+5=8$ لتحصل على $x=3$. ويسمح الجبر أيضاً بـ $x+5=−8$، فللمعادلة الأصلية جذر آخر هو $x=−13$. وبإكمال المربّع في المعادلة التربيعية العامّة نحصل على القانون العام.",
+          "es": "Si $x$ representa una longitud, toma $x+5=8$ para obtener $x=3$. El álgebra también permite $x+5=−8$, así que la ecuación original tiene otra raíz, $x=−13$. Completar el cuadrado en la cuadrática general da la fórmula cuadrática."
         }
       ]
     },
@@ -510,32 +570,37 @@
       "inlinePractice": true,
       "q": {
         "en": "What number completes the square in $x²+12x+…$?",
-        "ar": "ما العدد الذي يُكمل المربّع في $x²+12x+…$؟"
+        "ar": "ما العدد الذي يُكمل المربّع في $x²+12x+…$؟",
+        "es": "¿Qué número completa el cuadrado en $x²+12x+…$?"
       },
       "answer": 36,
       "tol": 0,
       "solution": {
         "en": "Halve 12 to get the side length 6, then square it: $6²=36$.",
-        "ar": "اقسم ١٢ على ٢ لتحصل على طول ضلع الركن ٦، ثم ربّعه: $6²=36$."
+        "ar": "اقسم ١٢ على ٢ لتحصل على طول ضلع الركن ٦، ثم ربّعه: $6²=36$.",
+        "es": "La mitad de 12 da el lado, 6; luego elévalo al cuadrado: $6²=36$."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "The height of a fountain jet is $h(t)=−2(t−3)^2+18$. At what time is the height greatest?",
-        "ar": "ارتفاع نافورة هو $h(t)=−2(t−3)^2+18$. عند أي زمن يبلغ الارتفاع أقصاه؟"
+        "ar": "ارتفاع نافورة هو $h(t)=−2(t−3)^2+18$. عند أي زمن يبلغ الارتفاع أقصاه؟",
+        "es": "La altura del chorro de una fuente es $h(t)=−2(t−3)^2+18$. ¿En qué momento es máxima la altura?"
       },
       "answer": 3,
       "solution": {
         "en": "The squared term is smallest at zero. The negative multiplier means every positive square lowers the height, so the maximum is at $t=3$.",
-        "ar": "الحد المربّع أصغر ما يكون عند الصفر. وبسبب المعامل السالب يخفض أي مربع موجب الارتفاع، فتكون القيمة العظمى عند $t=3$."
+        "ar": "الحد المربّع أصغر ما يكون عند الصفر. وبسبب المعامل السالب يخفض أي مربع موجب الارتفاع، فتكون القيمة العظمى عند $t=3$.",
+        "es": "El término al cuadrado es mínimo cuando vale cero. El multiplicador negativo hace que todo cuadrado positivo baje la altura, así que el máximo está en $t=3$."
       }
     },
     {
       "t": "mcq",
       "q": {
         "en": "What is the vertex of $y = −2(x − 1)² + 3$?",
-        "ar": "ما رأس المنحنى $y = −2(x − 1)² + 3$؟"
+        "ar": "ما رأس المنحنى $y = −2(x − 1)² + 3$؟",
+        "es": "¿Cuál es el vértice de $y = −2(x − 1)² + 3$?"
       },
       "options": [
         "$(1, 3)$",
@@ -546,33 +611,38 @@
       "answer": 0,
       "explain": {
         "en": "In $a(x − h)² + k$ the vertex is $(h, k) = (1, 3)$. Since $a = −2 < 0$, it is a maximum.",
-        "ar": "في الصورة $a(x − h)² + k$ يكون الرأس $(h, k) = (1, 3)$، ولأن $a = −2 < 0$ فهو قيمة عظمى."
+        "ar": "في الصورة $a(x − h)² + k$ يكون الرأس $(h, k) = (1, 3)$، ولأن $a = −2 < 0$ فهو قيمة عظمى.",
+        "es": "En $a(x − h)² + k$ el vértice es $(h, k) = (1, 3)$. Como $a = −2 < 0$, es un máximo."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "How many real roots does $x² + 4x + 4 = 0$ have?",
-        "ar": "كم جذراً حقيقياً للمعادلة $x² + 4x + 4 = 0$؟"
+        "ar": "كم جذراً حقيقياً للمعادلة $x² + 4x + 4 = 0$؟",
+        "es": "¿Cuántas raíces reales tiene $x² + 4x + 4 = 0$?"
       },
       "answer": 1,
       "tol": 0,
       "solution": {
         "en": "$Δ = 16 − 16 = 0$: one repeated root, $x = −2$, because $x² + 4x + 4 = (x + 2)²$.",
-        "ar": "$Δ = 16 − 16 = 0$: جذر واحد مكرر هو $x = −2$، لأن $x² + 4x + 4 = (x + 2)²$."
+        "ar": "$Δ = 16 − 16 = 0$: جذر واحد مكرر هو $x = −2$، لأن $x² + 4x + 4 = (x + 2)²$.",
+        "es": "$Δ = 16 − 16 = 0$: una raíz doble, $x = −2$, porque $x² + 4x + 4 = (x + 2)²$."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "What is the maximum value of $f(x) = −x² + 6x$?",
-        "ar": "ما القيمة العظمى للدالة $f(x) = −x² + 6x$؟"
+        "ar": "ما القيمة العظمى للدالة $f(x) = −x² + 6x$؟",
+        "es": "¿Cuál es el valor máximo de $f(x) = −x² + 6x$?"
       },
       "answer": 9,
       "tol": 0,
       "solution": {
         "en": "Vertex at $x = −[[6|2(−1)]] = 3$; $f(3) = −9 + 18 = 9$.",
-        "ar": "الرأس عند $x = −[[6|2(−1)]] = 3$، و $f(3) = −9 + 18 = 9$."
+        "ar": "الرأس عند $x = −[[6|2(−1)]] = 3$، و $f(3) = −9 + 18 = 9$.",
+        "es": "Vértice en $x = −[[6|2(−1)]] = 3$; $f(3) = −9 + 18 = 9$."
       }
     },
     {
@@ -580,15 +650,18 @@
       "items": [
         {
           "en": "$a$: opening and width; vertex at $x = −[[b|2a]]$.",
-          "ar": "$a$: اتجاه الفتحة والاتساع، والرأس عند $x = −[[b|2a]]$."
+          "ar": "$a$: اتجاه الفتحة والاتساع، والرأس عند $x = −[[b|2a]]$.",
+          "es": "$a$: abertura y anchura; vértice en $x = −[[b|2a]]$."
         },
         {
           "en": "Completing the square reveals the vertex and leads to the quadratic formula.",
-          "ar": "إكمال المربع يكشف الرأس ويقود إلى القانون العام."
+          "ar": "إكمال المربع يكشف الرأس ويقود إلى القانون العام.",
+          "es": "Completar el cuadrado revela el vértice y conduce a la fórmula cuadrática."
         },
         {
           "en": "$Δ = b² − 4ac$ tells you whether there are 2, 1 or 0 real roots.",
-          "ar": "المميّز $Δ = b² − 4ac$ يحدد إن كان للمعادلة جذران أو جذر واحد أو لا جذور حقيقية."
+          "ar": "المميّز $Δ = b² − 4ac$ يحدد إن كان للمعادلة جذران أو جذر واحد أو لا جذور حقيقية.",
+          "es": "$Δ = b² − 4ac$ te dice si hay 2, 1 o 0 raíces reales."
         }
       ]
     }
@@ -599,7 +672,8 @@
       "url": "https://openstax.org/books/college-algebra-2e/pages/5-1-quadratic-functions",
       "note": {
         "en": "vertex form, maximum and minimum problems, projectile models",
-        "ar": "صيغة الرأس، ومسائل القيم العظمى والصغرى، ونماذج المقذوفات"
+        "ar": "صيغة الرأس، ومسائل القيم العظمى والصغرى، ونماذج المقذوفات",
+        "es": "forma canónica, problemas de máximos y mínimos, modelos de proyectiles"
       }
     },
     {
@@ -607,7 +681,8 @@
       "url": "https://www.mathsisfun.com/algebra/quadratic-equation.html",
       "note": {
         "en": "the formula, the discriminant and real-world examples",
-        "ar": "القانون العام والمميّز وأمثلة واقعية"
+        "ar": "القانون العام والمميّز وأمثلة واقعية",
+        "es": "la fórmula, el discriminante y ejemplos del mundo real"
       }
     },
     {
@@ -615,7 +690,8 @@
       "url": "https://www.khanacademy.org/math/algebra",
       "note": {
         "en": "videos and practice",
-        "ar": "فيديوهات وتمارين"
+        "ar": "فيديوهات وتمارين",
+        "es": "videos y práctica"
       }
     },
     {
@@ -623,7 +699,8 @@
       "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
       "note": {
         "en": "completing the square geometrically",
-        "ar": "إكمال المربع هندسياً"
+        "ar": "إكمال المربع هندسياً",
+        "es": "completar el cuadrado geométricamente"
       }
     },
     {
@@ -631,7 +708,8 @@
       "url": "https://www.desmos.com/",
       "note": {
         "en": "graph the functions yourself and move the sliders",
-        "ar": "ارسم الدوال بنفسك وحرّك المؤشرات"
+        "ar": "ارسم الدوال بنفسك وحرّك المؤشرات",
+        "es": "representa tú mismo las funciones y mueve los controles"
       }
     },
     {
@@ -639,7 +717,8 @@
       "url": "https://ar.khanacademy.org/math",
       "note": {
         "en": "Arabic explanations and practice",
-        "ar": "شروح وتمارين بالعربية"
+        "ar": "شروح وتمارين بالعربية",
+        "es": "explicaciones y práctica en árabe"
       }
     },
     {
@@ -647,12 +726,14 @@
       "url": "https://www.youtube.com/shorts/ShH9Tz7bn1U",
       "note": {
         "en": "Arabic Short by تقنية في دقيقة. The worked example and diagram were created for Understand Math.",
-        "ar": "مقطع عربي من قناة «تقنية في دقيقة». المثال المحلول والرسم من إعداد موقع افهم الرياضيات."
+        "ar": "مقطع عربي من قناة «تقنية في دقيقة». المثال المحلول والرسم من إعداد موقع افهم الرياضيات.",
+        "es": "Video corto en árabe de تقنية في دقيقة. El ejemplo resuelto y el diagrama se crearon para Entiende las Matemáticas."
       }
     }
   ],
   "definition": {
     "en": "A quadratic function has the form $f(x)=ax²+bx+c$ with $a≠0$. Its graph is a parabola, and its roots are the x-coordinates where it meets the horizontal axis.",
-    "ar": "الدالة التربيعية على الصورة $f(x)=ax²+bx+c$ حيث $a≠0$. رسمها قطع مكافئ، وجذورها هي قيم $x$ عند نقاط التقائه بالمحور الأفقي."
+    "ar": "الدالة التربيعية على الصورة $f(x)=ax²+bx+c$ حيث $a≠0$. رسمها قطع مكافئ، وجذورها هي قيم $x$ عند نقاط التقائه بالمحور الأفقي.",
+    "es": "Una función cuadrática tiene la forma $f(x)=ax²+bx+c$ con $a≠0$. Su gráfica es una parábola, y sus raíces son las coordenadas x de los puntos donde corta el eje horizontal."
   }
 }

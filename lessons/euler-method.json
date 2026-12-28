@@ -12,24 +12,29 @@
   ],
   "title": {
     "en": "Euler's method",
-    "ar": "طريقة أويلر"
+    "ar": "طريقة أويلر",
+    "es": "Método de Euler"
   },
   "question": {
     "en": "If we only know how fast something is changing, how can we predict where it will be, one small step at a time?",
-    "ar": "إذا كنا نعرف فقط سرعة تغيّر شيء ما، فكيف نتنبأ بموضعه خطوة صغيرة بعد خطوة؟"
+    "ar": "إذا كنا نعرف فقط سرعة تغيّر شيء ما، فكيف نتنبأ بموضعه خطوة صغيرة بعد خطوة؟",
+    "es": "Si solo sabemos con qué rapidez cambia algo, ¿cómo podemos predecir dónde estará, paso a paso?"
   },
   "objectives": [
     {
       "en": "Follow a differential equation step by step along tangent lines.",
-      "ar": "تتبّع معادلة تفاضلية خطوة بخطوة على امتداد المماسات."
+      "ar": "تتبّع معادلة تفاضلية خطوة بخطوة على امتداد المماسات.",
+      "es": "Seguir una ecuación diferencial paso a paso por rectas tangentes."
     },
     {
       "en": "Apply $y_{n+1} = y_n + h · f(x_n, y_n)$.",
-      "ar": "تطبيق $y_{n+1} = y_n + h · f(x_n, y_n)$."
+      "ar": "تطبيق $y_{n+1} = y_n + h · f(x_n, y_n)$.",
+      "es": "Aplicar $y_{n+1} = y_n + h · f(x_n, y_n)$."
     },
     {
       "en": "See how a smaller step size reduces the error.",
-      "ar": "ملاحظة كيف يقلل حجم الخطوة الأصغر الخطأ."
+      "ar": "ملاحظة كيف يقلل حجم الخطوة الأصغر الخطأ.",
+      "es": "Ver cómo un paso más pequeño reduce el error."
     }
   ],
   "blocks": [
@@ -37,18 +42,21 @@
       "t": "h",
       "text": {
         "en": "Start with a real situation",
-        "ar": "لنبدأ بموقف من الواقع"
+        "ar": "لنبدأ بموقف من الواقع",
+        "es": "Empieza con una situación real"
       }
     },
     {
       "t": "model",
       "title": {
         "en": "Navigating without GPS",
-        "ar": "الملاحة دون GPS"
+        "ar": "الملاحة دون GPS",
+        "es": "Navegar sin GPS"
       },
       "text": {
         "en": "Old sailors used \"dead reckoning\": from their current position, speed and heading they worked out where they would be one hour later, then repeated from the new position. Euler's method does exactly this with any rule of change: know the slope now, take a small step, recompute.",
-        "ar": "استخدم البحارة القدماء «الملاحة التقديرية»: من موقعهم الحالي وسرعتهم واتجاههم يحسبون أين سيكونون بعد ساعة، ثم يكررون من الموقع الجديد. وطريقة أويلر تفعل ذلك تماماً مع أي قاعدة تغيّر: اعرف الميل الآن، وخذ خطوة صغيرة، وأعد الحساب."
+        "ar": "استخدم البحارة القدماء «الملاحة التقديرية»: من موقعهم الحالي وسرعتهم واتجاههم يحسبون أين سيكونون بعد ساعة، ثم يكررون من الموقع الجديد. وطريقة أويلر تفعل ذلك تماماً مع أي قاعدة تغيّر: اعرف الميل الآن، وخذ خطوة صغيرة، وأعد الحساب.",
+        "es": "Los antiguos marinos navegaban «a estima»: a partir de su posición, velocidad y rumbo actuales calculaban dónde estarían una hora después, y luego repetían desde la nueva posición. El método de Euler hace exactamente esto con cualquier regla de cambio: conoce la pendiente ahora, da un paso pequeño y vuelve a calcular."
       }
     },
     {
@@ -59,7 +67,8 @@
           "icon": "⛵",
           "label": {
             "en": "Current position",
-            "ar": "الموقع الحالي"
+            "ar": "الموقع الحالي",
+            "es": "Posición actual"
           },
           "value": ""
         },
@@ -67,7 +76,8 @@
           "icon": "🧭",
           "label": {
             "en": "Speed and heading",
-            "ar": "السرعة والاتجاه"
+            "ar": "السرعة والاتجاه",
+            "es": "Velocidad y rumbo"
           },
           "value": ""
         },
@@ -75,14 +85,16 @@
           "icon": "📍",
           "label": {
             "en": "Position one hour later",
-            "ar": "الموقع بعد ساعة"
+            "ar": "الموقع بعد ساعة",
+            "es": "Posición una hora después"
           },
           "value": ""
         }
       ],
       "caption": {
         "en": "Current position, Speed and heading, Position one hour later.",
-        "ar": "الموقع الحالي، السرعة والاتجاه، الموقع بعد ساعة."
+        "ar": "الموقع الحالي، السرعة والاتجاه، الموقع بعد ساعة.",
+        "es": "Posición actual, Velocidad y rumbo, Posición una hora después."
       }
     },
     {
@@ -94,7 +106,8 @@
       "head": [
         {
           "en": "Step size h",
-          "ar": "حجم الخطوة h"
+          "ar": "حجم الخطوة h",
+          "es": "Tamaño del paso h"
         },
         "1",
         "0.5",
@@ -102,14 +115,16 @@
         "0.1",
         {
           "en": "exact",
-          "ar": "الدقيق"
+          "ar": "الدقيق",
+          "es": "exacto"
         }
       ],
       "rows": [
         [
           {
             "en": "Estimate of y(2) for y′ = y, y(0) = 1",
-            "ar": "تقدير y(2) لـ y′ = y و y(0) = 1"
+            "ar": "تقدير y(2) لـ y′ = y و y(0) = 1",
+            "es": "Estimación de y(2) para y′ = y, y(0) = 1"
           },
           "4",
           "5.06",
@@ -120,28 +135,32 @@
       ],
       "caption": {
         "en": "Smaller steps follow the true curve more closely.",
-        "ar": "الخطوات الأصغر تتبع المنحنى الحقيقي عن قرب أكثر."
+        "ar": "الخطوات الأصغر تتبع المنحنى الحقيقي عن قرب أكثر.",
+        "es": "Los pasos más pequeños siguen más de cerca la curva verdadera."
       }
     },
     {
       "t": "p",
       "text": {
         "en": "Take the growth law $y′ = y$ (the rate of growth equals the current amount), starting at $y(0) = 1$. The exact answer is $y = e^x$. Euler's method only uses \"slope = current value\": at each step, move forward by $h$ and up by $h × y$. Choose a step size and press play to watch the red staircase-like path chase the true blue curve.",
-        "ar": "خذ قانون النمو $y′ = y$ (معدل النمو يساوي الكمية الحالية) بدءاً من $y(0) = 1$. الإجابة الدقيقة $y = e^x$. أما طريقة أويلر فتستخدم فقط «الميل = القيمة الحالية»: في كل خطوة تتقدم بمقدار $h$ وترتفع بمقدار $h × y$. اختر حجم الخطوة واضغط تشغيل لترى المسار الأحمر يلاحق المنحنى الأزرق الحقيقي."
+        "ar": "خذ قانون النمو $y′ = y$ (معدل النمو يساوي الكمية الحالية) بدءاً من $y(0) = 1$. الإجابة الدقيقة $y = e^x$. أما طريقة أويلر فتستخدم فقط «الميل = القيمة الحالية»: في كل خطوة تتقدم بمقدار $h$ وترتفع بمقدار $h × y$. اختر حجم الخطوة واضغط تشغيل لترى المسار الأحمر يلاحق المنحنى الأزرق الحقيقي.",
+        "es": "Toma la ley de crecimiento $y′ = y$ (la tasa de crecimiento es igual a la cantidad actual), empezando en $y(0) = 1$. La respuesta exacta es $y = e^x$. El método de Euler solo usa «pendiente = valor actual»: en cada paso, avanza $h$ y sube $h × y$. Elige un tamaño de paso y presiona reproducir para ver cómo el camino rojo por tramos persigue la curva azul verdadera."
       }
     },
     {
       "t": "key",
       "text": {
         "en": "New value = old value + step size × slope.",
-        "ar": "القيمة الجديدة = القيمة القديمة + حجم الخطوة × الميل."
+        "ar": "القيمة الجديدة = القيمة القديمة + حجم الخطوة × الميل.",
+        "es": "Valor nuevo = valor anterior + tamaño del paso × pendiente."
       }
     },
     {
       "t": "def",
       "text": {
         "en": "For $y′ = f(x, y)$ with $y(x_0) = y_0$ and step $h$: $x_{n+1} = x_n + h$ and $y_{n+1} = y_n + h · f(x_n, y_n)$.",
-        "ar": "للمعادلة $y′ = f(x, y)$ مع $y(x_0) = y_0$ وحجم الخطوة $h$: $x_{n+1} = x_n + h$ و $y_{n+1} = y_n + h · f(x_n, y_n)$."
+        "ar": "للمعادلة $y′ = f(x, y)$ مع $y(x_0) = y_0$ وحجم الخطوة $h$: $x_{n+1} = x_n + h$ و $y_{n+1} = y_n + h · f(x_n, y_n)$.",
+        "es": "Para $y′ = f(x, y)$ con $y(x_0) = y_0$ y paso $h$: $x_{n+1} = x_n + h$ e $y_{n+1} = y_n + h · f(x_n, y_n)$."
       }
     },
     {
@@ -152,7 +171,8 @@
       "t": "why",
       "text": {
         "en": "Over a short step the curve is almost straight, so following its tangent is nearly right. But the slope changes during the step and Euler ignores that, so small errors pile up. The total error is roughly proportional to $h$: halve the step, halve the error (but double the work).",
-        "ar": "خلال خطوة قصيرة يكون المنحنى شبه مستقيم، لذا يكون اتباع المماس صحيحاً تقريباً. لكن الميل يتغير أثناء الخطوة وطريقة أويلر تتجاهل ذلك، فتتراكم أخطاء صغيرة. والخطأ الكلي يتناسب تقريباً مع $h$: نصّف الخطوة يتنصف الخطأ (لكن العمل يتضاعف)."
+        "ar": "خلال خطوة قصيرة يكون المنحنى شبه مستقيم، لذا يكون اتباع المماس صحيحاً تقريباً. لكن الميل يتغير أثناء الخطوة وطريقة أويلر تتجاهل ذلك، فتتراكم أخطاء صغيرة. والخطأ الكلي يتناسب تقريباً مع $h$: نصّف الخطوة يتنصف الخطأ (لكن العمل يتضاعف).",
+        "es": "En un paso corto la curva es casi recta, así que seguir su tangente es casi correcto. Pero la pendiente cambia durante el paso y Euler lo ignora, así que se acumulan errores pequeños. El error total es aproximadamente proporcional a $h$: mitad de paso, mitad de error (pero el doble de trabajo)."
       }
     },
     {
@@ -183,7 +203,8 @@
         {
           "label": {
             "en": "exact e²",
-            "ar": "الدقيق e²"
+            "ar": "الدقيق e²",
+            "es": "e² exacto"
           },
           "value": 7.39,
           "color": "#6366f1"
@@ -191,48 +212,57 @@
       ],
       "caption": {
         "en": "Estimates of y(2): getting closer to e² ≈ 7.39 as the step shrinks.",
-        "ar": "تقديرات y(2): تقترب من e² ≈ 7.39 كلما صغرت الخطوة."
+        "ar": "تقديرات y(2): تقترب من e² ≈ 7.39 كلما صغرت الخطوة.",
+        "es": "Estimaciones de y(2): se acercan a e² ≈ 7.39 a medida que se reduce el paso."
       }
     },
     {
       "t": "example",
       "title": {
         "en": "Two steps with h = 0.5",
-        "ar": "خطوتان بحجم h = 0.5"
+        "ar": "خطوتان بحجم h = 0.5",
+        "es": "Dos pasos con h = 0.5"
       },
       "steps": [
         {
           "en": "At $(0,1)$ the slope is $y′=1$, so $y_1=1+0.5×1=1.5$ at $x=0.5$.",
-          "ar": "عند $(0,1)$ الميل $y′=1$، إذن $y_1=1+0.5×1=1.5$ عند $x=0.5$."
+          "ar": "عند $(0,1)$ الميل $y′=1$، إذن $y_1=1+0.5×1=1.5$ عند $x=0.5$.",
+          "es": "En $(0,1)$ la pendiente es $y′=1$, así que $y_1=1+0.5×1=1.5$ en $x=0.5$."
         },
         {
           "en": "The new slope is $1.5$, so $y_2=1.5+0.5×1.5=2.25$ at $x=1$.",
-          "ar": "الميل الجديد $1.5$، إذن $y_2=1.5+0.5×1.5=2.25$ عند $x=1$."
+          "ar": "الميل الجديد $1.5$، إذن $y_2=1.5+0.5×1.5=2.25$ عند $x=1$.",
+          "es": "La nueva pendiente es $1.5$, así que $y_2=1.5+0.5×1.5=2.25$ en $x=1$."
         },
         {
           "en": "The exact solution is $y=e^x$, so $y(1)≈2.718$. Euler’s estimate is lower because the true slope increases during each step.",
-          "ar": "الحل الدقيق هو $y=e^x$، لذا $y(1)≈2.718$. تقدير أويلر أقل لأن الميل الحقيقي يزداد في أثناء كل خطوة."
+          "ar": "الحل الدقيق هو $y=e^x$، لذا $y(1)≈2.718$. تقدير أويلر أقل لأن الميل الحقيقي يزداد في أثناء كل خطوة.",
+          "es": "La solución exacta es $y=e^x$, así que $y(1)≈2.718$. La estimación de Euler es menor porque la pendiente verdadera aumenta durante cada paso."
         }
       ],
       "stepDiagram": true,
       "intro": {
         "en": "Given $y′=y$ and $y(0)=1$, use two Euler steps of size $h=0.5$ to estimate $y(1)$.",
-        "ar": "لدينا $y′=y$ و$y(0)=1$. استخدم خطوتين من طريقة أويلر بحجم $h=0.5$ لتقدير $y(1)$."
+        "ar": "لدينا $y′=y$ و$y(0)=1$. استخدم خطوتين من طريقة أويلر بحجم $h=0.5$ لتقدير $y(1)$.",
+        "es": "Dado $y′=y$ e $y(0)=1$, usa dos pasos de Euler de tamaño $h=0.5$ para estimar $y(1)$."
       }
     },
     {
       "t": "mistake",
       "wrong": {
         "en": "Using the slope at the start for every step.",
-        "ar": "استخدام الميل عند البداية في كل الخطوات."
+        "ar": "استخدام الميل عند البداية في كل الخطوات.",
+        "es": "Usar la pendiente del inicio en todos los pasos."
       },
       "right": {
         "en": "Recompute the slope from the **new** point at every step.",
-        "ar": "أعد حساب الميل من النقطة **الجديدة** في كل خطوة."
+        "ar": "أعد حساب الميل من النقطة **الجديدة** في كل خطوة.",
+        "es": "Vuelve a calcular la pendiente desde el punto **nuevo** en cada paso."
       },
       "why": {
         "en": "Using one fixed slope just draws a single straight line, ignoring the rule of change.",
-        "ar": "استخدام ميل ثابت واحد يرسم مستقيماً واحداً فقط، متجاهلاً قاعدة التغير."
+        "ar": "استخدام ميل ثابت واحد يرسم مستقيماً واحداً فقط، متجاهلاً قاعدة التغير.",
+        "es": "Usar una pendiente fija solo dibuja una línea recta e ignora la regla de cambio."
       }
     },
     {
@@ -241,31 +271,37 @@
         {
           "title": {
             "en": "Weather and climate",
-            "ar": "الطقس والمناخ"
+            "ar": "الطقس والمناخ",
+            "es": "Tiempo y clima"
           },
           "text": {
             "en": "Forecast models step the atmosphere forward in time, much more cleverly but on the same idea.",
-            "ar": "نماذج التنبؤ تقدّم الغلاف الجوي في الزمن خطوة خطوة، بطرق أذكى بكثير لكن على الفكرة نفسها."
+            "ar": "نماذج التنبؤ تقدّم الغلاف الجوي في الزمن خطوة خطوة، بطرق أذكى بكثير لكن على الفكرة نفسها.",
+            "es": "Los modelos de pronóstico hacen avanzar la atmósfera en el tiempo, de forma mucho más ingeniosa pero con la misma idea."
           }
         },
         {
           "title": {
             "en": "Games and animation",
-            "ar": "الألعاب والرسوم المتحركة"
+            "ar": "الألعاب والرسوم المتحركة",
+            "es": "Juegos y animación"
           },
           "text": {
             "en": "Physics engines update positions and velocities every frame with Euler-type steps.",
-            "ar": "محركات الفيزياء تحدّث المواقع والسرعات في كل إطار بخطوات من نوع أويلر."
+            "ar": "محركات الفيزياء تحدّث المواقع والسرعات في كل إطار بخطوات من نوع أويلر.",
+            "es": "Los motores de física actualizan posiciones y velocidades en cada fotograma con pasos de tipo Euler."
           }
         },
         {
           "title": {
             "en": "Epidemiology",
-            "ar": "علم الأوبئة"
+            "ar": "علم الأوبئة",
+            "es": "Epidemiología"
           },
           "text": {
             "en": "Infection models are simulated day by day.",
-            "ar": "تُحاكى نماذج العدوى يوماً بعد يوم."
+            "ar": "تُحاكى نماذج العدوى يوماً بعد يوم.",
+            "es": "Los modelos de contagio se simulan día a día."
           }
         }
       ]
@@ -275,14 +311,16 @@
       "evidence": "documented",
       "text": {
         "en": "Leonhard Euler described the method in his Institutionum calculi integralis (1768). Today far more accurate step-by-step methods (such as Runge–Kutta methods) are built on the same idea.",
-        "ar": "وصف ليونهارد أويلر الطريقة في كتابه «أسس حساب التكامل» (١٧٦٨). واليوم تُبنى طرق خطوة بخطوة أدق بكثير (مثل طرق رونغه–كوتا) على الفكرة نفسها."
+        "ar": "وصف ليونهارد أويلر الطريقة في كتابه «أسس حساب التكامل» (١٧٦٨). واليوم تُبنى طرق خطوة بخطوة أدق بكثير (مثل طرق رونغه–كوتا) على الفكرة نفسها.",
+        "es": "Leonhard Euler describió el método en sus Institutionum calculi integralis (1768). Hoy se construyen sobre la misma idea métodos paso a paso mucho más precisos (como los de Runge-Kutta)."
       }
     },
     {
       "t": "mcq",
       "q": {
         "en": "For $y′ = 2x$, $y(0) = 0$ and $h = 1$, what is $y_1$?",
-        "ar": "للمعادلة $y′ = 2x$ مع $y(0) = 0$ و $h = 1$، ما قيمة $y_1$؟"
+        "ar": "للمعادلة $y′ = 2x$ مع $y(0) = 0$ و $h = 1$، ما قيمة $y_1$؟",
+        "es": "Para $y′ = 2x$, $y(0) = 0$ y $h = 1$, ¿cuánto vale $y_1$?"
       },
       "options": [
         "0",
@@ -293,33 +331,38 @@
       "answer": 0,
       "explain": {
         "en": "Slope at $x = 0$ is $2 × 0 = 0$, so $y_1 = 0 + 1 × 0 = 0$ (the true value at 1 is 1: one big step misses a lot).",
-        "ar": "الميل عند $x = 0$ يساوي $2 × 0 = 0$، إذن $y_1 = 0 + 1 × 0 = 0$ (القيمة الحقيقية عند ١ هي ١: خطوة كبيرة واحدة تخطئ كثيراً)."
+        "ar": "الميل عند $x = 0$ يساوي $2 × 0 = 0$، إذن $y_1 = 0 + 1 × 0 = 0$ (القيمة الحقيقية عند ١ هي ١: خطوة كبيرة واحدة تخطئ كثيراً).",
+        "es": "La pendiente en $x = 0$ es $2 × 0 = 0$, así que $y_1 = 0 + 1 × 0 = 0$ (el valor verdadero en 1 es 1: un solo paso grande se equivoca mucho)."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "For $y′ = y$, $y(0) = 2$, $h = 0.1$, find $y_1$.",
-        "ar": "للمعادلة $y′ = y$ مع $y(0) = 2$ و $h = 0.1$، أوجد $y_1$."
+        "ar": "للمعادلة $y′ = y$ مع $y(0) = 2$ و $h = 0.1$، أوجد $y_1$.",
+        "es": "Para $y′ = y$, $y(0) = 2$, $h = 0.1$, halla $y_1$."
       },
       "answer": 2.2,
       "tol": 0.0001,
       "solution": {
         "en": "$2 + 0.1 × 2 = 2.2$.",
-        "ar": "$2 + 0.1 × 2 = 2.2$."
+        "ar": "$2 + 0.1 × 2 = 2.2$.",
+        "es": "$2 + 0.1 × 2 = 2.2$."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "For $y′=3y$, take one Euler step of size 0.2 from $y=1$. What is the estimate?",
-        "ar": "للمعادلة $y′=3y$، خذ خطوة أويلر واحدة حجمها ٠٫٢ من $y=1$. ما التقدير؟"
+        "ar": "للمعادلة $y′=3y$، خذ خطوة أويلر واحدة حجمها ٠٫٢ من $y=1$. ما التقدير؟",
+        "es": "Para $y′=3y$, da un paso de Euler de tamaño 0.2 desde $y=1$. ¿Cuál es la estimación?"
       },
       "answer": 1.6,
       "tol": 0,
       "solution": {
         "en": "Use the starting slope 3, giving $1+0.2×3=1.6$.",
-        "ar": "استخدم الميل الابتدائي ٣ فتحصل على $1+0.2×3=1.6$."
+        "ar": "استخدم الميل الابتدائي ٣ فتحصل على $1+0.2×3=1.6$.",
+        "es": "Usa la pendiente inicial 3, que da $1+0.2×3=1.6$."
       }
     },
     {
@@ -327,15 +370,18 @@
       "items": [
         {
           "en": "Euler's method follows tangent lines in small steps.",
-          "ar": "طريقة أويلر تتبع المماسات بخطوات صغيرة."
+          "ar": "طريقة أويلر تتبع المماسات بخطوات صغيرة.",
+          "es": "El método de Euler sigue rectas tangentes en pasos pequeños."
         },
         {
           "en": "$y_{n+1} = y_n + h · f(x_n, y_n)$.",
-          "ar": "$y_{n+1} = y_n + h · f(x_n, y_n)$."
+          "ar": "$y_{n+1} = y_n + h · f(x_n, y_n)$.",
+          "es": "$y_{n+1} = y_n + h · f(x_n, y_n)$."
         },
         {
           "en": "Error shrinks roughly in proportion to the step size.",
-          "ar": "يصغر الخطأ تقريباً بالتناسب مع حجم الخطوة."
+          "ar": "يصغر الخطأ تقريباً بالتناسب مع حجم الخطوة.",
+          "es": "El error se reduce aproximadamente en proporción al tamaño del paso."
         }
       ]
     }
@@ -346,7 +392,8 @@
       "url": "https://www.geogebra.org/m/n46r2swb",
       "note": {
         "en": "change the step size and compare with the exact curve",
-        "ar": "غيّر حجم الخطوة وقارن بالمنحنى الدقيق"
+        "ar": "غيّر حجم الخطوة وقارن بالمنحنى الدقيق",
+        "es": "cambia el tamaño del paso y compara con la curva exacta"
       }
     },
     {
@@ -354,7 +401,8 @@
       "url": "https://openstax.org/books/calculus-volume-2/pages/4-2-direction-fields-and-numerical-methods",
       "note": {
         "en": "slope fields and Euler's method",
-        "ar": "حقول الميل وطريقة أويلر"
+        "ar": "حقول الميل وطريقة أويلر",
+        "es": "campos de pendientes y método de Euler"
       }
     },
     {
@@ -362,12 +410,14 @@
       "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Euler/",
       "note": {
         "en": "life and work",
-        "ar": "السيرة والأعمال"
+        "ar": "السيرة والأعمال",
+        "es": "vida y obra"
       }
     }
   ],
   "definition": {
     "en": "Euler’s method approximates a solution of a differential equation by taking small steps using the slope at the start of each step.",
-    "ar": "طريقة أويلر تقرّب حل معادلة تفاضلية بخطوات صغيرة، وتستخدم الميل عند بداية كل خطوة."
+    "ar": "طريقة أويلر تقرّب حل معادلة تفاضلية بخطوات صغيرة، وتستخدم الميل عند بداية كل خطوة.",
+    "es": "El método de Euler aproxima una solución de una ecuación diferencial con pasos pequeños que usan la pendiente al inicio de cada paso."
   }
 }

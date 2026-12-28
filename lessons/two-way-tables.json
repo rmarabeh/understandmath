@@ -11,16 +11,19 @@
   ],
   "title": {
     "en": "Two-way tables and conditional probability",
-    "ar": "الجداول الثنائية والاحتمال الشرطي"
+    "ar": "الجداول الثنائية والاحتمال الشرطي",
+    "es": "Tablas de doble entrada y probabilidad condicional"
   },
   "question": {
     "en": "How does the answer change when you know which group to look at?",
-    "ar": "كيف تتغير الإجابة عندما تعرف المجموعة التي عليك النظر إليها؟"
+    "ar": "كيف تتغير الإجابة عندما تعرف المجموعة التي عليك النظر إليها؟",
+    "es": "¿Cómo cambia la respuesta cuando sabes a qué grupo mirar?"
   },
   "objectives": [
     {
       "en": "Read cell and group totals and choose the denominator that matches the question.",
-      "ar": "اقرأ أعداد الخلايا ومجاميع المجموعات واختر المقام الذي يطابق السؤال."
+      "ar": "اقرأ أعداد الخلايا ومجاميع المجموعات واختر المقام الذي يطابق السؤال.",
+      "es": "Leer los totales de las celdas y de los grupos, y elegir el denominador que corresponde a la pregunta."
     }
   ],
   "blocks": [
@@ -28,11 +31,13 @@
       "t": "model",
       "title": {
         "en": "A museum survey",
-        "ar": "استطلاع في متحف"
+        "ar": "استطلاع في متحف",
+        "es": "Una encuesta en el museo"
       },
       "text": {
         "en": "The museum asks 40 visitors when they came and which activity they chose. Each person goes in one cell.",
-        "ar": "يسأل المتحف ٤٠ زائراً عن وقت حضورهم والنشاط الذي اختاروه. يوضع كل شخص في خلية واحدة."
+        "ar": "يسأل المتحف ٤٠ زائراً عن وقت حضورهم والنشاط الذي اختاروه. يوضع كل شخص في خلية واحدة.",
+        "es": "El museo pregunta a 40 visitantes cuándo fueron y qué actividad eligieron. Cada persona va en una sola celda."
       }
     },
     {
@@ -43,7 +48,8 @@
           "icon": "🏛️",
           "label": {
             "en": "Museum visitors",
-            "ar": "زوّار المتحف"
+            "ar": "زوّار المتحف",
+            "es": "Visitantes del museo"
           },
           "value": "40"
         },
@@ -51,7 +57,8 @@
           "icon": "🌅",
           "label": {
             "en": "Morning visitors",
-            "ar": "زوّار الصباح"
+            "ar": "زوّار الصباح",
+            "es": "Visitantes de la mañana"
           },
           "value": "20"
         },
@@ -59,14 +66,16 @@
           "icon": "🎨",
           "label": {
             "en": "Morning sketchers",
-            "ar": "اختاروا الرسم صباحاً"
+            "ar": "اختاروا الرسم صباحاً",
+            "es": "Dibujaron por la mañana"
           },
           "value": "12"
         }
       ],
       "caption": {
         "en": "Museum visitors (40), Morning visitors (20), Morning sketchers (12).",
-        "ar": "زوّار المتحف (40)، زوّار الصباح (20)، اختاروا الرسم صباحاً (12)."
+        "ar": "زوّار المتحف (40)، زوّار الصباح (20)، اختاروا الرسم صباحاً (12).",
+        "es": "Visitantes del museo (40), Visitantes de la mañana (20), Dibujaron por la mañana (12)."
       }
     },
     {
@@ -78,7 +87,8 @@
           "k": 12,
           "label": {
             "en": "All visitors",
-            "ar": "كل الزوّار"
+            "ar": "كل الزوّار",
+            "es": "Todos"
           }
         },
         {
@@ -86,13 +96,15 @@
           "k": 12,
           "label": {
             "en": "Morning visitors",
-            "ar": "زوّار الصباح"
+            "ar": "زوّار الصباح",
+            "es": "Mañana"
           }
         }
       ],
       "caption": {
         "en": "The coloured part is the same 12 morning visitors who chose sketching. The whole group changes from 40 visitors to 20.",
-        "ar": "يمثّل الجزء الملوّن زوّار الصباح الـ١٢ الذين اختاروا الرسم في الحالتين. يتغير مجموع المجموعة من ٤٠ زائراً إلى ٢٠."
+        "ar": "يمثّل الجزء الملوّن زوّار الصباح الـ١٢ الذين اختاروا الرسم في الحالتين. يتغير مجموع المجموعة من ٤٠ زائراً إلى ٢٠.",
+        "es": "La parte coloreada son los mismos 12 visitantes de la mañana que eligieron dibujo. El grupo completo cambia de 40 visitantes a 20."
       }
     },
     {
@@ -100,26 +112,31 @@
       "head": [
         {
           "en": "Visit time",
-          "ar": "وقت الزيارة"
+          "ar": "وقت الزيارة",
+          "es": "Momento de la visita"
         },
         {
           "en": "Sketching",
-          "ar": "الرسم"
+          "ar": "الرسم",
+          "es": "Dibujo"
         },
         {
           "en": "Puzzles",
-          "ar": "الألغاز"
+          "ar": "الألغاز",
+          "es": "Rompecabezas"
         },
         {
           "en": "Total",
-          "ar": "المجموع"
+          "ar": "المجموع",
+          "es": "Total"
         }
       ],
       "rows": [
         [
           {
             "en": "Morning",
-            "ar": "صباحاً"
+            "ar": "صباحاً",
+            "es": "Mañana"
           },
           "12",
           "8",
@@ -128,7 +145,8 @@
         [
           {
             "en": "Afternoon",
-            "ar": "بعد الظهر"
+            "ar": "بعد الظهر",
+            "es": "Tarde"
           },
           "6",
           "14",
@@ -137,7 +155,8 @@
         [
           {
             "en": "Total",
-            "ar": "المجموع"
+            "ar": "المجموع",
+            "es": "Total"
           },
           "18",
           "22",
@@ -149,33 +168,39 @@
       "t": "example",
       "title": {
         "en": "Same numerator, different groups",
-        "ar": "البسط نفسه ومجموعتان مختلفتان"
+        "ar": "البسط نفسه ومجموعتان مختلفتان",
+        "es": "El mismo numerador, grupos distintos"
       },
       "intro": {
         "en": "Choose one of the 40 museum visitors at random. Compare the chance of a morning visitor who chose sketching with the chance of sketching given a morning visit.",
-        "ar": "اختر زائراً عشوائياً من بين زوار المتحف الأربعين. قارن احتمال اختيار زائر حضر صباحاً واختار الرسم باحتمال اختيار الرسم بشرط الحضور صباحاً."
+        "ar": "اختر زائراً عشوائياً من بين زوار المتحف الأربعين. قارن احتمال اختيار زائر حضر صباحاً واختار الرسم باحتمال اختيار الرسم بشرط الحضور صباحاً.",
+        "es": "Elige al azar a uno de los 40 visitantes del museo. Compara la probabilidad de que sea un visitante de la mañana que eligió dibujo con la probabilidad de dibujo dado que fue por la mañana."
       },
       "figure": {
         "kind": "probability-tree",
         "start": {
           "en": "Visitor",
-          "ar": "زائر"
+          "ar": "زائر",
+          "es": "Visitante"
         },
         "stages": [
           {
             "en": "Visit time",
-            "ar": "وقت الزيارة"
+            "ar": "وقت الزيارة",
+            "es": "Momento de la visita"
           },
           {
             "en": "Activity",
-            "ar": "النشاط"
+            "ar": "النشاط",
+            "es": "Actividad"
           }
         ],
         "children": [
           {
             "label": {
               "en": "Morning",
-              "ar": "صباحاً"
+              "ar": "صباحاً",
+              "es": "Mañana"
             },
             "chance": [
               20,
@@ -185,7 +210,8 @@
               {
                 "label": {
                   "en": "Sketching",
-                  "ar": "الرسم"
+                  "ar": "الرسم",
+                  "es": "Dibujo"
                 },
                 "chance": [
                   12,
@@ -196,7 +222,8 @@
               {
                 "label": {
                   "en": "Puzzles",
-                  "ar": "الألغاز"
+                  "ar": "الألغاز",
+                  "es": "Rompecabezas"
                 },
                 "chance": [
                   8,
@@ -208,7 +235,8 @@
           {
             "label": {
               "en": "Afternoon",
-              "ar": "بعد الظهر"
+              "ar": "بعد الظهر",
+              "es": "Tarde"
             },
             "chance": [
               20,
@@ -218,7 +246,8 @@
               {
                 "label": {
                   "en": "Sketching",
-                  "ar": "الرسم"
+                  "ar": "الرسم",
+                  "es": "Dibujo"
                 },
                 "chance": [
                   6,
@@ -228,7 +257,8 @@
               {
                 "label": {
                   "en": "Puzzles",
-                  "ar": "الألغاز"
+                  "ar": "الألغاز",
+                  "es": "Rompecabezas"
                 },
                 "chance": [
                   14,
@@ -240,17 +270,20 @@
         ],
         "caption": {
           "en": "Start at the root for a joint probability. Given a morning visit, start at the morning node and read the sketching branch directly.",
-          "ar": "لإيجاد احتمال تحقق الحدثين، ابدأ من أول الشجرة. إذا عرفت أن الزيارة صباحية، فابدأ من عقدة الصباح واقرأ احتمال الرسم على الفرع مباشرة."
+          "ar": "لإيجاد احتمال تحقق الحدثين، ابدأ من أول الشجرة. إذا عرفت أن الزيارة صباحية، فابدأ من عقدة الصباح واقرأ احتمال الرسم على الفرع مباشرة.",
+          "es": "Para una probabilidad conjunta, empieza en la raíz. Si se sabe que la visita fue por la mañana, empieza en el nodo de la mañana y lee directamente la rama de dibujo."
         }
       },
       "steps": [
         {
           "en": "Choose from all 40 visitors. The chance of a morning visitor who chose sketching is $[[12|40]]=30%$.",
-          "ar": "اختر من بين الزوار الأربعين. احتمال اختيار زائر حضر صباحاً واختار الرسم هو $[[12|40]]=30%$."
+          "ar": "اختر من بين الزوار الأربعين. احتمال اختيار زائر حضر صباحاً واختار الرسم هو $[[12|40]]=30%$.",
+          "es": "Elige entre los 40 visitantes. La probabilidad de que sea un visitante de la mañana que eligió dibujo es $[[12|40]]=30%$."
         },
         {
           "en": "Now choose from only the 20 morning visitors. The chance of sketching is $[[12|20]]=60%$. The condition sets the denominator.",
-          "ar": "اختر الآن من بين زوار الصباح العشرين فقط. احتمال اختيار الرسم هو $[[12|20]]=60%$. الشرط هو الذي يحدّد المقام."
+          "ar": "اختر الآن من بين زوار الصباح العشرين فقط. احتمال اختيار الرسم هو $[[12|20]]=60%$. الشرط هو الذي يحدّد المقام.",
+          "es": "Ahora elige solo entre los 20 visitantes de la mañana. La probabilidad de dibujo es $[[12|20]]=60%$. La condición fija el denominador."
         }
       ]
     },
@@ -258,23 +291,27 @@
       "t": "why",
       "text": {
         "en": "A condition replaces the whole sample with one row or column. The cell count can stay the same while the denominator changes.",
-        "ar": "يستبدل الشرط العيّنة كلها بصف أو عمود واحد. قد يبقى عدد الخلية نفسه ويتغيّر المقام."
+        "ar": "يستبدل الشرط العيّنة كلها بصف أو عمود واحد. قد يبقى عدد الخلية نفسه ويتغيّر المقام.",
+        "es": "Una condición sustituye toda la muestra por una fila o una columna. El recuento de la celda puede ser el mismo mientras cambia el denominador."
       }
     },
     {
       "t": "example",
       "title": {
         "en": "Reverse the condition",
-        "ar": "اعكس الشرط"
+        "ar": "اعكس الشرط",
+        "es": "Invierte la condición"
       },
       "steps": [
         {
           "en": "In the museum table, 12 morning visitors chose sketching. Of 20 morning visitors, that is $12/20$.",
-          "ar": "في جدول المتحف، اختار ١٢ من زوار الصباح الرسم. من بين ٢٠ زائراً صباحياً تكون النسبة $12/20$."
+          "ar": "في جدول المتحف، اختار ١٢ من زوار الصباح الرسم. من بين ٢٠ زائراً صباحياً تكون النسبة $12/20$.",
+          "es": "En la tabla del museo, 12 visitantes de la mañana eligieron dibujo. De 20 visitantes de la mañana, son $12/20$."
         },
         {
           "en": "Of all 18 sketchers, the same 12 represent $12/18=2/3$.",
-          "ar": "من بين الرسّامين الثمانية عشر، يمثّل الأشخاص الاثنا عشر أنفسهم $12/18=2/3$."
+          "ar": "من بين الرسّامين الثمانية عشر، يمثّل الأشخاص الاثنا عشر أنفسهم $12/18=2/3$.",
+          "es": "De los 18 que dibujaron, los mismos 12 representan $12/18=2/3$."
         }
       ],
       "stepDiagram": true
@@ -284,7 +321,8 @@
       "kind": "bars",
       "caption": {
         "en": "In the table above, the same cell (12) belongs to a row of 20 and a column of 18. The highlighted count stays the same.",
-        "ar": "في الجدول أعلاه، الخانة نفسها (١٢) تنتمي إلى صف مجموعه ٢٠ وعمود مجموعه ١٨. يبقى العدد الملوّن ثابتًا."
+        "ar": "في الجدول أعلاه، الخانة نفسها (١٢) تنتمي إلى صف مجموعه ٢٠ وعمود مجموعه ١٨. يبقى العدد الملوّن ثابتًا.",
+        "es": "En la tabla anterior, la misma celda (12) pertenece a una fila de 20 y a una columna de 18. El recuento resaltado no cambia."
       },
       "rows": [
         {
@@ -292,7 +330,8 @@
           "k": 12,
           "label": {
             "en": "Morning · row",
-            "ar": "الصباح · الصف"
+            "ar": "الصباح · الصف",
+            "es": "Mañana · fila"
           }
         },
         {
@@ -300,7 +339,8 @@
           "k": 12,
           "label": {
             "en": "Sketching · column",
-            "ar": "الرسم · العمود"
+            "ar": "الرسم · العمود",
+            "es": "Dibujo · columna"
           }
         }
       ]
@@ -309,15 +349,18 @@
       "t": "mistake",
       "wrong": {
         "en": "Always divide by the grand total.",
-        "ar": "اقسم دائماً على المجموع الكلّي."
+        "ar": "اقسم دائماً على المجموع الكلّي.",
+        "es": "Siempre se divide entre el total general."
       },
       "right": {
         "en": "With a condition, divide by the size of the group named in that condition.",
-        "ar": "عند وجود شرط اقسم على حجم المجموعة التي يحددها الشرط."
+        "ar": "عند وجود شرط اقسم على حجم المجموعة التي يحددها الشرط.",
+        "es": "Con una condición, divide entre el tamaño del grupo que nombra esa condición."
       },
       "why": {
         "en": "A condition replaces the whole sample with one row or column. The cell count can stay the same while the denominator changes.",
-        "ar": "يستبدل الشرط العيّنة كلها بصف أو عمود واحد. قد يبقى عدد الخلية نفسه ويتغيّر المقام."
+        "ar": "يستبدل الشرط العيّنة كلها بصف أو عمود واحد. قد يبقى عدد الخلية نفسه ويتغيّر المقام.",
+        "es": "Una condición sustituye toda la muestra por una fila o una columna. El recuento de la celda puede ser el mismo mientras cambia el denominador."
       }
     },
     {
@@ -326,11 +369,13 @@
         {
           "title": {
             "en": "Compare choices within groups",
-            "ar": "قارن اختيارات المجموعات"
+            "ar": "قارن اختيارات المجموعات",
+            "es": "Compara elecciones dentro de los grupos"
           },
           "text": {
             "en": "A school uses a two-way table to compare club choices across year groups.",
-            "ar": "تستخدم مدرسة جدولاً ثنائياً لمقارنة اختيارات الأندية بحسب الصفوف."
+            "ar": "تستخدم مدرسة جدولاً ثنائياً لمقارنة اختيارات الأندية بحسب الصفوف.",
+            "es": "Una escuela usa una tabla de doble entrada para comparar las elecciones de clubes entre cursos."
           }
         }
       ]
@@ -339,14 +384,16 @@
       "t": "h",
       "text": {
         "en": "The surprising medical test",
-        "ar": "الفحص الطبي المفاجئ"
+        "ar": "الفحص الطبي المفاجئ",
+        "es": "La sorprendente prueba médica"
       }
     },
     {
       "t": "p",
       "text": {
         "en": "In a hypothetical group of 1,000, ten people have a condition. A test flags 9 of those ten and 89 of the other 990. Select just the positive tests.",
-        "ar": "في مجموعة افتراضية من ١٠٠٠ شخص، لدى عشرة منهم حالة معيّنة. يعطي الفحص نتيجةً إيجابية لـ٩ من العشرة ولـ٨٩ من الـ٩٩٠ الآخرين. اختر أصحاب النتائج الإيجابية فقط."
+        "ar": "في مجموعة افتراضية من ١٠٠٠ شخص، لدى عشرة منهم حالة معيّنة. يعطي الفحص نتيجةً إيجابية لـ٩ من العشرة ولـ٨٩ من الـ٩٩٠ الآخرين. اختر أصحاب النتائج الإيجابية فقط.",
+        "es": "En un grupo hipotético de 1000, diez personas tienen una enfermedad. Una prueba señala a 9 de esas diez y a 89 de las otras 990. Selecciona solo las pruebas positivas."
       }
     },
     {
@@ -357,13 +404,15 @@
       "t": "why",
       "text": {
         "en": "There are $9+89=98$ positive tests, of which only 9 are from people with the condition. The probability within the positive group is about 9.2%.",
-        "ar": "عدد النتائج الإيجابية $9+89=98$، منها ٩ فقط لأشخاص لديهم الحالة. الاحتمال داخل مجموعة النتائج الإيجابية نحو ٩٫٢٪."
+        "ar": "عدد النتائج الإيجابية $9+89=98$، منها ٩ فقط لأشخاص لديهم الحالة. الاحتمال داخل مجموعة النتائج الإيجابية نحو ٩٫٢٪.",
+        "es": "Hay $9+89=98$ pruebas positivas, de las cuales solo 9 son de personas con la enfermedad. La probabilidad dentro del grupo positivo es de aproximadamente 9.2%."
       }
     },
     {
       "q": {
         "en": "Suppose 500 of the 1,000 have the condition. At a 90% true-positive rate and 9% false-positive rate, approximately what percentage of the positive results come from people with the condition? Round to a whole percent.",
-        "ar": "افترض أن الحالة موجودة لدى ٥٠٠ من الألف. إذا كان معدّل النتيجة الإيجابية الصحيحة ٩٠٪ والإيجابية الخاطئة ٩٪، فما نسبة من لديهم الحالة بين أصحاب النتائج الإيجابية؟ قرّب إلى أقرب نسبة مئوية صحيحة."
+        "ar": "افترض أن الحالة موجودة لدى ٥٠٠ من الألف. إذا كان معدّل النتيجة الإيجابية الصحيحة ٩٠٪ والإيجابية الخاطئة ٩٪، فما نسبة من لديهم الحالة بين أصحاب النتائج الإيجابية؟ قرّب إلى أقرب نسبة مئوية صحيحة.",
+        "es": "Supón que 500 de las 1000 tienen la enfermedad. Con una tasa de verdaderos positivos del 90% y de falsos positivos del 9%, ¿qué porcentaje aproximado de los resultados positivos corresponde a personas con la enfermedad? Redondea a un porcentaje entero."
       },
       "inlinePractice": true,
       "t": "num",
@@ -371,7 +420,8 @@
       "tol": 0,
       "solution": {
         "en": "There are 450 true positives out of $450+45=495$ positives, about 91%.",
-        "ar": "هناك ٤٥٠ نتيجة إيجابية صحيحة من مجموع $450+45=495$ نتيجة إيجابية، أي نحو ٩١٪."
+        "ar": "هناك ٤٥٠ نتيجة إيجابية صحيحة من مجموع $450+45=495$ نتيجة إيجابية، أي نحو ٩١٪.",
+        "es": "Hay 450 verdaderos positivos de $450+45=495$ positivos, aproximadamente un 91%."
       },
       "answerUnit": "percent"
     },
@@ -379,7 +429,8 @@
       "t": "mcq",
       "q": {
         "en": "Given that a visitor chose puzzles, what fraction came in the afternoon?",
-        "ar": "إذا عرفت أن زائراً اختار الألغاز، فما الكسر الذي يمثّل من حضر بعد الظهر؟"
+        "ar": "إذا عرفت أن زائراً اختار الألغاز، فما الكسر الذي يمثّل من حضر بعد الظهر؟",
+        "es": "Dado que un visitante eligió rompecabezas, ¿qué fracción fue por la tarde?"
       },
       "options": [
         "$[[14|22]]$",
@@ -390,18 +441,21 @@
       "answer": 0,
       "explain": {
         "en": "Use the puzzles column. There are 22 puzzle visitors, of whom 14 came in the afternoon.",
-        "ar": "استخدم عمود الألغاز. هناك ٢٢ زائراً اختاروا الألغاز، منهم ١٤ حضروا بعد الظهر."
+        "ar": "استخدم عمود الألغاز. هناك ٢٢ زائراً اختاروا الألغاز، منهم ١٤ حضروا بعد الظهر.",
+        "es": "Usa la columna de rompecabezas. Hay 22 visitantes que los eligieron, de los cuales 14 fueron por la tarde."
       }
     },
     {
       "t": "mcq",
       "q": {
         "en": "Which denominator answers “afternoon, given puzzles”?",
-        "ar": "ما المقام في سؤال «بعد الظهر، بشرط اختيار الألغاز»؟"
+        "ar": "ما المقام في سؤال «بعد الظهر، بشرط اختيار الألغاز»؟",
+        "es": "¿Qué denominador responde a «por la tarde, dado que eligió rompecabezas»?"
       },
       "explain": {
         "en": "Restrict the group to the 22 puzzle visitors.",
-        "ar": "احصر المجموعة في الزوار الـ٢٢ الذين اختاروا الألغاز."
+        "ar": "احصر المجموعة في الزوار الـ٢٢ الذين اختاروا الألغاز.",
+        "es": "Limita el grupo a los 22 visitantes que eligieron rompecabezas."
       },
       "options": [
         "22",
@@ -414,12 +468,14 @@
       "t": "num",
       "q": {
         "en": "What percentage of morning visitors chose puzzles?",
-        "ar": "ما نسبة زوّار الصباح الذين اختاروا الألغاز؟ اكتبها بالمئة."
+        "ar": "ما نسبة زوّار الصباح الذين اختاروا الألغاز؟ اكتبها بالمئة.",
+        "es": "¿Qué porcentaje de los visitantes de la mañana eligió rompecabezas?"
       },
       "answer": 40,
       "solution": {
         "en": "$8/20=0.4=40%$.",
-        "ar": "$8/20=0.4=40%$."
+        "ar": "$8/20=0.4=40%$.",
+        "es": "$8/20=0.4=40%$."
       },
       "tol": 0,
       "answerUnit": "percent"
@@ -429,11 +485,13 @@
       "items": [
         {
           "en": "A condition replaces the whole sample with one row or column. The cell count can stay the same while the denominator changes.",
-          "ar": "يستبدل الشرط العيّنة كلها بصف أو عمود واحد. قد يبقى عدد الخلية نفسه ويتغيّر المقام."
+          "ar": "يستبدل الشرط العيّنة كلها بصف أو عمود واحد. قد يبقى عدد الخلية نفسه ويتغيّر المقام.",
+          "es": "Una condición sustituye toda la muestra por una fila o una columna. El recuento de la celda puede ser el mismo mientras cambia el denominador."
         },
         {
           "en": "With a condition, divide by the size of the group named in that condition.",
-          "ar": "عند وجود شرط اقسم على حجم المجموعة التي يحددها الشرط."
+          "ar": "عند وجود شرط اقسم على حجم المجموعة التي يحددها الشرط.",
+          "es": "Con una condición, divide entre el tamaño del grupo que nombra esa condición."
         }
       ]
     }
@@ -444,12 +502,14 @@
       "url": "https://www.ixl.com/math/grade-8/create-and-interpret-two-way-frequency-tables",
       "note": {
         "en": "Read and build two-way tables",
-        "ar": "قراءة الجداول الثنائية وبناؤها"
+        "ar": "قراءة الجداول الثنائية وبناؤها",
+        "es": "Lectura y construcción de tablas de doble entrada"
       }
     }
   ],
   "definition": {
     "en": "A two-way table classifies the same observations in two ways. Each cell counts the observations that fit both its row and its column.",
-    "ar": "الجدول الثنائي يصنّف المشاهدات نفسها وفق صفتين. وتعدّ كل خلية المشاهدات التي تنتمي إلى صفّها وعمودها معاً."
+    "ar": "الجدول الثنائي يصنّف المشاهدات نفسها وفق صفتين. وتعدّ كل خلية المشاهدات التي تنتمي إلى صفّها وعمودها معاً.",
+    "es": "Una tabla de doble entrada clasifica las mismas observaciones de dos maneras. Cada celda cuenta las observaciones que corresponden a la vez a su fila y a su columna."
   }
 }

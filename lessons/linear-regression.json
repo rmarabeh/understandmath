@@ -3,11 +3,13 @@
   "topic": 6,
   "title": {
     "en": "Correlation and linear regression",
-    "ar": "الارتباط والانحدار الخطي"
+    "ar": "الارتباط والانحدار الخطي",
+    "es": "Correlación y regresión lineal"
   },
   "question": {
     "en": "What can a line tell us about a cloud of points?",
-    "ar": "ماذا يخبرنا مستقيم عن سحابة نقاط؟"
+    "ar": "ماذا يخبرنا مستقيم عن سحابة نقاط؟",
+    "es": "¿Qué puede decirnos una recta sobre una nube de puntos?"
   },
   "prereq": [
     "data-visualization",
@@ -23,11 +25,13 @@
   "objectives": [
     {
       "en": "Correlation measures the direction and strength of a linear association. A least-squares regression line minimizes the sum of squared vertical residuals, where a residual is observed minus predicted.",
-      "ar": "يقيس الارتباط اتجاه العلاقة الخطية وقوّتها. ويقلّل مستقيم المربّعات الصغرى مجموع مربّعات البواقي الرأسية، حيث الباقي هو القيمة المرصودة مطروحاً منها التوقّع."
+      "ar": "يقيس الارتباط اتجاه العلاقة الخطية وقوّتها. ويقلّل مستقيم المربّعات الصغرى مجموع مربّعات البواقي الرأسية، حيث الباقي هو القيمة المرصودة مطروحاً منها التوقّع.",
+      "es": "La correlación mide la dirección y la fuerza de una asociación lineal. Una recta de regresión de mínimos cuadrados minimiza la suma de los cuadrados de los residuos verticales, donde un residuo es el valor observado menos el predicho."
     },
     {
       "en": "Use a fitted line within the observed range and inspect the residuals. Extrapolation beyond that range requires additional assumptions.",
-      "ar": "استخدم خط الملاءمة داخل نطاق المشاهدات وافحص البواقي. ويتطلّب التمديد خارج هذا النطاق افتراضات إضافية."
+      "ar": "استخدم خط الملاءمة داخل نطاق المشاهدات وافحص البواقي. ويتطلّب التمديد خارج هذا النطاق افتراضات إضافية.",
+      "es": "Usa una recta ajustada dentro del rango observado y examina los residuos. Extrapolar más allá de ese rango exige supuestos adicionales."
     }
   ],
   "blocks": [
@@ -35,11 +39,13 @@
       "t": "model",
       "title": {
         "en": "Predict a plant height",
-        "ar": "توقّع ارتفاع نبات"
+        "ar": "توقّع ارتفاع نبات",
+        "es": "Predecir la altura de una planta"
       },
       "text": {
         "en": "Three observations of a plant are (1,3), (2,4), and (3,8), where x is week and y is height in centimetres. A fitted line summarizes the trend.",
-        "ar": "لدينا ثلاثة قياسات لنبات: (1,3) و(2,4) و(3,8)، حيث x الأسبوع وy الارتفاع بالسنتيمتر. يلخّص خط الملاءمة الاتجاه."
+        "ar": "لدينا ثلاثة قياسات لنبات: (1,3) و(2,4) و(3,8)، حيث x الأسبوع وy الارتفاع بالسنتيمتر. يلخّص خط الملاءمة الاتجاه.",
+        "es": "Tres observaciones de una planta son (1,3), (2,4) y (3,8), donde x es la semana e y la altura en centímetros. Una recta ajustada resume la tendencia."
       }
     },
     {
@@ -78,53 +84,62 @@
       ],
       "caption": {
         "en": "The line summarizes the direction. Vertical distances to the observations are residuals.",
-        "ar": "يلخّص الخط اتجاه التغيّر. المسافات الرأسية بينه وبين المشاهدات هي مقادير البواقي."
+        "ar": "يلخّص الخط اتجاه التغيّر. المسافات الرأسية بينه وبين المشاهدات هي مقادير البواقي.",
+        "es": "La recta resume la dirección. Las distancias verticales a las observaciones son los residuos."
       }
     },
     {
       "t": "def",
       "text": {
         "en": "Correlation measures the direction and strength of a linear association. A least-squares regression line minimizes the sum of squared vertical residuals, where a residual is observed minus predicted.",
-        "ar": "يقيس الارتباط اتجاه العلاقة الخطية وقوّتها. ويقلّل مستقيم المربّعات الصغرى مجموع مربّعات البواقي الرأسية، حيث الباقي هو القيمة المرصودة مطروحاً منها التوقّع."
+        "ar": "يقيس الارتباط اتجاه العلاقة الخطية وقوّتها. ويقلّل مستقيم المربّعات الصغرى مجموع مربّعات البواقي الرأسية، حيث الباقي هو القيمة المرصودة مطروحاً منها التوقّع.",
+        "es": "La correlación mide la dirección y la fuerza de una asociación lineal. Una recta de regresión de mínimos cuadrados minimiza la suma de los cuadrados de los residuos verticales, donde un residuo es el valor observado menos el predicho."
       }
     },
     {
       "t": "why",
       "text": {
         "en": "Squaring gives a nonnegative penalty and penalizes large misses more heavily. The fitted line passes through the point made from the two sample means.",
-        "ar": "يعطي التربيع مقداراً غير سالب ويزيد أثر الأخطاء الكبيرة. يمرّ خط الملاءمة بالنقطة التي إحداثياها متوسطا المتغيّرين في العيّنة."
+        "ar": "يعطي التربيع مقداراً غير سالب ويزيد أثر الأخطاء الكبيرة. يمرّ خط الملاءمة بالنقطة التي إحداثياها متوسطا المتغيّرين في العيّنة.",
+        "es": "Elevar al cuadrado da una penalización no negativa y castiga más los errores grandes. La recta ajustada pasa por el punto formado por las dos medias muestrales."
       }
     },
     {
       "t": "example",
       "title": {
         "en": "Get the least-squares slope",
-        "ar": "أوجد ميل المربّعات الصغرى"
+        "ar": "أوجد ميل المربّعات الصغرى",
+        "es": "Obtén la pendiente de mínimos cuadrados"
       },
       "steps": [
         {
           "en": "The means are $x̄=(1+2+3)/3=2$ and $ȳ=(3+4+8)/3=5$.",
-          "ar": "المتوسطان هما $x̄=(1+2+3)/3=2$ و$ȳ=(3+4+8)/3=5$."
+          "ar": "المتوسطان هما $x̄=(1+2+3)/3=2$ و$ȳ=(3+4+8)/3=5$.",
+          "es": "Las medias son $x̄=(1+2+3)/3=2$ y $ȳ=(3+4+8)/3=5$."
         },
         {
           "en": "The sums of the deviation products and squared x-deviations are $2+0+3=5$ and $1+0+1=2$.",
-          "ar": "مجموع جداءات الانحرافات $2+0+3=5$، ومجموع مربعات انحرافات $x$ هو $1+0+1=2$."
+          "ar": "مجموع جداءات الانحرافات $2+0+3=5$، ومجموع مربعات انحرافات $x$ هو $1+0+1=2$.",
+          "es": "Las sumas de los productos de las desviaciones y de los cuadrados de las desviaciones de x son $2+0+3=5$ y $1+0+1=2$."
         },
         {
           "en": "The slope is $b=5÷2=2.5$. The intercept is $a=5−2.5×2=0$, so $ŷ=2.5x$.",
-          "ar": "الميل $b=5÷2=2.5$، والمقطع $a=5−2.5×2=0$، إذن معادلة خط الانحدار $ŷ=2.5x$."
+          "ar": "الميل $b=5÷2=2.5$، والمقطع $a=5−2.5×2=0$، إذن معادلة خط الانحدار $ŷ=2.5x$.",
+          "es": "La pendiente es $b=5÷2=2.5$. La ordenada al origen es $a=5−2.5×2=0$, así que $ŷ=2.5x$."
         }
       ],
       "stepDiagram": true,
       "intro": {
         "en": "Plant heights in weeks 1, 2 and 3 were 3, 4 and 8 cm. Find the least-squares line.",
-        "ar": "في الأسابيع ١ و٢ و٣ كان طول النبات ٣ و٤ و٨ سم. أوجد خط المربعات الصغرى."
+        "ar": "في الأسابيع ١ و٢ و٣ كان طول النبات ٣ و٤ و٨ سم. أوجد خط المربعات الصغرى.",
+        "es": "La altura de una planta en las semanas 1, 2 y 3 fue de 3, 4 y 8 cm. Halla la recta de mínimos cuadrados."
       },
       "table": {
         "head": [
           {
             "en": "Week",
-            "ar": "الأسبوع"
+            "ar": "الأسبوع",
+            "es": "Semana"
           },
           "1",
           "2",
@@ -146,7 +161,8 @@
           [
             {
               "en": "Product",
-              "ar": "الجداء"
+              "ar": "الجداء",
+              "es": "Producto"
             },
             "2",
             "0",
@@ -165,16 +181,19 @@
       "t": "example",
       "title": {
         "en": "Read the residual at week 2",
-        "ar": "اقرأ الباقي عند الأسبوع ٢"
+        "ar": "اقرأ الباقي عند الأسبوع ٢",
+        "es": "Lee el residuo en la semana 2"
       },
       "steps": [
         {
           "en": "The line predicts $2.5×2=5$ cm.",
-          "ar": "يتوقّع الخط $2.5×2=5$ سم."
+          "ar": "يتوقّع الخط $2.5×2=5$ سم.",
+          "es": "La recta predice $2.5×2=5$ cm."
         },
         {
           "en": "The observation is 4, so the residual is $4−5=−1$ cm.",
-          "ar": "المشاهدة ٤، فالباقي $4−5=−1$ سم."
+          "ar": "المشاهدة ٤، فالباقي $4−5=−1$ سم.",
+          "es": "La observación es 4, así que el residuo es $4−5=−1$ cm."
         }
       ],
       "stepDiagram": true
@@ -183,15 +202,18 @@
       "t": "mistake",
       "wrong": {
         "en": "A strong correlation establishes a cause.",
-        "ar": "الارتباط القوي يثبت السببية."
+        "ar": "الارتباط القوي يثبت السببية.",
+        "es": "Una correlación fuerte demuestra una causa."
       },
       "right": {
         "en": "Correlation describes an association. A causal conclusion needs a design or additional evidence that addresses other explanations.",
-        "ar": "يصف الارتباط علاقة. ويحتاج الاستنتاج السببي إلى تصميم أو دليل إضافي يتناول التفسيرات الأخرى."
+        "ar": "يصف الارتباط علاقة. ويحتاج الاستنتاج السببي إلى تصميم أو دليل إضافي يتناول التفسيرات الأخرى.",
+        "es": "La correlación describe una asociación. Una conclusión causal necesita un diseño o evidencia adicional que aborde otras explicaciones."
       },
       "why": {
         "en": "Squaring gives a nonnegative penalty and penalizes large misses more heavily. The fitted line passes through the point made from the two sample means.",
-        "ar": "يعطي التربيع مقداراً غير سالب ويزيد أثر الأخطاء الكبيرة. يمرّ خط الملاءمة بالنقطة التي إحداثياها متوسطا المتغيّرين في العيّنة."
+        "ar": "يعطي التربيع مقداراً غير سالب ويزيد أثر الأخطاء الكبيرة. يمرّ خط الملاءمة بالنقطة التي إحداثياها متوسطا المتغيّرين في العيّنة.",
+        "es": "Elevar al cuadrado da una penalización no negativa y castiga más los errores grandes. La recta ajustada pasa por el punto formado por las dos medias muestrales."
       }
     },
     {
@@ -200,11 +222,13 @@
         {
           "title": {
             "en": "Prediction",
-            "ar": "التنبّؤ"
+            "ar": "التنبّؤ",
+            "es": "Predicción"
           },
           "text": {
             "en": "Use a fitted line within the observed range and inspect the residuals. Extrapolation beyond that range requires additional assumptions.",
-            "ar": "استخدم خط الملاءمة داخل نطاق المشاهدات وافحص البواقي. ويتطلّب التمديد خارج هذا النطاق افتراضات إضافية."
+            "ar": "استخدم خط الملاءمة داخل نطاق المشاهدات وافحص البواقي. ويتطلّب التمديد خارج هذا النطاق افتراضات إضافية.",
+            "es": "Usa una recta ajustada dentro del rango observado y examina los residuos. Extrapolar más allá de ese rango exige supuestos adicionales."
           }
         }
       ]
@@ -213,12 +237,14 @@
       "t": "num",
       "q": {
         "en": "What height does the fitted line predict at week 3?",
-        "ar": "ما الارتفاع الذي يتوقّعه الخط عند الأسبوع ٣؟"
+        "ar": "ما الارتفاع الذي يتوقّعه الخط عند الأسبوع ٣؟",
+        "es": "¿Qué altura predice la recta ajustada en la semana 3?"
       },
       "answer": 7.5,
       "solution": {
         "en": "$2.5×3=7.5$.",
-        "ar": "$2.5×3=7.5$."
+        "ar": "$2.5×3=7.5$.",
+        "es": "$2.5×3=7.5$."
       },
       "tol": 0
     },
@@ -226,12 +252,14 @@
       "t": "num",
       "q": {
         "en": "What is the residual for the observation (3,8)?",
-        "ar": "ما الباقي للمشاهدة (3,8)؟"
+        "ar": "ما الباقي للمشاهدة (3,8)؟",
+        "es": "¿Cuál es el residuo de la observación (3,8)?"
       },
       "answer": 0.5,
       "solution": {
         "en": "$8−7.5=0.5$.",
-        "ar": "$8−7.5=0.5$."
+        "ar": "$8−7.5=0.5$.",
+        "es": "$8−7.5=0.5$."
       },
       "tol": 0
     },
@@ -239,24 +267,29 @@
       "t": "mcq",
       "q": {
         "en": "Which quantity measures a point’s prediction error?",
-        "ar": "أي مقدار يقيس خطأ التوقّع لنقطة؟"
+        "ar": "أي مقدار يقيس خطأ التوقّع لنقطة؟",
+        "es": "¿Qué cantidad mide el error de predicción de un punto?"
       },
       "explain": {
         "en": "A vertical residual subtracts predicted from observed height.",
-        "ar": "الباقي الرأسي هو الارتفاع المرصود مطروحاً منه الارتفاع المتوقع."
+        "ar": "الباقي الرأسي هو الارتفاع المرصود مطروحاً منه الارتفاع المتوقع.",
+        "es": "Un residuo vertical es la altura observada menos la predicha."
       },
       "options": [
         {
           "en": "Residual",
-          "ar": "الباقي"
+          "ar": "الباقي",
+          "es": "Residuo"
         },
         {
           "en": "x-coordinate",
-          "ar": "الإحداثي السيني"
+          "ar": "الإحداثي السيني",
+          "es": "Coordenada x"
         },
         {
           "en": "Slope of the entire line",
-          "ar": "ميل الخط كلّه"
+          "ar": "ميل الخط كلّه",
+          "es": "Pendiente de toda la recta"
         }
       ],
       "answer": 0
@@ -266,11 +299,13 @@
       "items": [
         {
           "en": "Correlation measures the direction and strength of a linear association. A least-squares regression line minimizes the sum of squared vertical residuals, where a residual is observed minus predicted.",
-          "ar": "يقيس الارتباط اتجاه العلاقة الخطية وقوّتها. ويقلّل مستقيم المربّعات الصغرى مجموع مربّعات البواقي الرأسية، حيث الباقي هو القيمة المرصودة مطروحاً منها التوقّع."
+          "ar": "يقيس الارتباط اتجاه العلاقة الخطية وقوّتها. ويقلّل مستقيم المربّعات الصغرى مجموع مربّعات البواقي الرأسية، حيث الباقي هو القيمة المرصودة مطروحاً منها التوقّع.",
+          "es": "La correlación mide la dirección y la fuerza de una asociación lineal. Una recta de regresión de mínimos cuadrados minimiza la suma de los cuadrados de los residuos verticales, donde un residuo es el valor observado menos el predicho."
         },
         {
           "en": "Correlation describes an association. A causal conclusion needs a design or additional evidence that addresses other explanations.",
-          "ar": "يصف الارتباط علاقة. ويحتاج الاستنتاج السببي إلى تصميم أو دليل إضافي يتناول التفسيرات الأخرى."
+          "ar": "يصف الارتباط علاقة. ويحتاج الاستنتاج السببي إلى تصميم أو دليل إضافي يتناول التفسيرات الأخرى.",
+          "es": "La correlación describe una asociación. Una conclusión causal necesita un diseño o evidencia adicional que aborde otras explicaciones."
         }
       ]
     }
@@ -283,6 +318,7 @@
   ],
   "definition": {
     "en": "Correlation measures the direction and strength of a linear association. A least-squares regression line minimizes the sum of squared vertical residuals, where a residual is observed minus predicted.",
-    "ar": "يقيس الارتباط اتجاه العلاقة الخطية وقوّتها. ويقلّل مستقيم المربّعات الصغرى مجموع مربّعات البواقي الرأسية، حيث الباقي هو القيمة المرصودة مطروحاً منها التوقّع."
+    "ar": "يقيس الارتباط اتجاه العلاقة الخطية وقوّتها. ويقلّل مستقيم المربّعات الصغرى مجموع مربّعات البواقي الرأسية، حيث الباقي هو القيمة المرصودة مطروحاً منها التوقّع.",
+    "es": "La correlación mide la dirección y la fuerza de una asociación lineal. Una recta de regresión de mínimos cuadrados minimiza la suma de los cuadrados de los residuos verticales, donde un residuo es el valor observado menos el predicho."
   }
 }

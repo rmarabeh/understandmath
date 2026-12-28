@@ -12,24 +12,29 @@
   ],
   "title": {
     "en": "Absolute value equations",
-    "ar": "معادلات القيمة المطلقة"
+    "ar": "معادلات القيمة المطلقة",
+    "es": "Ecuaciones con valor absoluto"
   },
   "question": {
     "en": "Which numbers are exactly 3 units from 2? Why do absolute value equations usually have two answers, sometimes one, and sometimes none?",
-    "ar": "ما الأعداد التي تبعد 3 وحدات تماماً عن 2؟ ولماذا يكون لمعادلات القيمة المطلقة عادةً حلّان، وأحياناً حل واحد، وأحياناً لا حل؟"
+    "ar": "ما الأعداد التي تبعد 3 وحدات تماماً عن 2؟ ولماذا يكون لمعادلات القيمة المطلقة عادةً حلّان، وأحياناً حل واحد، وأحياناً لا حل؟",
+    "es": "¿Qué números están exactamente a 3 unidades de 2? ¿Por qué las ecuaciones con valor absoluto suelen tener dos respuestas, a veces una y a veces ninguna?"
   },
   "objectives": [
     {
       "en": "Read |x − h| = r as \"x is exactly r units from h\".",
-      "ar": "قراءة |x − h| = r على أنها «x يبعد r وحدة تماماً عن h»."
+      "ar": "قراءة |x − h| = r على أنها «x يبعد r وحدة تماماً عن h».",
+      "es": "Leer |x − h| = r como «x está exactamente a r unidades de h»."
     },
     {
       "en": "Solve by splitting into two linear equations.",
-      "ar": "الحل بالتقسيم إلى معادلتين خطيتين."
+      "ar": "الحل بالتقسيم إلى معادلتين خطيتين.",
+      "es": "Resolver separando en dos ecuaciones lineales."
     },
     {
       "en": "Explain why r < 0 gives no solution and r = 0 gives one.",
-      "ar": "تفسير لماذا لا يوجد حل عندما r < 0، ولماذا يوجد حل واحد عندما r = 0."
+      "ar": "تفسير لماذا لا يوجد حل عندما r < 0، ولماذا يوجد حل واحد عندما r = 0.",
+      "es": "Explicar por qué r < 0 no da ninguna solución y r = 0 da una."
     }
   ],
   "blocks": [
@@ -37,18 +42,21 @@
       "t": "h",
       "text": {
         "en": "Start with a real situation",
-        "ar": "لنبدأ بموقف من الواقع"
+        "ar": "لنبدأ بموقف من الواقع",
+        "es": "Empieza con una situación real"
       }
     },
     {
       "t": "model",
       "title": {
         "en": "Meeting at the bus stop",
-        "ar": "اللقاء عند موقف الحافلات"
+        "ar": "اللقاء عند موقف الحافلات",
+        "es": "Encontrarse en la parada del autobús"
       },
       "text": {
         "en": "A straight road has a bus stop at the 2 km mark. A friend says: \"I'm exactly 3 km from the bus stop.\" Where could they be? They could be 3 km ahead, at the **5 km** mark, or 3 km behind, at the **−1 km** mark. Writing the friend's position as $x$, this is the equation $|x − 2| = 3$.",
-        "ar": "على طريق مستقيم موقف حافلات عند علامة 2 كم. يقول صديق: «أنا على بعد 3 كم تماماً من الموقف». أين يمكن أن يكون؟ قد يكون متقدماً 3 كم، عند علامة **5 كم**، أو متأخراً 3 كم، عند علامة **−1 كم**. وإذا رمزنا لموقع الصديق بـ $x$، فهذه هي المعادلة $|x − 2| = 3$."
+        "ar": "على طريق مستقيم موقف حافلات عند علامة 2 كم. يقول صديق: «أنا على بعد 3 كم تماماً من الموقف». أين يمكن أن يكون؟ قد يكون متقدماً 3 كم، عند علامة **5 كم**، أو متأخراً 3 كم، عند علامة **−1 كم**. وإذا رمزنا لموقع الصديق بـ $x$، فهذه هي المعادلة $|x − 2| = 3$.",
+        "es": "En una carretera recta hay una parada de autobús en el km 2. Una amiga dice: «Estoy exactamente a 3 km de la parada». ¿Dónde puede estar? Puede estar 3 km más adelante, en el **km 5**, o 3 km más atrás, en el **km −1**. Si llamamos $x$ a su posición, esta es la ecuación $|x − 2| = 3$."
       }
     },
     {
@@ -59,7 +67,8 @@
           "icon": "🚶",
           "label": {
             "en": "Three kilometres before",
-            "ar": "قبلها بثلاثة كيلومترات"
+            "ar": "قبلها بثلاثة كيلومترات",
+            "es": "Tres kilómetros antes"
           },
           "value": "−1 km"
         },
@@ -67,7 +76,8 @@
           "icon": "🚏",
           "label": {
             "en": "Bus stop",
-            "ar": "محطة الحافلة"
+            "ar": "محطة الحافلة",
+            "es": "Parada del autobús"
           },
           "value": "2 km"
         },
@@ -75,14 +85,16 @@
           "icon": "🚶",
           "label": {
             "en": "Three kilometres after",
-            "ar": "بعدها بثلاثة كيلومترات"
+            "ar": "بعدها بثلاثة كيلومترات",
+            "es": "Tres kilómetros después"
           },
           "value": "5 km"
         }
       ],
       "caption": {
         "en": "Three kilometres before (−1 km), Bus stop (2 km), Three kilometres after (5 km).",
-        "ar": "قبلها بثلاثة كيلومترات (−1 km)، محطة الحافلة (2 km)، بعدها بثلاثة كيلومترات (5 km)."
+        "ar": "قبلها بثلاثة كيلومترات (−1 km)، محطة الحافلة (2 km)، بعدها بثلاثة كيلومترات (5 km).",
+        "es": "Tres kilómetros antes (−1 km), Parada del autobús (2 km), Tres kilómetros después (5 km)."
       }
     },
     {
@@ -110,7 +122,8 @@
           "v": 2,
           "label": {
             "en": "stop",
-            "ar": "الموقف"
+            "ar": "الموقف",
+            "es": "parada"
           },
           "color": "#4f46e5"
         },
@@ -127,7 +140,8 @@
       ],
       "caption": {
         "en": "Walk 3 units left and 3 units right from the centre 2.",
-        "ar": "امشِ 3 وحدات يساراً و3 وحدات يميناً من المركز 2."
+        "ar": "امشِ 3 وحدات يساراً و3 وحدات يميناً من المركز 2.",
+        "es": "Camina 3 unidades a la izquierda y 3 a la derecha desde el centro, 2."
       }
     },
     {
@@ -135,7 +149,8 @@
       "head": [
         {
           "en": "Position x",
-          "ar": "الموقع x"
+          "ar": "الموقع x",
+          "es": "Posición x"
         },
         "−2",
         "−1",
@@ -149,7 +164,8 @@
         [
           {
             "en": "Distance from the stop, |x − 2|",
-            "ar": "البعد عن الموقف |x − 2|"
+            "ar": "البعد عن الموقف |x − 2|",
+            "es": "Distancia a la parada, |x − 2|"
           },
           "4",
           "**3**",
@@ -162,7 +178,8 @@
       ],
       "caption": {
         "en": "Exactly two positions are 3 km away: one on each side.",
-        "ar": "موقعان فقط يبعدان 3 كم: واحد في كل جهة."
+        "ar": "موقعان فقط يبعدان 3 كم: واحد في كل جهة.",
+        "es": "Exactamente dos posiciones están a 3 km: una a cada lado."
       }
     },
     {
@@ -173,25 +190,32 @@
       "t": "key",
       "text": {
         "en": "$|x − h| = r$ means \"x is exactly r units from h\": go r to the left and r to the right.",
-        "ar": "$|x − h| = r$ تعني «x يبعد r وحدة تماماً عن h»: تحرّك r إلى اليسار و r إلى اليمين."
+        "ar": "$|x − h| = r$ تعني «x يبعد r وحدة تماماً عن h»: تحرّك r إلى اليسار و r إلى اليمين.",
+        "es": "$|x − h| = r$ significa «x está exactamente a r unidades de h»: ve r a la izquierda y r a la derecha."
       }
     },
     {
       "t": "def",
       "text": {
         "en": "To solve $|A| = r$ where $r > 0$, the inside $A$ must be $r$ or $−r$ (the two numbers whose distance from 0 is $r$). So solve $A = r$ **or** $A = −r$. If $r = 0$, then $A = 0$ (one solution). If $r < 0$, there is **no solution**.",
-        "ar": "لحل $|A| = r$ حيث $r > 0$، يجب أن يكون ما بالداخل $A$ إما $r$ أو $−r$ (العددان اللذان يبعدان $r$ عن الصفر). إذن حُلّ $A = r$ **أو** $A = −r$. وإذا كان $r = 0$ فإن $A = 0$ (حل واحد). وإذا كان $r < 0$ فلا يوجد **أي حل**."
+        "ar": "لحل $|A| = r$ حيث $r > 0$، يجب أن يكون ما بالداخل $A$ إما $r$ أو $−r$ (العددان اللذان يبعدان $r$ عن الصفر). إذن حُلّ $A = r$ **أو** $A = −r$. وإذا كان $r = 0$ فإن $A = 0$ (حل واحد). وإذا كان $r < 0$ فلا يوجد **أي حل**.",
+        "es": "Para resolver $|A| = r$ con $r > 0$, el interior $A$ debe ser $r$ o $−r$ (los dos números cuya distancia a 0 es $r$). Así que resuelve $A = r$ **o** $A = −r$. Si $r = 0$, entonces $A = 0$ (una solución). Si $r < 0$, **no hay solución**."
       }
     },
     {
       "t": "eq",
-      "tex": "|x − 2| = 3   ⟹   x − 2 = 3  or  x − 2 = −3   ⟹   x = 5  or  x = −1"
+      "tex": {
+        "en": "|x − 2| = 3   ⟹   x − 2 = 3  or  x − 2 = −3   ⟹   x = 5  or  x = −1",
+        "ar": "|x − 2| = 3   ⟹   x − 2 = 3  or  x − 2 = −3   ⟹   x = 5  or  x = −1",
+        "es": "|x − 2| = 3   ⟹   x − 2 = 3  o  x − 2 = −3   ⟹   x = 5  o  x = −1"
+      }
     },
     {
       "t": "why",
       "text": {
         "en": "Why no solution for $|x| = −3$? The left side is a distance, and a distance is never negative. No point on the number line is \"−3 units\" away from anything. On the graph, the V of $y = |x|$ never goes below the x-axis, so the line $y = −3$ never meets it. When $r = 0$, the line $y = 0$ just touches the corner of the V: only the centre itself is 0 units away.",
-        "ar": "لماذا لا يوجد حل للمعادلة $|x| = −3$؟ الطرف الأيسر مسافة، والمسافة لا تكون سالبة أبداً. لا توجد نقطة على خط الأعداد تبعد «−3 وحدات» عن أي شيء. وعلى المنحنى، شكل V لـ $y = |x|$ لا ينزل تحت محور x أبداً، فلا يلتقي به الخط $y = −3$. وعندما $r = 0$ يلمس الخط $y = 0$ رأس V فقط: المركز نفسه وحده يبعد 0 وحدة."
+        "ar": "لماذا لا يوجد حل للمعادلة $|x| = −3$؟ الطرف الأيسر مسافة، والمسافة لا تكون سالبة أبداً. لا توجد نقطة على خط الأعداد تبعد «−3 وحدات» عن أي شيء. وعلى المنحنى، شكل V لـ $y = |x|$ لا ينزل تحت محور x أبداً، فلا يلتقي به الخط $y = −3$. وعندما $r = 0$ يلمس الخط $y = 0$ رأس V فقط: المركز نفسه وحده يبعد 0 وحدة.",
+        "es": "¿Por qué $|x| = −3$ no tiene solución? El lado izquierdo es una distancia, y una distancia nunca es negativa. Ningún punto de la recta numérica está a «−3 unidades» de nada. En la gráfica, la V de $y = |x|$ nunca baja del eje x, así que la recta $y = −3$ nunca la corta. Cuando $r = 0$, la recta $y = 0$ solo toca el vértice de la V: únicamente el propio centro está a 0 unidades."
       }
     },
     {
@@ -202,12 +226,14 @@
         {
           "label": {
             "en": "r > 0",
-            "ar": "r > 0"
+            "ar": "r > 0",
+            "es": "r > 0"
           },
           "value": 2,
           "text": {
             "en": "2 solutions",
-            "ar": "حلّان"
+            "ar": "حلّان",
+            "es": "2 soluciones"
           },
           "color": "#16a34a"
         },
@@ -216,7 +242,8 @@
           "value": 1,
           "text": {
             "en": "1 solution",
-            "ar": "حل واحد"
+            "ar": "حل واحد",
+            "es": "1 solución"
           },
           "color": "#d97706"
         },
@@ -225,34 +252,40 @@
           "value": 0,
           "text": {
             "en": "no solution",
-            "ar": "لا حل"
+            "ar": "لا حل",
+            "es": "sin solución"
           },
           "color": "#e11d48"
         }
       ],
       "caption": {
         "en": "How many solutions $|x − h| = r$ has depends only on the sign of $r$.",
-        "ar": "عدد حلول $|x − h| = r$ يعتمد فقط على إشارة $r$."
+        "ar": "عدد حلول $|x − h| = r$ يعتمد فقط على إشارة $r$.",
+        "es": "El número de soluciones de $|x − h| = r$ depende solo del signo de $r$."
       }
     },
     {
       "t": "example",
       "title": {
         "en": "A coefficient inside: $|2x − 3| = 7$",
-        "ar": "معامل في الداخل: $|2x − 3| = 7$"
+        "ar": "معامل في الداخل: $|2x − 3| = 7$",
+        "es": "Un coeficiente dentro: $|2x − 3| = 7$"
       },
       "steps": [
         {
           "en": "Split: $2x − 3 = 7$ or $2x − 3 = −7$.",
-          "ar": "قسّم: $2x − 3 = 7$ أو $2x − 3 = −7$."
+          "ar": "قسّم: $2x − 3 = 7$ أو $2x − 3 = −7$.",
+          "es": "Separa: $2x − 3 = 7$ o $2x − 3 = −7$."
         },
         {
           "en": "$2x = 10$ or $2x = −4$, so $x = 5$ or $x = −2$.",
-          "ar": "$2x = 10$ أو $2x = −4$، إذن $x = 5$ أو $x = −2$."
+          "ar": "$2x = 10$ أو $2x = −4$، إذن $x = 5$ أو $x = −2$.",
+          "es": "$2x = 10$ o $2x = −4$, así que $x = 5$ o $x = −2$."
         },
         {
           "en": "Check: $|2(5) − 3| = |7| = 7$ ✓ and $|2(−2) − 3| = |−7| = 7$ ✓.",
-          "ar": "تحقق: $|2(5) − 3| = |7| = 7$ ✓ و $|2(−2) − 3| = |−7| = 7$ ✓."
+          "ar": "تحقق: $|2(5) − 3| = |7| = 7$ ✓ و $|2(−2) − 3| = |−7| = 7$ ✓.",
+          "es": "Comprueba: $|2(5) − 3| = |7| = 7$ ✓ y $|2(−2) − 3| = |−7| = 7$ ✓."
         }
       ],
       "stepDiagram": true
@@ -261,16 +294,19 @@
       "t": "example",
       "title": {
         "en": "Isolate the bars first: $3|x + 1| + 4 = 1$",
-        "ar": "اعزل الخطين أولاً: $3|x + 1| + 4 = 1$"
+        "ar": "اعزل الخطين أولاً: $3|x + 1| + 4 = 1$",
+        "es": "Primero aísla las barras: $3|x + 1| + 4 = 1$"
       },
       "steps": [
         {
           "en": "Subtract 4: $3|x + 1| = −3$. Divide by 3: $|x + 1| = −1$.",
-          "ar": "اطرح 4: $3|x + 1| = −3$. اقسم على 3: $|x + 1| = −1$."
+          "ar": "اطرح 4: $3|x + 1| = −3$. اقسم على 3: $|x + 1| = −1$.",
+          "es": "Resta 4: $3|x + 1| = −3$. Divide entre 3: $|x + 1| = −1$."
         },
         {
           "en": "A distance cannot be −1, so there is **no solution** (∅). Always isolate the absolute value before deciding.",
-          "ar": "المسافة لا يمكن أن تكون −1، إذن **لا يوجد حل** (∅). اعزل القيمة المطلقة دائماً قبل أن تقرر."
+          "ar": "المسافة لا يمكن أن تكون −1، إذن **لا يوجد حل** (∅). اعزل القيمة المطلقة دائماً قبل أن تقرر.",
+          "es": "Una distancia no puede ser −1, así que **no hay solución** (∅). Aísla siempre el valor absoluto antes de decidir."
         }
       ],
       "stepDiagram": true
@@ -279,12 +315,14 @@
       "t": "example",
       "title": {
         "en": "Exactly one solution: $|x − 4| = 0$",
-        "ar": "حل واحد فقط: $|x − 4| = 0$"
+        "ar": "حل واحد فقط: $|x − 4| = 0$",
+        "es": "Exactamente una solución: $|x − 4| = 0$"
       },
       "steps": [
         {
           "en": "The only number 0 units from 4 is 4 itself, so $x = 4$.",
-          "ar": "العدد الوحيد الذي يبعد 0 وحدة عن 4 هو 4 نفسه، إذن $x = 4$."
+          "ar": "العدد الوحيد الذي يبعد 0 وحدة عن 4 هو 4 نفسه، إذن $x = 4$.",
+          "es": "El único número a 0 unidades de 4 es el propio 4, así que $x = 4$."
         }
       ],
       "stepDiagram": true
@@ -293,30 +331,36 @@
       "t": "mistake",
       "wrong": {
         "en": "$|x − 2| = 3$, so $x − 2 = 3$ and $x = 5$.",
-        "ar": "$|x − 2| = 3$، إذن $x − 2 = 3$ و $x = 5$."
+        "ar": "$|x − 2| = 3$، إذن $x − 2 = 3$ و $x = 5$.",
+        "es": "$|x − 2| = 3$, así que $x − 2 = 3$ y $x = 5$."
       },
       "right": {
         "en": "Two cases: $x = 5$ **or** $x = −1$.",
-        "ar": "حالتان: $x = 5$ **أو** $x = −1$."
+        "ar": "حالتان: $x = 5$ **أو** $x = −1$.",
+        "es": "Dos casos: $x = 5$ **o** $x = −1$."
       },
       "why": {
         "en": "There are two points at any positive distance from a centre, one on each side. Forgetting the negative case loses half the answers.",
-        "ar": "لأي مسافة موجبة نقطتان عن المركز، واحدة في كل جهة. ونسيان الحالة السالبة يضيّع نصف الحلول."
+        "ar": "لأي مسافة موجبة نقطتان عن المركز، واحدة في كل جهة. ونسيان الحالة السالبة يضيّع نصف الحلول.",
+        "es": "A cualquier distancia positiva de un centro hay dos puntos, uno a cada lado. Olvidar el caso negativo pierde la mitad de las respuestas."
       }
     },
     {
       "t": "mistake",
       "wrong": {
         "en": "$|x| = −3$, so $x = 3$ or $x = −3$.",
-        "ar": "$|x| = −3$، إذن $x = 3$ أو $x = −3$."
+        "ar": "$|x| = −3$، إذن $x = 3$ أو $x = −3$.",
+        "es": "$|x| = −3$, así que $x = 3$ o $x = −3$."
       },
       "right": {
         "en": "No solution: check $|3| = 3 ≠ −3$.",
-        "ar": "لا يوجد حل: تحقق من أن $|3| = 3 ≠ −3$."
+        "ar": "لا يوجد حل: تحقق من أن $|3| = 3 ≠ −3$.",
+        "es": "No hay solución: comprueba que $|3| = 3 ≠ −3$."
       },
       "why": {
         "en": "Splitting into cases only works when the right side is 0 or positive. Look at the sign first.",
-        "ar": "التقسيم إلى حالتين يصلح فقط عندما يكون الطرف الأيمن صفراً أو موجباً. انظر إلى الإشارة أولاً."
+        "ar": "التقسيم إلى حالتين يصلح فقط عندما يكون الطرف الأيمن صفراً أو موجباً. انظر إلى الإشارة أولاً.",
+        "es": "Separar en casos solo funciona cuando el lado derecho es 0 o positivo. Mira primero el signo."
       }
     },
     {
@@ -325,31 +369,37 @@
         {
           "title": {
             "en": "Target values",
-            "ar": "القيم المستهدفة"
+            "ar": "القيم المستهدفة",
+            "es": "Valores objetivo"
           },
           "text": {
             "en": "A thermostat set at 22 °C switches on when the temperature is exactly 2 degrees away: $|T − 22| = 2$ gives 20 °C and 24 °C.",
-            "ar": "منظم حرارة مضبوط على 22 مئوية يعمل عندما تبعد الحرارة درجتين تماماً: $|T − 22| = 2$ تعطي 20 و24 مئوية."
+            "ar": "منظم حرارة مضبوط على 22 مئوية يعمل عندما تبعد الحرارة درجتين تماماً: $|T − 22| = 2$ تعطي 20 و24 مئوية.",
+            "es": "Un termostato ajustado a 22 °C se enciende cuando la temperatura está exactamente a 2 grados: $|T − 22| = 2$ da 20 °C y 24 °C."
           }
         },
         {
           "title": {
             "en": "Navigation",
-            "ar": "الملاحة"
+            "ar": "الملاحة",
+            "es": "Navegación"
           },
           "text": {
             "en": "Points exactly 10 km from a port along a coast road: two possible places.",
-            "ar": "النقاط التي تبعد 10 كم تماماً عن ميناء على طريق ساحلي: مكانان ممكنان."
+            "ar": "النقاط التي تبعد 10 كم تماماً عن ميناء على طريق ساحلي: مكانان ممكنان.",
+            "es": "Puntos exactamente a 10 km de un puerto por una carretera costera: dos lugares posibles."
           }
         },
         {
           "title": {
             "en": "Quality control",
-            "ar": "ضبط الجودة"
+            "ar": "ضبط الجودة",
+            "es": "Control de calidad"
           },
           "text": {
             "en": "The limits of a tolerance band are found from $|x − \\text{target}| = \\text{tolerance}$.",
-            "ar": "حدود نطاق السماح تُحسب من $|x − \\text{target}| = \\text{tolerance}$."
+            "ar": "حدود نطاق السماح تُحسب من $|x − \\text{target}| = \\text{tolerance}$.",
+            "es": "Los límites de una banda de tolerancia se hallan con $|x − \\text{objetivo}| = \\text{tolerancia}$."
           }
         }
       ]
@@ -358,56 +408,66 @@
       "t": "mcq",
       "q": {
         "en": "How many solutions does $|x + 5| = −2$ have?",
-        "ar": "كم حلاً للمعادلة $|x + 5| = −2$؟"
+        "ar": "كم حلاً للمعادلة $|x + 5| = −2$؟",
+        "es": "¿Cuántas soluciones tiene $|x + 5| = −2$?"
       },
       "options": [
         {
           "en": "none",
-          "ar": "لا يوجد حل"
+          "ar": "لا يوجد حل",
+          "es": "ninguna"
         },
         {
           "en": "one",
-          "ar": "حل واحد"
+          "ar": "حل واحد",
+          "es": "una"
         },
         {
           "en": "two",
-          "ar": "حلّان"
+          "ar": "حلّان",
+          "es": "dos"
         },
         {
           "en": "infinitely many",
-          "ar": "عدد لا نهائي"
+          "ar": "عدد لا نهائي",
+          "es": "infinitas"
         }
       ],
       "answer": 0,
       "explain": {
         "en": "An absolute value is a distance and can never equal a negative number.",
-        "ar": "القيمة المطلقة مسافة، ولا يمكن أن تساوي عدداً سالباً."
+        "ar": "القيمة المطلقة مسافة، ولا يمكن أن تساوي عدداً سالباً.",
+        "es": "Un valor absoluto es una distancia y nunca puede ser igual a un número negativo."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "$|x − 3| = 8$ has two solutions. What is the larger one?",
-        "ar": "للمعادلة $|x − 3| = 8$ حلّان. ما الحل الأكبر؟"
+        "ar": "للمعادلة $|x − 3| = 8$ حلّان. ما الحل الأكبر؟",
+        "es": "$|x − 3| = 8$ tiene dos soluciones. ¿Cuál es la mayor?"
       },
       "answer": 11,
       "tol": 0,
       "solution": {
         "en": "$x − 3 = 8$ gives $x = 11$; $x − 3 = −8$ gives $x = −5$.",
-        "ar": "$x − 3 = 8$ تعطي $x = 11$، و $x − 3 = −8$ تعطي $x = −5$."
+        "ar": "$x − 3 = 8$ تعطي $x = 11$، و $x − 3 = −8$ تعطي $x = −5$.",
+        "es": "$x − 3 = 8$ da $x = 11$; $x − 3 = −8$ da $x = −5$."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "What is the smaller solution of $∣x−3∣=8$?",
-        "ar": "ما الحل الأصغر للمعادلة $∣x−3∣=8$؟"
+        "ar": "ما الحل الأصغر للمعادلة $∣x−3∣=8$؟",
+        "es": "¿Cuál es la menor solución de $∣x−3∣=8$?"
       },
       "answer": -5,
       "tol": 0,
       "solution": {
         "en": "Move eight units left from 3 to get −5.",
-        "ar": "تحرّك ثماني وحدات يسار ٣ لتحصل على −٥."
+        "ar": "تحرّك ثماني وحدات يسار ٣ لتحصل على −٥.",
+        "es": "Muévete ocho unidades a la izquierda desde 3 para obtener −5."
       }
     },
     {
@@ -415,15 +475,18 @@
       "items": [
         {
           "en": "$|x − h| = r$: the points exactly $r$ units from $h$.",
-          "ar": "$|x − h| = r$: النقاط التي تبعد $r$ وحدة تماماً عن $h$."
+          "ar": "$|x − h| = r$: النقاط التي تبعد $r$ وحدة تماماً عن $h$.",
+          "es": "$|x − h| = r$: los puntos que están exactamente a $r$ unidades de $h$."
         },
         {
           "en": "Isolate the bars, then split: inside $= r$ or inside $= −r$.",
-          "ar": "اعزل الخطين ثم قسّم: ما بالداخل $= r$ أو ما بالداخل $= −r$."
+          "ar": "اعزل الخطين ثم قسّم: ما بالداخل $= r$ أو ما بالداخل $= −r$.",
+          "es": "Aísla las barras y luego separa: interior $= r$ o interior $= −r$."
         },
         {
           "en": "$r > 0$: two solutions; $r = 0$: one; $r < 0$: none.",
-          "ar": "$r > 0$: حلّان؛ $r = 0$: حل واحد؛ $r < 0$: لا حل."
+          "ar": "$r > 0$: حلّان؛ $r = 0$: حل واحد؛ $r < 0$: لا حل.",
+          "es": "$r > 0$: dos soluciones; $r = 0$: una; $r < 0$: ninguna."
         }
       ]
     }
@@ -434,7 +497,8 @@
       "url": "https://openstax.org/books/intermediate-algebra-2e/pages/2-7-solve-absolute-value-inequalities",
       "note": {
         "en": "starts with absolute value equations, with worked examples",
-        "ar": "يبدأ بمعادلات القيمة المطلقة مع أمثلة محلولة"
+        "ar": "يبدأ بمعادلات القيمة المطلقة مع أمثلة محلولة",
+        "es": "empieza con ecuaciones con valor absoluto y ejemplos resueltos"
       }
     },
     {
@@ -442,7 +506,8 @@
       "url": "https://openstax.org/books/college-algebra-2e/pages/2-6-other-types-of-equations",
       "note": {
         "en": "includes solving absolute value equations",
-        "ar": "يتضمن حل معادلات القيمة المطلقة"
+        "ar": "يتضمن حل معادلات القيمة المطلقة",
+        "es": "incluye la resolución de ecuaciones con valor absoluto"
       }
     },
     {
@@ -450,7 +515,8 @@
       "url": "https://www.mathsisfun.com/numbers/absolute-value.html",
       "note": {
         "en": "distance from zero with pictures",
-        "ar": "البعد عن الصفر بالصور"
+        "ar": "البعد عن الصفر بالصور",
+        "es": "la distancia a cero con dibujos"
       }
     },
     {
@@ -458,12 +524,14 @@
       "url": "https://www.geogebra.org/graphing",
       "note": {
         "en": "plot y = abs(x − 2) and y = 3 and find where they meet",
-        "ar": "ارسم y = abs(x − 2) و y = 3 وابحث عن نقطتي التقاطع"
+        "ar": "ارسم y = abs(x − 2) و y = 3 وابحث عن نقطتي التقاطع",
+        "es": "representa y = abs(x − 2) e y = 3 y halla dónde se cortan"
       }
     }
   ],
   "definition": {
     "en": "An absolute-value equation asks which inputs make an absolute-value expression equal to the other side. In $|x-a|=r$, it asks which numbers are distance $r$ from $a$.",
-    "ar": "معادلة القيمة المطلقة تسأل عن القيم التي تجعل تعبير القيمة المطلقة مساوياً للطرف الآخر. فمثلاً، المعادلة $|x-a|=r$ تسأل عن الأعداد التي تبعد مسافة $r$ عن $a$."
+    "ar": "معادلة القيمة المطلقة تسأل عن القيم التي تجعل تعبير القيمة المطلقة مساوياً للطرف الآخر. فمثلاً، المعادلة $|x-a|=r$ تسأل عن الأعداد التي تبعد مسافة $r$ عن $a$.",
+    "es": "Una ecuación con valor absoluto pregunta qué entradas hacen que una expresión con valor absoluto sea igual al otro lado. En $|x-a|=r$, pregunta qué números están a distancia $r$ de $a$."
   }
 }

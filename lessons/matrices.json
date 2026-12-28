@@ -11,24 +11,29 @@
   ],
   "title": {
     "en": "Matrices",
-    "ar": "المصفوفات"
+    "ar": "المصفوفات",
+    "es": "Matrices"
   },
   "question": {
     "en": "How can a table of numbers solve many equations at once and transform images?",
-    "ar": "كيف يمكن لجدول من الأعداد أن يحل معادلات كثيرة دفعة واحدة وأن يحوّل الصور؟"
+    "ar": "كيف يمكن لجدول من الأعداد أن يحل معادلات كثيرة دفعة واحدة وأن يحوّل الصور؟",
+    "es": "¿Cómo puede una tabla de números resolver muchas ecuaciones a la vez y transformar imágenes?"
   },
   "objectives": [
     {
       "en": "Read a matrix as a table and as an operation.",
-      "ar": "قراءة المصفوفة جدولاً وعمليةً."
+      "ar": "قراءة المصفوفة جدولاً وعمليةً.",
+      "es": "Leer una matriz como tabla y como operación."
     },
     {
       "en": "Multiply a matrix by a vector and by another matrix.",
-      "ar": "ضرب مصفوفة في متجه وفي مصفوفة أخرى."
+      "ar": "ضرب مصفوفة في متجه وفي مصفوفة أخرى.",
+      "es": "Multiplicar una matriz por un vector y por otra matriz."
     },
     {
       "en": "Use determinants and inverses for 2 × 2 systems.",
-      "ar": "استخدام المحددات والمعكوسات لأنظمة ٢ × ٢."
+      "ar": "استخدام المحددات والمعكوسات لأنظمة ٢ × ٢.",
+      "es": "Usar determinantes e inversas en sistemas de 2 × 2."
     }
   ],
   "blocks": [
@@ -36,18 +41,21 @@
       "t": "h",
       "text": {
         "en": "Start with a real situation",
-        "ar": "لنبدأ بموقف من الواقع"
+        "ar": "لنبدأ بموقف من الواقع",
+        "es": "Empieza con una situación real"
       }
     },
     {
       "t": "model",
       "title": {
         "en": "A juice shop's sales",
-        "ar": "مبيعات محل عصير"
+        "ar": "مبيعات محل عصير",
+        "es": "Las ventas de una juguería"
       },
       "text": {
         "en": "A juice shop has two branches. Small cups cost 8 and large cups 12. Branch 1 sold 30 small and 20 large; branch 2 sold 25 small and 40 large. Put the quantities in a table and multiply by the prices to get each branch's revenue in one step.",
-        "ar": "لمحل عصير فرعان. سعر الكوب الصغير ٨ والكبير ١٢. باع الفرع الأول ٣٠ صغيراً و٢٠ كبيراً، وباع الفرع الثاني ٢٥ صغيراً و٤٠ كبيراً. ضع الكميات في جدول واضربها في الأسعار لتحصل على إيراد كل فرع في خطوة واحدة."
+        "ar": "لمحل عصير فرعان. سعر الكوب الصغير ٨ والكبير ١٢. باع الفرع الأول ٣٠ صغيراً و٢٠ كبيراً، وباع الفرع الثاني ٢٥ صغيراً و٤٠ كبيراً. ضع الكميات في جدول واضربها في الأسعار لتحصل على إيراد كل فرع في خطوة واحدة.",
+        "es": "Una juguería tiene dos sucursales. Los vasos pequeños cuestan 8 y los grandes, 12. La sucursal 1 vendió 30 pequeños y 20 grandes; la sucursal 2, 25 pequeños y 40 grandes. Pon las cantidades en una tabla y multiplícalas por los precios para obtener los ingresos de cada sucursal en un solo paso."
       }
     },
     {
@@ -58,7 +66,8 @@
           "icon": "🥤",
           "label": {
             "en": "Small and large prices",
-            "ar": "سعرا الكوب الصغير والكبير"
+            "ar": "سعرا الكوب الصغير والكبير",
+            "es": "Precios de pequeño y grande"
           },
           "value": "8, 12"
         },
@@ -66,7 +75,8 @@
           "icon": "🏪",
           "label": {
             "en": "Branch 1 quantities",
-            "ar": "الكميات في الفرع الأول"
+            "ar": "الكميات في الفرع الأول",
+            "es": "Cantidades de la sucursal 1"
           },
           "value": "30, 20"
         },
@@ -74,14 +84,16 @@
           "icon": "🏪",
           "label": {
             "en": "Branch 2 quantities",
-            "ar": "الكميات في الفرع الثاني"
+            "ar": "الكميات في الفرع الثاني",
+            "es": "Cantidades de la sucursal 2"
           },
           "value": "25, 40"
         }
       ],
       "caption": {
         "en": "Small and large prices (8, 12), Branch 1 quantities (30, 20), Branch 2 quantities (25, 40).",
-        "ar": "سعرا الكوب الصغير والكبير (8, 12)، الكميات في الفرع الأول (30, 20)، الكميات في الفرع الثاني (25, 40)."
+        "ar": "سعرا الكوب الصغير والكبير (8, 12)، الكميات في الفرع الأول (30, 20)، الكميات في الفرع الثاني (25, 40).",
+        "es": "Precios de pequeño y grande (8, 12), Cantidades de la sucursal 1 (30, 20), Cantidades de la sucursal 2 (25, 40)."
       }
     },
     {
@@ -92,21 +104,24 @@
         {
           "label": {
             "en": "Branch 1",
-            "ar": "الفرع ١"
+            "ar": "الفرع ١",
+            "es": "Sucursal 1"
           },
           "value": 480
         },
         {
           "label": {
             "en": "Branch 2",
-            "ar": "الفرع ٢"
+            "ar": "الفرع ٢",
+            "es": "Sucursal 2"
           },
           "value": 680
         }
       ],
       "caption": {
         "en": "Revenue from one matrix multiplication.",
-        "ar": "الإيراد من ضرب مصفوفات واحد."
+        "ar": "الإيراد من ضرب مصفوفات واحد.",
+        "es": "Ingresos con una sola multiplicación de matrices."
       }
     },
     {
@@ -114,19 +129,23 @@
       "head": [
         {
           "en": "Branch",
-          "ar": "الفرع"
+          "ar": "الفرع",
+          "es": "Sucursal"
         },
         {
           "en": "Small × 8",
-          "ar": "صغير × ٨"
+          "ar": "صغير × ٨",
+          "es": "Pequeños × 8"
         },
         {
           "en": "Large × 12",
-          "ar": "كبير × ١٢"
+          "ar": "كبير × ١٢",
+          "es": "Grandes × 12"
         },
         {
           "en": "Revenue",
-          "ar": "الإيراد"
+          "ar": "الإيراد",
+          "es": "Ingresos"
         }
       ],
       "rows": [
@@ -145,35 +164,40 @@
       ],
       "caption": {
         "en": "Each row of quantities is combined with the column of prices: that is matrix multiplication.",
-        "ar": "كل صف من الكميات يُدمج مع عمود الأسعار: وهذا هو ضرب المصفوفات."
+        "ar": "كل صف من الكميات يُدمج مع عمود الأسعار: وهذا هو ضرب المصفوفات.",
+        "es": "Cada fila de cantidades se combina con la columna de precios: eso es la multiplicación de matrices."
       }
     },
     {
       "t": "p",
       "text": {
         "en": "The table of quantities is a **matrix**, the prices form a column vector, and \"row times column, then add\" is **matrix multiplication**. The same operation, done billions of times, powers spreadsheets, 3D graphics and neural networks.",
-        "ar": "جدول الكميات **مصفوفة**، والأسعار تكوّن متجهاً عمودياً، و«الصف في العمود ثم الجمع» هو **ضرب المصفوفات**. والعملية نفسها، حين تُنفّذ مليارات المرات، تشغّل جداول البيانات والرسوميات ثلاثية الأبعاد والشبكات العصبية."
+        "ar": "جدول الكميات **مصفوفة**، والأسعار تكوّن متجهاً عمودياً، و«الصف في العمود ثم الجمع» هو **ضرب المصفوفات**. والعملية نفسها، حين تُنفّذ مليارات المرات، تشغّل جداول البيانات والرسوميات ثلاثية الأبعاد والشبكات العصبية.",
+        "es": "La tabla de cantidades es una **matriz**, los precios forman un vector columna y «fila por columna, y luego sumar» es la **multiplicación de matrices**. La misma operación, repetida miles de millones de veces, hace funcionar las hojas de cálculo, los gráficos 3D y las redes neuronales."
       }
     },
     {
       "t": "h",
       "text": {
         "en": "A grid with a purpose",
-        "ar": "شبكة لها هدف"
+        "ar": "شبكة لها هدف",
+        "es": "Una cuadrícula con un propósito"
       }
     },
     {
       "t": "p",
       "text": {
         "en": "A shop sells pens and notebooks in two branches. A table of quantities times a column of prices gives each branch's revenue in one step. That table is a **matrix**, and the step is **matrix multiplication**: rows of the first meet the column of the second.",
-        "ar": "متجر يبيع أقلاماً ودفاتر في فرعين. جدول الكميات مضروباً في عمود الأسعار يعطي إيراد كل فرع في خطوة واحدة. هذا الجدول **مصفوفة**، والخطوة **ضرب المصفوفات**: صفوف الأولى تلتقي بعمود الثانية."
+        "ar": "متجر يبيع أقلاماً ودفاتر في فرعين. جدول الكميات مضروباً في عمود الأسعار يعطي إيراد كل فرع في خطوة واحدة. هذا الجدول **مصفوفة**، والخطوة **ضرب المصفوفات**: صفوف الأولى تلتقي بعمود الثانية.",
+        "es": "Una tienda vende bolígrafos y cuadernos en dos sucursales. Una tabla de cantidades por una columna de precios da los ingresos de cada sucursal en un solo paso. Esa tabla es una **matriz** y ese paso es la **multiplicación de matrices**: las filas de la primera se encuentran con la columna de la segunda."
       }
     },
     {
       "t": "def",
       "text": {
         "en": "An $m × n$ matrix has $m$ rows and $n$ columns. In $AB$, each entry is a row of $A$ dotted with a column of $B$ (so the columns of $A$ must equal the rows of $B$). For a 2 × 2 matrix the determinant is $ad − bc$; the matrix has an inverse exactly when the determinant is not 0.",
-        "ar": "للمصفوفة من النوع $m × n$ عدد $m$ من الصفوف و $n$ من الأعمدة. وفي $AB$ يكون كل عنصر حاصل الضرب القياسي لصف من $A$ في عمود من $B$ (لذا يجب أن يساوي عدد أعمدة $A$ عدد صفوف $B$). ومحدد المصفوفة ٢ × ٢ هو $ad − bc$، ولها معكوس تماماً عندما لا يساوي المحدد صفراً."
+        "ar": "للمصفوفة من النوع $m × n$ عدد $m$ من الصفوف و $n$ من الأعمدة. وفي $AB$ يكون كل عنصر حاصل الضرب القياسي لصف من $A$ في عمود من $B$ (لذا يجب أن يساوي عدد أعمدة $A$ عدد صفوف $B$). ومحدد المصفوفة ٢ × ٢ هو $ad − bc$، ولها معكوس تماماً عندما لا يساوي المحدد صفراً.",
+        "es": "Una matriz $m × n$ tiene $m$ filas y $n$ columnas. En $AB$, cada entrada es el producto escalar de una fila de $A$ con una columna de $B$ (por eso el número de columnas de $A$ debe ser igual al de filas de $B$). Para una matriz 2 × 2, el determinante es $ad − bc$; la matriz tiene inversa exactamente cuando el determinante no es 0."
       }
     },
     {
@@ -184,12 +208,14 @@
       "color": "#2563eb",
       "label": {
         "en": "a 2 × 3 matrix: 2 rows, 3 columns",
-        "ar": "مصفوفة 2 × 3: صفان و3 أعمدة"
+        "ar": "مصفوفة 2 × 3: صفان و3 أعمدة",
+        "es": "una matriz 2 × 3: 2 filas, 3 columnas"
       },
       "dur": 1500,
       "caption": {
         "en": "A matrix is a table of numbers; its size is always given as rows × columns.",
-        "ar": "المصفوفة جدول من الأعداد، ويُذكر حجمها دائماً بعدد الصفوف × عدد الأعمدة."
+        "ar": "المصفوفة جدول من الأعداد، ويُذكر حجمها دائماً بعدد الصفوف × عدد الأعمدة.",
+        "es": "Una matriz es una tabla de números; su tamaño siempre se da como filas × columnas."
       }
     },
     {
@@ -200,48 +226,57 @@
       "t": "why",
       "text": {
         "en": "A system like $2x + y = 5$, $x − y = 1$ is one matrix equation $A\\mathbf{x} = \\mathbf{b}$. If $A$ has an inverse, then $\\mathbf{x} = A^{−1}\\mathbf{b}$, exactly like dividing in $ax = b$. A zero determinant means the two lines are parallel or the same: no unique solution.",
-        "ar": "النظام $2x + y = 5$ و $x − y = 1$ معادلة مصفوفية واحدة $A\\mathbf{x} = \\mathbf{b}$. فإذا كان لـ $A$ معكوس فإن $\\mathbf{x} = A^{−1}\\mathbf{b}$، تماماً كالقسمة في $ax = b$. والمحدد الصفري يعني أن المستقيمين متوازيان أو متطابقان: لا يوجد حل وحيد."
+        "ar": "النظام $2x + y = 5$ و $x − y = 1$ معادلة مصفوفية واحدة $A\\mathbf{x} = \\mathbf{b}$. فإذا كان لـ $A$ معكوس فإن $\\mathbf{x} = A^{−1}\\mathbf{b}$، تماماً كالقسمة في $ax = b$. والمحدد الصفري يعني أن المستقيمين متوازيان أو متطابقان: لا يوجد حل وحيد.",
+        "es": "Un sistema como $2x + y = 5$, $x − y = 1$ es una sola ecuación matricial $A\\mathbf{x} = \\mathbf{b}$. Si $A$ tiene inversa, entonces $\\mathbf{x} = A^{−1}\\mathbf{b}$, exactamente como dividir en $ax = b$. Un determinante cero significa que las dos rectas son paralelas o la misma: no hay solución única."
       }
     },
     {
       "t": "example",
       "title": {
         "en": "Multiply a matrix by a vector",
-        "ar": "اضرب مصفوفة في متجه"
+        "ar": "اضرب مصفوفة في متجه",
+        "es": "Multiplica una matriz por un vector"
       },
       "steps": [
         {
           "en": "Multiply the first row by the column and add the products: $1·5 + 2·6 = 5 + 12 = 17$.",
-          "ar": "اضرب عناصر الصف الأول في عناصر العمود المناظرة، ثم اجمع الجداءات: $1·5 + 2·6 = 5 + 12 = 17$."
+          "ar": "اضرب عناصر الصف الأول في عناصر العمود المناظرة، ثم اجمع الجداءات: $1·5 + 2·6 = 5 + 12 = 17$.",
+          "es": "Multiplica la primera fila por la columna y suma los productos: $1·5 + 2·6 = 5 + 12 = 17$."
         },
         {
           "en": "Repeat with the second row: $3·5 + 4·6 = 15 + 24 = 39$.",
-          "ar": "كرّر العملية مع الصف الثاني: $3·5 + 4·6 = 15 + 24 = 39$."
+          "ar": "كرّر العملية مع الصف الثاني: $3·5 + 4·6 = 15 + 24 = 39$.",
+          "es": "Repite con la segunda fila: $3·5 + 4·6 = 15 + 24 = 39$."
         },
         {
           "en": "The result is the column vector $\\matrix{17;39}$.",
-          "ar": "الناتج هو المتجه العمودي $\\matrix{17;39}$."
+          "ar": "الناتج هو المتجه العمودي $\\matrix{17;39}$.",
+          "es": "El resultado es el vector columna $\\matrix{17;39}$."
         }
       ],
       "stepDiagram": true,
       "intro": {
         "en": "Find the product $\\matrix{1|2;3|4}\\matrix{5;6}$.",
-        "ar": "احسب حاصل الضرب $\\matrix{1|2;3|4}\\matrix{5;6}$."
+        "ar": "احسب حاصل الضرب $\\matrix{1|2;3|4}\\matrix{5;6}$.",
+        "es": "Halla el producto $\\matrix{1|2;3|4}\\matrix{5;6}$."
       }
     },
     {
       "t": "mistake",
       "wrong": {
         "en": "$AB = BA$ for matrices.",
-        "ar": "$AB = BA$ في المصفوفات."
+        "ar": "$AB = BA$ في المصفوفات.",
+        "es": "$AB = BA$ para las matrices."
       },
       "right": {
         "en": "In general $AB ≠ BA$.",
-        "ar": "عموماً $AB ≠ BA$."
+        "ar": "عموماً $AB ≠ BA$.",
+        "es": "En general, $AB ≠ BA$."
       },
       "why": {
         "en": "Matrices represent actions; rotating then reflecting differs from reflecting then rotating.",
-        "ar": "المصفوفات تمثّل أفعالاً، والتدوير ثم الانعكاس يختلف عن الانعكاس ثم التدوير."
+        "ar": "المصفوفات تمثّل أفعالاً، والتدوير ثم الانعكاس يختلف عن الانعكاس ثم التدوير.",
+        "es": "Las matrices representan acciones; girar y luego reflejar no es lo mismo que reflejar y luego girar."
       }
     },
     {
@@ -250,31 +285,37 @@
         {
           "title": {
             "en": "Images",
-            "ar": "الصور"
+            "ar": "الصور",
+            "es": "Imágenes"
           },
           "text": {
             "en": "A digital photo is a matrix of pixel values; filters are matrix operations.",
-            "ar": "الصورة الرقمية مصفوفة من قيم البكسلات، والمرشحات عمليات على المصفوفات."
+            "ar": "الصورة الرقمية مصفوفة من قيم البكسلات، والمرشحات عمليات على المصفوفات.",
+            "es": "Una foto digital es una matriz de valores de píxeles; los filtros son operaciones con matrices."
           }
         },
         {
           "title": {
             "en": "Economics",
-            "ar": "الاقتصاد"
+            "ar": "الاقتصاد",
+            "es": "Economía"
           },
           "text": {
             "en": "Input–output models of whole economies use large matrices.",
-            "ar": "نماذج المدخلات والمخرجات لاقتصادات كاملة تستخدم مصفوفات كبيرة."
+            "ar": "نماذج المدخلات والمخرجات لاقتصادات كاملة تستخدم مصفوفات كبيرة.",
+            "es": "Los modelos de insumo-producto de economías enteras usan matrices grandes."
           }
         },
         {
           "title": {
             "en": "Neural networks",
-            "ar": "الشبكات العصبية"
+            "ar": "الشبكات العصبية",
+            "es": "Redes neuronales"
           },
           "text": {
             "en": "Each layer of a neural network is essentially a matrix multiplication.",
-            "ar": "كل طبقة من طبقات الشبكة العصبية هي في جوهرها ضرب مصفوفات."
+            "ar": "كل طبقة من طبقات الشبكة العصبية هي في جوهرها ضرب مصفوفات.",
+            "es": "Cada capa de una red neuronal es, en esencia, una multiplicación de matrices."
           }
         }
       ]
@@ -283,7 +324,8 @@
       "t": "mcq",
       "q": {
         "en": "Find the determinant of $\\matrix{3|2;1|4}$.",
-        "ar": "أوجد محدد المصفوفة $\\matrix{3|2;1|4}$."
+        "ar": "أوجد محدد المصفوفة $\\matrix{3|2;1|4}$.",
+        "es": "Halla el determinante de $\\matrix{3|2;1|4}$."
       },
       "options": [
         "10",
@@ -294,33 +336,38 @@
       "answer": 0,
       "explain": {
         "en": "$3 × 4 − 2 × 1 = 10$.",
-        "ar": "$3 × 4 − 2 × 1 = 10$."
+        "ar": "$3 × 4 − 2 × 1 = 10$.",
+        "es": "$3 × 4 − 2 × 1 = 10$."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "Compute the top entry of $\\matrix{2|1;0|3}\\matrix{4;5}$.",
-        "ar": "احسب العنصر العلوي في $\\matrix{2|1;0|3}\\matrix{4;5}$."
+        "ar": "احسب العنصر العلوي في $\\matrix{2|1;0|3}\\matrix{4;5}$.",
+        "es": "Calcula la entrada superior de $\\matrix{2|1;0|3}\\matrix{4;5}$."
       },
       "answer": 13,
       "tol": 0,
       "solution": {
         "en": "$2 · 4 + 1 · 5 = 13$.",
-        "ar": "$2 · 4 + 1 · 5 = 13$."
+        "ar": "$2 · 4 + 1 · 5 = 13$.",
+        "es": "$2 · 4 + 1 · 5 = 13$."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "Find the determinant of the diagonal matrix with diagonal entries 2 and 3.",
-        "ar": "أوجد محدّد مصفوفة قطرية عنصرا قطرها ٢ و٣."
+        "ar": "أوجد محدّد مصفوفة قطرية عنصرا قطرها ٢ و٣.",
+        "es": "Halla el determinante de la matriz diagonal con entradas diagonales 2 y 3."
       },
       "answer": 6,
       "tol": 0,
       "solution": {
         "en": "Multiply the diagonal entries because the off-diagonal entries are zero.",
-        "ar": "اضرب عنصري القطر لأن العناصر خارج القطر تساوي صفراً."
+        "ar": "اضرب عنصري القطر لأن العناصر خارج القطر تساوي صفراً.",
+        "es": "Multiplica las entradas diagonales, porque las demás son cero."
       }
     },
     {
@@ -328,15 +375,18 @@
       "items": [
         {
           "en": "A matrix is a table that acts on vectors.",
-          "ar": "المصفوفة جدول يؤثر في المتجهات."
+          "ar": "المصفوفة جدول يؤثر في المتجهات.",
+          "es": "Una matriz es una tabla que actúa sobre vectores."
         },
         {
           "en": "Multiply rows by columns; order matters.",
-          "ar": "نضرب الصفوف في الأعمدة، والترتيب مهم."
+          "ar": "نضرب الصفوف في الأعمدة، والترتيب مهم.",
+          "es": "Multiplica filas por columnas; el orden importa."
         },
         {
           "en": "Non-zero determinant ⇔ inverse exists ⇔ unique solution.",
-          "ar": "المحدد غير الصفري ⇔ وجود المعكوس ⇔ حل وحيد."
+          "ar": "المحدد غير الصفري ⇔ وجود المعكوس ⇔ حل وحيد.",
+          "es": "Determinante distinto de cero ⇔ existe la inversa ⇔ solución única."
         }
       ]
     }
@@ -347,7 +397,8 @@
       "url": "https://openstax.org/books/college-algebra-2e/pages/7-5-matrices-and-matrix-operations",
       "note": {
         "en": "adding and multiplying matrices",
-        "ar": "جمع المصفوفات وضربها"
+        "ar": "جمع المصفوفات وضربها",
+        "es": "suma y multiplicación de matrices"
       }
     },
     {
@@ -355,7 +406,8 @@
       "url": "https://openstax.org/books/college-algebra-2e/pages/7-6-solving-systems-with-gaussian-elimination",
       "note": {
         "en": "matrices for systems of equations",
-        "ar": "المصفوفات لحل أنظمة المعادلات"
+        "ar": "المصفوفات لحل أنظمة المعادلات",
+        "es": "matrices para sistemas de ecuaciones"
       }
     },
     {
@@ -363,7 +415,8 @@
       "url": "https://www.mathsisfun.com/algebra/matrix-introduction.html",
       "note": {
         "en": "friendly introduction",
-        "ar": "مدخل ميسّر"
+        "ar": "مدخل ميسّر",
+        "es": "introducción amena"
       }
     },
     {
@@ -371,12 +424,14 @@
       "url": "https://immersivemath.com/",
       "note": {
         "en": "interactive matrix diagrams",
-        "ar": "رسوم تفاعلية للمصفوفات"
+        "ar": "رسوم تفاعلية للمصفوفات",
+        "es": "diagramas interactivos de matrices"
       }
     }
   ],
   "definition": {
     "en": "A matrix is a rectangular table of entries arranged in rows and columns. It can represent data, a system of equations or a linear transformation.",
-    "ar": "المصفوفة جدول مستطيل من عناصر مرتّبة في صفوف وأعمدة. ويمكن أن تمثّل بيانات أو نظام معادلات أو تحويلاً خطياً."
+    "ar": "المصفوفة جدول مستطيل من عناصر مرتّبة في صفوف وأعمدة. ويمكن أن تمثّل بيانات أو نظام معادلات أو تحويلاً خطياً.",
+    "es": "Una matriz es una tabla rectangular de entradas dispuestas en filas y columnas. Puede representar datos, un sistema de ecuaciones o una transformación lineal."
   }
 }

@@ -3,11 +3,13 @@
   "topic": 5,
   "title": {
     "en": "Applications of integration",
-    "ar": "تطبيقات التكامل"
+    "ar": "تطبيقات التكامل",
+    "es": "Aplicaciones de la integración"
   },
   "question": {
     "en": "How do thin slices add up to an area or a volume?",
-    "ar": "كيف تتجمّع الشرائح الرقيقة لتعطي مساحة أو حجماً؟"
+    "ar": "كيف تتجمّع الشرائح الرقيقة لتعطي مساحة أو حجماً؟",
+    "es": "¿Cómo se suman rebanadas finas hasta formar un área o un volumen?"
   },
   "prereq": [
     "integration"
@@ -19,11 +21,13 @@
   "objectives": [
     {
       "en": "Integration accumulates slices. For area, integrate the nonnegative height between the two curves. For volume, integrate each cross-section’s area.",
-      "ar": "يجمع التكامل الشرائح. لإيجاد المساحة، كامل الارتفاع غير السالب بين المنحنيين. ولإيجاد الحجم، كامل مساحة المقطع العرضي."
+      "ar": "يجمع التكامل الشرائح. لإيجاد المساحة، كامل الارتفاع غير السالب بين المنحنيين. ولإيجاد الحجم، كامل مساحة المقطع العرضي.",
+      "es": "La integración acumula rebanadas. Para el área, integra la altura no negativa entre las dos curvas. Para el volumen, integra el área de cada sección transversal."
     },
     {
       "en": "Cross-sections from a design can estimate the volume of a manufactured part.",
-      "ar": "تقدّر المقاطع العرضية في التصميم حجم جزء مُصنّع."
+      "ar": "تقدّر المقاطع العرضية في التصميم حجم جزء مُصنّع.",
+      "es": "Las secciones transversales de un diseño permiten estimar el volumen de una pieza fabricada."
     }
   ],
   "blocks": [
@@ -31,11 +35,13 @@
       "t": "model",
       "title": {
         "en": "A region between two boundaries",
-        "ar": "منطقة بين حدّين"
+        "ar": "منطقة بين حدّين",
+        "es": "Una región entre dos fronteras"
       },
       "text": {
         "en": "On $0≤x≤2$, a straight boundary has height $y=x$ and a flat boundary has height $y=2$. What is the area between them?",
-        "ar": "على $0≤x≤2$ يرتفع حد مستقيم إلى $y=x$ وحد أفقي إلى $y=2$. فما المساحة بينهما؟"
+        "ar": "على $0≤x≤2$ يرتفع حد مستقيم إلى $y=x$ وحد أفقي إلى $y=2$. فما المساحة بينهما؟",
+        "es": "En $0≤x≤2$, una frontera recta tiene altura $y=x$ y una frontera plana tiene altura $y=2$. ¿Cuál es el área entre ellas?"
       }
     },
     {
@@ -65,63 +71,74 @@
       ],
       "caption": {
         "en": "At each x, measure the gap from y = x to y = 2.",
-        "ar": "عند كل x قِس المسافة الرأسية من y = x إلى y = 2."
+        "ar": "عند كل x قِس المسافة الرأسية من y = x إلى y = 2.",
+        "es": "En cada x, mide la separación desde y = x hasta y = 2."
       }
     },
     {
       "t": "def",
       "text": {
         "en": "Integration accumulates slices. For area, integrate the nonnegative height between the two curves. For volume, integrate each cross-section’s area.",
-        "ar": "يجمع التكامل الشرائح. لإيجاد المساحة، كامل الارتفاع غير السالب بين المنحنيين. ولإيجاد الحجم، كامل مساحة المقطع العرضي."
+        "ar": "يجمع التكامل الشرائح. لإيجاد المساحة، كامل الارتفاع غير السالب بين المنحنيين. ولإيجاد الحجم، كامل مساحة المقطع العرضي.",
+        "es": "La integración acumula rebanadas. Para el área, integra la altura no negativa entre las dos curvas. Para el volumen, integra el área de cada sección transversal."
       }
     },
     {
       "t": "why",
       "text": {
         "en": "Each vertical strip has area approximately height times width. With thinner strips the approximation tends to the integral. A slab of a solid uses cross-sectional area times thickness instead.",
-        "ar": "مساحة كل شريط رأسي تقارب ارتفاعه مضروباً في عرضه. عندما تصغر الشرائح يقترب التقريب من التكامل. وفي الجسم الصلب نضرب مساحة المقطع في سُمك الشريحة."
+        "ar": "مساحة كل شريط رأسي تقارب ارتفاعه مضروباً في عرضه. عندما تصغر الشرائح يقترب التقريب من التكامل. وفي الجسم الصلب نضرب مساحة المقطع في سُمك الشريحة.",
+        "es": "Cada franja vertical tiene un área aproximada de altura por ancho. Con franjas más finas, la aproximación tiende a la integral. Una rebanada de un sólido usa, en cambio, el área de la sección transversal por el grosor."
       }
     },
     {
       "t": "example",
       "title": {
         "en": "Area between the lines",
-        "ar": "المساحة بين المستقيمين"
+        "ar": "المساحة بين المستقيمين",
+        "es": "Área entre las rectas"
       },
       "steps": [
         {
           "en": "On $0≤x≤2$, the upper line is $y=2$ and the lower line is $y=x$. Each vertical strip has height $2−x$.",
-          "ar": "على الفترة $0≤x≤2$، المستقيم الأعلى هو $y=2$ والأسفل هو $y=x$، فارتفاع الشريحة الرأسية $2−x$."
+          "ar": "على الفترة $0≤x≤2$، المستقيم الأعلى هو $y=2$ والأسفل هو $y=x$، فارتفاع الشريحة الرأسية $2−x$.",
+          "es": "En $0≤x≤2$, la recta superior es $y=2$ y la inferior es $y=x$. Cada franja vertical tiene altura $2−x$."
         },
         {
           "en": "The area is $∫₀²(2−x)dx=[2x−x²/2]₀²=4−2=2$ square units.",
-          "ar": "المساحة $∫₀²(2−x)dx=[2x−x²/2]₀²=4−2=2$ وحدة مربعة."
+          "ar": "المساحة $∫₀²(2−x)dx=[2x−x²/2]₀²=4−2=2$ وحدة مربعة.",
+          "es": "El área es $∫₀²(2−x)dx=[2x−x²/2]₀²=4−2=2$ unidades cuadradas."
         },
         {
           "en": "The region is a right triangle with legs 2 and 2. Its area is also $½×2×2=2$.",
-          "ar": "المنطقة مثلث قائم ضلعاه القائمان ٢ و٢، ومساحته أيضًا $½×2×2=2$."
+          "ar": "المنطقة مثلث قائم ضلعاه القائمان ٢ و٢، ومساحته أيضًا $½×2×2=2$.",
+          "es": "La región es un triángulo rectángulo de catetos 2 y 2. Su área también es $½×2×2=2$."
         }
       ],
       "stepDiagram": true,
       "intro": {
         "en": "Find the area between $y=2$ and $y=x$ from $x=0$ to $x=2$.",
-        "ar": "أوجد المساحة بين $y=2$ و$y=x$ من $x=0$ إلى $x=2$."
+        "ar": "أوجد المساحة بين $y=2$ و$y=x$ من $x=0$ إلى $x=2$.",
+        "es": "Halla el área entre $y=2$ e $y=x$ desde $x=0$ hasta $x=2$."
       }
     },
     {
       "t": "example",
       "title": {
         "en": "Volume from disks",
-        "ar": "الحجم من الأقراص"
+        "ar": "الحجم من الأقراص",
+        "es": "Volumen con discos"
       },
       "steps": [
         {
           "en": "Rotate the region under $y=x$ from 0 to 2 about the x-axis. Each disk has radius x and area $πx²$.",
-          "ar": "أدر المنطقة تحت $y=x$ من ٠ إلى ٢ حول محور السينات. نصف قطر كل قرص x ومساحته $πx²$."
+          "ar": "أدر المنطقة تحت $y=x$ من ٠ إلى ٢ حول محور السينات. نصف قطر كل قرص x ومساحته $πx²$.",
+          "es": "Gira la región bajo $y=x$ de 0 a 2 alrededor del eje x. Cada disco tiene radio x y área $πx²$."
         },
         {
           "en": "Integrate $πx²$ to obtain $8π/3$ cubic units.",
-          "ar": "كامل $πx²$ لتحصل على $8π/3$ وحدة مكعّبة."
+          "ar": "كامل $πx²$ لتحصل على $8π/3$ وحدة مكعّبة.",
+          "es": "Integra $πx²$ para obtener $8π/3$ unidades cúbicas."
         }
       ],
       "stepDiagram": true
@@ -130,15 +147,18 @@
       "t": "mistake",
       "wrong": {
         "en": "Use one signed difference even where the curves cross.",
-        "ar": "استخدم فرقاً موقّعاً واحداً حتى عندما يتقاطع المنحنيان."
+        "ar": "استخدم فرقاً موقّعاً واحداً حتى عندما يتقاطع المنحنيان.",
+        "es": "Usar una sola diferencia con signo incluso donde las curvas se cruzan."
       },
       "right": {
         "en": "Split at each crossing and subtract lower from upper on every piece.",
-        "ar": "اقسم الفترة عند التقاطعات واطرح الأدنى من الأعلى في كل جزء."
+        "ar": "اقسم الفترة عند التقاطعات واطرح الأدنى من الأعلى في كل جزء.",
+        "es": "Divide en cada cruce y, en cada tramo, resta la inferior de la superior."
       },
       "why": {
         "en": "Each vertical strip has area approximately height times width. With thinner strips the approximation tends to the integral. A slab of a solid uses cross-sectional area times thickness instead.",
-        "ar": "مساحة كل شريط رأسي تقارب ارتفاعه مضروباً في عرضه. عندما تصغر الشرائح يقترب التقريب من التكامل. وفي الجسم الصلب نضرب مساحة المقطع في سُمك الشريحة."
+        "ar": "مساحة كل شريط رأسي تقارب ارتفاعه مضروباً في عرضه. عندما تصغر الشرائح يقترب التقريب من التكامل. وفي الجسم الصلب نضرب مساحة المقطع في سُمك الشريحة.",
+        "es": "Cada franja vertical tiene un área aproximada de altura por ancho. Con franjas más finas, la aproximación tiende a la integral. Una rebanada de un sólido usa, en cambio, el área de la sección transversal por el grosor."
       }
     },
     {
@@ -147,11 +167,13 @@
         {
           "title": {
             "en": "Material estimates",
-            "ar": "تقدير المواد"
+            "ar": "تقدير المواد",
+            "es": "Estimaciones de material"
           },
           "text": {
             "en": "Cross-sections from a design can estimate the volume of a manufactured part.",
-            "ar": "تقدّر المقاطع العرضية في التصميم حجم جزء مُصنّع."
+            "ar": "تقدّر المقاطع العرضية في التصميم حجم جزء مُصنّع.",
+            "es": "Las secciones transversales de un diseño permiten estimar el volumen de una pieza fabricada."
           }
         }
       ]
@@ -160,12 +182,14 @@
       "t": "num",
       "q": {
         "en": "Find the area between $y=4$ and $y=x$ for $0≤x≤2$.",
-        "ar": "أوجد المساحة بين $y=4$ و$y=x$ على $0≤x≤2$."
+        "ar": "أوجد المساحة بين $y=4$ و$y=x$ على $0≤x≤2$.",
+        "es": "Halla el área entre $y=4$ e $y=x$ para $0≤x≤2$."
       },
       "answer": 6,
       "solution": {
         "en": "$8−2=6$.",
-        "ar": "$8−2=6$."
+        "ar": "$8−2=6$.",
+        "es": "$8−2=6$."
       },
       "tol": 0
     },
@@ -173,12 +197,14 @@
       "t": "num",
       "q": {
         "en": "A solid has cross-sectional area 5 along a length of 4. Find its volume.",
-        "ar": "مساحة مقطع جسم ثابتة وتساوي ٥ على طول ٤. أوجد حجمه."
+        "ar": "مساحة مقطع جسم ثابتة وتساوي ٥ على طول ٤. أوجد حجمه.",
+        "es": "Un sólido tiene sección transversal de área 5 a lo largo de una longitud de 4. Halla su volumen."
       },
       "answer": 20,
       "solution": {
         "en": "Integrate the constant 5 over 4 units.",
-        "ar": "كامل الثابت ٥ على طول ٤ وحدات."
+        "ar": "كامل الثابت ٥ على طول ٤ وحدات.",
+        "es": "Integra la constante 5 a lo largo de 4 unidades."
       },
       "tol": 0
     },
@@ -186,11 +212,13 @@
       "t": "mcq",
       "q": {
         "en": "What is the disk area for radius $r(x)$?",
-        "ar": "ما مساحة القرص ذي نصف القطر $r(x)$؟"
+        "ar": "ما مساحة القرص ذي نصف القطر $r(x)$؟",
+        "es": "¿Cuál es el área del disco de radio $r(x)$?"
       },
       "explain": {
         "en": "Apply the circle area formula at each x.",
-        "ar": "طبّق صيغة مساحة الدائرة عند كل x."
+        "ar": "طبّق صيغة مساحة الدائرة عند كل x.",
+        "es": "Aplica la fórmula del área del círculo en cada x."
       },
       "options": [
         "$πr(x)^2$",
@@ -204,11 +232,13 @@
       "items": [
         {
           "en": "Integration accumulates slices. For area, integrate the nonnegative height between the two curves. For volume, integrate each cross-section’s area.",
-          "ar": "يجمع التكامل الشرائح. لإيجاد المساحة، كامل الارتفاع غير السالب بين المنحنيين. ولإيجاد الحجم، كامل مساحة المقطع العرضي."
+          "ar": "يجمع التكامل الشرائح. لإيجاد المساحة، كامل الارتفاع غير السالب بين المنحنيين. ولإيجاد الحجم، كامل مساحة المقطع العرضي.",
+          "es": "La integración acumula rebanadas. Para el área, integra la altura no negativa entre las dos curvas. Para el volumen, integra el área de cada sección transversal."
         },
         {
           "en": "Split at each crossing and subtract lower from upper on every piece.",
-          "ar": "اقسم الفترة عند التقاطعات واطرح الأدنى من الأعلى في كل جزء."
+          "ar": "اقسم الفترة عند التقاطعات واطرح الأدنى من الأعلى في كل جزء.",
+          "es": "Divide en cada cruce y, en cada tramo, resta la inferior de la superior."
         }
       ]
     }
@@ -221,6 +251,7 @@
   ],
   "definition": {
     "en": "Integration accumulates slices. For area, integrate the nonnegative height between the two curves. For volume, integrate each cross-section’s area.",
-    "ar": "يجمع التكامل الشرائح. لإيجاد المساحة، كامل الارتفاع غير السالب بين المنحنيين. ولإيجاد الحجم، كامل مساحة المقطع العرضي."
+    "ar": "يجمع التكامل الشرائح. لإيجاد المساحة، كامل الارتفاع غير السالب بين المنحنيين. ولإيجاد الحجم، كامل مساحة المقطع العرضي.",
+    "es": "La integración acumula rebanadas. Para el área, integra la altura no negativa entre las dos curvas. Para el volumen, integra el área de cada sección transversal."
   }
 }

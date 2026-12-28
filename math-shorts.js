@@ -1,8 +1,8 @@
-registerExample('speedometerLimit', T('Read the speedometer at one instant', 'اقرأ عدّاد السرعة عند لحظة واحدة'),
-  T('Does the average speed approach the same value from either side of three seconds?', 'هل تقترب السرعة المتوسطة من القيمة نفسها من جانبي الثانية الثالثة؟'), {
+registerExample('speedometerLimit', T('Read the speedometer at one instant', 'اقرأ عدّاد السرعة عند لحظة واحدة', 'Lee el velocímetro en un instante'),
+  T('Does the average speed approach the same value from either side of three seconds?', 'هل تقترب السرعة المتوسطة من القيمة نفسها من جانبي الثانية الثالثة؟', '¿La velocidad media se acerca al mismo valor por ambos lados de los tres segundos?'), {
   defaults: { step: 0, side: 1 }, height: 310,
-  controls: st => exampleSlider(st, 'step', exampleCopy('Shrink the time interval', 'ضيّق الفترة الزمنية'), 0, 3) +
-    exampleChoices('side', [[-1, exampleCopy('Before 3 s', 'قبل ٣ ثوانٍ')], [1, exampleCopy('After 3 s', 'بعد ٣ ثوانٍ')]], st.side),
+  controls: st => exampleSlider(st, 'step', exampleCopy('Shrink the time interval', 'ضيّق الفترة الزمنية', 'Reduce el intervalo de tiempo'), 0, 3) +
+    exampleChoices('side', [[-1, exampleCopy('Before 3 s', 'قبل ٣ ثوانٍ', 'Antes de 3 s')], [1, exampleCopy('After 3 s', 'بعد ٣ ثوانٍ', 'Después de 3 s')]], st.side),
   act(action, value, st) { if (action === 'side') st.side = +value; },
   draw(el, st) {
     const h = st.side * 10 ** -st.step;
@@ -15,18 +15,18 @@ registerExample('speedometerLimit', T('Read the speedometer at one instant', 'ا
       examplePath(curve(t => 18 + 12 * (t - 3)), exampleGreen, 'stroke-dasharray="8 5"') +
       examplePath(`M${X(3)} ${Y(18)} L${X(point)} ${Y(position(point))}`, exampleBlue) +
       exampleDot(X(point), Y(position(point)), exampleBlue) + exampleDot(X(3), Y(18), exampleGreen) + '</g>' +
-      exampleLabel(95, 18, exampleCopy('Distance (m)', 'المسافة (م)')) +
-      exampleLabel(542, 306, exampleCopy('Time (s)', 'الزمن (ث)'));
+      exampleLabel(95, 18, exampleCopy('Distance (m)', 'المسافة (م)', 'Distancia (m)')) +
+      exampleLabel(542, 306, exampleCopy('Time (s)', 'الزمن (ث)', 'Tiempo (s)'));
     return { picture, explanation: exampleCopy(
       `Average speed over the selected interval is **${fmt(slope, 3)} m/s**. The dashed tangent gives **12 m/s** at 3 seconds.`,
-      `السرعة المتوسطة على الفترة المختارة **${fmt(slope, 3)} م/ث**. ويعطي المماس المتقطّع سرعة لحظية مقدارها **12 م/ث** عند الثانية الثالثة.`) };
+      `السرعة المتوسطة على الفترة المختارة **${fmt(slope, 3)} م/ث**. ويعطي المماس المتقطّع سرعة لحظية مقدارها **12 م/ث** عند الثانية الثالثة.`, `La velocidad media en el intervalo elegido es **${fmt(slope, 3)} m/s**. La tangente discontinua da **12 m/s** a los 3 segundos.`) };
   }
 });
 
-registerExample('squareCorner', T('Fill the missing corner', 'املأ الركن الناقص'),
-  T('What must you add to turn the pieces into one square?', 'ماذا تضيف إلى القطع حتى تصبح مربّعاً كاملاً؟'), {
+registerExample('squareCorner', T('Fill the missing corner', 'املأ الركن الناقص', 'Rellena la esquina que falta'),
+  T('What must you add to turn the pieces into one square?', 'ماذا تضيف إلى القطع حتى تصبح مربّعاً كاملاً؟', '¿Qué debes añadir para convertir las piezas en un solo cuadrado?'), {
   defaults: { filled: 0 },
-  controls: st => exampleChoices('filled', [[0, exampleCopy('Show the gap', 'أظهر الفراغ')], [1, exampleCopy('Fill the corner', 'املأ الركن')]], st.filled),
+  controls: st => exampleChoices('filled', [[0, exampleCopy('Show the gap', 'أظهر الفراغ', 'Mostrar el hueco')], [1, exampleCopy('Fill the corner', 'املأ الركن', 'Rellenar la esquina')]], st.filled),
   act(action, value, st) { if (action === 'filled') st.filled = +value; },
   draw(el, { filled }) {
     setSeg(el, 'filled', filled);
@@ -39,16 +39,16 @@ registerExample('squareCorner', T('Fill the missing corner', 'املأ الرك�
       exampleLabel(184, 160, '5') + (filled ? exampleLabel(287, 238, 'x + 5', 23) : '');
     return { picture, explanation: filled ? exampleCopy(
       '$x²+10x+25=(x+5)²$. Add the same 25 to the right-hand side of the equation.',
-      '$x²+10x+25=(x+5)²$. أضف ٢٥ نفسها إلى الطرف الأيمن من المعادلة.')
-      : exampleCopy('Split $10x$ into two strips of area $5x$. Each missing edge is 5 units long.', 'اقسم $10x$ إلى شريطين مساحة كلٍّ منهما $5x$. طول كل ضلع من الركن الناقص ٥ وحدات.') };
+      '$x²+10x+25=(x+5)²$. أضف ٢٥ نفسها إلى الطرف الأيمن من المعادلة.', '$x²+10x+25=(x+5)²$. Suma el mismo 25 al lado derecho de la ecuación.')
+      : exampleCopy('Split $10x$ into two strips of area $5x$. Each missing edge is 5 units long.', 'اقسم $10x$ إلى شريطين مساحة كلٍّ منهما $5x$. طول كل ضلع من الركن الناقص ٥ وحدات.', 'Divide $10x$ en dos franjas de área $5x$. Cada borde que falta mide 5 unidades.') };
   }
 });
 
-registerExample('bridgeBrace', T('Test a bridge frame with and without a brace', 'اختبر إطار الجسر مع الدعامة وبدونها'),
-  T('Can pins rotate while all four bars keep the same length?', 'هل تدور المفاصل مع بقاء أطوال القضبان الأربعة ثابتة؟'), {
+registerExample('bridgeBrace', T('Test a bridge frame with and without a brace', 'اختبر إطار الجسر مع الدعامة وبدونها', 'Prueba el armazón de un puente con y sin refuerzo'),
+  T('Can pins rotate while all four bars keep the same length?', 'هل تدور المفاصل مع بقاء أطوال القضبان الأربعة ثابتة؟', '¿Pueden girar las articulaciones mientras las cuatro barras conservan su longitud?'), {
   defaults: { angle: 90, brace: 0 },
-  controls: st => exampleSlider(st, 'angle', exampleCopy('Tilt the side bars', 'أمِل القضيبين الجانبيين'), 55, 125) +
-    exampleChoices('brace', [[0, exampleCopy('Unbraced', 'دون دعامة')], [1, exampleCopy('Add a diagonal', 'أضف دعامة قطرية')]], st.brace),
+  controls: st => exampleSlider(st, 'angle', exampleCopy('Tilt the side bars', 'أمِل القضيبين الجانبيين', 'Inclinar las barras laterales'), 55, 125) +
+    exampleChoices('brace', [[0, exampleCopy('Unbraced', 'دون دعامة', 'Sin refuerzo')], [1, exampleCopy('Add a diagonal', 'أضف دعامة قطرية', 'Añadir una diagonal')]], st.brace),
   act(action, value, st) { if (action === 'brace') st.brace = +value; },
   draw(el, st) {
     const radians = st.angle * Math.PI / 180;
@@ -61,10 +61,10 @@ registerExample('bridgeBrace', T('Test a bridge frame with and without a brace',
       examplePath(`M${a} L${b} L${c} L${d} Z`) +
       (st.brace ? examplePath(`M${a} L${c}`, exampleGreen) : '') +
       [a,b,c,d].map(([x,y]) => exampleDot(x,y,exampleBlue,8)).join('') +
-      exampleLabel(300, 226, exampleCopy('Fixed-length bars, hinged joints', 'قضبان ثابتة الطول ومفاصل دوّارة'), 23);
+      exampleLabel(300, 226, exampleCopy('Fixed-length bars, hinged joints', 'قضبان ثابتة الطول ومفاصل دوّارة', 'Barras de longitud fija, uniones articuladas'), 23);
     return { picture, explanation: st.brace ? exampleCopy(
       'The brace fixes the diagonal length at the selected angle. It creates two triangles, each with three fixed side lengths.',
-      'تثبّت الدعامة طول القطر عند الزاوية المختارة. وتنشئ مثلثين لكلٍّ منهما ثلاثة أضلاع ثابتة الأطوال.')
-      : exampleCopy('The side lengths stay fixed while the angles change. Add a diagonal to lock the shape.', 'تبقى أطوال الأضلاع ثابتة فيما تتغيّر الزوايا. أضف دعامة قطرية لتثبّت الشكل.') };
+      'تثبّت الدعامة طول القطر عند الزاوية المختارة. وتنشئ مثلثين لكلٍّ منهما ثلاثة أضلاع ثابتة الأطوال.', 'El refuerzo fija la longitud de la diagonal en el ángulo elegido. Crea dos triángulos, cada uno con tres lados de longitud fija.')
+      : exampleCopy('The side lengths stay fixed while the angles change. Add a diagonal to lock the shape.', 'تبقى أطوال الأضلاع ثابتة فيما تتغيّر الزوايا. أضف دعامة قطرية لتثبّت الشكل.', 'Las longitudes de los lados quedan fijas mientras cambian los ángulos. Añade una diagonal para bloquear la forma.') };
   }
 });

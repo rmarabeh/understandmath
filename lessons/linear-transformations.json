@@ -11,24 +11,29 @@
   ],
   "title": {
     "en": "Linear transformations",
-    "ar": "التحويلات الخطية"
+    "ar": "التحويلات الخطية",
+    "es": "Transformaciones lineales"
   },
   "question": {
     "en": "What does a matrix actually do to space?",
-    "ar": "ماذا تفعل المصفوفة بالفضاء فعلاً؟"
+    "ar": "ماذا تفعل المصفوفة بالفضاء فعلاً؟",
+    "es": "¿Qué le hace realmente una matriz al espacio?"
   },
   "objectives": [
     {
       "en": "See a matrix as a transformation of the plane.",
-      "ar": "رؤية المصفوفة تحويلاً للمستوى."
+      "ar": "رؤية المصفوفة تحويلاً للمستوى.",
+      "es": "Ver una matriz como una transformación del plano."
     },
     {
       "en": "Read the transformation from where the basis vectors go.",
-      "ar": "قراءة التحويل من مواضع متجهات الأساس الجديدة."
+      "ar": "قراءة التحويل من مواضع متجهات الأساس الجديدة.",
+      "es": "Leer la transformación a partir de adónde van los vectores de la base."
     },
     {
       "en": "Interpret the determinant as an area scale factor.",
-      "ar": "تفسير المحدد معاملاً لتغير المساحة."
+      "ar": "تفسير المحدد معاملاً لتغير المساحة.",
+      "es": "Interpretar el determinante como factor de escala de las áreas."
     }
   ],
   "blocks": [
@@ -36,18 +41,21 @@
       "t": "h",
       "text": {
         "en": "Start with a real situation",
-        "ar": "لنبدأ بموقف من الواقع"
+        "ar": "لنبدأ بموقف من الواقع",
+        "es": "Empieza con una situación real"
       }
     },
     {
       "t": "model",
       "title": {
         "en": "Editing a photo",
-        "ar": "تحرير صورة"
+        "ar": "تحرير صورة",
+        "es": "Editar una foto"
       },
       "text": {
         "en": "In a photo app you can rotate, flip, stretch or slant (\"shear\") a picture. Each tool moves every pixel by the same rule, keeps straight lines straight and keeps the centre fixed. Every one of these tools is a 2 × 2 matrix.",
-        "ar": "في تطبيق الصور يمكنك تدوير الصورة أو قلبها أو مدّها أو إمالتها (القص). كل أداة تحرّك كل بكسل بالقاعدة نفسها، وتُبقي الخطوط المستقيمة مستقيمة والمركز ثابتاً. وكل واحدة من هذه الأدوات مصفوفة ٢ × ٢."
+        "ar": "في تطبيق الصور يمكنك تدوير الصورة أو قلبها أو مدّها أو إمالتها (القص). كل أداة تحرّك كل بكسل بالقاعدة نفسها، وتُبقي الخطوط المستقيمة مستقيمة والمركز ثابتاً. وكل واحدة من هذه الأدوات مصفوفة ٢ × ٢.",
+        "es": "En una aplicación de fotos puedes girar, reflejar, estirar o inclinar («cizallar») una imagen. Cada herramienta mueve todos los píxeles con la misma regla, mantiene rectas las líneas rectas y deja fijo el centro. Cada una de estas herramientas es una matriz 2 × 2."
       }
     },
     {
@@ -58,7 +66,8 @@
           "icon": "🖼️",
           "label": {
             "en": "Original photo",
-            "ar": "الصورة الأصلية"
+            "ar": "الصورة الأصلية",
+            "es": "Foto original"
           },
           "value": ""
         },
@@ -66,7 +75,8 @@
           "icon": "↔",
           "label": {
             "en": "Stretch horizontally",
-            "ar": "مدّد أفقياً"
+            "ar": "مدّد أفقياً",
+            "es": "Estirar en horizontal"
           },
           "value": "×2"
         },
@@ -74,14 +84,16 @@
           "icon": "▭",
           "label": {
             "en": "Pixels follow one rule",
-            "ar": "تتحرك البكسلات بقاعدة واحدة"
+            "ar": "تتحرك البكسلات بقاعدة واحدة",
+            "es": "Los píxeles siguen una regla"
           },
           "value": ""
         }
       ],
       "caption": {
         "en": "Original photo, Stretch horizontally (×2), Pixels follow one rule.",
-        "ar": "الصورة الأصلية، مدّد أفقياً (×2)، تتحرك البكسلات بقاعدة واحدة."
+        "ar": "الصورة الأصلية، مدّد أفقياً (×2)، تتحرك البكسلات بقاعدة واحدة.",
+        "es": "Foto original, Estirar en horizontal (×2), Los píxeles siguen una regla."
       }
     },
     {
@@ -103,7 +115,8 @@
       ],
       "caption": {
         "en": "Stretching sideways by 2 doubles every area: the determinant is 2.",
-        "ar": "المدّ الأفقي بمعامل ٢ يضاعف كل مساحة: المحدد يساوي ٢."
+        "ar": "المدّ الأفقي بمعامل ٢ يضاعف كل مساحة: المحدد يساوي ٢.",
+        "es": "Estirar hacia los lados por 2 duplica todas las áreas: el determinante es 2."
       }
     },
     {
@@ -111,26 +124,31 @@
       "head": [
         {
           "en": "Tool",
-          "ar": "الأداة"
+          "ar": "الأداة",
+          "es": "Herramienta"
         },
         {
           "en": "(1, 0) goes to",
-          "ar": "(1, 0) تذهب إلى"
+          "ar": "(1, 0) تذهب إلى",
+          "es": "(1, 0) va a"
         },
         {
           "en": "(0, 1) goes to",
-          "ar": "(0, 1) تذهب إلى"
+          "ar": "(0, 1) تذهب إلى",
+          "es": "(0, 1) va a"
         },
         {
           "en": "Area ×",
-          "ar": "المساحة ×"
+          "ar": "المساحة ×",
+          "es": "Área ×"
         }
       ],
       "rows": [
         [
           {
             "en": "rotate 90°",
-            "ar": "تدوير $90°$"
+            "ar": "تدوير $90°$",
+            "es": "girar 90°"
           },
           "(0, 1)",
           "(−1, 0)",
@@ -139,7 +157,8 @@
         [
           {
             "en": "flip left–right",
-            "ar": "قلب أفقي"
+            "ar": "قلب أفقي",
+            "es": "reflejar izquierda–derecha"
           },
           "(−1, 0)",
           "(0, 1)",
@@ -148,7 +167,8 @@
         [
           {
             "en": "stretch ×2 sideways",
-            "ar": "مدّ أفقي ×٢"
+            "ar": "مدّ أفقي ×٢",
+            "es": "estirar ×2 a los lados"
           },
           "(2, 0)",
           "(0, 1)",
@@ -157,7 +177,8 @@
         [
           {
             "en": "shear",
-            "ar": "قص"
+            "ar": "قص",
+            "es": "cizallar"
           },
           "(1, 0)",
           "(1, 1)",
@@ -166,28 +187,32 @@
       ],
       "caption": {
         "en": "Knowing where the two basic arrows go tells you everything; those images are the matrix columns.",
-        "ar": "معرفة أين يذهب السهمان الأساسيان تخبرك بكل شيء، وصورتاهما هما عمودا المصفوفة."
+        "ar": "معرفة أين يذهب السهمان الأساسيان تخبرك بكل شيء، وصورتاهما هما عمودا المصفوفة.",
+        "es": "Saber adónde van las dos flechas básicas te lo dice todo; esas imágenes son las columnas de la matriz."
       }
     },
     {
       "t": "h",
       "text": {
         "en": "Moving the whole grid",
-        "ar": "تحريك الشبكة كلها"
+        "ar": "تحريك الشبكة كلها",
+        "es": "Mover toda la cuadrícula"
       }
     },
     {
       "t": "p",
       "text": {
         "en": "Imagine the plane as a sheet of graph paper. A **linear transformation** stretches, rotates, reflects or shears the whole sheet, keeping grid lines straight, parallel and evenly spaced, with the origin fixed. Every such transformation is described by a matrix, and every matrix is such a transformation.",
-        "ar": "تخيّل المستوى ورقة رسم بياني. **التحويل الخطي** يمدّ الورقة كلها أو يديرها أو يعكسها أو يقصّها، مع بقاء خطوط الشبكة مستقيمة ومتوازية ومتساوية التباعد، وبقاء نقطة الأصل ثابتة. وكل تحويل من هذا النوع تصفه مصفوفة، وكل مصفوفة تحويل من هذا النوع."
+        "ar": "تخيّل المستوى ورقة رسم بياني. **التحويل الخطي** يمدّ الورقة كلها أو يديرها أو يعكسها أو يقصّها، مع بقاء خطوط الشبكة مستقيمة ومتوازية ومتساوية التباعد، وبقاء نقطة الأصل ثابتة. وكل تحويل من هذا النوع تصفه مصفوفة، وكل مصفوفة تحويل من هذا النوع.",
+        "es": "Imagina el plano como una hoja de papel cuadriculado. Una **transformación lineal** estira, gira, refleja o cizalla toda la hoja, y mantiene las líneas de la cuadrícula rectas, paralelas e igualmente espaciadas, con el origen fijo. Cada una de esas transformaciones se describe con una matriz, y toda matriz es una de esas transformaciones."
       }
     },
     {
       "t": "def",
       "text": {
         "en": "A transformation $T$ is linear if $T(\\mathbf{u} + \\mathbf{v}) = T(\\mathbf{u}) + T(\\mathbf{v})$ and $T(k\\mathbf{v}) = kT(\\mathbf{v})$. Its matrix has as columns the images of $(1, 0)$ and $(0, 1)$.",
-        "ar": "يكون التحويل $T$ خطياً إذا كان $T(\\mathbf{u} + \\mathbf{v}) = T(\\mathbf{u}) + T(\\mathbf{v})$ و $T(k\\mathbf{v}) = kT(\\mathbf{v})$. وأعمدة مصفوفته هي صورتا $(1, 0)$ و $(0, 1)$."
+        "ar": "يكون التحويل $T$ خطياً إذا كان $T(\\mathbf{u} + \\mathbf{v}) = T(\\mathbf{u}) + T(\\mathbf{v})$ و $T(k\\mathbf{v}) = kT(\\mathbf{v})$. وأعمدة مصفوفته هي صورتا $(1, 0)$ و $(0, 1)$.",
+        "es": "Una transformación $T$ es lineal si $T(\\mathbf{u} + \\mathbf{v}) = T(\\mathbf{u}) + T(\\mathbf{v})$ y $T(k\\mathbf{v}) = kT(\\mathbf{v})$. Su matriz tiene como columnas las imágenes de $(1, 0)$ y $(0, 1)$."
       }
     },
     {
@@ -236,34 +261,43 @@
       "dur": 3000,
       "note": {
         "en": "Shear matrix",
-        "ar": "مصفوفة القص"
+        "ar": "مصفوفة القص",
+        "es": "Matriz de cizalladura"
       },
       "showMatrix": true,
       "note2": {
         "en": "grid lines stay straight and parallel",
-        "ar": "خطوط الشبكة تبقى مستقيمة ومتوازية"
+        "ar": "خطوط الشبكة تبقى مستقيمة ومتوازية",
+        "es": "las líneas de la cuadrícula siguen rectas y paralelas"
       },
       "caption": {
         "en": "A linear transformation moves the whole grid at once. Watch where $i$ and $j$ land: that is all you need to know, because every other vector follows them.",
-        "ar": "التحويل الخطي يحرّك الشبكة كلها دفعة واحدة. لاحظ أين يقع $i$ و $j$: هذا كل ما تحتاج إليه، لأن كل متجه آخر يتبعهما."
+        "ar": "التحويل الخطي يحرّك الشبكة كلها دفعة واحدة. لاحظ أين يقع $i$ و $j$: هذا كل ما تحتاج إليه، لأن كل متجه آخر يتبعهما.",
+        "es": "Una transformación lineal mueve toda la cuadrícula a la vez. Observa adónde llegan $i$ y $j$: es todo lo que necesitas saber, porque los demás vectores los siguen."
       }
     },
     {
       "t": "eq",
-      "tex": "rotation by θ:  \\matrix{cos θ|−sin θ;sin θ|cos θ}        area scale factor = |det|"
+      "tex": {
+        "en": "rotation by θ:  \\matrix{cos θ|−sin θ;sin θ|cos θ}        area scale factor = |det|",
+        "ar": "rotation by θ:  \\matrix{cos θ|−sin θ;sin θ|cos θ}        area scale factor = |det|",
+        "es": "rotación de θ:  \\matrix{cos θ|−sen θ;sen θ|cos θ}        factor de escala del área = |det|"
+      }
     },
     {
       "t": "why",
       "text": {
         "en": "Every vector is $x(1, 0) + y(0, 1)$. By linearity, its image is $x · T(1, 0) + y · T(0, 1)$. So once you know where the two basis vectors land, you know where everything lands: that is why their images form the matrix. The unit square becomes a parallelogram whose area is $|\\det|$.",
-        "ar": "كل متجه هو $x(1, 0) + y(0, 1)$. وبالخطية تكون صورته $x · T(1, 0) + y · T(0, 1)$. لذا بمجرد أن تعرف أين يقع متجها الأساس تعرف أين يقع كل شيء، ولهذا تكوّن صورتاهما المصفوفة. ويتحول مربع الوحدة إلى متوازي أضلاع مساحته $|\\det|$."
+        "ar": "كل متجه هو $x(1, 0) + y(0, 1)$. وبالخطية تكون صورته $x · T(1, 0) + y · T(0, 1)$. لذا بمجرد أن تعرف أين يقع متجها الأساس تعرف أين يقع كل شيء، ولهذا تكوّن صورتاهما المصفوفة. ويتحول مربع الوحدة إلى متوازي أضلاع مساحته $|\\det|$.",
+        "es": "Todo vector es $x(1, 0) + y(0, 1)$. Por linealidad, su imagen es $x · T(1, 0) + y · T(0, 1)$. Así, una vez que sabes adónde llegan los dos vectores de la base, sabes adónde llega todo: por eso sus imágenes forman la matriz. El cuadrado unitario se convierte en un paralelogramo de área $|\\det|$."
       }
     },
     {
       "t": "example",
       "title": {
         "en": "Rotate a shape on a grid",
-        "ar": "تدوير شكل على الشبكة"
+        "ar": "تدوير شكل على الشبكة",
+        "es": "Gira una figura en una cuadrícula"
       },
       "figure": {
         "kind": "vec",
@@ -309,21 +343,25 @@
         ],
         "caption": {
           "en": "The arrows show where the basis vectors and point P land after the quarter-turn.",
-          "ar": "توضّح الأسهم مواضع متجهي الأساس والنقطة P بعد دورانها ربع دورة."
+          "ar": "توضّح الأسهم مواضع متجهي الأساس والنقطة P بعد دورانها ربع دورة.",
+          "es": "Las flechas muestran adónde llegan los vectores de la base y el punto P tras el cuarto de vuelta."
         }
       },
       "steps": [
         {
           "en": "Imagine turning the grid a quarter-turn counterclockwise around the origin. The point $(1,0)$ lands at $(0,1)$, and $(0,1)$ lands at $(−1,0)$.",
-          "ar": "تخيّل تدوير الشبكة ربع دورة عكس عقارب الساعة حول نقطة الأصل. تنتقل النقطة $(1,0)$ إلى $(0,1)$، وتنتقل النقطة $(0,1)$ إلى $(−1,0)$."
+          "ar": "تخيّل تدوير الشبكة ربع دورة عكس عقارب الساعة حول نقطة الأصل. تنتقل النقطة $(1,0)$ إلى $(0,1)$، وتنتقل النقطة $(0,1)$ إلى $(−1,0)$.",
+          "es": "Imagina que giras la cuadrícula un cuarto de vuelta en sentido antihorario alrededor del origen. El punto $(1,0)$ llega a $(0,1)$ y $(0,1)$ llega a $(−1,0)$."
         },
         {
           "en": "Use these images as the columns of the rotation matrix. Each point $(x,y)$ moves to $(−y,x)$.",
-          "ar": "استخدم إحداثيي كل صورة عمودًا في مصفوفة الدوران. بهذا تنتقل كل نقطة $(x,y)$ إلى $(−y,x)$."
+          "ar": "استخدم إحداثيي كل صورة عمودًا في مصفوفة الدوران. بهذا تنتقل كل نقطة $(x,y)$ إلى $(−y,x)$.",
+          "es": "Usa estas imágenes como columnas de la matriz de rotación. Cada punto $(x,y)$ se mueve a $(−y,x)$."
         },
         {
           "en": "A roof corner at $(2,1)$ moves to $(−1,2)$. Apply the same rule to every corner and reconnect them to see the whole shape turn.",
-          "ar": "تنتقل زاوية السقف من $(2,1)$ إلى $(−1,2)$. طبّق القاعدة نفسها على بقية الرؤوس وصِل بينها لترى دوران الشكل كله."
+          "ar": "تنتقل زاوية السقف من $(2,1)$ إلى $(−1,2)$. طبّق القاعدة نفسها على بقية الرؤوس وصِل بينها لترى دوران الشكل كله.",
+          "es": "La esquina de un techo en $(2,1)$ se mueve a $(−1,2)$. Aplica la misma regla a todas las esquinas y vuelve a unirlas para ver girar la figura entera."
         }
       ]
     },
@@ -331,16 +369,19 @@
       "t": "example",
       "title": {
         "en": "A shear",
-        "ar": "القص"
+        "ar": "القص",
+        "es": "Una cizalladura"
       },
       "steps": [
         {
           "en": "$\\matrix{1|1;0|1}$ keeps $(1, 0)$ and sends $(0, 1)$ to $(1, 1)$.",
-          "ar": "المصفوفة $\\matrix{1|1;0|1}$ تُبقي $(1, 0)$ وترسل $(0, 1)$ إلى $(1, 1)$."
+          "ar": "المصفوفة $\\matrix{1|1;0|1}$ تُبقي $(1, 0)$ وترسل $(0, 1)$ إلى $(1, 1)$.",
+          "es": "$\\matrix{1|1;0|1}$ deja fijo $(1, 0)$ y envía $(0, 1)$ a $(1, 1)$."
         },
         {
           "en": "Squares lean into parallelograms; $\\det = 1$, so areas are unchanged.",
-          "ar": "تميل المربعات فتصبح متوازيات أضلاع، و $\\det = 1$ فلا تتغير المساحات."
+          "ar": "تميل المربعات فتصبح متوازيات أضلاع، و $\\det = 1$ فلا تتغير المساحات.",
+          "es": "Los cuadrados se inclinan y forman paralelogramos; $\\det = 1$, así que las áreas no cambian."
         }
       ],
       "stepDiagram": true
@@ -349,15 +390,18 @@
       "t": "mistake",
       "wrong": {
         "en": "Moving every point 2 units right is a linear transformation.",
-        "ar": "تحريك كل نقطة وحدتين إلى اليمين تحويل خطي."
+        "ar": "تحريك كل نقطة وحدتين إلى اليمين تحويل خطي.",
+        "es": "Mover todos los puntos 2 unidades a la derecha es una transformación lineal."
       },
       "right": {
         "en": "A translation moves the origin, so it is not linear.",
-        "ar": "الانسحاب يحرّك نقطة الأصل، لذا فهو ليس خطياً."
+        "ar": "الانسحاب يحرّك نقطة الأصل، لذا فهو ليس خطياً.",
+        "es": "Una traslación mueve el origen, así que no es lineal."
       },
       "why": {
         "en": "Linear maps always send $(0, 0)$ to $(0, 0)$.",
-        "ar": "التحويلات الخطية ترسل دائماً $(0, 0)$ إلى $(0, 0)$."
+        "ar": "التحويلات الخطية ترسل دائماً $(0, 0)$ إلى $(0, 0)$.",
+        "es": "Las aplicaciones lineales siempre envían $(0, 0)$ a $(0, 0)$."
       }
     },
     {
@@ -366,31 +410,37 @@
         {
           "title": {
             "en": "3D graphics",
-            "ar": "الرسوميات ثلاثية الأبعاد"
+            "ar": "الرسوميات ثلاثية الأبعاد",
+            "es": "Gráficos 3D"
           },
           "text": {
             "en": "Every frame of a video game rotates and projects millions of points with matrices.",
-            "ar": "كل إطار في لعبة فيديو يدير ملايين النقاط ويسقطها باستخدام المصفوفات."
+            "ar": "كل إطار في لعبة فيديو يدير ملايين النقاط ويسقطها باستخدام المصفوفات.",
+            "es": "Cada fotograma de un videojuego gira y proyecta millones de puntos con matrices."
           }
         },
         {
           "title": {
             "en": "Robotics",
-            "ar": "الروبوتات"
+            "ar": "الروبوتات",
+            "es": "Robótica"
           },
           "text": {
             "en": "Robot arms combine rotation matrices to place their hands precisely.",
-            "ar": "تجمع أذرع الروبوتات مصفوفات الدوران لوضع أيديها بدقة."
+            "ar": "تجمع أذرع الروبوتات مصفوفات الدوران لوضع أيديها بدقة.",
+            "es": "Los brazos robóticos combinan matrices de rotación para colocar la mano con precisión."
           }
         },
         {
           "title": {
             "en": "Image editing",
-            "ar": "تحرير الصور"
+            "ar": "تحرير الصور",
+            "es": "Edición de imágenes"
           },
           "text": {
             "en": "Rotate, flip and skew tools apply linear transformations to pixels.",
-            "ar": "أدوات التدوير والقلب والإمالة تطبّق تحويلات خطية على البكسلات."
+            "ar": "أدوات التدوير والقلب والإمالة تطبّق تحويلات خطية على البكسلات.",
+            "es": "Las herramientas de girar, reflejar e inclinar aplican transformaciones lineales a los píxeles."
           }
         }
       ]
@@ -399,7 +449,8 @@
       "t": "mcq",
       "q": {
         "en": "Which matrix reflects points in the x-axis?",
-        "ar": "أي مصفوفة تعكس النقاط حول المحور السيني؟"
+        "ar": "أي مصفوفة تعكس النقاط حول المحور السيني؟",
+        "es": "¿Qué matriz refleja los puntos en el eje x?"
       },
       "options": [
         "$\\matrix{1|0;0|−1}$",
@@ -410,33 +461,38 @@
       "answer": 0,
       "explain": {
         "en": "$(1, 0)$ stays, $(0, 1)$ goes to $(0, −1)$: those are the columns.",
-        "ar": "يبقى $(1, 0)$، ويذهب $(0, 1)$ إلى $(0, −1)$: وهذان هما العمودان."
+        "ar": "يبقى $(1, 0)$، ويذهب $(0, 1)$ إلى $(0, −1)$: وهذان هما العمودان.",
+        "es": "$(1, 0)$ se queda, $(0, 1)$ va a $(0, −1)$: esas son las columnas."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "A transformation has matrix $\\matrix{3|0;0|2}$. By what factor does it multiply areas?",
-        "ar": "لتحويل المصفوفة $\\matrix{3|0;0|2}$. بأي معامل يضرب المساحات؟"
+        "ar": "لتحويل المصفوفة $\\matrix{3|0;0|2}$. بأي معامل يضرب المساحات؟",
+        "es": "Una transformación tiene matriz $\\matrix{3|0;0|2}$. ¿Por qué factor multiplica las áreas?"
       },
       "answer": 6,
       "tol": 0,
       "solution": {
         "en": "$\\det = 3 × 2 − 0 = 6$.",
-        "ar": "$\\det = 3 × 2 − 0 = 6$."
+        "ar": "$\\det = 3 × 2 − 0 = 6$.",
+        "es": "$\\det = 3 × 2 − 0 = 6$."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "A shear maps $(x,y)$ to $(x+y,y)$. What is the new first coordinate of $(2,3)$?",
-        "ar": "يحوّل القص $(x,y)$ إلى $(x+y,y)$. ما الإحداثي الأول الجديد للنقطة $(2,3)$؟"
+        "ar": "يحوّل القص $(x,y)$ إلى $(x+y,y)$. ما الإحداثي الأول الجديد للنقطة $(2,3)$؟",
+        "es": "Una cizalladura lleva $(x,y)$ a $(x+y,y)$. ¿Cuál es la nueva primera coordenada de $(2,3)$?"
       },
       "answer": 5,
       "tol": 0,
       "solution": {
         "en": "Add the coordinates to obtain the first coordinate $2+3=5$.",
-        "ar": "اجمع الإحداثيين لتحصل على الإحداثي الأول $2+3=5$."
+        "ar": "اجمع الإحداثيين لتحصل على الإحداثي الأول $2+3=5$.",
+        "es": "Suma las coordenadas para obtener la primera coordenada $2+3=5$."
       }
     },
     {
@@ -444,15 +500,18 @@
       "items": [
         {
           "en": "A matrix is a transformation that keeps grid lines straight and the origin fixed.",
-          "ar": "المصفوفة تحويل يُبقي خطوط الشبكة مستقيمة ونقطة الأصل ثابتة."
+          "ar": "المصفوفة تحويل يُبقي خطوط الشبكة مستقيمة ونقطة الأصل ثابتة.",
+          "es": "Una matriz es una transformación que mantiene rectas las líneas de la cuadrícula y fijo el origen."
         },
         {
           "en": "Its columns are where the basis vectors go.",
-          "ar": "أعمدتها هي مواضع متجهات الأساس الجديدة."
+          "ar": "أعمدتها هي مواضع متجهات الأساس الجديدة.",
+          "es": "Sus columnas son los lugares adonde van los vectores de la base."
         },
         {
           "en": "$|\\det|$ is the area scale factor.",
-          "ar": "$|\\det|$ هو معامل تغير المساحة."
+          "ar": "$|\\det|$ هو معامل تغير المساحة.",
+          "es": "$|\\det|$ es el factor de escala de las áreas."
         }
       ]
     }
@@ -463,7 +522,8 @@
       "url": "https://immersivemath.com/",
       "note": {
         "en": "interactive transformations of the plane",
-        "ar": "تحويلات تفاعلية للمستوى"
+        "ar": "تحويلات تفاعلية للمستوى",
+        "es": "transformaciones interactivas del plano"
       }
     },
     {
@@ -471,7 +531,8 @@
       "url": "https://www.3blue1brown.com/",
       "note": {
         "en": "matrices as transformations, visually",
-        "ar": "المصفوفات تحويلاتٍ بصرياً"
+        "ar": "المصفوفات تحويلاتٍ بصرياً",
+        "es": "las matrices como transformaciones, de forma visual"
       }
     },
     {
@@ -479,12 +540,14 @@
       "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
       "note": {
         "en": "university lectures by Gilbert Strang",
-        "ar": "محاضرات جامعية لجيلبرت سترانغ"
+        "ar": "محاضرات جامعية لجيلبرت سترانغ",
+        "es": "clases universitarias de Gilbert Strang"
       }
     }
   ],
   "definition": {
     "en": "A linear transformation maps vectors to vectors while preserving addition and multiplication by a number.",
-    "ar": "التحويل الخطي يحوّل المتّجهات إلى متّجهات مع الحفاظ على جمعها وضربها في عدد."
+    "ar": "التحويل الخطي يحوّل المتّجهات إلى متّجهات مع الحفاظ على جمعها وضربها في عدد.",
+    "es": "Una transformación lineal lleva vectores a vectores y conserva la suma y la multiplicación por un número."
   }
 }

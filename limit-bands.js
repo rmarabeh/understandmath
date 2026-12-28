@@ -1,10 +1,10 @@
 /* Explore the limit of x + 2 at x = 2 with three choices for the point value. */
 CEX['limits-continuity'] = {
-  guide: T('Fix the output tolerance ε and shrink δ. When does the graph stay inside the output band?', 'ثبّت سماحية المخرجات ε وصغّر δ. متى يبقى المنحنى داخل نطاق المخرجات؟'),
+  guide: T('Fix the output tolerance ε and shrink δ. When does the graph stay inside the output band?', 'ثبّت سماحية المخرجات ε وصغّر δ. متى يبقى المنحنى داخل نطاق المخرجات؟', 'Fija la tolerancia de salida ε y reduce δ. ¿Cuándo queda la gráfica dentro de la banda de salida?'),
   controls: [
-    [T('ε · output tolerance', 'ε · المسافة المسموح بها للمخرجات'), 0.1, 1.5, 0.1, 0.5],
-    [T('δ · input tolerance', 'δ · المسافة المسموح بها للمدخلات'), 0.1, 1.5, 0.1, 0.9],
-    [T('Value at x = 2 (0: missing, 1: 5.5, 2: 4)', 'القيمة عند x = 2 (٠: غير معرّفة، ١: ٥٫٥، ٢: ٤)'), 0, 2, 1, 0]
+    [T('ε · output tolerance', 'ε · المسافة المسموح بها للمخرجات', 'ε · tolerancia de salida'), 0.1, 1.5, 0.1, 0.5],
+    [T('δ · input tolerance', 'δ · المسافة المسموح بها للمدخلات', 'δ · tolerancia de entrada'), 0.1, 1.5, 0.1, 0.9],
+    [T('Value at x = 2 (0: missing, 1: 5.5, 2: 4)', 'القيمة عند x = 2 (٠: غير معرّفة، ١: ٥٫٥، ٢: ٤)', 'Valor en x = 2 (0: falta, 1: 5.5, 2: 4)'), 0, 2, 1, 0]
   ],
   draw: ([epsilon, delta, pointMode]) => drawToleranceBands(epsilon, delta, pointMode)
 };
@@ -46,34 +46,36 @@ function drawToleranceBands(epsilon, delta, pointMode, derivative = false) {
   const offset = (epsilon + delta) / 2;
   const witness = passes ? '' : dot(x(2 + offset), y(4 + offset), '#e11d48');
   const bandResult = passes
-    ? CT('Every nearby output fits the ε band.', 'كل مخرج قريب يقع داخل نطاق ε.')
+    ? CT('Every nearby output fits the ε band.', 'كل مخرج قريب يقع داخل نطاق ε.', 'Todas las salidas cercanas caben en la banda ε.')
     : CT('δ is too wide. The red point is inside the δ band but outside the ε band.',
-      'النطاق δ أوسع من اللازم. تقع النقطة الحمراء داخل نطاق δ ولكن خارج نطاق ε.');
+      'النطاق δ أوسع من اللازم. تقع النقطة الحمراء داخل نطاق δ ولكن خارج نطاق ε.', 'δ es demasiado grande. El punto rojo está dentro de la banda δ, pero fuera de la banda ε.');
   if (derivative) return [diagram + witness, bandResult];
   const pointResult = [
-    T('f(2) is missing, so the function is discontinuous at 2.', 'القيمة f(2) غير معرّفة، فالدالة غير متصلة عند ٢.'),
-    T('f(2) = 5.5, so it differs from the limit 4.', 'القيمة f(2) = 5.5، فهي تختلف عن النهاية ٤.'),
-    T('f(2) equals the limit 4, so the function is continuous at 2.', 'القيمة f(2) تساوي النهاية ٤، فالدالة متصلة عند ٢.')
+    T('f(2) is missing, so the function is discontinuous at 2.', 'القيمة f(2) غير معرّفة، فالدالة غير متصلة عند ٢.', 'f(2) no está definida, así que la función es discontinua en 2.'),
+    T('f(2) = 5.5, so it differs from the limit 4.', 'القيمة f(2) = 5.5، فهي تختلف عن النهاية ٤.', 'f(2) = 5.5, distinto del límite 4.'),
+    T('f(2) equals the limit 4, so the function is continuous at 2.', 'القيمة f(2) تساوي النهاية ٤، فالدالة متصلة عند ٢.', 'f(2) es igual al límite 4, así que la función es continua en 2.')
   ];
   return [diagram + witness, bandResult + ' ' + L(pointResult[pointMode])];
 }
 
 TRANSFER_SOLUTIONS['limits-continuity'] = T(
   'Draw y = x + 2 with an open circle at (2, 4). The limit at 2 is still 4. Filling the hole with the limit makes the function continuous there. Leaving it empty or filling it with a different value leaves a discontinuity.',
-  'ارسم y = x + 2 مع دائرة فارغة عند (2, 4). تبقى النهاية عند ٢ مساوية لـ٤. وملء الثقب بقيمة النهاية يجعل الدالة متصلة عند النقطة. أما ترك الثقب فارغاً أو ملؤه بقيمة مختلفة فيُبقي الدالة غير متصلة.');
+  'ارسم y = x + 2 مع دائرة فارغة عند (2, 4). تبقى النهاية عند ٢ مساوية لـ٤. وملء الثقب بقيمة النهاية يجعل الدالة متصلة عند النقطة. أما ترك الثقب فارغاً أو ملؤه بقيمة مختلفة فيُبقي الدالة غير متصلة.', 'Dibuja y = x + 2 con un círculo abierto en (2, 4). El límite en 2 sigue siendo 4. Rellenar el hueco con el límite hace que la función sea continua allí. Dejarlo vacío o rellenarlo con otro valor mantiene la discontinuidad.');
 
 I18N.en['wdb.title'] = 'How close is the secant slope to 2?';
 I18N.ar['wdb.title'] = 'ما مدى اقتراب ميل القاطع من ٢؟';
+I18N.es['wdb.title'] = '¿Qué tan cerca de 2 está la pendiente de la secante?';
 I18N.en['wdb.predict'] = 'Choose a slope tolerance ε. How small must |h| be to stay inside it?';
 I18N.ar['wdb.predict'] = 'اختر مقدار الخطأ المسموح به في الميل ε. ما أكبر مسافة يمكن أن يبتعد بها h عن الصفر مع بقاء الميل داخل النطاق؟';
+I18N.es['wdb.predict'] = 'Elige una tolerancia ε para la pendiente. ¿Qué tan pequeño debe ser |h| para quedarse dentro?';
 
 WIDGETS.derivativeBands = {
   title: 'wdb.title', predict: 'wdb.predict', defaults: { epsilon: 0.5, delta: 0.9 },
   build: st => `<svg viewBox="0 0 320 160" role="img" aria-label="${esc(L(T(
     'The secant slope h + 2 around h = 0, with input and output bands',
-    'ميل القاطع h + 2 حول h = 0 مع نطاقَي المدخلات والمخرجات')))}" data-svg></svg>
-    ${slider('epsilon', L(T('ε · slope tolerance', 'ε · المسافة المسموح بها للميل')), 0.1, 1.5, 0.1, st.epsilon)}
-    ${slider('delta', L(T('δ · step-size tolerance', 'δ · المسافة المسموح بها للخطوة')), 0.1, 1.5, 0.1, st.delta)}
+    'ميل القاطع h + 2 حول h = 0 مع نطاقَي المدخلات والمخرجات', 'La pendiente de la secante h + 2 cerca de h = 0, con bandas de entrada y salida')))}" data-svg></svg>
+    ${slider('epsilon', L(T('ε · slope tolerance', 'ε · المسافة المسموح بها للميل', 'ε · tolerancia de la pendiente')), 0.1, 1.5, 0.1, st.epsilon)}
+    ${slider('delta', L(T('δ · step-size tolerance', 'δ · المسافة المسموح بها للخطوة', 'δ · tolerancia del tamaño del paso')), 0.1, 1.5, 0.1, st.delta)}
     <div class="steps" data-result aria-live="polite"></div>`,
   draw(el, { epsilon, delta }) {
     setOut(el, 'epsilon', fmt(epsilon));

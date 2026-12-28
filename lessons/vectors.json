@@ -12,24 +12,29 @@
   ],
   "title": {
     "en": "Vectors",
-    "ar": "المتجهات"
+    "ar": "المتجهات",
+    "es": "Vectores"
   },
   "question": {
     "en": "How do we describe quantities that have both a size and a direction?",
-    "ar": "كيف نصف كميات لها مقدار واتجاه معاً؟"
+    "ar": "كيف نصف كميات لها مقدار واتجاه معاً؟",
+    "es": "¿Cómo describimos cantidades que tienen a la vez tamaño y dirección?"
   },
   "objectives": [
     {
       "en": "Represent vectors with arrows and components.",
-      "ar": "تمثيل المتجهات بأسهم ومركبات."
+      "ar": "تمثيل المتجهات بأسهم ومركبات.",
+      "es": "Representar vectores con flechas y componentes."
     },
     {
       "en": "Add vectors and multiply them by numbers.",
-      "ar": "جمع المتجهات وضربها في أعداد."
+      "ar": "جمع المتجهات وضربها في أعداد.",
+      "es": "Sumar vectores y multiplicarlos por números."
     },
     {
       "en": "Find length and use the dot product.",
-      "ar": "إيجاد الطول واستخدام الضرب القياسي."
+      "ar": "إيجاد الطول واستخدام الضرب القياسي.",
+      "es": "Hallar la longitud y usar el producto escalar."
     }
   ],
   "blocks": [
@@ -37,18 +42,21 @@
       "t": "h",
       "text": {
         "en": "Start with a real situation",
-        "ar": "لنبدأ بموقف من الواقع"
+        "ar": "لنبدأ بموقف من الواقع",
+        "es": "Empieza con una situación real"
       }
     },
     {
       "t": "model",
       "title": {
         "en": "A plane in the wind",
-        "ar": "طائرة في الريح"
+        "ar": "طائرة في الريح",
+        "es": "Un avión en el viento"
       },
       "text": {
         "en": "A plane flies north at 300 km/h, but a wind blows east at 40 km/h. Where does it actually go? Its motion has a **size** (speed) and a **direction**, and so does the wind. Combining them needs more than adding two numbers.",
-        "ar": "تطير طائرة نحو الشمال بسرعة ٣٠٠ كم/س، لكن ريحاً تهب نحو الشرق بسرعة ٤٠ كم/س. إلى أين تتجه فعلاً؟ لحركتها **مقدار** (السرعة) و**اتجاه**، وكذلك للريح. ودمجهما يحتاج إلى أكثر من جمع عددين."
+        "ar": "تطير طائرة نحو الشمال بسرعة ٣٠٠ كم/س، لكن ريحاً تهب نحو الشرق بسرعة ٤٠ كم/س. إلى أين تتجه فعلاً؟ لحركتها **مقدار** (السرعة) و**اتجاه**، وكذلك للريح. ودمجهما يحتاج إلى أكثر من جمع عددين.",
+        "es": "Un avión vuela hacia el norte a 300 km/h, pero un viento sopla hacia el este a 40 km/h. ¿Hacia dónde va realmente? Su movimiento tiene un **tamaño** (rapidez) y una **dirección**, y el viento también. Combinarlos requiere más que sumar dos números."
       }
     },
     {
@@ -59,7 +67,8 @@
           "icon": "✈️",
           "label": {
             "en": "Plane flies north",
-            "ar": "الطائرة تتجه شمالاً"
+            "ar": "الطائرة تتجه شمالاً",
+            "es": "El avión vuela al norte"
           },
           "value": "300 km/h"
         },
@@ -67,7 +76,8 @@
           "icon": "💨",
           "label": {
             "en": "Wind blows east",
-            "ar": "الريح تهب شرقاً"
+            "ar": "الريح تهب شرقاً",
+            "es": "El viento sopla al este"
           },
           "value": "40 km/h"
         },
@@ -75,14 +85,16 @@
           "icon": "↗",
           "label": {
             "en": "Combined motion",
-            "ar": "الحركة الناتجة"
+            "ar": "الحركة الناتجة",
+            "es": "Movimiento combinado"
           },
           "value": "?"
         }
       ],
       "caption": {
         "en": "Plane flies north (300 km/h), Wind blows east (40 km/h), Combined motion (?).",
-        "ar": "الطائرة تتجه شمالاً (300 km/h)، الريح تهب شرقاً (40 km/h)، الحركة الناتجة (?)."
+        "ar": "الطائرة تتجه شمالاً (300 km/h)، الريح تهب شرقاً (40 km/h)، الحركة الناتجة (?).",
+        "es": "El avión vuela al norte (300 km/h), El viento sopla al este (40 km/h), Movimiento combinado (?)."
       }
     },
     {
@@ -93,21 +105,24 @@
         {
           "label": {
             "en": "plane (north)",
-            "ar": "الطائرة (شمالاً)"
+            "ar": "الطائرة (شمالاً)",
+            "es": "avión (norte)"
           },
           "value": 300
         },
         {
           "label": {
             "en": "wind (east)",
-            "ar": "الريح (شرقاً)"
+            "ar": "الريح (شرقاً)",
+            "es": "viento (este)"
           },
           "value": 40
         },
         {
           "label": {
             "en": "actual speed",
-            "ar": "السرعة الفعلية"
+            "ar": "السرعة الفعلية",
+            "es": "rapidez real"
           },
           "value": 303,
           "color": "#e11d48",
@@ -116,7 +131,8 @@
       ],
       "caption": {
         "en": "Not 340: the two motions are at right angles, so we use Pythagoras.",
-        "ar": "ليست ٣٤٠: الحركتان متعامدتان، لذا نستخدم فيثاغورس."
+        "ar": "ليست ٣٤٠: الحركتان متعامدتان، لذا نستخدم فيثاغورس.",
+        "es": "No es 340: los dos movimientos forman un ángulo recto, así que usamos Pitágoras."
       }
     },
     {
@@ -124,22 +140,26 @@
       "head": [
         {
           "en": "Motion",
-          "ar": "الحركة"
+          "ar": "الحركة",
+          "es": "Movimiento"
         },
         {
           "en": "East part",
-          "ar": "الجزء الشرقي"
+          "ar": "الجزء الشرقي",
+          "es": "Parte este"
         },
         {
           "en": "North part",
-          "ar": "الجزء الشمالي"
+          "ar": "الجزء الشمالي",
+          "es": "Parte norte"
         }
       ],
       "rows": [
         [
           {
             "en": "plane",
-            "ar": "الطائرة"
+            "ar": "الطائرة",
+            "es": "avión"
           },
           "0",
           "300"
@@ -147,7 +167,8 @@
         [
           {
             "en": "wind",
-            "ar": "الريح"
+            "ar": "الريح",
+            "es": "viento"
           },
           "40",
           "0"
@@ -155,7 +176,8 @@
         [
           {
             "en": "actual",
-            "ar": "الفعلية"
+            "ar": "الفعلية",
+            "es": "real"
           },
           "40",
           "300"
@@ -163,35 +185,40 @@
       ],
       "caption": {
         "en": "Add east parts and north parts separately. Speed = √(40² + 300²) ≈ 303 km/h, drifting slightly east.",
-        "ar": "اجمع الأجزاء الشرقية والشمالية كلاً على حدة. السرعة = √(40² + 300²) ≈ 303 كم/س، مع انحراف بسيط نحو الشرق."
+        "ar": "اجمع الأجزاء الشرقية والشمالية كلاً على حدة. السرعة = √(40² + 300²) ≈ 303 كم/س، مع انحراف بسيط نحو الشرق.",
+        "es": "Suma por separado las partes este y norte. Rapidez = √(40² + 300²) ≈ 303 km/h, con una ligera deriva hacia el este."
       }
     },
     {
       "t": "p",
       "text": {
         "en": "Quantities with size and direction are **vectors**. Writing them as components (east, north) turns combining them into simple addition, and Pythagoras gives the resulting size. Forces, velocities, game graphics and even AI word embeddings are all vectors.",
-        "ar": "الكميات التي لها مقدار واتجاه **متجهات**. وكتابتها بمركباتها (شرق، شمال) تحوّل دمجها إلى جمع بسيط، ونظرية فيثاغورس تعطي المقدار الناتج. والقوى والسرعات ورسوميات الألعاب وحتى تمثيلات الكلمات في الذكاء الاصطناعي كلها متجهات."
+        "ar": "الكميات التي لها مقدار واتجاه **متجهات**. وكتابتها بمركباتها (شرق، شمال) تحوّل دمجها إلى جمع بسيط، ونظرية فيثاغورس تعطي المقدار الناتج. والقوى والسرعات ورسوميات الألعاب وحتى تمثيلات الكلمات في الذكاء الاصطناعي كلها متجهات.",
+        "es": "Las cantidades con tamaño y dirección son **vectores**. Escribirlos por componentes (este, norte) convierte su combinación en una simple suma, y Pitágoras da el tamaño resultante. Las fuerzas, las velocidades, los gráficos de los juegos e incluso las representaciones de palabras en la IA son vectores."
       }
     },
     {
       "t": "h",
       "text": {
         "en": "More than a number",
-        "ar": "أكثر من مجرد عدد"
+        "ar": "أكثر من مجرد عدد",
+        "es": "Más que un número"
       }
     },
     {
       "t": "p",
       "text": {
         "en": "\"Walk 5 km\" is incomplete; \"walk 5 km north-east\" tells you where you end up. Speed with a direction is velocity; a push with a direction is a force. These quantities are **vectors**, drawn as arrows. Walking one arrow then another is just adding vectors tip to tail.",
-        "ar": "«امشِ ٥ كيلومترات» عبارة ناقصة، أما «امشِ ٥ كيلومترات نحو الشمال الشرقي» فتخبرك أين ستنتهي. السرعة مع اتجاهها هي السرعة المتجهة، والدفع مع اتجاهه قوة. هذه الكميات **متجهات** تُرسم أسهماً، والمشي على سهم ثم آخر هو ببساطة جمع متجهين برأس الأول عند ذيل الثاني."
+        "ar": "«امشِ ٥ كيلومترات» عبارة ناقصة، أما «امشِ ٥ كيلومترات نحو الشمال الشرقي» فتخبرك أين ستنتهي. السرعة مع اتجاهها هي السرعة المتجهة، والدفع مع اتجاهه قوة. هذه الكميات **متجهات** تُرسم أسهماً، والمشي على سهم ثم آخر هو ببساطة جمع متجهين برأس الأول عند ذيل الثاني.",
+        "es": "«Camina 5 km» está incompleto; «camina 5 km al noreste» te dice dónde terminas. Una rapidez con dirección es una velocidad; un empujón con dirección es una fuerza. Estas cantidades son **vectores**, que se dibujan como flechas. Recorrer una flecha y luego otra es simplemente sumar vectores poniendo el inicio de uno en la punta del otro."
       }
     },
     {
       "t": "def",
       "text": {
         "en": "A vector in the plane can be written as components $\\mathbf{v} = (v_1, v_2)$. Add component by component; multiply by a number $k$ to scale. Its length is $|\\mathbf{v}| = √(v_1^2 + v_2^2)$.",
-        "ar": "يمكن كتابة المتجه في المستوى بمركباته $\\mathbf{v} = (v_1, v_2)$. نجمع المتجهات مركبةً بمركبة، ونضرب في عدد $k$ لتغيير المقياس. وطوله $|\\mathbf{v}| = √(v_1^2 + v_2^2)$."
+        "ar": "يمكن كتابة المتجه في المستوى بمركباته $\\mathbf{v} = (v_1, v_2)$. نجمع المتجهات مركبةً بمركبة، ونضرب في عدد $k$ لتغيير المقياس. وطوله $|\\mathbf{v}| = √(v_1^2 + v_2^2)$.",
+        "es": "Un vector del plano se puede escribir por componentes $\\mathbf{v} = (v_1, v_2)$. Suma componente a componente; multiplica por un número $k$ para cambiar la escala. Su longitud es $|\\mathbf{v}| = √(v_1^2 + v_2^2)$."
       }
     },
     {
@@ -225,11 +252,13 @@
       "note": "a + b = (3, 1) + (1, 3) = (4, 4)",
       "note2": {
         "en": "tip to tail",
-        "ar": "من الرأس إلى الذيل"
+        "ar": "من الرأس إلى الذيل",
+        "es": "punta con cola"
       },
       "caption": {
         "en": "To add vectors, slide the second one so it starts where the first ends. The arrow from the start to the final tip is the sum.",
-        "ar": "لجمع متجهين، انقل الثاني ليبدأ من حيث ينتهي الأول. والسهم من البداية إلى الرأس الأخير هو المجموع."
+        "ar": "لجمع متجهين، انقل الثاني ليبدأ من حيث ينتهي الأول. والسهم من البداية إلى الرأس الأخير هو المجموع.",
+        "es": "Para sumar vectores, desliza el segundo de modo que empiece donde termina el primero. La flecha que va del inicio a la punta final es la suma."
       }
     },
     {
@@ -240,23 +269,27 @@
       "t": "why",
       "text": {
         "en": "Components split motion into independent east–west and north–south parts, so they simply add. The **dot product** measures how much two vectors point the same way: it is zero exactly when they are perpendicular, which makes it a quick test for right angles.",
-        "ar": "المركبات تقسم الحركة إلى جزأين مستقلين: شرق–غرب وشمال–جنوب، لذا تُجمع ببساطة. و**الضرب القياسي** يقيس مدى اشتراك متجهين في الاتجاه: يساوي صفراً تماماً عندما يكونان متعامدين، فيصبح اختباراً سريعاً للزوايا القائمة."
+        "ar": "المركبات تقسم الحركة إلى جزأين مستقلين: شرق–غرب وشمال–جنوب، لذا تُجمع ببساطة. و**الضرب القياسي** يقيس مدى اشتراك متجهين في الاتجاه: يساوي صفراً تماماً عندما يكونان متعامدين، فيصبح اختباراً سريعاً للزوايا القائمة.",
+        "es": "Las componentes dividen el movimiento en partes independientes este–oeste y norte–sur, así que simplemente se suman. El **producto escalar** mide cuánto apuntan dos vectores hacia el mismo lado: es cero exactamente cuando son perpendiculares, lo que da una prueba rápida de los ángulos rectos."
       }
     },
     {
       "t": "example",
       "title": {
         "en": "A boat crossing a river",
-        "ar": "قارب يعبر نهراً"
+        "ar": "قارب يعبر نهراً",
+        "es": "Un bote que cruza un río"
       },
       "steps": [
         {
           "en": "The boat moves at $(0, 4)$ m/s across; the current is $(3, 0)$ m/s downstream.",
-          "ar": "يتحرك القارب بسرعة $(0, 4)$ م/ث عرضياً، والتيار $(3, 0)$ م/ث مع مجرى النهر."
+          "ar": "يتحرك القارب بسرعة $(0, 4)$ م/ث عرضياً، والتيار $(3, 0)$ م/ث مع مجرى النهر.",
+          "es": "El bote avanza a $(0, 4)$ m/s de orilla a orilla; la corriente es de $(3, 0)$ m/s río abajo."
         },
         {
           "en": "Actual velocity $= (3, 4)$, with speed $√(9 + 16) = 5$ m/s.",
-          "ar": "السرعة الفعلية $= (3, 4)$، ومقدارها $√(9 + 16) = 5$ م/ث."
+          "ar": "السرعة الفعلية $= (3, 4)$، ومقدارها $√(9 + 16) = 5$ م/ث.",
+          "es": "Velocidad real $= (3, 4)$, con rapidez $√(9 + 16) = 5$ m/s."
         }
       ]
     },
@@ -269,22 +302,26 @@
       "unit": " m/s",
       "caption": {
         "en": "A downstream velocity of 3 m/s and an across-river velocity of 4 m/s give a diagonal velocity of 5 m/s.",
-        "ar": "تتجمع سرعة ٣ م/ث مع التيار وسرعة ٤ م/ث عبر النهر في سرعة قطرية مقدارها ٥ م/ث."
+        "ar": "تتجمع سرعة ٣ م/ث مع التيار وسرعة ٤ م/ث عبر النهر في سرعة قطرية مقدارها ٥ م/ث.",
+        "es": "Una velocidad de 3 m/s río abajo y otra de 4 m/s a través del río dan una velocidad diagonal de 5 m/s."
       }
     },
     {
       "t": "mistake",
       "wrong": {
         "en": "$|(3, 4) + (3, −4)| = 5 + 5 = 10$",
-        "ar": "$|(3, 4) + (3, −4)| = 5 + 5 = 10$"
+        "ar": "$|(3, 4) + (3, −4)| = 5 + 5 = 10$",
+        "es": "$|(3, 4) + (3, −4)| = 5 + 5 = 10$"
       },
       "right": {
         "en": "$(3, 4) + (3, −4) = (6, 0)$, length 6.",
-        "ar": "$(3, 4) + (3, −4) = (6, 0)$، وطوله ٦."
+        "ar": "$(3, 4) + (3, −4) = (6, 0)$، وطوله ٦.",
+        "es": "$(3, 4) + (3, −4) = (6, 0)$, de longitud 6."
       },
       "why": {
         "en": "Lengths add only when vectors point the same way; opposite parts cancel.",
-        "ar": "الأطوال تُجمع فقط إذا كان للمتجهين الاتجاه نفسه، والأجزاء المتعاكسة تُلغي بعضها."
+        "ar": "الأطوال تُجمع فقط إذا كان للمتجهين الاتجاه نفسه، والأجزاء المتعاكسة تُلغي بعضها.",
+        "es": "Las longitudes solo se suman cuando los vectores apuntan en el mismo sentido; las partes opuestas se cancelan."
       }
     },
     {
@@ -293,31 +330,37 @@
         {
           "title": {
             "en": "Physics",
-            "ar": "الفيزياء"
+            "ar": "الفيزياء",
+            "es": "Física"
           },
           "text": {
             "en": "Forces, velocities and fields are vectors; their sums predict motion.",
-            "ar": "القوى والسرعات والمجالات متجهات، ومجاميعها تتنبأ بالحركة."
+            "ar": "القوى والسرعات والمجالات متجهات، ومجاميعها تتنبأ بالحركة.",
+            "es": "Las fuerzas, las velocidades y los campos son vectores; sus sumas predicen el movimiento."
           }
         },
         {
           "title": {
             "en": "Games and graphics",
-            "ar": "الألعاب والرسوميات"
+            "ar": "الألعاب والرسوميات",
+            "es": "Juegos y gráficos"
           },
           "text": {
             "en": "Positions, movement and lighting are computed with vectors.",
-            "ar": "تُحسب المواقع والحركة والإضاءة بالمتجهات."
+            "ar": "تُحسب المواقع والحركة والإضاءة بالمتجهات.",
+            "es": "Las posiciones, el movimiento y la iluminación se calculan con vectores."
           }
         },
         {
           "title": {
             "en": "AI and search",
-            "ar": "الذكاء الاصطناعي والبحث"
+            "ar": "الذكاء الاصطناعي والبحث",
+            "es": "IA y búsqueda"
           },
           "text": {
             "en": "Words and images are stored as long vectors; the dot product measures similarity.",
-            "ar": "تُخزن الكلمات والصور متجهاتٍ طويلة، ويقيس الضرب القياسي مدى التشابه."
+            "ar": "تُخزن الكلمات والصور متجهاتٍ طويلة، ويقيس الضرب القياسي مدى التشابه.",
+            "es": "Las palabras y las imágenes se guardan como vectores largos; el producto escalar mide su parecido."
           }
         }
       ]
@@ -326,7 +369,8 @@
       "t": "mcq",
       "q": {
         "en": "Which vector is perpendicular to $(2, 3)$?",
-        "ar": "أي متجه عمودي على $(2, 3)$؟"
+        "ar": "أي متجه عمودي على $(2, 3)$؟",
+        "es": "¿Qué vector es perpendicular a $(2, 3)$?"
       },
       "options": [
         "$(3, −2)$",
@@ -337,33 +381,38 @@
       "answer": 0,
       "explain": {
         "en": "$(2, 3) · (3, −2) = 6 − 6 = 0$.",
-        "ar": "$(2, 3) · (3, −2) = 6 − 6 = 0$."
+        "ar": "$(2, 3) · (3, −2) = 6 − 6 = 0$.",
+        "es": "$(2, 3) · (3, −2) = 6 − 6 = 0$."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "Find the length of $(6, 8)$.",
-        "ar": "أوجد طول المتجه $(6, 8)$."
+        "ar": "أوجد طول المتجه $(6, 8)$.",
+        "es": "Halla la longitud de $(6, 8)$."
       },
       "answer": 10,
       "tol": 0,
       "solution": {
         "en": "$√(36 + 64) = 10$.",
-        "ar": "$√(36 + 64) = 10$."
+        "ar": "$√(36 + 64) = 10$.",
+        "es": "$√(36 + 64) = 10$."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "Find the dot product of $(1,2)$ and $(2,−1)$.",
-        "ar": "أوجد الضرب النقطي للمتجهين $(1,2)$ و$(2,−1)$."
+        "ar": "أوجد الضرب النقطي للمتجهين $(1,2)$ و$(2,−1)$.",
+        "es": "Halla el producto escalar de $(1,2)$ y $(2,−1)$."
       },
       "answer": 0,
       "tol": 0,
       "solution": {
         "en": "$1×2+2×(−1)=0$. The two vectors are perpendicular.",
-        "ar": "$1×2+2×(−1)=0$. المتجهان متعامدان."
+        "ar": "$1×2+2×(−1)=0$. المتجهان متعامدان.",
+        "es": "$1×2+2×(−1)=0$. Los dos vectores son perpendiculares."
       }
     },
     {
@@ -371,15 +420,18 @@
       "items": [
         {
           "en": "Vectors have size and direction.",
-          "ar": "للمتجهات مقدار واتجاه."
+          "ar": "للمتجهات مقدار واتجاه.",
+          "es": "Los vectores tienen tamaño y dirección."
         },
         {
           "en": "Add component by component; length by Pythagoras.",
-          "ar": "نجمع مركبةً بمركبة، والطول من فيثاغورس."
+          "ar": "نجمع مركبةً بمركبة، والطول من فيثاغورس.",
+          "es": "Suma componente a componente; longitud con Pitágoras."
         },
         {
           "en": "Dot product zero ⇔ perpendicular.",
-          "ar": "الضرب القياسي صفر ⇔ تعامد."
+          "ar": "الضرب القياسي صفر ⇔ تعامد.",
+          "es": "Producto escalar cero ⇔ perpendiculares."
         }
       ]
     }
@@ -390,7 +442,8 @@
       "url": "https://openstax.org/books/calculus-volume-3/pages/2-1-vectors-in-the-plane",
       "note": {
         "en": "components, magnitude and applications",
-        "ar": "المركبات والمقدار والتطبيقات"
+        "ar": "المركبات والمقدار والتطبيقات",
+        "es": "componentes, magnitud y aplicaciones"
       }
     },
     {
@@ -398,7 +451,8 @@
       "url": "https://immersivemath.com/",
       "note": {
         "en": "interactive vector diagrams",
-        "ar": "رسوم تفاعلية للمتجهات"
+        "ar": "رسوم تفاعلية للمتجهات",
+        "es": "diagramas interactivos de vectores"
       }
     },
     {
@@ -406,7 +460,8 @@
       "url": "https://www.mathsisfun.com/algebra/vectors.html",
       "note": {
         "en": "friendly introduction",
-        "ar": "مدخل ميسّر"
+        "ar": "مدخل ميسّر",
+        "es": "introducción amena"
       }
     },
     {
@@ -414,12 +469,14 @@
       "url": "https://www.3blue1brown.com/",
       "note": {
         "en": "visual video series",
-        "ar": "سلسلة فيديوهات بصرية"
+        "ar": "سلسلة فيديوهات بصرية",
+        "es": "serie de videos visuales"
       }
     }
   ],
   "definition": {
     "en": "A vector can describe a displacement with size and direction. Its components tell how far it moves along each axis.",
-    "ar": "المتّجه يمثّل مثلاً إزاحة لها مقدار واتجاه. وتبيّن مركّباته مقدار الحركة على كل محور."
+    "ar": "المتّجه يمثّل مثلاً إزاحة لها مقدار واتجاه. وتبيّن مركّباته مقدار الحركة على كل محور.",
+    "es": "Un vector puede describir un desplazamiento con tamaño y dirección. Sus componentes dicen cuánto avanza a lo largo de cada eje."
   }
 }

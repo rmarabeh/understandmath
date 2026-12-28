@@ -10,24 +10,29 @@
   ],
   "title": {
     "en": "Divisibility",
-    "ar": "قابلية القسمة"
+    "ar": "قابلية القسمة",
+    "es": "Divisibilidad"
   },
   "question": {
     "en": "How can you tell if a big number divides by 3 or 9 just by adding its digits?",
-    "ar": "كيف تعرف إن كان عدد كبير يقبل القسمة على ٣ أو ٩ بمجرد جمع أرقامه؟"
+    "ar": "كيف تعرف إن كان عدد كبير يقبل القسمة على ٣ أو ٩ بمجرد جمع أرقامه؟",
+    "es": "¿Cómo puedes saber si un número grande es divisible entre 3 o entre 9 con solo sumar sus cifras?"
   },
   "objectives": [
     {
       "en": "Use divisibility rules for 2, 3, 4, 5, 9 and 10.",
-      "ar": "استخدام قواعد قابلية القسمة على ٢ و٣ و٤ و٥ و٩ و١٠."
+      "ar": "استخدام قواعد قابلية القسمة على ٢ و٣ و٤ و٥ و٩ و١٠.",
+      "es": "Usar los criterios de divisibilidad del 2, 3, 4, 5, 9 y 10."
     },
     {
       "en": "Find the greatest common divisor and least common multiple.",
-      "ar": "إيجاد القاسم المشترك الأكبر والمضاعف المشترك الأصغر."
+      "ar": "إيجاد القاسم المشترك الأكبر والمضاعف المشترك الأصغر.",
+      "es": "Hallar el máximo común divisor y el mínimo común múltiplo."
     },
     {
       "en": "Use Euclid's algorithm.",
-      "ar": "استخدام خوارزمية إقليدس."
+      "ar": "استخدام خوارزمية إقليدس.",
+      "es": "Usar el algoritmo de Euclides."
     }
   ],
   "blocks": [
@@ -35,18 +40,21 @@
       "t": "h",
       "text": {
         "en": "Start with a real situation",
-        "ar": "لنبدأ بموقف من الواقع"
+        "ar": "لنبدأ بموقف من الواقع",
+        "es": "Empieza con una situación real"
       }
     },
     {
       "t": "model",
       "title": {
         "en": "Gift bags",
-        "ar": "أكياس الهدايا"
+        "ar": "أكياس الهدايا",
+        "es": "Bolsas de regalo"
       },
       "text": {
         "en": "You have 84 pencils and 36 erasers and want to make identical gift bags with nothing left over. What is the largest number of bags you can make, and what goes in each?",
-        "ar": "لديك ٨٤ قلماً و٣٦ ممحاة، وتريد عمل أكياس هدايا متطابقة دون أن يتبقى شيء. ما أكبر عدد من الأكياس يمكنك عمله؟ وماذا يوضع في كل كيس؟"
+        "ar": "لديك ٨٤ قلماً و٣٦ ممحاة، وتريد عمل أكياس هدايا متطابقة دون أن يتبقى شيء. ما أكبر عدد من الأكياس يمكنك عمله؟ وماذا يوضع في كل كيس؟",
+        "es": "Tienes 84 lápices y 36 gomas de borrar y quieres hacer bolsas de regalo idénticas sin que sobre nada. ¿Cuál es el mayor número de bolsas que puedes hacer y qué lleva cada una?"
       }
     },
     {
@@ -57,7 +65,8 @@
           "icon": "✏️",
           "label": {
             "en": "Pencils",
-            "ar": "أقلام رصاص"
+            "ar": "أقلام رصاص",
+            "es": "Lápices"
           },
           "value": "84"
         },
@@ -65,7 +74,8 @@
           "icon": "▰",
           "label": {
             "en": "Erasers",
-            "ar": "مماحٍ"
+            "ar": "مماحٍ",
+            "es": "Gomas"
           },
           "value": "36"
         },
@@ -73,14 +83,16 @@
           "icon": "🎁",
           "label": {
             "en": "Identical gift bags",
-            "ar": "أكياس هدايا متماثلة"
+            "ar": "أكياس هدايا متماثلة",
+            "es": "Bolsas de regalo idénticas"
           },
           "value": "?"
         }
       ],
       "caption": {
         "en": "Pencils (84), Erasers (36), Identical gift bags (?).",
-        "ar": "أقلام رصاص (84)، مماحٍ (36)، أكياس هدايا متماثلة (?)."
+        "ar": "أقلام رصاص (84)، مماحٍ (36)، أكياس هدايا متماثلة (?).",
+        "es": "Lápices (84), Gomas (36), Bolsas de regalo idénticas (?)."
       }
     },
     {
@@ -92,12 +104,14 @@
       "partLabel": "7",
       "totalLabel": {
         "en": "84 pencils",
-        "ar": "٨٤ قلماً"
+        "ar": "٨٤ قلماً",
+        "es": "84 lápices"
       },
       "color": "#0d9488",
       "caption": {
         "en": "84 pencils shared into 12 bags: 7 each, nothing left over.",
-        "ar": "٨٤ قلماً موزعة على ١٢ كيساً: ٧ في كل كيس دون باقٍ."
+        "ar": "٨٤ قلماً موزعة على ١٢ كيساً: ٧ في كل كيس دون باقٍ.",
+        "es": "84 lápices repartidos en 12 bolsas: 7 en cada una, sin que sobre nada."
       }
     },
     {
@@ -105,19 +119,23 @@
       "head": [
         {
           "en": "Bags",
-          "ar": "الأكياس"
+          "ar": "الأكياس",
+          "es": "Bolsas"
         },
         {
           "en": "84 ÷ bags",
-          "ar": "٨٤ ÷ الأكياس"
+          "ar": "٨٤ ÷ الأكياس",
+          "es": "84 ÷ bolsas"
         },
         {
           "en": "36 ÷ bags",
-          "ar": "٣٦ ÷ الأكياس"
+          "ar": "٣٦ ÷ الأكياس",
+          "es": "36 ÷ bolsas"
         },
         {
           "en": "Works?",
-          "ar": "ينجح؟"
+          "ar": "ينجح؟",
+          "es": "¿Sirve?"
         }
       ],
       "rows": [
@@ -154,35 +172,40 @@
       ],
       "caption": {
         "en": "12 is the largest number that divides both 84 and 36: their greatest common divisor.",
-        "ar": "العدد ١٢ أكبر عدد يقسم ٨٤ و٣٦ معاً: إنه القاسم المشترك الأكبر لهما."
+        "ar": "العدد ١٢ أكبر عدد يقسم ٨٤ و٣٦ معاً: إنه القاسم المشترك الأكبر لهما.",
+        "es": "12 es el mayor número que divide tanto a 84 como a 36: su máximo común divisor."
       }
     },
     {
       "t": "p",
       "text": {
         "en": "The question is really about **divisibility**: which numbers divide both 84 and 36 exactly? The greatest common divisor (12) gives 12 bags, each with 7 pencils and 3 erasers. Euclid found a fast way to compute it more than 2000 years ago.",
-        "ar": "السؤال في الحقيقة عن **قابلية القسمة**: أي الأعداد تقسم ٨٤ و٣٦ قسمة تامة؟ القاسم المشترك الأكبر (١٢) يعطي ١٢ كيساً، في كل منها ٧ أقلام و٣ مماحٍ. وقد وجد إقليدس طريقة سريعة لحسابه قبل أكثر من ٢٠٠٠ عام."
+        "ar": "السؤال في الحقيقة عن **قابلية القسمة**: أي الأعداد تقسم ٨٤ و٣٦ قسمة تامة؟ القاسم المشترك الأكبر (١٢) يعطي ١٢ كيساً، في كل منها ٧ أقلام و٣ مماحٍ. وقد وجد إقليدس طريقة سريعة لحسابه قبل أكثر من ٢٠٠٠ عام.",
+        "es": "En realidad, la pregunta trata de la **divisibilidad**: ¿qué números dividen exactamente a 84 y a 36? El máximo común divisor (12) da 12 bolsas, cada una con 7 lápices y 3 gomas. Euclides encontró una forma rápida de calcularlo hace más de 2000 años."
       }
     },
     {
       "t": "h",
       "text": {
         "en": "Shortcuts that always work",
-        "ar": "اختصارات تنجح دائماً"
+        "ar": "اختصارات تنجح دائماً",
+        "es": "Atajos que siempre funcionan"
       }
     },
     {
       "t": "p",
       "text": {
         "en": "Is 4,572 divisible by 9? Add the digits: $4 + 5 + 7 + 2 = 18$, which is divisible by 9, so yes. Such tricks are not magic; they come from place value.",
-        "ar": "هل يقبل ٤٥٧٢ القسمة على ٩؟ اجمع أرقامه: $4 + 5 + 7 + 2 = 18$، وهو يقبل القسمة على ٩، إذن نعم. هذه الحيل ليست سحراً، بل تنبع من القيمة المنزلية."
+        "ar": "هل يقبل ٤٥٧٢ القسمة على ٩؟ اجمع أرقامه: $4 + 5 + 7 + 2 = 18$، وهو يقبل القسمة على ٩، إذن نعم. هذه الحيل ليست سحراً، بل تنبع من القيمة المنزلية.",
+        "es": "¿Es 4572 divisible entre 9? Suma las cifras: $4 + 5 + 7 + 2 = 18$, que es divisible entre 9, así que sí. Estos trucos no son magia; vienen del valor posicional."
       }
     },
     {
       "t": "def",
       "text": {
         "en": "A **common divisor** divides both numbers with no remainder. The **greatest common divisor (GCD)** is the largest such divisor. A **common multiple** is a multiple of both numbers. The **least common multiple (LCM)** is the first positive one.",
-        "ar": "**القاسم المشترك** يقسم العددين دون باقٍ، و**القاسم المشترك الأكبر** هو أكبر هذه القواسم. **المضاعف المشترك** عدد من مضاعفات كلٍّ من العددين، و**المضاعف المشترك الأصغر** هو أول مضاعف مشترك موجب."
+        "ar": "**القاسم المشترك** يقسم العددين دون باقٍ، و**القاسم المشترك الأكبر** هو أكبر هذه القواسم. **المضاعف المشترك** عدد من مضاعفات كلٍّ من العددين، و**المضاعف المشترك الأصغر** هو أول مضاعف مشترك موجب.",
+        "es": "Un **divisor común** divide a ambos números sin resto. El **máximo común divisor (MCD)** es el mayor de ellos. Un **múltiplo común** es múltiplo de ambos números. El **mínimo común múltiplo (mcm)** es el primero positivo."
       }
     },
     {
@@ -194,12 +217,14 @@
       "color": "#b45309",
       "label": {
         "en": "12 = 4 groups of 3: 3 divides 12",
-        "ar": "12 = 4 مجموعات من 3: العدد 3 يقسم 12"
+        "ar": "12 = 4 مجموعات من 3: العدد 3 يقسم 12",
+        "es": "12 = 4 grupos de 3: 3 divide a 12"
       },
       "dur": 1600,
       "caption": {
         "en": "\"3 divides 12\" means 12 dots split into columns of 3 with nothing left over.",
-        "ar": "«3 يقسم 12» تعني أن 12 نقطة تنقسم إلى أعمدة من 3 دون باقٍ."
+        "ar": "«3 يقسم 12» تعني أن 12 نقطة تنقسم إلى أعمدة من 3 دون باقٍ.",
+        "es": "«3 divide a 12» significa que 12 puntos se reparten en columnas de 3 sin que sobre nada."
       }
     },
     {
@@ -212,23 +237,30 @@
       "color": "#e11d48",
       "label": {
         "en": "13 = 4 groups of 3 + 1: remainder 1",
-        "ar": "13 = 4 مجموعات من 3 + 1: الباقي 1"
+        "ar": "13 = 4 مجموعات من 3 + 1: الباقي 1",
+        "es": "13 = 4 grupos de 3 + 1: resto 1"
       },
       "dur": 1600,
       "caption": {
         "en": "With 13 dots the last column is not full: the remainder is 1, so 3 does not divide 13.",
-        "ar": "مع 13 نقطة لا يكتمل العمود الأخير: الباقي 1، إذن 3 لا يقسم 13."
+        "ar": "مع 13 نقطة لا يكتمل العمود الأخير: الباقي 1، إذن 3 لا يقسم 13.",
+        "es": "Con 13 puntos la última columna no está completa: el resto es 1, así que 3 no divide a 13."
       }
     },
     {
       "t": "eq",
-      "tex": "gcd(a, b) × lcm(a, b) = a × b"
+      "tex": {
+        "en": "gcd(a, b) × lcm(a, b) = a × b",
+        "ar": "gcd(a, b) × lcm(a, b) = a × b",
+        "es": "mcd(a, b) × mcm(a, b) = a × b"
+      }
     },
     {
       "t": "why",
       "text": {
         "en": "$10 = 9 + 1$, $100 = 99 + 1$, $1000 = 999 + 1$… so each place value is a multiple of 9 plus 1. Therefore a number differs from the sum of its digits by a multiple of 9, and both leave the same remainder when divided by 9 (or by 3).",
-        "ar": "$10 = 9 + 1$ و $100 = 99 + 1$ و $1000 = 999 + 1$… فكل قيمة منزلية مضاعف للعدد ٩ زائد ١. لذا يختلف العدد عن مجموع أرقامه بمضاعف للعدد ٩، ويتركان الباقي نفسه عند القسمة على ٩ (أو على ٣)."
+        "ar": "$10 = 9 + 1$ و $100 = 99 + 1$ و $1000 = 999 + 1$… فكل قيمة منزلية مضاعف للعدد ٩ زائد ١. لذا يختلف العدد عن مجموع أرقامه بمضاعف للعدد ٩، ويتركان الباقي نفسه عند القسمة على ٩ (أو على ٣).",
+        "es": "$10 = 9 + 1$, $100 = 99 + 1$, $1000 = 999 + 1$… así que cada valor posicional es un múltiplo de 9 más 1. Por tanto, un número difiere de la suma de sus cifras en un múltiplo de 9, y ambos dejan el mismo resto al dividir entre 9 (o entre 3)."
       }
     },
     {
@@ -238,20 +270,24 @@
           "t": "example",
           "title": {
             "en": "GCD of 84 and 36 by Euclid's algorithm",
-            "ar": "القاسم المشترك الأكبر لـ ٨٤ و٣٦ بخوارزمية إقليدس"
+            "ar": "القاسم المشترك الأكبر لـ ٨٤ و٣٦ بخوارزمية إقليدس",
+            "es": "MCD de 84 y 36 con el algoritmo de Euclides"
           },
           "steps": [
             {
               "en": "$84 = 2 × 36 + 12$.",
-              "ar": "$84 = 2 × 36 + 12$."
+              "ar": "$84 = 2 × 36 + 12$.",
+              "es": "$84 = 2 × 36 + 12$."
             },
             {
               "en": "$36 = 3 × 12 + 0$.",
-              "ar": "$36 = 3 × 12 + 0$."
+              "ar": "$36 = 3 × 12 + 0$.",
+              "es": "$36 = 3 × 12 + 0$."
             },
             {
               "en": "The last non-zero remainder is 12, so $\\gcd(84, 36) = 12$.",
-              "ar": "آخر باقٍ غير صفري هو ١٢، إذن القاسم المشترك الأكبر $= 12$."
+              "ar": "آخر باقٍ غير صفري هو ١٢، إذن القاسم المشترك الأكبر $= 12$.",
+              "es": "El último resto distinto de cero es 12, así que $\\gcd(84, 36) = 12$."
             }
           ],
           "stepDiagram": true
@@ -260,30 +296,35 @@
           "t": "h",
           "text": {
             "en": "Two timers on the same clock",
-            "ar": "مؤقّتان على الساعة نفسها"
+            "ar": "مؤقّتان على الساعة نفسها",
+            "es": "Dos temporizadores en el mismo reloj"
           }
         },
         {
           "t": "p",
           "text": {
             "en": "Two alarms start together at 8:00. One rings every 12 minutes and the other every 18 minutes. We can use the same two numbers to answer two different questions.",
-            "ar": "يبدأ مؤقّتان معًا الساعة ٨:٠٠. يرنّ أحدهما كل ١٢ دقيقة والآخر كل ١٨ دقيقة. نستخدم العددين نفسيهما للإجابة عن سؤالين مختلفين."
+            "ar": "يبدأ مؤقّتان معًا الساعة ٨:٠٠. يرنّ أحدهما كل ١٢ دقيقة والآخر كل ١٨ دقيقة. نستخدم العددين نفسيهما للإجابة عن سؤالين مختلفين.",
+            "es": "Dos alarmas empiezan juntas a las 8:00. Una suena cada 12 minutos y la otra cada 18 minutos. Podemos usar los mismos dos números para responder dos preguntas distintas."
           }
         },
         {
           "t": "example",
           "title": {
             "en": "GCD: the longest tick that fits both schedules",
-            "ar": "القاسم المشترك الأكبر: أطول تدريج يناسب المؤقّتين"
+            "ar": "القاسم المشترك الأكبر: أطول تدريج يناسب المؤقّتين",
+            "es": "MCD: el tic más largo que encaja en ambos horarios"
           },
           "steps": [
             {
               "en": "A tick every 6 minutes fits both schedules exactly: 12 minutes is two ticks, and 18 minutes is three ticks.",
-              "ar": "تدريج كل ٦ دقائق يناسب الموعدين: ١٢ دقيقة تساوي فترتين، و١٨ دقيقة تساوي ثلاث فترات."
+              "ar": "تدريج كل ٦ دقائق يناسب الموعدين: ١٢ دقيقة تساوي فترتين، و١٨ دقيقة تساوي ثلاث فترات.",
+              "es": "Un tic cada 6 minutos encaja exactamente en ambos horarios: 12 minutos son dos tics y 18 minutos son tres."
             },
             {
               "en": "The common divisors of 12 and 18 are 1, 2, 3, and 6 minutes. The greatest is 6, so it is the longest equal tick that leaves no remainder in either interval.",
-              "ar": "القواسم المشتركة للعددين ١٢ و١٨ هي ١ و٢ و٣ و٦. أكبرها ٦، إذن أطول تدريج يقسم المدّتين دون باقٍ هو ٦ دقائق."
+              "ar": "القواسم المشتركة للعددين ١٢ و١٨ هي ١ و٢ و٣ و٦. أكبرها ٦، إذن أطول تدريج يقسم المدّتين دون باقٍ هو ٦ دقائق.",
+              "es": "Los divisores comunes de 12 y 18 son 1, 2, 3 y 6 minutos. El mayor es 6, así que es el tic igual más largo que no deja resto en ninguno de los dos intervalos."
             }
           ]
         },
@@ -291,20 +332,24 @@
           "t": "example",
           "title": {
             "en": "LCM: the first time both alarms ring again",
-            "ar": "المضاعف المشترك الأصغر: أول موعد يرنّ فيه المؤقّتان معًا"
+            "ar": "المضاعف المشترك الأصغر: أول موعد يرنّ فيه المؤقّتان معًا",
+            "es": "mcm: la primera vez que ambas alarmas vuelven a sonar juntas"
           },
           "steps": [
             {
               "en": "Count minutes after 8:00. The first alarm rings after 12, 24, 36, … minutes. The second rings after 18, 36, 54, … minutes.",
-              "ar": "ابدأ العد من الساعة ٨:٠٠. يرنّ المؤقّت الأول بعد ١٢، ٢٤، ٣٦، … دقيقة، ويرنّ الثاني بعد ١٨، ٣٦، ٥٤، … دقيقة."
+              "ar": "ابدأ العد من الساعة ٨:٠٠. يرنّ المؤقّت الأول بعد ١٢، ٢٤، ٣٦، … دقيقة، ويرنّ الثاني بعد ١٨، ٣٦، ٥٤، … دقيقة.",
+              "es": "Cuenta los minutos después de las 8:00. La primera alarma suena a los 12, 24, 36, … minutos. La segunda, a los 18, 36, 54, … minutos."
             },
             {
               "en": "The first positive number in both lists is 36. So 36 is the LCM, and the alarms first ring together again at 8:36.",
-              "ar": "أول عدد موجب يظهر في القائمتين هو ٣٦. إذن ٣٦ هو المضاعف المشترك الأصغر، وأول رنين مشترك بعد البداية يكون عند الساعة ٨:٣٦."
+              "ar": "أول عدد موجب يظهر في القائمتين هو ٣٦. إذن ٣٦ هو المضاعف المشترك الأصغر، وأول رنين مشترك بعد البداية يكون عند الساعة ٨:٣٦.",
+              "es": "El primer número positivo que está en ambas listas es 36. Así, 36 es el mcm, y las alarmas vuelven a sonar juntas por primera vez a las 8:36."
             },
             {
               "en": "Every positive multiple of 36 is also a common multiple: 36, 72, 108, … . The list keeps growing, so there is no greatest common multiple for these positive numbers.",
-              "ar": "كل مضاعف موجب للعدد ٣٦ هو أيضًا مضاعف مشترك: ٣٦، ٧٢، ١٠٨، … . وتستمر القائمة بلا نهاية، لذلك لا يوجد مضاعف مشترك أكبر لهذين العددين الموجبين."
+              "ar": "كل مضاعف موجب للعدد ٣٦ هو أيضًا مضاعف مشترك: ٣٦، ٧٢، ١٠٨، … . وتستمر القائمة بلا نهاية، لذلك لا يوجد مضاعف مشترك أكبر لهذين العددين الموجبين.",
+              "es": "Todo múltiplo positivo de 36 también es un múltiplo común: 36, 72, 108, … . La lista sigue creciendo, así que no hay un máximo común múltiplo de estos números positivos."
             }
           ],
           "figure": {
@@ -315,7 +360,8 @@
                 "k": 3,
                 "label": {
                   "en": "Alarm A",
-                  "ar": "المؤقّت أ"
+                  "ar": "المؤقّت أ",
+                  "es": "Alarma A"
                 },
                 "color": "#2563eb"
               },
@@ -324,14 +370,16 @@
                 "k": 2,
                 "label": {
                   "en": "Alarm B",
-                  "ar": "المؤقّت ب"
+                  "ar": "المؤقّت ب",
+                  "es": "Alarma B"
                 },
                 "color": "#0d9488"
               }
             ],
             "caption": {
               "en": "Both bars span 36 minutes after 8:00. Each blue block lasts 12 minutes and each green block lasts 18. The first shared right edge is at 8:36.",
-              "ar": "يمتد الشريطان ٣٦ دقيقة بعد الساعة ٨:٠٠. المقطع الأزرق ١٢ دقيقة والمقطع الأخضر ١٨ دقيقة. تتوافق أول نهاية مشتركة عند الساعة ٨:٣٦."
+              "ar": "يمتد الشريطان ٣٦ دقيقة بعد الساعة ٨:٠٠. المقطع الأزرق ١٢ دقيقة والمقطع الأخضر ١٨ دقيقة. تتوافق أول نهاية مشتركة عند الساعة ٨:٣٦.",
+              "es": "Ambas barras abarcan 36 minutos a partir de las 8:00. Cada bloque azul dura 12 minutos y cada bloque verde, 18. El primer borde derecho común está en las 8:36."
             }
           }
         }
@@ -341,15 +389,18 @@
       "t": "mistake",
       "wrong": {
         "en": "A number divisible by 2 and by 4 is divisible by 8.",
-        "ar": "العدد الذي يقبل القسمة على ٢ و٤ يقبل القسمة على ٨."
+        "ar": "العدد الذي يقبل القسمة على ٢ و٤ يقبل القسمة على ٨.",
+        "es": "Un número divisible entre 2 y entre 4 es divisible entre 8."
       },
       "right": {
         "en": "12 is divisible by 2 and 4 but not by 8.",
-        "ar": "العدد ١٢ يقبل القسمة على ٢ و٤ لكنه لا يقبلها على ٨."
+        "ar": "العدد ١٢ يقبل القسمة على ٢ و٤ لكنه لا يقبلها على ٨.",
+        "es": "12 es divisible entre 2 y entre 4, pero no entre 8."
       },
       "why": {
         "en": "Combining rules works for numbers with no common factor (e.g. 2 and 3 give 6), not for 2 and 4.",
-        "ar": "دمج القواعد ينجح مع الأعداد التي ليس بينها عامل مشترك (مثل ٢ و٣ يعطيان ٦)، لا مع ٢ و٤."
+        "ar": "دمج القواعد ينجح مع الأعداد التي ليس بينها عامل مشترك (مثل ٢ و٣ يعطيان ٦)، لا مع ٢ و٤.",
+        "es": "Combinar criterios funciona con números sin factores comunes (p. ej., 2 y 3 dan 6), no con 2 y 4."
       }
     },
     {
@@ -358,31 +409,37 @@
         {
           "title": {
             "en": "Scheduling",
-            "ar": "الجدولة"
+            "ar": "الجدولة",
+            "es": "Planificación de horarios"
           },
           "text": {
             "en": "Buses every 12 and 18 minutes meet again after lcm(12, 18) = 36 minutes.",
-            "ar": "حافلتان كل ١٢ و١٨ دقيقة تلتقيان مجدداً بعد ٣٦ دقيقة (المضاعف المشترك الأصغر)."
+            "ar": "حافلتان كل ١٢ و١٨ دقيقة تلتقيان مجدداً بعد ٣٦ دقيقة (المضاعف المشترك الأصغر).",
+            "es": "Autobuses que pasan cada 12 y 18 minutos coinciden de nuevo a los mcm(12, 18) = 36 minutos."
           }
         },
         {
           "title": {
             "en": "Tiling",
-            "ar": "التبليط"
+            "ar": "التبليط",
+            "es": "Poner baldosas"
           },
           "text": {
             "en": "The largest square tile that fits a room exactly has side equal to the GCD of its dimensions.",
-            "ar": "أكبر بلاطة مربعة تغطي غرفة تماماً طول ضلعها القاسم المشترك الأكبر لبعديها."
+            "ar": "أكبر بلاطة مربعة تغطي غرفة تماماً طول ضلعها القاسم المشترك الأكبر لبعديها.",
+            "es": "La mayor baldosa cuadrada que encaja exactamente en una habitación tiene como lado el MCD de sus dimensiones."
           }
         },
         {
           "title": {
             "en": "Check digits",
-            "ar": "أرقام التحقق"
+            "ar": "أرقام التحقق",
+            "es": "Dígitos de control"
           },
           "text": {
             "en": "Barcodes and bank numbers use divisibility rules to catch typing errors.",
-            "ar": "تستخدم الرموز الشريطية والأرقام المصرفية قواعد قابلية القسمة لاكتشاف أخطاء الإدخال."
+            "ar": "تستخدم الرموز الشريطية والأرقام المصرفية قواعد قابلية القسمة لاكتشاف أخطاء الإدخال.",
+            "es": "Los códigos de barras y los números bancarios usan criterios de divisibilidad para detectar errores al teclear."
           }
         }
       ]
@@ -392,14 +449,16 @@
       "evidence": "documented",
       "text": {
         "en": "Book VII of Euclid’s Elements, written around 300 BCE, gives a procedure for finding a common measure. Imagine using a 12-unit strip to measure an 18-unit strip. After fitting it once, 6 units are left. That leftover fits exactly twice into 12. So 6 is the greatest length that measures both strips exactly. Today we can do the same thing by writing the remainders.",
-        "ar": "تعرض المقالة السابعة من كتاب «العناصر» لإقليدس، نحو ٣٠٠ ق.م.، طريقة لإيجاد مقياس مشترك. تخيّل أنك تقيس شريطًا طوله ١٨ وحدة بشريط طوله ١٢ وحدة. بعد وضع الشريط الأقصر مرةً واحدة، يتبقّى ٦ وحدات. وهذا الجزء المتبقّي يتّسع له الشريط ذو الـ١٢ وحدة مرتين تمامًا. إذن ٦ هو أكبر طول يقيس الشريطين دون باقٍ. ويمكن اليوم تنفيذ الخطوات نفسها بكتابة بواقي القسمة."
+        "ar": "تعرض المقالة السابعة من كتاب «العناصر» لإقليدس، نحو ٣٠٠ ق.م.، طريقة لإيجاد مقياس مشترك. تخيّل أنك تقيس شريطًا طوله ١٨ وحدة بشريط طوله ١٢ وحدة. بعد وضع الشريط الأقصر مرةً واحدة، يتبقّى ٦ وحدات. وهذا الجزء المتبقّي يتّسع له الشريط ذو الـ١٢ وحدة مرتين تمامًا. إذن ٦ هو أكبر طول يقيس الشريطين دون باقٍ. ويمكن اليوم تنفيذ الخطوات نفسها بكتابة بواقي القسمة.",
+        "es": "El Libro VII de los Elementos de Euclides, escrito hacia 300 a. C., da un procedimiento para hallar una medida común. Imagina que usas una tira de 12 unidades para medir otra de 18. Tras colocarla una vez, quedan 6 unidades. Ese resto cabe exactamente dos veces en 12. Así, 6 es la mayor longitud que mide exactamente ambas tiras. Hoy podemos hacer lo mismo escribiendo los restos."
       }
     },
     {
       "t": "mcq",
       "q": {
         "en": "Which number is divisible by 3?",
-        "ar": "أي عدد يقبل القسمة على ٣؟"
+        "ar": "أي عدد يقبل القسمة على ٣؟",
+        "es": "¿Qué número es divisible entre 3?"
       },
       "options": [
         "7,251",
@@ -410,33 +469,38 @@
       "answer": 0,
       "explain": {
         "en": "$7 + 2 + 5 + 1 = 15$, divisible by 3.",
-        "ar": "$7 + 2 + 5 + 1 = 15$، وهو يقبل القسمة على ٣."
+        "ar": "$7 + 2 + 5 + 1 = 15$، وهو يقبل القسمة على ٣.",
+        "es": "$7 + 2 + 5 + 1 = 15$, divisible entre 3."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "Find the LCM of 8 and 12.",
-        "ar": "أوجد المضاعف المشترك الأصغر للعددين ٨ و١٢."
+        "ar": "أوجد المضاعف المشترك الأصغر للعددين ٨ و١٢.",
+        "es": "Halla el mcm de 8 y 12."
       },
       "answer": 24,
       "tol": 0,
       "solution": {
         "en": "$\\gcd = 4$, so $\\text{lcm} = [[8 × 12|4]] = 24$.",
-        "ar": "القاسم المشترك الأكبر ٤، إذن المضاعف $= [[8 × 12|4]] = 24$."
+        "ar": "القاسم المشترك الأكبر ٤، إذن المضاعف $= [[8 × 12|4]] = 24$.",
+        "es": "$\\gcd = 4$, así que $\\text{mcm} = [[8 × 12|4]] = 24$."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "Find the greatest common divisor of 18 and 24.",
-        "ar": "أوجد القاسم المشترك الأكبر للعددين ١٨ و٢٤."
+        "ar": "أوجد القاسم المشترك الأكبر للعددين ١٨ و٢٤.",
+        "es": "Halla el máximo común divisor de 18 y 24."
       },
       "answer": 6,
       "tol": 0,
       "solution": {
         "en": "Their common positive divisors are 1, 2, 3 and 6.",
-        "ar": "قواسمهما الموجبة المشتركة هي ١ و٢ و٣ و٦."
+        "ar": "قواسمهما الموجبة المشتركة هي ١ و٢ و٣ و٦.",
+        "es": "Sus divisores positivos comunes son 1, 2, 3 y 6."
       }
     },
     {
@@ -444,15 +508,18 @@
       "items": [
         {
           "en": "Divisibility rules come from place value.",
-          "ar": "قواعد قابلية القسمة نابعة من القيمة المنزلية."
+          "ar": "قواعد قابلية القسمة نابعة من القيمة المنزلية.",
+          "es": "Los criterios de divisibilidad vienen del valor posicional."
         },
         {
           "en": "Euclid's algorithm finds the GCD quickly.",
-          "ar": "خوارزمية إقليدس تجد القاسم المشترك الأكبر بسرعة."
+          "ar": "خوارزمية إقليدس تجد القاسم المشترك الأكبر بسرعة.",
+          "es": "El algoritmo de Euclides halla el MCD con rapidez."
         },
         {
           "en": "$\\gcd × \\text{lcm} = a × b$.",
-          "ar": "القاسم المشترك الأكبر × المضاعف المشترك الأصغر $= a × b$."
+          "ar": "القاسم المشترك الأكبر × المضاعف المشترك الأصغر $= a × b$.",
+          "es": "$\\gcd × \\text{mcm} = a × b$."
         }
       ]
     }
@@ -463,7 +530,8 @@
       "url": "https://openstax.org/books/prealgebra-2e/pages/2-4-find-multiples-and-factors",
       "note": {
         "en": "divisibility tests and factors",
-        "ar": "اختبارات قابلية القسمة والعوامل"
+        "ar": "اختبارات قابلية القسمة والعوامل",
+        "es": "criterios de divisibilidad y factores"
       }
     },
     {
@@ -471,12 +539,14 @@
       "url": "https://openstax.org/books/prealgebra-2e/pages/2-5-prime-factorization-and-the-least-common-multiple",
       "note": {
         "en": "LCM by prime factors",
-        "ar": "المضاعف المشترك الأصغر بالعوامل الأولية"
+        "ar": "المضاعف المشترك الأصغر بالعوامل الأولية",
+        "es": "mcm mediante factores primos"
       }
     }
   ],
   "definition": {
     "en": "An integer is divisible by a nonzero integer when dividing gives a whole-number quotient with no remainder.",
-    "ar": "يقبل عدد صحيح القسمة على عدد صحيح غير صفري إذا كان ناتج القسمة عدداً صحيحاً والباقي صفراً."
+    "ar": "يقبل عدد صحيح القسمة على عدد صحيح غير صفري إذا كان ناتج القسمة عدداً صحيحاً والباقي صفراً.",
+    "es": "Un entero es divisible entre un entero distinto de cero cuando la división da un cociente entero sin resto."
   }
 }

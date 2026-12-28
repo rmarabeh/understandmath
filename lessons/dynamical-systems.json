@@ -12,24 +12,29 @@
   ],
   "title": {
     "en": "Dynamical systems and chaos",
-    "ar": "الأنظمة الديناميكية والفوضى"
+    "ar": "الأنظمة الديناميكية والفوضى",
+    "es": "Sistemas dinámicos y caos"
   },
   "question": {
     "en": "How can a simple deterministic rule produce behaviour that is impossible to predict?",
-    "ar": "كيف يمكن لقاعدة حتمية بسيطة أن تنتج سلوكاً يستحيل التنبؤ به؟"
+    "ar": "كيف يمكن لقاعدة حتمية بسيطة أن تنتج سلوكاً يستحيل التنبؤ به؟",
+    "es": "¿Cómo puede una regla determinista sencilla producir un comportamiento imposible de predecir?"
   },
   "objectives": [
     {
       "en": "Describe a system that evolves by a fixed rule.",
-      "ar": "وصف نظام يتطور وفق قاعدة ثابتة."
+      "ar": "وصف نظام يتطور وفق قاعدة ثابتة.",
+      "es": "Describir un sistema que evoluciona según una regla fija."
     },
     {
       "en": "Recognise equilibria, cycles and chaos.",
-      "ar": "تمييز نقاط الاتزان والدورات والفوضى."
+      "ar": "تمييز نقاط الاتزان والدورات والفوضى.",
+      "es": "Reconocer equilibrios, ciclos y caos."
     },
     {
       "en": "Explain sensitivity to initial conditions.",
-      "ar": "تفسير الحساسية للشروط الابتدائية."
+      "ar": "تفسير الحساسية للشروط الابتدائية.",
+      "es": "Explicar la sensibilidad a las condiciones iniciales."
     }
   ],
   "blocks": [
@@ -37,18 +42,21 @@
       "t": "h",
       "text": {
         "en": "Start with a real situation",
-        "ar": "لنبدأ بموقف من الواقع"
+        "ar": "لنبدأ بموقف من الواقع",
+        "es": "Empieza con una situación real"
       }
     },
     {
       "t": "model",
       "title": {
         "en": "Fish in a lake",
-        "ar": "أسماك في بحيرة"
+        "ar": "أسماك في بحيرة",
+        "es": "Peces en un lago"
       },
       "text": {
         "en": "Each year a fish population grows, but the lake has limited food, so growth slows when there are many fish. Ecologists model this with a rule: next year's population (as a fraction of the maximum) is $r × x × (1 − x)$. The growth factor $r$ changes everything.",
-        "ar": "كل عام ينمو مجتمع الأسماك، لكن الغذاء في البحيرة محدود، فيتباطأ النمو عندما تكثر الأسماك. ينمذج علماء البيئة ذلك بقاعدة: مجتمع العام القادم (كنسبة من الحد الأقصى) يساوي $r × x × (1 − x)$. ومعامل النمو $r$ يغيّر كل شيء."
+        "ar": "كل عام ينمو مجتمع الأسماك، لكن الغذاء في البحيرة محدود، فيتباطأ النمو عندما تكثر الأسماك. ينمذج علماء البيئة ذلك بقاعدة: مجتمع العام القادم (كنسبة من الحد الأقصى) يساوي $r × x × (1 − x)$. ومعامل النمو $r$ يغيّر كل شيء.",
+        "es": "Cada año crece la población de peces, pero el lago tiene alimento limitado, así que el crecimiento se frena cuando hay muchos peces. En ecología se modela con una regla: la población del año siguiente (como fracción del máximo) es $r × x × (1 − x)$. El factor de crecimiento $r$ lo cambia todo."
       }
     },
     {
@@ -59,7 +67,8 @@
           "icon": "🐟",
           "label": {
             "en": "Fish reproduce",
-            "ar": "تتكاثر الأسماك"
+            "ar": "تتكاثر الأسماك",
+            "es": "Los peces se reproducen"
           },
           "value": ""
         },
@@ -67,7 +76,8 @@
           "icon": "🌿",
           "label": {
             "en": "Food is limited",
-            "ar": "الغذاء محدود"
+            "ar": "الغذاء محدود",
+            "es": "El alimento es limitado"
           },
           "value": ""
         },
@@ -75,14 +85,16 @@
           "icon": "🗓️",
           "label": {
             "en": "Next year’s population",
-            "ar": "عدد الأسماك العام المقبل"
+            "ar": "عدد الأسماك العام المقبل",
+            "es": "Población del año siguiente"
           },
           "value": "rx(1 − x)"
         }
       ],
       "caption": {
         "en": "Fish reproduce, Food is limited, Next year’s population (rx(1 − x)).",
-        "ar": "تتكاثر الأسماك، الغذاء محدود، عدد الأسماك العام المقبل (rx(1 − x))."
+        "ar": "تتكاثر الأسماك، الغذاء محدود، عدد الأسماك العام المقبل (rx(1 − x)).",
+        "es": "Los peces se reproducen, El alimento es limitado, Población del año siguiente (rx(1 − x))."
       }
     },
     {
@@ -93,42 +105,48 @@
         {
           "label": {
             "en": "year 1",
-            "ar": "العام ١"
+            "ar": "العام ١",
+            "es": "año 1"
           },
           "value": 50
         },
         {
           "label": {
             "en": "year 2",
-            "ar": "العام ٢"
+            "ar": "العام ٢",
+            "es": "año 2"
           },
           "value": 80
         },
         {
           "label": {
             "en": "year 3",
-            "ar": "العام ٣"
+            "ar": "العام ٣",
+            "es": "año 3"
           },
           "value": 51.2
         },
         {
           "label": {
             "en": "year 4",
-            "ar": "العام ٤"
+            "ar": "العام ٤",
+            "es": "año 4"
           },
           "value": 80
         },
         {
           "label": {
             "en": "year 5",
-            "ar": "العام ٥"
+            "ar": "العام ٥",
+            "es": "año 5"
           },
           "value": 51.3
         }
       ],
       "caption": {
         "en": "With $r = 3.2$ the fish population (% of maximum) settles into a boom–bust cycle.",
-        "ar": "مع $r = 3.2$ يستقر مجتمع الأسماك (٪ من الحد الأقصى) في دورة ازدهار وتراجع."
+        "ar": "مع $r = 3.2$ يستقر مجتمع الأسماك (٪ من الحد الأقصى) في دورة ازدهار وتراجع.",
+        "es": "Con $r = 3.2$ la población de peces (% del máximo) se estabiliza en un ciclo de auge y caída."
       }
     },
     {
@@ -136,11 +154,13 @@
       "head": [
         {
           "en": "Growth factor $r$",
-          "ar": "معامل النمو $r$"
+          "ar": "معامل النمو $r$",
+          "es": "Factor de crecimiento $r$"
         },
         {
           "en": "Long-term behaviour",
-          "ar": "السلوك على المدى الطويل"
+          "ar": "السلوك على المدى الطويل",
+          "es": "Comportamiento a largo plazo"
         }
       ],
       "rows": [
@@ -148,62 +168,71 @@
           "2.5",
           {
             "en": "settles at one steady level",
-            "ar": "يستقر عند مستوى ثابت واحد"
+            "ar": "يستقر عند مستوى ثابت واحد",
+            "es": "se estabiliza en un nivel fijo"
           }
         ],
         [
           "3.2",
           {
             "en": "alternates between 2 levels (boom, bust)",
-            "ar": "يتناوب بين مستويين (ازدهار، تراجع)"
+            "ar": "يتناوب بين مستويين (ازدهار، تراجع)",
+            "es": "alterna entre 2 niveles (auge, caída)"
           }
         ],
         [
           "3.5",
           {
             "en": "cycles through 4 levels",
-            "ar": "يدور بين ٤ مستويات"
+            "ar": "يدور بين ٤ مستويات",
+            "es": "recorre un ciclo de 4 niveles"
           }
         ],
         [
           "3.9",
           {
             "en": "chaotic: never repeats",
-            "ar": "فوضوي: لا يتكرر أبداً"
+            "ar": "فوضوي: لا يتكرر أبداً",
+            "es": "caótico: nunca se repite"
           }
         ]
       ],
       "caption": {
         "en": "The same simple rule, with different growth factors.",
-        "ar": "القاعدة البسيطة نفسها بمعاملات نمو مختلفة."
+        "ar": "القاعدة البسيطة نفسها بمعاملات نمو مختلفة.",
+        "es": "La misma regla sencilla, con distintos factores de crecimiento."
       }
     },
     {
       "t": "p",
       "text": {
         "en": "A system that changes by a fixed rule is a **dynamical system**. Here one rule produces steady states, regular cycles or chaos, depending on one number. That is why fish stocks, weather and markets can be so hard to predict, even when the rules are known.",
-        "ar": "النظام الذي يتغير وفق قاعدة ثابتة **نظام ديناميكي**. وهنا تنتج قاعدة واحدة حالات استقرار أو دورات منتظمة أو فوضى بحسب عدد واحد. ولهذا يصعب التنبؤ بأعداد الأسماك والطقس والأسواق حتى عندما تكون القواعد معروفة."
+        "ar": "النظام الذي يتغير وفق قاعدة ثابتة **نظام ديناميكي**. وهنا تنتج قاعدة واحدة حالات استقرار أو دورات منتظمة أو فوضى بحسب عدد واحد. ولهذا يصعب التنبؤ بأعداد الأسماك والطقس والأسواق حتى عندما تكون القواعد معروفة.",
+        "es": "Un sistema que cambia según una regla fija es un **sistema dinámico**. Aquí una sola regla produce estados estables, ciclos regulares o caos, según el valor de un número. Por eso las poblaciones de peces, el tiempo y los mercados pueden ser tan difíciles de predecir aunque se conozcan las reglas."
       }
     },
     {
       "t": "h",
       "text": {
         "en": "Same rule, every step",
-        "ar": "القاعدة نفسها في كل خطوة"
+        "ar": "القاعدة نفسها في كل خطوة",
+        "es": "La misma regla en cada paso"
       }
     },
     {
       "t": "p",
       "text": {
         "en": "A pendulum, the planets, a population of fish, the weather: each changes according to a fixed rule from its current state. These are **dynamical systems**. Some settle down, some repeat, and some, even with very simple rules, behave in a way that looks random. That is **chaos**.",
-        "ar": "البندول والكواكب ومجتمع الأسماك والطقس: كل منها يتغير وفق قاعدة ثابتة انطلاقاً من حالته الراهنة. هذه **أنظمة ديناميكية**. بعضها يستقر، وبعضها يتكرر، وبعضها، حتى مع قواعد بسيطة جداً، يتصرف بطريقة تبدو عشوائية، وهذه هي **الفوضى**."
+        "ar": "البندول والكواكب ومجتمع الأسماك والطقس: كل منها يتغير وفق قاعدة ثابتة انطلاقاً من حالته الراهنة. هذه **أنظمة ديناميكية**. بعضها يستقر، وبعضها يتكرر، وبعضها، حتى مع قواعد بسيطة جداً، يتصرف بطريقة تبدو عشوائية، وهذه هي **الفوضى**.",
+        "es": "Un péndulo, los planetas, una población de peces, el tiempo: cada uno cambia según una regla fija a partir de su estado actual. Son **sistemas dinámicos**. Algunos se estabilizan, otros se repiten y otros, incluso con reglas muy sencillas, se comportan de un modo que parece aleatorio. Eso es el **caos**."
       }
     },
     {
       "t": "def",
       "text": {
         "en": "A discrete dynamical system repeats a rule $x_{n+1} = f(x_n)$. A fixed point satisfies $f(x^*) = x^*$. A system is **chaotic** if tiny differences in the starting state grow exponentially, so long-term prediction is impossible in practice.",
-        "ar": "النظام الديناميكي المتقطع يكرر قاعدة $x_{n+1} = f(x_n)$. والنقطة الثابتة تحقق $f(x^*) = x^*$. ويكون النظام **فوضوياً** إذا كانت الفروق الضئيلة في الحالة الابتدائية تنمو أسياً، فيصبح التنبؤ على المدى الطويل مستحيلاً عملياً."
+        "ar": "النظام الديناميكي المتقطع يكرر قاعدة $x_{n+1} = f(x_n)$. والنقطة الثابتة تحقق $f(x^*) = x^*$. ويكون النظام **فوضوياً** إذا كانت الفروق الضئيلة في الحالة الابتدائية تنمو أسياً، فيصبح التنبؤ على المدى الطويل مستحيلاً عملياً.",
+        "es": "Un sistema dinámico discreto repite una regla $x_{n+1} = f(x_n)$. Un punto fijo cumple $f(x^*) = x^*$. Un sistema es **caótico** si diferencias diminutas en el estado inicial crecen exponencialmente, de modo que la predicción a largo plazo es imposible en la práctica."
       }
     },
     {
@@ -225,7 +254,8 @@
           "color": "#059669",
           "label": {
             "en": "population",
-            "ar": "السكان"
+            "ar": "السكان",
+            "es": "población"
           },
           "lx": 7
         },
@@ -234,7 +264,8 @@
           "color": "#94a3b8",
           "label": {
             "en": "carrying capacity",
-            "ar": "السعة القصوى"
+            "ar": "السعة القصوى",
+            "es": "capacidad de carga"
           },
           "lx": 2.2,
           "dash": true
@@ -242,38 +273,48 @@
       ],
       "caption": {
         "en": "The same rule applied every year: growth is fast at first, then slows down as the population approaches what the environment can support.",
-        "ar": "القاعدة نفسها تُطبّق كل عام: النمو سريع في البداية، ثم يتباطأ كلما اقترب السكان مما تتحمله البيئة."
+        "ar": "القاعدة نفسها تُطبّق كل عام: النمو سريع في البداية، ثم يتباطأ كلما اقترب السكان مما تتحمله البيئة.",
+        "es": "La misma regla aplicada cada año: el crecimiento es rápido al principio y luego se frena a medida que la población se acerca a lo que el entorno puede sostener."
       }
     },
     {
       "t": "eq",
-      "tex": "logistic map:  xₙ₊₁ = r · xₙ (1 − xₙ)"
+      "tex": {
+        "en": "logistic map:  xₙ₊₁ = r · xₙ (1 − xₙ)",
+        "ar": "logistic map:  xₙ₊₁ = r · xₙ (1 − xₙ)",
+        "es": "aplicación logística:  xₙ₊₁ = r · xₙ (1 − xₙ)"
+      }
     },
     {
       "t": "why",
       "text": {
         "en": "In the logistic map (a simple population model), small $r$ makes the population settle at one value. Increase $r$ and it alternates between 2 values, then 4, 8, … and beyond about $r ≈ 3.57$ it becomes chaotic. The rule is completely known, yet a change in the 10th decimal place of the start soon gives a completely different future.",
-        "ar": "في الخريطة اللوجستية (نموذج بسيط للمجتمعات) تجعل قيمة $r$ الصغيرة المجتمع يستقر عند قيمة واحدة. وبزيادة $r$ يتناوب بين قيمتين، ثم ٤، ثم ٨، … وبعد نحو $r ≈ 3.57$ يصبح فوضوياً. القاعدة معروفة تماماً، ومع ذلك فإن تغييراً في المنزلة العشرية العاشرة للبداية سرعان ما يعطي مستقبلاً مختلفاً كلياً."
+        "ar": "في الخريطة اللوجستية (نموذج بسيط للمجتمعات) تجعل قيمة $r$ الصغيرة المجتمع يستقر عند قيمة واحدة. وبزيادة $r$ يتناوب بين قيمتين، ثم ٤، ثم ٨، … وبعد نحو $r ≈ 3.57$ يصبح فوضوياً. القاعدة معروفة تماماً، ومع ذلك فإن تغييراً في المنزلة العشرية العاشرة للبداية سرعان ما يعطي مستقبلاً مختلفاً كلياً.",
+        "es": "En la aplicación logística (un modelo sencillo de población), con $r$ pequeño la población se estabiliza en un valor. Aumenta $r$ y alterna entre 2 valores, luego 4, 8, … y más allá de $r ≈ 3.57$ aproximadamente se vuelve caótica. La regla se conoce por completo, pero un cambio en la 10.ª cifra decimal del inicio da pronto un futuro completamente distinto."
       }
     },
     {
       "t": "example",
       "title": {
         "en": "Two almost identical starts",
-        "ar": "بدايتان متطابقتان تقريباً"
+        "ar": "بدايتان متطابقتان تقريباً",
+        "es": "Dos inicios casi idénticos"
       },
       "steps": [
         {
           "en": "With $r = 4$, start at 0.2 and at 0.2000001.",
-          "ar": "مع $r = 4$، ابدأ من ٠٫٢ ومن ٠٫٢٠٠٠٠٠١."
+          "ar": "مع $r = 4$، ابدأ من ٠٫٢ ومن ٠٫٢٠٠٠٠٠١.",
+          "es": "Con $r = 4$, empieza en 0.2 y en 0.2000001."
         },
         {
           "en": "For the first several steps the values agree to many digits.",
-          "ar": "في الخطوات الأولى تتطابق القيم في أرقام كثيرة."
+          "ar": "في الخطوات الأولى تتطابق القيم في أرقام كثيرة.",
+          "es": "Durante los primeros pasos, los valores coinciden en muchas cifras."
         },
         {
           "en": "After about 20–25 steps they are completely unrelated.",
-          "ar": "بعد نحو ٢٠–٢٥ خطوة لا تربط بينهما أي علاقة."
+          "ar": "بعد نحو ٢٠–٢٥ خطوة لا تربط بينهما أي علاقة.",
+          "es": "Después de unos 20–25 pasos ya no tienen ninguna relación."
         }
       ],
       "stepDiagram": true
@@ -282,15 +323,18 @@
       "t": "mistake",
       "wrong": {
         "en": "Chaotic means random.",
-        "ar": "الفوضوي يعني العشوائي."
+        "ar": "الفوضوي يعني العشوائي.",
+        "es": "Caótico significa aleatorio."
       },
       "right": {
         "en": "Chaotic systems are deterministic; they are just extremely sensitive to their starting point.",
-        "ar": "الأنظمة الفوضوية حتمية، لكنها شديدة الحساسية لنقطة بدايتها."
+        "ar": "الأنظمة الفوضوية حتمية، لكنها شديدة الحساسية لنقطة بدايتها.",
+        "es": "Los sistemas caóticos son deterministas; simplemente son extremadamente sensibles a su punto de partida."
       },
       "why": {
         "en": "Run the same start twice and you get exactly the same result.",
-        "ar": "إذا شغّلت البداية نفسها مرتين حصلت على النتيجة نفسها تماماً."
+        "ar": "إذا شغّلت البداية نفسها مرتين حصلت على النتيجة نفسها تماماً.",
+        "es": "Ejecuta dos veces el mismo inicio y obtendrás exactamente el mismo resultado."
       }
     },
     {
@@ -299,31 +343,37 @@
         {
           "title": {
             "en": "Weather",
-            "ar": "الطقس"
+            "ar": "الطقس",
+            "es": "El tiempo"
           },
           "text": {
             "en": "Chaos is why detailed forecasts are reliable for days, not months; forecasters run many slightly different simulations.",
-            "ar": "الفوضى هي سبب موثوقية التنبؤات التفصيلية لأيام لا لأشهر، لذا يشغّل المتنبئون محاكاة كثيرة مختلفة قليلاً."
+            "ar": "الفوضى هي سبب موثوقية التنبؤات التفصيلية لأيام لا لأشهر، لذا يشغّل المتنبئون محاكاة كثيرة مختلفة قليلاً.",
+            "es": "Por el caos, los pronósticos detallados son fiables para unos días, no para meses; en meteorología se ejecutan muchas simulaciones ligeramente distintas."
           }
         },
         {
           "title": {
             "en": "Ecology",
-            "ar": "علم البيئة"
+            "ar": "علم البيئة",
+            "es": "Ecología"
           },
           "text": {
             "en": "Predator–prey models explain cycles in animal populations.",
-            "ar": "نماذج المفترس والفريسة تفسّر الدورات في أعداد الحيوانات."
+            "ar": "نماذج المفترس والفريسة تفسّر الدورات في أعداد الحيوانات.",
+            "es": "Los modelos depredador–presa explican los ciclos de las poblaciones animales."
           }
         },
         {
           "title": {
             "en": "Space travel",
-            "ar": "السفر الفضائي"
+            "ar": "السفر الفضائي",
+            "es": "Viajes espaciales"
           },
           "text": {
             "en": "Mission designers exploit the dynamics of gravity to save fuel.",
-            "ar": "يستغل مصممو البعثات ديناميكيات الجاذبية لتوفير الوقود."
+            "ar": "يستغل مصممو البعثات ديناميكيات الجاذبية لتوفير الوقود.",
+            "es": "Quienes diseñan las misiones aprovechan la dinámica de la gravedad para ahorrar combustible."
           }
         }
       ]
@@ -333,19 +383,22 @@
       "evidence": "documented",
       "text": {
         "en": "In a memoir published in 1890, Henri Poincaré studied a simplified three-body problem: two massive bodies orbit each other, and a third, much lighter body moves under their gravity. He found that some trajectories can behave in unexpectedly intricate ways. In 1961, meteorologist Edward Lorenz restarted a computer simulation using a rounded value. At first the new run followed the old one closely, then the results separated. In 1963 he published a simpler model showing how tiny differences at the start can grow into large differences over time, even when both runs follow the same equations. This sensitivity later became known as the **butterfly effect**.",
-        "ar": "في بحث نُشر عام ١٨٩٠، درس هنري بوانكاريه حالة مبسّطة من مسألة الأجسام الثلاثة: يدور جسمان كبيران أحدهما حول الآخر، ويتحرّك جسم ثالث صغير جدًا تحت تأثير جاذبيتهما. وجد أن بعض مساراته قد تسلك سلوكًا شديد التعقيد. وفي عام ١٩٦١، أعاد عالم الأرصاد إدوارد لورنز تشغيل محاكاة حاسوبية مستخدمًا قيمة مقرّبة. بقيت النتائج متقاربة في البداية، ثم تباعدت. وفي عام ١٩٦٣ نشر نموذجًا أبسط يبيّن كيف يمكن لفرق صغير جدًا عند البداية أن يصبح فرقًا كبيرًا مع الوقت، حتى عندما تتبع المحاكاتان المعادلات نفسها. عُرفت هذه الحساسية لاحقًا باسم **أثر الفراشة**."
+        "ar": "في بحث نُشر عام ١٨٩٠، درس هنري بوانكاريه حالة مبسّطة من مسألة الأجسام الثلاثة: يدور جسمان كبيران أحدهما حول الآخر، ويتحرّك جسم ثالث صغير جدًا تحت تأثير جاذبيتهما. وجد أن بعض مساراته قد تسلك سلوكًا شديد التعقيد. وفي عام ١٩٦١، أعاد عالم الأرصاد إدوارد لورنز تشغيل محاكاة حاسوبية مستخدمًا قيمة مقرّبة. بقيت النتائج متقاربة في البداية، ثم تباعدت. وفي عام ١٩٦٣ نشر نموذجًا أبسط يبيّن كيف يمكن لفرق صغير جدًا عند البداية أن يصبح فرقًا كبيرًا مع الوقت، حتى عندما تتبع المحاكاتان المعادلات نفسها. عُرفت هذه الحساسية لاحقًا باسم **أثر الفراشة**.",
+        "es": "En una memoria publicada en 1890, Henri Poincaré estudió un problema simplificado de tres cuerpos: dos cuerpos masivos orbitan uno alrededor del otro y un tercero, mucho más ligero, se mueve bajo su gravedad. Halló que algunas trayectorias pueden comportarse de formas inesperadamente intrincadas. En 1961, el meteorólogo Edward Lorenz reinició una simulación por computadora con un valor redondeado. Al principio, la nueva ejecución siguió de cerca a la anterior; después, los resultados se separaron. En 1963 publicó un modelo más sencillo que mostraba cómo diferencias diminutas al inicio pueden convertirse con el tiempo en grandes diferencias, aunque ambas ejecuciones sigan las mismas ecuaciones. Esta sensibilidad se conoció después como **efecto mariposa**."
       }
     },
     {
       "t": "proof",
       "title": {
         "en": "Prove stability with an error",
-        "ar": "أثبت الاستقرار باستعمال الخطأ"
+        "ar": "أثبت الاستقرار باستعمال الخطأ",
+        "es": "Demuestra la estabilidad con un error"
       },
       "steps": [
         {
           "en": "If $x_{n+1}=a x_n+b$ and $p=ap+b$ is fixed, subtract p to obtain $x_{n+1}−p=a(x_n−p)$. The error is multiplied by a at every step, so it approaches zero when $|a|<1$.",
-          "ar": "إذا كان $x_{n+1}=a x_n+b$ و$p=ap+b$ نقطة ثابتة، اطرح p فتحصل على $x_{n+1}−p=a(x_n−p)$. يُضرب الخطأ في a في كل خطوة، فيقترب من الصفر إن كان $|a|<1$."
+          "ar": "إذا كان $x_{n+1}=a x_n+b$ و$p=ap+b$ نقطة ثابتة، اطرح p فتحصل على $x_{n+1}−p=a(x_n−p)$. يُضرب الخطأ في a في كل خطوة، فيقترب من الصفر إن كان $|a|<1$.",
+          "es": "Si $x_{n+1}=a x_n+b$ y $p=ap+b$ es fijo, resta p para obtener $x_{n+1}−p=a(x_n−p)$. El error se multiplica por a en cada paso, así que tiende a cero cuando $|a|<1$."
         }
       ]
     },
@@ -353,16 +406,19 @@
       "t": "example",
       "title": {
         "en": "A fixed point with alternating error",
-        "ar": "نقطة ثابتة مع خطأ متناوب"
+        "ar": "نقطة ثابتة مع خطأ متناوب",
+        "es": "Un punto fijo con error alternante"
       },
       "steps": [
         {
           "en": "For $x_{n+1}=−0.5x_n+6$, the fixed point is 4.",
-          "ar": "في $x_{n+1}=−0.5x_n+6$، النقطة الثابتة ٤."
+          "ar": "في $x_{n+1}=−0.5x_n+6$، النقطة الثابتة ٤.",
+          "es": "Para $x_{n+1}=−0.5x_n+6$, el punto fijo es 4."
         },
         {
           "en": "Starting at 8 gives 2, 5, 3.5, … . The error changes sign and its magnitude halves.",
-          "ar": "نبدأ من ٨ فنحصل على ٢ ثم ٥ ثم ٣٫٥ … . تتناوب إشارة الخطأ وينخفض مقداره إلى النصف."
+          "ar": "نبدأ من ٨ فنحصل على ٢ ثم ٥ ثم ٣٫٥ … . تتناوب إشارة الخطأ وينخفض مقداره إلى النصف.",
+          "es": "Empezando en 8 se obtiene 2, 5, 3.5, … . El error cambia de signo y su magnitud se reduce a la mitad."
         }
       ],
       "stepDiagram": true
@@ -371,24 +427,29 @@
       "t": "mcq",
       "q": {
         "en": "Which feature explains the alternation?",
-        "ar": "أي خاصية تفسّر التناوب؟"
+        "ar": "أي خاصية تفسّر التناوب؟",
+        "es": "¿Qué característica explica la alternancia?"
       },
       "explain": {
         "en": "The error is multiplied by a negative factor.",
-        "ar": "يُضرب الخطأ في عامل سالب."
+        "ar": "يُضرب الخطأ في عامل سالب.",
+        "es": "El error se multiplica por un factor negativo."
       },
       "options": [
         {
           "en": "a is negative",
-          "ar": "a سالب"
+          "ar": "a سالب",
+          "es": "a es negativo"
         },
         {
           "en": "b is positive",
-          "ar": "b موجب"
+          "ar": "b موجب",
+          "es": "b es positivo"
         },
         {
           "en": "The fixed point is positive",
-          "ar": "النقطة الثابتة موجبة"
+          "ar": "النقطة الثابتة موجبة",
+          "es": "El punto fijo es positivo"
         }
       ],
       "answer": 0
@@ -397,12 +458,14 @@
       "t": "num",
       "q": {
         "en": "Find the fixed point of $x_{n+1}=0.5x_n+3$.",
-        "ar": "أوجد النقطة الثابتة لـ $x_{n+1}=0.5x_n+3$."
+        "ar": "أوجد النقطة الثابتة لـ $x_{n+1}=0.5x_n+3$.",
+        "es": "Halla el punto fijo de $x_{n+1}=0.5x_n+3$."
       },
       "answer": 6,
       "solution": {
         "en": "$p−0.5p=3$ gives 6.",
-        "ar": "$p−0.5p=3$ تعطي ٦."
+        "ar": "$p−0.5p=3$ تعطي ٦.",
+        "es": "$p−0.5p=3$ da 6."
       },
       "tol": 0
     },
@@ -410,7 +473,8 @@
       "t": "mcq",
       "q": {
         "en": "What is the non-zero fixed point of $x_{n+1} = 2x_n(1 − x_n)$?",
-        "ar": "ما النقطة الثابتة غير الصفرية لـ $x_{n+1} = 2x_n(1 − x_n)$؟"
+        "ar": "ما النقطة الثابتة غير الصفرية لـ $x_{n+1} = 2x_n(1 − x_n)$؟",
+        "es": "¿Cuál es el punto fijo distinto de cero de $x_{n+1} = 2x_n(1 − x_n)$?"
       },
       "options": [
         "0.5",
@@ -421,20 +485,23 @@
       "answer": 0,
       "explain": {
         "en": "Solve $x = 2x(1 − x)$: $1 = 2(1 − x)$, so $x = 0.5$.",
-        "ar": "نحل $x = 2x(1 − x)$: $1 = 2(1 − x)$، إذن $x = 0.5$."
+        "ar": "نحل $x = 2x(1 − x)$: $1 = 2(1 − x)$، إذن $x = 0.5$.",
+        "es": "Resuelve $x = 2x(1 − x)$: $1 = 2(1 − x)$, así que $x = 0.5$."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "With $r = 2$ and $x_0 = 0.2$, compute $x_1$.",
-        "ar": "مع $r = 2$ و $x_0 = 0.2$، احسب $x_1$."
+        "ar": "مع $r = 2$ و $x_0 = 0.2$، احسب $x_1$.",
+        "es": "Con $r = 2$ y $x_0 = 0.2$, calcula $x_1$."
       },
       "answer": 0.32,
       "tol": 0.0001,
       "solution": {
         "en": "$2 × 0.2 × 0.8 = 0.32$.",
-        "ar": "$2 × 0.2 × 0.8 = 0.32$."
+        "ar": "$2 × 0.2 × 0.8 = 0.32$.",
+        "es": "$2 × 0.2 × 0.8 = 0.32$."
       }
     },
     {
@@ -442,15 +509,18 @@
       "items": [
         {
           "en": "A dynamical system applies the same rule again and again.",
-          "ar": "النظام الديناميكي يطبّق القاعدة نفسها مرة بعد مرة."
+          "ar": "النظام الديناميكي يطبّق القاعدة نفسها مرة بعد مرة.",
+          "es": "Un sistema dinámico aplica la misma regla una y otra vez."
         },
         {
           "en": "Behaviour can settle, cycle or become chaotic.",
-          "ar": "قد يستقر السلوك أو يتكرر دورياً أو يصبح فوضوياً."
+          "ar": "قد يستقر السلوك أو يتكرر دورياً أو يصبح فوضوياً.",
+          "es": "El comportamiento puede estabilizarse, repetirse o volverse caótico."
         },
         {
           "en": "Chaos: deterministic but extremely sensitive to the start.",
-          "ar": "الفوضى: حتمية لكنها شديدة الحساسية للبداية."
+          "ar": "الفوضى: حتمية لكنها شديدة الحساسية للبداية.",
+          "es": "Caos: determinista, pero extremadamente sensible al inicio."
         }
       ]
     }
@@ -461,7 +531,8 @@
       "url": "https://openstax.org/books/calculus-volume-2/pages/4-4-the-logistic-equation",
       "note": {
         "en": "limited population growth",
-        "ar": "النمو السكاني المحدود"
+        "ar": "النمو السكاني المحدود",
+        "es": "crecimiento limitado de poblaciones"
       }
     },
     {
@@ -469,7 +540,8 @@
       "url": "https://en.wikipedia.org/wiki/Logistic_map",
       "note": {
         "en": "period doubling and chaos, with diagrams",
-        "ar": "تضاعف الدورة والفوضى، مع رسوم"
+        "ar": "تضاعف الدورة والفوضى، مع رسوم",
+        "es": "duplicación de periodo y caos, con diagramas"
       }
     },
     {
@@ -477,7 +549,8 @@
       "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Poincare/",
       "note": {
         "en": "the discovery of chaos",
-        "ar": "اكتشاف الفوضى"
+        "ar": "اكتشاف الفوضى",
+        "es": "el descubrimiento del caos"
       }
     },
     {
@@ -485,7 +558,8 @@
       "url": "https://demonstrations.wolfram.com/",
       "note": {
         "en": "interactive logistic-map and chaos demonstrations",
-        "ar": "عروض تفاعلية للخريطة اللوجستية والفوضى"
+        "ar": "عروض تفاعلية للخريطة اللوجستية والفوضى",
+        "es": "demostraciones interactivas de la aplicación logística y del caos"
       }
     },
     {
@@ -493,7 +567,8 @@
       "url": "https://news.mit.edu/2008/obit-lorenz-0416",
       "note": {
         "en": "the rounding episode and the butterfly effect",
-        "ar": "قصة التقريب وأثر الفراشة"
+        "ar": "قصة التقريب وأثر الفراشة",
+        "es": "el episodio del redondeo y el efecto mariposa"
       }
     },
     {
@@ -501,7 +576,8 @@
       "url": "https://doi.org/10.1175/1520-0469(1963)020%3C0130:DNF%3E2.0.CO;2",
       "note": {
         "en": "the original three-equation model",
-        "ar": "النموذج الأصلي ذو المعادلات الثلاث"
+        "ar": "النموذج الأصلي ذو المعادلات الثلاث",
+        "es": "el modelo original de tres ecuaciones"
       }
     },
     {
@@ -509,12 +585,14 @@
       "url": "https://doi.org/10.1007/BF02392506",
       "note": {
         "en": "Poincaré’s original memoir",
-        "ar": "بحث بوانكاريه الأصلي"
+        "ar": "بحث بوانكاريه الأصلي",
+        "es": "la memoria original de Poincaré"
       }
     }
   ],
   "definition": {
     "en": "A dynamical system has a state and a rule that describes how the state changes over time.",
-    "ar": "النظام الديناميكي له حالة وقاعدة تصف كيف تتغيّر هذه الحالة مع الزمن."
+    "ar": "النظام الديناميكي له حالة وقاعدة تصف كيف تتغيّر هذه الحالة مع الزمن.",
+    "es": "Un sistema dinámico tiene un estado y una regla que describe cómo cambia ese estado con el tiempo."
   }
 }
