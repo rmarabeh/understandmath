@@ -13,24 +13,29 @@
   ],
   "title": {
     "en": "Ordinary differential equations",
-    "ar": "المعادلات التفاضلية العادية"
+    "ar": "المعادلات التفاضلية العادية",
+    "es": "Ecuaciones diferenciales ordinarias"
   },
   "question": {
     "en": "How can a rule about how something changes predict its whole future?",
-    "ar": "كيف يمكن لقاعدة تصف تغيّر شيء ما أن تتنبأ بمستقبله كله؟"
+    "ar": "كيف يمكن لقاعدة تصف تغيّر شيء ما أن تتنبأ بمستقبله كله؟",
+    "es": "¿Cómo puede una regla sobre cómo cambia algo predecir todo su futuro?"
   },
   "objectives": [
     {
       "en": "Read a differential equation as a rule for change.",
-      "ar": "قراءة المعادلة التفاضلية على أنها قاعدة للتغير."
+      "ar": "قراءة المعادلة التفاضلية على أنها قاعدة للتغير.",
+      "es": "Leer una ecuación diferencial como una regla de cambio."
     },
     {
       "en": "Recognise exponential growth and decay solutions.",
-      "ar": "تمييز حلول النمو والاضمحلال الأسي."
+      "ar": "تمييز حلول النمو والاضمحلال الأسي.",
+      "es": "Reconocer soluciones de crecimiento y decrecimiento exponencial."
     },
     {
       "en": "Understand how initial conditions fix one solution.",
-      "ar": "فهم كيف تحدد الشروط الابتدائية حلاً واحداً."
+      "ar": "فهم كيف تحدد الشروط الابتدائية حلاً واحداً.",
+      "es": "Entender cómo las condiciones iniciales fijan una solución."
     }
   ],
   "blocks": [
@@ -38,14 +43,16 @@
       "t": "h",
       "text": {
         "en": "Start with a rule for the slope",
-        "ar": "ابدأ بقاعدة للميل"
+        "ar": "ابدأ بقاعدة للميل",
+        "es": "Empieza con una regla para la pendiente"
       }
     },
     {
       "t": "p",
       "text": {
         "en": "In $y′=−y$, the prime means a derivative with respect to time $t$. At every point with height $y$, the equation gives the slope of any solution through that point. An initial value $y(0)$ chooses where the solution starts.",
-        "ar": "في $y′=−y$، تعني الشرطة مشتقة بالنسبة إلى الزمن $t$. عند كل نقطة ارتفاعها $y$، تعطي المعادلة ميل أي حلّ يمرّ بها. وتحدّد القيمة الابتدائية $y(0)$ موضع بداية الحلّ."
+        "ar": "في $y′=−y$، تعني الشرطة مشتقة بالنسبة إلى الزمن $t$. عند كل نقطة ارتفاعها $y$، تعطي المعادلة ميل أي حلّ يمرّ بها. وتحدّد القيمة الابتدائية $y(0)$ موضع بداية الحلّ.",
+        "es": "En $y′=−y$, la prima indica la derivada respecto al tiempo $t$. En cada punto de altura $y$, la ecuación da la pendiente de cualquier solución que pase por él. Un valor inicial $y(0)$ elige dónde empieza la solución."
       }
     },
     {
@@ -56,25 +63,29 @@
       "t": "why",
       "text": {
         "en": "Each short line is a local slope from the same rule. Above zero the slopes point downward, below zero they point upward. The curve $y(t)=Ce^{−t}$ follows the field everywhere and starts at $C$.",
-        "ar": "يمثّل كل خط قصير ميلاً محلياً من القاعدة نفسها. فوق الصفر تنحدر الخطوط، وتحته تصعد. ويتّبع المنحنى $y(t)=Ce^{−t}$ هذا الحقل ويبدأ عند $C$."
+        "ar": "يمثّل كل خط قصير ميلاً محلياً من القاعدة نفسها. فوق الصفر تنحدر الخطوط، وتحته تصعد. ويتّبع المنحنى $y(t)=Ce^{−t}$ هذا الحقل ويبدأ عند $C$.",
+        "es": "Cada línea corta es una pendiente local dada por la misma regla. Por encima de cero, las pendientes apuntan hacia abajo; por debajo, hacia arriba. La curva $y(t)=Ce^{−t}$ sigue el campo en todas partes y empieza en $C$."
       }
     },
     {
       "t": "h",
       "text": {
         "en": "Start with a real situation",
-        "ar": "لنبدأ بموقف من الواقع"
+        "ar": "لنبدأ بموقف من الواقع",
+        "es": "Empieza con una situación real"
       }
     },
     {
       "t": "model",
       "title": {
         "en": "A cooling cup of tea",
-        "ar": "كوب شاي يبرد"
+        "ar": "كوب شاي يبرد",
+        "es": "Una taza de té que se enfría"
       },
       "text": {
         "en": "A cup of tea at 90 °C sits in a 20 °C room. When it is very hot it cools fast; as it gets close to room temperature it cools slowly. We know the **rule for the change**: the cooling rate is proportional to the difference from room temperature. Can we predict the temperature at any time?",
-        "ar": "كوب شاي حرارته ٩٠ درجة مئوية في غرفة حرارتها ٢٠ درجة. عندما يكون ساخناً جداً يبرد بسرعة، وكلما اقترب من حرارة الغرفة برد ببطء. نحن نعرف **قاعدة التغيّر**: معدل التبريد يتناسب مع الفرق عن حرارة الغرفة. هل يمكننا التنبؤ بالحرارة في أي لحظة؟"
+        "ar": "كوب شاي حرارته ٩٠ درجة مئوية في غرفة حرارتها ٢٠ درجة. عندما يكون ساخناً جداً يبرد بسرعة، وكلما اقترب من حرارة الغرفة برد ببطء. نحن نعرف **قاعدة التغيّر**: معدل التبريد يتناسب مع الفرق عن حرارة الغرفة. هل يمكننا التنبؤ بالحرارة في أي لحظة؟",
+        "es": "Una taza de té a 90 °C está en una habitación a 20 °C. Cuando está muy caliente se enfría rápido; al acercarse a la temperatura ambiente se enfría despacio. Conocemos la **regla del cambio**: la rapidez de enfriamiento es proporcional a la diferencia con la temperatura ambiente. ¿Podemos predecir la temperatura en cualquier momento?"
       }
     },
     {
@@ -85,7 +96,8 @@
           "icon": "☕",
           "label": {
             "en": "Freshly poured tea",
-            "ar": "شاي صُبّ للتو"
+            "ar": "شاي صُبّ للتو",
+            "es": "Té recién servido"
           },
           "value": "90 °C"
         },
@@ -93,7 +105,8 @@
           "icon": "🌡️",
           "label": {
             "en": "Room temperature",
-            "ar": "درجة حرارة الغرفة"
+            "ar": "درجة حرارة الغرفة",
+            "es": "Temperatura ambiente"
           },
           "value": "20 °C"
         },
@@ -101,14 +114,16 @@
           "icon": "⏱️",
           "label": {
             "en": "Cooling slows over time",
-            "ar": "يتباطأ التبريد مع الزمن"
+            "ar": "يتباطأ التبريد مع الزمن",
+            "es": "El enfriamiento se frena con el tiempo"
           },
           "value": ""
         }
       ],
       "caption": {
         "en": "Freshly poured tea (90 °C), Room temperature (20 °C), Cooling slows over time.",
-        "ar": "شاي صُبّ للتو (90 °C)، درجة حرارة الغرفة (20 °C)، يتباطأ التبريد مع الزمن."
+        "ar": "شاي صُبّ للتو (90 °C)، درجة حرارة الغرفة (20 °C)، يتباطأ التبريد مع الزمن.",
+        "es": "Té recién servido (90 °C), Temperatura ambiente (20 °C), El enfriamiento se frena con el tiempo."
       }
     },
     {
@@ -119,35 +134,40 @@
         {
           "label": {
             "en": "0 min",
-            "ar": "٠ دقيقة"
+            "ar": "٠ دقيقة",
+            "es": "0 min"
           },
           "value": 90
         },
         {
           "label": {
             "en": "10 min",
-            "ar": "١٠ دقائق"
+            "ar": "١٠ دقائق",
+            "es": "10 min"
           },
           "value": 54
         },
         {
           "label": {
             "en": "20 min",
-            "ar": "٢٠ دقيقة"
+            "ar": "٢٠ دقيقة",
+            "es": "20 min"
           },
           "value": 37
         },
         {
           "label": {
             "en": "40 min",
-            "ar": "٤٠ دقيقة"
+            "ar": "٤٠ دقيقة",
+            "es": "40 min"
           },
           "value": 24
         }
       ],
       "caption": {
         "en": "Tea temperature (°C): falls fast at first, then slowly towards room temperature (20 °C).",
-        "ar": "حرارة الشاي (°م): تنخفض بسرعة أولاً ثم ببطء نحو حرارة الغرفة (٢٠ °م)."
+        "ar": "حرارة الشاي (°م): تنخفض بسرعة أولاً ثم ببطء نحو حرارة الغرفة (٢٠ °م).",
+        "es": "Temperatura del té (°C): baja rápido al principio y luego despacio hacia la temperatura ambiente (20 °C)."
       }
     },
     {
@@ -155,7 +175,8 @@
       "head": [
         {
           "en": "Minutes",
-          "ar": "الدقائق"
+          "ar": "الدقائق",
+          "es": "Minutos"
         },
         "0",
         "5",
@@ -167,7 +188,8 @@
         [
           {
             "en": "Difference from room (°C)",
-            "ar": "الفرق عن الغرفة (°م)"
+            "ar": "الفرق عن الغرفة (°م)",
+            "es": "Diferencia con la habitación (°C)"
           },
           "70",
           "49",
@@ -178,7 +200,8 @@
         [
           {
             "en": "Tea temperature (°C)",
-            "ar": "حرارة الشاي (°م)"
+            "ar": "حرارة الشاي (°م)",
+            "es": "Temperatura del té (°C)"
           },
           "90",
           "69",
@@ -189,35 +212,40 @@
       ],
       "caption": {
         "en": "The difference shrinks by roughly the same factor every 10 minutes (about half): exponential decay.",
-        "ar": "الفرق يتناقص بالعامل نفسه تقريباً كل ١٠ دقائق (نحو النصف): اضمحلال أسي."
+        "ar": "الفرق يتناقص بالعامل نفسه تقريباً كل ١٠ دقائق (نحو النصف): اضمحلال أسي.",
+        "es": "La diferencia se reduce aproximadamente por el mismo factor cada 10 minutos (cerca de la mitad): decrecimiento exponencial."
       }
     },
     {
       "t": "p",
       "text": {
         "en": "The rule \"rate of change = $−k$ × difference\" is a **differential equation**. Its solution is an exponential decay curve. Physics, medicine, ecology and economics are full of such rules: we know how things change, and differential equations turn that into predictions.",
-        "ar": "القاعدة «معدل التغيّر = $−k$ × الفرق» **معادلة تفاضلية**، وحلها منحنى اضمحلال أسي. والفيزياء والطب وعلم البيئة والاقتصاد مليئة بمثل هذه القواعد: نعرف كيف تتغير الأشياء، والمعادلات التفاضلية تحوّل ذلك إلى تنبؤات."
+        "ar": "القاعدة «معدل التغيّر = $−k$ × الفرق» **معادلة تفاضلية**، وحلها منحنى اضمحلال أسي. والفيزياء والطب وعلم البيئة والاقتصاد مليئة بمثل هذه القواعد: نعرف كيف تتغير الأشياء، والمعادلات التفاضلية تحوّل ذلك إلى تنبؤات.",
+        "es": "La regla «tasa de cambio = $−k$ × diferencia» es una **ecuación diferencial**. Su solución es una curva de decrecimiento exponencial. La física, la medicina, la ecología y la economía están llenas de reglas así: sabemos cómo cambian las cosas, y las ecuaciones diferenciales lo convierten en predicciones."
       }
     },
     {
       "t": "h",
       "text": {
         "en": "Knowing the rule, not the answer",
-        "ar": "معرفة القاعدة لا الإجابة"
+        "ar": "معرفة القاعدة لا الإجابة",
+        "es": "Conocer la regla, no la respuesta"
       }
     },
     {
       "t": "p",
       "text": {
         "en": "We often know **how** something changes before we know what it is. \"A population grows in proportion to its size.\" \"A hot drink cools faster when it is much hotter than the room.\" These are rules about the derivative: **differential equations**. Solving one gives the whole story over time.",
-        "ar": "كثيراً ما نعرف **كيف** يتغير شيء ما قبل أن نعرفه هو نفسه. «ينمو المجتمع بما يتناسب مع حجمه.» «يبرد المشروب الساخن أسرع عندما يكون أسخن بكثير من الغرفة.» هذه قواعد عن المشتقة، أي **معادلات تفاضلية**، وحلها يعطي القصة كاملة عبر الزمن."
+        "ar": "كثيراً ما نعرف **كيف** يتغير شيء ما قبل أن نعرفه هو نفسه. «ينمو المجتمع بما يتناسب مع حجمه.» «يبرد المشروب الساخن أسرع عندما يكون أسخن بكثير من الغرفة.» هذه قواعد عن المشتقة، أي **معادلات تفاضلية**، وحلها يعطي القصة كاملة عبر الزمن.",
+        "es": "A menudo sabemos **cómo** cambia algo antes de saber cuánto vale. «Una población crece en proporción a su tamaño». «Una bebida caliente se enfría más rápido cuando está mucho más caliente que la habitación». Son reglas sobre la derivada: **ecuaciones diferenciales**. Resolver una da toda la historia a lo largo del tiempo."
       }
     },
     {
       "t": "def",
       "text": {
         "en": "A differential equation relates a function to its derivatives. The simplest, $[[dy|dt]] = ky$, says the rate of change is proportional to the current amount. Its solutions are $y = y_0 e^{kt}$, where $y_0$ is the starting amount.",
-        "ar": "المعادلة التفاضلية تربط دالة بمشتقاتها. وأبسطها $[[dy|dt]] = ky$، وتعني أن معدل التغير يتناسب مع الكمية الحالية. وحلولها $y = y_0 e^{kt}$، حيث $y_0$ الكمية الابتدائية."
+        "ar": "المعادلة التفاضلية تربط دالة بمشتقاتها. وأبسطها $[[dy|dt]] = ky$، وتعني أن معدل التغير يتناسب مع الكمية الحالية. وحلولها $y = y_0 e^{kt}$، حيث $y_0$ الكمية الابتدائية.",
+        "es": "Una ecuación diferencial relaciona una función con sus derivadas. La más sencilla, $[[dy|dt]] = ky$, dice que la tasa de cambio es proporcional a la cantidad actual. Sus soluciones son $y = y_0 e^{kt}$, donde $y_0$ es la cantidad inicial."
       }
     },
     {
@@ -255,7 +283,8 @@
       ],
       "caption": {
         "en": "One rule $y' = 0.5y$ (\"grow at a rate proportional to size\") gives a whole family of curves; the starting value picks one of them.",
-        "ar": "قاعدة واحدة $y' = 0.5y$ («النمو بمعدل يتناسب مع الحجم») تعطي عائلة كاملة من المنحنيات، والقيمة الابتدائية تختار واحداً منها."
+        "ar": "قاعدة واحدة $y' = 0.5y$ («النمو بمعدل يتناسب مع الحجم») تعطي عائلة كاملة من المنحنيات، والقيمة الابتدائية تختار واحداً منها.",
+        "es": "Una sola regla $y' = 0.5y$ («crece a una tasa proporcional al tamaño») da toda una familia de curvas; el valor inicial elige una de ellas."
       }
     },
     {
@@ -266,27 +295,32 @@
       "t": "why",
       "text": {
         "en": "The function $e^{kt}$ has the special property that its derivative is $k$ times itself, so it fits the rule exactly. Many different curves satisfy the rule (one for each starting value); the **initial condition** $y(0) = y_0$ picks out the one that matches reality.",
-        "ar": "للدالة $e^{kt}$ خاصية مميزة: مشتقتها تساوي $k$ مضروباً في الدالة نفسها، لذا تطابق القاعدة تماماً. وهناك منحنيات كثيرة تحقق القاعدة (واحد لكل قيمة ابتدائية)، و**الشرط الابتدائي** $y(0) = y_0$ يختار المنحنى الذي يطابق الواقع."
+        "ar": "للدالة $e^{kt}$ خاصية مميزة: مشتقتها تساوي $k$ مضروباً في الدالة نفسها، لذا تطابق القاعدة تماماً. وهناك منحنيات كثيرة تحقق القاعدة (واحد لكل قيمة ابتدائية)، و**الشرط الابتدائي** $y(0) = y_0$ يختار المنحنى الذي يطابق الواقع.",
+        "es": "La función $e^{kt}$ tiene la propiedad especial de que su derivada es $k$ veces ella misma, así que cumple la regla exactamente. Muchas curvas distintas cumplen la regla (una por cada valor inicial); la **condición inicial** $y(0) = y_0$ elige la que coincide con la realidad."
       }
     },
     {
       "t": "example",
       "title": {
         "en": "Radioactive decay",
-        "ar": "التحلل الإشعاعي"
+        "ar": "التحلل الإشعاعي",
+        "es": "Desintegración radiactiva"
       },
       "steps": [
         {
           "en": "Carbon-14 decays with a half-life of about 5730 years: $[[dN|dt]] = −kN$.",
-          "ar": "يتحلل الكربون ١٤ بعمر نصف يقارب ٥٧٣٠ سنة: $[[dN|dt]] = −kN$."
+          "ar": "يتحلل الكربون ١٤ بعمر نصف يقارب ٥٧٣٠ سنة: $[[dN|dt]] = −kN$.",
+          "es": "El carbono-14 se desintegra con una semivida de unos 5730 años: $[[dN|dt]] = −kN$."
         },
         {
           "en": "After one half-life, half remains; after two, a quarter.",
-          "ar": "بعد عمر نصف واحد يبقى النصف، وبعد اثنين يبقى الربع."
+          "ar": "بعد عمر نصف واحد يبقى النصف، وبعد اثنين يبقى الربع.",
+          "es": "Después de una semivida queda la mitad; después de dos, un cuarto."
         },
         {
           "en": "Measuring what remains in old bones dates them: this is radiocarbon dating.",
-          "ar": "قياس المتبقي في العظام القديمة يحدد عمرها، وهذا هو التأريخ بالكربون المشع."
+          "ar": "قياس المتبقي في العظام القديمة يحدد عمرها، وهذا هو التأريخ بالكربون المشع.",
+          "es": "Medir lo que queda en huesos antiguos permite fecharlos: es la datación por radiocarbono."
         }
       ],
       "stepDiagram": true
@@ -295,15 +329,18 @@
       "t": "mistake",
       "wrong": {
         "en": "A differential equation has one answer, a number.",
-        "ar": "للمعادلة التفاضلية إجابة واحدة هي عدد."
+        "ar": "للمعادلة التفاضلية إجابة واحدة هي عدد.",
+        "es": "Una ecuación diferencial tiene una sola respuesta, un número."
       },
       "right": {
         "en": "Its solution is a function, and there is usually a family of them.",
-        "ar": "حلها دالة، وعادةً توجد عائلة من الحلول."
+        "ar": "حلها دالة، وعادةً توجد عائلة من الحلول.",
+        "es": "Su solución es una función, y suele haber toda una familia de ellas."
       },
       "why": {
         "en": "You need extra information, such as the starting value, to choose one.",
-        "ar": "تحتاج إلى معلومات إضافية، مثل القيمة الابتدائية، لاختيار حل واحد."
+        "ar": "تحتاج إلى معلومات إضافية، مثل القيمة الابتدائية، لاختيار حل واحد.",
+        "es": "Necesitas información adicional, como el valor inicial, para elegir una."
       }
     },
     {
@@ -312,31 +349,37 @@
         {
           "title": {
             "en": "Epidemics",
-            "ar": "الأوبئة"
+            "ar": "الأوبئة",
+            "es": "Epidemias"
           },
           "text": {
             "en": "Models such as SIR predict how infections spread and the effect of vaccination.",
-            "ar": "نماذج مثل SIR تتنبأ بانتشار العدوى وأثر التطعيم."
+            "ar": "نماذج مثل SIR تتنبأ بانتشار العدوى وأثر التطعيم.",
+            "es": "Modelos como el SIR predicen cómo se propagan las infecciones y el efecto de la vacunación."
           }
         },
         {
           "title": {
             "en": "Physics",
-            "ar": "الفيزياء"
+            "ar": "الفيزياء",
+            "es": "Física"
           },
           "text": {
             "en": "Newton's second law, $F = ma$, is a differential equation for position.",
-            "ar": "قانون نيوتن الثاني $F = ma$ معادلة تفاضلية للموضع."
+            "ar": "قانون نيوتن الثاني $F = ma$ معادلة تفاضلية للموضع.",
+            "es": "La segunda ley de Newton, $F = ma$, es una ecuación diferencial para la posición."
           }
         },
         {
           "title": {
             "en": "Medicine",
-            "ar": "الطب"
+            "ar": "الطب",
+            "es": "Medicina"
           },
           "text": {
             "en": "Drug dosing schedules are designed with elimination models.",
-            "ar": "تُصمم جداول جرعات الأدوية بنماذج الإطراح."
+            "ar": "تُصمم جداول جرعات الأدوية بنماذج الإطراح.",
+            "es": "Las pautas de dosificación de medicamentos se diseñan con modelos de eliminación."
           }
         }
       ]
@@ -345,12 +388,14 @@
       "t": "proof",
       "title": {
         "en": "Separation gives a family",
-        "ar": "فصل المتغيّرات يعطي عائلة حلول"
+        "ar": "فصل المتغيّرات يعطي عائلة حلول",
+        "es": "Separar variables da una familia"
       },
       "steps": [
         {
           "en": "On an interval where $y$ is nonzero, $y′=ky$ gives $y′/y=k$. The left side is the derivative of $ln|y|$, so integration gives $y=Ce^{kt}$. The zero function also satisfies the original equation. An initial value selects one member of the family.",
-          "ar": "على فترة لا ينعدم فيها $y$، تؤدّي $y′=ky$ إلى $y′/y=k$. الطرف الأيسر مشتقة $ln|y|$، لذا يعطي التكامل $y=Ce^{kt}$. وتحقّق الدالة الصفرية المعادلة الأصلية أيضاً. تختار القيمة الابتدائية حلاً واحداً من العائلة."
+          "ar": "على فترة لا ينعدم فيها $y$، تؤدّي $y′=ky$ إلى $y′/y=k$. الطرف الأيسر مشتقة $ln|y|$، لذا يعطي التكامل $y=Ce^{kt}$. وتحقّق الدالة الصفرية المعادلة الأصلية أيضاً. تختار القيمة الابتدائية حلاً واحداً من العائلة.",
+          "es": "En un intervalo donde $y$ no se anula, $y′=ky$ da $y′/y=k$. El lado izquierdo es la derivada de $ln|y|$, así que al integrar se obtiene $y=Ce^{kt}$. La función cero también cumple la ecuación original. Un valor inicial selecciona un miembro de la familia."
         }
       ]
     },
@@ -358,16 +403,19 @@
       "t": "example",
       "title": {
         "en": "Check an initial-value solution",
-        "ar": "تحقّق من حلّ مسألة ابتدائية"
+        "ar": "تحقّق من حلّ مسألة ابتدائية",
+        "es": "Comprueba una solución con valor inicial"
       },
       "steps": [
         {
           "en": "For $y′=−2y$ and $y(0)=5$, choose $y=5e^{−2t}$.",
-          "ar": "للمعادلة $y′=−2y$ مع $y(0)=5$ اختر $y=5e^{−2t}$."
+          "ar": "للمعادلة $y′=−2y$ مع $y(0)=5$ اختر $y=5e^{−2t}$.",
+          "es": "Para $y′=−2y$ e $y(0)=5$, elige $y=5e^{−2t}$."
         },
         {
           "en": "Its derivative is $−10e^{−2t}$, which equals $−2y$, and its initial value is 5.",
-          "ar": "مشتقّتها $−10e^{−2t}$، وتساوي $−2y$، وقيمتها الابتدائية ٥."
+          "ar": "مشتقّتها $−10e^{−2t}$، وتساوي $−2y$، وقيمتها الابتدائية ٥.",
+          "es": "Su derivada es $−10e^{−2t}$, que es igual a $−2y$, y su valor inicial es 5."
         }
       ],
       "stepDiagram": true
@@ -376,11 +424,13 @@
       "t": "mcq",
       "q": {
         "en": "Which solution can disappear when dividing by y?",
-        "ar": "أي حل قد نخسره عند القسمة على y؟"
+        "ar": "أي حل قد نخسره عند القسمة على y؟",
+        "es": "¿Qué solución puede perderse al dividir entre y?"
       },
       "explain": {
         "en": "The zero function makes that division invalid and still satisfies the original equation.",
-        "ar": "الدالة الصفرية تجعل القسمة غير ممكنة، وتحقّق الأصل."
+        "ar": "الدالة الصفرية تجعل القسمة غير ممكنة، وتحقّق الأصل.",
+        "es": "La función cero invalida esa división y aun así cumple la ecuación original."
       },
       "options": [
         "$y=0$",
@@ -393,12 +443,14 @@
       "t": "num",
       "q": {
         "en": "If $y′=−2y$ and $y(0)=5$, find $y′(0)$.",
-        "ar": "إذا كان $y′=−2y$ و$y(0)=5$، فأوجد $y′(0)$."
+        "ar": "إذا كان $y′=−2y$ و$y(0)=5$، فأوجد $y′(0)$.",
+        "es": "Si $y′=−2y$ e $y(0)=5$, halla $y′(0)$."
       },
       "answer": -10,
       "solution": {
         "en": "Evaluate the right side at the initial value.",
-        "ar": "عوّض بالقيمة الابتدائية في الطرف الأيمن."
+        "ar": "عوّض بالقيمة الابتدائية في الطرف الأيمن.",
+        "es": "Evalúa el lado derecho en el valor inicial."
       },
       "tol": 0
     },
@@ -406,7 +458,8 @@
       "t": "mcq",
       "q": {
         "en": "Which function satisfies $[[dy|dt]] = 3y$ with $y(0) = 2$?",
-        "ar": "أي دالة تحقق $[[dy|dt]] = 3y$ مع $y(0) = 2$؟"
+        "ar": "أي دالة تحقق $[[dy|dt]] = 3y$ مع $y(0) = 2$؟",
+        "es": "¿Qué función cumple $[[dy|dt]] = 3y$ con $y(0) = 2$?"
       },
       "options": [
         "$2e^{3t}$",
@@ -417,20 +470,23 @@
       "answer": 0,
       "explain": {
         "en": "$y = y_0 e^{kt}$ with $y_0 = 2$, $k = 3$. ($e^{3t}$ has the right rate but starts at 1.)",
-        "ar": "$y = y_0 e^{kt}$ مع $y_0 = 2$ و $k = 3$. (الدالة $e^{3t}$ معدلها صحيح لكنها تبدأ من ١.)"
+        "ar": "$y = y_0 e^{kt}$ مع $y_0 = 2$ و $k = 3$. (الدالة $e^{3t}$ معدلها صحيح لكنها تبدأ من ١.)",
+        "es": "$y = y_0 e^{kt}$ con $y_0 = 2$, $k = 3$. ($e^{3t}$ tiene la tasa correcta, pero empieza en 1)."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "A substance has a half-life of 10 days. What percentage remains after 30 days?",
-        "ar": "مادة عمر النصف لها ١٠ أيام. ما النسبة المئوية المتبقية بعد ٣٠ يوماً؟"
+        "ar": "مادة عمر النصف لها ١٠ أيام. ما النسبة المئوية المتبقية بعد ٣٠ يوماً؟",
+        "es": "Una sustancia tiene una semivida de 10 días. ¿Qué porcentaje queda después de 30 días?"
       },
       "answer": 12.5,
       "tol": 0.01,
       "solution": {
         "en": "Three half-lives: $(½)^3 = [[1|8]] = 12.5\\%$.",
-        "ar": "ثلاثة أعمار نصف: $(½)^3 = [[1|8]] = 12.5\\%$."
+        "ar": "ثلاثة أعمار نصف: $(½)^3 = [[1|8]] = 12.5\\%$.",
+        "es": "Tres semividas: $(½)^3 = [[1|8]] = 12.5\\%$."
       },
       "answerUnit": "percent"
     },
@@ -439,15 +495,18 @@
       "items": [
         {
           "en": "A differential equation is a rule for how something changes.",
-          "ar": "المعادلة التفاضلية قاعدة لكيفية تغيّر شيء ما."
+          "ar": "المعادلة التفاضلية قاعدة لكيفية تغيّر شيء ما.",
+          "es": "Una ecuación diferencial es una regla de cómo cambia algo."
         },
         {
           "en": "$y′ = ky$ gives exponential growth ($k > 0$) or decay ($k < 0$).",
-          "ar": "$y′ = ky$ تعطي نمواً أسياً ($k > 0$) أو اضمحلالاً ($k < 0$)."
+          "ar": "$y′ = ky$ تعطي نمواً أسياً ($k > 0$) أو اضمحلالاً ($k < 0$).",
+          "es": "$y′ = ky$ da crecimiento ($k > 0$) o decrecimiento ($k < 0$) exponencial."
         },
         {
           "en": "Initial conditions select the solution that matches reality.",
-          "ar": "الشروط الابتدائية تختار الحل المطابق للواقع."
+          "ar": "الشروط الابتدائية تختار الحل المطابق للواقع.",
+          "es": "Las condiciones iniciales seleccionan la solución que coincide con la realidad."
         }
       ]
     }
@@ -458,7 +517,8 @@
       "url": "https://openstax.org/books/calculus-volume-2/pages/4-1-basics-of-differential-equations",
       "note": {
         "en": "what a solution is, initial conditions",
-        "ar": "معنى الحل والشروط الابتدائية"
+        "ar": "معنى الحل والشروط الابتدائية",
+        "es": "qué es una solución, condiciones iniciales"
       }
     },
     {
@@ -466,7 +526,8 @@
       "url": "https://openstax.org/books/calculus-volume-2/pages/4-4-the-logistic-equation",
       "note": {
         "en": "population models with a limit",
-        "ar": "نماذج المجتمعات ذات الحد الأقصى"
+        "ar": "نماذج المجتمعات ذات الحد الأقصى",
+        "es": "modelos de población con un límite"
       }
     },
     {
@@ -474,7 +535,8 @@
       "url": "https://mathinsight.org/",
       "note": {
         "en": "interactive applets for calculus and vectors",
-        "ar": "تطبيقات تفاعلية في التفاضل والمتجهات"
+        "ar": "تطبيقات تفاعلية في التفاضل والمتجهات",
+        "es": "applets interactivos de cálculo y vectores"
       }
     },
     {
@@ -482,12 +544,14 @@
       "url": "https://www.3blue1brown.com/",
       "note": {
         "en": "visual videos on calculus, linear algebra and probability",
-        "ar": "فيديوهات بصرية في التفاضل والجبر الخطي والاحتمالات"
+        "ar": "فيديوهات بصرية في التفاضل والجبر الخطي والاحتمالات",
+        "es": "videos visuales sobre cálculo, álgebra lineal y probabilidad"
       }
     }
   ],
   "definition": {
     "en": "An **ordinary differential equation (ODE)** relates an unknown function of one independent variable to its ordinary derivatives. A solution is a function that makes the equation true, often selected by an initial condition.",
-    "ar": "تربط **المعادلة التفاضلية العادية** دالةً مجهولة لمتغيّر مستقل واحد بمشتقّاتها العادية. والحل دالة تحقّق المعادلة، ويحدّد الشرط الابتدائي في كثير من الحالات حلّاً بعينه."
+    "ar": "تربط **المعادلة التفاضلية العادية** دالةً مجهولة لمتغيّر مستقل واحد بمشتقّاتها العادية. والحل دالة تحقّق المعادلة، ويحدّد الشرط الابتدائي في كثير من الحالات حلّاً بعينه.",
+    "es": "Una **ecuación diferencial ordinaria (EDO)** relaciona una función desconocida de una variable independiente con sus derivadas ordinarias. Una solución es una función que hace cierta la ecuación, a menudo seleccionada por una condición inicial."
   }
 }

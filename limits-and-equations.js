@@ -1,4 +1,4 @@
-const advancedMathText = (en, ar) => L(T(en, ar));
+const advancedMathText = (en, ar, es) => L(T(en, ar, es));
 const advancedMathDot = (x, y, color, radius = 5) => `<circle cx="${x}" cy="${y}" r="${radius}" fill="${color}"/>`;
 const advancedMathLine = (d, color, extra = '') => `<path d="${d}" fill="none" stroke="${color}" stroke-width="3" ${extra}/>`;
 const advancedPlot = (svg, label, content) => {
@@ -6,16 +6,17 @@ const advancedPlot = (svg, label, content) => {
   svg.innerHTML = content;
 };
 
-for (const [key, en, ar] of [
-  ['limits.terms.title', 'Watch the terms and running totals', 'راقب الحدود والمجاميع الجزئية'],
-  ['limits.terms.predict', 'Can the dots in the top chart approach zero while the bottom chart keeps rising?', 'هل يمكن أن تقترب النقاط في الرسم العلوي من الصفر بينما يواصل الرسم السفلي الارتفاع؟'],
-  ['equations.ode.title', 'Choose an initial value on a slope field', 'اختر قيمة ابتدائية على حقل الميول'],
-  ['equations.ode.predict', 'Do different starting values give the same curve or a family of curves?', 'هل تعطي القيم الابتدائية المختلفة المنحنى نفسه أم عائلة منحنيات؟'],
-  ['equations.heat.title', 'Follow heat along a rod', 'تتبّع الحرارة على طول القضيب'],
-  ['equations.heat.predict', 'Which point starts hottest? What happens to the profile when the ends stay cold?', 'أي نقطة تبدأ بأعلى حرارة؟ وماذا يحدث لمنحنى الحرارة إذا ظل الطرفان باردين؟']
+for (const [key, en, ar, es] of [
+  ['limits.terms.title', 'Watch the terms and running totals', 'راقب الحدود والمجاميع الجزئية', 'Observa los términos y las sumas parciales'],
+  ['limits.terms.predict', 'Can the dots in the top chart approach zero while the bottom chart keeps rising?', 'هل يمكن أن تقترب النقاط في الرسم العلوي من الصفر بينما يواصل الرسم السفلي الارتفاع؟', '¿Pueden acercarse a cero los puntos de la gráfica superior mientras la inferior sigue subiendo?'],
+  ['equations.ode.title', 'Choose an initial value on a slope field', 'اختر قيمة ابتدائية على حقل الميول', 'Elige un valor inicial en un campo de pendientes'],
+  ['equations.ode.predict', 'Do different starting values give the same curve or a family of curves?', 'هل تعطي القيم الابتدائية المختلفة المنحنى نفسه أم عائلة منحنيات؟', '¿Valores iniciales distintos dan la misma curva o una familia de curvas?'],
+  ['equations.heat.title', 'Follow heat along a rod', 'تتبّع الحرارة على طول القضيب', 'Sigue el calor a lo largo de una varilla'],
+  ['equations.heat.predict', 'Which point starts hottest? What happens to the profile when the ends stay cold?', 'أي نقطة تبدأ بأعلى حرارة؟ وماذا يحدث لمنحنى الحرارة إذا ظل الطرفان باردين؟', '¿Qué punto empieza más caliente? ¿Qué le pasa al perfil si los extremos siguen fríos?']
 ]) {
   I18N.en[key] = en;
   I18N.ar[key] = ar;
+  I18N.es[key] = es;
 }
 
 const convergenceCases = {
@@ -28,10 +29,10 @@ const convergenceCases = {
 WIDGETS.convergencePlot = {
   title: 'limits.terms.title', predict: 'limits.terms.predict', defaults: { mode: 'geometric', n: 10 },
   build: st => `<div class="wctl convergence-picks">${seg('mode', Object.entries(convergenceCases).map(([key, c]) => [key, esc(c.label)]), st.mode)}</div>
-    ${slider('n', advancedMathText('Show terms through n', 'اعرض الحدود حتى n'), 1, 40, 1, st.n)}
-    <p><strong>${advancedMathText('Terms', 'الحدود')} ${renderMath('a_n')}</strong></p>
+    ${slider('n', advancedMathText('Show terms through n', 'اعرض الحدود حتى n', 'Mostrar términos hasta n'), 1, 40, 1, st.n)}
+    <p><strong>${advancedMathText('Terms', 'الحدود', 'Términos')} ${renderMath('a_n')}</strong></p>
     <svg viewBox="0 0 640 300" role="img" data-terms></svg>
-    <p><strong>${advancedMathText('Running totals (partial sums)', 'المجاميع الجزئية')} ${renderMath('S_n')}</strong></p>
+    <p><strong>${advancedMathText('Running totals (partial sums)', 'المجاميع الجزئية', 'Sumas acumuladas (sumas parciales)')} ${renderMath('S_n')}</strong></p>
     <svg viewBox="0 0 640 300" role="img" data-sums></svg>
     <div class="steps" data-res aria-live="polite"></div>`,
   act(action, value, st) {
@@ -53,14 +54,14 @@ WIDGETS.convergencePlot = {
     };
     const termVertical = mode === 'growing' ? [0, 42] : mode === 'alternating' ? [-1.2, 1.3] : [0, 1.2];
     draw('terms', c.term, termVertical, mode === 'growing' ? 10 : mode === 'alternating' ? 1 : .25, c.termLimit, '#4338ca',
-      advancedMathText('Individual terms against their index n', 'الحدود المفردة مقابل رقم الحد n'));
+      advancedMathText('Individual terms against their index n', 'الحدود المفردة مقابل رقم الحد n', 'Términos individuales según su índice n'));
     draw('sums', c.sum, c.vertical, c.step, c.sumLimit, '#b45309',
-      advancedMathText('Running totals against the number of terms', 'المجاميع الجزئية مقابل عدد الحدود'));
+      advancedMathText('Running totals against the number of terms', 'المجاميع الجزئية مقابل عدد الحدود', 'Sumas acumuladas según el número de términos'));
     const endings = {
-      geometric: T('The terms tend to 0 and their running totals tend to 1.', 'تقترب الحدود من الصفر وتقترب المجاميع الجزئية من ١.'),
-      harmonic: T('The terms tend to 0. The running totals grow without bound.', 'تقترب الحدود من الصفر. وتزداد المجاميع الجزئية بلا حدّ.'),
-      alternating: T('Both plots bounce between two values, so neither settles at a limit.', 'يتناوب كل رسم بين قيمتين، فلا يستقر أيّهما عند نهاية.'),
-      growing: T('The terms and their running totals both grow without bound.', 'تزداد الحدود ومجاميعها الجزئية بلا حدّ.')
+      geometric: T('The terms tend to 0 and their running totals tend to 1.', 'تقترب الحدود من الصفر وتقترب المجاميع الجزئية من ١.', 'Los términos tienden a 0 y sus sumas acumuladas tienden a 1.'),
+      harmonic: T('The terms tend to 0. The running totals grow without bound.', 'تقترب الحدود من الصفر. وتزداد المجاميع الجزئية بلا حدّ.', 'Los términos tienden a 0. Las sumas acumuladas crecen sin límite.'),
+      alternating: T('Both plots bounce between two values, so neither settles at a limit.', 'يتناوب كل رسم بين قيمتين، فلا يستقر أيّهما عند نهاية.', 'Ambas gráficas saltan entre dos valores, así que ninguna se estabiliza en un límite.'),
+      growing: T('The terms and their running totals both grow without bound.', 'تزداد الحدود ومجاميعها الجزئية بلا حدّ.', 'Tanto los términos como sus sumas acumuladas crecen sin límite.')
     };
     el.querySelector('[data-res]').innerHTML =
       renderMath(`a_{${n}} ≈ ${fmt(c.term(n), 6)}    S_{${n}} ≈ ${fmt(c.sum(n), 6)}`) + `<p>${esc(L(endings[mode]))}</p>`;
@@ -69,7 +70,7 @@ WIDGETS.convergencePlot = {
 
 WIDGETS.initialValueField = {
   title: 'equations.ode.title', predict: 'equations.ode.predict', defaults: { initial: 2 },
-  build: st => `${slider('initial', advancedMathText('Initial value y(0)', 'القيمة الابتدائية y(0)'), -3, 3, .5, st.initial)}
+  build: st => `${slider('initial', advancedMathText('Initial value y(0)', 'القيمة الابتدائية y(0)', 'Valor inicial y(0)'), -3, 3, .5, st.initial)}
     <svg viewBox="0 0 640 300" role="img" data-svg></svg>
     <div class="steps" data-res aria-live="polite"></div>`,
   draw(el, { initial }, uid) {
@@ -87,7 +88,7 @@ WIDGETS.initialValueField = {
       advancedMathLine(curve(t => initial * Math.exp(-t)), '#4338ca') + '</g>' +
       advancedMathDot(X(0), Y(initial), '#b45309', 7) +
       vText(625, 287, 't', 'var(--ink)', 17) + vText(33, 20, 'y', 'var(--ink)', 17);
-    advancedPlot(el.querySelector('[data-svg]'), advancedMathText('Slope field for y prime equals minus y', 'حقل ميول المعادلة مشتقة y تساوي سالب y'), picture);
+    advancedPlot(el.querySelector('[data-svg]'), advancedMathText('Slope field for y prime equals minus y', 'حقل ميول المعادلة مشتقة y تساوي سالب y', 'Campo de pendientes de y prima igual a menos y'), picture);
     el.querySelector('[data-res]').innerHTML =
       renderMath(`y′ = −y    y(0) = ${fmt(initial)}    y(t) = (${fmt(initial)})e^{−t}`);
   }
@@ -97,8 +98,8 @@ WIDGETS.heatRod = {
   title: 'equations.heat.title', predict: 'equations.heat.predict', defaults: { tick: 0, pos: .5, playing: false },
   build: st => `
     <div class="wctl"><button class="btn outline" data-act="play" type="button">${esc(t('wu.play'))}</button></div>
-    ${slider('tick', advancedMathText('Time t', 'الزمن t'), 0, 35, 1, st.tick)}
-    ${slider('pos', advancedMathText('Position x', 'الموضع x'), 0, 1, .05, st.pos)}
+    ${slider('tick', advancedMathText('Time t', 'الزمن t', 'Tiempo t'), 0, 35, 1, st.tick)}
+    ${slider('pos', advancedMathText('Position x', 'الموضع x', 'Posición x'), 0, 1, .05, st.pos)}
     <svg viewBox="0 0 640 370" role="img" data-svg></svg>
     <div class="steps" data-res aria-live="polite"></div>`,
   act(action, value, st, el, redraw) {
@@ -124,10 +125,10 @@ WIDGETS.heatRod = {
       advancedMathLine(curve(heat), '#b45309') + advancedMathLine(`M${X(pos)} ${Y(heat(pos))} V318`, '#4338ca', 'stroke-dasharray="5 5"') +
       advancedMathDot(X(pos), Y(heat(pos)), '#4338ca') + strip + vText(630, 286, 'x', 'var(--ink)', 17) +
       vText(32, 19, 'u', 'var(--ink)', 17) +
-      vText(321, 365, advancedMathText('Temperature along the rod', 'الحرارة على طول القضيب'), 'var(--ink)', 19);
-    advancedPlot(el.querySelector('[data-svg]'), advancedMathText('Temperature profile and heat strip at the selected time', 'منحنى الحرارة وشريطها عند الزمن المختار'), picture);
-    const direction = (pos > 0 && pos < 1) ? advancedMathText('The temperature at this point falls as time increases.', 'تنخفض الحرارة عند هذا الموضع مع مرور الزمن.')
-      : advancedMathText('The boundary stays at zero.', 'يبقى الطرف عند الصفر.');
+      vText(321, 365, advancedMathText('Temperature along the rod', 'الحرارة على طول القضيب', 'Temperatura a lo largo de la barra'), 'var(--ink)', 19);
+    advancedPlot(el.querySelector('[data-svg]'), advancedMathText('Temperature profile and heat strip at the selected time', 'منحنى الحرارة وشريطها عند الزمن المختار', 'Perfil de temperatura y franja de calor en el momento elegido'), picture);
+    const direction = (pos > 0 && pos < 1) ? advancedMathText('The temperature at this point falls as time increases.', 'تنخفض الحرارة عند هذا الموضع مع مرور الزمن.', 'La temperatura en este punto baja a medida que pasa el tiempo.')
+      : advancedMathText('The boundary stays at zero.', 'يبقى الطرف عند الصفر.', 'El extremo se mantiene en cero.');
     el.querySelector('[data-res]').innerHTML =
       renderMath(`u(${fmt(pos,2)}, ${fmt(time,3)}) ≈ ${fmt(heat(pos),4)}`) + `<p>${esc(direction)}</p>`;
   }

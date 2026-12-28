@@ -12,24 +12,29 @@
   ],
   "title": {
     "en": "Mathematical modelling",
-    "ar": "النمذجة الرياضية"
+    "ar": "النمذجة الرياضية",
+    "es": "Modelización matemática"
   },
   "question": {
     "en": "How do we turn a messy real-world question into mathematics, and know whether to trust the answer?",
-    "ar": "كيف نحوّل سؤالاً واقعياً معقداً إلى رياضيات؟ وكيف نعرف إن كانت الإجابة جديرة بالثقة؟"
+    "ar": "كيف نحوّل سؤالاً واقعياً معقداً إلى رياضيات؟ وكيف نعرف إن كانت الإجابة جديرة بالثقة؟",
+    "es": "¿Cómo convertimos una pregunta complicada del mundo real en matemáticas y sabemos si fiarnos de la respuesta?"
   },
   "objectives": [
     {
       "en": "Follow the modelling cycle.",
-      "ar": "اتباع دورة النمذجة."
+      "ar": "اتباع دورة النمذجة.",
+      "es": "Seguir el ciclo de modelización."
     },
     {
       "en": "Make and state simplifying assumptions.",
-      "ar": "وضع افتراضات مبسّطة والتصريح بها."
+      "ar": "وضع افتراضات مبسّطة والتصريح بها.",
+      "es": "Hacer y declarar supuestos simplificadores."
     },
     {
       "en": "Test a model against data and improve it.",
-      "ar": "اختبار النموذج بالبيانات وتحسينه."
+      "ar": "اختبار النموذج بالبيانات وتحسينه.",
+      "es": "Contrastar un modelo con datos y mejorarlo."
     }
   ],
   "blocks": [
@@ -37,18 +42,21 @@
       "t": "h",
       "text": {
         "en": "Start with a real situation",
-        "ar": "لنبدأ بموقف من الواقع"
+        "ar": "لنبدأ بموقف من الواقع",
+        "es": "Empieza con una situación real"
       }
     },
     {
       "t": "model",
       "title": {
         "en": "How long will the queue be?",
-        "ar": "كم سيطول الطابور؟"
+        "ar": "كم سيطول الطابور؟",
+        "es": "¿Cuánto crecerá la fila?"
       },
       "text": {
         "en": "A café gets about 1 customer per minute at lunchtime, and one barista serves a customer in about 1.5 minutes. Without doing anything, the manager wants to know: will the queue grow, and how many baristas are needed?",
-        "ar": "يستقبل مقهى نحو زبون واحد كل دقيقة وقت الغداء، ويخدم عامل واحد الزبون في نحو دقيقة ونصف. يريد المدير أن يعرف دون تجربة: هل سيطول الطابور؟ وكم عاملاً يحتاج؟"
+        "ar": "يستقبل مقهى نحو زبون واحد كل دقيقة وقت الغداء، ويخدم عامل واحد الزبون في نحو دقيقة ونصف. يريد المدير أن يعرف دون تجربة: هل سيطول الطابور؟ وكم عاملاً يحتاج؟",
+        "es": "A la hora del almuerzo llega a un café alrededor de 1 cliente por minuto, y un barista atiende a un cliente en 1.5 minutos aproximadamente. Antes de actuar, la gerencia quiere saber: ¿crecerá la fila y cuántos baristas hacen falta?"
       }
     },
     {
@@ -59,7 +67,8 @@
           "icon": "👥",
           "label": {
             "en": "Customers arrive",
-            "ar": "وصول الزبائن"
+            "ar": "وصول الزبائن",
+            "es": "Llegan clientes"
           },
           "value": "1 / min"
         },
@@ -67,7 +76,8 @@
           "icon": "☕",
           "label": {
             "en": "One drink takes",
-            "ar": "تحضير مشروب يستغرق"
+            "ar": "تحضير مشروب يستغرق",
+            "es": "Una bebida tarda"
           },
           "value": "1.5 min"
         },
@@ -75,14 +85,16 @@
           "icon": "🚶",
           "label": {
             "en": "Will the queue grow?",
-            "ar": "هل يطول الطابور؟"
+            "ar": "هل يطول الطابور؟",
+            "es": "¿Crecerá la fila?"
           },
           "value": ""
         }
       ],
       "caption": {
         "en": "Customers arrive (1 / min), One drink takes (1.5 min), Will the queue grow?.",
-        "ar": "وصول الزبائن (1 / min)، تحضير مشروب يستغرق (1.5 min)، هل يطول الطابور؟."
+        "ar": "وصول الزبائن (1 / min)، تحضير مشروب يستغرق (1.5 min)، هل يطول الطابور؟.",
+        "es": "Llegan clientes (1 / min), Una bebida tarda (1.5 min), ¿Crecerá la fila?"
       }
     },
     {
@@ -93,7 +105,8 @@
         {
           "label": {
             "en": "arrivals / min",
-            "ar": "القادمون/دقيقة"
+            "ar": "القادمون/دقيقة",
+            "es": "llegadas / min"
           },
           "value": 1,
           "color": "#e11d48"
@@ -101,14 +114,16 @@
         {
           "label": {
             "en": "1 barista serves",
-            "ar": "عامل واحد يخدم"
+            "ar": "عامل واحد يخدم",
+            "es": "atiende 1 barista"
           },
           "value": 0.67
         },
         {
           "label": {
             "en": "2 baristas serve",
-            "ar": "عاملان يخدمان"
+            "ar": "عاملان يخدمان",
+            "es": "atienden 2 baristas"
           },
           "value": 1.33,
           "color": "#059669"
@@ -116,7 +131,8 @@
       ],
       "caption": {
         "en": "If serving is slower than arriving, the queue grows.",
-        "ar": "إذا كانت الخدمة أبطأ من الوصول طال الطابور."
+        "ar": "إذا كانت الخدمة أبطأ من الوصول طال الطابور.",
+        "es": "Si se atiende más despacio de lo que llegan, la fila crece."
       }
     },
     {
@@ -124,19 +140,23 @@
       "head": [
         {
           "en": "Baristas",
-          "ar": "العمال"
+          "ar": "العمال",
+          "es": "Baristas"
         },
         {
           "en": "Customers served per minute",
-          "ar": "الزبائن المخدومون في الدقيقة"
+          "ar": "الزبائن المخدومون في الدقيقة",
+          "es": "Clientes atendidos por minuto"
         },
         {
           "en": "Arrivals per minute",
-          "ar": "القادمون في الدقيقة"
+          "ar": "القادمون في الدقيقة",
+          "es": "Llegadas por minuto"
         },
         {
           "en": "Queue",
-          "ar": "الطابور"
+          "ar": "الطابور",
+          "es": "Fila"
         }
       ],
       "rows": [
@@ -146,7 +166,8 @@
           "1",
           {
             "en": "grows without limit",
-            "ar": "يطول بلا حد"
+            "ar": "يطول بلا حد",
+            "es": "crece sin límite"
           }
         ],
         [
@@ -155,41 +176,47 @@
           "1",
           {
             "en": "stays short",
-            "ar": "يبقى قصيراً"
+            "ar": "يبقى قصيراً",
+            "es": "se mantiene corta"
           }
         ]
       ],
       "caption": {
         "en": "A simple model: compare the serving rate with the arrival rate.",
-        "ar": "نموذج بسيط: قارن معدل الخدمة بمعدل الوصول."
+        "ar": "نموذج بسيط: قارن معدل الخدمة بمعدل الوصول.",
+        "es": "Un modelo sencillo: compara el ritmo de atención con el de llegada."
       }
     },
     {
       "t": "p",
       "text": {
         "en": "We ignored many details (some customers order more, arrivals are random) to keep only what matters: two rates. That deliberate simplification is a **model**. It already gives a useful answer (two baristas), and it can be refined later if the prediction does not match reality.",
-        "ar": "أهملنا تفاصيل كثيرة (بعض الزبائن يطلبون أكثر، والوصول عشوائي) واحتفظنا بما يهم فقط: معدلان. وهذا التبسيط المقصود هو **النموذج**. وهو يعطي بالفعل إجابة مفيدة (عاملان)، ويمكن تحسينه لاحقاً إذا لم يطابق التنبؤ الواقع."
+        "ar": "أهملنا تفاصيل كثيرة (بعض الزبائن يطلبون أكثر، والوصول عشوائي) واحتفظنا بما يهم فقط: معدلان. وهذا التبسيط المقصود هو **النموذج**. وهو يعطي بالفعل إجابة مفيدة (عاملان)، ويمكن تحسينه لاحقاً إذا لم يطابق التنبؤ الواقع.",
+        "es": "Ignoramos muchos detalles (algunos clientes piden más, las llegadas son aleatorias) para quedarnos solo con lo que importa: dos ritmos. Esa simplificación deliberada es un **modelo**. Ya da una respuesta útil (dos baristas) y se puede afinar después si la predicción no coincide con la realidad."
       }
     },
     {
       "t": "h",
       "text": {
         "en": "A map is not the territory",
-        "ar": "الخريطة ليست الأرض"
+        "ar": "الخريطة ليست الأرض",
+        "es": "El mapa no es el territorio"
       }
     },
     {
       "t": "p",
       "text": {
         "en": "A city map leaves out trees, cars and people, yet it is exactly what you need to find your way. A **mathematical model** is the same: a deliberately simplified description that keeps what matters for the question. A good model is simple enough to work with and accurate enough to be useful.",
-        "ar": "خريطة المدينة تُهمل الأشجار والسيارات والناس، ومع ذلك فهي بالضبط ما تحتاج إليه لتجد طريقك. و**النموذج الرياضي** كذلك: وصف مبسّط عمداً يحتفظ بما يهم السؤال. والنموذج الجيد بسيط بما يكفي للتعامل معه، ودقيق بما يكفي ليكون مفيداً."
+        "ar": "خريطة المدينة تُهمل الأشجار والسيارات والناس، ومع ذلك فهي بالضبط ما تحتاج إليه لتجد طريقك. و**النموذج الرياضي** كذلك: وصف مبسّط عمداً يحتفظ بما يهم السؤال. والنموذج الجيد بسيط بما يكفي للتعامل معه، ودقيق بما يكفي ليكون مفيداً.",
+        "es": "El plano de una ciudad omite árboles, autos y personas, pero es exactamente lo que necesitas para orientarte. Un **modelo matemático** es lo mismo: una descripción simplificada a propósito que conserva lo que importa para la pregunta. Un buen modelo es lo bastante sencillo para trabajar con él y lo bastante preciso para ser útil."
       }
     },
     {
       "t": "def",
       "text": {
         "en": "The **modelling cycle**: (1) pose the question, (2) make assumptions and choose variables, (3) build equations, (4) solve, (5) interpret the result in context, (6) compare with reality and revise.",
-        "ar": "**دورة النمذجة**: (١) صياغة السؤال، (٢) وضع الافتراضات واختيار المتغيرات، (٣) بناء المعادلات، (٤) الحل، (٥) تفسير النتيجة في سياقها، (٦) مقارنتها بالواقع ومراجعة النموذج."
+        "ar": "**دورة النمذجة**: (١) صياغة السؤال، (٢) وضع الافتراضات واختيار المتغيرات، (٣) بناء المعادلات، (٤) الحل، (٥) تفسير النتيجة في سياقها، (٦) مقارنتها بالواقع ومراجعة النموذج.",
+        "es": "El **ciclo de modelización**: (1) plantea la pregunta, (2) haz supuestos y elige variables, (3) construye ecuaciones, (4) resuelve, (5) interpreta el resultado en su contexto, (6) compara con la realidad y revisa."
       }
     },
     {
@@ -211,7 +238,8 @@
           "color": "#6366f1",
           "label": {
             "en": "model",
-            "ar": "النموذج"
+            "ar": "النموذج",
+            "es": "modelo"
           },
           "lx": 8.5
         }
@@ -274,34 +302,40 @@
       ],
       "caption": {
         "en": "Real data (orange) are messy; a model (blue line) captures the trend simply enough to make predictions. No model is perfect.",
-        "ar": "البيانات الحقيقية (البرتقالية) غير منتظمة، والنموذج (الخط الأزرق) يلتقط الاتجاه ببساطة تكفي للتنبؤ. ولا يوجد نموذج كامل."
+        "ar": "البيانات الحقيقية (البرتقالية) غير منتظمة، والنموذج (الخط الأزرق) يلتقط الاتجاه ببساطة تكفي للتنبؤ. ولا يوجد نموذج كامل.",
+        "es": "Los datos reales (naranja) son irregulares; un modelo (línea azul) capta la tendencia con la sencillez suficiente para hacer predicciones. Ningún modelo es perfecto."
       }
     },
     {
       "t": "why",
       "text": {
         "en": "Reality has too many details to include them all. By naming assumptions openly (\"ignore air resistance\", \"growth rate stays constant\") we know exactly when the model can be trusted and when it will fail. Comparing predictions with data closes the loop.",
-        "ar": "للواقع تفاصيل أكثر من أن نضمّنها كلها. وبالتصريح بالافتراضات (\"نهمل مقاومة الهواء\"، \"معدل النمو ثابت\") نعرف بالضبط متى يمكن الوثوق بالنموذج ومتى سيفشل. ومقارنة التنبؤات بالبيانات تُكمل الدورة."
+        "ar": "للواقع تفاصيل أكثر من أن نضمّنها كلها. وبالتصريح بالافتراضات (\"نهمل مقاومة الهواء\"، \"معدل النمو ثابت\") نعرف بالضبط متى يمكن الوثوق بالنموذج ومتى سيفشل. ومقارنة التنبؤات بالبيانات تُكمل الدورة.",
+        "es": "La realidad tiene demasiados detalles para incluirlos todos. Al nombrar abiertamente los supuestos («se ignora la resistencia del aire», «la tasa de crecimiento es constante») sabemos exactamente cuándo podemos fiarnos del modelo y cuándo fallará. Comparar las predicciones con los datos cierra el ciclo."
       }
     },
     {
       "t": "example",
       "title": {
         "en": "How many water bottles for a school trip?",
-        "ar": "كم زجاجة ماء لرحلة مدرسية؟"
+        "ar": "كم زجاجة ماء لرحلة مدرسية؟",
+        "es": "¿Cuántas botellas de agua para una excursión escolar?"
       },
       "steps": [
         {
           "en": "Assumptions: 60 students, 5 hours, about 0.4 litres per person per hour in hot weather, 0.5-litre bottles.",
-          "ar": "الافتراضات: ٦٠ طالباً، ٥ ساعات، نحو ٠٫٤ لتر للشخص في الساعة في الطقس الحار، زجاجات سعة ٠٫٥ لتر."
+          "ar": "الافتراضات: ٦٠ طالباً، ٥ ساعات، نحو ٠٫٤ لتر للشخص في الساعة في الطقس الحار، زجاجات سعة ٠٫٥ لتر.",
+          "es": "Supuestos: 60 estudiantes, 5 horas, unos 0.4 litros por persona y hora cuando hace calor, botellas de 0.5 litros."
         },
         {
           "en": "Model: bottles $= [[60 × 5 × 0.4|0.5]] = 240$.",
-          "ar": "النموذج: عدد الزجاجات $= [[60 × 5 × 0.4|0.5]] = 240$."
+          "ar": "النموذج: عدد الزجاجات $= [[60 × 5 × 0.4|0.5]] = 240$.",
+          "es": "Modelo: botellas $= [[60 × 5 × 0.4|0.5]] = 240$."
         },
         {
           "en": "Interpret: add a safety margin (say 10%) and check the assumptions with the teachers: about 265 bottles.",
-          "ar": "التفسير: أضف هامش أمان (مثلاً ١٠٪) وراجع الافتراضات مع المعلمين: نحو ٢٦٥ زجاجة."
+          "ar": "التفسير: أضف هامش أمان (مثلاً ١٠٪) وراجع الافتراضات مع المعلمين: نحو ٢٦٥ زجاجة.",
+          "es": "Interpreta: añade un margen de seguridad (por ejemplo, un 10%) y revisa los supuestos con el profesorado: unas 265 botellas."
         }
       ],
       "stepDiagram": true
@@ -310,15 +344,18 @@
       "t": "mistake",
       "wrong": {
         "en": "Treating a model's output as exact truth.",
-        "ar": "معاملة مخرجات النموذج على أنها حقيقة دقيقة."
+        "ar": "معاملة مخرجات النموذج على أنها حقيقة دقيقة.",
+        "es": "Tratar el resultado de un modelo como la verdad exacta."
       },
       "right": {
         "en": "A model is only as good as its assumptions; check them and the range where they hold.",
-        "ar": "جودة النموذج من جودة افتراضاته؛ افحصها وافحص المدى الذي تصح فيه."
+        "ar": "جودة النموذج من جودة افتراضاته؛ افحصها وافحص المدى الذي تصح فيه.",
+        "es": "Un modelo es tan bueno como sus supuestos; revísalos, junto con el rango en que se cumplen."
       },
       "why": {
         "en": "A model of constant growth will eventually predict impossible numbers.",
-        "ar": "نموذج النمو الثابت سيتنبأ في النهاية بأعداد مستحيلة."
+        "ar": "نموذج النمو الثابت سيتنبأ في النهاية بأعداد مستحيلة.",
+        "es": "Un modelo de crecimiento constante acabará prediciendo números imposibles."
       }
     },
     {
@@ -327,31 +364,37 @@
         {
           "title": {
             "en": "Weather forecasting",
-            "ar": "التنبؤ بالطقس"
+            "ar": "التنبؤ بالطقس",
+            "es": "Pronóstico del tiempo"
           },
           "text": {
             "en": "Models of the atmosphere are run on supercomputers several times a day.",
-            "ar": "تُشغَّل نماذج الغلاف الجوي على حواسيب فائقة عدة مرات يومياً."
+            "ar": "تُشغَّل نماذج الغلاف الجوي على حواسيب فائقة عدة مرات يومياً.",
+            "es": "Los modelos de la atmósfera se ejecutan en supercomputadoras varias veces al día."
           }
         },
         {
           "title": {
             "en": "Public health",
-            "ar": "الصحة العامة"
+            "ar": "الصحة العامة",
+            "es": "Salud pública"
           },
           "text": {
             "en": "Epidemic models help plan hospital beds and vaccination.",
-            "ar": "نماذج الأوبئة تساعد على التخطيط لأسرّة المستشفيات والتطعيم."
+            "ar": "نماذج الأوبئة تساعد على التخطيط لأسرّة المستشفيات والتطعيم.",
+            "es": "Los modelos de epidemias ayudan a planificar camas de hospital y vacunaciones."
           }
         },
         {
           "title": {
             "en": "Traffic",
-            "ar": "المرور"
+            "ar": "المرور",
+            "es": "Tráfico"
           },
           "text": {
             "en": "Traffic models time the lights to reduce queues.",
-            "ar": "نماذج المرور تضبط توقيت الإشارات لتقليل الطوابير."
+            "ar": "نماذج المرور تضبط توقيت الإشارات لتقليل الطوابير.",
+            "es": "Los modelos de tráfico sincronizan los semáforos para reducir las colas."
           }
         }
       ]
@@ -360,43 +403,51 @@
       "t": "mcq",
       "q": {
         "en": "Which is an assumption, not a result, in a model of a falling ball?",
-        "ar": "أيٌّ مما يلي افتراض وليس نتيجة في نموذج كرة ساقطة؟"
+        "ar": "أيٌّ مما يلي افتراض وليس نتيجة في نموذج كرة ساقطة؟",
+        "es": "En un modelo de una pelota que cae, ¿qué es un supuesto y no un resultado?"
       },
       "options": [
         {
           "en": "Air resistance is negligible",
-          "ar": "مقاومة الهواء مهملة"
+          "ar": "مقاومة الهواء مهملة",
+          "es": "La resistencia del aire es despreciable"
         },
         {
           "en": "It lands after 2 s",
-          "ar": "تصل الأرض بعد ٢ ثانية"
+          "ar": "تصل الأرض بعد ٢ ثانية",
+          "es": "Llega al suelo a los 2 s"
         },
         {
           "en": "Its speed at impact is 20 m/s",
-          "ar": "سرعتها عند الارتطام ٢٠ م/ث"
+          "ar": "سرعتها عند الارتطام ٢٠ م/ث",
+          "es": "Su rapidez en el impacto es de 20 m/s"
         },
         {
           "en": "It falls 20 m",
-          "ar": "تسقط ٢٠ متراً"
+          "ar": "تسقط ٢٠ متراً",
+          "es": "Cae 20 m"
         }
       ],
       "answer": 0,
       "explain": {
         "en": "Ignoring air resistance is a choice we make to simplify; the others are predictions.",
-        "ar": "إهمال مقاومة الهواء اختيار نتخذه للتبسيط، أما البقية فتنبؤات."
+        "ar": "إهمال مقاومة الهواء اختيار نتخذه للتبسيط، أما البقية فتنبؤات.",
+        "es": "Ignorar la resistencia del aire es una decisión para simplificar; lo demás son predicciones."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "A model predicts 120 visitors; 150 came. What is the percentage error relative to the actual value?",
-        "ar": "تنبأ نموذج بـ ١٢٠ زائراً وحضر ١٥٠. ما نسبة الخطأ المئوية بالنسبة إلى القيمة الفعلية؟"
+        "ar": "تنبأ نموذج بـ ١٢٠ زائراً وحضر ١٥٠. ما نسبة الخطأ المئوية بالنسبة إلى القيمة الفعلية؟",
+        "es": "Un modelo predice 120 visitantes; llegaron 150. ¿Cuál es el error porcentual respecto al valor real?"
       },
       "answer": 20,
       "tol": 0.01,
       "solution": {
         "en": "$[[150 − 120|150]] = 0.2 = 20\\%$.",
-        "ar": "$[[150 − 120|150]] = 0.2 = 20\\%$."
+        "ar": "$[[150 − 120|150]] = 0.2 = 20\\%$.",
+        "es": "$[[150 − 120|150]] = 0.2 = 20\\%$."
       },
       "answerUnit": "percent"
     },
@@ -404,13 +455,15 @@
       "t": "num",
       "q": {
         "en": "For 90 observed customers and 120 predicted, find the absolute error in customers.",
-        "ar": "إذا كان عدد العملاء المرصود ٩٠ والمتوقّع ١٢٠، فأوجد الخطأ المطلق بالعملاء."
+        "ar": "إذا كان عدد العملاء المرصود ٩٠ والمتوقّع ١٢٠، فأوجد الخطأ المطلق بالعملاء.",
+        "es": "Con 90 clientes observados y 120 predichos, halla el error absoluto en clientes."
       },
       "answer": 30,
       "tol": 0,
       "solution": {
         "en": "The absolute error is the magnitude of the difference, 30.",
-        "ar": "الخطأ المطلق مقدار الفرق، وهو ٣٠."
+        "ar": "الخطأ المطلق مقدار الفرق، وهو ٣٠.",
+        "es": "El error absoluto es la magnitud de la diferencia: 30."
       }
     },
     {
@@ -418,15 +471,18 @@
       "items": [
         {
           "en": "Models simplify reality on purpose.",
-          "ar": "النماذج تبسّط الواقع عمداً."
+          "ar": "النماذج تبسّط الواقع عمداً.",
+          "es": "Los modelos simplifican la realidad a propósito."
         },
         {
           "en": "State assumptions, solve, interpret, test, revise.",
-          "ar": "صرّح بالافتراضات، ثم حل، وفسّر، واختبر، وراجع."
+          "ar": "صرّح بالافتراضات، ثم حل، وفسّر، واختبر، وراجع.",
+          "es": "Declara los supuestos, resuelve, interpreta, contrasta y revisa."
         },
         {
           "en": "Trust a model only within the range of its assumptions.",
-          "ar": "ثق بالنموذج فقط ضمن مدى افتراضاته."
+          "ar": "ثق بالنموذج فقط ضمن مدى افتراضاته.",
+          "es": "Fíate de un modelo solo dentro del rango de sus supuestos."
         }
       ]
     }
@@ -437,7 +493,8 @@
       "url": "https://www.mathsisfun.com/algebra/mathematical-models.html",
       "note": {
         "en": "building a model step by step",
-        "ar": "بناء نموذج خطوة بخطوة"
+        "ar": "بناء نموذج خطوة بخطوة",
+        "es": "construir un modelo paso a paso"
       }
     },
     {
@@ -445,7 +502,8 @@
       "url": "https://phet.colorado.edu/",
       "note": {
         "en": "free simulations for exploring models (Arabic at phet.colorado.edu/ar/)",
-        "ar": "محاكاة مجانية لاستكشاف النماذج (بالعربية على phet.colorado.edu/ar/)"
+        "ar": "محاكاة مجانية لاستكشاف النماذج (بالعربية على phet.colorado.edu/ar/)",
+        "es": "simulaciones gratuitas para explorar modelos (en español en phet.colorado.edu/es/)"
       }
     },
     {
@@ -453,7 +511,8 @@
       "url": "https://demonstrations.wolfram.com/",
       "note": {
         "en": "thousands of interactive models",
-        "ar": "آلاف النماذج التفاعلية"
+        "ar": "آلاف النماذج التفاعلية",
+        "es": "miles de modelos interactivos"
       }
     },
     {
@@ -461,12 +520,14 @@
       "url": "https://nrich.maths.org/",
       "note": {
         "en": "modelling tasks and investigations",
-        "ar": "مهام ونشاطات في النمذجة"
+        "ar": "مهام ونشاطات في النمذجة",
+        "es": "tareas e investigaciones de modelización"
       }
     }
   ],
   "definition": {
     "en": "A mathematical model is a simplified description of a real situation using quantities, rules and assumptions.",
-    "ar": "النموذج الرياضي وصف مبسّط لموقف من الواقع باستخدام مقادير وقواعد وافتراضات."
+    "ar": "النموذج الرياضي وصف مبسّط لموقف من الواقع باستخدام مقادير وقواعد وافتراضات.",
+    "es": "Un modelo matemático es una descripción simplificada de una situación real mediante cantidades, reglas y supuestos."
   }
 }

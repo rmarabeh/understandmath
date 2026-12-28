@@ -43,14 +43,14 @@ function trigCircle(cx, cy, radius, angle, projections = false) {
 Object.assign(CEX, {
   'right-triangle-ratios': {
     guide: T('Read the three side labels from θ. Then change the scale and compare what happens to the lengths and to their ratios.',
-      'اقرأ أسماء الأضلاع الثلاثة بالنسبة إلى θ. ثم غيّر حجم المثلث وقارن ما يحدث للأطوال والنسب بينها.'),
-    controls: [[T('Scale factor', 'عامل التكبير'), 0.5, 2, 0.25, 1]],
+      'اقرأ أسماء الأضلاع الثلاثة بالنسبة إلى θ. ثم غيّر حجم المثلث وقارن ما يحدث للأطوال والنسب بينها.', 'Identifica los tres lados a partir de θ. Luego cambia la escala y compara qué ocurre con las longitudes y con sus razones.'),
+    controls: [[T('Scale factor', 'عامل التكبير', 'Factor de escala'), 0.5, 2, 0.25, 1]],
     draw: ([scale]) => {
       const a = [70, 134], b = [70 + 72 * scale, 134], c = [b[0], 134 - 54 * scale];
       const rightAngle = `<path d="M${b[0] - 8} 134 v-8 h8" fill="none" stroke="currentColor"/>`;
-      const adjacent = `${L(T('Adjacent', 'المجاور'))} · ${4 * scale}`;
-      const opposite = `${L(T('Opposite', 'المقابل'))} · ${3 * scale}`;
-      const hypotenuse = `${L(T('Hypotenuse', 'الوتر'))} · ${5 * scale}`;
+      const adjacent = `${L(T('Adjacent', 'المجاور', 'Adyacente'))} · ${4 * scale}`;
+      const opposite = `${L(T('Opposite', 'المقابل', 'Opuesto'))} · ${3 * scale}`;
+      const hypotenuse = `${L(T('Hypotenuse', 'الوتر', 'Hipotenusa'))} · ${5 * scale}`;
       return [
         trigLine(a, b, trigAdjacent, 3) + trigLine(b, c, trigOpposite, 3) + trigLine(a, c) + rightAngle +
         trigText([a[0] + 17, 131], 'θ') + trigText([(a[0] + b[0]) / 2, 151], adjacent, trigAdjacent) +
@@ -62,12 +62,12 @@ Object.assign(CEX, {
   },
   'trigonometric-functions': {
     guide: T('Rotate the radius. The horizontal leg gives cosine and the vertical leg gives sine. Read their signs from the axes.',
-      'أدر نصف القطر. يمثّل الضلع الأفقي جيب التمام ويمثّل الضلع الرأسي الجيب. حدّد إشارتيهما من المحورين.'),
-    controls: [[T('Angle (°)', 'الزاوية (°)'), 0, 360, 1, 210]],
+      'أدر نصف القطر. يمثّل الضلع الأفقي جيب التمام ويمثّل الضلع الرأسي الجيب. حدّد إشارتيهما من المحورين.', 'Gira el radio. El cateto horizontal da el coseno y el vertical, el seno. Lee sus signos en los ejes.'),
+    controls: [[T('Angle (°)', 'الزاوية (°)', 'Ángulo (°)'), 0, 360, 1, 210]],
     draw: ([degrees]) => {
       const angle = trigRadians(degrees);
       const sine = Math.sin(angle), cosine = Math.cos(angle);
-      const tangent = degrees % 180 === 90 ? CT('undefined', 'غير معرّف') : trigNumber(sine / cosine);
+      const tangent = degrees % 180 === 90 ? CT('undefined', 'غير معرّف', 'no definida') : trigNumber(sine / cosine);
       return [
         trigCircle(160, 80, 62, angle, true) + trigText([234, 95], 'x') + trigText([172, 16], 'y'),
         `cos θ = ${trigNumber(cosine)} · sin θ = ${trigNumber(sine)} · tan θ = ${tangent}`
@@ -76,9 +76,9 @@ Object.assign(CEX, {
   },
   'coterminal-angles': {
     guide: T('Choose a starting angle, then add or subtract whole turns. Compare the terminal ray with the original one.',
-      'اختر زاوية ابتدائية، ثم أضف دورات كاملة أو اطرحها. قارن الضلع النهائي بالضلع الأصلي.'),
-    controls: [[T('Starting angle (°)', 'الزاوية الابتدائية (°)'), 0, 359, 1, 30],
-      [T('Signed number of full turns', 'عدد الدورات الكاملة بإشارته'), -2, 2, 1, 1]],
+      'اختر زاوية ابتدائية، ثم أضف دورات كاملة أو اطرحها. قارن الضلع النهائي بالضلع الأصلي.', 'Elige un ángulo inicial y suma o resta vueltas completas. Compara el lado terminal con el original.'),
+    controls: [[T('Starting angle (°)', 'الزاوية الابتدائية (°)', 'Ángulo inicial (°)'), 0, 359, 1, 30],
+      [T('Signed number of full turns', 'عدد الدورات الكاملة بإشارته', 'Número de vueltas completas, con signo'), -2, 2, 1, 1]],
     draw: ([degrees, turns]) => {
       const angle = trigRadians(degrees);
       const turnRing = turns === 0 ? '' : `<circle cx="160" cy="80" r="72" fill="none" stroke="${trigAccent}" stroke-dasharray="4 5"/>`;
@@ -90,13 +90,13 @@ Object.assign(CEX, {
   },
   'reference-angles': {
     guide: T('The short arc shows the angle from the terminal ray to the nearest horizontal ray. Watch how the signs change across quadrants.',
-      'يوضّح القوس القصير الزاوية بين الضلع النهائي وأقرب شعاع أفقي. لاحظ تغيّر الإشارات بين الأرباع.'),
-    controls: [[T('Angle (°)', 'الزاوية (°)'), 0, 360, 1, 150]],
+      'يوضّح القوس القصير الزاوية بين الضلع النهائي وأقرب شعاع أفقي. لاحظ تغيّر الإشارات بين الأرباع.', 'El arco corto muestra el ángulo entre el lado terminal y la semirrecta horizontal más cercana. Observa cómo cambian los signos de un cuadrante a otro.'),
+    controls: [[T('Angle (°)', 'الزاوية (°)', 'Ángulo (°)'), 0, 360, 1, 150]],
     draw: ([degrees]) => {
       const angle = trigRadians(degrees);
       const horizontal = Math.round(degrees / 180) * 180;
       const reference = Math.abs(degrees - horizontal);
-      const label = CT('Angle to the horizontal', 'الزاوية مع المحور الأفقي');
+      const label = CT('Angle to the horizontal', 'الزاوية مع المحور الأفقي', 'Ángulo con la horizontal');
       return [
         trigCircle(160, 80, 62, angle, true) + trigArc(160, 80, 28, trigRadians(horizontal), angle),
         `${label}: ${reference}° · sin θ = ${trigNumber(Math.sin(angle))} · cos θ = ${trigNumber(Math.cos(angle))}`
@@ -105,9 +105,9 @@ Object.assign(CEX, {
   },
   'radians-degrees': {
     guide: T('Change the radius while keeping the angle fixed. Compare the highlighted arc length with the radius.',
-      'غيّر نصف القطر مع تثبيت الزاوية. قارن طول القوس الملوّن بنصف القطر.'),
-    controls: [[T('Radius', 'نصف القطر'), 1, 4, 0.5, 2],
-      [T('Angle (radians)', 'الزاوية (راديان)'), 0, 6.25, 0.25, 1]],
+      'غيّر نصف القطر مع تثبيت الزاوية. قارن طول القوس الملوّن بنصف القطر.', 'Cambia el radio con el ángulo fijo. Compara la longitud del arco resaltado con el radio.'),
+    controls: [[T('Radius', 'نصف القطر', 'Radio'), 1, 4, 0.5, 2],
+      [T('Angle (radians)', 'الزاوية (راديان)', 'Ángulo (radianes)'), 0, 6.25, 0.25, 1]],
     draw: ([radius, angle]) => {
       const center = [160, 82], size = 16 * radius;
       return [
@@ -119,8 +119,8 @@ Object.assign(CEX, {
   },
   'trig-identities': {
     guide: T('Rotate the unit radius. Its two perpendicular components can change sign, but their squares always add to 1. The bar shows how the two squares share that total.',
-      'أدر نصف قطر دائرة الوحدة. قد تتغير إشارة كل مركبة متعامدة، لكن مجموع مربعيهما يساوي دائماً ١. يبيّن الشريط نصيب كل مربع من هذا المجموع.'),
-    controls: [[T('Angle (°)', 'الزاوية (°)'), 0, 360, 1, 45]],
+      'أدر نصف قطر دائرة الوحدة. قد تتغير إشارة كل مركبة متعامدة، لكن مجموع مربعيهما يساوي دائماً ١. يبيّن الشريط نصيب كل مربع من هذا المجموع.', 'Gira el radio unitario. Sus dos componentes perpendiculares pueden cambiar de signo, pero sus cuadrados siempre suman 1. La barra muestra cómo se reparten ese total los dos cuadrados.'),
+    controls: [[T('Angle (°)', 'الزاوية (°)', 'Ángulo (°)'), 0, 360, 1, 45]],
     draw: ([degrees]) => {
       const angle = trigRadians(degrees);
       const sineSquared = trigNumber(Math.sin(angle) ** 2);
@@ -135,8 +135,8 @@ Object.assign(CEX, {
   },
   'sine-cosine-rules': {
     guide: T('Hold sides 5 and 7 fixed. Open or close the angle between them and watch the opposite side c. At 90°, the cosine term is zero. Compare c divided by the sine of its opposite angle with 5 divided by the sine of its opposite angle β.',
-      'ثبّت الضلعين ٥ و٧. وسّع الزاوية بينهما أو ضيّقها وراقب الضلع المقابل c. عند ٩٠° يساوي حد جيب التمام صفراً. قارن قسمة c على جيب زاويته المقابلة بقسمة ٥ على جيب زاويته المقابلة β.'),
-    controls: [[T('Included angle (°)', 'الزاوية المحصورة (°)'), 15, 165, 1, 60]],
+      'ثبّت الضلعين ٥ و٧. وسّع الزاوية بينهما أو ضيّقها وراقب الضلع المقابل c. عند ٩٠° يساوي حد جيب التمام صفراً. قارن قسمة c على جيب زاويته المقابلة بقسمة ٥ على جيب زاويته المقابلة β.', 'Deja fijos los lados 5 y 7. Abre o cierra el ángulo entre ellos y observa el lado opuesto c. A 90°, el término del coseno es cero. Compara c dividido entre el seno de su ángulo opuesto con 5 dividido entre el seno de su ángulo opuesto β.'),
+    controls: [[T('Included angle (°)', 'الزاوية المحصورة (°)', 'Ángulo comprendido (°)'), 15, 165, 1, 60]],
     draw: ([degrees]) => {
       const angle = trigRadians(degrees);
       const origin = [132, 132], end = [237, 132];
@@ -157,9 +157,9 @@ Object.assign(CEX, {
   },
   'trig-graphs': {
     guide: T('Move along the graph. The linked dot tracks the height of the rotating point. Increase speed and count how many waves fit in the same interval.',
-      'تحرّك على طول المنحنى. تتبع النقطة على المنحنى ارتفاع النقطة الدائرة. زد سرعة الدوران وعدّ الموجات في الفترة نفسها.'),
-    controls: [[T('Graph input x (°)', 'مدخل المنحنى x (°)'), 0, 360, 1, 60],
-      [T('Speed multiplier', 'مضاعف سرعة الدوران'), 1, 3, 1, 1]],
+      'تحرّك على طول المنحنى. تتبع النقطة على المنحنى ارتفاع النقطة الدائرة. زد سرعة الدوران وعدّ الموجات في الفترة نفسها.', 'Avanza por la gráfica. El punto enlazado sigue la altura del punto que gira. Aumenta la velocidad y cuenta cuántas ondas caben en el mismo intervalo.'),
+    controls: [[T('Graph input x (°)', 'مدخل المنحنى x (°)', 'Entrada x de la gráfica (°)'), 0, 360, 1, 60],
+      [T('Speed multiplier', 'مضاعف سرعة الدوران', 'Multiplicador de velocidad'), 1, 3, 1, 1]],
     draw: ([degrees, speed]) => {
       const angle = trigRadians(degrees * speed);
       const graphX = x => 115 + x * 188 / 360;
@@ -174,7 +174,7 @@ Object.assign(CEX, {
         <path d="${graph}" fill="none" stroke="${trigPrimary}" stroke-width="2.5"/>` +
         trigCircle(51, 77, 39, angle, true) + trigDot(graphPoint, trigAccent) +
         trigText([115, 143], '0°') + trigText([297, 143], '360°'),
-        `y = sin(${speed}x) · y(${degrees}°) ≈ ${trigNumber(Math.sin(angle))} · ${CT('Period', 'الدور')} = ${360 / speed}°`
+        `y = sin(${speed}x) · y(${degrees}°) ≈ ${trigNumber(Math.sin(angle))} · ${CT('Period', 'الدور', 'Período')} = ${360 / speed}°`
       ];
     }
   }
@@ -182,36 +182,38 @@ Object.assign(CEX, {
 
 Object.assign(TRANSFER_SOLUTIONS, {
   'right-triangle-ratios': T('In a 30° right triangle, the opposite side is half the hypotenuse. Their units cancel, so sine is the number 1/2 regardless of size.',
-    'في مثلث قائم فيه زاوية ٣٠°، يساوي الضلع المقابل نصف الوتر. تختصر وحدتا الطول، فيبقى الجيب ١/٢ مهما كان حجم المثلث.'),
+    'في مثلث قائم فيه زاوية ٣٠°، يساوي الضلع المقابل نصف الوتر. تختصر وحدتا الطول، فيبقى الجيب ١/٢ مهما كان حجم المثلث.', 'En un triángulo rectángulo de 30°, el lado opuesto es la mitad de la hipotenusa. Las unidades se cancelan, así que el seno es el número 1/2 sea cual sea el tamaño.'),
   'trigonometric-functions': T('At 0° and 180° the radius lies on the horizontal axis, so its vertical coordinate is zero.',
-    'عند ٠° و١٨٠° يقع نصف القطر على المحور الأفقي، فيكون إحداثيه الرأسي صفراً.'),
+    'عند ٠° و١٨٠° يقع نصف القطر على المحور الأفقي، فيكون إحداثيه الرأسي صفراً.', 'A 0° y 180° el radio queda sobre el eje horizontal, así que su coordenada vertical es cero.'),
   'coterminal-angles': T('Subtract one full turn: 30° − 360° = −330°. Both angles end on the same ray.',
-    'اطرح دورة كاملة: 30° − 360° = −330°. تنتهي الزاويتان عند الضلع نفسه.'),
+    'اطرح دورة كاملة: 30° − 360° = −330°. تنتهي الزاويتان عند الضلع نفسه.', 'Resta una vuelta completa: 30° − 360° = −330°. Ambos ángulos terminan en la misma semirrecta.'),
   'reference-angles': T('A half-turn sends the point at 30° to the opposite side of the circle at 210°. The heights are +1/2 and −1/2.',
-    'تنقل نصف دورة النقطة عند ٣٠° إلى الجهة المقابلة من الدائرة عند ٢١٠°. الإحداثيان الرأسيان هما +١/٢ و−١/٢.'),
+    'تنقل نصف دورة النقطة عند ٣٠° إلى الجهة المقابلة من الدائرة عند ٢١٠°. الإحداثيان الرأسيان هما +١/٢ و−١/٢.', 'Media vuelta lleva el punto de 30° al lado opuesto de la circunferencia, a 210°. Las alturas son +1/2 y −1/2.'),
   'radians-degrees': T('A full turn traces the circumference 2πr. Divide by r to get 2π radians.',
-    'تقطع الدورة الكاملة محيطاً طوله 2πr. بالقسمة على r نحصل على 2π راديان.'),
+    'تقطع الدورة الكاملة محيطاً طوله 2πr. بالقسمة على r نحصل على 2π راديان.', 'Una vuelta completa recorre la circunferencia, 2πr. Divide entre r para obtener 2π radianes.'),
   'trig-identities': T('With radius 3 the raw coordinates satisfy x² + y² = 9. Dividing x and y by 3 gives cosine and sine, whose squares add to 1.',
-    'عندما يكون نصف القطر ٣ تحقق الإحداثيات x² + y² = 9. بقسمة x وy على ٣ نحصل على جيب التمام والجيب، ومجموع مربعيهما ١.'),
+    'عندما يكون نصف القطر ٣ تحقق الإحداثيات x² + y² = 9. بقسمة x وy على ٣ نحصل على جيب التمام والجيب، ومجموع مربعيهما ١.', 'Con radio 3, las coordenadas sin dividir cumplen x² + y² = 9. Al dividir x e y entre 3 se obtienen el coseno y el seno, cuyos cuadrados suman 1.'),
   'sine-cosine-rules': T('With adjacent sides 5 and 7, c² = 39 at 60° and c² = 109 at 120°. The obtuse angle puts the endpoints farther apart.',
-    'مع ضلعين مجاورين طولهما ٥ و٧، يكون c² = 39 عند ٦٠° وc² = 109 عند ١٢٠°. تزيد الزاوية المنفرجة المسافة بين طرفي الضلعين.'),
+    'مع ضلعين مجاورين طولهما ٥ و٧، يكون c² = 39 عند ٦٠° وc² = 109 عند ١٢٠°. تزيد الزاوية المنفرجة المسافة بين طرفي الضلعين.', 'Con lados adyacentes 5 y 7, c² = 39 a 60° y c² = 109 a 120°. El ángulo obtuso separa más los extremos.'),
   'trig-graphs': T('At twice the speed a full turn takes half the input interval. The period shrinks from 360° to 180°.',
-    'عند مضاعفة السرعة، تحتاج الدورة الكاملة إلى نصف فترة المدخل. يتقلص الدور من ٣٦٠° إلى ١٨٠°.'),
+    'عند مضاعفة السرعة، تحتاج الدورة الكاملة إلى نصف فترة المدخل. يتقلص الدور من ٣٦٠° إلى ١٨٠°.', 'Al doble de velocidad, una vuelta completa ocupa la mitad del intervalo de entrada. El período se reduce de 360° a 180°.'),
 });
 
 I18N.en['wangles.title'] = 'Compare rotations on the unit circle';
 I18N.ar['wangles.title'] = 'قارن الدوران على دائرة الوحدة';
+I18N.es['wangles.title'] = 'Compara rotaciones en la circunferencia unitaria';
 I18N.en['wangles.predict'] = 'Move θ. Predict which side of each axis the new point will land on. The horizontal projection gives cosine and the vertical projection gives sine.';
 I18N.ar['wangles.predict'] = 'حرّك θ وتوقّع على أي جهة من كل محور ستقع النقطة الجديدة. الإسقاط الأفقي يعطي جيب التمام، والإسقاط الرأسي يعطي الجيب.';
+I18N.es['wangles.predict'] = 'Mueve θ. Predice en qué lado de cada eje caerá el nuevo punto. La proyección horizontal da el coseno y la vertical da el seno.';
 
 WIDGETS.angleIdentities = {
   title: 'wangles.title', predict: 'wangles.predict', defaults: { mode: 'double', deg: 60 },
   build: st => `
     <div class="wctl">${seg('mode', [
-      ['double', L(T('Double θ', 'ضعف الزاوية θ'))],
-      ['half', L(T('Halve θ', 'نصف الزاوية θ'))]
+      ['double', L(T('Double θ', 'ضعف الزاوية θ', 'Duplicar θ'))],
+      ['half', L(T('Halve θ', 'نصف الزاوية θ', 'Reducir θ a la mitad'))]
     ], st.mode)}</div>
-    ${slider('deg', L(T('Starting angle θ (°)', 'زاوية البداية θ (°)')), 0, 360, 1, st.deg)}
+    ${slider('deg', L(T('Starting angle θ (°)', 'زاوية البداية θ (°)', 'Ángulo inicial θ (°)')), 0, 360, 1, st.deg)}
     <div class="angle-circles">
       <div><svg viewBox="0 0 196 180" role="img" data-original></svg><div class="steps" data-original-values></div></div>
       <div><svg viewBox="0 0 196 180" role="img" data-result-circle></svg><div class="steps" data-result-values></div></div>
@@ -226,7 +228,7 @@ WIDGETS.angleIdentities = {
     const resultLabel = doubling ? '2θ' : 'θ/2';
     const showCircle = (svg, value, label) => {
       const angle = trigRadians(value);
-      const circleLabel = L(T('Unit circle at an angle of ', 'دائرة الوحدة عند زاوية قياسها ')) + value + '°';
+      const circleLabel = L(T('Unit circle at an angle of ', 'دائرة الوحدة عند زاوية قياسها ', 'Circunferencia unitaria en un ángulo de ')) + value + '°';
       svg.setAttribute('aria-label', circleLabel);
       svg.innerHTML = trigCircle(98, 95, 63, angle, true) +
         trigText([98, 17], label + ' = ' + value + '°') +
@@ -266,6 +268,12 @@ Object.assign(I18N.ar, {
   'wratio.title': 'دائرة نصف قطرها أي عدد r',
   'wratio.predict': 'ثبّت الزاوية وغيّر $r$. يكبر الإحداثيان $x$ و$y$، لذلك نقسمهما على $r$. ماذا يحدث للنسبتين؟'
 });
+Object.assign(I18N.es, {
+  'wcoord.title': 'Lee el coseno y el seno como coordenadas en la circunferencia unitaria',
+  'wcoord.predict': 'El radio es 1. Elige un ángulo y lee el punto: su coordenada $x$ es $\\cos θ$ y su coordenada $y$ es $\\sin θ$.',
+  'wratio.title': 'Una circunferencia de cualquier radio r',
+  'wratio.predict': 'Deja fijo el ángulo y cambia $r$. Las coordenadas $x$ e $y$ crecen, así que divídelas entre $r$. ¿Qué ocurre con las razones?'
+});
 
 /** Circle with the point (x, y) at an angle, its two coordinate legs and the known angles. */
 function trigCoordinateCircle(degrees, size, radiusLabel, pointLabel, xLabel, yLabel) {
@@ -290,7 +298,7 @@ function trigCoordinateCircle(degrees, size, radiusLabel, pointLabel, xLabel, yL
 
 const knownAnglePicks = degrees => `<div class="wctl">${seg('angle',
   KNOWN_ANGLES.map(({ angle }) => [String(angle), angle + '°']), degrees)}</div>
-  ${slider('deg', L(T('Angle θ', 'الزاوية θ')), 0, 360, 1, degrees)}`;
+  ${slider('deg', L(T('Angle θ', 'الزاوية θ', 'Ángulo θ')), 0, 360, 1, degrees)}`;
 
 function chooseKnownAngle(action, value, st, el) {
   if (action !== 'angle') return;
@@ -316,7 +324,7 @@ WIDGETS.unitCoordinates = {
     const known = isKnownAngle(deg);
     const cosine = Math.cos(trigRadians(deg)), sine = Math.sin(trigRadians(deg));
     const x = known ? exactCosine(deg) : fmt(cosine, 3), y = known ? exactSine(deg) : fmt(sine, 3);
-    showCircleExample(el, deg, `${L(T('Unit circle, angle', 'دائرة الوحدة، الزاوية'))} ${deg}°: (${x}, ${y})`,
+    showCircleExample(el, deg, `${L(T('Unit circle, angle', 'دائرة الوحدة، الزاوية', 'Circunferencia unitaria, ángulo'))} ${deg}°: (${x}, ${y})`,
       trigCoordinateCircle(deg, 135, 'r = 1', `(${x}, ${y})`, 'x = cos θ', 'y = sin θ'), [
         `x = \\cos ${deg}° ${trigValue(cosine, known ? x : undefined)}`,
         `y = \\sin ${deg}° ${trigValue(sine, known ? y : undefined)}`,
@@ -329,7 +337,7 @@ WIDGETS.radiusRatios = {
   title: 'wratio.title', predict: 'wratio.predict', defaults: { deg: 30, r: 4 }, ownSpeed: true,
   build: st => `<svg viewBox="0 0 470 400" class="circle-coordinates" role="img" data-svg></svg>
     <div class="steps" data-res aria-live="polite"></div>
-    ${slider('r', L(T('Radius r', 'نصف القطر r')), 1, 5, 1, st.r)}${knownAnglePicks(st.deg)}`,
+    ${slider('r', L(T('Radius r', 'نصف القطر r', 'Radio r')), 1, 5, 1, st.r)}${knownAnglePicks(st.deg)}`,
   act: chooseKnownAngle,
   draw(el, { deg, r }) {
     const known = isKnownAngle(deg);
@@ -337,7 +345,7 @@ WIDGETS.radiusRatios = {
     const x = fmt(r * cosine, 3), y = fmt(r * sine, 3);
     setOut(el, 'r', r);
     const unitCircle = r === 1 ? '' : '<circle cx="235" cy="200" r="29" fill="none" stroke="var(--predict-ink)" stroke-width="1.5" stroke-dasharray="4 4"/>';
-    showCircleExample(el, deg, `${L(T('Circle of radius', 'دائرة نصف قطرها'))} ${r}, θ = ${deg}°: (${x}, ${y})`,
+    showCircleExample(el, deg, `${L(T('Circle of radius', 'دائرة نصف قطرها', 'Circunferencia de radio'))} ${r}, θ = ${deg}°: (${x}, ${y})`,
       unitCircle + trigCoordinateCircle(deg, 29 * r, `r = ${r}`, `(${x}, ${y})`, 'x', 'y'), [
         `\\sin θ = [[y|r]] = [[${y}|${r}]] ${trigValue(sine, known ? exactSine(deg) : undefined)}`,
         `\\cos θ = [[x|r]] = [[${x}|${r}]] ${trigValue(cosine, known ? exactCosine(deg) : undefined)}`
@@ -357,8 +365,8 @@ function trigRatioTriangle() {
       '<path d="M383 251 V227 H407" fill="none" stroke="var(--ink)" stroke-width="2"/>' +
       '<path d="M137 251 A49 49 0 0 0 129.6 225" fill="none" stroke="var(--ink)" stroke-width="2"/>' +
       vText(157, 244, 'θ', 'var(--ink)', 25) +
-      vText(238, 131, label(T('Hypotenuse', 'الوتر'), 'c'), 'var(--ink)', 25) +
-      vText(500, 158, label(T('Opposite', 'المقابل'), 'a'), opposite, 25) +
-      vText(247, 295, label(T('Adjacent', 'المجاور'), 'b'), adjacent, 25)
+      vText(238, 131, label(T('Hypotenuse', 'الوتر', 'Hipotenusa'), 'c'), 'var(--ink)', 25) +
+      vText(500, 158, label(T('Opposite', 'المقابل', 'Opuesto'), 'a'), opposite, 25) +
+      vText(247, 295, label(T('Adjacent', 'المجاور', 'Adyacente'), 'b'), adjacent, 25)
   };
 }

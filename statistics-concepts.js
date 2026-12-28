@@ -1,18 +1,19 @@
 const DRAW_COPY = {
-  title: T('Draw with or without replacement', 'السحب مع الإرجاع وبدونه'),
-  predict: T('Which counters can you draw next after seeing a red counter first?', 'ما القطع التي يمكنك سحبها بعد ظهور قطعة حمراء أولاً؟')
+  title: T('Draw with or without replacement', 'السحب مع الإرجاع وبدونه', 'Extrae con o sin reemplazo'),
+  predict: T('Which counters can you draw next after seeing a red counter first?', 'ما القطع التي يمكنك سحبها بعد ظهور قطعة حمراء أولاً؟', 'Si primero sale una ficha roja, ¿qué fichas puedes extraer después?')
 };
 for (const [key, copy] of Object.entries(DRAW_COPY)) {
   I18N.en['wdraw.' + key] = copy.en;
   I18N.ar['wdraw.' + key] = copy.ar;
+  I18N.es['wdraw.' + key] = copy.es;
 }
 
 WIDGETS.drawDependence = {
   title: 'wdraw.title', predict: 'wdraw.predict', defaults: { replacement: 'yes' },
   build: st => `
     <div class="wctl">${seg('replacement', [
-      ['yes', L(T('Put it back', 'أعِد القطعة'))],
-      ['no', L(T('Keep it out', 'أبقِ القطعة خارجاً'))]
+      ['yes', L(T('Put it back', 'أعِد القطعة', 'Devolverla'))],
+      ['no', L(T('Keep it out', 'أبقِ القطعة خارجاً', 'Dejarla fuera'))]
     ], st.replacement)}</div>
     <svg viewBox="0 0 400 142" role="img" data-svg></svg>
     <svg viewBox="0 0 640 275" role="img" data-probability-tree></svg>
@@ -25,22 +26,22 @@ WIDGETS.drawDependence = {
     const available = returned ? [true, true, false, false] : [true, false, false];
     const red = available.filter(Boolean).length;
     const svg = el.querySelector('[data-svg]');
-    const label = L(T('Counters available for the second draw', 'القطع المتاحة للسحب الثاني'));
+    const label = L(T('Counters available for the second draw', 'القطع المتاحة للسحب الثاني', 'Fichas disponibles para la segunda extracción'));
     setSeg(el, 'replacement', st.replacement);
     svg.setAttribute('aria-label', label);
     svg.innerHTML = vText(200, 27, label, 'var(--ink)', 17) +
       available.map((isRed, index) => {
         const x = 200 + (index - (available.length - 1) / 2) * 67;
         const color = isRed ? '#be123c' : '#1d4ed8';
-        const word = isRed ? T('Red', 'حمراء') : T('Blue', 'زرقاء');
+        const word = isRed ? T('Red', 'حمراء', 'Roja') : T('Blue', 'زرقاء', 'Azul');
         return `<circle cx="${x}" cy="77" r="24" fill="${color}" stroke="var(--ink)" stroke-width="1"/>` +
           vText(x, 122, word, 'var(--ink)', 15);
       }).join('');
     const tree = el.querySelector('[data-probability-tree]');
     tree.innerHTML = probabilityTreeSVG(counterProbabilityTree(returned)).svg;
-    tree.setAttribute('aria-label', L(T('Tree of both draws with the two-red path highlighted', 'شجرة السحبتين مع تمييز مسار سحب قطعتين حمراوين')));
+    tree.setAttribute('aria-label', L(T('Tree of both draws with the two-red path highlighted', 'شجرة السحبتين مع تمييز مسار سحب قطعتين حمراوين', 'Árbol de las dos extracciones con el camino de dos rojas resaltado')));
     el.querySelector('[data-result]').innerHTML =
-      esc(L(T('Chance of red on the second draw', 'احتمال الأحمر في السحب الثاني'))) +
+      esc(L(T('Chance of red on the second draw', 'احتمال الأحمر في السحب الثاني', 'Probabilidad de roja en la segunda extracción'))) +
       ' ' + renderMath(`[[${red}|${available.length}]]`);
   }
 };
@@ -48,7 +49,7 @@ WIDGETS.drawDependence = {
 /* A two-stage tree. Each branch stores its numerator and denominator as counts. */
 function probabilityTreeSVG(tree, P = 1) {
   const xs = [45, 270, 487], rootY = 153;
-  const heads = [tree.start, ...tree.stages, T('Full path', 'المسار الكامل')];
+  const heads = [tree.start, ...tree.stages, T('Full path', 'المسار الكامل', 'Camino')];
   let svg = heads.map((heading, i) =>
     vText([xs[0], xs[1], xs[2], 585][i], 28, heading, 'var(--ink)', 21)).join('');
   const ratio = ([n, d]) => `${n}/${d}`;
@@ -73,7 +74,7 @@ function probabilityTreeSVG(tree, P = 1) {
       const color = highlight ? 'var(--primary-text)' : 'var(--ink)';
       svg += branch(xs[1], y, xs[2], endY, conditional, highlight, stage);
       svg += `<g opacity="${stage}"><circle cx="${xs[2]}" cy="${endY}" r="5" fill="${color}"/>` +
-        vText(xs[2], endY - 11, outcome, color, 23) +
+        vText(xs[2], endY - 11, outcome, color, vlabel(outcome).length > 10 ? 16 : 23) +
         vText(585, endY + 7, ratio([n / div, d / div]), color, 24) + '</g>';
     });
   });
@@ -81,11 +82,11 @@ function probabilityTreeSVG(tree, P = 1) {
 }
 
 function counterProbabilityTree(returned) {
-  const red = T('Red', 'حمراء'), blue = T('Blue', 'زرقاء');
+  const red = T('Red', 'حمراء', 'Roja'), blue = T('Blue', 'زرقاء', 'Azul');
   const total = returned ? 4 : 3;
   const same = returned ? 2 : 1;
   return {
-    start: T('Start', 'البداية'), stages: [T('First draw', 'السحب الأول'), T('Second draw', 'السحب الثاني')],
+    start: T('Start', 'البداية', 'Inicio'), stages: [T('First draw', 'السحب الأول', 'Primera extracción'), T('Second draw', 'السحب الثاني', '2.ª extracción')],
     children: [
       { label: red, chance: [2, 4], next: [{ label: red, chance: [same, total], highlight: true }, { label: blue, chance: [2, total] }] },
       { label: blue, chance: [2, 4], next: [{ label: red, chance: [2, total] }, { label: blue, chance: [same, total] }] }

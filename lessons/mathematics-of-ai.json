@@ -15,24 +15,29 @@
   ],
   "title": {
     "en": "The mathematics of artificial intelligence",
-    "ar": "رياضيات الذكاء الاصطناعي"
+    "ar": "رياضيات الذكاء الاصطناعي",
+    "es": "Las matemáticas de la inteligencia artificial"
   },
   "question": {
     "en": "What mathematics lets a computer learn from examples?",
-    "ar": "ما الرياضيات التي تمكّن الحاسوب من التعلم من الأمثلة؟"
+    "ar": "ما الرياضيات التي تمكّن الحاسوب من التعلم من الأمثلة؟",
+    "es": "¿Qué matemáticas permiten que una computadora aprenda de ejemplos?"
   },
   "objectives": [
     {
       "en": "See how data is represented as vectors.",
-      "ar": "فهم كيف تُمثَّل البيانات متجهات."
+      "ar": "فهم كيف تُمثَّل البيانات متجهات.",
+      "es": "Ver cómo se representan los datos como vectores."
     },
     {
       "en": "Understand learning as minimising an error with gradient descent.",
-      "ar": "فهم التعلم على أنه تقليل للخطأ بالانحدار التدريجي."
+      "ar": "فهم التعلم على أنه تقليل للخطأ بالانحدار التدريجي.",
+      "es": "Entender el aprendizaje como la minimización de un error con descenso de gradiente."
     },
     {
       "en": "Recognise the role of probability in predictions.",
-      "ar": "إدراك دور الاحتمالات في التنبؤات."
+      "ar": "إدراك دور الاحتمالات في التنبؤات.",
+      "es": "Reconocer el papel de la probabilidad en las predicciones."
     }
   ],
   "blocks": [
@@ -40,18 +45,21 @@
       "t": "h",
       "text": {
         "en": "Start with a real situation",
-        "ar": "لنبدأ بموقف من الواقع"
+        "ar": "لنبدأ بموقف من الواقع",
+        "es": "Empieza con una situación real"
       }
     },
     {
       "t": "model",
       "title": {
         "en": "Predicting house prices",
-        "ar": "التنبؤ بأسعار المنازل"
+        "ar": "التنبؤ بأسعار المنازل",
+        "es": "Predecir precios de casas"
       },
       "text": {
         "en": "You have data for five houses: size and price. You guess the rule \"price = $w$ × size\" and measure how wrong it is. Then you adjust $w$ to make the error smaller, again and again. That is exactly how a machine \"learns\".",
-        "ar": "لديك بيانات خمسة منازل: المساحة والسعر. تخمّن القاعدة «السعر = $w$ × المساحة» وتقيس مقدار خطئها، ثم تعدّل $w$ لتقليل الخطأ، مرة بعد مرة. وهكذا بالضبط «تتعلم» الآلة."
+        "ar": "لديك بيانات خمسة منازل: المساحة والسعر. تخمّن القاعدة «السعر = $w$ × المساحة» وتقيس مقدار خطئها، ثم تعدّل $w$ لتقليل الخطأ، مرة بعد مرة. وهكذا بالضبط «تتعلم» الآلة.",
+        "es": "Tienes datos de cinco casas: tamaño y precio. Propones la regla «precio = $w$ × tamaño» y mides cuánto se equivoca. Luego ajustas $w$ para reducir el error, una y otra vez. Así es exactamente como «aprende» una máquina."
       }
     },
     {
@@ -62,7 +70,8 @@
           "icon": "🏡",
           "label": {
             "en": "House size and price",
-            "ar": "مساحة المنزل وسعره"
+            "ar": "مساحة المنزل وسعره",
+            "es": "Tamaño y precio de casas"
           },
           "value": ""
         },
@@ -70,22 +79,29 @@
           "icon": "🧮",
           "label": {
             "en": "Predict, then check",
-            "ar": "تنبّأ ثم تحقّق"
+            "ar": "تنبّأ ثم تحقّق",
+            "es": "Predice y comprueba"
           },
-          "value": "w × size"
+          "value": {
+            "en": "w × size",
+            "ar": "w × المساحة",
+            "es": "w × tamaño"
+          }
         },
         {
           "icon": "🎯",
           "label": {
             "en": "Adjust the prediction",
-            "ar": "عدّل التنبؤ"
+            "ar": "عدّل التنبؤ",
+            "es": "Ajusta la predicción"
           },
           "value": ""
         }
       ],
       "caption": {
         "en": "House size and price, Predict, then check (w × size), Adjust the prediction.",
-        "ar": "مساحة المنزل وسعره، تنبّأ ثم تحقّق (w × size)، عدّل التنبؤ."
+        "ar": "مساحة المنزل وسعره، تنبّأ ثم تحقّق (w × المساحة)، عدّل التنبؤ.",
+        "es": "Tamaño y precio de casas, Predice y comprueba (w × tamaño), Ajusta la predicción."
       }
     },
     {
@@ -96,28 +112,32 @@
         {
           "label": {
             "en": "step 0",
-            "ar": "الخطوة ٠"
+            "ar": "الخطوة ٠",
+            "es": "paso 0"
           },
           "value": 100
         },
         {
           "label": {
             "en": "step 1",
-            "ar": "الخطوة ١"
+            "ar": "الخطوة ١",
+            "es": "paso 1"
           },
           "value": 45
         },
         {
           "label": {
             "en": "step 2",
-            "ar": "الخطوة ٢"
+            "ar": "الخطوة ٢",
+            "es": "paso 2"
           },
           "value": 15
         },
         {
           "label": {
             "en": "step 3",
-            "ar": "الخطوة ٣"
+            "ar": "الخطوة ٣",
+            "es": "paso 3"
           },
           "value": 5,
           "color": "#059669"
@@ -125,7 +145,8 @@
       ],
       "caption": {
         "en": "Error (relative) shrinking as the model adjusts its weight.",
-        "ar": "الخطأ (نسبياً) يتقلص كلما عدّل النموذج وزنه."
+        "ar": "الخطأ (نسبياً) يتقلص كلما عدّل النموذج وزنه.",
+        "es": "El error (relativo) se reduce a medida que el modelo ajusta su peso."
       }
     },
     {
@@ -133,15 +154,18 @@
       "head": [
         {
           "en": "Step",
-          "ar": "الخطوة"
+          "ar": "الخطوة",
+          "es": "Paso"
         },
         {
           "en": "Guess $w$ (per m²)",
-          "ar": "التخمين $w$ (لكل م²)"
+          "ar": "التخمين $w$ (لكل م²)",
+          "es": "Valor de $w$ (por m²)"
         },
         {
           "en": "Average error",
-          "ar": "متوسط الخطأ"
+          "ar": "متوسط الخطأ",
+          "es": "Error medio"
         }
       ],
       "rows": [
@@ -150,7 +174,8 @@
           "1000",
           {
             "en": "large",
-            "ar": "كبير"
+            "ar": "كبير",
+            "es": "grande"
           }
         ],
         [
@@ -158,7 +183,8 @@
           "2200",
           {
             "en": "smaller",
-            "ar": "أصغر"
+            "ar": "أصغر",
+            "es": "menor"
           }
         ],
         [
@@ -166,7 +192,8 @@
           "2800",
           {
             "en": "smaller",
-            "ar": "أصغر"
+            "ar": "أصغر",
+            "es": "menor"
           }
         ],
         [
@@ -174,41 +201,47 @@
           "3000",
           {
             "en": "smallest",
-            "ar": "الأصغر"
+            "ar": "الأصغر",
+            "es": "el menor"
           }
         ]
       ],
       "caption": {
         "en": "Each step moves $w$ in the direction that reduces the error.",
-        "ar": "كل خطوة تحرّك $w$ في الاتجاه الذي يقلل الخطأ."
+        "ar": "كل خطوة تحرّك $w$ في الاتجاه الذي يقلل الخطأ.",
+        "es": "Cada paso mueve $w$ en el sentido que reduce el error."
       }
     },
     {
       "t": "p",
       "text": {
         "en": "Three pieces of mathematics make this work. **Vectors and matrices** store the data. A **loss function** measures the error. **Derivatives** tell us which way to adjust each number to reduce the error. Modern AI repeats this with billions of numbers instead of one.",
-        "ar": "ثلاثة أجزاء من الرياضيات تجعل ذلك ممكناً. **المتجهات والمصفوفات** تخزّن البيانات، و**دالة الخسارة** تقيس الخطأ، و**المشتقات** تخبرنا بأي اتجاه نعدّل كل عدد لتقليل الخطأ. والذكاء الاصطناعي الحديث يكرر ذلك بمليارات الأعداد بدلاً من عدد واحد."
+        "ar": "ثلاثة أجزاء من الرياضيات تجعل ذلك ممكناً. **المتجهات والمصفوفات** تخزّن البيانات، و**دالة الخسارة** تقيس الخطأ، و**المشتقات** تخبرنا بأي اتجاه نعدّل كل عدد لتقليل الخطأ. والذكاء الاصطناعي الحديث يكرر ذلك بمليارات الأعداد بدلاً من عدد واحد.",
+        "es": "Tres piezas matemáticas hacen que esto funcione. Los **vectores y las matrices** guardan los datos. Una **función de pérdida** mide el error. Las **derivadas** nos dicen hacia dónde ajustar cada número para reducir el error. La IA moderna repite esto con miles de millones de números en lugar de uno."
       }
     },
     {
       "t": "h",
       "text": {
         "en": "Learning = adjusting numbers",
-        "ar": "التعلّم = ضبط الأعداد"
+        "ar": "التعلّم = ضبط الأعداد",
+        "es": "Aprender = ajustar números"
       }
     },
     {
       "t": "p",
       "text": {
         "en": "Suppose you want to predict house prices from size. Start with a guess, $price = w × size + b$, see how wrong it is on known houses, and nudge $w$ and $b$ to reduce the error. Repeat thousands of times. Modern AI does exactly this, just with billions of numbers instead of two.",
-        "ar": "لنفترض أنك تريد التنبؤ بأسعار المنازل من مساحتها. ابدأ بتخمين، $السعر = w × المساحة + b$، وانظر مدى خطئه على منازل معروفة، ثم عدّل $w$ و $b$ قليلاً لتقليل الخطأ، وكرّر ذلك آلاف المرات. والذكاء الاصطناعي الحديث يفعل هذا تماماً، لكن بمليارات الأعداد بدلاً من عددين."
+        "ar": "لنفترض أنك تريد التنبؤ بأسعار المنازل من مساحتها. ابدأ بتخمين، $السعر = w × المساحة + b$، وانظر مدى خطئه على منازل معروفة، ثم عدّل $w$ و $b$ قليلاً لتقليل الخطأ، وكرّر ذلك آلاف المرات. والذكاء الاصطناعي الحديث يفعل هذا تماماً، لكن بمليارات الأعداد بدلاً من عددين.",
+        "es": "Supón que quieres predecir precios de casas a partir del tamaño. Empieza con una propuesta, $precio = w × tamaño + b$, mira cuánto se equivoca en casas conocidas y ajusta un poco $w$ y $b$ para reducir el error. Repite miles de veces. La IA moderna hace exactamente esto, solo que con miles de millones de números en lugar de dos."
       }
     },
     {
       "t": "def",
       "text": {
         "en": "A model maps an input vector $\\mathbf{x}$ to a prediction using parameters (weights). A **loss function** measures error, e.g. the mean of squared differences. **Gradient descent** updates each weight by a small step against the derivative of the loss.",
-        "ar": "النموذج يحوّل متجه المدخلات $\\mathbf{x}$ إلى تنبؤ باستخدام معاملات (أوزان). و**دالة الخسارة** تقيس الخطأ، مثل متوسط مربعات الفروق. و**الانحدار التدريجي** يحدّث كل وزن بخطوة صغيرة عكس اتجاه مشتقة الخسارة."
+        "ar": "النموذج يحوّل متجه المدخلات $\\mathbf{x}$ إلى تنبؤ باستخدام معاملات (أوزان). و**دالة الخسارة** تقيس الخطأ، مثل متوسط مربعات الفروق. و**الانحدار التدريجي** يحدّث كل وزن بخطوة صغيرة عكس اتجاه مشتقة الخسارة.",
+        "es": "Un modelo lleva un vector de entrada $\\mathbf{x}$ a una predicción mediante parámetros (pesos). Una **función de pérdida** mide el error, p. ej., la media de los cuadrados de las diferencias. El **descenso de gradiente** actualiza cada peso con un pequeño paso en contra de la derivada de la pérdida."
       }
     },
     {
@@ -230,7 +263,8 @@
           "color": "#9333ea",
           "label": {
             "en": "error (loss)",
-            "ar": "الخطأ (الخسارة)"
+            "ar": "الخطأ (الخسارة)",
+            "es": "error (pérdida)"
           },
           "lx": 5.6
         }
@@ -241,7 +275,8 @@
           "y": 7.3,
           "label": {
             "en": "start",
-            "ar": "البداية"
+            "ar": "البداية",
+            "es": "inicio"
           },
           "color": "#e11d48"
         },
@@ -268,45 +303,56 @@
           "y": 1.01575,
           "label": {
             "en": "minimum",
-            "ar": "القيمة الصغرى"
+            "ar": "القيمة الصغرى",
+            "es": "mínimo"
           },
           "color": "#e11d48"
         }
       ],
       "caption": {
         "en": "Learning means adjusting a number to make the error smaller: each step goes downhill, with smaller steps as the slope flattens. This is gradient descent.",
-        "ar": "التعلّم يعني ضبط عدد لتقليل الخطأ: كل خطوة تنزل المنحدر، بخطوات أصغر كلما استوى الميل. وهذا هو الانحدار التدريجي."
+        "ar": "التعلّم يعني ضبط عدد لتقليل الخطأ: كل خطوة تنزل المنحدر، بخطوات أصغر كلما استوى الميل. وهذا هو الانحدار التدريجي.",
+        "es": "Aprender significa ajustar un número para reducir el error: cada paso va cuesta abajo, con pasos menores a medida que la pendiente se suaviza. Eso es el descenso de gradiente."
       }
     },
     {
       "t": "eq",
-      "tex": "w ← w − η · [[∂L|∂w]]        L = [[1|n]] Σ (prediction − actual)²"
+      "tex": {
+        "en": "w ← w − η · [[∂L|∂w]]        L = [[1|n]] Σ (prediction − actual)²",
+        "ar": "w ← w − η · [[∂L|∂w]]        L = [[1|n]] Σ (prediction − actual)²",
+        "es": "w ← w − η · [[∂L|∂w]]        L = [[1|n]] Σ (predicción − real)²"
+      }
     },
     {
       "t": "why",
       "text": {
         "en": "The derivative tells you which way is \"downhill\" for the error. Taking a small step downhill in every weight at once reduces the error a little; many steps find a valley. Linear algebra (matrices) does the calculations for millions of examples efficiently, and probability turns outputs into confidence levels such as \"90% cat\".",
-        "ar": "المشتقة تخبرك أي اتجاه هو «النزول» بالنسبة إلى الخطأ. وأخذ خطوة صغيرة نزولاً في كل الأوزان معاً يقلل الخطأ قليلاً، وخطوات كثيرة تصل إلى وادٍ. ويتولى الجبر الخطي (المصفوفات) الحسابات لملايين الأمثلة بكفاءة، وتحوّل الاحتمالات المخرجات إلى مستويات ثقة مثل «قطة بنسبة ٩٠٪»."
+        "ar": "المشتقة تخبرك أي اتجاه هو «النزول» بالنسبة إلى الخطأ. وأخذ خطوة صغيرة نزولاً في كل الأوزان معاً يقلل الخطأ قليلاً، وخطوات كثيرة تصل إلى وادٍ. ويتولى الجبر الخطي (المصفوفات) الحسابات لملايين الأمثلة بكفاءة، وتحوّل الاحتمالات المخرجات إلى مستويات ثقة مثل «قطة بنسبة ٩٠٪».",
+        "es": "La derivada te dice hacia dónde es «cuesta abajo» para el error. Dar un pequeño paso cuesta abajo en todos los pesos a la vez reduce un poco el error; muchos pasos encuentran un valle. El álgebra lineal (matrices) hace los cálculos de millones de ejemplos con eficiencia, y la probabilidad convierte las salidas en niveles de confianza, como «90% gato»."
       }
     },
     {
       "t": "example",
       "title": {
         "en": "One step of gradient descent",
-        "ar": "خطوة واحدة من الانحدار التدريجي"
+        "ar": "خطوة واحدة من الانحدار التدريجي",
+        "es": "Un paso de descenso de gradiente"
       },
       "steps": [
         {
           "en": "Loss $L(w) = (w − 3)^2$; start at $w = 0$, learning rate $η = 0.1$.",
-          "ar": "الخسارة $L(w) = (w − 3)^2$؛ نبدأ من $w = 0$، ومعدل التعلم $η = 0.1$."
+          "ar": "الخسارة $L(w) = (w − 3)^2$؛ نبدأ من $w = 0$، ومعدل التعلم $η = 0.1$.",
+          "es": "Pérdida $L(w) = (w − 3)^2$; empieza en $w = 0$, con tasa de aprendizaje $η = 0.1$."
         },
         {
           "en": "$L′(w) = 2(w − 3) = −6$ at $w = 0$.",
-          "ar": "$L′(w) = 2(w − 3) = −6$ عند $w = 0$."
+          "ar": "$L′(w) = 2(w − 3) = −6$ عند $w = 0$.",
+          "es": "$L′(w) = 2(w − 3) = −6$ en $w = 0$."
         },
         {
           "en": "New $w = 0 − 0.1 × (−6) = 0.6$: closer to the best value 3.",
-          "ar": "الجديد $w = 0 − 0.1 × (−6) = 0.6$: أقرب إلى القيمة المثلى ٣."
+          "ar": "الجديد $w = 0 − 0.1 × (−6) = 0.6$: أقرب إلى القيمة المثلى ٣.",
+          "es": "Nuevo $w = 0 − 0.1 × (−6) = 0.6$: más cerca del mejor valor, 3."
         }
       ],
       "stepDiagram": true
@@ -315,15 +361,18 @@
       "t": "mistake",
       "wrong": {
         "en": "AI \"understands\" like a person.",
-        "ar": "الذكاء الاصطناعي «يفهم» كما يفهم الإنسان."
+        "ar": "الذكاء الاصطناعي «يفهم» كما يفهم الإنسان.",
+        "es": "La IA «entiende» como una persona."
       },
       "right": {
         "en": "It finds statistical patterns in its training data, and can be confidently wrong outside them.",
-        "ar": "إنه يجد أنماطاً إحصائية في بيانات تدريبه، وقد يخطئ بثقة خارجها."
+        "ar": "إنه يجد أنماطاً إحصائية في بيانات تدريبه، وقد يخطئ بثقة خارجها.",
+        "es": "Encuentra patrones estadísticos en sus datos de entrenamiento y fuera de ellos puede equivocarse con total seguridad."
       },
       "why": {
         "en": "Biased or limited data leads to biased predictions, so human judgement still matters.",
-        "ar": "البيانات المتحيزة أو المحدودة تقود إلى تنبؤات متحيزة، لذا يبقى الحكم البشري مهماً."
+        "ar": "البيانات المتحيزة أو المحدودة تقود إلى تنبؤات متحيزة، لذا يبقى الحكم البشري مهماً.",
+        "es": "Los datos sesgados o limitados llevan a predicciones sesgadas, así que el criterio humano sigue siendo importante."
       }
     },
     {
@@ -332,31 +381,37 @@
         {
           "title": {
             "en": "Medical imaging",
-            "ar": "التصوير الطبي"
+            "ar": "التصوير الطبي",
+            "es": "Imágenes médicas"
           },
           "text": {
             "en": "Models help doctors spot signs of disease in scans.",
-            "ar": "تساعد النماذج الأطباء على رصد علامات المرض في الصور الطبية."
+            "ar": "تساعد النماذج الأطباء على رصد علامات المرض في الصور الطبية.",
+            "es": "Los modelos ayudan al personal médico a detectar signos de enfermedad en las imágenes."
           }
         },
         {
           "title": {
             "en": "Language tools",
-            "ar": "أدوات اللغة"
+            "ar": "أدوات اللغة",
+            "es": "Herramientas de lenguaje"
           },
           "text": {
             "en": "Translation and chat assistants represent words as vectors and predict the next word with probabilities.",
-            "ar": "أدوات الترجمة والمحادثة تمثّل الكلمات متجهات وتتنبأ بالكلمة التالية بالاحتمالات."
+            "ar": "أدوات الترجمة والمحادثة تمثّل الكلمات متجهات وتتنبأ بالكلمة التالية بالاحتمالات.",
+            "es": "Los traductores y los asistentes de conversación representan las palabras como vectores y predicen la palabra siguiente con probabilidades."
           }
         },
         {
           "title": {
             "en": "Recommendations",
-            "ar": "التوصيات"
+            "ar": "التوصيات",
+            "es": "Recomendaciones"
           },
           "text": {
             "en": "Streaming and shopping sites match your vector of tastes with items.",
-            "ar": "مواقع البث والتسوق تطابق متجه ذوقك مع العناصر."
+            "ar": "مواقع البث والتسوق تطابق متجه ذوقك مع العناصر.",
+            "es": "Las plataformas de contenidos y las tiendas en línea comparan tu vector de gustos con sus artículos."
           }
         }
       ]
@@ -365,18 +420,21 @@
       "t": "h",
       "text": {
         "en": "Artificial intelligence",
-        "ar": "الذكاء الاصطناعي"
+        "ar": "الذكاء الاصطناعي",
+        "es": "Inteligencia artificial"
       },
       "searchText": {
         "en": "AI learns by adjusting numbers to make its errors smaller: calculus, matrices and probability at work.",
-        "ar": "يتعلّم الذكاء الاصطناعي بضبط الأعداد لتقليل أخطائه: التفاضل والمصفوفات والاحتمالات في العمل."
+        "ar": "يتعلّم الذكاء الاصطناعي بضبط الأعداد لتقليل أخطائه: التفاضل والمصفوفات والاحتمالات في العمل.",
+        "es": "La IA aprende ajustando números para reducir sus errores: cálculo, matrices y probabilidad en acción."
       }
     },
     {
       "t": "p",
       "text": {
         "en": "A program guesses house prices, checks how wrong it was, and nudges its numbers to be a little less wrong. After thousands of nudges it predicts well. Each nudge uses a **derivative**; the data is stored in **matrices**.",
-        "ar": "يخمّن برنامج أسعار المنازل، ثم يفحص مقدار خطئه، ويعدّل أعداده ليصبح أقل خطأً قليلاً. وبعد آلاف التعديلات يتنبأ جيداً. كل تعديل يستخدم **مشتقة**، والبيانات مخزنة في **مصفوفات**."
+        "ar": "يخمّن برنامج أسعار المنازل، ثم يفحص مقدار خطئه، ويعدّل أعداده ليصبح أقل خطأً قليلاً. وبعد آلاف التعديلات يتنبأ جيداً. كل تعديل يستخدم **مشتقة**، والبيانات مخزنة في **مصفوفات**.",
+        "es": "Un programa estima precios de casas, comprueba cuánto se equivocó y ajusta un poco sus números para equivocarse menos. Después de miles de ajustes predice bien. Cada ajuste usa una **derivada**; los datos se guardan en **matrices**."
       }
     },
     {
@@ -387,28 +445,32 @@
         {
           "label": {
             "en": "step 0",
-            "ar": "الخطوة ٠"
+            "ar": "الخطوة ٠",
+            "es": "paso 0"
           },
           "value": 100
         },
         {
           "label": {
             "en": "step 1",
-            "ar": "الخطوة ١"
+            "ar": "الخطوة ١",
+            "es": "paso 1"
           },
           "value": 45
         },
         {
           "label": {
             "en": "step 2",
-            "ar": "الخطوة ٢"
+            "ar": "الخطوة ٢",
+            "es": "paso 2"
           },
           "value": 15
         },
         {
           "label": {
             "en": "step 3",
-            "ar": "الخطوة ٣"
+            "ar": "الخطوة ٣",
+            "es": "paso 3"
           },
           "value": 5,
           "color": "#059669"
@@ -416,7 +478,8 @@
       ],
       "caption": {
         "en": "Error shrinking with each learning step.",
-        "ar": "الخطأ يتقلص مع كل خطوة تعلّم."
+        "ar": "الخطأ يتقلص مع كل خطوة تعلّم.",
+        "es": "El error se reduce en cada paso de aprendizaje."
       }
     },
     {
@@ -424,15 +487,18 @@
       "items": [
         {
           "en": "Vectors and matrices store and transform data.",
-          "ar": "المتجهات والمصفوفات تخزّن البيانات وتحوّلها."
+          "ar": "المتجهات والمصفوفات تخزّن البيانات وتحوّلها.",
+          "es": "Los vectores y las matrices guardan y transforman los datos."
         },
         {
           "en": "Gradient descent: move each number against the derivative of the error.",
-          "ar": "الانحدار التدريجي: حرّك كل عدد عكس اتجاه مشتقة الخطأ."
+          "ar": "الانحدار التدريجي: حرّك كل عدد عكس اتجاه مشتقة الخطأ.",
+          "es": "Descenso de gradiente: mueve cada número en contra de la derivada del error."
         },
         {
           "en": "Probability turns outputs into confidence (\"90% cat\").",
-          "ar": "الاحتمالات تحوّل المخرجات إلى درجة ثقة («قطة بنسبة ٩٠٪»)."
+          "ar": "الاحتمالات تحوّل المخرجات إلى درجة ثقة («قطة بنسبة ٩٠٪»).",
+          "es": "La probabilidad convierte las salidas en confianza («90% gato»)."
         }
       ]
     },
@@ -440,20 +506,24 @@
       "t": "example",
       "title": {
         "en": "Take a second gradient-descent step",
-        "ar": "خطوة ثانية في الانحدار التدريجي"
+        "ar": "خطوة ثانية في الانحدار التدريجي",
+        "es": "Da un segundo paso de descenso de gradiente"
       },
       "steps": [
         {
           "en": "Continue with $L(w)=(w−3)^2$, learning rate $0.1$, and the result of the first step, $w=0.6$.",
-          "ar": "نكمل باستخدام $L(w)=(w−3)^2$ ومعدل التعلّم $0.1$ ونتيجة الخطوة الأولى $w=0.6$."
+          "ar": "نكمل باستخدام $L(w)=(w−3)^2$ ومعدل التعلّم $0.1$ ونتيجة الخطوة الأولى $w=0.6$.",
+          "es": "Continúa con $L(w)=(w−3)^2$, tasa de aprendizaje $0.1$ y el resultado del primer paso, $w=0.6$."
         },
         {
           "en": "The new slope is $L′(0.6)=2(0.6−3)=−4.8$. The update gives $w=0.6−0.1×(−4.8)=1.08$.",
-          "ar": "الميل الجديد $L′(0.6)=2(0.6−3)=−4.8$. بعد التحديث يصبح $w=0.6−0.1×(−4.8)=1.08$."
+          "ar": "الميل الجديد $L′(0.6)=2(0.6−3)=−4.8$. بعد التحديث يصبح $w=0.6−0.1×(−4.8)=1.08$.",
+          "es": "La nueva pendiente es $L′(0.6)=2(0.6−3)=−4.8$. La actualización da $w=0.6−0.1×(−4.8)=1.08$."
         },
         {
           "en": "The first step moved $w$ by $0.6$ and the second by $0.48$. Near the minimum at 3, the slope is smaller in magnitude and the updates get shorter.",
-          "ar": "حرّكت الخطوة الأولى $w$ بمقدار $0.6$، والثانية بمقدار $0.48$. كلّما اقتربنا من القيمة المثلى ٣ صغر مقدار الميل وصغرت الخطوة."
+          "ar": "حرّكت الخطوة الأولى $w$ بمقدار $0.6$، والثانية بمقدار $0.48$. كلّما اقتربنا من القيمة المثلى ٣ صغر مقدار الميل وصغرت الخطوة.",
+          "es": "El primer paso movió $w$ en $0.6$ y el segundo, en $0.48$. Cerca del mínimo en 3, la pendiente tiene menor magnitud y las actualizaciones se acortan."
         }
       ],
       "stepDiagram": true
@@ -462,56 +532,66 @@
       "t": "mcq",
       "q": {
         "en": "In gradient descent, if the derivative of the loss with respect to $w$ is positive, $w$ should…",
-        "ar": "في الانحدار التدريجي، إذا كانت مشتقة الخسارة بالنسبة إلى $w$ موجبة، فيجب أن…"
+        "ar": "في الانحدار التدريجي، إذا كانت مشتقة الخسارة بالنسبة إلى $w$ موجبة، فيجب أن…",
+        "es": "En el descenso de gradiente, si la derivada de la pérdida respecto a $w$ es positiva, $w$ debería…"
       },
       "options": [
         {
           "en": "decrease",
-          "ar": "تنقص $w$"
+          "ar": "تنقص $w$",
+          "es": "disminuir"
         },
         {
           "en": "increase",
-          "ar": "تزيد $w$"
+          "ar": "تزيد $w$",
+          "es": "aumentar"
         },
         {
           "en": "stay the same",
-          "ar": "تبقى $w$ كما هي"
+          "ar": "تبقى $w$ كما هي",
+          "es": "quedarse igual"
         },
         {
           "en": "become zero",
-          "ar": "تصبح $w$ صفراً"
+          "ar": "تصبح $w$ صفراً",
+          "es": "pasar a ser cero"
         }
       ],
       "answer": 0,
       "explain": {
         "en": "A positive slope means the loss rises as $w$ rises, so move $w$ down.",
-        "ar": "الميل الموجب يعني أن الخسارة تزيد بزيادة $w$، لذا نحرك $w$ إلى الأسفل."
+        "ar": "الميل الموجب يعني أن الخسارة تزيد بزيادة $w$، لذا نحرك $w$ إلى الأسفل.",
+        "es": "Una pendiente positiva significa que la pérdida sube cuando sube $w$, así que baja $w$."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "With $L(w) = (w − 3)^2$, $w = 0.6$ and $η = 0.1$, what is the next $w$?",
-        "ar": "مع $L(w) = (w − 3)^2$ و $w = 0.6$ و $η = 0.1$، ما قيمة $w$ التالية؟"
+        "ar": "مع $L(w) = (w − 3)^2$ و $w = 0.6$ و $η = 0.1$، ما قيمة $w$ التالية؟",
+        "es": "Con $L(w) = (w − 3)^2$, $w = 0.6$ y $η = 0.1$, ¿cuál es el siguiente $w$?"
       },
       "answer": 1.08,
       "tol": 0.0001,
       "solution": {
         "en": "$L′(0.6) = −4.8$; $w = 0.6 + 0.48 = 1.08$.",
-        "ar": "$L′(0.6) = −4.8$؛ $w = 0.6 + 0.48 = 1.08$."
+        "ar": "$L′(0.6) = −4.8$؛ $w = 0.6 + 0.48 = 1.08$.",
+        "es": "$L′(0.6) = −4.8$; $w = 0.6 + 0.48 = 1.08$."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "A parameter is 2, the loss gradient is 3, and the learning rate is 0.2. Find the next parameter after one step of gradient descent.",
-        "ar": "قيمة المعلَمة ٢ وتدرّج الخطأ ٣ ومعدل التعلّم ٠٫٢. أوجد القيمة التالية بعد خطوة واحدة من الانحدار التدرّجي."
+        "ar": "قيمة المعلَمة ٢ وتدرّج الخطأ ٣ ومعدل التعلّم ٠٫٢. أوجد القيمة التالية بعد خطوة واحدة من الانحدار التدرّجي.",
+        "es": "Un parámetro vale 2, el gradiente de la pérdida es 3 y la tasa de aprendizaje es 0.2. Halla el siguiente parámetro tras un paso de descenso de gradiente."
       },
       "answer": 1.4,
       "tol": 0,
       "solution": {
         "en": "Subtract $0.2×3=0.6$ from 2.",
-        "ar": "اطرح $0.2×3=0.6$ من ٢."
+        "ar": "اطرح $0.2×3=0.6$ من ٢.",
+        "es": "Resta $0.2×3=0.6$ de 2."
       }
     },
     {
@@ -519,15 +599,18 @@
       "items": [
         {
           "en": "Data becomes vectors; models are functions with adjustable weights.",
-          "ar": "البيانات تصبح متجهات، والنماذج دوال بأوزان قابلة للضبط."
+          "ar": "البيانات تصبح متجهات، والنماذج دوال بأوزان قابلة للضبط.",
+          "es": "Los datos se convierten en vectores; los modelos son funciones con pesos ajustables."
         },
         {
           "en": "Learning = minimising a loss with derivatives (gradient descent).",
-          "ar": "التعلّم = تقليل الخسارة بالمشتقات (الانحدار التدريجي)."
+          "ar": "التعلّم = تقليل الخسارة بالمشتقات (الانحدار التدريجي).",
+          "es": "Aprender = minimizar una pérdida con derivadas (descenso de gradiente)."
         },
         {
           "en": "Linear algebra computes, probability expresses confidence.",
-          "ar": "الجبر الخطي يحسب، والاحتمالات تعبّر عن الثقة."
+          "ar": "الجبر الخطي يحسب، والاحتمالات تعبّر عن الثقة.",
+          "es": "El álgebra lineal calcula; la probabilidad expresa la confianza."
         }
       ]
     }
@@ -538,7 +621,8 @@
       "url": "https://www.3blue1brown.com/",
       "note": {
         "en": "visual explanation of how networks learn",
-        "ar": "شرح بصري لكيفية تعلم الشبكات"
+        "ar": "شرح بصري لكيفية تعلم الشبكات",
+        "es": "explicación visual de cómo aprenden las redes"
       }
     },
     {
@@ -546,7 +630,8 @@
       "url": "https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/",
       "note": {
         "en": "university course by Gilbert Strang",
-        "ar": "مقرر جامعي لجيلبرت سترانغ"
+        "ar": "مقرر جامعي لجيلبرت سترانغ",
+        "es": "curso universitario de Gilbert Strang"
       }
     },
     {
@@ -554,12 +639,14 @@
       "url": "https://openstax.org/books/calculus-volume-1/pages/4-7-applied-optimization-problems",
       "note": {
         "en": "the calculus of minimising",
-        "ar": "حساب التفاضل لإيجاد القيم الصغرى"
+        "ar": "حساب التفاضل لإيجاد القيم الصغرى",
+        "es": "el cálculo de la minimización"
       }
     }
   ],
   "definition": {
     "en": "In machine learning, a mathematical model adjusts parameters using data and a measure of error or performance.",
-    "ar": "في تعلّم الآلة، يضبط نموذج رياضي قيم معاملاته باستخدام البيانات ومقياس للخطأ أو الأداء."
+    "ar": "في تعلّم الآلة، يضبط نموذج رياضي قيم معاملاته باستخدام البيانات ومقياس للخطأ أو الأداء.",
+    "es": "En el aprendizaje automático, un modelo matemático ajusta parámetros con datos y una medida del error o del rendimiento."
   }
 }

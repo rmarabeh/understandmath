@@ -11,24 +11,29 @@
   ],
   "title": {
     "en": "Numerical integration: trapezoid and Simpson",
-    "ar": "التكامل العددي: شبه المنحرف وسمبسون"
+    "ar": "التكامل العددي: شبه المنحرف وسمبسون",
+    "es": "Integración numérica: trapecio y Simpson"
   },
   "question": {
     "en": "How do you find an area when you only have measurements, or a function with no antiderivative?",
-    "ar": "كيف تجد مساحة عندما لا تملك إلا قياسات، أو دالة ليس لها دالة أصلية معروفة؟"
+    "ar": "كيف تجد مساحة عندما لا تملك إلا قياسات، أو دالة ليس لها دالة أصلية معروفة؟",
+    "es": "¿Cómo hallas un área cuando solo tienes mediciones, o una función sin antiderivada?"
   },
   "objectives": [
     {
       "en": "Estimate an integral with the midpoint and trapezoid rules.",
-      "ar": "تقدير التكامل بقاعدتي النقطة الوسطى وشبه المنحرف."
+      "ar": "تقدير التكامل بقاعدتي النقطة الوسطى وشبه المنحرف.",
+      "es": "Estimar una integral con las reglas del punto medio y del trapecio."
     },
     {
       "en": "Use Simpson's rule with parabolas.",
-      "ar": "استخدام قاعدة سمبسون بالقطوع المكافئة."
+      "ar": "استخدام قاعدة سمبسون بالقطوع المكافئة.",
+      "es": "Usar la regla de Simpson con parábolas."
     },
     {
       "en": "Compare the errors and how they shrink as strips get thinner.",
-      "ar": "مقارنة الأخطاء وكيف تصغر كلما رقّت الشرائح."
+      "ar": "مقارنة الأخطاء وكيف تصغر كلما رقّت الشرائح.",
+      "es": "Comparar los errores y cómo se reducen al estrechar las franjas."
     }
   ],
   "blocks": [
@@ -36,18 +41,21 @@
       "t": "h",
       "text": {
         "en": "Start with a real situation",
-        "ar": "لنبدأ بموقف من الواقع"
+        "ar": "لنبدأ بموقف من الواقع",
+        "es": "Empieza con una situación real"
       }
     },
     {
       "t": "model",
       "title": {
         "en": "How much water is in the pool?",
-        "ar": "كم ماء في المسبح؟"
+        "ar": "كم ماء في المسبح؟",
+        "es": "¿Cuánta agua hay en la piscina?"
       },
       "text": {
         "en": "A pool is 10 m long and 4 m wide, but its bottom slopes and curves. A lifeguard measures the depth every 2.5 m along its length. There is no formula for the shape, only measurements. How can we estimate the volume of water?",
-        "ar": "طول مسبح ١٠ م وعرضه ٤ م، لكن قاعه منحدر ومنحنٍ. يقيس المنقذ العمق كل ٢٫٥ م على طوله. لا توجد صيغة للشكل، بل قياسات فقط. كيف نقدّر حجم الماء؟"
+        "ar": "طول مسبح ١٠ م وعرضه ٤ م، لكن قاعه منحدر ومنحنٍ. يقيس المنقذ العمق كل ٢٫٥ م على طوله. لا توجد صيغة للشكل، بل قياسات فقط. كيف نقدّر حجم الماء؟",
+        "es": "Una piscina mide 10 m de largo y 4 m de ancho, pero su fondo es inclinado y curvo. Un socorrista mide la profundidad cada 2.5 m a lo largo. No hay fórmula para la forma, solo mediciones. ¿Cómo podemos estimar el volumen de agua?"
       }
     },
     {
@@ -58,7 +66,8 @@
           "icon": "🏊",
           "label": {
             "en": "Pool dimensions",
-            "ar": "أبعاد المسبح"
+            "ar": "أبعاد المسبح",
+            "es": "Dimensiones de la piscina"
           },
           "value": "10 × 4 m"
         },
@@ -66,7 +75,8 @@
           "icon": "📏",
           "label": {
             "en": "Measure depth every",
-            "ar": "قِس العمق كل"
+            "ar": "قِس العمق كل",
+            "es": "Mide la profundidad cada"
           },
           "value": "2.5 m"
         },
@@ -74,14 +84,16 @@
           "icon": "💧",
           "label": {
             "en": "Estimate total volume",
-            "ar": "قدّر الحجم الكلّي"
+            "ar": "قدّر الحجم الكلّي",
+            "es": "Estima el volumen total"
           },
           "value": "? m³"
         }
       ],
       "caption": {
         "en": "Pool dimensions (10 × 4 m), Measure depth every (2.5 m), Estimate total volume (? m³).",
-        "ar": "أبعاد المسبح (10 × 4 m)، قِس العمق كل (2.5 m)، قدّر الحجم الكلّي (? m³)."
+        "ar": "أبعاد المسبح (10 × 4 m)، قِس العمق كل (2.5 m)، قدّر الحجم الكلّي (? m³).",
+        "es": "Dimensiones de la piscina (10 × 4 m), Mide la profundidad cada (2.5 m), Estima el volumen total (? m³)."
       }
     },
     {
@@ -93,7 +105,8 @@
       "head": [
         {
           "en": "Distance (m)",
-          "ar": "المسافة (م)"
+          "ar": "المسافة (م)",
+          "es": "Distancia (m)"
         },
         "0",
         "2.5",
@@ -105,7 +118,8 @@
         [
           {
             "en": "Depth (m)",
-            "ar": "العمق (م)"
+            "ar": "العمق (م)",
+            "es": "Profundidad (m)"
           },
           "1.0",
           "1.4",
@@ -116,28 +130,32 @@
       ],
       "caption": {
         "en": "Five measurements of the depth along the pool.",
-        "ar": "خمسة قياسات للعمق على طول المسبح."
+        "ar": "خمسة قياسات للعمق على طول المسبح.",
+        "es": "Cinco mediciones de la profundidad a lo largo de la piscina."
       }
     },
     {
       "t": "p",
       "text": {
         "en": "Join neighbouring measurements with straight lines: each strip becomes a **trapezoid** whose area is width × average of the two depths. Side area $≈ 2.5 × ([[1.0 + 1.4|2]] + [[1.4 + 2.0|2]] + [[2.0 + 2.6|2]] + [[2.6 + 2.8|2]]) = 2.5 × 7.9 = 19.75$ m², so the volume is about $19.75 × 4 = 79$ m³. This is the **trapezoid rule**.",
-        "ar": "صِل كل قياسين متجاورين بخط مستقيم: فتصبح كل شريحة **شبه منحرف** مساحته العرض × متوسط العمقين. مساحة المقطع الجانبي $≈ 2.5 × ([[1.0 + 1.4|2]] + [[1.4 + 2.0|2]] + [[2.0 + 2.6|2]] + [[2.6 + 2.8|2]]) = 2.5 × 7.9 = 19.75$ م²، لذا فالحجم نحو $19.75 × 4 = 79$ م³. وهذه **قاعدة شبه المنحرف**."
+        "ar": "صِل كل قياسين متجاورين بخط مستقيم: فتصبح كل شريحة **شبه منحرف** مساحته العرض × متوسط العمقين. مساحة المقطع الجانبي $≈ 2.5 × ([[1.0 + 1.4|2]] + [[1.4 + 2.0|2]] + [[2.0 + 2.6|2]] + [[2.6 + 2.8|2]]) = 2.5 × 7.9 = 19.75$ م²، لذا فالحجم نحو $19.75 × 4 = 79$ م³. وهذه **قاعدة شبه المنحرف**.",
+        "es": "Une las mediciones vecinas con segmentos: cada franja se convierte en un **trapecio** cuya área es ancho × promedio de las dos profundidades. Área lateral $≈ 2.5 × ([[1.0 + 1.4|2]] + [[1.4 + 2.0|2]] + [[2.0 + 2.6|2]] + [[2.6 + 2.8|2]]) = 2.5 × 7.9 = 19.75$ m², así que el volumen es de unos $19.75 × 4 = 79$ m³. Esta es la **regla del trapecio**."
       }
     },
     {
       "t": "key",
       "text": {
         "en": "Cut the area into thin strips, approximate each strip by a simple shape, add them up.",
-        "ar": "قسّم المساحة إلى شرائح رفيعة، وقرّب كل شريحة بشكل بسيط، ثم اجمعها."
+        "ar": "قسّم المساحة إلى شرائح رفيعة، وقرّب كل شريحة بشكل بسيط، ثم اجمعها.",
+        "es": "Corta el área en franjas finas, aproxima cada franja con una figura sencilla y súmalas."
       }
     },
     {
       "t": "def",
       "text": {
         "en": "With $n$ strips of width $h = [[b − a|n]]$ and points $x_0, x_1, …, x_n$: **Trapezoid** $T = [[h|2]](f_0 + 2f_1 + ⋯ + 2f_{n−1} + f_n)$. **Simpson** ($n$ even) $S = [[h|3]](f_0 + 4f_1 + 2f_2 + 4f_3 + ⋯ + 4f_{n−1} + f_n)$.",
-        "ar": "مع $n$ من الشرائح عرض كل منها $h = [[b − a|n]]$ والنقاط $x_0, x_1, …, x_n$: **شبه المنحرف** $T = [[h|2]](f_0 + 2f_1 + ⋯ + 2f_{n−1} + f_n)$. **سمبسون** ($n$ زوجي) $S = [[h|3]](f_0 + 4f_1 + 2f_2 + 4f_3 + ⋯ + 4f_{n−1} + f_n)$."
+        "ar": "مع $n$ من الشرائح عرض كل منها $h = [[b − a|n]]$ والنقاط $x_0, x_1, …, x_n$: **شبه المنحرف** $T = [[h|2]](f_0 + 2f_1 + ⋯ + 2f_{n−1} + f_n)$. **سمبسون** ($n$ زوجي) $S = [[h|3]](f_0 + 4f_1 + 2f_2 + 4f_3 + ⋯ + 4f_{n−1} + f_n)$.",
+        "es": "Con $n$ franjas de ancho $h = [[b − a|n]]$ y puntos $x_0, x_1, …, x_n$: **Trapecio** $T = [[h|2]](f_0 + 2f_1 + ⋯ + 2f_{n−1} + f_n)$. **Simpson** ($n$ par) $S = [[h|3]](f_0 + 4f_1 + 2f_2 + 4f_3 + ⋯ + 4f_{n−1} + f_n)$."
       }
     },
     {
@@ -170,7 +188,8 @@
       },
       "caption": {
         "en": "The exact area under $\\sin x$ from 0 to π is 2; numerical methods estimate it by adding up simple shapes.",
-        "ar": "المساحة الدقيقة تحت $\\sin x$ من 0 إلى π تساوي 2، والطرق العددية تقدّرها بجمع أشكال بسيطة."
+        "ar": "المساحة الدقيقة تحت $\\sin x$ من 0 إلى π تساوي 2، والطرق العددية تقدّرها بجمع أشكال بسيطة.",
+        "es": "El área exacta bajo $\\sin x$ de 0 a π es 2; los métodos numéricos la estiman sumando figuras sencillas."
       }
     },
     {
@@ -181,7 +200,8 @@
       "t": "why",
       "text": {
         "en": "Trapezoids replace the curve by straight segments, so they miss the bend; doubling the number of strips cuts the error to about a quarter. Simpson's rule fits a **parabola** through every three points, which follows the bend much better; doubling the strips cuts its error to about a sixteenth.",
-        "ar": "أشباه المنحرف تستبدل المنحنى بقطع مستقيمة، فتفوّت الانحناء؛ ومضاعفة عدد الشرائح تقلّص الخطأ إلى نحو الربع. أما قاعدة سمبسون فترسم **قطعاً مكافئاً** عبر كل ثلاث نقاط، فتتبع الانحناء أفضل بكثير؛ ومضاعفة الشرائح تقلّص خطأها إلى نحو جزء من ستة عشر."
+        "ar": "أشباه المنحرف تستبدل المنحنى بقطع مستقيمة، فتفوّت الانحناء؛ ومضاعفة عدد الشرائح تقلّص الخطأ إلى نحو الربع. أما قاعدة سمبسون فترسم **قطعاً مكافئاً** عبر كل ثلاث نقاط، فتتبع الانحناء أفضل بكثير؛ ومضاعفة الشرائح تقلّص خطأها إلى نحو جزء من ستة عشر.",
+        "es": "Los trapecios sustituyen la curva por segmentos rectos, así que no siguen su curvatura; duplicar el número de franjas reduce el error a aproximadamente un cuarto. La regla de Simpson ajusta una **parábola** por cada tres puntos, que sigue mucho mejor la curvatura; duplicar las franjas reduce su error a aproximadamente un dieciseisavo."
       }
     },
     {
@@ -189,22 +209,26 @@
       "head": [
         {
           "en": "Method (n = 4)",
-          "ar": "الطريقة (n = 4)"
+          "ar": "الطريقة (n = 4)",
+          "es": "Método (n = 4)"
         },
         {
           "en": "Estimate of $∫_0^π \\sin x\\,dx$",
-          "ar": "تقدير $∫_0^π \\sin x\\,dx$"
+          "ar": "تقدير $∫_0^π \\sin x\\,dx$",
+          "es": "Estimación de $∫_0^π \\sin x\\,dx$"
         },
         {
           "en": "Error",
-          "ar": "الخطأ"
+          "ar": "الخطأ",
+          "es": "Error"
         }
       ],
       "rows": [
         [
           {
             "en": "Midpoint",
-            "ar": "النقطة الوسطى"
+            "ar": "النقطة الوسطى",
+            "es": "Punto medio"
           },
           "2.0523",
           "+0.052"
@@ -212,7 +236,8 @@
         [
           {
             "en": "Trapezoid",
-            "ar": "شبه المنحرف"
+            "ar": "شبه المنحرف",
+            "es": "Trapecio"
           },
           "1.8961",
           "−0.104"
@@ -225,39 +250,46 @@
       ],
       "caption": {
         "en": "Exact value 2. With the same 4 strips, Simpson is about 20 times more accurate.",
-        "ar": "القيمة الدقيقة ٢. وبالشرائح الأربع نفسها تكون قاعدة سمبسون أدق بنحو ٢٠ مرة."
+        "ar": "القيمة الدقيقة ٢. وبالشرائح الأربع نفسها تكون قاعدة سمبسون أدق بنحو ٢٠ مرة.",
+        "es": "Valor exacto: 2. Con las mismas 4 franjas, Simpson es unas 20 veces más preciso."
       }
     },
     {
       "t": "example",
       "title": {
         "en": "Simpson for the pool",
-        "ar": "سمبسون للمسبح"
+        "ar": "سمبسون للمسبح",
+        "es": "Simpson para la piscina"
       },
       "steps": [
         {
           "en": "The four intervals have equal length $h=2.5$ m. Four is even, so Simpson’s rule applies.",
-          "ar": "الفواصل الأربعة متساوية وطول كل منها $h=2.5$ م. والعدد ٤ زوجي، لذا يمكن استخدام قاعدة سمبسون."
+          "ar": "الفواصل الأربعة متساوية وطول كل منها $h=2.5$ م. والعدد ٤ زوجي، لذا يمكن استخدام قاعدة سمبسون.",
+          "es": "Los cuatro intervalos tienen la misma longitud, $h=2.5$ m. Cuatro es par, así que se aplica la regla de Simpson."
         },
         {
           "en": "Apply the weights $1,4,2,4,1$ to the depths. The weighted sum is $1.0+4×1.4+2×2.0+4×2.6+2.8=23.8$.",
-          "ar": "نضرب الأعماق في الأوزان $1,4,2,4,1$. مجموعها الموزون $1.0+4×1.4+2×2.0+4×2.6+2.8=23.8$."
+          "ar": "نضرب الأعماق في الأوزان $1,4,2,4,1$. مجموعها الموزون $1.0+4×1.4+2×2.0+4×2.6+2.8=23.8$.",
+          "es": "Aplica los pesos $1,4,2,4,1$ a las profundidades. La suma ponderada es $1.0+4×1.4+2×2.0+4×2.6+2.8=23.8$."
         },
         {
           "en": "Multiply by $[[2.5|3]]$ to estimate the side cross-section at $19.83$ m². Multiply by the constant width of 4 m to get approximately $79.3$ m³.",
-          "ar": "نضرب المجموع في $[[2.5|3]]$ فتبلغ مساحة المقطع الجانبي نحو $19.83$ م². ثم نضربها في العرض الثابت، ٤ م، فيكون الحجم نحو $79.3$ م³."
+          "ar": "نضرب المجموع في $[[2.5|3]]$ فتبلغ مساحة المقطع الجانبي نحو $19.83$ م². ثم نضربها في العرض الثابت، ٤ م، فيكون الحجم نحو $79.3$ م³.",
+          "es": "Multiplica por $[[2.5|3]]$ para estimar la sección lateral en $19.83$ m². Multiplica por el ancho constante de 4 m para obtener aproximadamente $79.3$ m³."
         }
       ],
       "stepDiagram": true,
       "intro": {
         "en": "A pool is 10 m long and 4 m wide. Its depth was measured every 2.5 m along its length. Estimate the volume.",
-        "ar": "طول المسبح ١٠ م وعرضه ٤ م. قيس عمق الماء كل ٢٫٥ م على امتداد طوله. قدّر حجم الماء."
+        "ar": "طول المسبح ١٠ م وعرضه ٤ م. قيس عمق الماء كل ٢٫٥ م على امتداد طوله. قدّر حجم الماء.",
+        "es": "Una piscina mide 10 m de largo y 4 m de ancho. Se midió su profundidad cada 2.5 m a lo largo. Estima el volumen."
       },
       "table": {
         "head": [
           {
             "en": "Distance (m)",
-            "ar": "المسافة (م)"
+            "ar": "المسافة (م)",
+            "es": "Distancia (m)"
           },
           "0",
           "2.5",
@@ -269,7 +301,8 @@
           [
             {
               "en": "Depth (m)",
-              "ar": "العمق (م)"
+              "ar": "العمق (م)",
+              "es": "Profundidad (m)"
             },
             "1.0",
             "1.4",
@@ -284,15 +317,18 @@
       "t": "mistake",
       "wrong": {
         "en": "Using Simpson's rule with an odd number of strips.",
-        "ar": "استخدام قاعدة سمبسون بعدد فردي من الشرائح."
+        "ar": "استخدام قاعدة سمبسون بعدد فردي من الشرائح.",
+        "es": "Usar la regla de Simpson con un número impar de franjas."
       },
       "right": {
         "en": "Simpson's rule needs an **even** number of strips (pairs for each parabola).",
-        "ar": "قاعدة سمبسون تحتاج إلى عدد **زوجي** من الشرائح (زوج لكل قطع مكافئ)."
+        "ar": "قاعدة سمبسون تحتاج إلى عدد **زوجي** من الشرائح (زوج لكل قطع مكافئ).",
+        "es": "La regla de Simpson necesita un número **par** de franjas (dos por cada parábola)."
       },
       "why": {
         "en": "Each parabola uses 3 points, which span 2 strips.",
-        "ar": "كل قطع مكافئ يستخدم ٣ نقاط تغطي شريحتين."
+        "ar": "كل قطع مكافئ يستخدم ٣ نقاط تغطي شريحتين.",
+        "es": "Cada parábola usa 3 puntos, que abarcan 2 franjas."
       }
     },
     {
@@ -301,31 +337,37 @@
         {
           "title": {
             "en": "Surveying and shipbuilding",
-            "ar": "المساحة وبناء السفن"
+            "ar": "المساحة وبناء السفن",
+            "es": "Topografía y construcción naval"
           },
           "text": {
             "en": "Areas of land plots and volumes of hulls are computed from measurements with Simpson's rule.",
-            "ar": "تُحسب مساحات الأراضي وأحجام هياكل السفن من القياسات بقاعدة سمبسون."
+            "ar": "تُحسب مساحات الأراضي وأحجام هياكل السفن من القياسات بقاعدة سمبسون.",
+            "es": "Las áreas de terrenos y los volúmenes de cascos se calculan a partir de mediciones con la regla de Simpson."
           }
         },
         {
           "title": {
             "en": "Medicine",
-            "ar": "الطب"
+            "ar": "الطب",
+            "es": "Medicina"
           },
           "text": {
             "en": "The total amount of a drug absorbed is the area under a concentration–time curve measured at intervals.",
-            "ar": "الكمية الكلية الممتصة من الدواء هي المساحة تحت منحنى التركيز–الزمن المقيس على فترات."
+            "ar": "الكمية الكلية الممتصة من الدواء هي المساحة تحت منحنى التركيز–الزمن المقيس على فترات.",
+            "es": "La cantidad total de un medicamento que se absorbe es el área bajo una curva concentración–tiempo medida a intervalos."
           }
         },
         {
           "title": {
             "en": "Statistics",
-            "ar": "الإحصاء"
+            "ar": "الإحصاء",
+            "es": "Estadística"
           },
           "text": {
             "en": "Areas under the normal curve have no simple formula and are computed numerically.",
-            "ar": "المساحات تحت المنحنى الطبيعي ليس لها صيغة بسيطة، وتُحسب عددياً."
+            "ar": "المساحات تحت المنحنى الطبيعي ليس لها صيغة بسيطة، وتُحسب عددياً.",
+            "es": "Las áreas bajo la curva normal no tienen una fórmula sencilla y se calculan numéricamente."
           }
         }
       ]
@@ -335,63 +377,74 @@
       "evidence": "documented",
       "text": {
         "en": "Thomas Simpson popularised the rule in 1743, though it had been used earlier by Bonaventura Cavalieri and James Gregory. Johannes Kepler used a similar rule in 1615 to estimate the volumes of wine barrels.",
-        "ar": "نشر توماس سمبسون القاعدة عام ١٧٤٣، وإن كان بونافنتورا كافالييري وجيمس غريغوري قد استخدماها قبله. واستخدم يوهانس كبلر قاعدة مشابهة عام ١٦١٥ لتقدير أحجام براميل النبيذ."
+        "ar": "نشر توماس سمبسون القاعدة عام ١٧٤٣، وإن كان بونافنتورا كافالييري وجيمس غريغوري قد استخدماها قبله. واستخدم يوهانس كبلر قاعدة مشابهة عام ١٦١٥ لتقدير أحجام براميل النبيذ.",
+        "es": "Thomas Simpson popularizó la regla en 1743, aunque Bonaventura Cavalieri y James Gregory la habían usado antes. Johannes Kepler usó una regla parecida en 1615 para estimar el volumen de barriles de vino."
       }
     },
     {
       "t": "mcq",
       "q": {
         "en": "Which rule fits parabolas through the data points?",
-        "ar": "أي قاعدة ترسم قطوعاً مكافئة عبر نقاط البيانات؟"
+        "ar": "أي قاعدة ترسم قطوعاً مكافئة عبر نقاط البيانات؟",
+        "es": "¿Qué regla ajusta parábolas a los puntos de los datos?"
       },
       "options": [
         {
           "en": "Simpson's rule",
-          "ar": "قاعدة سمبسون"
+          "ar": "قاعدة سمبسون",
+          "es": "La regla de Simpson"
         },
         {
           "en": "Trapezoid rule",
-          "ar": "قاعدة شبه المنحرف"
+          "ar": "قاعدة شبه المنحرف",
+          "es": "La regla del trapecio"
         },
         {
           "en": "Midpoint rule",
-          "ar": "قاعدة النقطة الوسطى"
+          "ar": "قاعدة النقطة الوسطى",
+          "es": "La regla del punto medio"
         },
         {
           "en": "Bisection",
-          "ar": "التنصيف"
+          "ar": "التنصيف",
+          "es": "La bisección"
         }
       ],
       "answer": 0,
       "explain": {
         "en": "Simpson uses a parabola through each set of 3 points.",
-        "ar": "قاعدة سمبسون تستخدم قطعاً مكافئاً عبر كل ثلاث نقاط."
+        "ar": "قاعدة سمبسون تستخدم قطعاً مكافئاً عبر كل ثلاث نقاط.",
+        "es": "Simpson usa una parábola por cada grupo de 3 puntos."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "Use the trapezoid rule with one strip for $∫_0^2 x^2\\,dx$.",
-        "ar": "استخدم قاعدة شبه المنحرف بشريحة واحدة لـ $∫_0^2 x^2\\,dx$."
+        "ar": "استخدم قاعدة شبه المنحرف بشريحة واحدة لـ $∫_0^2 x^2\\,dx$.",
+        "es": "Usa la regla del trapecio con una franja para $∫_0^2 x^2\\,dx$."
       },
       "answer": 4,
       "tol": 0,
       "solution": {
         "en": "$[[2|2]](0 + 4) = 4$ (exact $[[8|3]] ≈ 2.67$: one strip is a poor estimate).",
-        "ar": "$[[2|2]](0 + 4) = 4$ (الدقيقة $[[8|3]] ≈ 2.67$: شريحة واحدة تقدير ضعيف)."
+        "ar": "$[[2|2]](0 + 4) = 4$ (الدقيقة $[[8|3]] ≈ 2.67$: شريحة واحدة تقدير ضعيف).",
+        "es": "$[[2|2]](0 + 4) = 4$ (exacto $[[8|3]] ≈ 2.67$: una sola franja da una mala estimación)."
       }
     },
     {
       "t": "num",
       "q": {
         "en": "A linear rate rises from 1 to 3 over 4 time units. Find the area of its trapezoid.",
-        "ar": "يزداد معدّل خطيّ من ١ إلى ٣ خلال ٤ وحدات زمنية. أوجد مساحة شبه المنحرف."
+        "ar": "يزداد معدّل خطيّ من ١ إلى ٣ خلال ٤ وحدات زمنية. أوجد مساحة شبه المنحرف.",
+        "es": "Una tasa lineal sube de 1 a 3 en 4 unidades de tiempo. Halla el área de su trapecio."
       },
       "answer": 8,
       "tol": 0,
       "solution": {
         "en": "Average the endpoint heights and multiply by 4 to get 8.",
-        "ar": "احسب متوسط ارتفاعَي الطرفين واضرب في ٤ لتحصل على ٨."
+        "ar": "احسب متوسط ارتفاعَي الطرفين واضرب في ٤ لتحصل على ٨.",
+        "es": "Promedia las alturas de los extremos y multiplica por 4 para obtener 8."
       }
     },
     {
@@ -399,15 +452,18 @@
       "items": [
         {
           "en": "Numerical integration adds up simple shapes over thin strips.",
-          "ar": "التكامل العددي يجمع أشكالاً بسيطة على شرائح رفيعة."
+          "ar": "التكامل العددي يجمع أشكالاً بسيطة على شرائح رفيعة.",
+          "es": "La integración numérica suma figuras sencillas sobre franjas finas."
         },
         {
           "en": "Trapezoid: straight tops. Simpson: parabolic tops, far more accurate.",
-          "ar": "شبه المنحرف: قمم مستقيمة. سمبسون: قمم مكافئة، أدق بكثير."
+          "ar": "شبه المنحرف: قمم مستقيمة. سمبسون: قمم مكافئة، أدق بكثير.",
+          "es": "Trapecio: bordes superiores rectos. Simpson: bordes parabólicos, mucho más preciso."
         },
         {
           "en": "Works with measured data and with functions that have no antiderivative.",
-          "ar": "تعمل مع البيانات المقيسة ومع الدوال التي ليس لها دالة أصلية."
+          "ar": "تعمل مع البيانات المقيسة ومع الدوال التي ليس لها دالة أصلية.",
+          "es": "Funciona con datos medidos y con funciones que no tienen antiderivada."
         }
       ]
     }
@@ -418,7 +474,8 @@
       "url": "https://www.geogebra.org/m/dhyaznAc",
       "note": {
         "en": "compare the two rules side by side",
-        "ar": "قارن القاعدتين جنباً إلى جنب"
+        "ar": "قارن القاعدتين جنباً إلى جنب",
+        "es": "compara las dos reglas lado a lado"
       }
     },
     {
@@ -426,7 +483,8 @@
       "url": "https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration",
       "note": {
         "en": "midpoint, trapezoid and Simpson rules with error bounds",
-        "ar": "قواعد النقطة الوسطى وشبه المنحرف وسمبسون مع حدود الخطأ"
+        "ar": "قواعد النقطة الوسطى وشبه المنحرف وسمبسون مع حدود الخطأ",
+        "es": "reglas del punto medio, del trapecio y de Simpson con cotas de error"
       }
     },
     {
@@ -434,12 +492,14 @@
       "url": "https://mathinsight.org/",
       "note": {
         "en": "interactive calculus applets",
-        "ar": "تطبيقات تفاعلية في التفاضل"
+        "ar": "تطبيقات تفاعلية في التفاضل",
+        "es": "applets interactivos de cálculo"
       }
     }
   ],
   "definition": {
     "en": "Numerical integration approximates an integral by adding contributions from small pieces, such as rectangles or trapezoids.",
-    "ar": "التكامل العددي يقرّب قيمة التكامل بجمع مساهمات أجزاء صغيرة، مثل المستطيلات أو أشباه المنحرفات."
+    "ar": "التكامل العددي يقرّب قيمة التكامل بجمع مساهمات أجزاء صغيرة، مثل المستطيلات أو أشباه المنحرفات.",
+    "es": "La integración numérica aproxima una integral sumando las aportaciones de piezas pequeñas, como rectángulos o trapecios."
   }
 }
