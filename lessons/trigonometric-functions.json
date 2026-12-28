@@ -204,6 +204,70 @@
       }
     },
     {
+      "t": "widget",
+      "w": "unitCoordinates"
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Read $\\sin 150°$ and $\\cos 150°$ from the unit circle",
+        "ar": "اقرأ $\\sin 150°$ و$\\cos 150°$ من دائرة الوحدة"
+      },
+      "steps": [
+        {
+          "en": "150° is 30° short of a half turn, so its point is the mirror image of the 30° point across the $y$ axis.",
+          "ar": "تنقص الزاوية $150°$ عن نصف الدورة بمقدار $30°$، لذا فنقطتها صورة نقطة $30°$ بالانعكاس في محور $y$."
+        },
+        {
+          "en": "The 30° point is $([[√3|2]], [[1|2]])$. The reflection changes the sign of $x$ only, giving $(−[[√3|2]], [[1|2]])$.",
+          "ar": "نقطة $30°$ هي $([[√3|2]], [[1|2]])$. يغيّر الانعكاس إشارة $x$ وحدها، فنحصل على $(−[[√3|2]], [[1|2]])$."
+        },
+        {
+          "en": "The radius is 1, so $\\cos 150° = x = −[[√3|2]] ≈ −0.866$ and $\\sin 150° = y = [[1|2]] = 0.5$.",
+          "ar": "نصف القطر ١، إذن $\\cos 150° = x = −[[√3|2]] ≈ −0.866$ و$\\sin 150° = y = [[1|2]] = 0.5$."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "When the radius is not 1",
+        "ar": "عندما لا يكون نصف القطر ١"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "On a circle of radius $r$, the point at angle $θ$ is $(x, y) = (r \\cos θ, r \\sin θ)$. Divide both coordinates by $r$ to return to the unit circle. This gives $\\sin θ = [[y|r]]$, $\\cos θ = [[x|r]]$ and, when $x ≠ 0$, $\\tan θ = [[y|x]]$.",
+        "ar": "على دائرة نصف قطرها $r$ تكون النقطة عند الزاوية $θ$ هي $(x, y) = (r \\cos θ, r \\sin θ)$. اقسم الإحداثيين على $r$ لتعود إلى دائرة الوحدة، فتحصل على $\\sin θ = [[y|r]]$ و$\\cos θ = [[x|r]]$، و$\\tan θ = [[y|x]]$ عندما $x ≠ 0$."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "radiusRatios"
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Find the ratios from the point $(−6, 8)$",
+        "ar": "أوجد النسب من النقطة $(−6, 8)$"
+      },
+      "steps": [
+        {
+          "en": "Find the radius first: $r = √(x² + y²) = √(36 + 64) = 10$.",
+          "ar": "أوجد نصف القطر أولاً: $r = √(x² + y²) = √(36 + 64) = 10$."
+        },
+        {
+          "en": "$\\sin θ = [[y|r]] = [[8|10]] = 0.8$ and $\\cos θ = [[x|r]] = [[−6|10]] = −0.6$.",
+          "ar": "$\\sin θ = [[y|r]] = [[8|10]] = 0.8$ و$\\cos θ = [[x|r]] = [[−6|10]] = −0.6$."
+        },
+        {
+          "en": "$\\tan θ = [[y|x]] = [[8|−6]] = −[[4|3]]$. The point is up and to the left, so sine is positive and cosine is negative.",
+          "ar": "$\\tan θ = [[y|x]] = [[8|−6]] = −[[4|3]]$. تقع النقطة فوق المركز وإلى يساره، لذا فالجيب موجب وجيب التمام سالب."
+        }
+      ]
+    },
+    {
       "t": "h",
       "text": {
         "en": "A real situation. Height on a Ferris wheel",
@@ -337,8 +401,7 @@
     },
     {
       "t": "widget",
-      "w": "unitcircle",
-      "standardAngles": true
+      "w": "unitcircle"
     },
     {
       "t": "visual",
@@ -564,6 +627,10 @@
         {
           "en": "$(\\cos θ, \\sin θ)$ is the point on the unit circle at angle $θ$.",
           "ar": "$(\\cos θ, \\sin θ)$ هي النقطة على دائرة الوحدة عند الزاوية $θ$."
+        },
+        {
+          "en": "On a circle of radius $r$, $\\sin θ = [[y|r]]$ and $\\cos θ = [[x|r]]$. When $r = 1$ these are the coordinates themselves.",
+          "ar": "على دائرة نصف قطرها $r$ يكون $\\sin θ = [[y|r]]$ و$\\cos θ = [[x|r]]$. وعندما $r = 1$ تساوي النسبتان الإحداثيين نفسيهما."
         },
         {
           "en": "$\\sin²θ + \\cos²θ = 1$ comes from dividing the Pythagorean equation by the square of the hypotenuse.",

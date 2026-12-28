@@ -35,12 +35,14 @@
   --predict-bg:#f0fdfa;--predict-line:#99f6e4;--predict-ink:#115e59;
   --shadow:0 4px 18px #1e293b0a;
   --trig-opposite:#1d4ed8;--trig-adjacent:#087f66;
+  --known-0:#be185d;--known-30:#0f766e;--known-45:#1d4ed8;--known-60:#b45309;--known-90:#7c3aed;
   --teal:#0d9488;--amber:#f59e0b;--purple:#9333ea;--blue:#2563eb;
   --font-en:Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
   --font-ar:"Noto Sans Arabic",Cairo,Tajawal,"Segoe UI",Tahoma,Arial,sans-serif;
 }
 html[data-theme=dark]{
   --trig-opposite:#93c5fd;--trig-adjacent:#5eead4;
+  --known-0:#f9a8d4;--known-30:#5eead4;--known-45:#93c5fd;--known-60:#fbbf24;--known-90:#c4b5fd;
   --primary:#818cf8;--primary-text:#a5b4fc;--btn:#4f46e5;--btn-ink:#fff;
   --ink:#e6e9f4;--muted:#a3adc2;--bg:#0b1020;--card:#121a2f;--line:#26304a;--soft:#1c2440;
   --header:#0b1020eb;--hero:linear-gradient(120deg,#1e1b4b,#042f2e);
@@ -751,7 +753,7 @@ const I18N = {
     'wl.none': 'No solution: with a = 0 the left side is always {b}, which never equals {c}.', 'wl.all': 'With a = 0 and b = c, every number x is a solution.',
     'wl.graph': 'Graph: the line y = ax + b meets the horizontal line y = c at the solution.', 'wl.aria': 'Graph of y = {a}x + {b} and y = {c}',
     'wu.title': 'From a circle to a wave', 'wu.angle': 'Angle θ', 'wu.play': '▶ Play', 'wu.pause': '❚❚ Pause', 'wu.restart': '↺ Restart', 'wu.speed': 'Speed',
-    'wu.markers': 'The same angle has the same colour and height on both graphs. Choose a marked angle to compare the points.',
+    'wu.markers': 'Each known angle shows its exact sine on the wave. Angles with the same colour share the same value, up to its sign. The motion pauses at every one. Choose an angle to go straight to it.',
     'wu.undef': 'undefined', 'wu.predict': 'At which angles is $\\sin θ$ equal to 0? Where is it largest?', 'wu.aria': 'Unit circle at angle {d} degrees and the sine wave',
     'wt.title': 'From secant to tangent', 'wt.f': 'Function', 'wt.a': 'Point a', 'wt.h': 'Gap h', 'wt.secant': 'Secant slope', 'wt.tangent': 'Tangent slope f′(a)',
     'wt.predict': 'For $f(x) = x²$ at $a = 1$, what number does the secant slope approach as h shrinks?', 'wt.aria': 'Graph of the function with a secant and a tangent at x = {a}',
@@ -875,7 +877,7 @@ const I18N = {
     'wl.none': 'لا حل: عندما a = 0 يكون الطرف الأيسر دائماً {b}، ولا يساوي {c} أبداً.', 'wl.all': 'عندما a = 0 و b = c يكون كل عدد x حلاً.',
     'wl.graph': 'الرسم: المستقيم y = ax + b يلتقي بالمستقيم الأفقي y = c عند الحل.', 'wl.aria': 'رسم y = {a}x + {b} و y = {c}',
     'wu.title': 'من الدائرة إلى الموجة', 'wu.angle': 'الزاوية θ', 'wu.play': '▶ تشغيل', 'wu.pause': '❚❚ إيقاف مؤقت', 'wu.restart': '↺ من البداية', 'wu.speed': 'السرعة',
-    'wu.markers': 'لكل زاوية اللون نفسه والارتفاع نفسه في الرسمين. اختر زاوية من الزوايا المحدّدة لتقارن بين نقطتيها.',
+    'wu.markers': 'تظهر على الموجة قيمة الجيب الدقيقة عند كل زاوية معروفة. الزوايا التي لها اللون نفسه لها القيمة نفسها، وقد تختلف الإشارة. تتوقف الحركة قليلاً عند كل زاوية منها. اختر زاوية لتنتقل إليها مباشرة.',
     'wu.undef': 'غير معرّف', 'wu.predict': 'عند أي الزوايا يكون $\\sin θ$ مساوياً للصفر؟ ومتى يكون أكبر ما يمكن؟', 'wu.aria': 'دائرة الوحدة عند الزاوية {d} درجة وموجة الجيب',
     'wt.title': 'من القاطع إلى المماس', 'wt.f': 'الدالة', 'wt.a': 'النقطة a', 'wt.h': 'المسافة h', 'wt.secant': 'ميل القاطع', 'wt.tangent': 'ميل المماس f′(a)',
     'wt.predict': 'للدالة $f(x) = x²$ عند $a = 1$، إلى أي عدد يقترب ميل القاطع عندما تصغر h؟', 'wt.aria': 'رسم الدالة مع قاطع ومماس عند x = {a}',
@@ -2491,7 +2493,7 @@ function mountWidget(el) {
   const uid = key.replace(/[^a-z0-9]/gi, '_');
   const block = lessonForKey(key);
   const guide = w.predict ? `<p class="experiment-guide">${rich(t(w.predict))}</p>` : '';
-  el.innerHTML = `<div class="wspeed">${speedCtl()}</div><h3>${esc(t(w.title))}</h3>${guide}` + w.build(st, uid, block);
+  el.innerHTML = (w.ownSpeed ? '' : `<div class="wspeed">${speedCtl()}</div>`) + `<h3>${esc(t(w.title))}</h3>${guide}` + w.build(st, uid, block);
   const redraw = () => w.draw(el, st, uid, block);
   el.addEventListener('input', e => { const n = e.target.dataset.k; if (n) { st[n] = +e.target.value; redraw(); } });
   el.addEventListener('click', e => { const b = e.target.closest('[data-act]'); if (b) { w.act && w.act(b.dataset.act, b.dataset.v, st, el, redraw); redraw(); } });
@@ -3305,37 +3307,49 @@ WIDGETS.absineq = {
 };
 
 /* 10.4 Unit circle and sine wave, with play / pause / restart / speed */
-const WAVE_MARKERS = [
-  { angle: 0, color: '#db2777', circleLabel: [8, -12], waveLabel: [0, 22] },
-  { angle: 30, color: '#0d9488', circleLabel: [13, -4], waveLabel: [-9, -14] },
-  { angle: 45, color: '#2563eb', circleLabel: [12, -7], waveLabel: [0, -25] },
-  { angle: 69, color: '#b45309', circleLabel: [4, -13], waveLabel: [12, -15] }
-];
-const STANDARD_WAVE_MARKERS = [
+const KNOWN_ANGLES = [
   0, 30, 45, 60, 90, 120, 135, 150, 180, 210, 225, 240, 270, 300, 315, 330, 360
 ].map(angle => {
   const remainder = angle % 180;
   const reference = Math.min(remainder, 180 - remainder);
-  const color = { 0: '#db2777', 30: '#0d9488', 45: '#2563eb', 60: '#b45309', 90: '#7c3aed' }[reference];
-  const theta = angle * Math.PI / 180;
-  return {
-    angle, color,
-    circleLabel: [19 * Math.cos(theta), 4 - 19 * Math.sin(theta)],
-    waveLabel: [0, angle > 180 ? 19 : -12]
-  };
+  return { angle, color: `var(--known-${reference})` };
 });
+/** Exact sine of a known angle as text, such as −√3/2. Cosine is the sine of angle + 90°. */
+function exactSine(angle) {
+  const turn = angle % 360, remainder = turn % 180;
+  const size = { 0: '0', 30: '1/2', 45: '√2/2', 60: '√3/2', 90: '1' }[Math.min(remainder, 180 - remainder)];
+  return (turn > 180 ? '−' : '') + size;
+}
+const exactCosine = angle => exactSine(angle + 90);
+function exactTangent(angle) {
+  const remainder = angle % 180;
+  if (remainder === 90) return undefined;
+  const size = { 0: '0', 30: '√3/3', 45: '1', 60: '√3' }[Math.min(remainder, 180 - remainder)];
+  return (remainder > 90 ? '−' : '') + size;
+}
+const isKnownAngle = angle => KNOWN_ANGLES.some(known => known.angle === angle);
+const stackFraction = text => text.replace(/(√?\d+)\/(\d+)/, '[[$1|$2]]');
+/** "= 1/2 = 0.5" for a known angle, "≈ 0.485" otherwise. */
+function trigValue(value, exact) {
+  const decimal = fmt(value, 3);
+  if (exact === undefined) return `≈ ${decimal}`;
+  if (exact === decimal) return `= ${decimal}`;
+  return `= ${stackFraction(exact)} ${exact.includes('√') ? '≈' : '='} ${decimal}`;
+}
+const WAVE_DEGREES_PER_SECOND = 13.5;
+const WAVE_HOLD_MS = 800;
 WIDGETS.unitcircle = {
-  title: 'wu.title', predict: 'wu.predict', defaults: { deg: 30, playing: false, speed: 1 },
-  build: (st, uid, { standardAngles }) => `<svg viewBox="0 0 ${standardAngles ? "655 288" : "640 270"}" role="img" data-svg></svg><div class="trig-projection-key">
+  title: 'wu.title', predict: 'wu.predict', defaults: { deg: 30, playing: false, speed: 0.5 }, ownSpeed: true,
+  build: st => `<svg class="circle-wave" role="img" data-svg></svg><div class="trig-projection-key">
       <span>${esc(L(T('Opposite · sine', 'المقابل · الجيب')))}</span>
       <span>${esc(L(T('Adjacent · cosine', 'المجاور · جيب التمام')))}</span>
       <span>${esc(L(T('Hypotenuse · radius 1', 'الوتر · نصف القطر ١')))}</span>
     </div><div class="steps" data-res aria-live="off"></div>
     <div class="wctl"><button type="button" class="btn" data-act="play">${esc(t('wu.play'))}</button>
     <button type="button" class="btn outline" data-act="restart">${esc(t('wu.restart'))}</button>
-    <span class="tag">${esc(t('wu.speed'))}</span>${seg('speed', [['0.5', '½×'], ['1', '1×'], ['2', '2×']], st.speed)}</div>
+    <span class="tag">${esc(t('wu.speed'))}</span>${seg('speed', [['0.25', '¼×'], ['0.5', '½×'], ['1', '1×']], st.speed)}</div>
     <p class="tag">${esc(t('wu.markers'))}</p>
-    <div class="wctl${standardAngles ? " wave-angle-picks" : ""}">${seg('markedAngle', (standardAngles ? STANDARD_WAVE_MARKERS : WAVE_MARKERS).map(({ angle }) => [String(angle), angle + '°']), st.deg)}</div>
+    <div class="wctl">${seg('markedAngle', KNOWN_ANGLES.map(({ angle }) => [String(angle), angle + '°']), st.deg)}</div>
     ${slider('deg', t('wu.angle'), 0, 360, 1, st.deg)}`,
   act(a, v, st, el, redraw) {
     if (a === 'speed') st.speed = +v;
@@ -3345,62 +3359,89 @@ WIDGETS.unitcircle = {
     if (a === 'play') {
       st.playing = !st.playing;
       if (st.playing) {
-        let last = aNow();
-        const step = now => { now = aNow(now);
+        let last = performance.now(), holdUntil = 0;
+        const step = now => {
           if (!st.playing || !el.isConnected) { st.playing = false; return; }
-          st.deg = (st.deg + st.speed * 45 * (now - last) / 1000) % 360; last = now;
-          el.querySelector('[data-k="deg"]').value = Math.round(st.deg);
-          redraw(); ANIMS.push(requestAnimationFrame(step));
+          // Cap the frame time so a hidden tab resumes where it stopped.
+          const elapsed = Math.min(100, Math.max(0, now - last)); last = now;
+          if (now >= holdUntil) {
+            const from = st.deg >= 360 ? 0 : st.deg;
+            const to = from + st.speed * WAVE_DEGREES_PER_SECOND * elapsed / 1000;
+            const reached = KNOWN_ANGLES.find(({ angle }) => angle > from && angle <= to);
+            st.deg = reached ? reached.angle : to;
+            if (reached) holdUntil = now + WAVE_HOLD_MS / st.speed;
+            el.querySelector('[data-k="deg"]').value = Math.round(st.deg);
+            redraw();
+          }
+          ANIMS.push(requestAnimationFrame(step));
         };
         ANIMS.push(requestAnimationFrame(step));
       }
     }
   },
-  draw(el, st, uid, { standardAngles }) {
+  draw(el, st) {
     const d = st.deg, th = d * Math.PI / 180, cs = Math.cos(th), sn = Math.sin(th);
     const pb = el.querySelector('[data-act="play"]'); pb.textContent = t(st.playing ? 'wu.pause' : 'wu.play');
     setOut(el, 'deg', Math.round(d) + '°'); setSeg(el, 'speed', st.speed);
     setSeg(el, 'markedAngle', d);
-    const cx = 130, cy = 135, R = 100, W = x => 270 + x;   // 1 px per degree on the wave
+    // Narrow screens put the wave under the circle so the labels stay readable.
+    const stacked = el.clientWidth < 560;
+    if (!el.waveResize) {
+      el.waveResize = new ResizeObserver(() => {
+        if ((el.clientWidth < 560) !== el.waveStacked) this.draw(el, st);
+      });
+      el.waveResize.observe(el);
+    }
+    el.waveStacked = stacked;
+    const R = 120, scale = stacked ? 1 : 1.3;
+    const cx = stacked ? 235 : 165, cy = 160;
+    const x0 = stacked ? 58 : 410, wy = stacked ? 505 : cy;
+    const [width, height] = stacked ? [478, 665] : [945, 325];
+    const W = degrees => x0 + scale * degrees, H = degrees => wy - R * Math.sin(degrees * Math.PI / 180);
     const px = cx + R * cs, py = cy - R * sn;
-    let s = `<path d="M20 ${cy} H240 M${cx} 25 V245 M260 ${cy} H636" class="g-axis"/>`;
+    let s = `<path d="M${cx - R - 14} ${cy} H${cx + R + 14} M${cx} ${cy - R - 10} V${cy + R + 10} M${x0} ${wy - R - 10} V${wy + R + 10} M${x0} ${wy} H${W(360) + 8}" class="g-axis"/>`;
     s += `<circle cx="${cx}" cy="${cy}" r="${R}" fill="none" class="g-axis" stroke-width="1.5"/>`;
-    if (!standardAngles) [90, 180, 270, 360].forEach(k => { s += `<path d="M${W(k)} ${cy - 4} V${cy + 4}" class="g-axis"/><text x="${W(k)}" y="${cy + 18}" font-size="11" text-anchor="middle" class="g-text">${k}°</text>`; });
-    s += `<text x="${W(0) - 6}" y="${cy - R + 4}" font-size="11" text-anchor="end" class="g-text">1</text><text x="${W(0) - 6}" y="${cy + R + 4}" font-size="11" text-anchor="end" class="g-text">−1</text>`;
+    for (const level of [90, 60, 45, 30, 210, 225, 240, 270]) s += `<path d="M${x0} ${H(level)} H${W(360)}" class="g-grid" stroke-dasharray="3 5"/>`;
     let full = '', part = '';
-    for (let k = 0; k <= 360; k += 2) full += `${k ? 'L' : 'M'}${W(k)} ${cy - R * Math.sin(k * Math.PI / 180)} `;
-    for (let k = 0; k <= d; k += 1) part += `${k ? 'L' : 'M'}${W(k)} ${cy - R * Math.sin(k * Math.PI / 180)} `;
-    part += `L${W(d)} ${py}`;
+    for (let k = 0; k <= 360; k += 2) full += `${k ? 'L' : 'M'}${W(k)} ${H(k)} `;
+    for (let k = 0; k <= d; k += 1) part += `${k ? 'L' : 'M'}${W(k)} ${H(k)} `;
+    part += `L${W(d)} ${H(d)}`;
     s += `<path d="${full}" fill="none" class="g-grid" stroke-width="2"/><path d="${part}" fill="none" stroke="var(--trig-opposite)" stroke-width="3"/>`;
     const large = d > 180 ? 1 : 0;
-    if (d > 0.5) s += `<path d="M${cx + 24} ${cy} A24 24 0 ${large} 0 ${cx + 24 * cs} ${cy - 24 * sn}" fill="none" stroke="#f59e0b" stroke-width="2"/>`;
+    if (d > 0.5) s += d < 360
+      ? `<path d="M${cx + 24} ${cy} A24 24 0 ${large} 0 ${cx + 24 * cs} ${cy - 24 * sn}" fill="none" stroke="#f59e0b" stroke-width="2"/>`
+      : `<circle cx="${cx}" cy="${cy}" r="24" fill="none" stroke="#f59e0b" stroke-width="2"/>`;
     s += `<line x1="${cx}" y1="${cy}" x2="${px}" y2="${py}" class="g-axis" stroke-width="2"/>`;
     s += `<line x1="${px}" y1="${cy}" x2="${px}" y2="${py}" stroke="var(--trig-opposite)" stroke-width="4"/>`;     // sine: vertical
     s += `<line x1="${cx}" y1="${cy}" x2="${px}" y2="${cy}" stroke="var(--trig-adjacent)" stroke-width="4"/>`;     // cosine: horizontal
-    s += `<line x1="${px}" y1="${py}" x2="${W(d)}" y2="${py}" stroke="var(--trig-opposite)" stroke-dasharray="4 4" opacity=".7"/>`;
-    s += `<circle cx="${px}" cy="${py}" r="7" fill="none" stroke="#4f46e5" stroke-width="2"/><circle cx="${W(d)}" cy="${py}" r="7" fill="none" stroke="var(--trig-opposite)" stroke-width="2"/>`;
-    const markers = standardAngles ? STANDARD_WAVE_MARKERS : WAVE_MARKERS;
-    for (const { angle, color, circleLabel, waveLabel } of markers) {
-      const theta = angle * Math.PI / 180;
-      const y = cy - R * Math.sin(theta);
-      const labelPoint = (x, [dx, dy], graph, label = angle + '°') => `<g data-angle="${angle}" data-graph="${graph}">
-        <path d="M${x} ${y} L${x + dx} ${y + dy + (dy < 0 ? 3 : -11)}" stroke="${color}"/>
-        <circle cx="${x}" cy="${y}" r="4" fill="${color}" stroke="var(--card)" stroke-width="1.2"/>
-        <text x="${x + dx}" y="${y + dy}" class="g-text" font-size="13" font-weight="bold" text-anchor="middle">${label}</text>
-      </g>`;
+    s += stacked
+      ? `<line x1="${W(d)}" y1="${wy}" x2="${W(d)}" y2="${H(d)}" stroke="var(--trig-opposite)" stroke-width="4"/>`
+      : `<line x1="${px}" y1="${py}" x2="${W(d)}" y2="${py}" stroke="var(--trig-opposite)" stroke-dasharray="4 4" opacity=".7"/>`;
+    for (const { angle, color } of KNOWN_ANGLES) {
+      const theta = angle * Math.PI / 180, active = angle === d;
+      const dot = (x, y) => `<circle cx="${x}" cy="${y}" r="${active ? 6 : 4.5}" fill="${color}" stroke="var(--card)" stroke-width="1.2"/>`;
       // A full turn returns to the same point on the circle but a different point on the wave.
-      if (standardAngles && angle === 0) {
-        s += labelPoint(cx + R, [1, -14], 'circle', '0° / 360°');
-      } else if (!standardAngles || angle !== 360) {
-        s += labelPoint(cx + R * Math.cos(theta), circleLabel, 'circle');
+      if (angle !== 360) {
+        const x = cx + R * Math.cos(theta), y = cy - R * Math.sin(theta);
+        const [lx, ly] = angle === 0 ? [x + 5, y - 8] : [x + 27 * Math.cos(theta), y - 18 * Math.sin(theta) + 5];
+        s += `<g data-angle="${angle}" data-graph="circle">${dot(x, y)}<text x="${lx}" y="${ly}" class="g-text" font-size="14" font-weight="bold" text-anchor="${angle === 0 ? 'start' : 'middle'}">${angle ? angle + '°' : '0°'}</text></g>`;
       }
-      s += labelPoint(W(angle), waveLabel, 'wave');
+      // Labels sit outside the curve: beside its slopes, above the crest and below the trough.
+      const x = W(angle), y = H(angle);
+      const [dx, dy, anchor] = angle === 90 ? [0, -13, 'middle'] : angle === 270 ? [0, 24, 'middle']
+        : angle === 0 ? [-9, 19, 'end'] : angle === 180 ? [9, -8, 'start'] : angle === 360 ? [-2, -12, 'middle']
+        : angle < 90 || angle > 180 && angle < 270 ? [-10, angle < 90 ? 1 : 9, 'end'] : [10, angle < 180 ? 1 : 9, 'start'];
+      s += `<g data-angle="${angle}" data-graph="wave">${dot(x, y)}<text x="${x + (active ? 1.5 : 1) * dx}" y="${y + dy}" font-size="${active ? 17 : 14}" font-weight="bold" text-anchor="${anchor}" direction="ltr" stroke="var(--card)" stroke-width="4" paint-order="stroke"><tspan class="g-text">${angle}°</tspan><tspan dx="6" fill="${color}">${exactSine(angle)}</tspan></text></g>`;
     }
-    s += `<text x="${cx}" y="${standardAngles ? 281 : 262}" font-size="12" text-anchor="middle" fill="#0d9488" font-weight="bold">cos θ</text><text x="600" y="30" font-size="12" text-anchor="end" fill="#9333ea" font-weight="bold">y = sin θ</text>`;
-    const svg = el.querySelector('[data-svg]'); svg.innerHTML = s; svg.setAttribute('aria-label', t('wu.aria', { d: Math.round(d) }));
-    const tan = Math.abs(cs) < 1e-9 ? t('wu.undef') : fmt(sn / cs, 3);
-    el.querySelector('[data-res]').innerHTML = renderMath(`θ = ${fmt(d, 1)}° = ${fmt(th, 3)} rad`) + '<br>' +
-      renderMath(`\\sin θ = ${fmt(sn, 3)}`) + ' · ' + renderMath(`\\cos θ = ${fmt(cs, 3)}`) + ' · ' + renderMath(`\\tan θ = ${tan}`);
+    s += `<circle cx="${px}" cy="${py}" r="9" fill="none" stroke="var(--primary-text)" stroke-width="2.5"/><circle cx="${W(d)}" cy="${H(d)}" r="9" fill="none" stroke="var(--trig-opposite)" stroke-width="2.5"/>`;
+    s += `<text x="${W(stacked ? 285 : 270)}" y="${wy - R + 6}" font-size="16" text-anchor="middle" fill="var(--trig-opposite)" font-weight="bold">y = sin θ</text>`;
+    const svg = el.querySelector('[data-svg]'); svg.setAttribute('viewBox', `0 0 ${width} ${height}`); svg.innerHTML = s;
+    svg.setAttribute('aria-label', t('wu.aria', { d: Math.round(d) }));
+    const known = isKnownAngle(d);
+    const tangent = Math.abs(cs) < 1e-9 ? `: ${t('wu.undef')}` : trigValue(sn / cs, known ? exactTangent(d) : undefined);
+    el.querySelector('[data-res]').innerHTML = renderMath(`θ = ${fmt(d, 1)}° = ${fmt(th, 3)} rad`) +
+      `<div class="trig-values">${[`\\sin θ ${trigValue(sn, known ? exactSine(d) : undefined)}`,
+        `\\cos θ ${trigValue(cs, known ? exactCosine(d) : undefined)}`, `\\tan θ ${tangent}`].map(renderMath).join('')}</div>`;
   }
 };
 
