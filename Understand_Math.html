@@ -168,11 +168,10 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 #site-feedback textarea,#site-feedback input{width:100%;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.55rem .7rem;margin-block:.25rem .8rem}
 #site-feedback textarea{resize:vertical}
 
-/* Topic contents in the home page */
-.topic-content{margin:22px 0 0;padding:clamp(12px,3vw,28px);border:1px solid var(--line);border-radius:16px;background:var(--card)}
-.topic-content[hidden]{display:none}
-.topic-content-toolbar{display:flex;justify-content:flex-end;margin-bottom:10px}
-#detail #lessonview .lesson{margin:16px auto 10px}
+/* Topic page */
+#detail .crumbs{margin-bottom:18px}
+#detail .topic-sketch{display:block}
+.level-note{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:12px 0}
 .catalog-controls{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:12px 0}
 .catalog-controls [hidden]{display:none}
 .catalog-controls select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px}
@@ -184,8 +183,8 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 .convergence-picks .seg{flex-wrap:wrap}
 .lesson-progress{margin:24px 0}
 .lessonlist{display:grid;gap:8px}
-.lessonlist button{text-align:start;padding:12px;border:1px solid var(--line);background:var(--card);border-radius:9px}
-.lessonlist button:hover{background:var(--soft)}
+.lessonlist a{display:block;text-align:start;padding:12px;border:1px solid var(--line);background:var(--card);border-radius:9px}
+.lessonlist a:hover{background:var(--soft)}
 .notice{background:var(--notice-bg);padding:12px;border-radius:10px;font-size:14px;color:var(--notice-ink);margin:14px 0}
 .hidden{display:none!important}
 svg{direction:ltr}
@@ -456,11 +455,9 @@ details.proof ol{margin:10px 0 0}
     <h3 data-i18n="lessons.paths">Learning paths</h3>
     <div id="learning-paths"></div>
     <div class="grid" id="topicgrid"></div>
-    <section id="detail" class="topic-content" aria-labelledby="detailtitle" hidden>
-      <div class="topic-content-toolbar"><button class="btn outline" type="button" id="detailclose"></button></div>
-      <div id="detailbody"></div>
-    </section>
   </section>
+
+  <section id="detail" aria-labelledby="detailtitle" hidden></section>
 
   <section id="history" hidden>
     <div class="eyebrow" data-i18n="hist.eyebrow">Ideas across civilizations</div>
@@ -702,8 +699,8 @@ const I18N = {
     'footer.created': 'Created by', 'footer.contact': 'Contact and feedback',
     'site.visits': 'Website visits', 'site.feedback': 'Feedback and suggestions',
     'site.message': 'Your message', 'site.reply': 'Your email, if you’d like a reply', 'site.send': 'Send feedback',
-    'dlg.close': 'Close', 'dlg.roadmap': 'Topic roadmap', 'dlg.interactive': 'Interactive demo', 'dlg.planned': 'Planned lesson',
-    'dlg.back': '← Back to topic', 'dlg.notice': 'This lesson is planned, not yet written.',
+    'dlg.interactive': 'Interactive demo', 'dlg.planned': 'Planned lesson',
+    'dlg.notice': 'This lesson is planned, not yet written.',
     'dlg.structure': 'Planned lesson structure',
     'dlg.structureText': 'Definition · Intuition · Visual explanation · Experiment · Why it works · Worked examples · Applications · History · Common mistakes · Practice',
     'dlg.ready': 'Full lesson', 'nav.lessons': 'Lessons', 'nav.resources': 'Resources',
@@ -825,8 +822,8 @@ const I18N = {
     'footer.created': 'أنشأ الموقع', 'footer.contact': 'للتواصل والملاحظات',
     'site.visits': 'زيارات الموقع', 'site.feedback': 'الملاحظات والاقتراحات',
     'site.message': 'رسالتك', 'site.reply': 'بريدك الإلكتروني إذا كنت ترغب في تلقي رد', 'site.send': 'إرسال الملاحظات',
-    'dlg.close': 'إغلاق', 'dlg.roadmap': 'خريطة الموضوع', 'dlg.interactive': 'تجربة تفاعلية', 'dlg.planned': 'درس مخطط',
-    'dlg.back': '→ العودة إلى الموضوع', 'dlg.notice': 'هذا الدرس مخطط ولم يُكتب بعد.',
+    'dlg.interactive': 'تجربة تفاعلية', 'dlg.planned': 'درس مخطط',
+    'dlg.notice': 'هذا الدرس مخطط ولم يُكتب بعد.',
     'dlg.structure': 'هيكل الدرس المخطط',
     'dlg.structureText': 'التعريف · الفهم البديهي · الشرح البصري · التجربة · لماذا تصح القاعدة · أمثلة محلولة · التطبيقات · التاريخ · الأخطاء الشائعة · التدريب',
     'dlg.ready': 'درس كامل', 'nav.lessons': 'الدروس', 'nav.resources': 'المصادر',
@@ -1023,7 +1020,7 @@ function setLanguage(lang) {
   try {
     const url = new URL(location.href);
     url.searchParams.set('lang', lang);
-    history.replaceState(null, '', url);
+    history.replaceState(history.state, '', url);
   } catch (e) { /* file:// or sandboxed frames may refuse; the saved preference still works */ }
   renderAll();
 }
@@ -1080,7 +1077,7 @@ function buildIndex() {
     go: () => goLesson(ls.slug)
   })));
   // Planned topic entries that do not have a complete lesson yet.
-  TOPICS.forEach((tp, i) => tp.lessons.forEach((ls, j) => !(ls.slug && lessonBySlug(ls.slug)) && items.push({ type: 'lesson', label: () => L(ls), sub: () => L(tp.name), hay: normalize(allLangs(ls)), go: () => openLesson(i, j) })));
+  TOPICS.forEach((tp, i) => tp.lessons.forEach((ls, j) => !(ls.slug && lessonBySlug(ls.slug)) && items.push({ type: 'lesson', label: () => L(ls), sub: () => L(tp.name), hay: normalize(allLangs(ls)), go: () => goTopic(i, j) })));
   PEOPLE.forEach((p, k) => items.push({ type: 'person', label: () => L(p.name), sub: () => L(p.dates), hay: normalize(allLangs(p.name) + ' ' + allLangs(p.text)), go: () => focusCard('person-' + k) }));
   EXPERIMENTS.forEach(({ slug, key }) => items.push({
     type: 'experiment', label: () => t(key), sub: () => L(lessonBySlug(slug).title),
@@ -1131,10 +1128,10 @@ const topicSketches = {
 function renderTopics(level) {
   $('topicgrid').innerHTML = TOPICS.map((tp, i) => {
     const count = filteredTopicEntries(tp, level).length;
-    return count ? `<button class="tile" type="button" style="--accent:${tp.color}" data-topic="${i}" aria-controls="detail" aria-expanded="${i === (topicContentState?.returnTopic ?? topicContentState?.i)}">
+    return count ? `<a class="tile" href="${topicHref(i)}" style="--accent:${tp.color}" data-topic="${i}">
       <svg class="topic-sketch" viewBox="0 0 64 56" aria-hidden="true"><path d="${topicSketches[tp.sym]}" /></svg>
       <h3>${esc(L(tp.name))}</h3><p>${esc(L(tp.desc))}</p>
-      <span class="tag">${esc(t('topic.count', { n: count }))}</span></button>` : '';
+      <span class="tag">${esc(t('topic.count', { n: count }))}</span></a>` : '';
   }).join('');
 }
 
@@ -1149,108 +1146,54 @@ function focusCard(id) {
 }
 
 /* ============================================================
-   6. INLINE TOPIC CONTENT
+   6. TOPIC PAGES
+   Each topic has its own address, #lessons?topic=<index>, so Back,
+   reload and shared links work.
    ============================================================ */
-let topicContentState = null;
-
-function restoreLessonView() {
-  const view = $('lessonview');
-  if (view.parentElement !== $('detail')) return false;
-  $('homeview').before(view);
-  $('detail').setAttribute('aria-labelledby', 'detailtitle');
-  return true;
-}
-
-function revealTopicContent(i, heading) {
-  const panel = $('detail');
-  panel.hidden = false;
-  $('lessonview').hidden = $('lessonview').parentElement !== panel;
-  $('detailclose').textContent = L(T('Hide topic contents', 'إخفاء محتوى الموضوع'));
-  document.querySelectorAll('#topicgrid [data-topic]').forEach(card => {
-    card.setAttribute('aria-expanded', String(Number(card.dataset.topic) === i));
-  });
-  $(heading).focus({ preventScroll: true });
-  panel.scrollIntoView({ block: 'start', behavior: 'instant' });
-}
-
-function hideTopicContent(returnFocus = false) {
-  const topic = topicContentState?.returnTopic ?? topicContentState?.i;
-  topicContentState = null;
-  $('detail').hidden = true;
-  $('detailbody').innerHTML = '';
-  document.querySelector('#topicgrid [aria-expanded="true"]')?.setAttribute('aria-expanded', 'false');
-  restoreLessonView();
-  if (returnFocus) {
-    if (currentRoute().selectedTopic !== undefined) history.replaceState(null, '', '#lessons');
-    renderRoute();
-    if (currentRoute().lesson) $('lessontitle')?.focus();
-    else document.querySelector(`#topicgrid [data-topic="${topic}"]`)?.focus();
-  }
-}
-
-function showInlineLesson(slug, topic, returnTopic = topic) {
-  stopAnimations();
-  restoreLabs();
-  const panel = $('detail'), view = $('lessonview');
-  topicContentState = { kind: 'reading', slug, topic, returnTopic };
-  $('detailbody').innerHTML = `<button class="btn outline" type="button" data-topic="${returnTopic}">${esc(t('dlg.back'))}</button>`;
-  panel.appendChild(view);
-  panel.setAttribute('aria-labelledby', 'lessontitle');
-  view.hidden = false;
-  renderLesson(slug, topic);
-  revealTopicContent(returnTopic, 'lessontitle');
+function topicHref(i, entry) {
+  return '#lessons?topic=' + i + (entry === undefined ? '' : '&entry=' + entry);
 }
 
 function filteredTopicEntries(topic, level = $('lesson-level').value) {
   return orderedTopicEntries(topic).filter(({ lesson }) => !level || lesson?.difficulty === level);
 }
 
-function goTopic(i, entry) {
-  if (!filteredTopicEntries(TOPICS[i]).length) {
-    $('lesson-level').value = '';
-    renderLessonGrid();
-  }
-  const hash = '#lessons?topic=' + i + (entry === undefined ? '' : '&entry=' + entry);
-  if (location.hash === hash) onHashChange();
-  else location.hash = hash;
+function goTopic(i, entry) { location.hash = topicHref(i, entry); }
+
+function topicCrumbs(i, current) {
+  const sep = '<span aria-hidden="true">/</span>', name = esc(L(TOPICS[i].name));
+  return `<nav class="crumbs" aria-label="breadcrumb"><a href="#home">${esc(t('ls.home'))}</a>${sep}<a href="#lessons">${esc(t('ls.all'))}</a>${sep}${
+    current === undefined ? `<span aria-current="page">${name}</span>` : `<a href="${topicHref(i)}">${name}</a>${sep}<span aria-current="page">${esc(current)}</span>`}</nav>`;
 }
 
-function showTopic(i) {
-  if (restoreLessonView()) {
-    stopAnimations();
-    restoreLabs();
-    $('lessonview').innerHTML = '';
-  }
-  topicContentState = { kind: 'topic', i };
-  const tp = TOPICS[i];
-  $('detailbody').innerHTML = `<div class="eyebrow">${esc(t('dlg.roadmap'))}</div>
-    <h2 id="detailtitle" tabindex="-1">${esc(L(tp.name))}</h2><p>${esc(L(tp.desc))}</p>
+function renderTopicPage(i) {
+  const tp = TOPICS[i], filter = $('lesson-level');
+  // A level with no lessons in this topic would leave the page empty.
+  if (filter.value && !filteredTopicEntries(tp).length) { filter.value = ''; renderLessonGrid(); }
+  const level = filter.value;
+  $('detail').innerHTML = `${topicCrumbs(i)}
+    <svg class="topic-sketch" style="--accent:${tp.color}" viewBox="0 0 64 56" aria-hidden="true"><path d="${topicSketches[tp.sym]}" /></svg>
+    <h1 id="detailtitle" tabindex="-1">${esc(L(tp.name))}</h1><p>${esc(L(tp.desc))}</p>
+    ${level ? `<div class="level-note"><span>${esc(t('lessons.levelFilter'))}: <b>${esc(t('lvl.' + level))}</b></span><button class="btn outline" type="button" data-all-levels>${esc(studyText('Show all levels', 'عرض جميع المستويات'))}</button></div>` : ''}
     <div class="lessonlist">${filteredTopicEntries(tp).map(({ entry, index, lesson }) =>
-      `<button type="button" data-lesson="${i},${index}">${esc(L(entry))} <span class="tag"> · ${esc(lesson
+      `<a href="${lesson ? lessonHref(lesson.slug, i) : topicHref(i, index)}" data-lesson="${i},${index}">${esc(L(entry))} <span class="tag"> · ${esc(lesson
         ? t('lvl.' + lesson.difficulty) + (lessonIsShort(lesson) ? ' · ' + studyText('Short lesson', 'درس قصير') : '')
-        : t('dlg.planned'))}${lesson?.blocks.some(block => block.t === 'lab') ? ` · ${esc(t('dlg.interactive'))}` : ''}${lesson && studyProgress.completed[lesson.slug] ? ` · ${esc(completionLabel(lesson.slug))}` : ''}</span></button>`).join('')}</div>${topicCheckHTML(tp)}`;
-  revealTopicContent(i, 'detailtitle');
+        : t('dlg.planned'))}${lesson?.blocks.some(block => block.t === 'lab') ? ` · ${esc(t('dlg.interactive'))}` : ''}${lesson && studyProgress.completed[lesson.slug] ? ` · ${esc(completionLabel(lesson.slug))}` : ''}</span></a>`).join('')}</div>${topicCheckHTML(tp)}`;
 }
 
-function openLesson(i, j) {
-  const ls = TOPICS[i].lessons[j];
-  if ($('lessons').hidden) { goTopic(i, j); return; }
-  if (ls.slug && lessonBySlug(ls.slug)) { showInlineLesson(ls.slug, i); return; }
-  topicContentState = { kind: 'lesson', i, j };
-  $('detailbody').innerHTML = `<button class="btn outline" type="button" data-topic="${i}">${esc(t('dlg.back'))}</button>
-    <h2 id="detailtitle" tabindex="-1">${esc(L(ls))}</h2>
+function renderPlannedLesson(i, j) {
+  const title = L(TOPICS[i].lessons[j]);
+  $('detail').innerHTML = `${topicCrumbs(i, title)}
+    <h1 id="detailtitle" tabindex="-1">${esc(title)}</h1>
     <div class="notice">${esc(t('dlg.notice'))}</div>
     <h3>${esc(t('dlg.structure'))}</h3><p>${esc(t('dlg.structureText'))}</p>`;
-  revealTopicContent(i, 'detailtitle');
 }
 
-function rerenderTopicContent() {
-  if ($('detail').hidden || !topicContentState) return;
-  if (topicContentState.kind === 'reading') {
-    const { slug, topic, returnTopic } = topicContentState;
-    showInlineLesson(slug, topic, returnTopic);
-  } else if (topicContentState.kind === 'topic') showTopic(topicContentState.i);
-  else openLesson(topicContentState.i, topicContentState.j);
+/** Keep the reading position with the page being left, so Back returns to it. */
+function rememberScroll(e) {
+  const link = e.target.closest('a[href^="#"]');
+  if (!link || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+  try { history.replaceState({ scrollY }, ''); } catch { /* the page still opens, at the top */ }
 }
 
 /* ============================================================
@@ -1855,7 +1798,7 @@ function renderLesson(slug, topic) {
   saveStudyProgress();
   renderResume();
   view.innerHTML = `<article class="lesson" style="--accent:${tp.color}" aria-labelledby="lessontitle">
-    <nav class="crumbs" aria-label="breadcrumb"><a href="#home">${esc(t('ls.home'))}</a><span aria-hidden="true">/</span><a href="#lessons">${esc(t('ls.all'))}</a><span aria-hidden="true">/</span><span>${esc(L(tp.name))}</span><span aria-hidden="true">›</span><span aria-current="page">${esc(L(ls.title))}</span></nav>
+    ${topicCrumbs(activeTopic, L(ls.title))}
     <h1 id="lessontitle" tabindex="-1">${esc(L(ls.title))}</h1>
     <div class="meta"><span class="pill level">${esc(t('lvl.' + ls.difficulty))}</span><span class="pill">${esc(L(tp.name))}</span><span class="pill">${esc(t('ls.minutes'))}</span></div>
     ${openingDiagram ? '<div class="lesson-opening"><div>' : ''}
@@ -2000,30 +1943,35 @@ function renderRoute() {
   const inLesson = !!r.lesson;
   const section = r.section?.startsWith('person-') ? 'history' : r.section;
   const pages = ['lessons', 'history', 'resources'];
+  const inTopic = r.selectedTopic !== undefined;
   $('homeview').hidden = inLesson || pages.includes(section);
-  pages.forEach(id => { $(id).hidden = section !== id; });
+  pages.forEach(id => { $(id).hidden = section !== id || inTopic; });
+  $('detail').hidden = !inTopic;
+  if (!inTopic) $('detail').innerHTML = '';
+  else if (r.selectedEntry === undefined) renderTopicPage(r.selectedTopic);
+  else renderPlannedLesson(r.selectedTopic, r.selectedEntry);
   $('lessonview').hidden = !inLesson;
   if (inLesson) renderLesson(r.lesson, r.topic); else $('lessonview').innerHTML = '';
   const title = inLesson && lessonBySlug(r.lesson) ? L(lessonBySlug(r.lesson).title) :
+    inTopic ? L(TOPICS[r.selectedTopic].name) :
     pages.includes(section) ? t('nav.' + section) : '';
   document.title = title ? `${title} | ${t('brand')}` : 'Understand Math | افهم الرياضيات';
-  if (!topicContentState && r.selectedTopic !== undefined) {
-    if (r.selectedEntry === undefined) showTopic(r.selectedTopic);
-    else openLesson(r.selectedTopic, r.selectedEntry);
-  }
   return r;
 }
 function onHashChange() {
   $('results').classList.add('hidden');
-  hideTopicContent();
+  const savedScroll = history.state?.scrollY;
   const r = renderRoute();
-  if (r.lesson) { window.scrollTo(0, 0); const h = $('lessontitle'); if (h) h.focus({ preventScroll: true }); }
-  else if (r.selectedTopic !== undefined) return;
+  if (r.lesson || r.selectedTopic !== undefined) {
+    window.scrollTo(0, 0);
+    $(r.lesson ? 'lessontitle' : 'detailtitle')?.focus({ preventScroll: true });
+  }
   else if (r.section && $(r.section)) {
     $(r.section).querySelector('h2[tabindex]')?.focus({ preventScroll: true });
     $(r.section).scrollIntoView({ behavior: 'auto' });
   }
   else window.scrollTo(0, 0);
+  if (savedScroll !== undefined) window.scrollTo({ top: savedScroll, behavior: 'instant' });
 }
 
 /* ============================================================
@@ -3529,8 +3477,7 @@ function renderAll() {
   if (!$('results').classList.contains('hidden')) renderSearch();
   renderStories(); renderLessonGrid(); renderResources();
   fraction(); pyth(); labelQuadControls(); quadratic(); coin();
-  if (!topicContentState) renderRoute();
-  rerenderTopicContent();
+  renderRoute();
 }
 
 function init() {
@@ -3550,27 +3497,24 @@ function init() {
     if (!link) return;
     $('navlinks').classList.remove('open');
     $('menu').setAttribute('aria-expanded', 'false');
-    if (link.hash === '#lessons' && location.hash === link.hash && topicContentState) onHashChange();
   });
 
   const search = $('search'), results = $('results');
   const closeSearch = () => results.classList.add('hidden');
   search.addEventListener('input', renderSearch);
   $('resource-search').addEventListener('input', renderResources);
-  $('lesson-level').addEventListener('change', () => {
-    const topic = topicContentState?.returnTopic ?? topicContentState?.i;
+  $('lesson-level').addEventListener('change', renderLessonGrid);
+  $('detail').addEventListener('click', onLessonClick);
+  $('detail').addEventListener('input', onLessonInput);
+  $('detail').addEventListener('keydown', onLessonKey);
+  $('detail').addEventListener('click', e => {
+    if (!e.target.closest('[data-all-levels]')) return;
+    $('lesson-level').value = '';
     renderLessonGrid();
-    if (topic === undefined) return;
-    if (filteredTopicEntries(TOPICS[topic]).length) showTopic(topic);
-    else {
-      hideTopicContent();
-      if (currentRoute().selectedTopic !== undefined) history.replaceState(null, '', '#lessons');
-      renderRoute();
-    }
+    renderRoute();
+    $('detailtitle').focus({ preventScroll: true });
   });
-  $('detailbody').addEventListener('click', onLessonClick);
-  $('detailbody').addEventListener('input', onLessonInput);
-  $('detailbody').addEventListener('keydown', onLessonKey);
+  $('main').addEventListener('click', rememberScroll);
   search.addEventListener('focus', renderSearch);
   search.addEventListener('click', () => { if (results.classList.contains('hidden')) renderSearch(); });
   document.addEventListener('focusin', e => { if (!e.target.closest('.searchbox')) closeSearch(); });
@@ -3585,7 +3529,6 @@ function init() {
       results.querySelector('button')?.click();
     }
   });
-  $('topicgrid').addEventListener('click', e => { const b = e.target.closest('[data-topic]'); if (b) showTopic(+b.dataset.topic); });
   results.addEventListener('click', e => {
     const hit = e.target.closest('[data-hit]'), topic = e.target.closest('[data-topic]');
     if (!hit && !topic) return;
@@ -3594,14 +3537,6 @@ function init() {
     if (hit) INDEX[+hit.dataset.hit].go();
     else goTopic(+topic.dataset.topic);
   });
-  $('detailbody').addEventListener('click', e => {
-    const lesson = e.target.closest('[data-lesson]');
-    if (lesson) { const [i, j] = lesson.dataset.lesson.split(',').map(Number); openLesson(i, j); return; }
-    const back = e.target.closest('[data-topic]');
-    if (back) showTopic(+back.dataset.topic);
-  });
-  $('detailclose').addEventListener('click', () => hideTopicContent(true));
-
   ['n', 'd'].forEach(x => $(x).addEventListener('input', fraction));
   ['a', 'b'].forEach(x => $(x).addEventListener('input', pyth));
   ['qa', 'qb', 'qc'].forEach(x => $(x).addEventListener('input', quadratic));
@@ -3616,24 +3551,13 @@ function init() {
   if (!LANGS[initial]) initial = (navigator.language || 'en').toLowerCase().startsWith('ar') ? 'ar' : 'en';
 
   $('lessonview').addEventListener('click', onLessonClick);
-  $('lessonview').addEventListener('click', e => {
-    if (topicContentState?.kind !== 'reading' || e.defaultPrevented ||
-        e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
-    const link = e.target.closest('a[href^="#lesson/"]');
-    if (!link) return;
-    const [slug, query] = link.getAttribute('href').slice(8).split('?', 2);
-    if (!lessonBySlug(slug)) return;
-    const topic = new URLSearchParams(query).get('topic');
-    e.preventDefault();
-    showInlineLesson(slug, topic === null ? undefined : Number(topic), topicContentState.returnTopic);
-  });
   $('lessonview').addEventListener('input', onLessonInput);
   $('lessonview').addEventListener('keydown', onLessonKey);
   window.addEventListener('hashchange', onHashChange);
 
   setLanguage(initial);
-  if (currentRoute().lesson) window.scrollTo(0, 0);
-  else if (!topicContentState && currentRoute().section && $(currentRoute().section)) $(currentRoute().section).scrollIntoView();
+  if (currentRoute().lesson || currentRoute().selectedTopic !== undefined) window.scrollTo(0, 0);
+  else if (currentRoute().section && $(currentRoute().section)) $(currentRoute().section).scrollIntoView();
 }
 </script>
 <script src="learning-tools.js"></script>
