@@ -123,7 +123,7 @@ try {
       }
       for (const key in value) visit(value[key], `${path}.${key}`);
     };
-    Object.entries({ LESSONS, TOPICS, PEOPLE, TIMELINE, RESOURCES, WIDGETS, CONCEPTS, CEX, LEARNING_PATHS, TRANSFER_SOLUTIONS })
+    Object.entries({ LESSONS, TOPICS, PEOPLE, TIMELINE, RESOURCES, WIDGETS, CONCEPTS, CEX, LEARNING_PATHS, TRANSFER_SOLUTIONS, SITE_UPDATES, NEWSLETTER_TEXT })
       .forEach(([name, value]) => visit(value, name));
     return missing;
   }), []);
@@ -423,6 +423,47 @@ try {
   assert.equal(submitted?.message, 'Please add another example of symmetry.');
   assert.equal(await feedbackPage.locator('#site-feedback-message').inputValue(), '');
   await feedbackPage.close();
+
+  // Sign-up stays hidden until Netlify connects the form, which it marks by removing data-netlify.
+  await page.setViewportSize({ width: 390, height: 850 });
+  await page.goto(`${origin}/Understand_Math.html?lang=en#home`);
+  assert.equal(await page.locator('#updates-list li').count(), 5);
+  assert.equal(await page.locator('#newsletter').isVisible(), false);
+  assert.deepEqual(await page.evaluate(() => SITE_UPDATES.filter((update, i) =>
+    (i && update.date > SITE_UPDATES[i - 1].date) ||
+    (update.href?.startsWith('#lesson/') && !LESSONS.some(lesson => lesson.slug === update.href.slice(8))))), []);
+
+  const signupPage = await browser.newPage({ viewport: { width: 390, height: 850 } });
+  let signup, accept = false;
+  await signupPage.route(`${origin}/**`, async route => {
+    const request = route.request(), path = new URL(request.url()).pathname;
+    if (request.method() === 'POST') {
+      signup = Object.fromEntries(new URLSearchParams(request.postData()));
+      return route.fulfill({ status: accept ? 200 : 404, body: '' });
+    }
+    if (path !== '/Understand_Math.html') return route.fulfill({ path: resolve(root, '.' + path) });
+    const markup = await readFile(resolve(root, '.' + path), 'utf8');
+    await route.fulfill({ contentType: 'text/html', body: markup.replace(' data-netlify="true"', '') });
+  });
+  await signupPage.goto(`${origin}/Understand_Math.html?lang=ar#home`);
+  const email = signupPage.locator('#newsletter-email');
+  await email.fill('not-an-address');
+  await signupPage.locator('#newsletter-send').click();
+  await signupPage.getByText('تحقّق من عنوان البريد الإلكتروني.', { exact: true }).waitFor();
+  assert.equal(signup, undefined);
+  await email.fill('student@example.com');
+  await signupPage.locator('#newsletter-send').click();
+  await signupPage.getByText('لم نتمكن من تسجيل اشتراكك. حاول مرة أخرى.').waitFor();
+  assert.equal(await email.inputValue(), 'student@example.com');
+  accept = true;
+  await signupPage.locator('#newsletter-send').click();
+  await signupPage.getByText('شكراً لك. أُضيف بريدك إلى القائمة.').waitFor();
+  assert.deepEqual(signup, { email: 'student@example.com', language: 'ar', website: '', 'form-name': 'newsletter' });
+  assert.equal(await email.inputValue(), '');
+  await signupPage.locator('#lang').selectOption('es');
+  await signupPage.getByText('Gracias. Tu correo está en la lista.').waitFor();
+  assert.ok(await signupPage.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
+  await signupPage.close();
 
   const staticPage = await browser.newPage({javaScriptEnabled:false});
   await staticPage.route(`${origin}/**`, route => route.fulfill({path:resolve(root,'.'+new URL(route.request().url()).pathname)}));
