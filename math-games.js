@@ -1,5 +1,6 @@
 const gameText = (en, ar, es, fr) => ({ en, ar, es, fr });
 const GAME_LABELS = {
+  heading: gameText('Math games', 'الألعاب الرياضية', 'Juegos matemáticos', 'Jeux mathématiques'),
   language: gameText('Game language', 'لغة الألعاب', 'Idioma de los juegos', 'Langue des jeux'),
   next: gameText('Next round', 'الجولة التالية', 'Siguiente ronda', 'Manche suivante'),
   start: gameText('Start race', 'ابدأ السباق', 'Iniciar carrera', 'Démarrer la course'),
@@ -151,7 +152,11 @@ function gameCard(id) {
 }
 
 function renderMathGames() {
-  $('game-language').value = gameLanguage || language;
+  const locale = gameLanguage || language;
+  $('games').lang = locale;
+  $('games').dir = locale === 'ar' ? 'rtl' : 'ltr';
+  $('games').querySelector('h2').textContent = gameTextFor(GAME_LABELS.heading);
+  $('game-language').value = locale;
   $('game-language-label').textContent = gameTextFor(GAME_LABELS.language);
   $('math-games').innerHTML = Object.keys(GAME_LESSONS).map(gameCard).join('');
 }

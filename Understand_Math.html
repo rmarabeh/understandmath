@@ -3966,8 +3966,6 @@ function init() {
   $('math-games').addEventListener('click', handleMathGameClick);
   $('game-language').addEventListener('change', event => {
     gameLanguage = event.target.value;
-    $('math-games').lang = gameLanguage;
-    $('math-games').dir = gameLanguage === 'ar' ? 'rtl' : 'ltr';
     renderMathGames();
   });
   // Theme: saved choice, otherwise the operating-system preference.
