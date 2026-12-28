@@ -152,12 +152,14 @@ try {
   const probabilityEntry = page.locator('#detail [data-lesson]').filter({ hasText: /^Probability\s*·/ });
   assert.match(await probabilityEntry.innerText(), /Interactive demo/);
   await probabilityEntry.click();
-  const coinActivity = page.locator('#detail .labhost #probability');
+  await page.waitForURL(url => url.hash === '#lesson/probability?topic=6');
+  const coinActivity = page.locator('#lessonview .labhost #probability');
   await coinActivity.locator('#coinreset').click();
   const initialCount = await coinActivity.locator('#coinout').innerText();
   await coinActivity.locator('[data-toss="100"]').click();
   assert.notEqual(await coinActivity.locator('#coinout').innerText(), initialCount);
-  await page.locator('#detailclose').click();
+  await page.goBack();
+  await page.locator('#detail .lessonlist').waitFor();
   assert.equal(await page.locator('#lesson-activities #probability').count(), 1);
 
   await page.locator('#search').fill('Probability experiment');
@@ -199,17 +201,22 @@ try {
   assert.deepEqual(shownTopics, await page.evaluate(() => TOPICS.flatMap((topic, i) =>
     topic.lessons.some(entry => lessonBySlug(entry.slug)?.difficulty === 'university') ? [i] : [])));
   await page.locator('#topicgrid [data-topic]').first().click();
-  assert.ok(await page.locator('#detail .lessonlist button').evaluateAll(items =>
+  await page.locator('#detail .lessonlist a').first().waitFor();
+  assert.ok(await page.locator('#detail .lessonlist a').evaluateAll(items =>
     items.length > 0 && items.every(item => item.textContent.includes(t('lvl.university')))));
-  await page.locator('#detailclose').click();
-  await page.locator('#lesson-level').selectOption('');
+  const filteredCount = await page.locator('#detail .lessonlist a').count();
+  await page.locator('#detail [data-all-levels]').click();
+  assert.ok(await page.locator('#detail .lessonlist a').count() > filteredCount);
+  await page.goBack();
+  assert.equal(await page.locator('#lesson-level').inputValue(), '');
   await page.locator('#topicgrid [data-topic="0"]').click();
-  const topicContent = page.locator('#lessons > #detail:not([hidden])');
+  const topicContent = page.locator('#main > #detail:not([hidden])');
   await topicContent.locator('.topic-check summary').click();
   assert.equal(await topicContent.locator('.topic-check [data-quiz]').count(), 5);
   await topicContent.locator('.topic-check [data-o]').first().click();
   await topicContent.locator('.topic-check [data-quiz]').filter({ has: page.locator('[data-o]') }).first().locator('.feedback').waitFor();
-  await topicContent.locator('#detailclose').click();
+  await page.goBack();
+  await topicContent.waitFor({state:'hidden'});
 
   for (const [lang, width, title] of [
     ['ar', 390, 'العد والقيمة المنزلية'],
@@ -218,7 +225,14 @@ try {
     await page.setViewportSize({width, height: 850});
     await page.goto(`${origin}/Understand_Math.html?lang=${lang}#topics`);
     const topicCard = page.locator('#topicgrid [data-topic="0"]');
+    await topicCard.scrollIntoViewIfNeeded();
+    const catalogueScroll = await page.evaluate(() => scrollY);
     await topicCard.click();
+    await page.waitForURL(url => url.hash === '#lessons?topic=0');
+    await topicContent.waitFor();
+    assert.equal(await page.locator('#lessons').isVisible(), false);
+    assert.equal(await page.evaluate(() => scrollY), 0);
+    assert.ok((await page.title()).startsWith(await page.locator('#detailtitle').innerText()));
     const ranks = await topicContent.locator('.lessonlist [data-lesson]').evaluateAll(links => links.map(link => {
       const [topic, entry] = link.dataset.lesson.split(',').map(Number);
       return levelRank(lessonBySlug(TOPICS[topic].lessons[entry].slug)?.difficulty);
@@ -226,27 +240,27 @@ try {
     assert.deepEqual(ranks, [...ranks].sort((a, b) => a - b));
     const lesson = topicContent.locator('.lessonlist [data-lesson]').filter({hasText: title});
     await lesson.click();
-    assert.equal(await topicContent.locator('#lessontitle').innerText(), title);
-    assert.equal(await page.locator('#homeview').isVisible(), false);
-    assert.equal(await page.locator('dialog[open]').count(), 0);
-    assert.equal(await topicCard.getAttribute('aria-expanded'), 'true');
-    assert.equal(await page.locator('#lessons > #detail > #lessonview').count(), 1);
-    assert.equal(await page.locator('#detail').evaluate(el => ['static', 'relative'].includes(getComputedStyle(el).position)), true);
-    assert.equal(await page.locator('#main #lessons').isVisible(), true);
-    assert.equal(new URL(page.url()).hash, '#topics');
-    assert.equal(await topicContent.locator('.lesson-definition').count(), 1);
-    const next = topicContent.locator('.lessonnav a').last();
+    await page.waitForURL(url => url.hash === '#lesson/place-value?topic=0');
+    const lessonView = page.locator('#main > #lessonview');
+    await lessonView.locator('#lessontitle').getByText(title, {exact: true}).waitFor();
+    assert.equal(await topicContent.count(), 0);
+    assert.equal(await lessonView.locator('.lesson-definition').count(), 1);
+    const next = lessonView.locator('.lessonnav a').last();
     const nextTitle = await next.locator('.lesson-neighbor-name').innerText();
     await next.click();
-    assert.equal(await topicContent.locator('#lessontitle').innerText(), nextTitle);
-    await topicContent.locator('#detailbody [data-topic="0"]').click();
-    await lesson.click();
-    await topicContent.locator('#detailclose').click();
-    await topicContent.waitFor({state:'hidden'});
-    await page.locator('#main > #lessonview').waitFor({state:'attached'});
-    assert.equal(await topicCard.evaluate(el => document.activeElement === el), true);
-    assert.equal(await topicCard.getAttribute('aria-expanded'), 'false');
+    await lessonView.locator('#lessontitle').getByText(nextTitle, {exact: true}).waitFor();
+    await lessonView.locator('.crumbs a[href="#lessons?topic=0"]').click();
+    await topicContent.waitFor();
+    await page.reload();
+    await topicContent.waitFor();
+    await page.goBack();
+    await page.goBack();
+    await page.goBack();
+    await topicContent.waitFor();
+    await page.goBack();
+    await topicCard.waitFor();
     assert.equal(new URL(page.url()).hash, '#topics');
+    await page.waitForFunction(y => Math.abs(scrollY - y) <= 2, catalogueScroll);
   }
 
   for (const lang of ['ar', 'en']) {
