@@ -103,3 +103,91 @@ function lessonPermalink(slug) {
   const link = meta.content + language + '/lessons/' + slug + '.html';
   return `<p><a class="chip" href="${esc(link)}">${studyText('Direct link to this lesson', 'رابط مباشر للدرس')}</a></p>`;
 }
+
+const LEARNING_PATHS = [
+  {
+    title: T('Number foundations', 'أساسيات الأعداد'),
+    level: T('Foundation to beginner', 'تأسيسي إلى مبتدئ'),
+    groups: [
+      [T('Whole numbers', 'الأعداد الكلية'), ['place-value', 'estimation', 'multiplication-division', 'order-of-operations']],
+      [T('Factors', 'العوامل'), ['odd-even', 'prime-numbers', 'divisibility']],
+      [T('Fractions and ratios', 'الكسور والنسبة'), ['fractions', 'ratio-proportion', 'percentages', 'unit-conversion']],
+      [T('Extending numbers', 'توسيع الأعداد'), ['negative-numbers', 'number-sets', 'powers-roots', 'scientific-notation']]
+    ]
+  },
+  {
+    title: T('Algebra step by step', 'الجبر خطوة بخطوة'),
+    level: T('Beginner to intermediate', 'مبتدئ إلى متوسط'),
+    groups: [
+      [T('Expressions and equations', 'التعابير والمعادلات'), ['expressions-identities', 'linear-equations', 'inequalities']],
+      [T('Absolute value', 'القيمة المطلقة'), ['absolute-value', 'absolute-value-equations', 'absolute-value-inequalities']],
+      [T('Lines and graphs', 'المستقيمات والرسم'), ['pythagorean-theorem', 'coordinate-geometry', 'domain-range', 'linear-functions', 'systems-of-equations', 'graphing-inequalities']],
+      [T('Quadratics', 'التربيعية'), ['polynomials', 'factoring-quadratics', 'quadratic-functions']]
+    ]
+  },
+  {
+    title: T('Geometry and right triangles', 'الهندسة ومثلثات الزاوية القائمة'),
+    level: T('Foundation to intermediate', 'تأسيسي إلى متوسط'),
+    groups: [
+      [T('Lines and angles', 'المستقيمات والزوايا'), ['perpendicular-lines', 'parallel-lines', 'angles-triangles', 'complementary-supplementary']],
+      [T('Shapes and measurement', 'الأشكال والقياس'), ['symmetry', 'circles', 'area-volume']],
+      [T('The coordinate plane', 'المستوى الإحداثي'), ['pythagorean-theorem', 'coordinate-geometry', 'transformations-symmetry']],
+      [T('Trigonometry', 'حساب المثلثات'), ['right-triangle-ratios', 'sine-cosine-rules']]
+    ]
+  },
+  {
+    title: T('Functions: the bridge to calculus', 'الدوال: الجسر إلى التفاضل'),
+    level: T('Intermediate', 'متوسط'),
+    groups: [
+      [T('Building functions', 'بناء الدوال'), ['piecewise-functions', 'inverse-composite', 'rational-functions']],
+      [T('Growth and sequences', 'النمو والمتتاليات'), ['exponential-logarithmic', 'sequences-recursion', 'series']],
+      [T('Angles and the unit circle', 'الزوايا ودائرة الوحدة'), ['trigonometric-functions', 'coterminal-angles', 'radians-degrees', 'reference-angles']],
+      [T('Trigonometric graphs', 'المنحنيات'), ['trig-graphs', 'trig-identities']]
+    ]
+  },
+  {
+    title: T('Calculus', 'التفاضل والتكامل'),
+    level: T('Advanced', 'متقدم'),
+    groups: [
+      [T('Limits and derivatives', 'النهايات والمشتقات'), ['limits-continuity', 'derivatives', 'product-quotient-rules', 'chain-rule']],
+      [T('Applications', 'التطبيقات'), ['related-rates', 'optimization']],
+      [T('Integration', 'التكامل'), ['integration', 'integration-techniques', 'integration-applications']],
+      [T('Infinite sums', 'المجاميع اللانهائية'), ['sequence-series-convergence']]
+    ]
+  },
+  {
+    title: T('Data and probability', 'البيانات والاحتمالات'),
+    level: T('Foundation to advanced', 'تأسيسي إلى متقدم'),
+    groups: [
+      [T('Describing data', 'وصف البيانات'), ['data-visualization', 'mean-spread', 'box-plots']],
+      [T('Probability', 'الاحتمال'), ['probability', 'two-way-tables', 'combinatorics', 'bayes-theorem']],
+      [T('Inference', 'الاستدلال'), ['distributions', 'statistical-inference', 'hypothesis-testing', 'linear-regression']]
+    ]
+  },
+  {
+    title: T('University mathematics', 'الرياضيات الجامعية'),
+    level: T('Three independent branches', 'ثلاثة فروع مستقلة'),
+    groups: [
+      [T('Linear algebra', 'الجبر الخطي'), ['vectors', 'matrices', 'linear-transformations', 'eigenvalues']],
+      [T('Proof and abstract structures', 'البرهان والبنى المجردة'), ['sets-logic', 'proof-techniques', 'modular-arithmetic', 'abstract-algebra', 'graph-theory', 'topology', 'real-analysis']],
+      [T('Numerical methods and differential equations', 'الطرق العددية والمعادلات التفاضلية'), ['numerical-methods', 'bisection-method', 'newton-method', 'numerical-integration', 'differential-equations', 'euler-method', 'dynamical-systems', 'partial-differential-equations']]
+    ]
+  }
+];
+
+function renderLearningPaths() {
+  const container = $('learning-paths');
+  const expanded = [...container.querySelectorAll('.learning-path')].map(path => path.open);
+  const format = new Intl.NumberFormat(language);
+  container.innerHTML = LEARNING_PATHS.map(({ title, level, groups }, index) => {
+    const count = groups.reduce((total, [, slugs]) => total + slugs.length, 0);
+    const number = format.format(count);
+    const countText = studyText(number + ' lessons', number + (count === 10 ? ' دروس' : ' درسًا'));
+    return `<details class="learning-path"${expanded[index] ? ' open' : ''}>
+      <summary>${esc(L(title))} <span class="tag">· ${esc(countText)} · ${esc(L(level))}</span></summary>
+      ${groups.map(([name, slugs]) => `<h4>${esc(L(name))}</h4><ol>
+        ${slugs.map(slug => `<li><a href="${lessonHref(slug)}">${esc(L(lessonBySlug(slug).title))}</a></li>`).join('')}
+      </ol>`).join('')}
+    </details>`;
+  }).join('');
+}
