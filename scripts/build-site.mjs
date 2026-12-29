@@ -15,6 +15,13 @@ const languages = {
   fr: { dir: 'ltr', brand: 'Comprendre les Mathématiques', lessons: 'Leçons en français', index: 'Index des leçons' }
 };
 const codes = Object.keys(languages);
+const levels = {
+  foundation: ['Foundation', 'تأسيسي', 'Fundamentos', 'Bases'],
+  beginner: ['Beginner', 'مبتدئ', 'Principiante', 'Débutant'],
+  intermediate: ['Intermediate', 'متوسط', 'Intermedio', 'Intermédiaire'],
+  advanced: ['Advanced', 'متقدم', 'Avanzado', 'Avancé'],
+  university: ['University', 'جامعي', 'Universitario', 'Universitaire']
+};
 /** Every {en, …} object in a lesson needs a non-empty string in each language. */
 const untranslated = value => {
   if (!value || typeof value !== 'object') return [];
@@ -23,13 +30,37 @@ const untranslated = value => {
   }
   return Object.values(value).flatMap(untranslated);
 };
+const blockTypes = blocks => blocks.flatMap(block => [block.t, ...blockTypes(block.blocks || [])]);
+const requiredBlocks = ['model', 'mistake', 'apply', 'summary'];
+function decimalComma(value) {
+  if (!value || typeof value !== 'object') return undefined;
+  for (const code of ['es', 'fr']) {
+    if (typeof value[code] !== 'string') continue;
+    // A comma between coordinates or interval endpoints is a separator.
+    const prose = value[code].replace(/[(\[]\s*[−-]?\d+(?:\.\d+)?(?:\s*,\s*[−-]?\d+(?:\.\d+)?)+\s*[)\]]/g, '');
+    const match = prose.match(/\d+,\d+/);
+    if (match) return `${code}: ${match[0]}`;
+  }
+  for (const child of Object.values(value)) {
+    const match = decimalComma(child);
+    if (match) return match;
+  }
+}
 const lessons = await Promise.all(slugs.map(async slug => {
   const lesson = JSON.parse(await read(`lessons/${slug}.json`));
-  if (lesson.slug !== slug || !lesson.definition?.en) {
+  if (lesson.slug !== slug || !lesson.definition?.en || !Object.hasOwn(levels, lesson.difficulty)) {
     throw new Error(`Invalid lesson source: ${slug}`);
   }
   const missing = untranslated(lesson);
   if (missing.length) throw new Error(`Missing translation in ${slug}: ${missing[0]}`);
+  const types = blockTypes(lesson.blocks);
+  const missingBlocks = requiredBlocks.filter(type => !types.includes(type));
+  if (missingBlocks.length) throw new Error(`Missing publication blocks in ${slug}: ${missingBlocks.join(', ')}`);
+  if (types.filter(type => type === 'mcq' || type === 'num').length < 3) {
+    throw new Error(`Expected at least three graded checks in ${slug}.`);
+  }
+  const comma = decimalComma(lesson);
+  if (comma) throw new Error(`Use a decimal point in ${slug} (${comma}).`);
   return lesson;
 }));
 const files = (await readdir(join(root, 'lessons'))).filter(name => name.endsWith('.json') && name !== 'order.json');
@@ -100,9 +131,10 @@ ${codes.filter(code => code !== lang).map(code => `<link rel="alternate" hreflan
       await writeFile(join(out, path), markup);
     }
   }
-  const list = codes.map(lang => `<section lang="${lang}" dir="${languages[lang].dir}">
-<h2>${languages[lang].lessons}</h2><ul>${lessons.map(lesson =>
-    `<li><a href="${lang}/lessons/${lesson.slug}.html">${escape(lesson.title[lang])}</a></li>`).join('')}</ul></section>`).join('');
+  const list = codes.map((lang, index) => `<section lang="${lang}" dir="${languages[lang].dir}">
+<h2>${languages[lang].lessons}</h2>${Object.entries(levels).map(([level, names]) => `
+<h3>${names[index]}</h3><ul>${lessons.filter(lesson => lesson.difficulty === level).map(lesson =>
+    `<li><a href="${lang}/lessons/${lesson.slug}.html">${escape(lesson.title[lang])}</a></li>`).join('')}</ul>`).join('')}</section>`).join('');
   await writeFile(join(out,'catalogue.html'), `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lesson index | Understand Math</title><main><h1>${codes.map(lang => languages[lang].brand).join(' · ')}</h1>${list}</main></html>`);
   if (base) {
     const urls = ['catalogue.html', ...routes].map(path => `<url><loc>${escape(new URL(path, siteBase).href)}</loc></url>`).join('');

@@ -33,16 +33,34 @@
       "ar": "قارن الرتب ٠ و½ و١ على الدالة نفسها.",
       "es": "Compara los órdenes 0, ½ y 1 en una misma función.",
       "fr": "Comparez les ordres 0, ½ et 1 pour une même fonction."
+    },
+    {
+      "en": "Explain why earlier rates of change can affect a Caputo derivative.",
+      "ar": "اشرح كيف تؤثّر معدلات التغيّر السابقة في مشتقة كابوتو.",
+      "es": "Explica por qué las tasas de cambio anteriores influyen en una derivada de Caputo.",
+      "fr": "Expliquez pourquoi les taux de variation passés peuvent influer sur une dérivée de Caputo."
+    },
+    {
+      "en": "Find the half-order derivative of a linear function starting at zero.",
+      "ar": "احسب مشتقة الرتبة ½ لدالة خطية تبدأ من الصفر.",
+      "es": "Calcula la derivada de orden ½ de una función lineal que parte de cero.",
+      "fr": "Calculez la dérivée d’ordre ½ d’une fonction linéaire qui part de zéro."
     }
   ],
   "blocks": [
     {
-      "t": "p",
+      "t": "model",
       "text": {
-        "en": "Order 0 leaves a function as it is. Order 1 gives the ordinary derivative. Order ½ is a different operation from halving the slope. For $f(t)=t$, the ordinary derivative is always 1, while the half-order derivative grows like $\\sqrt{t}$.",
-        "ar": "الرتبة ٠ تُبقي الدالة كما هي. والرتبة ١ تعطي المشتقة العادية. أما الرتبة ½ فهي عملية تختلف عن قسمة الميل على اثنين. في الدالة $f(t)=t$، المشتقة العادية تساوي ١ دائمًا، بينما تنمو مشتقة الرتبة ½ مثل $\\sqrt{t}$.",
-        "es": "El orden 0 deja la función intacta. El orden 1 da la derivada ordinaria. El orden ½ es una operación distinta de dividir la pendiente entre dos. Para $f(t)=t$, la derivada ordinaria vale siempre 1, mientras que la de orden ½ crece como $\\sqrt{t}$.",
-        "fr": "L’ordre 0 laisse la fonction telle quelle. L’ordre 1 donne la dérivée ordinaire. L’ordre ½ est une opération différente de la division de la pente par deux. Pour $f(t)=t$, la dérivée ordinaire vaut toujours 1, tandis que celle d’ordre ½ croît comme $\\sqrt{t}$."
+        "en": "Press a memory-foam cushion and hold your hand still. You can feel the push against your hand slowly change, even at the same depth. An ideal spring responds to how far you press, and an ideal shock absorber responds to how fast you press. With foam, how you pressed earlier can also matter. Fractional derivatives can model that memory. The half-order is one example of an order you could try.",
+        "ar": "اضغط على وسادة من الإسفنج المرن وثبّت يدك. قد تلاحظ أن ضغط الوسادة على يدك يتغيّر تدريجيًا حتى عند العمق نفسه. يعتمد ردّ النابض المثالي على مقدار انضغاطه، ويعتمد ردّ ممتص الصدمات المثالي على سرعة انضغاطه. أما الإسفنج فقد يتأثّر أيضًا بطريقة ضغطك عليه قبل لحظات. تساعد المشتقات الكسرية في نمذجة هذا الأثر، والرتبة ½ مثال على رتبة يمكن تجربتها.",
+        "es": "Presiona un cojín viscoelástico y mantén la mano quieta. Puedes sentir que el empuje cambia poco a poco aun sin cambiar la profundidad. Un resorte ideal responde a cuánto lo comprimes y un amortiguador ideal, a la velocidad de compresión. En la espuma también puede importar cómo la presionaste antes. Una derivada fraccionaria ayuda a modelar esa memoria. El orden ½ es un ejemplo de orden que podrías probar.",
+        "fr": "Appuyez sur un coussin en mousse à mémoire de forme et gardez la main immobile. La force exercée sur votre main peut varier, même à profondeur constante. Un ressort idéal réagit à l’enfoncement et un amortisseur idéal, à sa vitesse. La mousse peut aussi réagir à la façon dont vous avez appuyé auparavant. Une dérivée fractionnaire aide à modéliser cette mémoire. L’ordre ½ est un exemple d’ordre à essayer."
+      },
+      "title": {
+        "en": "Press a memory-foam cushion",
+        "ar": "اضغط على وسادة من الإسفنج المرن",
+        "es": "Presiona un cojín viscoelástico",
+        "fr": "Appuyez sur un coussin en mousse à mémoire de forme"
       }
     },
     {
@@ -59,12 +77,12 @@
       }
     },
     {
-      "t": "p",
+      "t": "why",
       "text": {
-        "en": "Think of a soft material that slowly relaxes after you stretch it. Its response can depend on how you stretched it earlier. The Caputo derivative captures this kind of memory: it combines rates of change from time 0 to time $t$, giving more weight to recent rates.",
-        "ar": "تخيّل مادةً لينة تسترخي تدريجيًا بعد شدّها. قد تعتمد استجابتها على طريقة شدّها في السابق. تمثّل مشتقة كابوتو هذا النوع من الذاكرة: تجمع معدلات التغيّر من الزمن ٠ إلى الزمن $t$، وتعطي المعدلات الأحدث وزنًا أكبر.",
-        "es": "Imagina un material blando que se relaja poco a poco después de estirarlo. Su respuesta puede depender de cómo lo estiraste antes. La derivada de Caputo representa esa memoria: combina las tasas de cambio desde el instante 0 hasta $t$ y da más peso a las recientes.",
-        "fr": "Imaginez un matériau souple qui se détend progressivement après avoir été étiré. Sa réponse peut dépendre de la façon dont il a été étiré auparavant. La dérivée de Caputo traduit cette mémoire : elle combine les taux de variation entre 0 et $t$ et donne plus de poids aux plus récents."
+        "en": "Each earlier rate contributes to the Caputo derivative, and the most recent rates have more weight. In the graph, the ordinary derivative of $f(t)=t$ is always 1. Its half-order derivative grows with the length of the time interval.",
+        "ar": "يساهم كل معدل تغيّر سابق في مشتقة كابوتو، والمعدلات الأحدث لها وزن أكبر. في الرسم، المشتقة العادية للدالة $f(t)=t$ تساوي ١ دائمًا. أما مشتقة الرتبة ½ فتزداد كلما طالت الفترة الزمنية.",
+        "es": "Cada tasa anterior contribuye a la derivada de Caputo y las más recientes tienen más peso. En la gráfica, la derivada ordinaria de $f(t)=t$ siempre vale 1. La derivada de orden ½ crece con la longitud del intervalo de tiempo.",
+        "fr": "Chaque taux de variation passé contribue à la dérivée de Caputo et les plus récents ont un poids plus grand. Sur le graphique, la dérivée ordinaire de $f(t)=t$ vaut toujours 1. La dérivée d’ordre ½ croît avec la durée de l’intervalle."
       }
     },
     {
@@ -104,10 +122,57 @@
         {
           "en": "Divide by $\\sqrt{\\pi}$ to get $D_{C,0}^{1/2}t=2\\sqrt{t}/\\sqrt{\\pi}$. The graph shows about 1.128 at $t=1$ and 2.257 at $t=4$.",
           "ar": "اقسم على $\\sqrt{\\pi}$ لتحصل على $D_{C,0}^{1/2}t=2\\sqrt{t}/\\sqrt{\\pi}$. يظهر الرسم قيمة تقارب ١٫١٢٨ عند $t=1$ و٢٫٢٥٧ عند $t=4$.",
-          "es": "Divide entre $\\sqrt{\\pi}$ para obtener $D_{C,0}^{1/2}t=2\\sqrt{t}/\\sqrt{\\pi}$. La gráfica muestra aproximadamente 1,128 en $t=1$ y 2,257 en $t=4$.",
-          "fr": "Divisons par $\\sqrt{\\pi}$ pour obtenir $D_{C,0}^{1/2}t=2\\sqrt{t}/\\sqrt{\\pi}$. Le graphique donne environ 1,128 à $t=1$ et 2,257 à $t=4$."
+          "es": "Divide entre $\\sqrt{\\pi}$ para obtener $D_{C,0}^{1/2}t=2\\sqrt{t}/\\sqrt{\\pi}$. La gráfica muestra aproximadamente 1.128 en $t=1$ y 2.257 en $t=4$.",
+          "fr": "Divisons par $\\sqrt{\\pi}$ pour obtenir $D_{C,0}^{1/2}t=2\\sqrt{t}/\\sqrt{\\pi}$. Le graphique donne environ 1.128 à $t=1$ et 2.257 à $t=4$."
         }
-      ]
+      ],
+      "figure": {
+        "kind": "fn",
+        "xr": [
+          0,
+          4
+        ],
+        "yr": [
+          0,
+          3
+        ],
+        "xstep": 1,
+        "ystep": 1,
+        "curves": [
+          {
+            "f": "2*sqrt(x/PI)",
+            "label": "2√t / √π",
+            "lx": 3.2
+          },
+          {
+            "f": "1",
+            "label": "1",
+            "lx": 3.2,
+            "dash": true
+          }
+        ],
+        "points": [
+          {
+            "x": 1,
+            "y": 1.128379167,
+            "label": "1.128",
+            "dy": -16
+          },
+          {
+            "x": 4,
+            "y": 2.256758334,
+            "label": "2.257",
+            "dx": -70,
+            "dy": -12
+          }
+        ],
+        "caption": {
+          "en": "The half-order result grows with time. The dashed line is the ordinary derivative.",
+          "ar": "تزداد قيمة مشتقة الرتبة ½ مع الزمن. ويمثّل الخط المتقطّع المشتقة العادية.",
+          "es": "El resultado de orden ½ crece con el tiempo. La línea discontinua es la derivada ordinaria.",
+          "fr": "Le résultat d’ordre ½ augmente avec le temps. La ligne en pointillés représente la dérivée ordinaire."
+        }
+      }
     },
     {
       "t": "example",
@@ -179,6 +244,83 @@
         "es": "El orden 0 conserva la función original, así que el valor es 9.",
         "fr": "L’ordre 0 conserve la fonction d’origine, donc la valeur est 9."
       }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "Take the ordinary derivative and divide by two.",
+        "ar": "اقسم المشتقة العادية على اثنين.",
+        "es": "Divide la derivada ordinaria entre dos.",
+        "fr": "Divisez la dérivée ordinaire par deux."
+      },
+      "right": {
+        "en": "The order ½ specifies how to combine past rates of change.",
+        "ar": "تحدّد الرتبة ½ طريقة جمع معدلات التغيّر السابقة.",
+        "es": "El orden ½ indica cómo se combinan las tasas de cambio pasadas.",
+        "fr": "L’ordre ½ détermine comment combiner les taux de variation passés."
+      },
+      "why": {
+        "en": "For $f(t)=t$, half the ordinary derivative would always be 0.5. The half-order result at $t=1$ is about 1.128 and grows with $t$.",
+        "ar": "للدالة $f(t)=t$، نصف المشتقة العادية يساوي دائمًا ٠٫٥. أما مشتقة الرتبة ½ فتساوي نحو ١٫١٢٨ عند $t=1$، وتزداد مع $t$.",
+        "es": "Para $f(t)=t$, la mitad de la derivada ordinaria sería siempre 0.5. El resultado de orden ½ vale aproximadamente 1.128 en $t=1$ y aumenta con $t$.",
+        "fr": "Pour $f(t)=t$, la moitié de la dérivée ordinaire vaudrait toujours 0.5. Le résultat d’ordre ½ vaut environ 1.128 à $t=1$ et augmente avec $t$."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Materials that relax slowly",
+            "ar": "مواد ترتخي ببطء",
+            "es": "Materiales que se relajan lentamente",
+            "fr": "Matériaux qui se détendent lentement"
+          },
+          "text": {
+            "en": "Stretch a soft plastic strip and hold it. The pull weakens slowly, as if the strip remembers how it was stretched. Fractional derivatives describe that memory.",
+            "ar": "مُدّ شريطاً من البلاستيك اللين وثبّته. تضعف قوة الشد ببطء، كأن الشريط يتذكّر كيف مُدّ. المشتقات الكسرية تصف هذه الذاكرة.",
+            "es": "Estira una tira de plástico blando y mantenla así. La fuerza se debilita despacio, como si la tira recordara cómo se estiró. Las derivadas fraccionarias describen esa memoria.",
+            "fr": "Étirez une bande de plastique souple et maintenez-la. La force faiblit lentement, comme si la bande se souvenait de son étirement. Les dérivées fractionnaires décrivent cette mémoire."
+          }
+        }
+      ]
+    },
+    {
+      "t": "history",
+      "text": {
+        "en": "In 1967 Michele Caputo published a mathematical model for energy loss in materials, using the fractional derivative now named after him. The paper connected fractional calculus to measurable material behavior.",
+        "ar": "نشر ميكيلي كابوتو عام ١٩٦٧ نموذجًا رياضيًا لفقدان الطاقة في المواد استخدم فيه المشتقة الكسرية التي تحمل اسمه اليوم. ربط بحثه الحساب الكسري بسلوك المواد القابل للقياس.",
+        "es": "En 1967, Michele Caputo publicó un modelo de pérdida de energía en materiales que usaba la derivada fraccionaria que hoy lleva su nombre. El artículo relacionó el cálculo fraccionario con el comportamiento medible de los materiales.",
+        "fr": "En 1967, Michele Caputo publia un modèle de dissipation d’énergie dans les matériaux utilisant la dérivée fractionnaire qui porte aujourd’hui son nom. Il relia ainsi le calcul fractionnaire au comportement mesurable des matériaux."
+      },
+      "evidence": "documented"
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Explain in one sentence why the half-order derivative of $f(t)=t$ grows even though its ordinary derivative is constant. Use the idea of a growing history.",
+        "ar": "اشرح في جملة واحدة لماذا تزداد مشتقة الرتبة ½ للدالة $f(t)=t$ رغم ثبات مشتقتها العادية. فكّر في ازدياد الفترة التي تدخل في الحساب.",
+        "es": "Explica en una frase por qué crece la derivada de orden ½ de $f(t)=t$ aunque su derivada ordinaria sea constante. Piensa en cómo se amplía el historial.",
+        "fr": "Expliquez en une phrase pourquoi la dérivée d’ordre ½ de $f(t)=t$ augmente alors que sa dérivée ordinaire est constante. Pensez à la durée croissante du passé pris en compte."
+      },
+      "prompt": true
+    },
+    {
+      "t": "summary",
+      "items": [
+        {
+          "en": "The Caputo derivative weights past rates of change, with more weight on recent ones.",
+          "ar": "تعطي مشتقة كابوتو أوزانًا مختلفة لمعدلات التغيّر السابقة، والوزن أكبر للمعدلات الأحدث.",
+          "es": "La derivada de Caputo pondera las tasas de cambio pasadas y da más peso a las recientes.",
+          "fr": "La dérivée de Caputo pondère les taux de variation passés, avec plus de poids pour les récents."
+        },
+        {
+          "en": "For $f(t)=t$, order 1 gives 1 and order ½ gives $2\\sqrt{t}/\\sqrt{\\pi}$.",
+          "ar": "للدالة $f(t)=t$، تعطي الرتبة ١ القيمة ١، وتعطي الرتبة ½ القيمة $2\\sqrt{t}/\\sqrt{\\pi}$.",
+          "es": "Para $f(t)=t$, el orden 1 da 1 y el orden ½ da $2\\sqrt{t}/\\sqrt{\\pi}$.",
+          "fr": "Pour $f(t)=t$, l’ordre 1 donne 1 et l’ordre ½ donne $2\\sqrt{t}/\\sqrt{\\pi}$."
+        }
+      ]
     }
   ],
   "refs": [

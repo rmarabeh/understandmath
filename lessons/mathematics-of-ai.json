@@ -58,64 +58,21 @@
     {
       "t": "model",
       "title": {
-        "en": "Predicting house prices",
-        "ar": "التنبؤ بأسعار المنازل",
-        "es": "Predecir precios de casas",
-        "fr": "Prédire le prix des maisons"
+        "en": "Find your way downhill in the fog",
+        "ar": "انزل المنحدر وسط الضباب",
+        "es": "Baja por la ladera en la niebla",
+        "fr": "Descendez la pente dans le brouillard"
       },
       "text": {
-        "en": "You have data for five houses: size and price. You guess the rule \"price = $w$ × size\" and measure how wrong it is. Then you adjust $w$ to make the error smaller, again and again. That is exactly how a machine \"learns\".",
-        "ar": "لديك بيانات خمسة منازل: المساحة والسعر. تخمّن القاعدة «السعر = $w$ × المساحة» وتقيس مقدار خطئها، ثم تعدّل $w$ لتقليل الخطأ، مرة بعد مرة. وهكذا بالضبط «تتعلم» الآلة.",
-        "es": "Tienes datos de cinco casas: tamaño y precio. Propones la regla «precio = $w$ × tamaño» y mides cuánto se equivoca. Luego ajustas $w$ para reducir el error, una y otra vez. Así es exactamente como «aprende» una máquina.",
-        "fr": "Vous avez des données sur cinq maisons : surface et prix. Vous supposez la règle « prix = $w$ × surface » et mesurez son erreur. Vous ajustez ensuite $w$ pour réduire l’erreur, encore et encore. C’est exactement ainsi qu’une machine « apprend »."
+        "en": "Imagine walking on a hill in thick fog. You can feel which way slopes down where you stand. Take a small step downhill, then check the slope again. A model can do something similar: it uses the local slope of its error to adjust a setting in the direction that reduces error.",
+        "ar": "تخيّل أنك على تلّ وسط ضباب كثيف. يمكنك أن تشعر باتجاه الانحدار تحت قدميك. خذ خطوة صغيرة نزولًا، ثم تحسّس الميل من جديد. يفعل النموذج شيئًا مشابهًا: يستخدم ميل الخطأ عند القيمة الحالية ليعدّل أحد إعداداته في الاتجاه الذي يقلّل الخطأ.",
+        "es": "Imagina que estás en una colina con niebla espesa. Puedes sentir hacia dónde baja el terreno bajo tus pies. Da un paso pequeño cuesta abajo y vuelve a comprobar la pendiente. Un modelo hace algo parecido: usa la pendiente local del error para ajustar un parámetro en la dirección que reduce el error.",
+        "fr": "Imaginez-vous sur une colline dans un brouillard épais. Vous sentez dans quel sens le sol descend sous vos pieds. Faites un petit pas dans ce sens, puis vérifiez à nouveau la pente. Un modèle fait de même : il utilise la pente locale de son erreur pour ajuster un paramètre dans le sens qui réduit cette erreur."
       }
     },
     {
-      "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🏡",
-          "label": {
-            "en": "House size and price",
-            "ar": "مساحة المنزل وسعره",
-            "es": "Tamaño y precio de casas",
-            "fr": "Surface et prix d’une maison"
-          },
-          "value": ""
-        },
-        {
-          "icon": "🧮",
-          "label": {
-            "en": "Predict, then check",
-            "ar": "تنبّأ ثم تحقّق",
-            "es": "Predice y comprueba",
-            "fr": "Prédire, puis vérifier"
-          },
-          "value": {
-            "en": "w × size",
-            "ar": "w × المساحة",
-            "es": "w × tamaño",
-            "fr": "w × surface"
-          }
-        },
-        {
-          "icon": "🎯",
-          "label": {
-            "en": "Adjust the prediction",
-            "ar": "عدّل التنبؤ",
-            "es": "Ajusta la predicción",
-            "fr": "Ajuster la prédiction"
-          },
-          "value": ""
-        }
-      ],
-      "caption": {
-        "en": "House size and price, Predict, then check (w × size), Adjust the prediction.",
-        "ar": "مساحة المنزل وسعره، تنبّأ ثم تحقّق (w × المساحة)، عدّل التنبؤ.",
-        "es": "Tamaño y precio de casas, Predice y comprueba (w × tamaño), Ajusta la predicción.",
-        "fr": "Surface et prix d’une maison, prédire puis vérifier (w × surface), ajuster la prédiction."
-      }
+      "t": "widget",
+      "w": "downhillSteps"
     },
     {
       "t": "visual",

@@ -328,17 +328,26 @@
           "fr": "Coupez le long de la ligne du milieu. Le ruban reste d’un seul tenant et forme une boucle deux fois plus longue."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "figure": {
+        "kind": "mobius-strip",
+        "caption": {
+          "en": "One half twist swaps the long edges before the ends are joined. Follow the dashed centerline around the strip.",
+          "ar": "نصف لفة يبدّل الحافتين الطويلتين قبل وصل الطرفين. تتبّع خط المنتصف المتقطّع حول الشريط.",
+          "es": "Una media vuelta intercambia los bordes largos antes de unir los extremos. Sigue la línea central discontinua alrededor de la cinta.",
+          "fr": "Un demi-tour de torsion échange les deux longs bords avant de joindre les extrémités. Suivez la ligne médiane en pointillés tout autour du ruban."
+        }
+      }
     },
     {
-      "t": "visual",
-      "kind": "mobius-strip",
-      "caption": {
-        "en": "One half twist swaps the long edges before the ends are joined. Follow the dashed centerline around the strip.",
-        "ar": "نصف لفة يبدّل الحافتين الطويلتين قبل وصل الطرفين. تتبّع خط المنتصف المتقطّع حول الشريط.",
-        "es": "Una media vuelta intercambia los bordes largos antes de unir los extremos. Sigue la línea central discontinua alrededor de la cinta.",
-        "fr": "Un demi-tour de torsion échange les deux longs bords avant de joindre les extrémités. Suivez la ligne médiane en pointillés tout autour du ruban."
-      }
+      "t": "p",
+      "text": {
+        "en": "Trace an edge of the strip in the drawing: a full trip around brings you to the opposite edge of the original rectangle.",
+        "ar": "تتبّع حافة الشريط في الرسم. بعد دورة تصل إلى الحافة المقابلة من المستطيل الأصلي.",
+        "es": "Sigue un borde de la banda en el dibujo. Tras una vuelta llegas al borde opuesto del rectángulo original.",
+        "fr": "Suivez un bord du ruban sur le dessin. Après un tour, vous arrivez au bord opposé du rectangle d’origine."
+      },
+      "ofExample": true
     },
     {
       "t": "mistake",
@@ -457,7 +466,47 @@
           "fr": "Un homéomorphisme entre les deux conserverait la connexité : il n’en existe donc pas."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "figure": {
+        "kind": "numberline",
+        "min": -1,
+        "max": 4,
+        "step": 1,
+        "ranges": [
+          {
+            "from": 0,
+            "to": 1
+          },
+          {
+            "from": 2,
+            "to": 3
+          }
+        ],
+        "points": [
+          {
+            "v": 0,
+            "color": "var(--primary-text)"
+          },
+          {
+            "v": 1,
+            "color": "var(--primary-text)"
+          },
+          {
+            "v": 2,
+            "color": "var(--primary-text)"
+          },
+          {
+            "v": 3,
+            "color": "var(--primary-text)"
+          }
+        ],
+        "caption": {
+          "en": "Each segment is connected. The gap between 1 and 2 separates them into two components.",
+          "ar": "كل قطعة متصلة. وتفصل الفجوة بين ١ و٢ القطعتين إلى مكوّنين متصلين.",
+          "es": "Cada segmento es conexo. El hueco entre 1 y 2 los separa en dos componentes.",
+          "fr": "Chaque segment est connexe. Le vide entre 1 et 2 les sépare en deux composantes."
+        }
+      }
     },
     {
       "t": "mcq",

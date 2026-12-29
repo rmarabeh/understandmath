@@ -2643,7 +2643,7 @@ const SHOW_MISTAKES = false;
 /** An example marked "explains" in its lesson file carries part of the explanation, so it is always shown.
  *  "section" keeps it inside the section it belongs to. */
 const isHidden = b => b.t === 'example' && !b.explains && !SHOW_WORKED_EXAMPLES || b.t === 'mistake' && !SHOW_MISTAKES || isQuestion(b) && !SHOW_QUESTIONS;
-const isQuestion = b => b.t === 'mcq' || b.t === 'num';
+const isQuestion = b => b.t === 'mcq' || b.t === 'num' || b.prompt;
 
 /** Titled rows the reader has opened. They stay open after a language change or when coming back to the lesson. */
 const OPEN_ROWS = new Set();
@@ -2670,7 +2670,7 @@ function revealPart(selector) {
 /**
  * Sort a lesson into what the reader sees first and the titled rows below it.
  * `intro` is the first section. Later sections, examples and notes become rows.
- * A picture that follows an example or a note belongs to it, and so does text marked "ofExample".
+ * A picture that follows an example or a note belongs to it unless marked "explains", and so does text marked "ofExample".
  */
 function lessonLayout(ls, skip) {
   const parts = ls.blocks.flatMap((b, k) => k === skip ? [] :
@@ -2688,7 +2688,7 @@ function lessonLayout(ls, skip) {
     else if (b.t === 'example' && b.explains !== 'section' || b.t === 'practical' && practicalTitle(b.id)) addRow(examples);
     else if (b.t === 'proof' || b.t === 'deeper') addRow(ideas);
     else if (b.t === 'mistake' || b.t === 'apply' || b.t === 'history' && !(section.heading && first)) addRow(notes);
-    else if (host && (b.t === 'visual' || b.ofExample)) host.after.push(part);
+    else if (host && !b.explains && (b.t === 'visual' || b.ofExample)) host.after.push(part);
     else {
       if (first) ideas.push(section);
       section.body.push(part);
