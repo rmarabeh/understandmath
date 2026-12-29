@@ -174,7 +174,42 @@
           "fr": "Pour que le produit soit nul, il faut qu’au moins un facteur soit nul. Les racines sont donc $x=−2$ et $x=−3$."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "figure": {
+        "kind": "fn",
+        "caption": {
+          "en": "Each zero of a factor gives an x-intercept.",
+          "ar": "كل قيمة تصفّر أحد العوامل تعطي نقطة تقاطع مع محور x.",
+          "es": "Cada cero de un factor da un corte con el eje x.",
+          "fr": "Chaque zéro d’un facteur donne une intersection avec l’axe des x."
+        },
+        "xr": [
+          -5,
+          0
+        ],
+        "yr": [
+          -2,
+          7
+        ],
+        "curves": [
+          {
+            "f": "(x+2)*(x+3)"
+          }
+        ],
+        "points": [
+          {
+            "x": -3,
+            "y": 0,
+            "label": "−3",
+            "dx": -34
+          },
+          {
+            "x": -2,
+            "y": 0,
+            "label": "−2"
+          }
+        ]
+      }
     },
     {
       "t": "why",
@@ -207,7 +242,43 @@
           "fr": "Les facteurs $(x+8)(x−5)$ donnent les racines −8 et 5. Une largeur est positive : elle est donc de 5 m."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "figure": {
+        "kind": "fn",
+        "caption": {
+          "en": "Both values solve the equation, but only 5 m is a possible width.",
+          "ar": "القيمتان تحقّقان المعادلة، والعرض الممكن هو ٥ أمتار.",
+          "es": "Ambos valores resuelven la ecuación. Solo 5 m puede ser la anchura.",
+          "fr": "Les deux valeurs satisfont l’équation. Seuls 5 m peuvent être la largeur."
+        },
+        "xr": [
+          -10,
+          8
+        ],
+        "yr": [
+          -50,
+          60
+        ],
+        "curves": [
+          {
+            "f": "(x+8)*(x-5)"
+          }
+        ],
+        "points": [
+          {
+            "x": -8,
+            "y": 0,
+            "label": "−8"
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "label": "5 m"
+          }
+        ],
+        "xstep": 2,
+        "ystep": 10
+      }
     },
     {
       "t": "mistake",

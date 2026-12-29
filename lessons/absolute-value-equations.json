@@ -318,7 +318,44 @@
           "fr": "Vérification : $|2(5) − 3| = |7| = 7$ ✓ et $|2(−2) − 3| = |−7| = 7$ ✓."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "figure": {
+        "kind": "numberline",
+        "caption": {
+          "en": "The two solutions are equally far from 1.5.",
+          "ar": "الحلان على البُعد نفسه من ١٫٥.",
+          "es": "Las dos soluciones están a igual distancia de 1,5.",
+          "fr": "Les deux solutions sont à égale distance de 1,5."
+        },
+        "min": -3,
+        "max": 6,
+        "step": 1,
+        "points": [
+          {
+            "v": -2,
+            "open": false,
+            "label": "x = −2"
+          },
+          {
+            "v": 5,
+            "open": false,
+            "label": "x = 5"
+          }
+        ],
+        "ranges": [],
+        "jumps": [
+          {
+            "from": 1.5,
+            "to": -2,
+            "label": "3.5"
+          },
+          {
+            "from": 1.5,
+            "to": 5,
+            "label": "3.5"
+          }
+        ]
+      }
     },
     {
       "t": "example",
@@ -342,7 +379,37 @@
           "fr": "Une distance ne peut pas valoir −1 : il n’y a **aucune solution** (∅). Isolez toujours la valeur absolue avant de conclure."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "figure": {
+        "kind": "fn",
+        "caption": {
+          "en": "A distance never meets the line y = −1.",
+          "ar": "منحنى المسافة لا يلتقي المستقيم y = −1.",
+          "es": "La distancia nunca alcanza la recta y = −1.",
+          "fr": "La courbe des distances ne rencontre jamais la droite y = −1."
+        },
+        "xr": [
+          -5,
+          3
+        ],
+        "yr": [
+          -2,
+          5
+        ],
+        "curves": [
+          {
+            "f": "abs(x+1)",
+            "label": "y = |x + 1|",
+            "lx": 2.4
+          },
+          {
+            "f": "-1",
+            "label": "y = −1",
+            "lx": 1
+          }
+        ],
+        "points": []
+      }
     },
     {
       "t": "example",
@@ -360,7 +427,28 @@
           "fr": "Le seul nombre à 0 unité de 4 est 4 lui-même, donc $x = 4$."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "figure": {
+        "kind": "numberline",
+        "caption": {
+          "en": "Only 4 is zero units from 4.",
+          "ar": "العدد ٤ وحده يبعد صفر وحدة عن ٤.",
+          "es": "Solo el 4 está a cero unidades del 4.",
+          "fr": "Seul 4 est à une distance nulle de 4."
+        },
+        "min": 0,
+        "max": 8,
+        "step": 1,
+        "points": [
+          {
+            "v": 4,
+            "open": false,
+            "label": "x = 4"
+          }
+        ],
+        "ranges": [],
+        "jumps": []
+      }
     },
     {
       "t": "mistake",

@@ -407,7 +407,47 @@
           "fr": "Factorisez le trinôme : $p(x) = (x − 1)(x − 2)(x − 3)$. Racines 1, 2, 3."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "figure": {
+        "kind": "fn",
+        "caption": {
+          "en": "The curve crosses the x-axis at the three roots.",
+          "ar": "يقطع المنحنى محور x عند الجذور الثلاثة.",
+          "es": "La curva cruza el eje x en las tres raíces.",
+          "fr": "La courbe coupe l’axe des x aux trois racines."
+        },
+        "xr": [
+          0,
+          4
+        ],
+        "yr": [
+          -6,
+          6
+        ],
+        "curves": [
+          {
+            "f": "(x-1)*(x-2)*(x-3)"
+          }
+        ],
+        "points": [
+          {
+            "x": 1,
+            "y": 0,
+            "label": "1"
+          },
+          {
+            "x": 2,
+            "y": 0,
+            "label": "2"
+          },
+          {
+            "x": 3,
+            "y": 0,
+            "label": "3"
+          }
+        ],
+        "ystep": 2
+      }
     },
     {
       "t": "visual",

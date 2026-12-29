@@ -132,7 +132,43 @@
           "fr": "Remplacez dans l’équation : $2×4+3=11$. Les deux membres sont égaux."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "figure": {
+        "t": "visual",
+        "kind": "balance",
+        "dur": 2600,
+        "left": [
+          "x",
+          "x",
+          "1!",
+          "1!",
+          "1!"
+        ],
+        "right": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1!",
+          "1!",
+          "1!"
+        ],
+        "l1": "2x + 3",
+        "r1": "11",
+        "l2": "2x",
+        "r2": "8",
+        "result": "2x + 3 = 11  →  2x = 8  →  x = 4",
+        "caption": {
+          "en": "An equation is a balance. Take 3 from **both** pans and it stays level: $2x = 8$, so each $x$ balances 4.",
+          "ar": "المعادلة ميزان. أزل 3 من **الكفتين** فيبقى متوازناً: $2x = 8$، إذن كل $x$ يوازن 4.",
+          "es": "Una ecuación es una balanza. Quita 3 de **ambos** platillos y sigue nivelada: $2x = 8$, así que cada $x$ equilibra 4.",
+          "fr": "Une équation est une balance. Retirez 3 des **deux** plateaux et elle reste en équilibre : $2x = 8$, donc chaque $x$ équilibre 4."
+        }
+      }
     },
     {
       "t": "h",
@@ -251,7 +287,44 @@
           "fr": "Vérification : $2(9 − 4) = 10 = 9 + 1$ ✓."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "figure": {
+        "kind": "fn",
+        "caption": {
+          "en": "At x = 9, both sides equal 10.",
+          "ar": "عند x = 9 يساوي الطرفان ١٠.",
+          "es": "En x = 9 ambos lados valen 10.",
+          "fr": "Pour x = 9, les deux membres valent 10."
+        },
+        "xr": [
+          3,
+          12
+        ],
+        "yr": [
+          -3,
+          17
+        ],
+        "curves": [
+          {
+            "f": "2*(x-4)",
+            "label": "2(x − 4)",
+            "lx": 5
+          },
+          {
+            "f": "x+1",
+            "label": "x + 1",
+            "lx": 5
+          }
+        ],
+        "points": [
+          {
+            "x": 9,
+            "y": 10,
+            "label": "(9, 10)"
+          }
+        ],
+        "ystep": 2
+      }
     },
     {
       "t": "p",
