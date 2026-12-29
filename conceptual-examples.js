@@ -906,7 +906,13 @@ registerOptimisationChoice('optimisationRoutes',
       ['M78 125 L151 56 H487 L562 125', 320, 56],
       ['M78 125 L141 198 H498 L562 125', 320, 198]
     ];
-    return routes.map(([path], i) => examplePath(path, i === winner ? exampleBlue : 'var(--muted)',
+    const streetMap = `<rect x="16" y="16" width="608" height="218" rx="16" fill="var(--soft)" stroke="var(--line)"/>
+      <path d="M194 17 C128 74 240 104 194 155 S145 206 164 233" fill="none" stroke="#38bdf8" stroke-width="18" opacity=".32"/>
+      <path d="M225 27 H303 V48 H225 Z M428 146 H485 V188 H428 Z M65 155 H116 V187 H65 Z" fill="#10b981" opacity=".22"/>
+      <path d="M26 89 H612 M26 161 H611 M124 24 V223 M256 59 V224 M340 24 V224 M442 23 V220 M536 24 V222
+        M290 22 L360 91 L416 130 L507 219 M28 206 L86 168 L151 112 L220 65" fill="none" stroke="var(--muted)" stroke-width="3" opacity=".23"/>
+      <path d="M263 94 H332 V119 H263 Z M350 94 H435 V119 H350 Z M351 132 H408 V156 H351 Z M450 27 H517 V50 H450 Z M547 166 H608 V214 H547 Z" fill="var(--muted)" opacity=".12"/>`;
+    return streetMap + routes.map(([path], i) => examplePath(path, i === winner ? exampleBlue : 'var(--muted)',
       i === winner ? 'style="stroke-width:9"' : 'stroke-dasharray="8 7"')).join('') +
       routes.map(([, x, y], i) => exampleDot(x, y, i === winner ? exampleBlue : 'var(--muted)', 19) +
         exampleLabel(x, y + 7, L(optimisationLetters[i]), 21, 'var(--card)')).join('') +
