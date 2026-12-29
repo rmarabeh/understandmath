@@ -319,7 +319,33 @@
           "fr": "Vérifiez $x = 0$ : $5 ≤ 11$ ✓. Vérifiez $x = −4$ : $13 ≤ 11$ ✗, comme prévu."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "figure": {
+        "kind": "numberline",
+        "caption": {
+          "en": "The filled point includes −3. The ray shows all greater values.",
+          "ar": "النقطة المصمتة تشمل −٣، والشعاع يبيّن كل القيم الأكبر.",
+          "es": "El punto lleno incluye −3. La semirrecta muestra todos los valores mayores.",
+          "fr": "Le point plein inclut −3. La demi-droite montre toutes les valeurs supérieures."
+        },
+        "min": -6,
+        "max": 4,
+        "step": 1,
+        "points": [
+          {
+            "v": -3,
+            "open": false,
+            "label": "x = −3"
+          }
+        ],
+        "ranges": [
+          {
+            "from": -3,
+            "to": null
+          }
+        ],
+        "jumps": []
+      }
     },
     {
       "t": "mistake",

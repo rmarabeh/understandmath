@@ -259,7 +259,64 @@
           "es": "Con menos de 100 minutos, B está más abajo en la gráfica. Con más de 100 minutos, lo está A.",
           "fr": "En dessous de 100 minutes, B est plus bas sur le graphique. Au-delà de 100 minutes, c’est A."
         }
-      ]
+      ],
+      "figure": {
+        "t": "visual",
+        "kind": "fn",
+        "xr": [
+          0,
+          200
+        ],
+        "yr": [
+          0,
+          80
+        ],
+        "xstep": 25,
+        "ystep": 10,
+        "curves": [
+          {
+            "f": "15+0.25*x",
+            "color": "#2563eb",
+            "label": {
+              "en": "Plan A",
+              "ar": "الباقة أ",
+              "es": "Plan A",
+              "fr": "Forfait A"
+            },
+            "lx": 185
+          },
+          {
+            "f": "0.4*x",
+            "color": "#f59e0b",
+            "label": {
+              "en": "Plan B",
+              "ar": "الباقة ب",
+              "es": "Plan B",
+              "fr": "Forfait B"
+            },
+            "lx": 170
+          }
+        ],
+        "points": [
+          {
+            "x": 100,
+            "y": 40,
+            "label": {
+              "en": "(100, 40) solves both",
+              "ar": "(100, 40) تحقق الاثنتين",
+              "es": "(100, 40) resuelve ambas",
+              "fr": "(100, 40) vérifie les deux"
+            },
+            "dy": 22
+          }
+        ],
+        "caption": {
+          "en": "Horizontal: minutes used. Vertical: total cost. Read the cheaper plan by looking for the lower line on either side of (100, 40).",
+          "ar": "المحور الأفقي للدقائق المستخدمة، والرأسي للتكلفة الإجمالية. لمعرفة الباقة الأرخص، انظر إلى المستقيم الأدنى قبل نقطة التقاطع (١٠٠، ٤٠) وبعدها.",
+          "es": "Horizontal: minutos usados. Vertical: costo total. El plan más barato es la recta que queda más abajo a cada lado de (100, 40).",
+          "fr": "Horizontalement : minutes utilisées. Verticalement : coût total. Le forfait le moins cher est la droite la plus basse de chaque côté de (100, 40)."
+        }
+      }
     },
     {
       "t": "visual",
@@ -426,7 +483,43 @@
           "fr": "Remplacez : $2 + 2y = 8$, donc $y = 3$. Vérification : $3(2) − 3 = 3$ ✓."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "figure": {
+        "kind": "fn",
+        "caption": {
+          "en": "The shared point satisfies both equations.",
+          "ar": "نقطة التقاطع تحقّق المعادلتين.",
+          "es": "El punto de intersección satisface ambas ecuaciones.",
+          "fr": "Le point d’intersection vérifie les deux équations."
+        },
+        "xr": [
+          0,
+          5
+        ],
+        "yr": [
+          -2,
+          7
+        ],
+        "curves": [
+          {
+            "f": "(8-x)/2",
+            "label": "x + 2y = 8",
+            "lx": 0.8
+          },
+          {
+            "f": "3*x-3",
+            "label": "3x − y = 3",
+            "lx": 3
+          }
+        ],
+        "points": [
+          {
+            "x": 2,
+            "y": 3,
+            "label": "(2, 3)"
+          }
+        ]
+      }
     },
     {
       "t": "mistake",

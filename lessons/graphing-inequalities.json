@@ -167,7 +167,50 @@
           "fr": "Sur la droite d’égalité, le budget est utilisé exactement. Se déplacer d’un côté diminue le total, de l’autre il augmente."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "figure": {
+        "kind": "fn",
+        "caption": {
+          "en": "The shaded triangle contains the trips that fit the budget, including the boundary.",
+          "ar": "المنطقة المظللة تشمل الرحلات ضمن الميزانية، بما فيها نقاط الخط الحدّي.",
+          "es": "La región sombreada contiene los viajes que caben en el presupuesto, incluido el borde.",
+          "fr": "La zone colorée contient les trajets qui respectent le budget, frontière comprise."
+        },
+        "xr": [
+          0,
+          5
+        ],
+        "yr": [
+          0,
+          7
+        ],
+        "curves": [
+          {
+            "f": "6-1.5*x",
+            "label": "3x + 2y = 12",
+            "lx": 1.1
+          }
+        ],
+        "points": [
+          {
+            "x": 0,
+            "y": 6,
+            "label": "(0, 6)"
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "label": "(4, 0)",
+            "dx": -9
+          }
+        ],
+        "fill": {
+          "f": "6-1.5*x",
+          "from": 0,
+          "to": 4,
+          "color": "#0d9488"
+        }
+      }
     },
     {
       "t": "why",
@@ -200,7 +243,53 @@
           "fr": "Pour $(3,2)$, le coût est 13 : il est donc à l’extérieur."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "figure": {
+        "kind": "fn",
+        "caption": {
+          "en": "(2, 3) uses exactly 12. (3, 2) is outside because it costs 13.",
+          "ar": "تكلفة النقطة (2, 3) تساوي ١٢. وتقع (3, 2) خارج المنطقة لأن تكلفتها ١٣.",
+          "es": "(2, 3) cuesta exactamente 12. (3, 2) queda fuera porque cuesta 13.",
+          "fr": "(2, 3) coûte exactement 12. (3, 2) se trouve hors de la zone car il coûte 13."
+        },
+        "xr": [
+          0,
+          5
+        ],
+        "yr": [
+          0,
+          7
+        ],
+        "curves": [
+          {
+            "f": "6-1.5*x",
+            "label": "3x + 2y = 12",
+            "lx": 1.1
+          }
+        ],
+        "points": [
+          {
+            "x": 2,
+            "y": 3,
+            "label": "(2, 3)",
+            "dy": -15,
+            "color": "#0f766e"
+          },
+          {
+            "x": 3,
+            "y": 2,
+            "label": "(3, 2)",
+            "dy": -15,
+            "color": "#be123c"
+          }
+        ],
+        "fill": {
+          "f": "6-1.5*x",
+          "from": 0,
+          "to": 4,
+          "color": "#0d9488"
+        }
+      }
     },
     {
       "t": "mistake",

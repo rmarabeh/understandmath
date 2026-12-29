@@ -377,7 +377,8 @@
           "ar": "ضع شريطًا مساحته 3x على كلٍّ من ضلعين متجاورين لمربّع مساحته x². أبعاد الزاوية الناقصة ٣ في ٣، فإضافة ٩ تُكمل المربّع. يمثّل x في الرسم طولًا موجبًا.",
           "es": "Coloca una franja de área 3x en cada uno de dos lados contiguos del cuadrado x². La esquina que falta es de 3 por 3, así que sumar 9 completa el cuadrado. El diagrama muestra x como una longitud positiva.",
           "fr": "Placez une bande d’aire 3x sur chacun des deux côtés voisins du carré x². Le coin manquant mesure 3 sur 3 : ajouter 9 complète donc le carré. Le schéma représente x comme une longueur positive."
-        }
+        },
+        "dur": 2400
       }
     },
     {
@@ -412,7 +413,51 @@
           "fr": "$x = [[6 ± 4|2]]$, donc $x = 1$ ou $x = 5$."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "figure": {
+        "kind": "fn",
+        "caption": {
+          "en": "The lowest point is (3, −4). The x-intercepts are 1 and 5.",
+          "ar": "أدنى نقطة هي (3, −4)، ويقطع المنحنى محور x عند ١ و٥.",
+          "es": "El punto más bajo es (3, −4). Los cortes con el eje x son 1 y 5.",
+          "fr": "Le point le plus bas est (3, −4). La courbe coupe l’axe des x en 1 et 5."
+        },
+        "xr": [
+          0,
+          6
+        ],
+        "yr": [
+          -5,
+          6
+        ],
+        "curves": [
+          {
+            "f": "(x-3)**2-4"
+          }
+        ],
+        "points": [
+          {
+            "x": 1,
+            "y": 0,
+            "label": "1"
+          },
+          {
+            "x": 3,
+            "y": -4,
+            "label": "(3, −4)"
+          },
+          {
+            "x": 5,
+            "y": 0,
+            "label": "5"
+          }
+        ],
+        "vlines": [
+          {
+            "x": 3
+          }
+        ]
+      }
     },
     {
       "t": "example",
@@ -441,7 +486,45 @@
           "es": "Llega al suelo cuando $h = 0$: $5t(4 − t) = 0$, es decir, en $t = 4$ s.",
           "fr": "Elle retombe quand $h = 0$ : $5t(4 − t) = 0$, donc en $t = 4$ s."
         }
-      ]
+      ],
+      "figure": {
+        "t": "visual",
+        "kind": "fn",
+        "xr": [
+          0,
+          4
+        ],
+        "yr": [
+          0,
+          24
+        ],
+        "xstep": 1,
+        "ystep": 5,
+        "curves": [
+          {
+            "f": "20*x - 5*x*x"
+          }
+        ],
+        "points": [
+          {
+            "x": 2,
+            "y": 20,
+            "label": "(2, 20)"
+          },
+          {
+            "x": 4,
+            "y": 0,
+            "label": "(4, 0)",
+            "dx": -42
+          }
+        ],
+        "caption": {
+          "en": "The ball reaches 20 m at 2 s, then lands at 4 s. The two parts of the parabola mirror each other about t = 2.",
+          "ar": "تصل الكرة إلى ارتفاع ٢٠ متراً في ثانيتين، ثم تهبط عند ٤ ثوانٍ. يتناظر جزآ القطع المكافئ حول الزمن ٢.",
+          "es": "La pelota alcanza 20 m a los 2 s y llega al suelo a los 4 s. Las dos partes de la parábola son simétricas respecto a t = 2.",
+          "fr": "La balle atteint 20 m à 2 s, puis retombe à 4 s. Les deux parties de la parabole sont symétriques par rapport à t = 2."
+        }
+      }
     },
     {
       "t": "visual",
@@ -623,7 +706,18 @@
           "es": "Si $x$ representa una longitud, toma $x+5=8$ para obtener $x=3$. El álgebra también permite $x+5=−8$, así que la ecuación original tiene otra raíz, $x=−13$. Completar el cuadrado en la cuadrática general da la fórmula cuadrática.",
           "fr": "Si $x$ représente une longueur, prenez $x+5=8$ pour obtenir $x=3$. L’algèbre permet aussi $x+5=−8$ : l’équation de départ a donc une autre racine, $x=−13$. Compléter le carré dans le cas général donne la formule quadratique."
         }
-      ]
+      ],
+      "figure": {
+        "kind": "square-corner-example",
+        "extra": 5,
+        "caption": {
+          "en": "The two strips each have area 5x. The missing corner has area 25.",
+          "ar": "مساحة كل شريط 5x، ومساحة الركن الناقص ٢٥.",
+          "es": "Cada tira tiene área 5x. La esquina que falta tiene área 25.",
+          "fr": "Chaque bande a une aire de 5x. Le coin manquant a une aire de 25."
+        },
+        "dur": 2400
+      }
     },
     {
       "t": "num",

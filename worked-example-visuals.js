@@ -223,6 +223,7 @@ function vMobiusStrip() {
 // Schematic area model: the corner is the only new piece.
 function vSquareCornerExample(b, P) {
   const corner = vPhase(P, .2, .85);
+  const extra = b.extra ?? 3;
   const x = 165, y = 20, side = 220, strip = 90;
   const rect = (left, top, width, height, color) =>
     `<rect x="${left}" y="${top}" width="${width}" height="${height}" fill="${color}" stroke="var(--ink)"/>`;
@@ -232,10 +233,10 @@ function vSquareCornerExample(b, P) {
     rect(x, y + side, side, strip, 'var(--predict-bg)') +
     `<rect x="${x + side}" y="${y + side}" width="${strip}" height="${strip}" fill="none" stroke="var(--ink)" stroke-dasharray="5 4"/>
      <g opacity="${corner}">${rect(x + side, y + side, strip, strip, 'var(--notice-bg)')}
-       ${vText(x + side + strip / 2, y + side + 55, '9', 'var(--ink)', 33)}</g>` +
+       ${vText(x + side + strip / 2, y + side + 55, extra ** 2, 'var(--ink)', 33)}</g>` +
     vText(x + side / 2, y + 125, 'x²', 'var(--ink)', 38) +
-    vText(x + side + strip / 2, y + 125, '3x', 'var(--ink)', 33) +
-    vText(x + side / 2, y + side + 55, '3x', 'var(--ink)', 33)
+    vText(x + side + strip / 2, y + 125, extra + 'x', 'var(--ink)', 33) +
+    vText(x + side / 2, y + side + 55, extra + 'x', 'var(--ink)', 33)
   };
 }
 

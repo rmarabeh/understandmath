@@ -241,7 +241,38 @@
           "es": "El cambio es $|9 − (−4)| = |13| = 13$ grados, la distancia entre −4 y 9 en un termómetro.",
           "fr": "La variation est $|9 − (−4)| = |13| = 13$ degrés, la distance entre −4 et 9 sur un thermomètre."
         }
-      ]
+      ],
+      "figure": {
+        "kind": "numberline",
+        "caption": {
+          "en": "From −4 to 9, the distance is 13 degrees.",
+          "ar": "المسافة من −٤ إلى ٩ هي ١٣ درجة.",
+          "es": "De −4 a 9 hay 13 grados de diferencia.",
+          "fr": "De −4 à 9, l’écart est de 13 degrés."
+        },
+        "min": -6,
+        "max": 10,
+        "step": 2,
+        "points": [
+          {
+            "v": -4,
+            "open": false
+          },
+          {
+            "v": 9,
+            "open": false,
+            "label": "9"
+          }
+        ],
+        "ranges": [],
+        "jumps": [
+          {
+            "from": -4,
+            "to": 9,
+            "label": "13 °C"
+          }
+        ]
+      }
     },
     {
       "t": "visual",
@@ -295,7 +326,46 @@
           "fr": "$= 5 + 2 = 7$. Calculez d’abord à l’intérieur des barres, puis prenez la distance."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "figure": {
+        "kind": "numberline",
+        "caption": {
+          "en": "The distances from 0 are 5 and 2. Add them to get 7.",
+          "ar": "المسافتان عن الصفر هما ٥ و٢، ومجموعهما ٧.",
+          "es": "Las distancias al 0 son 5 y 2. Su suma es 7.",
+          "fr": "Les distances à 0 sont 5 et 2. Leur somme vaut 7."
+        },
+        "min": -6,
+        "max": 2,
+        "step": 1,
+        "points": [
+          {
+            "v": -5,
+            "open": false
+          },
+          {
+            "v": -2,
+            "open": false
+          },
+          {
+            "v": 0,
+            "open": false
+          }
+        ],
+        "ranges": [],
+        "jumps": [
+          {
+            "from": -5,
+            "to": 0,
+            "label": "5"
+          },
+          {
+            "from": -2,
+            "to": 0,
+            "label": "2"
+          }
+        ]
+      }
     },
     {
       "t": "visual",

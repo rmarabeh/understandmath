@@ -335,7 +335,32 @@
           "fr": "Réduisez les termes semblables : $5x + 1$."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "figure": {
+        "t": "visual",
+        "kind": "sort",
+        "dur": 3200,
+        "kinds": {
+          "x": {
+            "shape": "bar",
+            "label": "x",
+            "color": "#0d9488"
+          },
+          "u": {
+            "shape": "unit",
+            "label": "1",
+            "color": "#f59e0b"
+          }
+        },
+        "items": "x x x x x x -u -u -u -x u u u u",
+        "result": "6x − 3 − x + 4 = 5x + 1",
+        "caption": {
+          "en": "Algebra tiles: green bars are $x$, small yellow squares are 1, dashed red tiles are negative. Each $+$ and $−$ pair of the same kind makes 0 and disappears.",
+          "ar": "بلاطات الجبر: الأعمدة الخضراء $x$، والمربعات الصفراء الصغيرة 1، والبلاطات الحمراء المتقطعة سالبة. كل زوج $+$ و $−$ من النوع نفسه يساوي 0 ويختفي.",
+          "es": "Fichas algebraicas: las barras verdes son $x$, los cuadrados amarillos pequeños son 1 y las fichas rojas discontinuas son negativas. Cada par $+$ y $−$ del mismo tipo da 0 y desaparece.",
+          "fr": "Tuiles algébriques : les barres vertes sont $x$, les petits carrés jaunes valent 1, les tuiles rouges en pointillé sont négatives. Chaque paire $+$ et $−$ de même nature donne 0 et disparaît."
+        }
+      }
     },
     {
       "t": "visual",
@@ -369,7 +394,22 @@
           "fr": "$49 × 51 = (50 − 1)(50 + 1) = 50^2 − 1^2 = 2499$."
         }
       ],
-      "stepDiagram": true
+      "stepDiagram": true,
+      "figure": {
+        "kind": "area",
+        "mode": "dsq",
+        "a": 5,
+        "b": 1,
+        "la": "50",
+        "lb": "1",
+        "caption": {
+          "en": "Remove one unit square from the 50-by-50 square to get the area of the 49-by-51 rectangle. Drawing not to scale.",
+          "ar": "اطرح مساحة مربع الوحدة من مساحة المربع ٥٠ × ٥٠ لتحصل على مساحة المستطيل ٤٩ × ٥١. الرسم تقريبي.",
+          "es": "Al quitar un cuadrado unidad del cuadrado de 50 × 50 se obtiene el área del rectángulo de 49 × 51. Dibujo no a escala.",
+          "fr": "En retirant un carré unité du carré de 50 × 50, on obtient l’aire du rectangle de 49 × 51. Dessin non à l’échelle."
+        },
+        "dur": 3000
+      }
     },
     {
       "t": "visual",

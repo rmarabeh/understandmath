@@ -2619,7 +2619,7 @@ function blockHTML(b, key) {
     case 'why': return box('why', esc(t('ls.why')), `<p>${rich(L(b.text))}</p>`);
     case 'proof': return `<details class="proof"><summary>${esc(t('ls.proof'))}${colon()} ${rich(L(b.title))}</summary><ol>${b.steps.map(s => `<li>${rich(L(s))}</li>`).join('')}</ol></details>`;
     case 'example': return `<div class="example"><b class="tag">${esc(t('ls.example'))}</b><h3>${rich(L(b.title))}</h3>
-      ${b.intro ? `<p>${rich(L(b.intro))}</p>` : ''}${b.table ? blockHTML({ ...b.table, t: 'table' }, key) : ''}${b.figure ? visualHTML(b.figure) : ''}
+      ${b.intro ? `<p>${rich(L(b.intro))}</p>` : ''}${b.table ? blockHTML({ ...b.table, t: 'table' }, key) : ''}${b.figure ? visualHTML(b.figure, b.figure.dur ? key : undefined) : ''}
       <ol${b.stepDiagram ? ' class="worked-step-diagram" role="list"' : ''}>${b.steps.map(s => `<li>${rich(L(s))}</li>`).join('')}</ol></div>`;
     case 'lab': return `<div class="labhost" data-lab="${b.id}"></div>`;
     case 'widget': return `<div class="widget panel" data-widget="${b.w}" data-key="${key}"></div>`;
@@ -2713,7 +2713,8 @@ document.addEventListener('click', e => {
   setSpeed(+b.dataset.speed);
   const fig = b.closest('figure.visual'); if (fig) animateVisual(fig);
 });
-function animateVisual(fig) {  const key = fig.dataset.vkey, b = lessonForKey(key), svg = fig.querySelector('svg:not(.katex svg)');
+function animateVisual(fig) {
+  const block = lessonForKey(fig.dataset.vkey), b = block?.figure ?? block, svg = fig.querySelector('svg:not(.katex svg)');
   if (!b || !svg) return;
   if (reduceMotion()) { svg.innerHTML = visualSVG(b, 1).svg; return; }
   const start = aNow(), dur = b.dur || 1400;
@@ -2927,7 +2928,13 @@ function visualSVG(b, prog = 1) {
       const NJ = (b.jumps || []).length;
       (b.jumps || []).forEach((j, i) => { const col = j.color || VCOL[i % VCOL.length], m = (X(j.from) + X(j.to)) / 2, pj = Math.max(0, Math.min(1, P * NJ - i)); if (pj <= 0) return;
         s += `<path d="M${X(j.from)} ${y - 8} Q${m} ${y - 50} ${X(j.to)} ${y - 8}" fill="none" stroke="${col}" stroke-width="3" pathLength="1" stroke-dasharray="1" stroke-dashoffset="${1 - pj}"/>` + (pj === 1 ? `<circle cx="${X(j.to)}" cy="${y - 8}" r="4" fill="${col}"/>` + svgLabel(m, y - 40, j.label, col, 13) : ''); });
-      (b.points || []).forEach((p, i) => { const col = p.color || VCOL[(i + 2) % VCOL.length]; s += `<circle cx="${X(p.v)}" cy="${y}" r="8" fill="${col}" stroke="#fff" stroke-width="2"/>` + (p.label ? svgLabel(X(p.v), y - 18, p.label, col, 14) : ''); });
+      for (const { from, to } of b.ranges || []) {
+        const lo = X(from ?? b.min), hi = X(to ?? b.max), color = 'var(--primary-text)';
+        s += `<path d="M${lo} ${y} H${hi}" stroke="${color}" stroke-width="5"/>`;
+        if (from == null) s += `<path d="M${lo + 9} ${y - 7} L${lo} ${y} l9 7" fill="none" stroke="${color}" stroke-width="3"/>`;
+        if (to == null) s += `<path d="M${hi - 9} ${y - 7} L${hi} ${y} l-9 7" fill="none" stroke="${color}" stroke-width="3"/>`;
+      }
+      (b.points || []).forEach((p, i) => { const col = p.color || VCOL[(i + 2) % VCOL.length]; s += `<circle cx="${X(p.v)}" cy="${y}" r="8" fill="${p.open ? 'var(--card)' : col}" stroke="${p.open ? col : '#fff'}" stroke-width="2"/>` + (p.label ? svgLabel(X(p.v), y - 18, p.label, col, 14) : ''); });
       return { h: 112, svg: s };
     }
     case 'chart': {                // items: [{label, value, color, text}], max
