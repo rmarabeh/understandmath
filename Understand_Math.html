@@ -187,8 +187,9 @@ html[dir=rtl] #newsletter-email{text-align:right}
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
 #site-services{margin-top:1rem}
 #site-services p:empty{margin:0}
-#site-visits:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.25rem 1rem;margin:0 0 1rem;padding:1rem;border-radius:16px;background:#4338ca;color:#fff;font-size:1.25rem;font-weight:700}
-#site-visit-count{font-size:2.2rem;line-height:1.3;font-variant-numeric:tabular-nums}
+#site-visits:not([hidden]){display:flex;flex-direction:column;align-items:center;gap:.45rem;margin:0 0 1rem;padding:.75rem .5rem;text-align:center;font-size:1rem}
+#site-visit-digits{display:flex;flex-wrap:wrap;justify-content:center;gap:.25rem;font-size:1.125rem;line-height:1.3;font-variant-numeric:tabular-nums}
+#site-visit-digits span{min-inline-size:1.65em;padding:.22em .2em;border:1px solid var(--line);border-radius:.35em;background:var(--soft);color:var(--ink)}
 #site-services summary{cursor:pointer;color:var(--primary-text);font-weight:700}
 #site-feedback{max-width:32rem;margin-block:1rem}
 #site-feedback label{display:block;color:var(--ink);font-weight:600}
@@ -623,7 +624,11 @@ html[lang=ar] :is(.seg button,.concept-experiment output){unicode-bidi:plaintext
       <p data-i18n="privacy.news">News by email: if you subscribe, your address and language are kept in the site owner’s Google account until you unsubscribe.</p>
     </details>
     <section id="site-services" data-endpoint="https://script.google.com/macros/s/AKfycbyGL4t2q_uSneJiEgk-c-J-iPFw7FgM6by3wLvemoJwp2sE6TPoa7tYj--NDDsmtsho/exec" aria-labelledby="site-feedback-title">
-      <p id="site-visits" hidden><span data-i18n="site.visits">Site visits</span> <strong id="site-visit-count"></strong></p>
+      <p id="site-visits" hidden>
+        <span data-i18n="site.visits">Site visits</span>
+        <strong id="site-visit-count" class="visually-hidden"></strong>
+        <strong id="site-visit-digits" dir="ltr" aria-hidden="true"></strong>
+      </p>
       <p id="site-visits-error" role="status"></p>
       <details>
         <summary id="site-feedback-title" data-i18n="site.feedback">Feedback and suggestions</summary>
