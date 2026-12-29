@@ -179,7 +179,11 @@ html[lang=ar] .predict b{letter-spacing:0}
 .callout .btn{display:grid;place-items:center;text-align:center;min-height:72px;font-size:clamp(19px,2.4vw,26px);padding:14px 12px;overflow-wrap:anywhere}
 @media(max-width:460px){.callout{grid-template-columns:1fr}.callout .btn{min-height:60px}}
 #newsletter h2{font-size:24px;margin-top:0}
-#newsletter-form iframe{display:block;width:100%;height:420px;border:0;border-radius:12px;background:#fff}
+#newsletter-form label{display:block;font-weight:600;margin-bottom:.25rem}
+.newsletter-row{display:flex;flex-wrap:wrap;gap:10px;max-width:36rem}
+.newsletter-row input{flex:1 1 220px;min-width:0;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem}
+html[dir=rtl] #newsletter-email{text-align:right}
+#newsletter-act[hidden],#newsletter-status:empty{display:none}
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
 #site-services{margin-top:1rem}
 #site-services p:empty{margin:0}
@@ -506,8 +510,17 @@ html[lang=ar] :is(.seg button,.concept-experiment output){unicode-bidi:plaintext
 
   <section id="newsletter" class="panel" aria-labelledby="newsletter-title" hidden>
     <h2 id="newsletter-title" data-i18n="newsletter.title">Get news by email</h2>
-    <p data-i18n="newsletter.text">Leave your email and we’ll write to you when something new is added to the site. Every message has an unsubscribe link.</p>
-    <div id="newsletter-form"></div>
+    <p id="newsletter-text" data-i18n="newsletter.text">Leave your email and we’ll write to you when something new is added to the site. Every message has an unsubscribe link.</p>
+    <form id="newsletter-form" novalidate>
+      <label for="newsletter-email" data-i18n="newsletter.email">Your email</label>
+      <div class="newsletter-row">
+        <input id="newsletter-email" name="email" type="email" required maxlength="254" autocomplete="email" dir="ltr">
+        <button type="submit" class="btn" id="newsletter-send" data-i18n="newsletter.send">Subscribe</button>
+      </div>
+      <div hidden><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+    </form>
+    <button type="button" class="btn" id="newsletter-act" hidden></button>
+    <p id="newsletter-status" role="status"></p>
   </section>
  </div>
   <section id="lessons" hidden>
@@ -599,7 +612,7 @@ html[lang=ar] :is(.seg button,.concept-experiment output){unicode-bidi:plaintext
     <p><span data-i18n="footer.contact">Contact and feedback</span> · <a class="contact-email" href="mailto:raedmaraabeh@gmail.com" dir="ltr">raedmaraabeh@gmail.com</a></p>
     <details>
       <summary data-i18n="privacy.title">Privacy</summary>
-      <p data-i18n="privacy.note">This browser stores your language, theme, lesson progress and practice answers. Where the feedback service is enabled, it counts visits and sends the message and optional reply address you enter to the site owner.</p>
+      <p data-i18n="privacy.note">This browser stores your language, theme, lesson progress and practice answers. Where the feedback service is enabled, it counts visits and sends the message and optional reply address you enter to the site owner. If you subscribe to news by email, your address and language are kept in the site owner’s Google account until you unsubscribe.</p>
     </details>
     <section id="site-services" data-endpoint="https://script.google.com/macros/s/AKfycbyGL4t2q_uSneJiEgk-c-J-iPFw7FgM6by3wLvemoJwp2sE6TPoa7tYj--NDDsmtsho/exec" aria-labelledby="site-feedback-title">
       <p id="site-visits" hidden><span data-i18n="site.visits">Number of visitors</span> <strong id="site-visit-count"></strong></p>
@@ -764,8 +777,10 @@ const I18N = {
     'footer.text': 'An independent mathematics learning site.',
     'newsletter.title': 'Get news by email',
     'newsletter.text': 'Leave your email and we’ll write to you when something new is added to the site. Every message has an unsubscribe link.',
+    'newsletter.email': 'Your email',
+    'newsletter.send': 'Subscribe',
     'privacy.title': 'Privacy',
-    'privacy.note': 'This browser stores your language, theme, lesson progress and practice answers. Where the feedback service is enabled, it counts visits and sends the message and optional reply address you enter to the site owner.',
+    'privacy.note': 'This browser stores your language, theme, lesson progress and practice answers. Where the feedback service is enabled, it counts visits and sends the message and optional reply address you enter to the site owner. If you subscribe to news by email, your address and language are kept in the site owner’s Google account until you unsubscribe.',
     'footer.created': 'Concept and content by', 'footer.contact': 'Contact and feedback',
     'site.visits': 'Number of visitors', 'site.feedback': 'Feedback and suggestions',
     'site.message': 'Your message', 'site.reply': 'Your email, if you’d like a reply', 'site.send': 'Send feedback',
@@ -889,8 +904,10 @@ const I18N = {
     'footer.text': 'موقع مستقل لتعلّم الرياضيات.',
     'newsletter.title': 'أخبار الموقع عبر البريد الإلكتروني',
     'newsletter.text': 'سجّل بريدك الإلكتروني لنكتب إليك عند إضافة أي جديد إلى الموقع. تحتوي كل رسالة على رابط لإلغاء الاشتراك.',
+    'newsletter.email': 'بريدك الإلكتروني',
+    'newsletter.send': 'اشترك',
     'privacy.title': 'الخصوصية',
-    'privacy.note': 'يحفظ هذا المتصفّح اللغة والمظهر وتقدّمك وإجابات التمارين. عند تفعيل خدمة الملاحظات، تسجّل الخدمة عدد الزيارات وترسل رسالتك وعنوان الرد الاختياري الذي تدخله إلى صاحب الموقع.',
+    'privacy.note': 'يحفظ هذا المتصفّح اللغة والمظهر وتقدّمك وإجابات التمارين. عند تفعيل خدمة الملاحظات، تسجّل الخدمة عدد الزيارات وترسل رسالتك وعنوان الرد الاختياري الذي تدخله إلى صاحب الموقع. إذا اشتركت في الأخبار عبر البريد الإلكتروني، يُحفظ عنوانك ولغتك في حساب Google الخاص بصاحب الموقع حتى تلغي اشتراكك.',
     'footer.created': 'فكرة وإعداد', 'footer.contact': 'للتواصل والملاحظات',
     'site.visits': 'عدد زوّار الموقع', 'site.feedback': 'الملاحظات والاقتراحات',
     'site.message': 'رسالتك', 'site.reply': 'بريدك الإلكتروني إذا كنت ترغب في تلقي رد', 'site.send': 'إرسال الملاحظات',
@@ -1046,8 +1063,10 @@ const I18N = {
     'footer.text': 'Un sitio independiente para aprender matemáticas.',
     'newsletter.title': 'Recibe las noticias por correo',
     'newsletter.text': 'Deja tu correo y te escribiremos cuando haya algo nuevo en el sitio. Cada mensaje incluye un enlace para darte de baja.',
+    'newsletter.email': 'Tu correo electrónico',
+    'newsletter.send': 'Suscribirme',
     'privacy.title': 'Privacidad',
-    'privacy.note': 'Este navegador guarda tu idioma, el tema visual, tu progreso en las lecciones y tus respuestas. Cuando el servicio de comentarios está activado, cuenta las visitas y envía al responsable del sitio el mensaje y la dirección de respuesta opcional que escribas.',
+    'privacy.note': 'Este navegador guarda tu idioma, el tema visual, tu progreso en las lecciones y tus respuestas. Cuando el servicio de comentarios está activado, cuenta las visitas y envía al responsable del sitio el mensaje y la dirección de respuesta opcional que escribas. Si te suscribes a las noticias por correo, tu dirección y tu idioma se guardan en la cuenta de Google del responsable del sitio hasta que te des de baja.',
     'footer.created': 'Idea y contenidos de',
     'footer.contact': 'Contacto y comentarios',
     'site.visits': 'Número de visitantes',
@@ -1406,8 +1425,10 @@ const I18N = {
     'footer.text': 'Un site indépendant pour apprendre les mathématiques.',
     'newsletter.title': 'Recevez les nouvelles par e-mail',
     'newsletter.text': 'Laissez votre adresse e-mail et nous vous écrirons dès qu’il y a du nouveau sur le site. Chaque message contient un lien de désinscription.',
+    'newsletter.email': 'Votre adresse e-mail',
+    'newsletter.send': 'S’abonner',
     'privacy.title': 'Confidentialité',
-    'privacy.note': 'Ce navigateur enregistre votre langue, votre thème, votre progression et vos réponses aux exercices. Quand le service de messages est activé, il compte les visites et envoie au propriétaire du site le message et l’adresse de réponse facultative que vous saisissez.',
+    'privacy.note': 'Ce navigateur enregistre votre langue, votre thème, votre progression et vos réponses aux exercices. Quand le service de messages est activé, il compte les visites et envoie au propriétaire du site le message et l’adresse de réponse facultative que vous saisissez. Si vous vous abonnez aux nouvelles par e-mail, votre adresse et votre langue sont conservées dans le compte Google du propriétaire du site jusqu’à votre désabonnement.',
     'footer.created': 'Conception et contenu par',
     'footer.contact': 'Contact et commentaires',
     'site.visits': 'Nombre de visiteurs',
@@ -4375,7 +4396,7 @@ function renderAll() {
   INDEX = buildIndex();
   TOPIC_HAY = topicSearchText();
   if (!$('results').classList.contains('hidden')) renderSearch();
-  renderStories(); renderLessonGrid(); renderResources(); renderNewsletter();
+  renderStories(); renderLessonGrid(); renderResources();
   fraction(); pyth(); labelQuadControls(); quadratic(); coin();
   renderRoute();
 }

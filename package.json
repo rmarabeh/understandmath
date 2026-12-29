@@ -4,7 +4,7 @@
   "scripts": {
     "build": "node scripts/build-site.mjs --pages",
     "check:data": "node scripts/build-site.mjs --check",
-    "test": "npm run check:data && node scripts/test-site.mjs",
+    "test": "npm run check:data && node scripts/test-service.mjs && node scripts/test-site.mjs",
     "check:links": "node scripts/check-links.mjs"
   },
   "devDependencies": {
