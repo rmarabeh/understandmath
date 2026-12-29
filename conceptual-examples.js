@@ -790,3 +790,36 @@ registerExample('similarTriangles', T('Scale a triangle and match its sides', '�
     return { picture, explanation: L(notes[criterion]) + (criterion === 'all' || criterion === 'SSS' ? ratios : '') };
   }
 });
+
+registerExample('rectangleProportion',
+  T('Change the dimensions of a rectangle', 'غيّر أبعاد المستطيل', 'Cambia las dimensiones de un rectángulo', 'Modifier les dimensions d’un rectangle'),
+  T('Move the length slider, then switch what stays fixed and compare.', 'حرّك مؤشّر الطول، ثم بدّل ما يبقى ثابتًا وقارن النتيجتين.', 'Desliza el control de longitud y cambia lo que permanece fijo para comparar.', 'Déplacez le curseur de longueur, puis changez la grandeur maintenue fixe et comparez.'), {
+  defaults: { length: 2, mode: 'width' }, height: 370,
+  controls: st => exampleChoices('mode', [
+    ['width', exampleCopy('Fixed width', 'عرض ثابت', 'Ancho fijo', 'Largeur fixe')],
+    ['area', exampleCopy('Fixed area', 'مساحة ثابتة', 'Área fija', 'Aire fixe')]
+  ], st.mode) + exampleSlider(st, 'length', exampleCopy('Length (cm)', 'الطول (سم)', 'Largo (cm)', 'Longueur (cm)'), 2, 8),
+  act(action, value, state) {
+    if (action === 'mode') state.mode = value;
+  },
+  draw(el, { length, mode }) {
+    const fixedArea = mode === 'area';
+    const width = fixedArea ? 24 / length : 3;
+    const area = length * width, perimeter = 2 * (length + width);
+    const scale = 24, x = 212, y = 38;
+    const w = length * scale, h = width * scale;
+    const grid = Array.from({ length }, (_, i) => `M${x + i * scale} ${y}v${h}`)
+      .concat(Array.from({ length: Math.ceil(width) }, (_, i) => `M${x} ${y + i * scale}h${w}`)).join(' ');
+    setOut(el, 'length', fmt(length));
+    setSeg(el, 'mode', mode);
+    const picture = exampleBox(x, y, w, h, 'var(--soft)', 'stroke="var(--primary-text)" stroke-width="3"') +
+      `<path d="${grid}" stroke="var(--primary-text)" opacity=".35"/>` +
+      exampleLabel(x + w / 2, y - 12, fmt(length), 24) +
+      exampleLabel(x - 28, y + h / 2, fmt(width), 24);
+    const dimensions = exampleCopy('Width', 'العرض', 'Ancho', 'Largeur') + ` = ${fmt(width)} cm`;
+    const measures = exampleCopy('Area', 'المساحة', 'Área', 'Aire') + ` = ${fmt(area)} cm² · ` +
+      exampleCopy('Perimeter', 'المحيط', 'Perímetro', 'Périmètre') + ` = ${fmt(perimeter)} cm`;
+    const rule = fixedArea ? '$w = [[24|L]]$' : '$A = 3L$';
+    return { picture, explanation: `${dimensions} · ${measures} · ${rule}` };
+  }
+});

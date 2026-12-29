@@ -351,13 +351,40 @@
       }
     },
     {
-      "t": "h",
-      "text": {
-        "en": "Direct and inverse proportion",
-        "ar": "التناسب الطردي والعكسي",
-        "es": "Proporción directa e inversa",
-        "fr": "Proportionnalité directe et inverse"
-      }
+      "t": "group",
+      "blocks": [
+        {
+          "t": "h",
+          "text": {
+            "en": "Direct and inverse proportion",
+            "ar": "التناسب الطردي والعكسي",
+            "es": "Proporción directa e inversa",
+            "fr": "Proportionnalité directe et inverse"
+          }
+        },
+        {
+          "t": "widget",
+          "w": "rectangleProportion"
+        },
+        {
+          "t": "p",
+          "text": {
+            "en": "With the width fixed at 3 cm, doubling the length from 2 to 4 cm doubles the area from 6 to 12 cm². The perimeter grows from 10 to 14 cm: it increases but does not double because it includes the two fixed sides.",
+            "ar": "مع تثبيت العرض عند ٣ سم، تؤدي مضاعفة الطول من ٢ إلى ٤ سم إلى مضاعفة المساحة من ٦ إلى ١٢ سم². ويزداد المحيط من ١٠ إلى ١٤ سم، لكنه لا يتضاعف لأنه يشمل الضلعين الثابتين.",
+            "es": "Con un ancho fijo de 3 cm, duplicar el largo de 2 a 4 cm duplica el área de 6 a 12 cm². El perímetro sube de 10 a 14 cm: no se duplica porque incluye los dos lados fijos.",
+            "fr": "Avec une largeur fixe de 3 cm, doubler la longueur de 2 à 4 cm double l’aire de 6 à 12 cm². Le périmètre passe de 10 à 14 cm : il ne double pas, car il comprend les deux côtés fixes."
+          }
+        },
+        {
+          "t": "p",
+          "text": {
+            "en": "With the area fixed at 24 cm², doubling the length from 2 to 4 cm halves the width from 12 to 6 cm. This is inverse proportion: length × width always equals 24.",
+            "ar": "مع تثبيت المساحة عند ٢٤ سم²، إذا ضاعفنا الطول من ٢ إلى ٤ سم ينخفض العرض إلى النصف من ١٢ إلى ٦ سم. هذا تناسب عكسي: حاصل ضرب الطول في العرض يساوي دائمًا ٢٤.",
+            "es": "Con un área fija de 24 cm², duplicar el largo de 2 a 4 cm reduce el ancho a la mitad, de 12 a 6 cm. Es proporcionalidad inversa: largo por ancho siempre da 24.",
+            "fr": "Avec une aire fixe de 24 cm², doubler la longueur de 2 à 4 cm divise la largeur par deux, de 12 à 6 cm. C’est une proportionnalité inverse : longueur × largeur vaut toujours 24."
+          }
+        }
+      ]
     },
     {
       "t": "table",
@@ -549,34 +576,104 @@
       }
     },
     {
-      "t": "example",
-      "title": {
-        "en": "Inverse proportion: sharing a fixed amount",
-        "ar": "تناسب عكسي: تقسيم كمية ثابتة",
-        "es": "Proporción inversa: repartir una cantidad fija",
-        "fr": "Proportionnalité inverse : partager une quantité fixe"
-      },
-      "steps": [
+      "t": "group",
+      "blocks": [
         {
-          "en": "Share 24 dates equally among 4 people. Each receives $24 ÷ 4 = 6$ dates.",
-          "ar": "وزّع ٢٤ تمرة بالتساوي على ٤ أشخاص. يحصل كل شخص على $24 ÷ 4 = 6$ تمرات.",
-          "es": "Reparte 24 dátiles por igual entre 4 personas. Cada una recibe $24 ÷ 4 = 6$ dátiles.",
-          "fr": "Partagez 24 dattes également entre 4 personnes. Chacune reçoit $24 ÷ 4 = 6$ dattes."
+          "t": "example",
+          "title": {
+            "en": "Inverse proportion: sharing a fixed amount",
+            "ar": "تناسب عكسي: تقسيم كمية ثابتة",
+            "es": "Proporción inversa: repartir una cantidad fija",
+            "fr": "Proportionnalité inverse : partager une quantité fixe"
+          },
+          "steps": [
+            {
+              "en": "Share 24 dates equally among 4 people. Each receives $24 ÷ 4 = 6$ dates.",
+              "ar": "وزّع ٢٤ تمرة بالتساوي على ٤ أشخاص. يحصل كل شخص على $24 ÷ 4 = 6$ تمرات.",
+              "es": "Reparte 24 dátiles por igual entre 4 personas. Cada una recibe $24 ÷ 4 = 6$ dátiles.",
+              "fr": "Partagez 24 dattes également entre 4 personnes. Chacune reçoit $24 ÷ 4 = 6$ dattes."
+            },
+            {
+              "en": "Double the group to 8 people. Each receives $24 ÷ 8 = 3$ dates, half as many as before.",
+              "ar": "ضاعف عدد الأشخاص إلى ٨. يحصل كل شخص على $24 ÷ 8 = 3$ تمرات، أي نصف نصيبه السابق.",
+              "es": "Duplica el grupo a 8 personas. Cada una recibe $24 ÷ 8 = 3$ dátiles, la mitad que antes.",
+              "fr": "Doublez le groupe : 8 personnes. Chacune reçoit $24 ÷ 8 = 3$ dattes, moitié moins qu’avant."
+            },
+            {
+              "en": "In both cases, people × dates per person = 24.",
+              "ar": "في الحالتين، حاصل ضرب عدد الأشخاص في نصيب كل شخص يساوي ٢٤.",
+              "es": "En ambos casos, personas × dátiles por persona = 24.",
+              "fr": "Dans les deux cas, personnes × dattes par personne = 24."
+            }
+          ],
+          "stepDiagram": true
         },
         {
-          "en": "Double the group to 8 people. Each receives $24 ÷ 8 = 3$ dates, half as many as before.",
-          "ar": "ضاعف عدد الأشخاص إلى ٨. يحصل كل شخص على $24 ÷ 8 = 3$ تمرات، أي نصف نصيبه السابق.",
-          "es": "Duplica el grupo a 8 personas. Cada una recibe $24 ÷ 8 = 3$ dátiles, la mitad que antes.",
-          "fr": "Doublez le groupe : 8 personnes. Chacune reçoit $24 ÷ 8 = 3$ dattes, moitié moins qu’avant."
-        },
-        {
-          "en": "In both cases, people × dates per person = 24.",
-          "ar": "في الحالتين، حاصل ضرب عدد الأشخاص في نصيب كل شخص يساوي ٢٤.",
-          "es": "En ambos casos, personas × dátiles por persona = 24.",
-          "fr": "Dans les deux cas, personnes × dattes par personne = 24."
+          "t": "example",
+          "title": {
+            "en": "Inverse proportion: printing 60 pages",
+            "ar": "تناسب عكسي: طباعة ٦٠ صفحة",
+            "es": "Proporción inversa: imprimir 60 páginas",
+            "fr": "Proportionnalité inverse : imprimer 60 pages"
+          },
+          "intro": {
+            "en": "A printer runs at a constant speed. There are 60 pages to print, and we count only printing time.",
+            "ar": "تعمل الطابعة بسرعة ثابتة. نريد طباعة ٦٠ صفحة ونحسب وقت الطباعة فقط.",
+            "es": "Una impresora funciona a velocidad constante. Hay 60 páginas por imprimir y solo contamos el tiempo de impresión.",
+            "fr": "Une imprimante fonctionne à vitesse constante. Il faut imprimer 60 pages et on compte uniquement le temps d’impression."
+          },
+          "table": {
+            "head": [
+              {
+                "en": "Speed (pages per minute)",
+                "ar": "السرعة (صفحة في الدقيقة)",
+                "es": "Velocidad (páginas por minuto)",
+                "fr": "Vitesse (pages par minute)"
+              },
+              {
+                "en": "Time (minutes)",
+                "ar": "الزمن (دقائق)",
+                "es": "Tiempo (minutos)",
+                "fr": "Temps (minutes)"
+              }
+            ],
+            "rows": [
+              [
+                "10",
+                "6"
+              ],
+              [
+                "20",
+                "3"
+              ],
+              [
+                "30",
+                "2"
+              ]
+            ]
+          },
+          "steps": [
+            {
+              "en": "Divide the total number of pages by the speed: $60÷10=6$ minutes at 10 pages per minute.",
+              "ar": "اقسم عدد الصفحات على السرعة: عند طباعة ١٠ صفحات في الدقيقة، يستغرق العمل $60÷10=6$ دقائق.",
+              "es": "Divide el total de páginas por la velocidad: a 10 páginas por minuto tardas $60÷10=6$ minutos.",
+              "fr": "Divisez le nombre total de pages par la vitesse : à 10 pages par minute, il faut $60÷10=6$ minutes."
+            },
+            {
+              "en": "Double the speed from 10 to 20 pages per minute and the time halves from 6 to 3 minutes. Triple the speed to 30 and the time becomes 2 minutes.",
+              "ar": "إذا ضاعفت السرعة من ١٠ إلى ٢٠ صفحة في الدقيقة، ينخفض الزمن إلى النصف، من ٦ إلى ٣ دقائق. وإذا زدت السرعة إلى ثلاثة أمثالها، أي ٣٠ صفحة في الدقيقة، يصبح الزمن دقيقتين.",
+              "es": "Al duplicar la velocidad de 10 a 20 páginas por minuto, el tiempo se reduce a la mitad, de 6 a 3 minutos. Al triplicarla a 30, tarda 2 minutos.",
+              "fr": "En doublant la vitesse de 10 à 20 pages par minute, le temps est divisé par deux et passe de 6 à 3 minutes. En triplant la vitesse à 30, il faut 2 minutes."
+            },
+            {
+              "en": "Speed × time always gives the same total: $10×6=20×3=30×2=60$. This constant product is what makes the relationship an inverse proportion.",
+              "ar": "حاصل ضرب السرعة في الزمن يعطي دائمًا عدد الصفحات نفسه: $10×6=20×3=30×2=60$. ثبات حاصل الضرب هو ما يجعل العلاقة تناسبًا عكسيًا.",
+              "es": "El producto de velocidad y tiempo siempre da el mismo total: $10×6=20×3=30×2=60$. Ese producto constante caracteriza la proporcionalidad inversa.",
+              "fr": "Le produit de la vitesse par le temps donne toujours le même total : $10×6=20×3=30×2=60$. Ce produit constant caractérise la proportionnalité inverse."
+            }
+          ]
         }
-      ],
-      "stepDiagram": true
+      ]
     },
     {
       "t": "why",

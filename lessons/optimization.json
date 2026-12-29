@@ -371,48 +371,239 @@
       }
     },
     {
-      "t": "apply",
-      "items": [
+      "t": "group",
+      "blocks": [
         {
-          "title": {
-            "en": "Packaging",
-            "ar": "التغليف",
-            "es": "Envases",
-            "fr": "Emballage"
-          },
+          "t": "h",
           "text": {
-            "en": "Manufacturers choose can dimensions that use the least metal for a given volume.",
-            "ar": "يختار المصنّعون أبعاد العلب التي تستهلك أقل قدر من المعدن لحجم معين.",
-            "es": "Los fabricantes eligen las dimensiones de las latas que usan menos metal para un volumen dado.",
-            "fr": "Les fabricants choisissent des dimensions de boîtes de conserve qui utilisent le moins de métal pour un volume donné."
+            "en": "Navigation: the best route depends on the goal",
+            "ar": "خرائط الطريق: أفضل مسار يعتمد على هدفك",
+            "es": "Navegación: la mejor ruta depende del objetivo",
+            "fr": "Navigation : le meilleur itinéraire dépend de l’objectif"
           }
         },
         {
-          "title": {
-            "en": "Business",
-            "ar": "الأعمال",
-            "es": "Negocios",
-            "fr": "Commerce"
-          },
+          "t": "p",
           "text": {
-            "en": "Companies choose a price that maximises profit.",
-            "ar": "تختار الشركات السعر الذي يجعل الربح أكبر ما يمكن.",
-            "es": "Las empresas eligen un precio que maximice la ganancia.",
-            "fr": "Les entreprises choisissent un prix qui maximise le bénéfice."
+            "en": "Imagine three routes suggested by a navigation app such as Google Maps. These example numbers show how the choice changes with your goal.",
+            "ar": "تخيّل ثلاثة مسارات تظهر في تطبيق ملاحة مثل خرائط Google. الأرقام هنا توضيحية، وتبيّن كيف يتغيّر اختيارك عندما يتغيّر الهدف.",
+            "es": "Imagina tres rutas sugeridas por una aplicación como Google Maps. Los datos son ilustrativos y muestran cómo cambia la elección con el objetivo.",
+            "fr": "Imaginez trois itinéraires proposés par une application comme Google Maps. Ces données illustrent comment le choix change selon l’objectif."
           }
         },
         {
-          "title": {
-            "en": "Artificial intelligence",
-            "ar": "الذكاء الاصطناعي",
-            "es": "Inteligencia artificial",
-            "fr": "Intelligence artificielle"
-          },
+          "t": "table",
+          "head": [
+            {
+              "en": "Route",
+              "ar": "المسار",
+              "es": "Ruta",
+              "fr": "Itinéraire"
+            },
+            {
+              "en": "Distance",
+              "ar": "المسافة",
+              "es": "Distancia",
+              "fr": "Distance"
+            },
+            {
+              "en": "Time with traffic",
+              "ar": "الوقت مع الازدحام",
+              "es": "Tiempo con tráfico",
+              "fr": "Temps avec circulation"
+            },
+            {
+              "en": "Speed bumps",
+              "ar": "المطبّات",
+              "es": "Resaltos",
+              "fr": "Dos-d’âne"
+            },
+            {
+              "en": "Roundabouts",
+              "ar": "الدوّارات",
+              "es": "Rotondas",
+              "fr": "Ronds-points"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "en": "A",
+                "ar": "أ",
+                "es": "A",
+                "fr": "A"
+              },
+              "5 km",
+              {
+                "en": "22 min",
+                "ar": "٢٢ د",
+                "es": "22 min",
+                "fr": "22 min"
+              },
+              "6",
+              "3"
+            ],
+            [
+              {
+                "en": "B",
+                "ar": "ب",
+                "es": "B",
+                "fr": "B"
+              },
+              "7 km",
+              {
+                "en": "14 min",
+                "ar": "١٤ د",
+                "es": "14 min",
+                "fr": "14 min"
+              },
+              "3",
+              "2"
+            ],
+            [
+              {
+                "en": "C",
+                "ar": "ج",
+                "es": "C",
+                "fr": "C"
+              },
+              "8 km",
+              {
+                "en": "17 min",
+                "ar": "١٧ د",
+                "es": "17 min",
+                "fr": "17 min"
+              },
+              "0",
+              "1"
+            ]
+          ]
+        },
+        {
+          "t": "p",
           "text": {
-            "en": "Training a model means minimising its error with derivatives (gradient descent).",
-            "ar": "تدريب النموذج يعني جعل خطئه أصغر ما يمكن باستخدام المشتقات (الانحدار التدريجي).",
-            "es": "Entrenar un modelo significa minimizar su error con derivadas (descenso de gradiente).",
-            "fr": "Entraîner un modèle, c’est minimiser son erreur à l’aide de dérivées (descente de gradient)."
+            "en": "Choose A to minimise distance. Choose B to minimise time: it is longer but less congested in this example. Choose C for fewer speed bumps and roundabouts. If you must arrive in at most 15 minutes, that becomes a constraint: only B qualifies.",
+            "ar": "اختر أ إذا كان هدفك أقصر مسافة. اختر ب إذا كان هدفك الوصول بأسرع وقت؛ فهو أطول، لكن ازدحامه أقل في هذا المثال. واختر ج إذا أردت مطبّات ودوّارات أقل. وإذا كان وصولك خلال ١٥ دقيقة شرطًا، يصبح الوقت قيدًا ولا يبقى سوى ب.",
+            "es": "Elige A para minimizar la distancia, B para minimizar el tiempo porque tiene menos tráfico, o C para encontrar menos resaltos y rotondas. Con un límite de 15 minutos, solo B cumple la restricción.",
+            "fr": "Choisissez A pour parcourir la plus petite distance, B pour arriver au plus vite grâce à une circulation plus fluide, ou C pour éviter le plus de dos-d’âne et de ronds-points. Avec une limite de 15 minutes, seul B respecte la contrainte."
+          }
+        },
+        {
+          "t": "h",
+          "text": {
+            "en": "Food delivery: filter first, then compare",
+            "ar": "توصيل الطعام: حدّد الشروط ثم قارن",
+            "es": "Entrega de comida: filtra y luego compara",
+            "fr": "Livraison de repas : filtrer, puis comparer"
+          }
+        },
+        {
+          "t": "table",
+          "head": [
+            {
+              "en": "Restaurant",
+              "ar": "المطعم",
+              "es": "Restaurante",
+              "fr": "Restaurant"
+            },
+            {
+              "en": "Cuisine",
+              "ar": "نوع الطعام",
+              "es": "Cocina",
+              "fr": "Cuisine"
+            },
+            {
+              "en": "Rating / 5",
+              "ar": "التقييم من ٥",
+              "es": "Valoración / 5",
+              "fr": "Note sur 5"
+            },
+            {
+              "en": "Delivery time",
+              "ar": "وقت التوصيل",
+              "es": "Tiempo de entrega",
+              "fr": "Temps de livraison"
+            }
+          ],
+          "rows": [
+            [
+              "A",
+              {
+                "en": "Pizza",
+                "ar": "بيتزا",
+                "es": "Pizza",
+                "fr": "Pizza"
+              },
+              "4.8",
+              "40 min"
+            ],
+            [
+              "B",
+              {
+                "en": "Sandwiches",
+                "ar": "شطائر",
+                "es": "Bocadillos",
+                "fr": "Sandwichs"
+              },
+              "4.5",
+              "20 min"
+            ],
+            [
+              "C",
+              {
+                "en": "Pizza",
+                "ar": "بيتزا",
+                "es": "Pizza",
+                "fr": "Pizza"
+              },
+              "4.6",
+              "28 min"
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "text": {
+            "en": "If speed matters most, B wins. If rating matters most, A wins. Ordering pizza within 30 minutes sets two constraints. A is too slow and B serves the wrong cuisine, so C is the feasible option. You can use the same procedure with a budget including delivery fees.",
+            "ar": "إذا كانت الأولوية للسرعة، فالمطعم ب هو الأسرع. وإذا كانت الأولوية للتقييم، فالمطعم أ هو الأعلى تقييمًا. أمّا إذا أردت بيتزا خلال ٣٠ دقيقة، فقد وضعت شرطين: أ يتأخر، وب يقدّم نوعًا آخر، لذا يبقى ج. ويمكنك تطبيق الفكرة نفسها مع ميزانية تشمل رسوم التوصيل.",
+            "es": "Si prima la rapidez, gana B. Si prima la valoración, gana A. Pedir pizza en menos de 30 minutos impone dos restricciones: A tarda demasiado y B sirve otro tipo de comida, así que queda C. También puedes aplicar un presupuesto que incluya la entrega.",
+            "fr": "Si la rapidité compte le plus, B l’emporte. Si la note prime, c’est A. Commander une pizza en 30 minutes impose deux contraintes : A est trop lent et B propose un autre type de repas. Il reste C. La même méthode s’applique à un budget avec frais de livraison."
+          }
+        },
+        {
+          "t": "h",
+          "text": {
+            "en": "The same method in other situations",
+            "ar": "الطريقة نفسها في مواقف أخرى",
+            "es": "El mismo método en otras situaciones",
+            "fr": "La même méthode dans d’autres situations"
+          }
+        },
+        {
+          "t": "p",
+          "text": {
+            "en": "Packaging. A company needs a box holding 1 litre. It compares boxes that all meet that capacity and chooses the design using the least cardboard.",
+            "ar": "التغليف. تحتاج شركة إلى علبة تسع لترًا واحدًا. تقارن تصاميم كلّها تحقق هذه السعة، وتختار التصميم الذي يستهلك أقل كمية من الورق المقوّى.",
+            "es": "Embalaje. Una empresa necesita una caja de un litro. Compara diseños con esa capacidad y elige el que usa menos cartón.",
+            "fr": "Emballage. Une entreprise a besoin d’une boîte d’un litre. Elle compare les modèles qui ont tous cette capacité et choisit celui qui utilise le moins de carton."
+          }
+        },
+        {
+          "t": "p",
+          "text": {
+            "en": "Business. If a shop earns 120 and spends 80, its profit is 40. Another plan earns 150 but costs 115, leaving 35. For a goal of maximising profit, the first plan wins even though its sales are lower.",
+            "ar": "الأعمال. إذا باع متجر بقيمة ١٢٠ وأنفق ٨٠، فربحه ٤٠. وتحقّق خطة أخرى مبيعات بقيمة ١٥٠ لكن تكلفتها ١١٥، وربحها ٣٥. عندما يكون الهدف تعظيم الربح، تفوز الخطة الأولى رغم أنّ مبيعاتها أقل.",
+            "es": "Negocios. Con ventas de 120 y costes de 80, el beneficio es 40. Otro plan vende 150 pero cuesta 115, así que gana 35. Para maximizar el beneficio, gana el primer plan pese a sus menores ventas.",
+            "fr": "Commerce. Avec 120 de ventes et 80 de dépenses, le bénéfice vaut 40. Un autre plan rapporte 150 mais coûte 115, soit un bénéfice de 35. Le premier maximise donc le bénéfice malgré ses ventes plus faibles."
+          }
+        },
+        {
+          "t": "p",
+          "text": {
+            "en": "Machine learning. A model can be adjusted to reduce its prediction error. For example, an adjustment that takes the error from 12 to 8 improves the chosen score. We compare the error on separate data to see whether the improvement carries over.",
+            "ar": "تعلّم الآلة. يمكن تعديل نموذج لتقليل خطأ التنبؤ. مثلًا، إذا انخفض الخطأ من ١٢ إلى ٨ فقد تحسّن المقياس الذي اخترناه. ثم نقيس الخطأ على بيانات منفصلة لنتأكد من أن التحسّن يظهر خارج بيانات التدريب.",
+            "es": "Aprendizaje automático. Ajustamos un modelo para reducir el error de predicción. Pasar de 12 a 8 mejora la métrica elegida. Comparamos luego con datos separados para comprobar que la mejora se mantiene.",
+            "fr": "Apprentissage automatique. On ajuste un modèle pour réduire son erreur de prédiction. Passer de 12 à 8 améliore le score choisi. On vérifie ensuite sur des données séparées si l’amélioration se confirme."
           }
         }
       ]
@@ -540,9 +731,9 @@
     }
   ],
   "definition": {
-    "en": "Optimization means finding the greatest or least value possible while respecting the conditions of a problem.",
-    "ar": "الأمثلية تعني إيجاد أكبر أو أصغر قيمة ممكنة مع الالتزام بشروط المسألة.",
-    "es": "Optimizar significa hallar el mayor o el menor valor posible respetando las condiciones de un problema.",
-    "fr": "Optimiser, c’est trouver la plus grande ou la plus petite valeur possible en respectant les conditions d’un problème."
+    "en": "Optimization means choosing the best available option for a specific goal, while respecting the conditions you cannot change.",
+    "ar": "الأمثلية هي اختيار أفضل بديل لهدف محدّد، مع الالتزام بالشروط التي لا يمكن تجاوزها.",
+    "es": "Optimizar es elegir la mejor opción para un objetivo concreto, respetando las restricciones.",
+    "fr": "Optimiser, c’est choisir la meilleure option pour un objectif précis, en respectant les contraintes."
   }
 }
