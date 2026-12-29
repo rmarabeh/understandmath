@@ -1009,3 +1009,56 @@ registerExample('downhillSteps',
       'La pendiente se acerca a cero cerca del fondo del valle.', 'La pente se rapproche de zéro près du fond de la vallée.') };
   }
 });
+
+registerExample('trapezoidAreaPair',
+  T('Build a parallelogram from two trapezoids', 'كوّن متوازي أضلاع من شبه منحرفين',
+    'Construye un paralelogramo con dos trapecios', 'Former un parallélogramme avec deux trapèzes'),
+  T('Change the bases and height. Join the turned copy to the original.',
+    'غيّر طول القاعدتين والارتفاع، ثم صِل النسخة المدارة بالشكل الأصلي.',
+    'Cambia las bases y la altura. Une la copia girada con el trapecio original.',
+    'Changez les bases et la hauteur. Assemblez la copie retournée et le trapèze de départ.'), {
+  defaults: { a: 4, b: 8, h: 3, joined: false }, height: 240,
+  controls: st => exampleControls(exampleButton('join',
+    exampleCopy('Join / separate', 'صِل الشكلين أو افصلهما', 'Unir o separar', 'Assembler ou séparer'))) +
+    exampleSlider(st, 'a', exampleCopy('Short base a', 'القاعدة القصيرة a', 'Base menor a', 'Petite base a'), 2, 6) +
+    exampleSlider(st, 'b', exampleCopy('Long base b', 'القاعدة الطويلة b', 'Base mayor b', 'Grande base b'), 7, 12) +
+    exampleSlider(st, 'h', exampleCopy('Height h', 'الارتفاع h', 'Altura h', 'Hauteur h'), 2, 6),
+  act(action, value, st) {
+    if (action === 'join') st.joined = !st.joined;
+  },
+  draw(el, { a, b, h, joined }) {
+    setOut(el, 'a', a);
+    setOut(el, 'b', b);
+    setOut(el, 'h', h);
+    el.querySelector('[data-act="join"]').setAttribute('aria-pressed', String(joined));
+    const scale = 22, x = 92, y = 190, offset = 25;
+    const top = y - h * scale, right = x + b * scale, topRight = x + offset + a * scale;
+    const sum = (a + b) * scale, gap = joined ? 0 : 48;
+    const original = `${x},${y} ${right},${y} ${topRight},${top} ${x + offset},${top}`;
+    // The copy is rotated 180° around the midpoint of the original's right side.
+    const copy = `${right + gap},${y} ${x + sum + gap},${y} ${x + offset + sum + gap},${top} ${topRight + gap},${top}`;
+    const heightX = x - 28;
+    const picture = `<polygon points="${original}" fill="var(--primary)" fill-opacity=".26" stroke="var(--primary-text)" stroke-width="3"/>
+      <polygon points="${copy}" fill="#0d9488" fill-opacity=".23" stroke="#0d9488" stroke-width="3"/>
+      <path d="M${heightX} ${top} H${x + offset} M${heightX} ${y} H${x} M${heightX} ${top} V${y}"
+        stroke="var(--muted)" stroke-width="2" stroke-dasharray="4 4" fill="none"/>
+      <path d="M${heightX} ${y - 9} h9 v9" stroke="var(--ink)" fill="none"/>` +
+      exampleLabel(heightX - 24, (top + y) / 2 + 6, `h=${h}`, 20) +
+      (joined
+        ? exampleLabel(x + sum / 2, y + 29, `a + b = ${a + b}`, 24)
+        : exampleLabel(x + offset + a * scale / 2, top - 12, `a=${a}`, 21) +
+          exampleLabel(x + b * scale / 2, y + 29, `b=${b}`, 21));
+    const total = (a + b) * h;
+    const explanation = joined
+      ? exampleCopy('The two pieces make a parallelogram. One piece has half its area.',
+        'يشكّل الجزآن متوازي أضلاع. مساحة الجزء الواحد نصف مساحته.',
+        'Las dos piezas forman un paralelogramo. Cada pieza ocupa la mitad de su área.',
+        'Les deux pièces forment un parallélogramme. Une pièce occupe la moitié de son aire.') +
+        String.raw` $A=\frac{(${a}+${b})\times ${h}}{2}=${total / 2}$`
+      : exampleCopy('Both pieces have the same area. The second is turned half a turn.',
+        'القطعتان متساويتان في المساحة. النسخة الثانية مُدارة نصف دورة.',
+        'Las dos piezas tienen la misma área. La segunda está girada media vuelta.',
+        'Les deux pièces ont la même aire. La seconde a été tournée d’un demi-tour.');
+    return { picture, explanation };
+  }
+});
