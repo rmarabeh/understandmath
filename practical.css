@@ -1,1 +1,6 @@
 .practical-card{border:1px solid #94a3b855;border-radius:16px;padding:clamp(12px,3vw,24px);margin:20px 0;background:var(--card,transparent);overflow:hidden}.practical-card h3{margin-top:0}.practical-card svg{display:block;width:100%;max-width:520px;height:auto;margin:12px auto;direction:ltr}.practical-card input[type=range]{display:block;width:100%;accent-color:#4f46e5;margin:12px 0}.pchoices{display:flex;flex-wrap:wrap;gap:8px}.pchoices fieldset{flex:1;min-width:125px;border:1px solid #94a3b855;border-radius:8px;padding:8px}.pchoices label{display:block;padding:4px}.presult{font-weight:700;text-align:center;unicode-bidi:plaintext}.practical-card input:focus-visible{outline:2px solid #4f46e5;outline-offset:3px}
+
+.ladder-ground{color:var(--primary-text)}
+.ladder-wall{color:#087d70}
+[data-theme="dark"] .ladder-wall{color:#5eead4}
+.practical-card svg text:is(.ladder-ground,.ladder-wall,.ladder-right){fill:currentColor;font-size:15px;font-weight:700}
