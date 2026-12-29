@@ -1,0 +1,194 @@
+{
+  "slug": "fractional-derivatives",
+  "difficulty": "advanced",
+  "topic": 5,
+  "prereq": [
+    "derivatives",
+    "integration"
+  ],
+  "related": [
+    "differential-equations"
+  ],
+  "title": {
+    "en": "Fractional derivatives",
+    "ar": "المشتقات الكسرية",
+    "es": "Derivadas fraccionarias",
+    "fr": "Dérivées fractionnaires"
+  },
+  "question": {
+    "en": "What does it mean to differentiate half a time?",
+    "ar": "ماذا يعني أن نشتق دالةً نصف مرة؟",
+    "es": "¿Qué significa derivar media vez?",
+    "fr": "Que signifie dériver une demi-fois ?"
+  },
+  "definition": {
+    "en": "A fractional derivative extends differentiation to orders such as one half. In the Caputo definition, its value is a weighted sum, computed by integration, of past rates of change.",
+    "ar": "المشتقة الكسرية توسّع فكرة الاشتقاق لتشمل رتبًا مثل النصف. وفي تعريف كابوتو، نحسب قيمتها بتكامل يجمع معدلات التغيّر السابقة بأوزان مختلفة.",
+    "es": "Una derivada fraccionaria extiende la derivación a órdenes como un medio. En la definición de Caputo, su valor se obtiene integrando las tasas de cambio pasadas con distintos pesos.",
+    "fr": "Une dérivée fractionnaire étend la dérivation à des ordres comme un demi. Dans la définition de Caputo, on calcule sa valeur en intégrant les taux de variation passés avec des poids différents."
+  },
+  "objectives": [
+    {
+      "en": "Compare orders 0, ½ and 1 on the same function.",
+      "ar": "قارن الرتب ٠ و½ و١ على الدالة نفسها.",
+      "es": "Compara los órdenes 0, ½ y 1 en una misma función.",
+      "fr": "Comparez les ordres 0, ½ et 1 pour une même fonction."
+    }
+  ],
+  "blocks": [
+    {
+      "t": "p",
+      "text": {
+        "en": "Order 0 leaves a function as it is. Order 1 gives the ordinary derivative. Order ½ is a different operation from halving the slope. For $f(t)=t$, the ordinary derivative is always 1, while the half-order derivative grows like $\\sqrt{t}$.",
+        "ar": "الرتبة ٠ تُبقي الدالة كما هي. والرتبة ١ تعطي المشتقة العادية. أما الرتبة ½ فهي عملية تختلف عن قسمة الميل على اثنين. في الدالة $f(t)=t$، المشتقة العادية تساوي ١ دائمًا، بينما تنمو مشتقة الرتبة ½ مثل $\\sqrt{t}$.",
+        "es": "El orden 0 deja la función intacta. El orden 1 da la derivada ordinaria. El orden ½ es una operación distinta de dividir la pendiente entre dos. Para $f(t)=t$, la derivada ordinaria vale siempre 1, mientras que la de orden ½ crece como $\\sqrt{t}$.",
+        "fr": "L’ordre 0 laisse la fonction telle quelle. L’ordre 1 donne la dérivée ordinaire. L’ordre ½ est une opération différente de la division de la pente par deux. Pour $f(t)=t$, la dérivée ordinaire vaut toujours 1, tandis que celle d’ordre ½ croît comme $\\sqrt{t}$."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "fractionalDerivativeOrders"
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Why does the past matter?",
+        "ar": "لماذا يؤثر الماضي؟",
+        "es": "¿Por qué importa el pasado?",
+        "fr": "Pourquoi le passé compte-t-il ?"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Think of a soft material that slowly relaxes after you stretch it. Its response can depend on how you stretched it earlier. The Caputo derivative captures this kind of memory: it combines rates of change from time 0 to time $t$, giving more weight to recent rates.",
+        "ar": "تخيّل مادةً لينة تسترخي تدريجيًا بعد شدّها. قد تعتمد استجابتها على طريقة شدّها في السابق. تمثّل مشتقة كابوتو هذا النوع من الذاكرة: تجمع معدلات التغيّر من الزمن ٠ إلى الزمن $t$، وتعطي المعدلات الأحدث وزنًا أكبر.",
+        "es": "Imagina un material blando que se relaja poco a poco después de estirarlo. Su respuesta puede depender de cómo lo estiraste antes. La derivada de Caputo representa esa memoria: combina las tasas de cambio desde el instante 0 hasta $t$ y da más peso a las recientes.",
+        "fr": "Imaginez un matériau souple qui se détend progressivement après avoir été étiré. Sa réponse peut dépendre de la façon dont il a été étiré auparavant. La dérivée de Caputo traduit cette mémoire : elle combine les taux de variation entre 0 et $t$ et donne plus de poids aux plus récents."
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "D_{C,0}^{\\alpha} f(t)=\\frac{1}{\\Gamma(1-\\alpha)}\\int_0^t \\frac{f′(s)}{(t-s)^{\\alpha}}\\,ds,\\quad 0<\\alpha<1"
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Here $s$ is a past time, $t-s$ is how long ago it was, and $\\Gamma$ is the gamma function. For order ½, its normalization factor is $\\Gamma(1/2)=\\sqrt{\\pi}$.",
+        "ar": "هنا $s$ زمن سابق، و$t-s$ المدّة التي مضت منذ ذلك الزمن، و$\\Gamma$ دالة غاما. عند الرتبة ½، عامل التطبيع هو $\\Gamma(1/2)=\\sqrt{\\pi}$.",
+        "es": "Aquí $s$ es un instante pasado, $t-s$ es el tiempo transcurrido desde entonces y $\\Gamma$ es la función gamma. Para el orden ½, el factor de normalización es $\\Gamma(1/2)=\\sqrt{\\pi}$.",
+        "fr": "Ici, $s$ est un instant passé, $t-s$ est le temps écoulé depuis cet instant et $\\Gamma$ est la fonction gamma. Pour l’ordre ½, le facteur de normalisation est $\\Gamma(1/2)=\\sqrt{\\pi}$."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Differentiate a ramp half a time",
+        "ar": "اشتقاق دالة خطية نصف مرة",
+        "es": "Derivar una rampa media vez",
+        "fr": "Dériver une rampe une demi-fois"
+      },
+      "steps": [
+        {
+          "en": "Start with $f(t)=t$. Its ordinary derivative is $f′(s)=1$ throughout the interval.",
+          "ar": "ابدأ بالدالة $f(t)=t$. مشتقتها العادية هي $f′(s)=1$ على كامل الفترة.",
+          "es": "Parte de $f(t)=t$. Su derivada ordinaria es $f′(s)=1$ en todo el intervalo.",
+          "fr": "Partons de $f(t)=t$. Sa dérivée ordinaire vaut $f′(s)=1$ sur tout l’intervalle."
+        },
+        {
+          "en": "With $u=t-s$, the integral becomes $\\int_0^t u^{-1/2}\\,du=2\\sqrt{t}$.",
+          "ar": "بالتعويض $u=t-s$، يصبح التكامل $\\int_0^t u^{-1/2}\\,du=2\\sqrt{t}$.",
+          "es": "Con $u=t-s$, la integral queda $\\int_0^t u^{-1/2}\\,du=2\\sqrt{t}$.",
+          "fr": "Avec $u=t-s$, l’intégrale devient $\\int_0^t u^{-1/2}\\,du=2\\sqrt{t}$."
+        },
+        {
+          "en": "Divide by $\\sqrt{\\pi}$ to get $D_{C,0}^{1/2}t=2\\sqrt{t}/\\sqrt{\\pi}$. The graph shows about 1.128 at $t=1$ and 2.257 at $t=4$.",
+          "ar": "اقسم على $\\sqrt{\\pi}$ لتحصل على $D_{C,0}^{1/2}t=2\\sqrt{t}/\\sqrt{\\pi}$. يظهر الرسم قيمة تقارب ١٫١٢٨ عند $t=1$ و٢٫٢٥٧ عند $t=4$.",
+          "es": "Divide entre $\\sqrt{\\pi}$ para obtener $D_{C,0}^{1/2}t=2\\sqrt{t}/\\sqrt{\\pi}$. La gráfica muestra aproximadamente 1,128 en $t=1$ y 2,257 en $t=4$.",
+          "fr": "Divisons par $\\sqrt{\\pi}$ pour obtenir $D_{C,0}^{1/2}t=2\\sqrt{t}/\\sqrt{\\pi}$. Le graphique donne environ 1,128 à $t=1$ et 2,257 à $t=4$."
+        }
+      ]
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "A second route through a half integral",
+        "ar": "طريقة أخرى تبدأ بتكامل من الرتبة ½",
+        "es": "Otra vía a través de una integral de orden ½",
+        "fr": "Une autre méthode par une intégrale d’ordre ½"
+      },
+      "steps": [
+        {
+          "en": "The Riemann–Liouville approach starts with a half integral. For $f(t)=t$, it is $\\frac{1}{\\sqrt{\\pi}}\\int_0^t \\frac{s}{\\sqrt{t-s}}\\,ds=\\frac{4t^{3/2}}{3\\sqrt{\\pi}}$.",
+          "ar": "تبدأ طريقة ريمان–ليوفيل بتكامل من الرتبة ½. للدالة $f(t)=t$، قيمته $\\frac{1}{\\sqrt{\\pi}}\\int_0^t \\frac{s}{\\sqrt{t-s}}\\,ds=\\frac{4t^{3/2}}{3\\sqrt{\\pi}}$.",
+          "es": "El método de Riemann–Liouville comienza con una integral de orden ½. Para $f(t)=t$, vale $\\frac{1}{\\sqrt{\\pi}}\\int_0^t \\frac{s}{\\sqrt{t-s}}\\,ds=\\frac{4t^{3/2}}{3\\sqrt{\\pi}}$.",
+          "fr": "La méthode de Riemann–Liouville commence par une intégrale d’ordre ½. Pour $f(t)=t$, elle vaut $\\frac{1}{\\sqrt{\\pi}}\\int_0^t \\frac{s}{\\sqrt{t-s}}\\,ds=\\frac{4t^{3/2}}{3\\sqrt{\\pi}}$."
+        },
+        {
+          "en": "Differentiate this expression once to obtain $2\\sqrt{t}/\\sqrt{\\pi}$. Both definitions agree here because $f(0)=0$. For a nonzero constant they give different results.",
+          "ar": "اشتقّ هذه العبارة مرةً واحدةً فتحصل على $2\\sqrt{t}/\\sqrt{\\pi}$. يتفق التعريفان هنا لأن $f(0)=0$. أما عند تطبيقهما على دالة ثابتة غير صفرية فتختلف النتيجتان.",
+          "es": "Deriva esta expresión una vez para obtener $2\\sqrt{t}/\\sqrt{\\pi}$. Las dos definiciones coinciden aquí porque $f(0)=0$. Para una constante no nula, dan resultados distintos.",
+          "fr": "Dérivons cette expression une fois pour obtenir $2\\sqrt{t}/\\sqrt{\\pi}$. Les deux définitions coïncident ici car $f(0)=0$. Pour une constante non nulle, elles donnent des résultats différents."
+        }
+      ]
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "What is the order-1 derivative of $f(t)=t$ at $t=4$?",
+        "ar": "ما مشتقة الرتبة ١ للدالة $f(t)=t$ عند $t=4$؟",
+        "es": "¿Cuál es la derivada de orden 1 de $f(t)=t$ en $t=4$?",
+        "fr": "Quelle est la dérivée d’ordre 1 de $f(t)=t$ à $t=4$ ?"
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The line has slope 1 everywhere.",
+        "ar": "ميل المستقيم يساوي ١ في كل نقطة.",
+        "es": "La recta tiene pendiente 1 en todo punto.",
+        "fr": "La droite a une pente de 1 en tout point."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "By what factor does the half-order derivative of $f(t)=t$ grow from $t=1$ to $t=4$?",
+        "ar": "بأي عامل تتغيّر قيمة مشتقة الرتبة ½ للدالة $f(t)=t$ عند الانتقال من $t=1$ إلى $t=4$؟",
+        "es": "¿Por qué factor crece la derivada de orden ½ de $f(t)=t$ al pasar de $t=1$ a $t=4$?",
+        "fr": "Par quel facteur la dérivée d’ordre ½ de $f(t)=t$ augmente-t-elle entre $t=1$ et $t=4$ ?"
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The factor is $\\sqrt{4}/\\sqrt{1}=2$.",
+        "ar": "عامل الزيادة هو $\\sqrt{4}/\\sqrt{1}=2$.",
+        "es": "El factor es $\\sqrt{4}/\\sqrt{1}=2$.",
+        "fr": "Le facteur vaut $\\sqrt{4}/\\sqrt{1}=2$."
+      }
+    },
+    {
+      "t": "num",
+      "q": {
+        "en": "In the graph, the order-0 result is $t$. If extended to $t=9$, what value would it give?",
+        "ar": "في الرسم، ناتج الرتبة ٠ هو $t$. ما قيمته إذا مددنا الرسم إلى $t=9$؟",
+        "es": "En la gráfica, el resultado de orden 0 es $t$. Si la prolongas hasta $t=9$, ¿qué valor obtienes?",
+        "fr": "Sur le graphique, le résultat d’ordre 0 est $t$. Quelle valeur obtiendrait-on en le prolongeant jusqu’à $t=9$ ?"
+      },
+      "answer": 9,
+      "solution": {
+        "en": "Order 0 leaves the original function unchanged, so the value is 9.",
+        "ar": "الرتبة ٠ تُبقي الدالة الأصلية كما هي، لذا القيمة ٩.",
+        "es": "El orden 0 conserva la función original, así que el valor es 9.",
+        "fr": "L’ordre 0 conserve la fonction d’origine, donc la valeur est 9."
+      }
+    }
+  ],
+  "refs": [
+    {
+      "title": "Michele Caputo — Linear Models of Dissipation whose Q is almost Frequency Independent—II",
+      "url": "https://doi.org/10.1111/j.1365-246X.1967.tb02303.x"
+    },
+    {
+      "title": "NIST Digital Library of Mathematical Functions — Gamma Function",
+      "url": "https://dlmf.nist.gov/5.2"
+    }
+  ]
+}
