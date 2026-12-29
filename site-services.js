@@ -55,7 +55,8 @@ function initSiteServices() {
       sessionId = crypto.randomUUID();
       try { sessionStorage.setItem('um.visitId', sessionId); } catch (_) { /* Storage is optional. */ }
     }
-    const { count: total } = await request(counted ? undefined : { action: 'visit', id: sessionId });
+    const { count: total, newsletter } = await request(counted ? undefined : { action: 'visit', id: sessionId });
+    if (newsletter === true) initNewsletter(request);
     if (!Number.isSafeInteger(total) || total < 0) throw new Error('Invalid visit total');
     try { sessionStorage.setItem('um.countedEndpoint', endpoint); } catch (_) { /* Storage is optional. */ }
     countValue = total;
@@ -63,6 +64,7 @@ function initSiteServices() {
     refreshText();
   }
 
+  if (newsletterLink()) initNewsletter(request);
   loadCount().catch(() => {
     countValue = null;
     refreshText();
