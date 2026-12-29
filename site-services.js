@@ -12,6 +12,7 @@ function initSiteServices() {
   const endpoint = $('site-services').dataset.endpoint.trim();
   const visits = $('site-visits');
   const count = $('site-visit-count');
+  const digits = $('site-visit-digits');
   const form = $('site-feedback');
   const feedback = $('site-feedback-status');
   let countValue;
@@ -19,7 +20,15 @@ function initSiteServices() {
   let previousSubmission = {};
 
   function refreshText() {
-    if (Number.isSafeInteger(countValue)) count.textContent = new Intl.NumberFormat(language).format(countValue);
+    if (Number.isSafeInteger(countValue)) {
+      count.textContent = new Intl.NumberFormat(language).format(countValue);
+      const padded = new Intl.NumberFormat(language, { minimumIntegerDigits: 4, useGrouping: false }).format(countValue);
+      digits.replaceChildren(...Array.from(padded, value => {
+        const cell = document.createElement('span');
+        cell.textContent = value;
+        return cell;
+      }));
+    }
     feedback.textContent = feedbackStatus ? L(SITE_SERVICE_TEXT[feedbackStatus]) : '';
     $('site-visits-error').textContent = countValue === null ? L(SITE_SERVICE_TEXT.visitsUnavailable) : '';
   }
