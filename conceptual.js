@@ -68,7 +68,7 @@ function mountConcepts(root) {
       inputs.forEach((x, i) => x.parentElement.querySelector('output').textContent = values[i]);
       const [svg, res] = w.draw(values);
       el.querySelector('svg').innerHTML = svg;
-      el.querySelector('.concept-result').textContent = mathNames(res);
+      el.querySelector('.concept-result').textContent = isolateMath(mathNames(res));
     };
     inputs.forEach(input => input.addEventListener('input', update));
     update();

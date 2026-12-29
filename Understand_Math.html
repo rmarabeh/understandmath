@@ -311,6 +311,7 @@ details.proof ol{margin:10px 0 0}
 .wctl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
 .seg{display:inline-flex;flex-wrap:wrap;max-width:100%;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .seg button{border:0;background:var(--card);padding:8px 12px;font-size:14px}
+html[lang=ar] :is(.seg button,.concept-experiment output){unicode-bidi:plaintext}
 .seg button[aria-pressed=true]{background:var(--btn);color:#fff}
 .steps{font-family:"Cambria Math",Georgia,serif;text-align:center;font-size:18px;line-height:2}
 @media(max-width:700px){.applist,.opts,.wrongright{grid-template-columns:1fr}.lesson p,.lesson li{font-size:16px}}
@@ -1743,14 +1744,42 @@ const EXPERIMENTS = [
    ============================================================ */
 const $ = id => document.getElementById(id);
 let language = 'en';
+/**
+ * Keep plain-text maths left-to-right inside Arabic. Without this the browser mirrors the root sign and
+ * reorders signs, so √2 shows as 2√ and −3 as 3−. Each expression gets the invisible Unicode characters
+ * "left-to-right isolate" and "pop isolate", which also work in SVG text and aria labels.
+ * $maths$ is skipped because renderMath() isolates it.
+ */
+const MATH_RUN = /\$[^$]*\$|\*\*|[^\u0600-\u06ff\u2066-\u2069،؛؟«»“”"·…:$*\n]+(?:\*(?!\*)[^\u0600-\u06ff\u2066-\u2069،؛؟«»“”"·…:$*\n]+)*/g;
+const isolateMath = value => {
+  if (language !== 'ar' || typeof value !== 'string') return value;
+  return value.replace(MATH_RUN, run => {
+    if (run[0] === '$' || run === '**') return run;
+    // A sign beside an Arabic word joins it to the expression, so it stays in the Arabic flow.
+    let [, before, core, after] = run.match(/^((?:\s|[.,;!–—]|[=<>≤≥≈≠×÷+±−\/-](?=\s|$))*)([^]*?)((?:\s|[.,;–—]|\s[=<>≤≥≈≠×÷+±−\/-]|[=≈](?=\s*$)|(?<![\d)])!)*)$/);
+    // Leave out a bracket whose partner is on the other side of Arabic text.
+    for (let changed = true; changed;) {
+      changed = false;
+      const depth = [...core].reduce((d, c) => d + (c === '(' ? 1 : c === ')' ? -1 : 0), 0);
+      const edge = depth > 0 ? core.match(/^\(\s*|\s*\($/) : depth < 0 ? core.match(/\)[\s.,;]*$|^\)\s*/) : null;
+      if (edge) {
+        if (edge.index === 0) { before += edge[0]; core = core.slice(edge[0].length); }
+        else { after = edge[0] + after; core = core.slice(0, edge.index); }
+        changed = true;
+      }
+    }
+    return /[√∛|=<>≤≥≈≠×÷+±−\/^]|^-\d|\d!/.test(core) && /[\p{L}\p{N}]/u.test(core)
+      ? before + '\u2066' + core + '\u2069' + after : run;
+  });
+};
 const t = (key, vars) => {
   let s = (I18N[language] && I18N[language][key]) ?? I18N.en[key] ?? key;
   if (vars) for (const k in vars) s = s.split('{' + k + '}').join(vars[k]);
-  return s;
+  return isolateMath(s);
 };
 /** The colon after a label: French puts a non-breaking space before it. */
 const colon = () => language === 'fr' ? '\u00a0:' : ':';
-const L = obj => obj[language] ?? obj.en;                    // pick a content string
+const L = obj => isolateMath(obj[language] ?? obj.en);               // pick a content string
 /** Function names as each language writes them: Spanish uses sen and mcd, French uses pgcd. */
 const mathNames = s => language === 'es'
   ? String(s).replace(/\\sin\b/g, '\\sen').replace(/\\gcd\b/g, '\\mcd').replace(/\bsin(?=²?\s*(?:[(θxαβ\d]|$))/g, 'sen')
@@ -2380,7 +2409,7 @@ function rich(str) {
     return esc(part).replace(/\*(.+?)\*/g, '<em>$1</em>');
   }).join('').replace(/\u0001/g, '<strong>').replace(/\u0002/g, '</strong>');
 }
-const txt = v => (typeof v === 'string' ? mathNames(v) : L(v));
+const txt = v => (typeof v === 'string' ? isolateMath(mathNames(v)) : L(v));
 
 /** Same pseudo-random option order every time for a given question (the data lists the answer first). */
 function optionOrder(key, n) {
@@ -2755,7 +2784,7 @@ function onHashChange() {
    numberline, chart, fracname.
    ============================================================ */
 const VCOL = ['#6366f1', '#0d9488', '#f59e0b', '#db2777', '#2563eb', '#9333ea', '#059669', '#e11d48'];
-const vlabel = v => (v == null ? '' : mathNames(typeof v === 'object' ? L(v) : v));
+const vlabel = v => (v == null ? '' : typeof v === 'object' ? mathNames(L(v)) : isolateMath(mathNames(v)));
 /** A stacked fraction drawn in SVG at (x, y) = centre of the bar line. */
 function svgFrac(x, y, num, den, color = 'currentColor', size = 18) {
   const w = Math.max(String(num).length, String(den).length) * size * 0.62 + 6;

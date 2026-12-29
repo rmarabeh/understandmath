@@ -61,6 +61,38 @@ try {
     await page.locator('header .brand').click();
     await page.locator('#homeview').waitFor();
   }
+  // Roots, signs and equations inside Arabic text must still read left to right.
+  await page.goto(`${origin}/Understand_Math.html?lang=ar#lesson/numerical-methods`);
+  await page.locator('article.lesson').waitFor();
+  const arabicMaths = await page.evaluate(() => {
+    const reversed = [];
+    let checked = 0;
+    const token = /√[^\s\u2066-\u2069]|(?<![\w)²°\u0660-\u0669٪%] ?)[−+±×-]\d|[\w)²°|%!] ?[=<>≤≥≈≠+−×÷\/] ?[−√(|\w]/g;
+    for (const lesson of LESSONS) {
+      stopAnimations();
+      restoreLabs();
+      renderLesson(lesson.slug);
+      const nodes = document.createTreeWalker(document.querySelector('article.lesson'), NodeFilter.SHOW_TEXT);
+      for (let node; (node = nodes.nextNode());) {
+        for (const match of node.data.matchAll(token)) {
+          const [first, last] = [match.index, match.index + match[0].length - 1].map(i => {
+            const range = document.createRange();
+            range.setStart(node, i);
+            range.setEnd(node, i + 1);
+            return range.getBoundingClientRect();
+          });
+          if (!first.width || !last.width || Math.abs(first.top - last.top) > 6) continue;
+          checked++;
+          if (first.left >= last.left) reversed.push(`${lesson.slug}: ${match[0]}`);
+        }
+      }
+    }
+    return { checked, reversed };
+  });
+  assert.ok(arabicMaths.checked > 1000);
+  assert.deepEqual(arabicMaths.reversed, [], 'Maths in Arabic text should not be mirrored');
+  await page.goto(`${origin}/Understand_Math.html?lang=ar#home`);
+
   assert.equal(await page.locator('#navlinks a[href="#contact"], #homeview .callout a[href="#contact"]').count(), 0);
   assert.equal(await page.locator('footer#contact .contact-email').isVisible(), true);
 
