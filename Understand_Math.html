@@ -162,16 +162,8 @@ html[lang=ar] .predict b{letter-spacing:0}
 .callout{background:var(--callout);border-radius:24px;padding:clamp(16px,4vw,36px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,2vw,20px)}
 .callout .btn{display:grid;place-items:center;text-align:center;min-height:72px;font-size:clamp(19px,2.4vw,26px);padding:14px 12px;overflow-wrap:anywhere}
 @media(max-width:460px){.callout{grid-template-columns:1fr}.callout .btn{min-height:60px}}
-.updates{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
-.updates h2{font-size:24px;margin-top:0}
-.updates ul{list-style:none;margin:0;padding:0}
-.updates li{padding-block:10px;border-top:1px solid var(--line)}
-.updates li:first-child{border-top:0;padding-top:0}
-.updates time{display:block;color:var(--muted);font-size:14px}
-.updates a{color:var(--primary-text);text-decoration:underline;text-underline-offset:3px}
-#newsletter-form label{display:block;font-weight:600}
-#newsletter-email{width:100%;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.55rem .7rem;margin-block:.25rem .8rem}
-html[dir=rtl] #newsletter-email{text-align:right}
+#newsletter h2{font-size:24px;margin-top:0}
+#newsletter-form iframe{display:block;width:100%;height:420px;border:0;border-radius:12px;background:#fff}
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
 #site-services{margin-top:1rem}
 #site-services p:empty{margin:0}
@@ -462,23 +454,10 @@ html[lang=ar] :is(.seg button,.concept-experiment output){unicode-bidi:plaintext
     </nav>
   </section>
 
-  <section id="updates" class="updates" aria-labelledby="updates-title">
-    <div class="panel">
-      <h2 id="updates-title" data-i18n="updates.title">Latest updates</h2>
-      <ul id="updates-list"></ul>
-    </div>
-    <div class="panel" id="newsletter" hidden>
-      <h2 data-i18n="newsletter.title">Get updates by email</h2>
-      <p id="newsletter-about" data-i18n="newsletter.text">We’ll write when there are new lessons. To stop, email us at the address at the bottom of the page.</p>
-      <form id="newsletter-form" name="newsletter" method="POST" data-netlify="true" netlify-honeypot="website" novalidate>
-        <label for="newsletter-email" data-i18n="newsletter.email">Your email</label>
-        <input id="newsletter-email" name="email" type="email" required maxlength="254" autocomplete="email" dir="ltr" aria-describedby="newsletter-about">
-        <input type="hidden" name="language">
-        <div hidden><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
-        <button type="submit" class="btn" id="newsletter-send" data-i18n="newsletter.send">Subscribe</button>
-      </form>
-      <p id="newsletter-status" role="status"></p>
-    </div>
+  <section id="newsletter" class="panel" aria-labelledby="newsletter-title" hidden>
+    <h2 id="newsletter-title" data-i18n="newsletter.title">Get news by email</h2>
+    <p data-i18n="newsletter.text">Leave your email and we’ll write to you when something new is added to the site. Every message has an unsubscribe link.</p>
+    <div id="newsletter-form"></div>
   </section>
  </div>
   <section id="lessons" hidden>
@@ -570,7 +549,7 @@ html[lang=ar] :is(.seg button,.concept-experiment output){unicode-bidi:plaintext
     <p><span data-i18n="footer.contact">Contact and feedback</span> · <a class="contact-email" href="mailto:raedmaraabeh@gmail.com" dir="ltr">raedmaraabeh@gmail.com</a></p>
     <details>
       <summary data-i18n="privacy.title">Privacy</summary>
-      <p data-i18n="privacy.note">This browser stores your language, theme, lesson progress and practice answers. Where the feedback service is enabled, it counts visits and sends the message and optional reply address you enter to the site owner. If you subscribe to updates by email, your address and language are stored with Netlify, which hosts the site, until you ask us to remove them.</p>
+      <p data-i18n="privacy.note">This browser stores your language, theme, lesson progress and practice answers. Where the feedback service is enabled, it counts visits and sends the message and optional reply address you enter to the site owner.</p>
     </details>
     <section id="site-services" data-endpoint="" aria-labelledby="site-feedback-title">
       <p id="site-visits" hidden><span data-i18n="site.visits">Website visits</span> <strong id="site-visit-count"></strong></p>
@@ -733,13 +712,10 @@ const I18N = {
     'hist.text': 'Meet the people who changed how we understand the world.', 'hist.stories': 'Stories from the history of mathematics',
     'home.destinations': 'Explore the site',
     'footer.text': 'An independent mathematics learning site in English, Arabic, Spanish and French.',
-    'updates.title': 'Latest updates',
-    'newsletter.title': 'Get updates by email',
-    'newsletter.text': 'We’ll write when there are new lessons. To stop, email us at the address at the bottom of the page.',
-    'newsletter.email': 'Your email',
-    'newsletter.send': 'Subscribe',
+    'newsletter.title': 'Get news by email',
+    'newsletter.text': 'Leave your email and we’ll write to you when something new is added to the site. Every message has an unsubscribe link.',
     'privacy.title': 'Privacy',
-    'privacy.note': 'This browser stores your language, theme, lesson progress and practice answers. Where the feedback service is enabled, it counts visits and sends the message and optional reply address you enter to the site owner. If you subscribe to updates by email, your address and language are stored with Netlify, which hosts the site, until you ask us to remove them.',
+    'privacy.note': 'This browser stores your language, theme, lesson progress and practice answers. Where the feedback service is enabled, it counts visits and sends the message and optional reply address you enter to the site owner.',
     'footer.created': 'Created by', 'footer.contact': 'Contact and feedback',
     'site.visits': 'Website visits', 'site.feedback': 'Feedback and suggestions',
     'site.message': 'Your message', 'site.reply': 'Your email, if you’d like a reply', 'site.send': 'Send feedback',
@@ -861,13 +837,10 @@ const I18N = {
     'hist.text': 'تعرّف على العلماء الذين غيّروا فهمنا للعالم.', 'hist.stories': 'قصص من تاريخ الرياضيات',
     'home.destinations': 'استكشف الموقع',
     'footer.text': 'موقع مستقل لتعلّم الرياضيات بالعربية والإنجليزية والإسبانية والفرنسية.',
-    'updates.title': 'آخر التحديثات',
-    'newsletter.title': 'تابع الجديد عبر البريد الإلكتروني',
-    'newsletter.text': 'سنكتب إليك عند إضافة دروس جديدة. لإيقاف الرسائل، راسلنا على العنوان الموجود في أسفل الصفحة.',
-    'newsletter.email': 'بريدك الإلكتروني',
-    'newsletter.send': 'اشترك',
+    'newsletter.title': 'أخبار الموقع عبر البريد الإلكتروني',
+    'newsletter.text': 'سجّل بريدك الإلكتروني لنكتب إليك عند إضافة أي جديد إلى الموقع. تحتوي كل رسالة على رابط لإلغاء الاشتراك.',
     'privacy.title': 'الخصوصية',
-    'privacy.note': 'يحفظ هذا المتصفّح اللغة والمظهر وتقدّمك وإجابات التمارين. عند تفعيل خدمة الملاحظات، تسجّل الخدمة عدد الزيارات وترسل رسالتك وعنوان الرد الاختياري الذي تدخله إلى صاحب الموقع. إذا اشتركت في التحديثات عبر البريد الإلكتروني، يُحفظ عنوانك ولغتك لدى Netlify، الشركة المستضيفة للموقع، حتى تطلب منا حذفهما.',
+    'privacy.note': 'يحفظ هذا المتصفّح اللغة والمظهر وتقدّمك وإجابات التمارين. عند تفعيل خدمة الملاحظات، تسجّل الخدمة عدد الزيارات وترسل رسالتك وعنوان الرد الاختياري الذي تدخله إلى صاحب الموقع.',
     'footer.created': 'أنشأ الموقع', 'footer.contact': 'للتواصل والملاحظات',
     'site.visits': 'زيارات الموقع', 'site.feedback': 'الملاحظات والاقتراحات',
     'site.message': 'رسالتك', 'site.reply': 'بريدك الإلكتروني إذا كنت ترغب في تلقي رد', 'site.send': 'إرسال الملاحظات',
@@ -1021,13 +994,10 @@ const I18N = {
     'hist.stories': 'Relatos de la historia de las matemáticas',
     'home.destinations': 'Explorar el sitio',
     'footer.text': 'Un sitio independiente y multilingüe para aprender matemáticas.',
-    'updates.title': 'Últimas novedades',
-    'newsletter.title': 'Recibe las novedades por correo',
-    'newsletter.text': 'Te escribiremos cuando haya lecciones nuevas. Para dejar de recibir mensajes, escríbenos a la dirección que aparece al final de la página.',
-    'newsletter.email': 'Tu correo electrónico',
-    'newsletter.send': 'Suscribirme',
+    'newsletter.title': 'Recibe las noticias por correo',
+    'newsletter.text': 'Deja tu correo y te escribiremos cuando haya algo nuevo en el sitio. Cada mensaje incluye un enlace para darte de baja.',
     'privacy.title': 'Privacidad',
-    'privacy.note': 'Este navegador guarda tu idioma, el tema visual, tu progreso en las lecciones y tus respuestas. Cuando el servicio de comentarios está activado, cuenta las visitas y envía al responsable del sitio el mensaje y la dirección de respuesta opcional que escribas. Si te suscribes a las novedades por correo, tu dirección y tu idioma se guardan en Netlify, que aloja el sitio, hasta que nos pidas eliminarlos.',
+    'privacy.note': 'Este navegador guarda tu idioma, el tema visual, tu progreso en las lecciones y tus respuestas. Cuando el servicio de comentarios está activado, cuenta las visitas y envía al responsable del sitio el mensaje y la dirección de respuesta opcional que escribas.',
     'footer.created': 'Creado por',
     'footer.contact': 'Contacto y comentarios',
     'site.visits': 'Visitas al sitio',
@@ -1384,13 +1354,10 @@ const I18N = {
     'hist.stories': 'Récits de l’histoire des mathématiques',
     'home.destinations': 'Explorer le site',
     'footer.text': 'Un site indépendant pour apprendre les mathématiques en français, anglais, arabe et espagnol.',
-    'updates.title': 'Dernières nouveautés',
-    'newsletter.title': 'Recevez les nouveautés par e-mail',
-    'newsletter.text': 'Nous vous écrirons quand il y aura de nouvelles leçons. Pour ne plus recevoir ces messages, écrivez-nous à l’adresse indiquée en bas de la page.',
-    'newsletter.email': 'Votre adresse e-mail',
-    'newsletter.send': 'S’abonner',
+    'newsletter.title': 'Recevez les nouvelles par e-mail',
+    'newsletter.text': 'Laissez votre adresse e-mail et nous vous écrirons dès qu’il y a du nouveau sur le site. Chaque message contient un lien de désinscription.',
     'privacy.title': 'Confidentialité',
-    'privacy.note': 'Ce navigateur enregistre votre langue, votre thème, votre progression et vos réponses aux exercices. Quand le service de messages est activé, il compte les visites et envoie au propriétaire du site le message et l’adresse de réponse facultative que vous saisissez. Si vous vous abonnez aux nouveautés par e-mail, votre adresse et votre langue sont conservées chez Netlify, qui héberge le site, jusqu’à ce que vous nous demandiez de les supprimer.',
+    'privacy.note': 'Ce navigateur enregistre votre langue, votre thème, votre progression et vos réponses aux exercices. Quand le service de messages est activé, il compte les visites et envoie au propriétaire du site le message et l’adresse de réponse facultative que vous saisissez.',
     'footer.created': 'Créé par',
     'footer.contact': 'Contact et commentaires',
     'site.visits': 'Visites du site',
@@ -4322,7 +4289,7 @@ function renderAll() {
   INDEX = buildIndex();
   TOPIC_HAY = topicSearchText();
   if (!$('results').classList.contains('hidden')) renderSearch();
-  renderStories(); renderLessonGrid(); renderResources(); renderUpdates();
+  renderStories(); renderLessonGrid(); renderResources(); renderNewsletter();
   fraction(); pyth(); labelQuadControls(); quadratic(); coin();
   renderRoute();
 }
@@ -4418,13 +4385,13 @@ function init() {
 <script src="practice-questions.js"></script>
 <script src="trigonometry.js"></script>
 <script src="site-services.js"></script>
-<script src="site-updates.js"></script>
+<script src="newsletter.js"></script>
 <script src="opening-visuals.js"></script>
 <script src="real-world-scenes.js"></script>
 <script src="limits-and-equations.js"></script>
 <script src="worked-example-visuals.js"></script>
 <script src="conceptual-examples.js"></script>
 <script src="math-shorts.js"></script>
-<script>init(); initSiteServices(); initNewsletter();</script>
+<script>init(); initSiteServices();</script>
 </body>
 </html>
