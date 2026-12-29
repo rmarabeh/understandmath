@@ -12,28 +12,33 @@
   "title": {
     "en": "Game theory and cooperation",
     "ar": "نظرية الألعاب والتعاون",
-    "es": "Teoría de juegos y cooperación"
+    "es": "Teoría de juegos y cooperación",
+    "fr": "Théorie des jeux et coopération"
   },
   "question": {
     "en": "When should you trust someone, and how can mathematics explain why people cooperate or betray each other?",
     "ar": "متى يجب أن تثق بشخص ما؟ وكيف تفسّر الرياضيات لماذا يتعاون الناس أو يخون بعضهم بعضاً؟",
-    "es": "¿Cuándo deberías confiar en alguien y cómo pueden explicar las matemáticas por qué las personas cooperan o se traicionan?"
+    "es": "¿Cuándo deberías confiar en alguien y cómo pueden explicar las matemáticas por qué las personas cooperan o se traicionan?",
+    "fr": "Quand faire confiance à quelqu’un, et comment les mathématiques expliquent-elles pourquoi les gens coopèrent ou se trahissent ?"
   },
   "objectives": [
     {
       "en": "Describe a game with players, choices and payoffs.",
       "ar": "وصف اللعبة باللاعبين والاختيارات والعوائد.",
-      "es": "Describir un juego con jugadores, opciones y pagos."
+      "es": "Describir un juego con jugadores, opciones y pagos.",
+      "fr": "Décrire un jeu avec des joueurs, des choix et des gains."
     },
     {
       "en": "Analyse the prisoner's dilemma with a payoff table.",
       "ar": "تحليل معضلة السجين بجدول العوائد.",
-      "es": "Analizar el dilema del prisionero con una tabla de pagos."
+      "es": "Analizar el dilema del prisionero con una tabla de pagos.",
+      "fr": "Analyser le dilemme du prisonnier avec un tableau de gains."
     },
     {
       "en": "Understand why repeated games can reward cooperation.",
       "ar": "فهم لماذا يمكن للألعاب المتكررة أن تكافئ التعاون.",
-      "es": "Entender por qué los juegos repetidos pueden recompensar la cooperación."
+      "es": "Entender por qué los juegos repetidos pueden recompensar la cooperación.",
+      "fr": "Comprendre pourquoi les jeux répétés peuvent récompenser la coopération."
     }
   ],
   "blocks": [
@@ -42,7 +47,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -50,12 +56,14 @@
       "title": {
         "en": "Two shops and a price war",
         "ar": "متجران وحرب أسعار",
-        "es": "Dos tiendas y una guerra de precios"
+        "es": "Dos tiendas y una guerra de precios",
+        "fr": "Deux boutiques et une guerre des prix"
       },
       "text": {
         "en": "Two shops on the same street sell the same phone. Each can keep a fair price or cut the price to steal customers. If both keep the price, both earn well. If one cuts, it steals customers and the other loses. If both cut, both earn little. What will they do?",
         "ar": "متجران في الشارع نفسه يبيعان الهاتف نفسه. يمكن لكل منهما إبقاء سعر عادل أو خفض السعر لجذب الزبائن. إذا أبقى كلاهما السعر ربح كلاهما جيداً. وإذا خفّض أحدهما جذب الزبائن وخسر الآخر. وإذا خفّض كلاهما ربح كلاهما قليلاً. ماذا سيفعلان؟",
-        "es": "Dos tiendas de la misma calle venden el mismo teléfono. Cada una puede mantener un precio justo o bajarlo para quitar clientes. Si ambas mantienen el precio, ambas ganan bien. Si una lo baja, se lleva clientes y la otra pierde. Si ambas lo bajan, ambas ganan poco. ¿Qué harán?"
+        "es": "Dos tiendas de la misma calle venden el mismo teléfono. Cada una puede mantener un precio justo o bajarlo para quitar clientes. Si ambas mantienen el precio, ambas ganan bien. Si una lo baja, se lleva clientes y la otra pierde. Si ambas lo bajan, ambas ganan poco. ¿Qué harán?",
+        "fr": "Deux boutiques de la même rue vendent le même téléphone. Chacune peut garder un prix correct ou le baisser pour prendre des clients à l’autre. Si toutes deux gardent leur prix, elles gagnent bien. Si une seule baisse, elle attire les clients et l’autre perd. Si toutes deux baissent, elles gagnent peu. Que vont-elles faire ?"
       }
     },
     {
@@ -67,7 +75,8 @@
           "label": {
             "en": "First shop chooses a price",
             "ar": "المتجر الأول يختار سعراً",
-            "es": "La primera tienda elige un precio"
+            "es": "La primera tienda elige un precio",
+            "fr": "La première boutique choisit un prix"
           },
           "value": ""
         },
@@ -76,7 +85,8 @@
           "label": {
             "en": "Second shop chooses",
             "ar": "المتجر الثاني يختار",
-            "es": "Elige la segunda tienda"
+            "es": "Elige la segunda tienda",
+            "fr": "La seconde boutique choisit"
           },
           "value": ""
         },
@@ -85,7 +95,8 @@
           "label": {
             "en": "Both sell the same phone",
             "ar": "كلاهما يبيع الهاتف نفسه",
-            "es": "Ambas venden el mismo teléfono"
+            "es": "Ambas venden el mismo teléfono",
+            "fr": "Toutes deux vendent le même téléphone"
           },
           "value": ""
         }
@@ -93,7 +104,8 @@
       "caption": {
         "en": "First shop chooses a price, Second shop chooses, Both sell the same phone.",
         "ar": "المتجر الأول يختار سعراً، المتجر الثاني يختار، كلاهما يبيع الهاتف نفسه.",
-        "es": "La primera tienda elige un precio, Elige la segunda tienda, Ambas venden el mismo teléfono."
+        "es": "La primera tienda elige un precio, Elige la segunda tienda, Ambas venden el mismo teléfono.",
+        "fr": "La première boutique choisit un prix, la seconde boutique choisit, toutes deux vendent le même téléphone."
       }
     },
     {
@@ -105,7 +117,8 @@
           "label": {
             "en": "tit for tat (vs always cut)",
             "ar": "واحدة بواحدة (ضد التخفيض الدائم)",
-            "es": "ojo por ojo (contra bajar siempre)"
+            "es": "ojo por ojo (contra bajar siempre)",
+            "fr": "donnant-donnant (contre toujours baisser)"
           },
           "value": 9
         },
@@ -113,7 +126,8 @@
           "label": {
             "en": "always cut",
             "ar": "التخفيض الدائم",
-            "es": "bajar siempre"
+            "es": "bajar siempre",
+            "fr": "toujours baisser"
           },
           "value": 14,
           "color": "#e11d48"
@@ -122,7 +136,8 @@
           "label": {
             "en": "two cooperators, each",
             "ar": "متعاونان، لكل منهما",
-            "es": "dos que cooperan, cada una"
+            "es": "dos que cooperan, cada una",
+            "fr": "deux coopérateurs, chacun"
           },
           "value": 30,
           "color": "#059669"
@@ -131,7 +146,8 @@
       "caption": {
         "en": "Totals after 10 rounds: cooperation pays the most.",
         "ar": "المجموع بعد ١٠ جولات: التعاون يربح أكثر.",
-        "es": "Totales después de 10 rondas: cooperar es lo que más paga."
+        "es": "Totales después de 10 rondas: cooperar es lo que más paga.",
+        "fr": "Totaux après 10 tours : la coopération rapporte le plus."
       }
     },
     {
@@ -140,17 +156,20 @@
         {
           "en": "Shop A \\ Shop B",
           "ar": "المتجر أ \\ المتجر ب",
-          "es": "Tienda A \\ Tienda B"
+          "es": "Tienda A \\ Tienda B",
+          "fr": "Boutique A \\ Boutique B"
         },
         {
           "en": "B keeps price",
           "ar": "ب يُبقي السعر",
-          "es": "B mantiene"
+          "es": "B mantiene",
+          "fr": "B garde son prix"
         },
         {
           "en": "B cuts price",
           "ar": "ب يخفّض السعر",
-          "es": "B baja"
+          "es": "B baja",
+          "fr": "B baisse son prix"
         }
       ],
       "rows": [
@@ -158,7 +177,8 @@
           {
             "en": "A keeps price",
             "ar": "أ يُبقي السعر",
-            "es": "A mantiene"
+            "es": "A mantiene",
+            "fr": "A garde son prix"
           },
           "A 3, B 3",
           "A 0, B 5"
@@ -167,7 +187,8 @@
           {
             "en": "A cuts price",
             "ar": "أ يخفّض السعر",
-            "es": "A baja"
+            "es": "A baja",
+            "fr": "A baisse son prix"
           },
           "A 5, B 0",
           "A 1, B 1"
@@ -176,7 +197,8 @@
       "caption": {
         "en": "Profits (in thousands). Whatever B does, A earns more by cutting, and the same for B.",
         "ar": "الأرباح (بالآلاف). مهما فعل ب، يربح أ أكثر بالتخفيض، والأمر نفسه لـ ب.",
-        "es": "Ganancias (en miles). Haga lo que haga B, A gana más bajando el precio, y lo mismo le ocurre a B."
+        "es": "Ganancias (en miles). Haga lo que haga B, A gana más bajando el precio, y lo mismo le ocurre a B.",
+        "fr": "Bénéfices (en milliers). Quoi que fasse B, A gagne plus en baissant, et de même pour B."
       }
     },
     {
@@ -184,7 +206,8 @@
       "text": {
         "en": "Look at the table from A's point of view. If B keeps the price, cutting gives 5 instead of 3. If B cuts, cutting gives 1 instead of 0. So cutting is always better **for A alone**, and the same holds for B. Both cut, and both end up with 1 instead of the 3 they could have had by cooperating. This trap is the famous **prisoner's dilemma**.",
         "ar": "انظر إلى الجدول من وجهة نظر أ. إذا أبقى ب السعر فالتخفيض يعطي ٥ بدلاً من ٣، وإذا خفّض ب فالتخفيض يعطي ١ بدلاً من ٠. إذن التخفيض أفضل دائماً **لـ أ وحده**، والأمر نفسه يصح لـ ب. فيخفّض كلاهما، وينتهي كل منهما بربح ١ بدلاً من ٣ كان يمكن أن يحصل عليها بالتعاون. وهذا الفخ هو **معضلة السجين** الشهيرة.",
-        "es": "Mira la tabla desde el punto de vista de A. Si B mantiene el precio, bajarlo da 5 en lugar de 3. Si B lo baja, bajarlo da 1 en lugar de 0. Así que bajar siempre es mejor **para A por sí sola**, y lo mismo vale para B. Ambas lo bajan y ambas acaban con 1 en lugar de los 3 que podrían tener si cooperaran. Esta trampa es el famoso **dilema del prisionero**."
+        "es": "Mira la tabla desde el punto de vista de A. Si B mantiene el precio, bajarlo da 5 en lugar de 3. Si B lo baja, bajarlo da 1 en lugar de 0. Así que bajar siempre es mejor **para A por sí sola**, y lo mismo vale para B. Ambas lo bajan y ambas acaban con 1 en lugar de los 3 que podrían tener si cooperaran. Esta trampa es el famoso **dilema del prisionero**.",
+        "fr": "Regardez le tableau du point de vue de A. Si B garde son prix, baisser rapporte 5 au lieu de 3. Si B baisse, baisser rapporte 1 au lieu de 0. Baisser est donc toujours meilleur **pour A seule**, et de même pour B. Toutes deux baissent, et se retrouvent avec 1 au lieu des 3 qu’elles auraient eus en coopérant. Ce piège est le célèbre **dilemme du prisonnier**."
       }
     },
     {
@@ -192,7 +215,8 @@
       "text": {
         "en": "A **game** has players, possible choices (strategies) and payoffs for every combination of choices. A **Nash equilibrium** is a combination where no player can do better by changing only their own choice.",
         "ar": "**اللعبة** لها لاعبون واختيارات ممكنة (استراتيجيات) وعوائد لكل تركيب من الاختيارات. و**توازن ناش** تركيب لا يستطيع فيه أي لاعب تحسين وضعه بتغيير اختياره وحده.",
-        "es": "Un **juego** tiene jugadores, opciones posibles (estrategias) y pagos para cada combinación de opciones. Un **equilibrio de Nash** es una combinación en la que ningún jugador puede mejorar cambiando solo su propia elección."
+        "es": "Un **juego** tiene jugadores, opciones posibles (estrategias) y pagos para cada combinación de opciones. Un **equilibrio de Nash** es una combinación en la que ningún jugador puede mejorar cambiando solo su propia elección.",
+        "fr": "Un **jeu** a des joueurs, des choix possibles (stratégies) et des gains pour chaque combinaison de choix. Un **équilibre de Nash** est une combinaison où aucun joueur ne peut faire mieux en changeant seulement son propre choix."
       }
     },
     {
@@ -200,7 +224,8 @@
       "text": {
         "en": "In a one-off game, \"both cut\" is the equilibrium: neither shop gains by changing alone. But shops meet every day. In a **repeated** game, a strategy like \"tit for tat\" (start fair, then copy what the other did last time) rewards cooperation and punishes betrayal. In famous computer tournaments run by Robert Axelrod around 1980, this simple strategy did remarkably well.",
         "ar": "في اللعبة التي تُلعب مرة واحدة يكون «كلاهما يخفّض» هو التوازن: لا يربح أي متجر بتغيير اختياره وحده. لكن المتجرين يلتقيان كل يوم. وفي اللعبة **المتكررة** تكافئ استراتيجية مثل «واحدة بواحدة» (ابدأ بعدل، ثم قلّد ما فعله الآخر في المرة السابقة) التعاونَ وتعاقب الخيانة. وفي بطولات حاسوبية شهيرة نظّمها روبرت أكسلرود نحو عام ١٩٨٠ أبلت هذه الاستراتيجية البسيطة بلاءً حسناً لافتاً.",
-        "es": "En un juego que se juega una sola vez, «ambas bajan» es el equilibrio: ninguna tienda gana si cambia sola. Pero las tiendas se encuentran todos los días. En un juego **repetido**, una estrategia como «ojo por ojo» (empieza cooperando y luego copia lo que hizo el otro la última vez) recompensa la cooperación y castiga la traición. En los famosos torneos por computadora que organizó Robert Axelrod hacia 1980, esta estrategia sencilla obtuvo resultados notables."
+        "es": "En un juego que se juega una sola vez, «ambas bajan» es el equilibrio: ninguna tienda gana si cambia sola. Pero las tiendas se encuentran todos los días. En un juego **repetido**, una estrategia como «ojo por ojo» (empieza cooperando y luego copia lo que hizo el otro la última vez) recompensa la cooperación y castiga la traición. En los famosos torneos por computadora que organizó Robert Axelrod hacia 1980, esta estrategia sencilla obtuvo resultados notables.",
+        "fr": "Dans un jeu joué une seule fois, « toutes deux baissent » est l’équilibre : aucune boutique ne gagne à changer seule. Mais les boutiques se retrouvent chaque jour. Dans un jeu **répété**, une stratégie comme « donnant-donnant » (commencer loyalement, puis copier ce que l’autre a fait la fois précédente) récompense la coopération et punit la trahison. Dans de célèbres tournois informatiques organisés par Robert Axelrod vers 1980, cette stratégie simple obtint des résultats remarquables."
       }
     },
     {
@@ -208,23 +233,27 @@
       "title": {
         "en": "Ten rounds of \"tit for tat\" against \"always cut\"",
         "ar": "عشر جولات بين «واحدة بواحدة» و«التخفيض دائماً»",
-        "es": "Diez rondas de «ojo por ojo» contra «bajar siempre»"
+        "es": "Diez rondas de «ojo por ojo» contra «bajar siempre»",
+        "fr": "Dix tours de « donnant-donnant » contre « toujours baisser »"
       },
       "steps": [
         {
           "en": "Round 1: tit for tat keeps the price (0), always-cut cuts (5).",
           "ar": "الجولة ١: «واحدة بواحدة» يُبقي السعر (٠)، و«التخفيض دائماً» يخفّض (٥).",
-          "es": "Ronda 1: ojo por ojo mantiene el precio (0), bajar siempre lo baja (5)."
+          "es": "Ronda 1: ojo por ojo mantiene el precio (0), bajar siempre lo baja (5).",
+          "fr": "Tour 1 : donnant-donnant garde son prix (0), toujours-baisser baisse (5)."
         },
         {
           "en": "Rounds 2–10: both cut, 1 each per round.",
           "ar": "الجولات ٢–١٠: كلاهما يخفّض، ١ لكل منهما في كل جولة.",
-          "es": "Rondas 2–10: ambas bajan, 1 para cada una por ronda."
+          "es": "Rondas 2–10: ambas bajan, 1 para cada una por ronda.",
+          "fr": "Tours 2 à 10 : les deux baissent, 1 chacun par tour."
         },
         {
           "en": "Totals: 9 against 14. But two tit-for-tat players earn 3 × 10 = 30 each, far more than either.",
           "ar": "المجموع: ٩ مقابل ١٤. لكن لاعبين يتبعان «واحدة بواحدة» يربح كل منهما ٣ × ١٠ = ٣٠، أي أكثر بكثير من كليهما.",
-          "es": "Totales: 9 frente a 14. Pero dos jugadoras de ojo por ojo ganan 3 × 10 = 30 cada una, mucho más que cualquiera de esos totales."
+          "es": "Totales: 9 frente a 14. Pero dos jugadoras de ojo por ojo ganan 3 × 10 = 30 cada una, mucho más que cualquiera de esos totales.",
+          "fr": "Totaux : 9 contre 14. Mais deux joueurs donnant-donnant gagnent 3 × 10 = 30 chacun, bien plus que ces deux-là."
         }
       ],
       "stepDiagram": true
@@ -238,13 +267,15 @@
           "label": {
             "en": "both stay silent",
             "ar": "يصمت الاثنان",
-            "es": "ambos callan"
+            "es": "ambos callan",
+            "fr": "tous deux se taisent"
           },
           "value": 1,
           "text": {
             "en": "1 year each",
             "ar": "سنة لكل منهما",
-            "es": "1 año cada uno"
+            "es": "1 año cada uno",
+            "fr": "1 an chacun"
           },
           "color": "#059669"
         },
@@ -252,13 +283,15 @@
           "label": {
             "en": "both betray",
             "ar": "يخون الاثنان",
-            "es": "ambos traicionan"
+            "es": "ambos traicionan",
+            "fr": "tous deux trahissent"
           },
           "value": 5,
           "text": {
             "en": "5 years each",
             "ar": "5 سنوات لكل منهما",
-            "es": "5 años cada uno"
+            "es": "5 años cada uno",
+            "fr": "5 ans chacun"
           },
           "color": "#d97706"
         },
@@ -266,13 +299,15 @@
           "label": {
             "en": "one betrays",
             "ar": "يخون أحدهما",
-            "es": "uno traiciona"
+            "es": "uno traiciona",
+            "fr": "un seul trahit"
           },
           "value": 10,
           "text": {
             "en": "0 and 10 years",
             "ar": "0 و10 سنوات",
-            "es": "0 y 10 años"
+            "es": "0 y 10 años",
+            "fr": "0 et 10 ans"
           },
           "color": "#e11d48"
         }
@@ -280,7 +315,8 @@
       "caption": {
         "en": "Prisoner's dilemma: betraying looks safer for each player alone, yet both end up worse off than if they had cooperated.",
         "ar": "معضلة السجينين: الخيانة تبدو أكثر أماناً لكل لاعب وحده، لكن الاثنين ينتهيان إلى وضع أسوأ مما لو تعاونا.",
-        "es": "Dilema del prisionero: traicionar parece más seguro para cada jugador por separado, pero ambos acaban peor que si hubieran cooperado."
+        "es": "Dilema del prisionero: traicionar parece más seguro para cada jugador por separado, pero ambos acaban peor que si hubieran cooperado.",
+        "fr": "Dilemme du prisonnier : trahir paraît plus sûr pour chaque joueur seul, mais tous deux finissent moins bien que s’ils avaient coopéré."
       }
     },
     {
@@ -288,17 +324,20 @@
       "wrong": {
         "en": "Game theory says people should always be selfish.",
         "ar": "نظرية الألعاب تقول إن على الناس أن يكونوا أنانيين دائماً.",
-        "es": "La teoría de juegos dice que las personas siempre deberían ser egoístas."
+        "es": "La teoría de juegos dice que las personas siempre deberían ser egoístas.",
+        "fr": "La théorie des jeux dit qu’il faut toujours être égoïste."
       },
       "right": {
         "en": "It analyses what happens under given payoffs; in repeated games cooperation often wins.",
         "ar": "إنها تحلل ما يحدث في ظل عوائد معيّنة، وفي الألعاب المتكررة كثيراً ما ينتصر التعاون.",
-        "es": "Analiza qué ocurre con unos pagos dados; en juegos repetidos suele ganar la cooperación."
+        "es": "Analiza qué ocurre con unos pagos dados; en juegos repetidos suele ganar la cooperación.",
+        "fr": "Elle analyse ce qui se passe pour des gains donnés ; dans les jeux répétés, la coopération l’emporte souvent."
       },
       "why": {
         "en": "Changing the rules (repetition, trust, contracts) changes the best strategy.",
         "ar": "تغيير القواعد (التكرار، الثقة، العقود) يغيّر أفضل استراتيجية.",
-        "es": "Cambiar las reglas (repetición, confianza, contratos) cambia la mejor estrategia."
+        "es": "Cambiar las reglas (repetición, confianza, contratos) cambia la mejor estrategia.",
+        "fr": "Changer les règles (répétition, confiance, contrats) change la meilleure stratégie."
       }
     },
     {
@@ -308,36 +347,42 @@
           "title": {
             "en": "Economics",
             "ar": "الاقتصاد",
-            "es": "Economía"
+            "es": "Economía",
+            "fr": "Économie"
           },
           "text": {
             "en": "Pricing, auctions and competition between companies are analysed as games.",
             "ar": "يُحلَّل التسعير والمزادات والتنافس بين الشركات على أنها ألعاب.",
-            "es": "Los precios, las subastas y la competencia entre empresas se analizan como juegos."
+            "es": "Los precios, las subastas y la competencia entre empresas se analizan como juegos.",
+            "fr": "On analyse les prix, les enchères et la concurrence entre entreprises comme des jeux."
           }
         },
         {
           "title": {
             "en": "Environment",
             "ar": "البيئة",
-            "es": "Medio ambiente"
+            "es": "Medio ambiente",
+            "fr": "Environnement"
           },
           "text": {
             "en": "Climate agreements face a dilemma: each country gains by polluting, all lose if everyone does.",
             "ar": "تواجه اتفاقيات المناخ معضلة: كل دولة تربح بالتلويث، والجميع يخسر إذا فعل الجميع ذلك.",
-            "es": "Los acuerdos climáticos se enfrentan a un dilema: cada país gana si contamina, pero todos pierden si todos lo hacen."
+            "es": "Los acuerdos climáticos se enfrentan a un dilema: cada país gana si contamina, pero todos pierden si todos lo hacen.",
+            "fr": "Les accords sur le climat se heurtent à un dilemme : chaque pays gagne à polluer, tous perdent si tout le monde pollue."
           }
         },
         {
           "title": {
             "en": "Biology",
             "ar": "الأحياء",
-            "es": "Biología"
+            "es": "Biología",
+            "fr": "Biologie"
           },
           "text": {
             "en": "Evolutionary game theory explains cooperation between animals.",
             "ar": "نظرية الألعاب التطورية تفسّر التعاون بين الحيوانات.",
-            "es": "La teoría de juegos evolutiva explica la cooperación entre animales."
+            "es": "La teoría de juegos evolutiva explica la cooperación entre animales.",
+            "fr": "La théorie évolutionniste des jeux explique la coopération entre animaux."
           }
         }
       ]
@@ -348,7 +393,8 @@
       "text": {
         "en": "John von Neumann and Oskar Morgenstern founded game theory with their 1944 book Theory of Games and Economic Behavior. John Nash defined his equilibrium in 1950 and later shared the 1994 Nobel Memorial Prize in Economics. The prisoner's dilemma was formulated around 1950 at the RAND Corporation.",
         "ar": "أسس جون فون نيومان وأوسكار مورغنسترن نظرية الألعاب بكتابهما «نظرية الألعاب والسلوك الاقتصادي» عام ١٩٤٤. وعرّف جون ناش توازنه عام ١٩٥٠، وتقاسم لاحقاً جائزة نوبل التذكارية في الاقتصاد عام ١٩٩٤. وصيغت معضلة السجين نحو عام ١٩٥٠ في مؤسسة راند.",
-        "es": "John von Neumann y Oskar Morgenstern fundaron la teoría de juegos con su libro de 1944 Theory of Games and Economic Behavior. John Nash definió su equilibrio en 1950 y compartió en 1994 el Premio Nobel de Economía. El dilema del prisionero se formuló hacia 1950 en la RAND Corporation."
+        "es": "John von Neumann y Oskar Morgenstern fundaron la teoría de juegos con su libro de 1944 Theory of Games and Economic Behavior. John Nash definió su equilibrio en 1950 y compartió en 1994 el Premio Nobel de Economía. El dilema del prisionero se formuló hacia 1950 en la RAND Corporation.",
+        "fr": "John von Neumann et Oskar Morgenstern fondèrent la théorie des jeux avec leur livre de 1944, Theory of Games and Economic Behavior. John Nash définit son équilibre en 1950 et partagea en 1994 le prix de la Banque de Suède en sciences économiques en mémoire d’Alfred Nobel. Le dilemme du prisonnier fut formulé vers 1950 à la RAND Corporation."
       }
     },
     {
@@ -356,35 +402,41 @@
       "q": {
         "en": "In the shop table, which combination is the Nash equilibrium?",
         "ar": "في جدول المتجرين، أي تركيب هو توازن ناش؟",
-        "es": "En la tabla de las tiendas, ¿qué combinación es el equilibrio de Nash?"
+        "es": "En la tabla de las tiendas, ¿qué combinación es el equilibrio de Nash?",
+        "fr": "Dans le tableau des boutiques, quelle combinaison est l’équilibre de Nash ?"
       },
       "options": [
         {
           "en": "Both cut",
           "ar": "كلاهما يخفّض",
-          "es": "Ambas bajan"
+          "es": "Ambas bajan",
+          "fr": "Toutes deux baissent"
         },
         {
           "en": "Both keep the price",
           "ar": "كلاهما يُبقي السعر",
-          "es": "Ambas mantienen el precio"
+          "es": "Ambas mantienen el precio",
+          "fr": "Toutes deux gardent leur prix"
         },
         {
           "en": "A keeps, B cuts",
           "ar": "أ يُبقي، ب يخفّض",
-          "es": "A mantiene, B baja"
+          "es": "A mantiene, B baja",
+          "fr": "A garde, B baisse"
         },
         {
           "en": "A cuts, B keeps",
           "ar": "أ يخفّض، ب يُبقي",
-          "es": "A baja, B mantiene"
+          "es": "A baja, B mantiene",
+          "fr": "A baisse, B garde"
         }
       ],
       "answer": 0,
       "explain": {
         "en": "From \"both cut\", either shop that switches to keeping the price drops from 1 to 0, so neither wants to change alone.",
         "ar": "من «كلاهما يخفّض»، أي متجر يتحول إلى إبقاء السعر ينخفض ربحه من ١ إلى ٠، لذا لا يرغب أي منهما في التغيير وحده.",
-        "es": "Desde «ambas bajan», la tienda que pase a mantener el precio cae de 1 a 0, así que ninguna quiere cambiar sola."
+        "es": "Desde «ambas bajan», la tienda que pase a mantener el precio cae de 1 a 0, así que ninguna quiere cambiar sola.",
+        "fr": "À partir de « toutes deux baissent », la boutique qui revient seule à l’ancien prix passe de 1 à 0 : aucune ne veut donc changer seule."
       }
     },
     {
@@ -392,14 +444,16 @@
       "q": {
         "en": "Two cooperating shops play 20 rounds earning 3 each per round. What is each shop's total?",
         "ar": "متجران متعاونان يلعبان ٢٠ جولة ويربح كل منهما ٣ في كل جولة. ما مجموع ربح كل متجر؟",
-        "es": "Dos tiendas que cooperan juegan 20 rondas y ganan 3 cada una por ronda. ¿Cuál es el total de cada tienda?"
+        "es": "Dos tiendas que cooperan juegan 20 rondas y ganan 3 cada una por ronda. ¿Cuál es el total de cada tienda?",
+        "fr": "Deux boutiques qui coopèrent jouent 20 tours et gagnent 3 chacune par tour. Quel est le total de chacune ?"
       },
       "answer": 60,
       "tol": 0,
       "solution": {
         "en": "$3 × 20 = 60$, compared with $1 × 20 = 20$ if both always cut.",
         "ar": "$3 × 20 = 60$، مقارنةً بـ $1 × 20 = 20$ إذا خفّض كلاهما دائماً.",
-        "es": "$3 × 20 = 60$, frente a $1 × 20 = 20$ si ambas bajan siempre."
+        "es": "$3 × 20 = 60$, frente a $1 × 20 = 20$ si ambas bajan siempre.",
+        "fr": "$3 × 20 = 60$, contre $1 × 20 = 20$ si toutes deux baissent toujours."
       }
     },
     {
@@ -407,14 +461,16 @@
       "q": {
         "en": "If holding your action earns 2 and switching alone earns 5 with the other player unchanged, what payoff gain does switching give?",
         "ar": "إذا أعطاك البقاء على خيارك ٢ وأعطاك التبديل بمفردك ٥ مع ثبات خيار الطرف الآخر، فكم تكسب من التبديل؟",
-        "es": "Si mantener tu acción da 2 y cambiar tú solo da 5 sin que cambie el otro jugador, ¿qué aumento del pago da cambiar?"
+        "es": "Si mantener tu acción da 2 y cambiar tú solo da 5 sin que cambie el otro jugador, ¿qué aumento del pago da cambiar?",
+        "fr": "Si garder votre action rapporte 2 et que changer seul rapporte 5, l’autre joueur ne changeant rien, quel gain supplémentaire apporte le changement ?"
       },
       "answer": 3,
       "tol": 0,
       "solution": {
         "en": "The unilateral gain is $5−2=3$.",
         "ar": "الربح من تغيير طرف واحد هو $5−2=3$.",
-        "es": "La ganancia unilateral es $5−2=3$."
+        "es": "La ganancia unilateral es $5−2=3$.",
+        "fr": "Le gain unilatéral est $5−2=3$."
       }
     },
     {
@@ -423,17 +479,20 @@
         {
           "en": "A game: players, choices and payoffs.",
           "ar": "اللعبة: لاعبون واختيارات وعوائد.",
-          "es": "Un juego: jugadores, opciones y pagos."
+          "es": "Un juego: jugadores, opciones y pagos.",
+          "fr": "Un jeu : des joueurs, des choix et des gains."
         },
         {
           "en": "In the prisoner's dilemma, individual logic leads both players to a worse result.",
           "ar": "في معضلة السجين يقود المنطق الفردي اللاعبين معاً إلى نتيجة أسوأ.",
-          "es": "En el dilema del prisionero, la lógica individual lleva a ambos jugadores a un resultado peor."
+          "es": "En el dilema del prisionero, la lógica individual lleva a ambos jugadores a un resultado peor.",
+          "fr": "Dans le dilemme du prisonnier, la logique individuelle conduit les deux joueurs à un moins bon résultat."
         },
         {
           "en": "Repetition can make cooperation the winning strategy.",
           "ar": "التكرار قد يجعل التعاون هو الاستراتيجية الرابحة.",
-          "es": "La repetición puede hacer que cooperar sea la estrategia ganadora."
+          "es": "La repetición puede hacer que cooperar sea la estrategia ganadora.",
+          "fr": "La répétition peut faire de la coopération la stratégie gagnante."
         }
       ]
     }
@@ -445,7 +504,8 @@
       "note": {
         "en": "an interactive story about the repeated prisoner's dilemma",
         "ar": "قصة تفاعلية عن معضلة السجين المتكررة",
-        "es": "una historia interactiva sobre el dilema del prisionero repetido"
+        "es": "una historia interactiva sobre el dilema del prisionero repetido",
+        "fr": "une histoire interactive sur le dilemme du prisonnier répété"
       }
     },
     {
@@ -454,7 +514,8 @@
       "note": {
         "en": "open textbook covering logic, sets and decision-making",
         "ar": "كتاب مفتوح في المنطق والمجموعات واتخاذ القرار",
-        "es": "libro de texto abierto sobre lógica, conjuntos y toma de decisiones"
+        "es": "libro de texto abierto sobre lógica, conjuntos y toma de decisiones",
+        "fr": "manuel libre sur la logique, les ensembles et la prise de décision"
       }
     },
     {
@@ -463,7 +524,8 @@
       "note": {
         "en": "founder of game theory",
         "ar": "مؤسس نظرية الألعاب",
-        "es": "fundador de la teoría de juegos"
+        "es": "fundador de la teoría de juegos",
+        "fr": "fondateur de la théorie des jeux"
       }
     },
     {
@@ -472,7 +534,8 @@
       "note": {
         "en": "the Nash equilibrium",
         "ar": "توازن ناش",
-        "es": "el equilibrio de Nash"
+        "es": "el equilibrio de Nash",
+        "fr": "l’équilibre de Nash"
       }
     },
     {
@@ -481,13 +544,15 @@
       "note": {
         "en": "accessible articles on game theory",
         "ar": "مقالات ميسّرة عن نظرية الألعاب",
-        "es": "artículos accesibles sobre teoría de juegos"
+        "es": "artículos accesibles sobre teoría de juegos",
+        "fr": "articles accessibles sur la théorie des jeux"
       }
     }
   ],
   "definition": {
     "en": "Game theory studies decisions where each participant’s result depends on their own choices and on those of others.",
     "ar": "نظرية الألعاب تدرس القرارات التي تعتمد فيها نتيجة كل مشارك على اختياراته واختيارات الآخرين معاً.",
-    "es": "La teoría de juegos estudia decisiones en las que el resultado de cada participante depende de sus propias elecciones y de las de los demás."
+    "es": "La teoría de juegos estudia decisiones en las que el resultado de cada participante depende de sus propias elecciones y de las de los demás.",
+    "fr": "La théorie des jeux étudie des décisions où le résultat de chaque participant dépend de ses propres choix et de ceux des autres."
   }
 }

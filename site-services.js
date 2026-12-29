@@ -1,11 +1,11 @@
 const SITE_SERVICE_TEXT = {
-  notConfigured: T('The suggestion box is unavailable until the feedback service is connected.', 'صندوق الاقتراحات غير متاح حتى تُربط خدمة الملاحظات.', 'El buzón de sugerencias no estará disponible hasta que se conecte el servicio de comentarios.'),
-  visitsUnavailable: T('Visit count is temporarily unavailable.', 'عدد الزيارات غير متاح مؤقتاً.', 'El contador de visitas no está disponible por el momento.'),
-  sending: T('Sending…', 'جارٍ الإرسال…', 'Enviando…'),
-  sent: T('Your feedback was sent.', 'أُرسلت ملاحظاتك.', 'Tus comentarios se enviaron.'),
-  invalid: T('Enter a message and check the optional email address.', 'اكتب رسالة وتحقّق من عنوان البريد الإلكتروني الاختياري.', 'Escribe un mensaje y revisa la dirección de correo opcional.'),
-  limit: T('The feedback form has reached its daily limit. Please try again tomorrow.', 'بلغ النموذج حد الإرسال اليومي. حاول مرة أخرى غداً.', 'El formulario de comentarios alcanzó su límite diario. Inténtalo de nuevo mañana.'),
-  unavailable: T('We couldn’t confirm delivery. Your message is still here. Please try again.', 'لم نتمكن من تأكيد الإرسال. ما زالت رسالتك هنا. حاول مرة أخرى.', 'No pudimos confirmar el envío. Tu mensaje sigue aquí. Inténtalo de nuevo.')
+  notConfigured: T('The suggestion box is unavailable until the feedback service is connected.', 'صندوق الاقتراحات غير متاح حتى تُربط خدمة الملاحظات.', 'El buzón de sugerencias no estará disponible hasta que se conecte el servicio de comentarios.', 'La boîte à suggestions n’est pas disponible tant que le service n’est pas connecté.'),
+  visitsUnavailable: T('Visit count is temporarily unavailable.', 'عدد الزيارات غير متاح مؤقتاً.', 'El contador de visitas no está disponible por el momento.', 'Le nombre de visites est temporairement indisponible.'),
+  sending: T('Sending…', 'جارٍ الإرسال…', 'Enviando…', 'Envoi…'),
+  sent: T('Your feedback was sent.', 'أُرسلت ملاحظاتك.', 'Tus comentarios se enviaron.', 'Votre message a été envoyé.'),
+  invalid: T('Enter a message and check the optional email address.', 'اكتب رسالة وتحقّق من عنوان البريد الإلكتروني الاختياري.', 'Escribe un mensaje y revisa la dirección de correo opcional.', 'Écrivez un message et vérifiez l’adresse e-mail facultative.'),
+  limit: T('The feedback form has reached its daily limit. Please try again tomorrow.', 'بلغ النموذج حد الإرسال اليومي. حاول مرة أخرى غداً.', 'El formulario de comentarios alcanzó su límite diario. Inténtalo de nuevo mañana.', 'Le formulaire a atteint sa limite quotidienne. Veuillez réessayer demain.'),
+  unavailable: T('We couldn’t confirm delivery. Your message is still here. Please try again.', 'لم نتمكن من تأكيد الإرسال. ما زالت رسالتك هنا. حاول مرة أخرى.', 'No pudimos confirmar el envío. Tu mensaje sigue aquí. Inténtalo de nuevo.', 'Nous n’avons pas pu confirmer l’envoi. Votre message est toujours là. Veuillez réessayer.')
 };
 
 function initSiteServices() {

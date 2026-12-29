@@ -12,28 +12,33 @@
   "title": {
     "en": "Proof techniques",
     "ar": "طرق البرهان",
-    "es": "Técnicas de demostración"
+    "es": "Técnicas de demostración",
+    "fr": "Techniques de démonstration"
   },
   "question": {
     "en": "How can we be certain something is true for infinitely many cases without checking them all?",
     "ar": "كيف نتأكد أن شيئاً صحيح لعدد لا نهائي من الحالات دون فحصها كلها؟",
-    "es": "¿Cómo podemos estar seguros de que algo es cierto en infinitos casos sin comprobarlos todos?"
+    "es": "¿Cómo podemos estar seguros de que algo es cierto en infinitos casos sin comprobarlos todos?",
+    "fr": "Comment être certain qu’une chose est vraie dans une infinité de cas sans tous les vérifier ?"
   },
   "objectives": [
     {
       "en": "Understand why examples are not proofs.",
       "ar": "فهم لماذا لا تُعد الأمثلة براهين.",
-      "es": "Entender por qué los ejemplos no son demostraciones."
+      "es": "Entender por qué los ejemplos no son demostraciones.",
+      "fr": "Comprendre pourquoi des exemples ne sont pas des preuves."
     },
     {
       "en": "Use direct proof, proof by contradiction and induction.",
       "ar": "استخدام البرهان المباشر والبرهان بالتناقض والاستقراء الرياضي.",
-      "es": "Usar la demostración directa, la demostración por contradicción y la inducción."
+      "es": "Usar la demostración directa, la demostración por contradicción y la inducción.",
+      "fr": "Utiliser la preuve directe, la preuve par l’absurde et la récurrence."
     },
     {
       "en": "Disprove a claim with a counterexample.",
       "ar": "دحض ادعاء بمثال مضاد.",
-      "es": "Refutar una afirmación con un contraejemplo."
+      "es": "Refutar una afirmación con un contraejemplo.",
+      "fr": "Réfuter une affirmation par un contre-exemple."
     }
   ],
   "blocks": [
@@ -42,7 +47,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -50,12 +56,14 @@
       "title": {
         "en": "A pattern that breaks",
         "ar": "نمط ينكسر",
-        "es": "Un patrón que se rompe"
+        "es": "Un patrón que se rompe",
+        "fr": "Une régularité qui se brise"
       },
       "text": {
         "en": "Put points on a circle and join every pair with straight lines. Count the regions the circle is cut into. The numbers look like they double every time, so it is tempting to guess the rule. Look at the table first.",
         "ar": "ضع نقاطاً على دائرة وصِل كل زوج منها بخط مستقيم، ثم اعدد المناطق التي تنقسم إليها الدائرة. تبدو الأعداد وكأنها تتضاعف في كل مرة، فيغري ذلك بتخمين القاعدة. انظر إلى الجدول أولاً.",
-        "es": "Pon puntos en una circunferencia y une cada par con segmentos. Cuenta las regiones en que queda dividido el círculo. Los números parecen duplicarse cada vez, así que es tentador adivinar la regla. Mira antes la tabla."
+        "es": "Pon puntos en una circunferencia y une cada par con segmentos. Cuenta las regiones en que queda dividido el círculo. Los números parecen duplicarse cada vez, así que es tentador adivinar la regla. Mira antes la tabla.",
+        "fr": "Placez des points sur un cercle et reliez-les deux à deux par des segments. Comptez les régions que cela découpe dans le disque. Les nombres semblent doubler à chaque fois, et l’on est tenté de deviner la règle. Regardez d’abord le tableau."
       }
     },
     {
@@ -67,7 +75,8 @@
           "label": {
             "en": "Mark points on a circle",
             "ar": "ضع نقاطاً على دائرة",
-            "es": "Marca puntos en una circunferencia"
+            "es": "Marca puntos en una circunferencia",
+            "fr": "Marquer des points sur un cercle"
           },
           "value": ""
         },
@@ -76,7 +85,8 @@
           "label": {
             "en": "Join every pair",
             "ar": "صِل كل نقطتين",
-            "es": "Une cada par"
+            "es": "Une cada par",
+            "fr": "Relier toutes les paires"
           },
           "value": ""
         },
@@ -85,7 +95,8 @@
           "label": {
             "en": "Count the new regions",
             "ar": "عدّ المناطق الناتجة",
-            "es": "Cuenta las nuevas regiones"
+            "es": "Cuenta las nuevas regiones",
+            "fr": "Compter les nouvelles régions"
           },
           "value": ""
         }
@@ -93,7 +104,8 @@
       "caption": {
         "en": "Mark points on a circle, Join every pair, Count the new regions.",
         "ar": "ضع نقاطاً على دائرة، صِل كل نقطتين، عدّ المناطق الناتجة.",
-        "es": "Marca puntos en una circunferencia, Une cada par, Cuenta las nuevas regiones."
+        "es": "Marca puntos en una circunferencia, Une cada par, Cuenta las nuevas regiones.",
+        "fr": "Marquer des points sur un cercle, relier toutes les paires, compter les nouvelles régions."
       }
     },
     {
@@ -105,7 +117,8 @@
           "label": {
             "en": "2 points",
             "ar": "نقطتان",
-            "es": "2 puntos"
+            "es": "2 puntos",
+            "fr": "2 points"
           },
           "value": 2
         },
@@ -113,7 +126,8 @@
           "label": {
             "en": "3 points",
             "ar": "٣ نقاط",
-            "es": "3 puntos"
+            "es": "3 puntos",
+            "fr": "3 points"
           },
           "value": 4
         },
@@ -121,7 +135,8 @@
           "label": {
             "en": "4 points",
             "ar": "٤ نقاط",
-            "es": "4 puntos"
+            "es": "4 puntos",
+            "fr": "4 points"
           },
           "value": 8
         },
@@ -129,7 +144,8 @@
           "label": {
             "en": "5 points",
             "ar": "٥ نقاط",
-            "es": "5 puntos"
+            "es": "5 puntos",
+            "fr": "5 points"
           },
           "value": 16
         },
@@ -137,21 +153,24 @@
           "label": {
             "en": "6 points",
             "ar": "٦ نقاط",
-            "es": "6 puntos"
+            "es": "6 puntos",
+            "fr": "6 points"
           },
           "value": 31,
           "color": "#e11d48",
           "text": {
             "en": "31, not 32!",
             "ar": "٣١ لا ٣٢!",
-            "es": "¡31, no 32!"
+            "es": "¡31, no 32!",
+            "fr": "31, pas 32 !"
           }
         }
       ],
       "caption": {
         "en": "The doubling pattern breaks at 6 points.",
         "ar": "نمط المضاعفة ينكسر عند ٦ نقاط.",
-        "es": "El patrón de duplicación se rompe con 6 puntos."
+        "es": "El patrón de duplicación se rompe con 6 puntos.",
+        "fr": "Le doublement s’arrête à 6 points."
       }
     },
     {
@@ -160,7 +179,8 @@
         {
           "en": "Points",
           "ar": "النقاط",
-          "es": "Puntos"
+          "es": "Puntos",
+          "fr": "Points"
         },
         "1",
         "2",
@@ -174,7 +194,8 @@
           {
             "en": "Regions",
             "ar": "المناطق",
-            "es": "Regiones"
+            "es": "Regiones",
+            "fr": "Régions"
           },
           "1",
           "2",
@@ -187,7 +208,8 @@
       "caption": {
         "en": "\"Doubling\" works five times and then fails: 6 points give 31, not 32.",
         "ar": "«المضاعفة» تنجح خمس مرات ثم تفشل: ٦ نقاط تعطي ٣١ لا ٣٢.",
-        "es": "«Duplicar» funciona cinco veces y luego falla: 6 puntos dan 31, no 32."
+        "es": "«Duplicar» funciona cinco veces y luego falla: 6 puntos dan 31, no 32.",
+        "fr": "Le « doublement » marche jusqu’à 5 points, puis échoue : 6 points donnent 31, et non 32."
       }
     },
     {
@@ -195,7 +217,8 @@
       "text": {
         "en": "Five examples were not enough. That is why mathematicians insist on **proof**: an argument that shows a statement must hold in every case, not just the ones we tried. And one counterexample, like the sixth row, is enough to show a claim is false.",
         "ar": "خمسة أمثلة لم تكن كافية. ولهذا يصرّ الرياضيون على **البرهان**: حجة تبيّن أن العبارة يجب أن تصح في كل حالة، لا في الحالات التي جرّبناها فقط. ومثال مضاد واحد، مثل الصف السادس، يكفي لإثبات أن الادعاء خاطئ.",
-        "es": "Cinco ejemplos no fueron suficientes. Por eso en matemáticas se insiste en la **demostración**: un argumento que muestra que un enunciado debe cumplirse en todos los casos, no solo en los que probamos. Y un contraejemplo, como la sexta fila, basta para mostrar que una afirmación es falsa."
+        "es": "Cinco ejemplos no fueron suficientes. Por eso en matemáticas se insiste en la **demostración**: un argumento que muestra que un enunciado debe cumplirse en todos los casos, no solo en los que probamos. Y un contraejemplo, como la sexta fila, basta para mostrar que una afirmación es falsa.",
+        "fr": "Quelques exemples ne suffisaient pas. C’est pourquoi les mathématiciens exigent une **preuve** : un raisonnement qui montre qu’un énoncé est vrai dans tous les cas, et pas seulement dans ceux que l’on a essayés. Et un seul contre-exemple, comme la ligne des 6 points, suffit à montrer qu’une affirmation est fausse."
       }
     },
     {
@@ -203,7 +226,8 @@
       "text": {
         "en": "Patterns can fool you",
         "ar": "الأنماط قد تخدعك",
-        "es": "Los patrones pueden engañarte"
+        "es": "Los patrones pueden engañarte",
+        "fr": "Les régularités peuvent tromper"
       }
     },
     {
@@ -211,7 +235,8 @@
       "text": {
         "en": "Mark points on a circle and join them all: 1, 2, 4, 8, 16 regions… surely 32 next? With 6 points you get only 31. A pattern that holds for a few cases may fail later. A **proof** is an argument that shows a statement must be true in **every** case.",
         "ar": "ضع نقاطاً على دائرة وصِل بينها جميعاً: ١، ٢، ٤، ٨، ١٦ منطقة… حتماً ٣٢ بعدها؟ مع ٦ نقاط تحصل على ٣١ فقط. النمط الذي يصح في حالات قليلة قد يفشل لاحقاً. و**البرهان** حجة تبيّن أن العبارة يجب أن تكون صحيحة في **كل** حالة.",
-        "es": "Marca puntos en una circunferencia y únelos todos: 1, 2, 4, 8, 16 regiones… ¿seguro que ahora toca 32? Con 6 puntos obtienes solo 31. Un patrón que se cumple en unos pocos casos puede fallar más adelante. Una **demostración** es un argumento que muestra que un enunciado debe ser cierto en **todos** los casos."
+        "es": "Marca puntos en una circunferencia y únelos todos: 1, 2, 4, 8, 16 regiones… ¿seguro que ahora toca 32? Con 6 puntos obtienes solo 31. Un patrón que se cumple en unos pocos casos puede fallar más adelante. Una **demostración** es un argumento que muestra que un enunciado debe ser cierto en **todos** los casos.",
+        "fr": "Marquez des points sur un cercle et reliez-les tous : 1, 2, 4, 8, 16 régions… puis sûrement 32 ? Avec 6 points, on n’en obtient que 31. Une régularité valable pour quelques cas peut échouer plus tard. Une **preuve** est un raisonnement qui montre qu’un énoncé est forcément vrai dans **tous** les cas."
       }
     },
     {
@@ -219,7 +244,8 @@
       "text": {
         "en": "**Direct proof**: start from known facts and reason step by step to the conclusion. **Contradiction**: assume the statement is false and derive something impossible. **Induction**: prove it for $n = 1$, then show that if it holds for $n$ it holds for $n + 1$. **Counterexample**: one case where a claim fails disproves it.",
         "ar": "**البرهان المباشر**: ننطلق من حقائق معروفة ونستدل خطوة خطوة حتى النتيجة. **البرهان بالتناقض**: نفترض أن العبارة خاطئة ونصل إلى أمر مستحيل. **الاستقراء الرياضي**: نبرهن الحالة $n = 1$، ثم نبيّن أنها إذا صحت لـ $n$ صحت لـ $n + 1$. **المثال المضاد**: حالة واحدة يفشل فيها الادعاء تكفي لدحضه.",
-        "es": "**Demostración directa**: parte de hechos conocidos y razona paso a paso hasta la conclusión. **Contradicción**: supón que el enunciado es falso y deduce algo imposible. **Inducción**: demuéstralo para $n = 1$ y luego muestra que, si se cumple para $n$, se cumple para $n + 1$. **Contraejemplo**: un solo caso en que falla una afirmación la refuta."
+        "es": "**Demostración directa**: parte de hechos conocidos y razona paso a paso hasta la conclusión. **Contradicción**: supón que el enunciado es falso y deduce algo imposible. **Inducción**: demuéstralo para $n = 1$ y luego muestra que, si se cumple para $n$, se cumple para $n + 1$. **Contraejemplo**: un solo caso en que falla una afirmación la refuta.",
+        "fr": "**Preuve directe** : partir de faits connus et raisonner pas à pas jusqu’à la conclusion. **Par l’absurde** : supposer l’énoncé faux et en déduire une impossibilité. **Récurrence** : le démontrer pour $n = 1$, puis montrer que s’il est vrai pour $n$, il l’est pour $n + 1$. **Contre-exemple** : un seul cas où une affirmation échoue la réfute."
       }
     },
     {
@@ -231,13 +257,15 @@
       "label": {
         "en": "1 + 3 + 5 + 7 = 16 = 4²",
         "ar": "1 + 3 + 5 + 7 = 16 = 4²",
-        "es": "1 + 3 + 5 + 7 = 16 = 4²"
+        "es": "1 + 3 + 5 + 7 = 16 = 4²",
+        "fr": "1 + 3 + 5 + 7 = 16 = 4²"
       },
       "dur": 2400,
       "caption": {
         "en": "Each new odd number wraps an L-shape around the square, making the next square. The picture is a proof for every $n$: $1 + 3 + … + (2n − 1) = n^2$.",
         "ar": "كل عدد فردي جديد يلتف بشكل L حول المربع فيكوّن المربع التالي. والصورة برهان لكل $n$: $1 + 3 + … + (2n − 1) = n^2$.",
-        "es": "Cada nuevo número impar rodea el cuadrado con una L y forma el cuadrado siguiente. El dibujo es una demostración para todo $n$: $1 + 3 + … + (2n − 1) = n^2$."
+        "es": "Cada nuevo número impar rodea el cuadrado con una L y forma el cuadrado siguiente. El dibujo es una demostración para todo $n$: $1 + 3 + … + (2n − 1) = n^2$.",
+        "fr": "Chaque nouveau nombre impair entoure le carré d’une forme en L et donne le carré suivant. L’image est une preuve pour tout $n$ : $1 + 3 + … + (2n − 1) = n^2$."
       }
     },
     {
@@ -245,18 +273,21 @@
       "title": {
         "en": "Direct: the sum of two even numbers is even",
         "ar": "مباشر: مجموع عددين زوجيين عدد زوجي",
-        "es": "Directa: la suma de dos números pares es par"
+        "es": "Directa: la suma de dos números pares es par",
+        "fr": "Directe : la somme de deux nombres pairs est paire"
       },
       "steps": [
         {
           "en": "Even numbers have the form $2a$ and $2b$.",
           "ar": "الأعداد الزوجية على الصورة $2a$ و $2b$.",
-          "es": "Los números pares tienen la forma $2a$ y $2b$."
+          "es": "Los números pares tienen la forma $2a$ y $2b$.",
+          "fr": "Les nombres pairs ont la forme $2a$ et $2b$."
         },
         {
           "en": "Their sum is $2a + 2b = 2(a + b)$, which is a multiple of 2, so it is even. ∎",
           "ar": "مجموعهما $2a + 2b = 2(a + b)$، وهو مضاعف للعدد ٢، إذن هو زوجي. ∎",
-          "es": "Su suma es $2a + 2b = 2(a + b)$, que es múltiplo de 2, así que es par. ∎"
+          "es": "Su suma es $2a + 2b = 2(a + b)$, que es múltiplo de 2, así que es par. ∎",
+          "fr": "Leur somme est $2a + 2b = 2(a + b)$, un multiple de 2, donc elle est paire. ∎"
         }
       ],
       "stepDiagram": true
@@ -266,23 +297,27 @@
       "title": {
         "en": "Induction: $1 + 2 + ⋯ + n = [[n(n + 1)|2]]$",
         "ar": "الاستقراء: $1 + 2 + ⋯ + n = [[n(n + 1)|2]]$",
-        "es": "Inducción: $1 + 2 + ⋯ + n = [[n(n + 1)|2]]$"
+        "es": "Inducción: $1 + 2 + ⋯ + n = [[n(n + 1)|2]]$",
+        "fr": "Récurrence : $1 + 2 + ⋯ + n = [[n(n + 1)|2]]$"
       },
       "steps": [
         {
           "en": "For $n = 1$: both sides equal 1.",
           "ar": "عندما $n = 1$: الطرفان يساويان ١.",
-          "es": "Para $n = 1$: ambos lados valen 1."
+          "es": "Para $n = 1$: ambos lados valen 1.",
+          "fr": "Pour $n = 1$ : les deux membres valent 1."
         },
         {
           "en": "Suppose it holds for $n$. Then $1 + ⋯ + n + (n + 1) = [[n(n + 1)|2]] + (n + 1) = [[(n + 1)(n + 2)|2]]$, which is the formula for $n + 1$.",
           "ar": "لنفترض أنها صحيحة لـ $n$. عندئذ $1 + ⋯ + n + (n + 1) = [[n(n + 1)|2]] + (n + 1) = [[(n + 1)(n + 2)|2]]$، وهي الصيغة لـ $n + 1$.",
-          "es": "Supón que se cumple para $n$. Entonces $1 + ⋯ + n + (n + 1) = [[n(n + 1)|2]] + (n + 1) = [[(n + 1)(n + 2)|2]]$, que es la fórmula para $n + 1$."
+          "es": "Supón que se cumple para $n$. Entonces $1 + ⋯ + n + (n + 1) = [[n(n + 1)|2]] + (n + 1) = [[(n + 1)(n + 2)|2]]$, que es la fórmula para $n + 1$.",
+          "fr": "Supposons la formule vraie pour $n$. Alors $1 + ⋯ + n + (n + 1) = [[n(n + 1)|2]] + (n + 1) = [[(n + 1)(n + 2)|2]]$, qui est la formule pour $n + 1$."
         },
         {
           "en": "Like dominoes: the first falls, and each knocks over the next, so all fall. ∎",
           "ar": "مثل أحجار الدومينو: يسقط الأول، وكل حجر يُسقط الذي يليه، فتسقط جميعها. ∎",
-          "es": "Como las fichas de dominó: cae la primera y cada una tira a la siguiente, así que caen todas. ∎"
+          "es": "Como las fichas de dominó: cae la primera y cada una tira a la siguiente, así que caen todas. ∎",
+          "fr": "Comme des dominos : le premier tombe, et chacun fait tomber le suivant, donc tous tombent. ∎"
         }
       ]
     },
@@ -291,7 +326,8 @@
       "text": {
         "en": "Mathematics needs certainty that no number of examples can give. A proof connects the claim to facts we already accept by steps that cannot fail. Once proved, a theorem stays true forever: Euclid's theorems are as valid today as 2300 years ago.",
         "ar": "الرياضيات تحتاج إلى يقين لا تمنحه أي كمية من الأمثلة. والبرهان يربط الادعاء بحقائق نقبلها مسبقاً بخطوات لا يمكن أن تخطئ. وبمجرد برهانها تبقى المبرهنة صحيحة إلى الأبد: فمبرهنات إقليدس صالحة اليوم كما كانت قبل ٢٣٠٠ عام.",
-        "es": "Las matemáticas necesitan una certeza que ningún número de ejemplos puede dar. Una demostración conecta la afirmación con hechos que ya aceptamos mediante pasos que no pueden fallar. Una vez demostrado, un teorema es cierto para siempre: los teoremas de Euclides son tan válidos hoy como hace 2300 años."
+        "es": "Las matemáticas necesitan una certeza que ningún número de ejemplos puede dar. Una demostración conecta la afirmación con hechos que ya aceptamos mediante pasos que no pueden fallar. Una vez demostrado, un teorema es cierto para siempre: los teoremas de Euclides son tan válidos hoy como hace 2300 años.",
+        "fr": "Les mathématiques demandent une certitude qu’aucun nombre d’exemples ne peut donner. Une preuve relie l’affirmation à des faits déjà admis, par des étapes qui ne peuvent pas échouer. Une fois démontré, un théorème reste vrai pour toujours : ceux d’Euclide sont aussi valables aujourd’hui qu’il y a 2300 ans."
       }
     },
     {
@@ -299,17 +335,20 @@
       "wrong": {
         "en": "\"I checked the first 100 cases, so it is always true.\"",
         "ar": "«فحصت أول ١٠٠ حالة، إذن هي صحيحة دائماً.»",
-        "es": "«Comprobé los primeros 100 casos, así que siempre es cierto»."
+        "es": "«Comprobé los primeros 100 casos, así que siempre es cierto».",
+        "fr": "« J’ai vérifié les 100 premiers cas, donc c’est toujours vrai. »"
       },
       "right": {
         "en": "Only a general argument (or checking every case of a finite list) proves it.",
         "ar": "لا يثبتها إلا حجة عامة (أو فحص كل حالات قائمة منتهية).",
-        "es": "Solo lo demuestra un argumento general (o comprobar todos los casos de una lista finita)."
+        "es": "Solo lo demuestra un argumento general (o comprobar todos los casos de una lista finita).",
+        "fr": "Seul un raisonnement général (ou la vérification de tous les cas d’une liste finie) le démontre."
       },
       "why": {
         "en": "The circle regions example breaks at the 6th case; some patterns fail only after millions.",
         "ar": "مثال مناطق الدائرة ينهار في الحالة السادسة، وبعض الأنماط لا تفشل إلا بعد ملايين الحالات.",
-        "es": "El ejemplo de las regiones del círculo se rompe en el 6.º caso; algunos patrones solo fallan después de millones."
+        "es": "El ejemplo de las regiones del círculo se rompe en el 6.º caso; algunos patrones solo fallan después de millones.",
+        "fr": "L’exemple des régions du disque échoue au 6e cas ; certaines régularités n’échouent qu’après des millions."
       }
     },
     {
@@ -319,36 +358,42 @@
           "title": {
             "en": "Software verification",
             "ar": "التحقق من البرمجيات",
-            "es": "Verificación de software"
+            "es": "Verificación de software",
+            "fr": "Vérification de logiciels"
           },
           "text": {
             "en": "Critical software (aircraft, medical devices) is checked with formal proofs.",
             "ar": "تُفحص البرمجيات الحرجة (الطائرات، الأجهزة الطبية) ببراهين رسمية.",
-            "es": "El software crítico (aviones, dispositivos médicos) se comprueba con demostraciones formales."
+            "es": "El software crítico (aviones, dispositivos médicos) se comprueba con demostraciones formales.",
+            "fr": "Les logiciels critiques (avions, appareils médicaux) sont vérifiés par des preuves formelles."
           }
         },
         {
           "title": {
             "en": "Cryptography",
             "ar": "التشفير",
-            "es": "Criptografía"
+            "es": "Criptografía",
+            "fr": "Cryptographie"
           },
           "text": {
             "en": "Security of encryption rests on proved mathematical facts.",
             "ar": "أمن التشفير يقوم على حقائق رياضية مبرهنة.",
-            "es": "La seguridad del cifrado se apoya en hechos matemáticos demostrados."
+            "es": "La seguridad del cifrado se apoya en hechos matemáticos demostrados.",
+            "fr": "La sécurité du chiffrement repose sur des faits mathématiques démontrés."
           }
         },
         {
           "title": {
             "en": "Everyday reasoning",
             "ar": "التفكير اليومي",
-            "es": "Razonamiento cotidiano"
+            "es": "Razonamiento cotidiano",
+            "fr": "Raisonnement quotidien"
           },
           "text": {
             "en": "Spotting a counterexample is how you refute an overgeneralisation.",
             "ar": "اكتشاف مثال مضاد هو طريقتك في دحض التعميم المفرط.",
-            "es": "Encontrar un contraejemplo es la forma de refutar una generalización excesiva."
+            "es": "Encontrar un contraejemplo es la forma de refutar una generalización excesiva.",
+            "fr": "Trouver un contre-exemple, c’est réfuter une généralisation abusive."
           }
         }
       ]
@@ -358,7 +403,8 @@
       "q": {
         "en": "Which disproves \"every prime number is odd\"?",
         "ar": "ما الذي يدحض العبارة «كل عدد أولي فردي»؟",
-        "es": "¿Qué refuta «todo número primo es impar»?"
+        "es": "¿Qué refuta «todo número primo es impar»?",
+        "fr": "Qu’est-ce qui réfute « tout nombre premier est impair » ?"
       },
       "options": [
         "2",
@@ -370,7 +416,8 @@
       "explain": {
         "en": "2 is prime and even: one counterexample is enough.",
         "ar": "٢ عدد أولي وزوجي: مثال مضاد واحد يكفي.",
-        "es": "2 es primo y par: basta un contraejemplo."
+        "es": "2 es primo y par: basta un contraejemplo.",
+        "fr": "2 est premier et pair : un contre-exemple suffit."
       }
     },
     {
@@ -378,14 +425,16 @@
       "q": {
         "en": "Use the formula to find $1 + 2 + ⋯ + 100$.",
         "ar": "استخدم الصيغة لإيجاد $1 + 2 + ⋯ + 100$.",
-        "es": "Usa la fórmula para hallar $1 + 2 + ⋯ + 100$."
+        "es": "Usa la fórmula para hallar $1 + 2 + ⋯ + 100$.",
+        "fr": "Utilisez la formule pour trouver $1 + 2 + ⋯ + 100$."
       },
       "answer": 5050,
       "tol": 0,
       "solution": {
         "en": "$[[100 × 101|2]] = 5050$.",
         "ar": "$[[100 × 101|2]] = 5050$.",
-        "es": "$[[100 × 101|2]] = 5050$."
+        "es": "$[[100 × 101|2]] = 5050$.",
+        "fr": "$[[100 × 101|2]] = 5050$."
       }
     },
     {
@@ -393,14 +442,16 @@
       "q": {
         "en": "Give the smallest positive integer counterexample to “every odd integer is a square.”",
         "ar": "أعطِ أصغر عدد صحيح موجب يُدحض عبارة «كل عدد فردي مربع كامل».",
-        "es": "Da el menor entero positivo que sea contraejemplo de «todo entero impar es un cuadrado perfecto»."
+        "es": "Da el menor entero positivo que sea contraejemplo de «todo entero impar es un cuadrado perfecto».",
+        "fr": "Donnez le plus petit entier positif contre-exemple à « tout entier impair est un carré »."
       },
       "answer": 3,
       "tol": 0,
       "solution": {
         "en": "1 is a square. The next odd integer, 3, is not.",
         "ar": "العدد ١ مربع كامل. أما العدد الفردي التالي، ٣، فليس مربعاً كاملاً.",
-        "es": "1 es un cuadrado perfecto. El siguiente entero impar, 3, no lo es."
+        "es": "1 es un cuadrado perfecto. El siguiente entero impar, 3, no lo es.",
+        "fr": "1 est un carré. L’entier impair suivant, 3, n’en est pas un."
       }
     },
     {
@@ -409,17 +460,20 @@
         {
           "en": "Examples suggest; proofs guarantee.",
           "ar": "الأمثلة توحي، والبراهين تضمن.",
-          "es": "Los ejemplos sugieren; las demostraciones garantizan."
+          "es": "Los ejemplos sugieren; las demostraciones garantizan.",
+          "fr": "Les exemples suggèrent ; les preuves garantissent."
         },
         {
           "en": "Direct, contradiction and induction are the main methods.",
           "ar": "المباشر والتناقض والاستقراء هي الطرق الرئيسية.",
-          "es": "Los métodos principales son la demostración directa, la contradicción y la inducción."
+          "es": "Los métodos principales son la demostración directa, la contradicción y la inducción.",
+          "fr": "La preuve directe, l’absurde et la récurrence sont les principales méthodes."
         },
         {
           "en": "One counterexample disproves a general claim.",
           "ar": "مثال مضاد واحد يدحض ادعاءً عاماً.",
-          "es": "Un contraejemplo refuta una afirmación general."
+          "es": "Un contraejemplo refuta una afirmación general.",
+          "fr": "Un seul contre-exemple réfute une affirmation générale."
         }
       ]
     }
@@ -431,7 +485,8 @@
       "note": {
         "en": "the language of logic used in proofs",
         "ar": "لغة المنطق المستخدمة في البراهين",
-        "es": "el lenguaje de la lógica que se usa en las demostraciones"
+        "es": "el lenguaje de la lógica que se usa en las demostraciones",
+        "fr": "le langage logique utilisé dans les preuves"
       }
     },
     {
@@ -440,7 +495,8 @@
       "note": {
         "en": "many visual proofs and alternative solutions",
         "ar": "براهين بصرية كثيرة وحلول بديلة",
-        "es": "muchas demostraciones visuales y soluciones alternativas"
+        "es": "muchas demostraciones visuales y soluciones alternativas",
+        "fr": "de nombreuses preuves visuelles et d’autres solutions"
       }
     },
     {
@@ -449,13 +505,15 @@
       "note": {
         "en": "reasoning and proof tasks for all ages",
         "ar": "مهام في الاستدلال والبرهان لكل الأعمار",
-        "es": "tareas de razonamiento y demostración para todas las edades"
+        "es": "tareas de razonamiento y demostración para todas las edades",
+        "fr": "activités de raisonnement et de preuve pour tous les âges"
       }
     }
   ],
   "definition": {
     "en": "A proof is a chain of reasoning that shows why a statement follows from accepted facts or assumptions.",
     "ar": "البرهان سلسلة من خطوات الاستدلال تبيّن لماذا تترتّب عبارة على حقائق أو افتراضات مقبولة.",
-    "es": "Una demostración es una cadena de razonamientos que muestra por qué un enunciado se sigue de hechos o hipótesis aceptados."
+    "es": "Una demostración es una cadena de razonamientos que muestra por qué un enunciado se sigue de hechos o hipótesis aceptados.",
+    "fr": "Une preuve est une chaîne de raisonnements qui montre pourquoi un énoncé découle de faits admis ou d’hypothèses."
   }
 }

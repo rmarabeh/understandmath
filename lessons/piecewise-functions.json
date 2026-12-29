@@ -12,18 +12,21 @@
   "title": {
     "en": "Piecewise functions",
     "ar": "الدوال المعرّفة على أجزاء",
-    "es": "Funciones definidas a trozos"
+    "es": "Funciones definidas a trozos",
+    "fr": "Fonctions définies par morceaux"
   },
   "question": {
     "en": "What happens when a price rule changes at a boundary?",
     "ar": "ماذا يحدث عندما تتغير قاعدة السعر عند حدّ معين؟",
-    "es": "¿Qué ocurre cuando una regla de precios cambia en una frontera?"
+    "es": "¿Qué ocurre cuando una regla de precios cambia en una frontera?",
+    "fr": "Que se passe-t-il quand une règle de prix change à une frontière ?"
   },
   "objectives": [
     {
       "en": "Choose the formula that belongs to the input and read open and filled endpoints.",
       "ar": "اختر الصيغة التي تنطبق على المدخل واقرأ النهايات المفتوحة والمغلقة.",
-      "es": "Elegir la fórmula que corresponde a la entrada y leer los extremos huecos y rellenos."
+      "es": "Elegir la fórmula que corresponde a la entrada y leer los extremos huecos y rellenos.",
+      "fr": "Choisir la formule qui correspond à l’entrée et lire les extrémités ouvertes et pleines."
     }
   ],
   "blocks": [
@@ -32,12 +35,14 @@
       "title": {
         "en": "Two rental prices",
         "ar": "سعران للاستئجار",
-        "es": "Dos precios de alquiler"
+        "es": "Dos precios de alquiler",
+        "fr": "Deux tarifs de location"
       },
       "text": {
         "en": "A room costs 6 riyals for a booking of up to 2 hours. For a booking longer than 2 hours, the total is 10 riyals. The total depends on which condition the booking meets.",
         "ar": "استئجار قاعة لمدة لا تتجاوز ساعتين يكلف ٦ ريالات. وإذا تجاوز الحجز ساعتين فالتكلفة الإجمالية ١٠ ريالات. يتوقف السعر على الشرط الذي ينطبق على مدة الحجز.",
-        "es": "Una sala cuesta 6 riyales por una reserva de hasta 2 horas. Para una reserva de más de 2 horas, el total es de 10 riyales. El total depende de qué condición cumple la reserva."
+        "es": "Una sala cuesta 6 riyales por una reserva de hasta 2 horas. Para una reserva de más de 2 horas, el total es de 10 riyales. El total depende de qué condición cumple la reserva.",
+        "fr": "Une salle coûte 6 riyals pour une réservation de 2 heures au plus. Pour une réservation de plus de 2 heures, le total est de 10 riyals. Le total dépend de la condition remplie."
       }
     },
     {
@@ -49,7 +54,8 @@
           "label": {
             "en": "Room booking",
             "ar": "حجز قاعة",
-            "es": "Reserva de sala"
+            "es": "Reserva de sala",
+            "fr": "Réservation de salle"
           },
           "value": ""
         },
@@ -58,7 +64,8 @@
           "label": {
             "en": "Up to two hours",
             "ar": "حتى ساعتين",
-            "es": "Hasta dos horas"
+            "es": "Hasta dos horas",
+            "fr": "Deux heures au plus"
           },
           "value": "6 QAR"
         },
@@ -67,7 +74,8 @@
           "label": {
             "en": "More than two hours",
             "ar": "أكثر من ساعتين",
-            "es": "Más de dos horas"
+            "es": "Más de dos horas",
+            "fr": "Plus de deux heures"
           },
           "value": "10 QAR"
         }
@@ -75,7 +83,8 @@
       "caption": {
         "en": "Room booking, Up to two hours (6 QAR), More than two hours (10 QAR).",
         "ar": "حجز قاعة، حتى ساعتين (6 QAR)، أكثر من ساعتين (10 QAR).",
-        "es": "Reserva de sala, Hasta dos horas (6 QAR), Más de dos horas (10 QAR)."
+        "es": "Reserva de sala, Hasta dos horas (6 QAR), Más de dos horas (10 QAR).",
+        "fr": "Réservation de salle, deux heures au plus (6 QAR), plus de deux heures (10 QAR)."
       }
     },
     {
@@ -122,7 +131,8 @@
       "caption": {
         "en": "The filled point at (2, 6) includes bookings of exactly 2 hours. The open point at (2, 10) excludes them from that rule.",
         "ar": "تشمل النقطة المملوءة (2, 6) الحجز لساعتين بالضبط. وتستبعد النقطة المفتوحة (2, 10) هذا الحجز من القاعدة الثانية.",
-        "es": "El punto relleno en (2, 6) incluye las reservas de exactamente 2 horas. El punto hueco en (2, 10) las excluye de esa regla."
+        "es": "El punto relleno en (2, 6) incluye las reservas de exactamente 2 horas. El punto hueco en (2, 10) las excluye de esa regla.",
+        "fr": "Le point plein en (2, 6) comprend les réservations d’exactement 2 heures. Le point ouvert en (2, 10) les exclut de cette règle."
       }
     },
     {
@@ -131,12 +141,14 @@
         {
           "en": "Time in hours",
           "ar": "الزمن بالساعات",
-          "es": "Tiempo en horas"
+          "es": "Tiempo en horas",
+          "fr": "Durée en heures"
         },
         {
           "en": "Cost in riyals",
           "ar": "التكلفة بالريال",
-          "es": "Costo en riyales"
+          "es": "Costo en riyales",
+          "fr": "Coût en riyals"
         }
       ],
       "rows": [
@@ -155,18 +167,21 @@
       "title": {
         "en": "Check the boundary first",
         "ar": "تحقّق من الحد أولاً",
-        "es": "Comprueba primero la frontera"
+        "es": "Comprueba primero la frontera",
+        "fr": "Vérifier d’abord la frontière"
       },
       "steps": [
         {
           "en": "At $x=2$, only the first condition holds, so the cost is 6. At $x=2.1$, the second condition holds, so the cost is 10.",
           "ar": "عند $x=2$ يتحقق الشرط الأول فقط، فالتكلفة ٦. وعند $x=2.1$ يتحقق الشرط الثاني، فالتكلفة ١٠.",
-          "es": "En $x=2$ solo se cumple la primera condición, así que el costo es 6. En $x=2.1$ se cumple la segunda, así que el costo es 10."
+          "es": "En $x=2$ solo se cumple la primera condición, así que el costo es 6. En $x=2.1$ se cumple la segunda, así que el costo es 10.",
+          "fr": "En $x=2$, seule la première condition est vraie : le coût est 6. En $x=2.1$, c’est la seconde : le coût est 10."
         },
         {
           "en": "Each allowed input has one output, even at the point where the rule changes.",
           "ar": "لكل مدخل مسموح مخرج واحد، حتى عند النقطة التي تتغيّر عندها القاعدة.",
-          "es": "Cada entrada permitida tiene una sola salida, incluso en el punto donde cambia la regla."
+          "es": "Cada entrada permitida tiene una sola salida, incluso en el punto donde cambia la regla.",
+          "fr": "Chaque entrée permise a une seule sortie, même au point où la règle change."
         }
       ]
     },
@@ -219,7 +234,8 @@
       "caption": {
         "en": "Exactly 2 hours uses the lower price. Just beyond 2 hours, the booking jumps to the higher price.",
         "ar": "الحجز لساعتين بالضبط له السعر الأدنى. وبعد تجاوز الساعتين مباشرة ينتقل الحجز إلى السعر الأعلى.",
-        "es": "Exactamente 2 horas usa el precio menor. Justo por encima de 2 horas, la reserva salta al precio mayor."
+        "es": "Exactamente 2 horas usa el precio menor. Justo por encima de 2 horas, la reserva salta al precio mayor.",
+        "fr": "Exactement 2 heures donne le prix le plus bas. Juste au-delà de 2 heures, on passe au prix le plus élevé."
       }
     },
     {
@@ -227,7 +243,8 @@
       "text": {
         "en": "Each rule applies only on its own domain. At a boundary, the inequality sign decides which formula supplies the actual output.",
         "ar": "تُطبّق كل قاعدة على مجالها. وعند الحد تحدّد إشارة المتباينة أيّ قاعدة تعطي الناتج الفعلي.",
-        "es": "Cada regla se aplica solo en su propio dominio. En una frontera, el signo de desigualdad decide qué fórmula da la salida real."
+        "es": "Cada regla se aplica solo en su propio dominio. En una frontera, el signo de desigualdad decide qué fórmula da la salida real.",
+        "fr": "Chaque règle ne s’applique que sur son propre domaine. À une frontière, le signe d’inégalité décide quelle formule donne la vraie sortie."
       }
     },
     {
@@ -235,18 +252,21 @@
       "title": {
         "en": "Compare packages near 2 kg",
         "ar": "قارن طردين قريبين من ٢ كغ",
-        "es": "Compara paquetes cerca de 2 kg"
+        "es": "Compara paquetes cerca de 2 kg",
+        "fr": "Comparer des colis proches de 2 kg"
       },
       "steps": [
         {
           "en": "Exactly 2 kg meets $x≤2$ and costs 8 riyals.",
           "ar": "الطرد البالغ ٢ كغ يحقّق $x≤2$ ويكلّف ٨ ريالات.",
-          "es": "Exactamente 2 kg cumple $x≤2$ y cuesta 8 riyales."
+          "es": "Exactamente 2 kg cumple $x≤2$ y cuesta 8 riyales.",
+          "fr": "Exactement 2 kg vérifie $x≤2$ et coûte 8 riyals."
         },
         {
           "en": "At 2.01 kg the second rule applies and the cost is 13 riyals.",
           "ar": "عند ٢٫٠١ كغ تُطبّق القاعدة الثانية وتبلغ التكلفة ١٣ ريالاً.",
-          "es": "Con 2.01 kg se aplica la segunda regla y el costo es de 13 riyales."
+          "es": "Con 2.01 kg se aplica la segunda regla y el costo es de 13 riyales.",
+          "fr": "À 2.01 kg, la seconde règle s’applique et le coût est de 13 riyals."
         }
       ],
       "stepDiagram": true
@@ -256,17 +276,20 @@
       "wrong": {
         "en": "At the boundary, average the two prices.",
         "ar": "عند الحد احسب متوسط السعرين.",
-        "es": "En la frontera, promedia los dos precios."
+        "es": "En la frontera, promedia los dos precios.",
+        "fr": "À la frontière, on fait la moyenne des deux prix."
       },
       "right": {
         "en": "Read which interval includes equality and use that interval’s rule.",
         "ar": "اقرأ أيّ فترة تشمل المساواة ثم استخدم قاعدتها.",
-        "es": "Lee qué intervalo incluye la igualdad y usa la regla de ese intervalo."
+        "es": "Lee qué intervalo incluye la igualdad y usa la regla de ese intervalo.",
+        "fr": "Repérez l’intervalle qui comprend l’égalité et utilisez sa règle."
       },
       "why": {
         "en": "Each rule applies only on its own domain. At a boundary, the inequality sign decides which formula supplies the actual output.",
         "ar": "تُطبّق كل قاعدة على مجالها. وعند الحد تحدّد إشارة المتباينة أيّ قاعدة تعطي الناتج الفعلي.",
-        "es": "Cada regla se aplica solo en su propio dominio. En una frontera, el signo de desigualdad decide qué fórmula da la salida real."
+        "es": "Cada regla se aplica solo en su propio dominio. En una frontera, el signo de desigualdad decide qué fórmula da la salida real.",
+        "fr": "Chaque règle ne s’applique que sur son propre domaine. À une frontière, le signe d’inégalité décide quelle formule donne la vraie sortie."
       }
     },
     {
@@ -276,12 +299,14 @@
           "title": {
             "en": "A parcel tariff",
             "ar": "تعرفة الطرود",
-            "es": "Una tarifa de paquetería"
+            "es": "Una tarifa de paquetería",
+            "fr": "Un tarif de colis"
           },
           "text": {
             "en": "At most 2 kg costs 8 riyals. A heavier parcel costs 13 riyals.",
             "ar": "تكلفة الطرد حتى ٢ كغ هي ٨ ريالات، وتكلفة الطرد الأثقل ١٣ ريالاً.",
-            "es": "Hasta 2 kg cuesta 8 riyales. Un paquete más pesado cuesta 13 riyales."
+            "es": "Hasta 2 kg cuesta 8 riyales. Un paquete más pesado cuesta 13 riyales.",
+            "fr": "Jusqu’à 2 kg, le prix est de 8 riyals. Un colis plus lourd coûte 13 riyals."
           }
         }
       ]
@@ -291,13 +316,15 @@
       "q": {
         "en": "A pass costs 8 for ages under 12 and 11 for ages 12 or older. What does a 12-year-old pay?",
         "ar": "سعر التذكرة ٨ لمن هم دون ١٢ عاماً، و١١ لمن بلغوا ١٢ عاماً فأكثر. كم يدفع طفل عمره ١٢ عاماً؟",
-        "es": "Un pase cuesta 8 para menores de 12 años y 11 a partir de los 12. ¿Cuánto paga alguien de 12 años?"
+        "es": "Un pase cuesta 8 para menores de 12 años y 11 a partir de los 12. ¿Cuánto paga alguien de 12 años?",
+        "fr": "Un forfait coûte 8 pour les moins de 12 ans et 11 à partir de 12 ans. Combien paie une personne de 12 ans ?"
       },
       "answer": 11,
       "solution": {
         "en": "The second rule includes age 12.",
         "ar": "تشمل القاعدة الثانية عمر ١٢ عاماً.",
-        "es": "La segunda regla incluye los 12 años."
+        "es": "La segunda regla incluye los 12 años.",
+        "fr": "La seconde règle comprend l’âge 12."
       }
     },
     {
@@ -305,28 +332,33 @@
       "q": {
         "en": "What does a filled point at $(2,8)$ mean?",
         "ar": "ماذا تعني نقطة مملوءة عند $(2,8)$؟",
-        "es": "¿Qué significa un punto relleno en $(2,8)$?"
+        "es": "¿Qué significa un punto relleno en $(2,8)$?",
+        "fr": "Que signifie un point plein en $(2,8)$ ?"
       },
       "explain": {
         "en": "The value at input 2 is 8.",
         "ar": "قيمة الدالة عند المدخل ٢ هي ٨.",
-        "es": "El valor para la entrada 2 es 8."
+        "es": "El valor para la entrada 2 es 8.",
+        "fr": "La valeur pour l’entrée 2 est 8."
       },
       "options": [
         {
           "en": "The first rule includes input 2.",
           "ar": "القاعدة الأولى تشمل المدخل ٢.",
-          "es": "La primera regla incluye la entrada 2."
+          "es": "La primera regla incluye la entrada 2.",
+          "fr": "La première règle comprend l’entrée 2."
         },
         {
           "en": "The output is the average price.",
           "ar": "الناتج هو متوسط السعر.",
-          "es": "La salida es el precio promedio."
+          "es": "La salida es el precio promedio.",
+          "fr": "La sortie est le prix moyen."
         },
         {
           "en": "Every input gives 8.",
           "ar": "كل مدخل يعطي ٨.",
-          "es": "Todas las entradas dan 8."
+          "es": "Todas las entradas dan 8.",
+          "fr": "Toute entrée donne 8."
         }
       ],
       "answer": 0
@@ -336,13 +368,15 @@
       "q": {
         "en": "Under the tariff above, what does a 2.01 kg parcel cost?",
         "ar": "وفق التعرفة أعلاه، كم يكلف طرد وزنه ٢٫٠١ كغ؟",
-        "es": "Con la tarifa anterior, ¿cuánto cuesta un paquete de 2.01 kg?"
+        "es": "Con la tarifa anterior, ¿cuánto cuesta un paquete de 2.01 kg?",
+        "fr": "Avec le tarif ci-dessus, combien coûte un colis de 2.01 kg ?"
       },
       "answer": 13,
       "solution": {
         "en": "The parcel passes the 2 kg boundary.",
         "ar": "وزن الطرد يتجاوز حد ٢ كغ.",
-        "es": "El paquete supera la frontera de 2 kg."
+        "es": "El paquete supera la frontera de 2 kg.",
+        "fr": "Le colis dépasse la limite de 2 kg."
       },
       "tol": 0
     },
@@ -352,12 +386,14 @@
         {
           "en": "Each rule applies only on its own domain. At a boundary, the inequality sign decides which formula supplies the actual output.",
           "ar": "تُطبّق كل قاعدة على مجالها. وعند الحد تحدّد إشارة المتباينة أيّ قاعدة تعطي الناتج الفعلي.",
-          "es": "Cada regla se aplica solo en su propio dominio. En una frontera, el signo de desigualdad decide qué fórmula da la salida real."
+          "es": "Cada regla se aplica solo en su propio dominio. En una frontera, el signo de desigualdad decide qué fórmula da la salida real.",
+          "fr": "Chaque règle ne s’applique que sur son propre domaine. À une frontière, le signe d’inégalité décide quelle formule donne la vraie sortie."
         },
         {
           "en": "Read which interval includes equality and use that interval’s rule.",
           "ar": "اقرأ أيّ فترة تشمل المساواة ثم استخدم قاعدتها.",
-          "es": "Lee qué intervalo incluye la igualdad y usa la regla de ese intervalo."
+          "es": "Lee qué intervalo incluye la igualdad y usa la regla de ese intervalo.",
+          "fr": "Repérez l’intervalle qui comprend l’égalité et utilisez sa règle."
         }
       ]
     }
@@ -369,13 +405,15 @@
       "note": {
         "en": "Graph piecewise functions",
         "ar": "رسم الدوال المعرّفة على أجزاء",
-        "es": "Gráficas de funciones a trozos"
+        "es": "Gráficas de funciones a trozos",
+        "fr": "Représenter des fonctions définies par morceaux"
       }
     }
   ],
   "definition": {
     "en": "A piecewise function uses different formulas on different parts of its domain, with one output for each allowed input.",
     "ar": "الدالة المعرّفة على أجزاء تستخدم قواعد مختلفة في أجزاء مختلفة من مجالها، وتعطي ناتجاً واحداً لكل مُدخل مسموح.",
-    "es": "Una función a trozos usa fórmulas distintas en partes distintas de su dominio, con una sola salida para cada entrada permitida."
+    "es": "Una función a trozos usa fórmulas distintas en partes distintas de su dominio, con una sola salida para cada entrada permitida.",
+    "fr": "Une fonction définie par morceaux utilise des formules différentes sur différentes parties de son domaine, avec une seule sortie pour chaque entrée permise."
   }
 }

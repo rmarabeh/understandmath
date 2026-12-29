@@ -1,5 +1,5 @@
 /* Controls and diagrams for the worked examples in the lesson data. */
-const exampleCopy = (en, ar, es) => L(T(en, ar, es));
+const exampleCopy = (en, ar, es, fr) => L(T(en, ar, es, fr));
 const exampleButton = (action, label, value = '') =>
   `<button class="btn outline" type="button" data-act="${action}" data-v="${value}">${esc(label)}</button>`;
 const exampleControls = (...buttons) => `<div class="wctl concept-example-controls">${buttons.join('')}</div>`;
@@ -19,9 +19,11 @@ function registerExample(name, title, prompt, config) {
   I18N.en[name + '.title'] = title.en;
   I18N.ar[name + '.title'] = title.ar;
   I18N.es[name + '.title'] = title.es;
+  I18N.fr[name + '.title'] = title.fr;
   I18N.en[name + '.predict'] = prompt.en;
   I18N.ar[name + '.predict'] = prompt.ar;
   I18N.es[name + '.predict'] = prompt.es;
+  I18N.fr[name + '.predict'] = prompt.fr;
   const diagram = `<svg viewBox="0 0 640 ${config.height || 250}" role="img" data-example-diagram></svg>`;
   const result = '<div class="steps" aria-live="polite" data-example-result></div>';
   WIDGETS[name] = {
@@ -40,10 +42,10 @@ function registerExample(name, title, prompt, config) {
   };
 }
 
-registerExample('openingTrigTriangle', T('Change the size of a right triangle', 'غيّر حجم المثلث القائم', 'Cambia el tamaño de un triángulo rectángulo'),
-  T('Do the side ratios change when the triangle grows?', 'هل تتغيّر نسب الأضلاع عند تكبير المثلث؟', '¿Cambian las razones entre los lados cuando el triángulo crece?'), {
+registerExample('openingTrigTriangle', T('Change the size of a right triangle', 'غيّر حجم المثلث القائم', 'Cambia el tamaño de un triángulo rectángulo', 'Changer la taille d’un triangle rectangle'),
+  T('Do the side ratios change when the triangle grows?', 'هل تتغيّر نسب الأضلاع عند تكبير المثلث؟', '¿Cambian las razones entre los lados cuando el triángulo crece?', 'Les rapports entre les côtés changent-ils quand le triangle s’agrandit ?'), {
   defaults: { factor: 1 }, height: 340,
-  controls: st => exampleSlider(st, 'factor', exampleCopy('Scale factor', 'عامل التكبير', 'Factor de escala'), 0.5, 2, 0.25),
+  controls: st => exampleSlider(st, 'factor', exampleCopy('Scale factor', 'عامل التكبير', 'Factor de escala', 'Facteur d’échelle'), 0.5, 2, 0.25),
   draw(el, { factor }) {
     const [diagram, result] = CEX['right-triangle-ratios'].draw([factor]);
     setOut(el, 'factor', fmt(factor));
@@ -51,12 +53,12 @@ registerExample('openingTrigTriangle', T('Change the size of a right triangle', 
   }
 });
 
-registerExample('discoverPi', T('Resize a circle and discover π', 'كبّر الدائرة وصغّرها واكتشف π', 'Cambia el tamaño de una circunferencia y descubre π'),
+registerExample('discoverPi', T('Resize a circle and discover π', 'كبّر الدائرة وصغّرها واكتشف π', 'Cambia el tamaño de una circunferencia y descubre π', 'Redimensionner un cercle et découvrir π'),
   T('If you double the radius, does the ratio of circumference to diameter change?',
-    'إذا ضاعفت نصف القطر، فهل تتغيّر نسبة المحيط إلى القطر؟', 'Si duplicas el radio, ¿cambia la razón entre la longitud de la circunferencia y el diámetro?'), {
+    'إذا ضاعفت نصف القطر، فهل تتغيّر نسبة المحيط إلى القطر؟', 'Si duplicas el radio, ¿cambia la razón entre la longitud de la circunferencia y el diámetro?', 'Si vous doublez le rayon, le rapport entre la circonférence et le diamètre change-t-il ?'), {
   defaults: { radius: 4, lastRadius: 4, previousRadius: null, revealed: false }, height: 485,
-  controls: st => exampleSlider(st, 'radius', exampleCopy('Radius (cm)', 'نصف القطر (سم)', 'Radio (cm)'), 1, 8) +
-    exampleControls(exampleButton('reveal', exampleCopy('Show both ratios', 'أظهر النسبتين', 'Mostrar ambas razones'))),
+  controls: st => exampleSlider(st, 'radius', exampleCopy('Radius (cm)', 'نصف القطر (سم)', 'Radio (cm)', 'Rayon (cm)'), 1, 8) +
+    exampleControls(exampleButton('reveal', exampleCopy('Show both ratios', 'أظهر النسبتين', 'Mostrar ambas razones', 'Montrer les deux rapports'))),
   act(action, value, st) {
     if (action === 'reveal') st.revealed = !st.revealed;
   },
@@ -73,15 +75,15 @@ registerExample('discoverPi', T('Resize a circle and discover π', 'كبّر ا�
     const start = 65, diameterPixels = diameter * 10;
     const end = start + circumference * 10;
     const threeDiameters = start + 3 * diameterPixels;
-    setOut(el, 'radius', `${fmt(radius)} ${exampleCopy('cm', 'سم', 'cm')}`);
+    setOut(el, 'radius', `${fmt(radius)} ${exampleCopy('cm', 'سم', 'cm', 'cm')}`);
     let picture = `<circle cx="${middle}" cy="${cy}" r="${r}" fill="none" stroke="${exampleInk}" stroke-width="3"/>` +
       examplePath(`M${middle - r} ${cy} H${middle + r}`, exampleBlue) +
       examplePath(`M${middle} ${cy} V${cy - r}`, exampleGreen) +
       exampleDot(middle, cy, exampleInk, 4) +
-      exampleLabel(middle + 182, cy - r / 2, exampleCopy('Radius', 'نصف القطر', 'Radio'), 23, exampleGreen) +
+      exampleLabel(middle + 182, cy - r / 2, exampleCopy('Radius', 'نصف القطر', 'Radio', 'Rayon'), 23, exampleGreen) +
       examplePath(`M${middle + 6} ${cy - r / 2 - 5} H${middle + 119}`, exampleGreen, 'stroke-dasharray="3 4"') +
-      exampleLabel(middle, 333, exampleCopy('Circumference laid flat', 'المحيط بعد فرده', 'Circunferencia extendida'), 24) +
-      exampleLabel(middle, 423, exampleCopy('One diameter', 'قطر واحد', 'Un diámetro'), 24, exampleBlue) +
+      exampleLabel(middle, 333, exampleCopy('Circumference laid flat', 'المحيط بعد فرده', 'Circunferencia extendida', 'Circonférence déroulée à plat'), 24) +
+      exampleLabel(middle, 423, exampleCopy('One diameter', 'قطر واحد', 'Un diámetro', 'Un diamètre'), 24, exampleBlue) +
       examplePath(`M${start} 349 V466`, 'var(--muted)', 'stroke-dasharray="4 5"') +
       exampleBox(start, 444, diameterPixels, 12, exampleBlue);
     for (let i = 0; i < 3; i++) {
@@ -98,11 +100,11 @@ registerExample('discoverPi', T('Resize a circle and discover π', 'كبّر ا�
     const tail = (Math.PI - 3).toFixed(8);
     const revealButton = el.querySelector('[data-act="reveal"]');
     revealButton.setAttribute('aria-pressed', String(revealed));
-    revealButton.textContent = revealed ? exampleCopy('Hide the ratios', 'أخفِ النسبتين', 'Ocultar las razones') :
-      exampleCopy('Show both ratios', 'أظهر النسبتين', 'Mostrar ambas razones');
+    revealButton.textContent = revealed ? exampleCopy('Hide the ratios', 'أخفِ النسبتين', 'Ocultar las razones', 'Masquer les rapports') :
+      exampleCopy('Show both ratios', 'أظهر النسبتين', 'Mostrar ambas razones', 'Montrer les deux rapports');
     const measurements = exampleCopy(
       `**Diameter**: $${diameter}$ cm\n**Circumference**: about $${length}$ cm.`,
-      `**القطر**: $${diameter}$ سم\n**المحيط**: نحو $${length}$ سم.`, `**Diámetro**: $${diameter}$ cm\n**Circunferencia**: unos $${length}$ cm.`);
+      `**القطر**: $${diameter}$ سم\n**المحيط**: نحو $${length}$ سم.`, `**Diámetro**: $${diameter}$ cm\n**Circunferencia**: unos $${length}$ cm.`, `**Diamètre** : $${diameter}$ cm\n**Circonférence** : environ $${length}$ cm.`);
     let change = '';
     if (st.previousRadius !== null) {
       const delta = radius - st.previousRadius;
@@ -111,7 +113,7 @@ registerExample('discoverPi', T('Resize a circle and discover π', 'كبّر ا�
       const circumferenceChange = signed(Number((2 * Math.PI * delta).toFixed(6)));
       change = exampleCopy(
         `**Change since the last step** ($r: ${st.previousRadius} → ${radius}$ cm). Diameter: $${diameterChange}$ cm. Circumference: $≈ ${circumferenceChange}$ cm.`,
-        `**التغيّر عن الخطوة السابقة** ($r: ${st.previousRadius} → ${radius}$ سم). تغيّر القطر $${diameterChange}$ سم، وتغيّر المحيط نحو $${circumferenceChange}$ سم.`, `**Cambio desde el último paso** ($r: ${st.previousRadius} → ${radius}$ cm). Diámetro: $${diameterChange}$ cm. Circunferencia: $≈ ${circumferenceChange}$ cm.`);
+        `**التغيّر عن الخطوة السابقة** ($r: ${st.previousRadius} → ${radius}$ سم). تغيّر القطر $${diameterChange}$ سم، وتغيّر المحيط نحو $${circumferenceChange}$ سم.`, `**Cambio desde el último paso** ($r: ${st.previousRadius} → ${radius}$ cm). Diámetro: $${diameterChange}$ cm. Circunferencia: $≈ ${circumferenceChange}$ cm.`, `**Changement depuis la dernière étape** ($r: ${st.previousRadius} → ${radius}$ cm). Diamètre : $${diameterChange}$ cm. Circonférence : $≈ ${circumferenceChange}$ cm.`);
     }
     const ratios = exampleCopy(
       `Three diameters add up to $${3 * diameter}$ cm. The green piece adds about $${remainder}$ cm.
@@ -121,15 +123,17 @@ registerExample('discoverPi', T('Resize a circle and discover π', 'كبّر ا�
 **نسبة المحيط إلى القطر** $= π ≈ 3 + ${tail} = ${pi}$.
 **نسبة المحيط إلى نصف القطر** $= 2π ≈ ${(2 * Math.PI).toFixed(8)}$.`, `Tres diámetros suman $${3 * diameter}$ cm. El trozo verde añade unos $${remainder}$ cm.
 **Circunferencia ÷ diámetro** $= π ≈ 3 + ${tail} = ${pi}$.
-**Circunferencia ÷ radio** $= 2π ≈ ${(2 * Math.PI).toFixed(8)}$.`);
+**Circunferencia ÷ radio** $= 2π ≈ ${(2 * Math.PI).toFixed(8)}$.`, `Trois diamètres font ensemble $${3 * diameter}$ cm. Le morceau vert ajoute environ $${remainder}$ cm.
+**Circonférence ÷ diamètre** $= π ≈ 3 + ${tail} = ${pi}$.
+**Circonférence ÷ rayon** $= 2π ≈ ${(2 * Math.PI).toFixed(8)}$.`);
     const prompt = exampleCopy('Compare the two lines from the dashed starting mark, then reveal the ratios.',
-      'قارن الخطّين بدءًا من العلامة المتقطّعة، ثم أظهر النسبتين.', 'Compara las dos líneas desde la marca inicial discontinua y luego muestra las razones.');
+      'قارن الخطّين بدءًا من العلامة المتقطّعة، ثم أظهر النسبتين.', 'Compara las dos líneas desde la marca inicial discontinua y luego muestra las razones.', 'Comparez les deux lignes à partir du repère en pointillés, puis affichez les rapports.');
     return { picture, explanation: [measurements, change, revealed ? ratios : prompt].filter(Boolean).join('\n') };
   }
 });
 
-registerExample('piPolygonBounds', T('Squeeze π between two polygons', 'احصر π بين مضلّعين', 'Encierra π entre dos polígonos'),
-  T('What changes when you double the number of sides?', 'ماذا يتغيّر عندما تضاعف عدد الأضلاع؟', '¿Qué cambia cuando duplicas el número de lados?'), {
+registerExample('piPolygonBounds', T('Squeeze π between two polygons', 'احصر π بين مضلّعين', 'Encierra π entre dos polígonos', 'Encadrer π entre deux polygones'),
+  T('What changes when you double the number of sides?', 'ماذا يتغيّر عندما تضاعف عدد الأضلاع؟', '¿Qué cambia cuando duplicas el número de lados?', 'Qu’est-ce qui change quand vous doublez le nombre de côtés ?'), {
   defaults: { sides: 6 }, height: 282,
   controls: st => exampleChoices('sides', [6, 12, 24, 48, 96].map(n => [n, fmt(n)]), st.sides),
   act(action, value, st) {
@@ -147,20 +151,20 @@ registerExample('piPolygonBounds', T('Squeeze π between two polygons', 'احص�
         `<polygon points="${points}" fill="none" stroke="${color}" stroke-width="3" stroke-dasharray="6 4"/>` +
         exampleLabel(cx, 257, label, 25, color);
     };
-    const picture = drawPolygon(165, radius, exampleBlue, exampleCopy('Inside', 'مضلّع داخلي', 'Dentro')) +
-      drawPolygon(475, radius / Math.cos(halfAngle), exampleGreen, exampleCopy('Outside', 'مضلّع خارجي', 'Fuera'));
+    const picture = drawPolygon(165, radius, exampleBlue, exampleCopy('Inside', 'مضلّع داخلي', 'Dentro', 'Intérieur')) +
+      drawPolygon(475, radius / Math.cos(halfAngle), exampleGreen, exampleCopy('Outside', 'مضلّع خارجي', 'Fuera', 'Extérieur'));
     const lower = (Math.floor(sides * Math.sin(halfAngle) * 1e6) / 1e6).toFixed(6);
     const upper = (Math.ceil(sides * Math.tan(halfAngle) * 1e6) / 1e6).toFixed(6);
     return { picture, explanation: exampleCopy(
       `With ${sides} sides and a circle of diameter 1, the perimeters give $${lower} < π < ${upper}$. The inside bound is rounded down and the outside bound is rounded up.`,
-      `عند ${sides} ضلعًا ولدائرة قطرها ١، نحصل من المحيطين على $${lower} < π < ${upper}$. قرّبنا الحدّ الداخلي إلى الأسفل والخارجي إلى الأعلى.`, `Con ${sides} lados y una circunferencia de diámetro 1, los perímetros dan $${lower} < π < ${upper}$. La cota interior se redondea hacia abajo y la exterior, hacia arriba.`) };
+      `عند ${sides} ضلعًا ولدائرة قطرها ١، نحصل من المحيطين على $${lower} < π < ${upper}$. قرّبنا الحدّ الداخلي إلى الأسفل والخارجي إلى الأعلى.`, `Con ${sides} lados y una circunferencia de diámetro 1, los perímetros dan $${lower} < π < ${upper}$. La cota interior se redondea hacia abajo y la exterior, hacia arriba.`, `Avec ${sides} côtés et un cercle de diamètre 1, les périmètres donnent $${lower} < π < ${upper}$. La borne intérieure est arrondie par défaut et la borne extérieure par excès.`) };
   }
 });
 
-registerExample('binaryConversion', T('Turn a decimal number into binary', 'حوّل عدداً عشرياً إلى الثنائي', 'Convierte un número decimal en binario'),
-  T('Increase the number by one. When does the next place turn on?', 'زد العدد واحداً. متى تصبح المنزلة التالية ١؟', 'Aumenta el número en uno. ¿Cuándo se enciende la siguiente posición?'), {
+registerExample('binaryConversion', T('Turn a decimal number into binary', 'حوّل عدداً عشرياً إلى الثنائي', 'Convierte un número decimal en binario', 'Convertir un nombre décimal en binaire'),
+  T('Increase the number by one. When does the next place turn on?', 'زد العدد واحداً. متى تصبح المنزلة التالية ١؟', 'Aumenta el número en uno. ¿Cuándo se enciende la siguiente posición?', 'Augmentez le nombre de un. Quand la place suivante s’allume-t-elle ?'), {
   defaults: { decimal: 13 }, height: 112,
-  controls: st => exampleSlider(st, 'decimal', exampleCopy('Decimal number', 'العدد العشري', 'Número decimal'), 0, 63),
+  controls: st => exampleSlider(st, 'decimal', exampleCopy('Decimal number', 'العدد العشري', 'Número decimal', 'Nombre décimal'), 0, 63),
   draw(el, { decimal }) {
     const binary = decimal.toString(2);
     const digits = binary.padStart(6, '0');
@@ -180,28 +184,28 @@ registerExample('binaryConversion', T('Turn a decimal number into binary', 'حو
       divisions.push(`$${value} = 2 × ${quotient} + ${value % 2}$`);
       value = quotient;
     } while (value > 0);
-    const steps = divisions.join(exampleCopy(' → ', ' ← ', ' → '));
+    const steps = divisions.join(exampleCopy(' → ', ' ← ', ' → ', ' → '));
     const sum = weights.filter((_, index) => digits[index] === '1').join(' + ') || '0';
     return { picture, explanation: exampleCopy(
       `**Read the remainders in reverse order.** In each step, the last number is the remainder. ${steps}. Reading from the last step to the first gives $(${binary})₂$. The highlighted places add to $${sum} = ${decimal}$. Extra zeros on the left keep all six places visible.`,
-      `**اقرأ البواقي من الخطوة الأخيرة إلى الأولى.** آخر عدد في كل خطوة هو الباقي. ${steps}. بهذه القراءة نحصل على $(${binary})₂$. مجموع قيم المنازل الملوّنة هو $${sum} = ${decimal}$. الأصفار على يسار العدد تُبقي المنازل الست ظاهرة.`, `**Lee los restos en orden inverso.** En cada paso, el último número es el resto. ${steps}. Al leer del último paso al primero se obtiene $(${binary})₂$. Las posiciones resaltadas suman $${sum} = ${decimal}$. Los ceros añadidos a la izquierda mantienen visibles las seis posiciones.`) };
+      `**اقرأ البواقي من الخطوة الأخيرة إلى الأولى.** آخر عدد في كل خطوة هو الباقي. ${steps}. بهذه القراءة نحصل على $(${binary})₂$. مجموع قيم المنازل الملوّنة هو $${sum} = ${decimal}$. الأصفار على يسار العدد تُبقي المنازل الست ظاهرة.`, `**Lee los restos en orden inverso.** En cada paso, el último número es el resto. ${steps}. Al leer del último paso al primero se obtiene $(${binary})₂$. Las posiciones resaltadas suman $${sum} = ${decimal}$. Los ceros añadidos a la izquierda mantienen visibles las seis posiciones.`, `**Lisez les restes dans l’ordre inverse.** À chaque étape, le dernier nombre est le reste. ${steps}. En lisant de la dernière étape à la première, on obtient $(${binary})₂$. Les places mises en évidence ont pour somme $${sum} = ${decimal}$. Les zéros ajoutés à gauche gardent les six places visibles.`) };
   }
 });
 
 const numberSetCases = [
   ['0', 0, T('We include zero in the natural numbers here. It is also an integer, rational, real.',
-    'نضمّ الصفر هنا إلى الأعداد الطبيعية. وهو أيضاً عدد صحيح ونسبي وحقيقي.', 'Aquí incluimos el cero entre los números naturales. También es entero, racional y real.')],
+    'نضمّ الصفر هنا إلى الأعداد الطبيعية. وهو أيضاً عدد صحيح ونسبي وحقيقي.', 'Aquí incluimos el cero entre los números naturales. También es entero, racional y real.', 'Ici, nous comptons zéro parmi les nombres naturels. C’est aussi un nombre entier, rationnel, réel.')],
   ['−3', 1, T('Three steps below zero gives an integer. You can write it as −3/1, so it is also rational.',
-    'ثلاث خطوات تحت الصفر تعطي عدداً صحيحاً. ويمكن كتابته −3/1، فهو أيضاً نسبي.', 'Tres pasos por debajo del cero dan un entero. Puedes escribirlo como −3/1, así que también es racional.')],
+    'ثلاث خطوات تحت الصفر تعطي عدداً صحيحاً. ويمكن كتابته −3/1، فهو أيضاً نسبي.', 'Tres pasos por debajo del cero dan un entero. Puedes escribirlo como −3/1, así que también es racional.', 'Trois pas au-dessous de zéro donnent un nombre entier. On peut l’écrire −3/1 : il est donc aussi rationnel.')],
   ['½', 2, T('A half is a ratio of two integers. It falls between 0 and 1, so it is rational and outside the integers.',
-    'النصف نسبة بين عددين صحيحين. يقع بين ٠ و١، فهو نسبي ويقع خارج مجموعة الأعداد الصحيحة.', 'Un medio es un cociente de dos enteros. Está entre 0 y 1, así que es racional pero no entero.')],
+    'النصف نسبة بين عددين صحيحين. يقع بين ٠ و١، فهو نسبي ويقع خارج مجموعة الأعداد الصحيحة.', 'Un medio es un cociente de dos enteros. Está entre 0 y 1, así que es racional pero no entero.', 'Un demi est un rapport de deux entiers. Il est entre 0 et 1 : il est donc rationnel, mais pas entier.')],
   ['√2', 3, T('The diagonal of a unit square has length √2. It lies on the real number line and cannot be written as a fraction of integers.',
-    'قطر المربّع الذي طول ضلعه ١ يساوي √2. يقع على خط الأعداد الحقيقية ولا يمكن كتابته في صورة كسر من عددين صحيحين.', 'La diagonal de un cuadrado unitario mide √2. Está en la recta de los números reales y no se puede escribir como fracción de enteros.')],
+    'قطر المربّع الذي طول ضلعه ١ يساوي √2. يقع على خط الأعداد الحقيقية ولا يمكن كتابته في صورة كسر من عددين صحيحين.', 'La diagonal de un cuadrado unitario mide √2. Está en la recta de los números reales y no se puede escribir como fracción de enteros.', 'La diagonale d’un carré unité mesure √2. Ce nombre est sur la droite des réels et ne peut pas s’écrire comme une fraction d’entiers.')],
 
 ];
 
-registerExample('numberSetMap', T('Find a home for each number', 'أين يقع كل عدد؟', 'Encuentra el lugar de cada número'),
-  T('Which boxes contain the number? Choose a number to check.', 'أي الأُطر تحتوي العدد؟ اختر عدداً للتحقّق.', '¿Qué cajas contienen el número? Elige un número para comprobarlo.'), {
+registerExample('numberSetMap', T('Find a home for each number', 'أين يقع كل عدد؟', 'Encuentra el lugar de cada número', 'Trouver une place pour chaque nombre'),
+  T('Which boxes contain the number? Choose a number to check.', 'أي الأُطر تحتوي العدد؟ اختر عدداً للتحقّق.', '¿Qué cajas contienen el número? Elige un número para comprobarlo.', 'Quelles boîtes contiennent le nombre ? Choisissez un nombre pour vérifier.'), {
   defaults: { selected: 0 }, height: 322,
   controls: st => exampleChoices('pick', numberSetCases.map(([label], index) => [index, label]), st.selected),
   act(action, value, st) {
@@ -225,16 +229,16 @@ registerExample('numberSetMap', T('Find a home for each number', 'أين يقع 
 });
 
 
-registerExample('scaleLadder', T('Zoom from a hair to Earth', 'كبّر المقياس من شعرة إلى الأرض', 'Del grosor de un cabello a la Tierra'),
-  T('How many tenfold steps separate the two scales?', 'كم خطوة عشرية تفصل بين المقياسين؟', '¿Cuántos pasos de diez en diez veces separan las dos escalas?'), {
+registerExample('scaleLadder', T('Zoom from a hair to Earth', 'كبّر المقياس من شعرة إلى الأرض', 'Del grosor de un cabello a la Tierra', 'Zoomer d’un cheveu à la Terre'),
+  T('How many tenfold steps separate the two scales?', 'كم خطوة عشرية تفصل بين المقياسين؟', '¿Cuántos pasos de diez en diez veces separan las dos escalas?', 'Combien d’étapes d’un facteur dix séparent les deux échelles ?'), {
   defaults: { power: -4 },
-  controls: st => exampleSlider(st, 'power', exampleCopy('Power of ten', 'قوة العدد عشرة', 'Potencia de diez'), -4, 7),
+  controls: st => exampleSlider(st, 'power', exampleCopy('Power of ten', 'قوة العدد عشرة', 'Potencia de diez', 'Puissance de dix'), -4, 7),
   draw(el, { power }) {
     setOut(el, 'power', power);
     const landmarks = {
-      '-4': ['◜', T('Hair width', 'عرض شعرة', 'Grosor de un cabello')], '-3': ['🐜', T('Small ant', 'نملة صغيرة', 'Hormiga pequeña')],
-      '-1': ['✋', T('Hand width', 'عرض اليد', 'Ancho de una mano')], '1': ['🏠', T('House', 'منزل', 'Casa')],
-      '4': ['🏙', T('City width', 'عرض مدينة', 'Ancho de una ciudad')], '7': ['🌍', T('Earth diameter', 'قطر الأرض', 'Diámetro de la Tierra')]
+      '-4': ['◜', T('Hair width', 'عرض شعرة', 'Grosor de un cabello', 'Largeur d’un cheveu')], '-3': ['🐜', T('Small ant', 'نملة صغيرة', 'Hormiga pequeña', 'Petite fourmi')],
+      '-1': ['✋', T('Hand width', 'عرض اليد', 'Ancho de una mano', 'Largeur d’une main')], '1': ['🏠', T('House', 'منزل', 'Casa', 'Maison')],
+      '4': ['🏙', T('City width', 'عرض مدينة', 'Ancho de una ciudad', 'Largeur d’une ville')], '7': ['🌍', T('Earth diameter', 'قطر الأرض', 'Diámetro de la Tierra', 'Diamètre de la Terre')]
     };
     const found = landmarks[power];
     const x = i => 32 + (i + 4) * 52;
@@ -244,17 +248,17 @@ registerExample('scaleLadder', T('Zoom from a hair to Earth', 'كبّر المق
         exampleLabel(x(i), 211, String(i), 18);
     }
     picture += exampleLabel(320, 83, found?.[0] || '×10', 52, exampleBlue) +
-      exampleLabel(320, 133, found ? L(found[1]) : exampleCopy('Between the pictured scales', 'بين المقاييس المرسومة', 'Entre las escalas ilustradas'), 23);
+      exampleLabel(320, 133, found ? L(found[1]) : exampleCopy('Between the pictured scales', 'بين المقاييس المرسومة', 'Entre las escalas ilustradas', 'Entre les échelles illustrées'), 23);
     return { picture, explanation: exampleCopy(
       `${power + 4} tenfold steps from the starting scale. This scale is about $10^{${power}}$ m.`,
-      `عدد الخطوات العشرية من البداية هو ${power + 4}. هذا المقياس نحو $10^{${power}}$ متر.`, `${power + 4} pasos de diez veces desde la escala inicial. Esta escala es de aproximadamente $10^{${power}}$ m.`) };
+      `عدد الخطوات العشرية من البداية هو ${power + 4}. هذا المقياس نحو $10^{${power}}$ متر.`, `${power + 4} pasos de diez veces desde la escala inicial. Esta escala es de aproximadamente $10^{${power}}$ m.`, `${power + 4} étapes d’un facteur dix depuis l’échelle de départ. Cette échelle est d’environ $10^{${power}}$ m.`) };
   }
 });
 
-registerExample('factorTiles', T('Build the rectangle with algebra tiles', 'كوّن المستطيل ببطاقات الجبر', 'Construye el rectángulo con fichas algebraicas'),
-  T('Choose how many strips go on each side. Can all six unit squares fill the corner?', 'اختر عدد الأشرطة في كل جهة. هل تملأ المربّعات الستة الركن؟', 'Elige cuántas tiras van en cada lado. ¿Pueden los seis cuadrados unitarios llenar la esquina?'), {
+registerExample('factorTiles', T('Build the rectangle with algebra tiles', 'كوّن المستطيل ببطاقات الجبر', 'Construye el rectángulo con fichas algebraicas', 'Construire le rectangle avec des tuiles algébriques'),
+  T('Choose how many strips go on each side. Can all six unit squares fill the corner?', 'اختر عدد الأشرطة في كل جهة. هل تملأ المربّعات الستة الركن؟', 'Elige cuántas tiras van en cada lado. ¿Pueden los seis cuadrados unitarios llenar la esquina?', 'Choisissez combien de bandes vont de chaque côté. Les six carrés unités peuvent-ils tous remplir le coin ?'), {
   defaults: { split: 1 }, height: 284,
-  controls: st => exampleSlider(st, 'split', exampleCopy('Strips on the right', 'الأشرطة على اليمين', 'Tiras a la derecha'), 1, 4),
+  controls: st => exampleSlider(st, 'split', exampleCopy('Strips on the right', 'الأشرطة على اليمين', 'Tiras a la derecha', 'Bandes à droite'), 1, 4),
   draw(el, { split }) {
     const down = 5 - split, unit = 27, side = 100, x = 145, y = 49, slots = split * down;
     setOut(el, 'split', split);
@@ -275,15 +279,15 @@ registerExample('factorTiles', T('Build the rectangle with algebra tiles', 'كو
       exampleLabel(84, 126, 'x + ' + down, 22);
     return { picture, explanation: slots === 6 ? exampleCopy(
       `The strips add to $5$ and the corner is $6$. The finished rectangle is $(x+${split})(x+${down})$.`,
-      `مجموع الأشرطة $5$ ومساحة الركن $6$. المستطيل المكتمل هو $(x+${split})(x+${down})$.`, `Las tiras suman $5$ y la esquina es $6$. El rectángulo terminado es $(x+${split})(x+${down})$.`) : exampleCopy(
-      `This corner needs ${slots} squares. You have six. Try another split.`, `هذا الركن يحتاج ${slots} مربّعات ولدينا ٦. جرّب توزيعاً آخر.`, `Esta esquina necesita ${slots} cuadrados. Tienes seis. Prueba otro reparto.`) };
+      `مجموع الأشرطة $5$ ومساحة الركن $6$. المستطيل المكتمل هو $(x+${split})(x+${down})$.`, `Las tiras suman $5$ y la esquina es $6$. El rectángulo terminado es $(x+${split})(x+${down})$.`, `Les bandes ont pour somme $5$ et le coin vaut $6$. Le rectangle terminé est $(x+${split})(x+${down})$.`) : exampleCopy(
+      `This corner needs ${slots} squares. You have six. Try another split.`, `هذا الركن يحتاج ${slots} مربّعات ولدينا ٦. جرّب توزيعاً آخر.`, `Esta esquina necesita ${slots} cuadrados. Tienes seis. Prueba otro reparto.`, `Ce coin demande ${slots} carrés. Vous en avez six. Essayez une autre répartition.`) };
   }
 });
 
-registerExample('driveAsymptotes', T('Move along the travel-time graph', 'تحرّك على منحنى زمن الرحلة', 'Recorre la gráfica del tiempo de viaje'),
-  T('What happens near zero speed? Can higher speed make the time zero?', 'ماذا يحدث قرب سرعة الصفر؟ هل تجعل زيادة السرعة زمن الرحلة صفراً؟', '¿Qué ocurre cerca de la velocidad cero? ¿Puede una velocidad mayor hacer que el tiempo sea cero?'), {
+registerExample('driveAsymptotes', T('Move along the travel-time graph', 'تحرّك على منحنى زمن الرحلة', 'Recorre la gráfica del tiempo de viaje', 'Se déplacer sur la courbe du temps de trajet'),
+  T('What happens near zero speed? Can higher speed make the time zero?', 'ماذا يحدث قرب سرعة الصفر؟ هل تجعل زيادة السرعة زمن الرحلة صفراً؟', '¿Qué ocurre cerca de la velocidad cero? ¿Puede una velocidad mayor hacer que el tiempo sea cero?', 'Que se passe-t-il près de la vitesse nulle ? Une vitesse plus grande peut-elle rendre le temps nul ?'), {
   defaults: { speed: 60 }, height: 292,
-  controls: st => exampleSlider(st, 'speed', exampleCopy('Speed (km/h)', 'السرعة (كم/س)', 'Velocidad (km/h)'), 1, 180),
+  controls: st => exampleSlider(st, 'speed', exampleCopy('Speed (km/h)', 'السرعة (كم/س)', 'Velocidad (km/h)', 'Vitesse (km/h)'), 1, 180),
   draw(el, { speed }) {
     setOut(el, 'speed', speed);
     const { X, Y, s } = plotFrame([0, 180], [0, 125], { xstep: 30, ystep: 25 });
@@ -291,17 +295,17 @@ registerExample('driveAsymptotes', T('Move along the travel-time graph', 'تحر
     return { picture: s + examplePath(d, exampleBlue) +
       examplePath(`M${X(speed)} ${Y(0)} V${Y(120 / speed)} H${X(0)}`, exampleGreen, 'stroke-dasharray="6 5"') +
       exampleDot(X(speed), Y(120 / speed), exampleGreen) +
-      exampleLabel(91, 18, exampleCopy('Hours', 'الساعات', 'Horas')) + exampleLabel(548, 264, exampleCopy('km/h', 'كم/س', 'km/h')),
+      exampleLabel(91, 18, exampleCopy('Hours', 'الساعات', 'Horas', 'Heures')) + exampleLabel(548, 264, exampleCopy('km/h', 'كم/س', 'km/h', 'km/h')),
       explanation: exampleCopy(`Travel time $=120/${speed}≈${fmt(120 / speed, 3)}$ hours.`,
-        `زمن الرحلة $=120/${speed}≈${fmt(120 / speed, 3)}$ ساعة.`, `Tiempo de viaje $=120/${speed}≈${fmt(120 / speed, 3)}$ horas.`) };
+        `زمن الرحلة $=120/${speed}≈${fmt(120 / speed, 3)}$ ساعة.`, `Tiempo de viaje $=120/${speed}≈${fmt(120 / speed, 3)}$ horas.`, `Temps de trajet $=120/${speed}≈${fmt(120 / speed, 3)}$ heures.`) };
   }
 });
 
-registerExample('quartileLineup', T('Sort 20 students and reveal the box', 'رتّب ٢٠ طالباً ثم أظهر الصندوق', 'Ordena a 20 estudiantes y muestra la caja'),
-  T('Which two groups lie inside the box?', 'أي مجموعتين تقعان داخل الصندوق؟', '¿Qué dos grupos quedan dentro de la caja?'), {
+registerExample('quartileLineup', T('Sort 20 students and reveal the box', 'رتّب ٢٠ طالباً ثم أظهر الصندوق', 'Ordena a 20 estudiantes y muestra la caja', 'Classer 20 élèves et révéler la boîte'),
+  T('Which two groups lie inside the box?', 'أي مجموعتين تقعان داخل الصندوق؟', '¿Qué dos grupos quedan dentro de la caja?', 'Quels sont les deux groupes à l’intérieur de la boîte ?'), {
   defaults: { stage: 0 }, height: 278,
-  controls: st => exampleChoices('stage', [[0, exampleCopy('Unsorted', 'قبل الترتيب', 'Sin ordenar')], [1, exampleCopy('Sort', 'رتّب', 'Ordenar')],
-    [2, exampleCopy('Show quartiles', 'أظهر الربيعات', 'Mostrar los cuartiles')]], st.stage),
+  controls: st => exampleChoices('stage', [[0, exampleCopy('Unsorted', 'قبل الترتيب', 'Sin ordenar', 'Non classés')], [1, exampleCopy('Sort', 'رتّب', 'Ordenar', 'Classer')],
+    [2, exampleCopy('Show quartiles', 'أظهر الربيعات', 'Mostrar los cuartiles', 'Montrer les quartiles')]], st.stage),
   act(action, value, st) { if (action === 'stage') st.stage = +value; },
   draw(el, { stage }) {
     setSeg(el, 'stage', stage);
@@ -328,18 +332,18 @@ registerExample('quartileLineup', T('Sort 20 students and reveal the box', 'رت
     }
     return { picture, explanation: stage === 2 ? exampleCopy(
       'The green box spans the middle ten heights. Each quartile is halfway between the adjacent heights at a group boundary.',
-      'يغطي الصندوق الأخضر أطوال الطلاب العشرة في الوسط. كل ربيع هو متوسط طولين متجاورين عند حد مجموعتين.', 'La caja verde abarca las diez alturas centrales. Cada cuartil está a medio camino entre las alturas vecinas en el límite de un grupo.')
-      : exampleCopy('Compare the heights, then reveal the group boundaries.', 'قارن الأطوال ثم أظهر حدود المجموعات.', 'Compara las alturas y luego muestra los límites de los grupos.') };
+      'يغطي الصندوق الأخضر أطوال الطلاب العشرة في الوسط. كل ربيع هو متوسط طولين متجاورين عند حد مجموعتين.', 'La caja verde abarca las diez alturas centrales. Cada cuartil está a medio camino entre las alturas vecinas en el límite de un grupo.', 'La boîte verte couvre les dix tailles du milieu. Chaque quartile est à mi-chemin entre les tailles voisines à la limite d’un groupe.')
+      : exampleCopy('Compare the heights, then reveal the group boundaries.', 'قارن الأطوال ثم أظهر حدود المجموعات.', 'Compara las alturas y luego muestra los límites de los grupos.', 'Comparez les tailles, puis révélez les limites des groupes.') };
   }
 });
 
-registerExample('coldCubes', T('Add or remove temperature cubes', 'أضف مكعبات الحرارة أو أزلها', 'Añade o quita cubos de temperatura'),
-  T('Will pulling out a cold cube make the reading higher or lower?', 'عند إزالة مكعب بارد، هل ترتفع درجة الحرارة أم تنخفض؟', 'Si sacas un cubo frío, ¿la lectura sube o baja?'), {
+registerExample('coldCubes', T('Add or remove temperature cubes', 'أضف مكعبات الحرارة أو أزلها', 'Añade o quita cubos de temperatura', 'Ajouter ou retirer des cubes de température'),
+  T('Will pulling out a cold cube make the reading higher or lower?', 'عند إزالة مكعب بارد، هل ترتفع درجة الحرارة أم تنخفض؟', 'Si sacas un cubo frío, ¿la lectura sube o baja?', 'Retirer un cube froid fera-t-il monter ou descendre la température affichée ?'), {
   defaults: { cold: 0, hot: 0, last: '' },
   controls: () => exampleControls(
-    exampleButton('cold', exampleCopy('Add cold', 'أضف بارداً', 'Añadir frío'), 1), exampleButton('cold', exampleCopy('Remove cold', 'أزل بارداً', 'Quitar frío'), -1),
-    exampleButton('hot', exampleCopy('Add hot', 'أضف ساخناً', 'Añadir calor'), 1), exampleButton('hot', exampleCopy('Remove hot', 'أزل ساخناً', 'Quitar calor'), -1),
-    exampleButton('reset', exampleCopy('Reset', 'ابدأ من جديد', 'Reiniciar'))),
+    exampleButton('cold', exampleCopy('Add cold', 'أضف بارداً', 'Añadir frío', 'Ajouter froid'), 1), exampleButton('cold', exampleCopy('Remove cold', 'أزل بارداً', 'Quitar frío', 'Retirer froid'), -1),
+    exampleButton('hot', exampleCopy('Add hot', 'أضف ساخناً', 'Añadir calor', 'Ajouter chaud'), 1), exampleButton('hot', exampleCopy('Remove hot', 'أزل ساخناً', 'Quitar calor', 'Retirer chaud'), -1),
+    exampleButton('reset', exampleCopy('Reset', 'ابدأ من جديد', 'Reiniciar', 'Réinitialiser'))),
   act(action, value, st) {
     if (action === 'reset') { Object.assign(st, { cold: 0, hot: 0, last: '' }); return; }
     const count = st[action] + +value;
@@ -366,7 +370,7 @@ registerExample('coldCubes', T('Add or remove temperature cubes', 'أضف مكع
     picture += examplePath('M490 61 V190', 'var(--muted)') + exampleDot(490, Y(delta), delta >= 0 ? '#b91c1c' : '#1d4ed8', 12);
     for (const n of [-8,-4,0,4,8]) picture += examplePath(`M506 ${Y(n)} h10`, 'var(--muted)') +
       exampleLabel(541, Y(n) + 5, fmt(n) + '°', 16);
-    return { picture, explanation: st.last ? '$' + st.last + '$' : exampleCopy('Temperature = 0°.', 'درجة الحرارة ٠°.', 'Temperatura = 0°.') };
+    return { picture, explanation: st.last ? '$' + st.last + '$' : exampleCopy('Temperature = 0°.', 'درجة الحرارة ٠°.', 'Temperatura = 0°.', 'Température = 0°.') };
   }
 });
 
@@ -392,13 +396,13 @@ function animateExample(st, el, redraw, update, duration = 1000) {
   ANIMS.push(frame);
 }
 
-registerExample('backwardsFilm', T('Play the walk forwards or backwards', 'شغّل فيلم المشي إلى الأمام أو بالعكس', 'Reproduce la caminata hacia delante o hacia atrás'),
-  T('Which direction will you see after reversing both the walk and the film?', 'ما الاتجاه الظاهر إذا عكست المشي والعرض معاً؟', '¿Qué sentido verás después de invertir tanto la caminata como la película?'), {
+registerExample('backwardsFilm', T('Play the walk forwards or backwards', 'شغّل فيلم المشي إلى الأمام أو بالعكس', 'Reproduce la caminata hacia delante o hacia atrás', 'Passer la marche en avant ou en arrière'),
+  T('Which direction will you see after reversing both the walk and the film?', 'ما الاتجاه الظاهر إذا عكست المشي والعرض معاً؟', '¿Qué sentido verás después de invertir tanto la caminata como la película?', 'Quel sens verrez-vous après avoir inversé à la fois la marche et le film ?'), {
   defaults: { walk: 1, film: 1, progress: 1, playing: false },
   controls: st => exampleControls(
-    seg('walk', [[1,exampleCopy('Walk forwards','امشِ للأمام', 'Caminar hacia delante')],[-1,exampleCopy('Walk backwards','امشِ للخلف', 'Caminar hacia atrás')]], st.walk),
-    seg('film', [[1,exampleCopy('Normal playback','عرض عادي', 'Reproducción normal')],[-1,exampleCopy('Reverse playback','عرض عكسي', 'Reproducción inversa')]], st.film),
-    exampleButton('play', exampleCopy('Play walk', 'شغّل المشي', 'Reproducir la caminata'))),
+    seg('walk', [[1,exampleCopy('Walk forwards','امشِ للأمام', 'Caminar hacia delante', 'Marcher en avant')],[-1,exampleCopy('Walk backwards','امشِ للخلف', 'Caminar hacia atrás', 'Marcher en arrière')]], st.walk),
+    seg('film', [[1,exampleCopy('Normal playback','عرض عادي', 'Reproducción normal', 'Lecture normale')],[-1,exampleCopy('Reverse playback','عرض عكسي', 'Reproducción inversa', 'Lecture inversée')]], st.film),
+    exampleButton('play', exampleCopy('Play walk', 'شغّل المشي', 'Reproducir la caminata', 'Lancer la marche'))),
   act(action, value, st, el, redraw) {
     if (action === 'play') animateExample(st, el, redraw, p => { st.progress = p; }, 850);
     else st[action] = +value;
@@ -419,15 +423,15 @@ registerExample('backwardsFilm', T('Play the walk forwards or backwards', 'شغ�
       picture += exampleBox(cx-55, 169, 110, 55, selected ? 'var(--predict-bg)' : 'var(--card)', 'stroke="var(--line)" rx="9"') +
         exampleLabel(cx, 205, `${sign(walk)} × ${sign(film)} = ${sign(walk*film)}`, 21, selected ? exampleBlue : exampleInk);
     }
-    return { picture, explanation: movement === 1 ? exampleCopy('The person appears to move forwards.', 'يبدو الشخص وكأنه يتحرّك إلى الأمام.', 'La persona parece avanzar.')
-      : exampleCopy('The person appears to move backwards.', 'يبدو الشخص وكأنه يتحرّك إلى الخلف.', 'La persona parece retroceder.') };
+    return { picture, explanation: movement === 1 ? exampleCopy('The person appears to move forwards.', 'يبدو الشخص وكأنه يتحرّك إلى الأمام.', 'La persona parece avanzar.', 'La personne semble avancer.')
+      : exampleCopy('The person appears to move backwards.', 'يبدو الشخص وكأنه يتحرّك إلى الخلف.', 'La persona parece retroceder.', 'La personne semble reculer.') };
   }
 });
 
-registerExample('paperFolds', T('Refold the shaded paper', 'أعد طيّ الورقة المظلّلة', 'Vuelve a doblar el papel sombreado'),
-  T('Will another fold change how much paper is shaded?', 'هل يغيّر طيّ الورقة مرة أخرى مقدار المساحة المظلّلة؟', '¿Otro doblez cambiará la cantidad de papel sombreado?'), {
+registerExample('paperFolds', T('Refold the shaded paper', 'أعد طيّ الورقة المظلّلة', 'Vuelve a doblar el papel sombreado', 'Replier la feuille colorée'),
+  T('Will another fold change how much paper is shaded?', 'هل يغيّر طيّ الورقة مرة أخرى مقدار المساحة المظلّلة؟', '¿Otro doblez cambiará la cantidad de papel sombreado?', 'Un pli de plus changera-t-il la quantité de papier colorée ?'), {
   defaults: { folds: 1 },
-  controls: st => exampleSlider(st, 'folds', exampleCopy('New horizontal bands', 'عدد الصفوف الأفقية', 'Nuevas franjas horizontales'), 1, 4),
+  controls: st => exampleSlider(st, 'folds', exampleCopy('New horizontal bands', 'عدد الصفوف الأفقية', 'Nuevas franjas horizontales', 'Nouvelles bandes horizontales'), 1, 4),
   draw(el, { folds }) {
     setOut(el, 'folds', folds);
     let picture = exampleBox(84, 32, 472, 168, 'var(--card)', 'stroke="var(--ink)" stroke-width="2"') +
@@ -436,15 +440,15 @@ registerExample('paperFolds', T('Refold the shaded paper', 'أعد طيّ الو
     for (let i = 1; i < folds; i++) picture += examplePath(`M84 ${32 + 168 * i / folds} H556`, exampleBlue, 'stroke-dasharray="8 5"');
     return { picture, explanation: exampleCopy(
       `The same shaded area is $[[3|4]] = [[${3 * folds}|${4 * folds}]]$.`,
-      `المساحة المظلّلة نفسها تساوي $[[3|4]] = [[${3 * folds}|${4 * folds}]]$.`, `La misma área sombreada es $[[3|4]] = [[${3 * folds}|${4 * folds}]]$.`) };
+      `المساحة المظلّلة نفسها تساوي $[[3|4]] = [[${3 * folds}|${4 * folds}]]$.`, `La misma área sombreada es $[[3|4]] = [[${3 * folds}|${4 * folds}]]$.`, `La même aire colorée est $[[3|4]] = [[${3 * folds}|${4 * folds}]]$.`) };
   }
 });
 
-registerExample('guessHalves', T('Play: cut the range in half', 'العب: اقسم نطاق التخمين إلى نصفين', 'Juego: reduce el rango a la mitad'),
-  T('How many yes-or-no answers do you need to identify the secret number?', 'كم إجابة بنعم أو لا تحتاج لتحديد العدد السرّي؟', '¿Cuántas respuestas de sí o no necesitas para identificar el número secreto?'), {
+registerExample('guessHalves', T('Play: cut the range in half', 'العب: اقسم نطاق التخمين إلى نصفين', 'Juego: reduce el rango a la mitad', 'Jeu : couper l’intervalle en deux'),
+  T('How many yes-or-no answers do you need to identify the secret number?', 'كم إجابة بنعم أو لا تحتاج لتحديد العدد السرّي؟', '¿Cuántas respuestas de sí o no necesitas para identificar el número secreto?', 'De combien de réponses oui ou non avez-vous besoin pour identifier le nombre secret ?'), {
   defaults: { maximum: 1000, lo: 1, hi: 1000, count: 0, secret: 731 }, height: 270,
   controls: st => exampleChoices('range', [[64,'64'],[1000,'1,000'],[1000000,'1,000,000']], st.maximum) +
-    exampleControls(exampleButton('ask', exampleCopy('Ask about the midpoint', 'اسأل عن المنتصف', 'Preguntar por el punto medio')), exampleButton('again', exampleCopy('New number', 'عدد جديد', 'Nuevo número'))),
+    exampleControls(exampleButton('ask', exampleCopy('Ask about the midpoint', 'اسأل عن المنتصف', 'Preguntar por el punto medio', 'Demander pour le milieu')), exampleButton('again', exampleCopy('New number', 'عدد جديد', 'Nuevo número', 'Nouveau nombre'))),
   act(action, value, st) {
     if (action !== 'ask') {
       const maximum = action === 'range' ? +value : st.maximum;
@@ -478,19 +482,19 @@ registerExample('guessHalves', T('Play: cut the range in half', 'العب: اق�
       exampleDot(logX(st.maximum), logY(st.maximum), exampleBlue) + exampleLabel(110, 123, 'log₂ N', 21) +
       exampleLabel(550, 256, 'N', 16);
     const last = st.last ? exampleCopy(`“At most ${st.last.mid}?” ${st.last.yes ? 'Yes' : 'No'}. `,
-      `«هل العدد ${st.last.mid} أو أقل؟» ${st.last.yes ? 'نعم' : 'لا'}. `, `«¿Como máximo ${st.last.mid}?» ${st.last.yes ? 'Sí' : 'No'}. `) : '';
+      `«هل العدد ${st.last.mid} أو أقل؟» ${st.last.yes ? 'نعم' : 'لا'}. `, `«¿Como máximo ${st.last.mid}?» ${st.last.yes ? 'Sí' : 'No'}. `, `« Au plus ${st.last.mid} ? » ${st.last.yes ? 'Oui' : 'Non'}. `) : '';
     return { picture, explanation: last + exampleCopy(
       `Questions asked: ${st.count}. Possibilities left: ${st.hi - st.lo + 1}. Worst case: ${n} questions because $2^{${n}}≥${st.maximum}$.`,
-      `عدد الأسئلة: ${st.count}. الاحتمالات الباقية: ${st.hi - st.lo + 1}. نحتاج في أسوأ الحالات إلى ${n} سؤالاً لأن $2^{${n}}≥${st.maximum}$.`, `Preguntas hechas: ${st.count}. Posibilidades restantes: ${st.hi - st.lo + 1}. Peor caso: ${n} preguntas, porque $2^{${n}}≥${st.maximum}$.`) };
+      `عدد الأسئلة: ${st.count}. الاحتمالات الباقية: ${st.hi - st.lo + 1}. نحتاج في أسوأ الحالات إلى ${n} سؤالاً لأن $2^{${n}}≥${st.maximum}$.`, `Preguntas hechas: ${st.count}. Posibilidades restantes: ${st.hi - st.lo + 1}. Peor caso: ${n} preguntas, porque $2^{${n}}≥${st.maximum}$.`, `Questions posées : ${st.count}. Possibilités restantes : ${st.hi - st.lo + 1}. Pire cas : ${n} questions, car $2^{${n}}≥${st.maximum}$.`) };
   }
 });
 
-registerExample('reverseMachine', T('Run the machine in both directions', 'شغّل آلة الأعداد في الاتجاهين', 'Usa la máquina en ambos sentidos'),
-  T('Which operation must you undo first?', 'أيّ عملية تتراجع عنها أولاً؟', '¿Qué operación debes deshacer primero?'), {
+registerExample('reverseMachine', T('Run the machine in both directions', 'شغّل آلة الأعداد في الاتجاهين', 'Usa la máquina en ambos sentidos', 'Faire marcher la machine dans les deux sens'),
+  T('Which operation must you undo first?', 'أيّ عملية تتراجع عنها أولاً؟', '¿Qué operación debes deshacer primero?', 'Quelle opération faut-il annuler en premier ?'), {
   defaults: { number: 7, reverse: 0, stage: 2 },
-  controls: st => exampleControls(exampleButton('reverse', exampleCopy('Reverse direction', 'اعكس الاتجاه', 'Invertir el sentido')),
-    exampleButton('step', exampleCopy('Next step', 'الخطوة التالية', 'Paso siguiente'))) +
-    exampleSlider(st, 'number', exampleCopy('Starting number', 'العدد في البداية', 'Número inicial'), Math.min(0, st.number), Math.max(40, st.number), .5),
+  controls: st => exampleControls(exampleButton('reverse', exampleCopy('Reverse direction', 'اعكس الاتجاه', 'Invertir el sentido', 'Inverser le sens')),
+    exampleButton('step', exampleCopy('Next step', 'الخطوة التالية', 'Paso siguiente', 'Étape suivante'))) +
+    exampleSlider(st, 'number', exampleCopy('Starting number', 'العدد في البداية', 'Número inicial', 'Nombre de départ'), Math.min(0, st.number), Math.max(40, st.number), .5),
   act(action, value, st, el) {
     if (action === 'reverse') {
       st.number = st.reverse ? st.number / 2 - 3 : 2 * (st.number + 3);
@@ -507,8 +511,8 @@ registerExample('reverseMachine', T('Run the machine in both directions', 'شغ�
     const { number, reverse, stage } = st;
     setOut(el, 'number', fmt(number));
     const values = reverse ? [number, number / 2, number / 2 - 3] : [number, number + 3, 2 * (number + 3)];
-    let picture = exampleLabel(320, 42, reverse ? exampleCopy('Undo the shoes, then the socks', 'اخلع الحذاء ثم الجوارب', 'Quítate los zapatos y luego los calcetines')
-      : exampleCopy('Put on the socks, then the shoes', 'البس الجوارب ثم الحذاء', 'Ponte los calcetines y luego los zapatos'), 24);
+    let picture = exampleLabel(320, 42, reverse ? exampleCopy('Undo the shoes, then the socks', 'اخلع الحذاء ثم الجوارب', 'Quítate los zapatos y luego los calcetines', 'Enlevez les chaussures, puis les chaussettes')
+      : exampleCopy('Put on the socks, then the shoes', 'البس الجوارب ثم الحذاء', 'Ponte los calcetines y luego los zapatos', 'Mettez les chaussettes, puis les chaussures'), 24);
     for (let i = 0; i < 3; i++) {
       const x = 112 + 208 * i;
       picture += exampleBox(x - 54, 105, 108, 58, 'var(--predict-bg)', 'rx="10"') +
@@ -518,16 +522,16 @@ registerExample('reverseMachine', T('Run the machine in both directions', 'شغ�
         picture += exampleLabel(x+104, 108, names[i], 24, exampleBlue) + examplePath(`M${x+59} 133 h89 l-9 -7 m9 7 l-9 7`, exampleBlue);
       }
     }
-    return { picture, explanation: reverse ? exampleCopy('Undo doubling first, then undo addition.', 'تراجع عن المضاعفة أولاً ثم عن الجمع.', 'Deshaz primero la duplicación y luego la suma.')
-      : exampleCopy('Add three, then double the result.', 'أضف ثلاثة ثم ضاعف الناتج.', 'Suma tres y luego duplica el resultado.') };
+    return { picture, explanation: reverse ? exampleCopy('Undo doubling first, then undo addition.', 'تراجع عن المضاعفة أولاً ثم عن الجمع.', 'Deshaz primero la duplicación y luego la suma.', 'Annulez d’abord le doublement, puis l’addition.')
+      : exampleCopy('Add three, then double the result.', 'أضف ثلاثة ثم ضاعف الناتج.', 'Suma tres y luego duplica el resultado.', 'Ajoutez trois, puis doublez le résultat.') };
   }
 });
 
-registerExample('circleSlices', T('Rearrange the circular sectors', 'أعد ترتيب قطاعات الدائرة', 'Reordena los sectores del círculo'),
-  T('What happens to the two wavy edges when you make more slices?', 'ماذا يحدث للحافتين المنحنيتين عند زيادة عدد القطاعات؟', '¿Qué les pasa a los dos bordes ondulados cuando haces más porciones?'), {
+registerExample('circleSlices', T('Rearrange the circular sectors', 'أعد ترتيب قطاعات الدائرة', 'Reordena los sectores del círculo', 'Réarranger les secteurs du disque'),
+  T('What happens to the two wavy edges when you make more slices?', 'ماذا يحدث للحافتين المنحنيتين عند زيادة عدد القطاعات؟', '¿Qué les pasa a los dos bordes ondulados cuando haces más porciones?', 'Que deviennent les deux bords ondulés quand vous faites plus de parts ?'), {
   defaults: { power: 4, mix: 0, playing: false }, height: 280,
-  controls: st => exampleSlider(st, 'power', exampleCopy('Number of sectors', 'عدد القطاعات', 'Número de sectores'), 2, 6) +
-    exampleControls(exampleButton('rearrange', exampleCopy('Circle ↔ Row', 'دائرة ↔ صف', 'Círculo ↔ Fila'))),
+  controls: st => exampleSlider(st, 'power', exampleCopy('Number of sectors', 'عدد القطاعات', 'Número de sectores', 'Nombre de secteurs'), 2, 6) +
+    exampleControls(exampleButton('rearrange', exampleCopy('Circle ↔ Row', 'دائرة ↔ صف', 'Círculo ↔ Fila', 'Disque ↔ rangée'))),
   act(action, value, st, el, redraw) {
     const from = st.mix, to = from > .5 ? 0 : 1;
     animateExample(st, el, redraw, p => { st.mix = from + (to - from) * p; }, 800);
@@ -550,7 +554,7 @@ registerExample('circleSlices', T('Rearrange the circular sectors', 'أعد تر
       picture += `<path d="M${px} ${py} L${point(turn-half)} A${r} ${r} 0 0 1 ${point(turn+half)} Z"
         fill="${fill}" stroke="var(--ink)" stroke-width="1"/>`;
     }
-    picture += exampleLabel(144, 254, exampleCopy('Original circle', 'الدائرة الأصلية', 'Círculo original'), 23);
+    picture += exampleLabel(144, 254, exampleCopy('Original circle', 'الدائرة الأصلية', 'Círculo original', 'Disque de départ'), 23);
     if (st.mix > .98) {
       picture += examplePath(`M325 198 H${325+n*step}`, exampleBlue) +
         exampleLabel(325+n*step/2, 233, '≈ πr', 24) +
@@ -559,24 +563,24 @@ registerExample('circleSlices', T('Rearrange the circular sectors', 'أعد تر
     }
     return { picture, explanation: exampleCopy(
       `${n} equal sectors. The more sectors, the closer the strip is to a rectangle of area $πr×r=πr²$.`,
-      `عدد القطاعات المتساوية ${n}. كلما زاد عددها اقترب الصف من مستطيل مساحته $πr×r=πr²$.`, `${n} sectores iguales. Cuantos más sectores, más se parece la tira a un rectángulo de área $πr×r=πr²$.`) };
+      `عدد القطاعات المتساوية ${n}. كلما زاد عددها اقترب الصف من مستطيل مساحته $πr×r=πr²$.`, `${n} sectores iguales. Cuantos más sectores, más se parece la tira a un rectángulo de área $πr×r=πr²$.`, `${n} secteurs égaux. Plus il y a de secteurs, plus la bande est proche d’un rectangle d’aire $πr×r=πr²$.`) };
   }
 });
 
 const symmetryShapes = [
-  { name: T('Square', 'مربّع', 'Cuadrado'), points: [[-65, -65], [65, -65], [65, 65], [-65, 65]] },
-  { name: T('Rectangle', 'مستطيل', 'Rectángulo'), points: [[-93, -51], [93, -51], [93, 51], [-93, 51]] },
-  { name: T('Equilateral triangle', 'مثلث متساوي الأضلاع', 'Triángulo equilátero'), points: [[0, -88], [44 * Math.sqrt(3), 44], [-44 * Math.sqrt(3), 44]] },
-  { name: T('Scalene triangle', 'مثلث مختلف الأضلاع', 'Triángulo escaleno'), points: [[-20, -77], [94, 35], [-74, 42]] }
+  { name: T('Square', 'مربّع', 'Cuadrado', 'Carré'), points: [[-65, -65], [65, -65], [65, 65], [-65, 65]] },
+  { name: T('Rectangle', 'مستطيل', 'Rectángulo', 'Rectangle'), points: [[-93, -51], [93, -51], [93, 51], [-93, 51]] },
+  { name: T('Equilateral triangle', 'مثلث متساوي الأضلاع', 'Triángulo equilátero', 'Triangle équilatéral'), points: [[0, -88], [44 * Math.sqrt(3), 44], [-44 * Math.sqrt(3), 44]] },
+  { name: T('Scalene triangle', 'مثلث مختلف الأضلاع', 'Triángulo escaleno', 'Triangle scalène'), points: [[-20, -77], [94, 35], [-74, 42]] }
 ];
 
-registerExample('symmetryLab', T('Try a reflection or a rotation', 'جرّب انعكاسًا أو دورانًا', 'Prueba una reflexión o un giro'),
-  T('Does the transformed outline cover the original exactly?', 'هل ينطبق الحدّ الجديد تمامًا على الشكل الأصلي؟', '¿El contorno transformado cubre exactamente el original?'), {
+registerExample('symmetryLab', T('Try a reflection or a rotation', 'جرّب انعكاسًا أو دورانًا', 'Prueba una reflexión o un giro', 'Essayer une réflexion ou une rotation'),
+  T('Does the transformed outline cover the original exactly?', 'هل ينطبق الحدّ الجديد تمامًا على الشكل الأصلي؟', '¿El contorno transformado cubre exactamente el original?', 'Le contour transformé recouvre-t-il exactement la figure de départ ?'), {
   defaults: { shape: 0, mode: 'reflect', axis: 90, turn: 90 }, height: 284,
   controls: st => exampleChoices('shape', symmetryShapes.map(({ name }, index) => [index, L(name)]), st.shape) +
-    exampleChoices('mode', [['reflect', exampleCopy('Reflect', 'انعكاس', 'Reflejar')], ['rotate', exampleCopy('Rotate', 'دوران', 'Girar')]], st.mode) +
-    `<div data-symmetry-axis>${exampleSlider(st, 'axis', exampleCopy('Axis angle', 'زاوية المحور', 'Ángulo del eje'), 0, 180, 15)}</div>
-     <div data-symmetry-turn>${exampleSlider(st, 'turn', exampleCopy('Clockwise turn', 'الدوران مع عقارب الساعة', 'Giro en sentido horario'), 0, 360, 15)}</div>`,
+    exampleChoices('mode', [['reflect', exampleCopy('Reflect', 'انعكاس', 'Reflejar', 'Réfléchir')], ['rotate', exampleCopy('Rotate', 'دوران', 'Girar', 'Tourner')]], st.mode) +
+    `<div data-symmetry-axis>${exampleSlider(st, 'axis', exampleCopy('Axis angle', 'زاوية المحور', 'Ángulo del eje', 'Angle de l’axe'), 0, 180, 15)}</div>
+     <div data-symmetry-turn>${exampleSlider(st, 'turn', exampleCopy('Clockwise turn', 'الدوران مع عقارب الساعة', 'Giro en sentido horario', 'Rotation horaire'), 0, 360, 15)}</div>`,
   act(action, value, st) {
     if (action === 'shape') st.shape = +value;
     if (action === 'mode') st.mode = value;
@@ -608,18 +612,18 @@ registerExample('symmetryLab', T('Try a reflection or a rotation', 'جرّب ا�
     }
     picture += polygon(transformed, `fill="none" stroke="${exampleGreen}" stroke-width="5" stroke-dasharray="8 5"`);
     const result = matches ?
-      exampleCopy('The outlines match. This move is a symmetry of the shape.', 'انطبق الحدّان. هذه الحركة تماثل للشكل.', 'Los contornos coinciden. Este movimiento es una simetría de la figura.') :
-      exampleCopy('The two outlines do not match. Try another angle.', 'لم ينطبق الحدّان. جرّب زاوية أخرى.', 'Los dos contornos no coinciden. Prueba otro ángulo.');
+      exampleCopy('The outlines match. This move is a symmetry of the shape.', 'انطبق الحدّان. هذه الحركة تماثل للشكل.', 'Los contornos coinciden. Este movimiento es una simetría de la figura.', 'Les contours coïncident. Ce mouvement est une symétrie de la figure.') :
+      exampleCopy('The two outlines do not match. Try another angle.', 'لم ينطبق الحدّان. جرّب زاوية أخرى.', 'Los dos contornos no coinciden. Prueba otro ángulo.', 'Les deux contours ne coïncident pas. Essayez un autre angle.');
     return { picture, explanation: exampleCopy('Blue is the original. The green dashed outline is the transformed shape. ',
-      'الأزرق هو الشكل الأصلي. والحدّ الأخضر المتقطّع هو الشكل بعد التحويل. ', 'El azul es el original. El contorno verde discontinuo es la figura transformada. ') + result };
+      'الأزرق هو الشكل الأصلي. والحدّ الأخضر المتقطّع هو الشكل بعد التحويل. ', 'El azul es el original. El contorno verde discontinuo es la figura transformada. ', 'En bleu, la figure de départ. Le contour vert en pointillés est la figure transformée. ') + result };
   }
 });
 
-registerExample('levelStacks', T('Move one cube at a time', 'انقل مكعباً في كل خطوة', 'Mueve un cubo a la vez'),
-  T('Will the dashed fair-share line move when you transfer a cube?', 'هل يتحرّك خط النصيب العادل المتقطّع عند نقل مكعب؟', '¿Se moverá la línea discontinua del reparto equitativo cuando pases un cubo?'), {
+registerExample('levelStacks', T('Move one cube at a time', 'انقل مكعباً في كل خطوة', 'Mueve un cubo a la vez', 'Déplacer un cube à la fois'),
+  T('Will the dashed fair-share line move when you transfer a cube?', 'هل يتحرّك خط النصيب العادل المتقطّع عند نقل مكعب؟', '¿Se moverá la línea discontinua del reparto equitativo cuando pases un cubo?', 'La ligne pointillée du partage équitable bougera-t-elle quand vous déplacez un cube ?'), {
   defaults: { stacks: [3,7,8,10,12], moves: 0 },
-  controls: () => exampleControls(exampleButton('move', exampleCopy('Move a cube', 'انقل مكعباً', 'Mover un cubo')),
-    exampleButton('reset', exampleCopy('Reset', 'ابدأ من جديد', 'Reiniciar'))),
+  controls: () => exampleControls(exampleButton('move', exampleCopy('Move a cube', 'انقل مكعباً', 'Mover un cubo', 'Déplacer un cube')),
+    exampleButton('reset', exampleCopy('Reset', 'ابدأ من جديد', 'Reiniciar', 'Réinitialiser'))),
   act(action, value, st) {
     if (action === 'reset') { st.stacks = [3,7,8,10,12]; st.moves = 0; return; }
     const tall = st.stacks.indexOf(Math.max(...st.stacks)), short = st.stacks.indexOf(Math.min(...st.stacks));
@@ -642,16 +646,16 @@ registerExample('levelStacks', T('Move one cube at a time', 'انقل مكعبا
       exampleLabel(581, 96, String(mean), 21);
     return { picture, explanation: exampleCopy(
       `40 cubes ÷ 5 stacks = 8 cubes per stack. Moves: ${st.moves}.`,
-      `٤٠ مكعباً ÷ ٥ أبراج = ٨ مكعبات لكل برج. عدد النقلات: ${st.moves}.`, `40 cubos ÷ 5 torres = 8 cubos por torre. Movimientos: ${st.moves}.`) };
+      `٤٠ مكعباً ÷ ٥ أبراج = ٨ مكعبات لكل برج. عدد النقلات: ${st.moves}.`, `40 cubos ÷ 5 torres = 8 cubos por torre. Movimientos: ${st.moves}.`, `40 cubes ÷ 5 piles = 8 cubes par pile. Déplacements : ${st.moves}.`) };
   }
 });
 
-registerExample('soupSample', T('Stir the soup and taste a sample', 'حرّك الحساء وتذوّق عيّنة', 'Remueve la sopa y prueba una muestra'),
-  T('How does stirring change the result of a spoonful from the surface?', 'كيف يغيّر التحريك نتيجة أخذ ملعقة من السطح؟', '¿Cómo cambia remover el resultado de una cucharada tomada de la superficie?'), {
+registerExample('soupSample', T('Stir the soup and taste a sample', 'حرّك الحساء وتذوّق عيّنة', 'Remueve la sopa y prueba una muestra', 'Remuer la soupe et goûter un échantillon'),
+  T('How does stirring change the result of a spoonful from the surface?', 'كيف يغيّر التحريك نتيجة أخذ ملعقة من السطح؟', '¿Cómo cambia remover el resultado de una cucharada tomada de la superficie?', 'Comment le fait de remuer change-t-il le contenu d’une cuillerée prise à la surface ?'), {
   defaults: { spoon: 8, bites: [], pot: [] }, height: 254,
-  controls: st => exampleControls(exampleButton('stir', exampleCopy('Stir', 'حرّك', 'Remover')),
-    exampleButton('taste', exampleCopy('Taste', 'تذوّق', 'Probar')), exampleButton('reset', exampleCopy('Reset', 'ابدأ من جديد', 'Reiniciar'))) +
-    exampleSlider(st, 'spoon', exampleCopy('Pieces per spoonful', 'عدد القطع في الملعقة', 'Trozos por cucharada'), 4, 20, 4),
+  controls: st => exampleControls(exampleButton('stir', exampleCopy('Stir', 'حرّك', 'Remover', 'Remuer')),
+    exampleButton('taste', exampleCopy('Taste', 'تذوّق', 'Probar', 'Goûter')), exampleButton('reset', exampleCopy('Reset', 'ابدأ من جديد', 'Reiniciar', 'Réinitialiser'))) +
+    exampleSlider(st, 'spoon', exampleCopy('Pieces per spoonful', 'عدد القطع في الملعقة', 'Trozos por cucharada', 'Morceaux par cuillerée'), 4, 20, 4),
   act(action, value, st) {
     if (action === 'reset') { Object.assign(st, { bites: [], pot: [] }); return; }
     if (action === 'stir') {
@@ -672,23 +676,23 @@ registerExample('soupSample', T('Stir the soup and taste a sample', 'حرّك ا
     const pot = st.pot.length ? st.pot : Array.from({length: 80}, (_, i) => i >= 48 ? 1 : 0);
     const picture = exampleBox(22, 22, 320, 208, 'var(--card)', 'rx="20" stroke="var(--line)"') +
       pot.map((c,i) => exampleDot(54 + (i % 10)*28, 44 + Math.floor(i/10)*23, colors[c], 7)).join('') +
-      exampleLabel(475, 47, exampleCopy('Spoonful', 'ملعقة', 'Cucharada'), 24) +
+      exampleLabel(475, 47, exampleCopy('Spoonful', 'ملعقة', 'Cucharada', 'Cuillerée'), 24) +
       st.bites.map((c,i) => exampleDot(412 + (i % 5)*34, 77 + Math.floor(i/5)*30, colors[c], 8)).join('') +
-      exampleLabel(475, 215, exampleCopy('Whole pot: 40% orange', 'القدر: ٤٠٪ برتقالي', 'Olla entera: 40% naranja'), 19);
+      exampleLabel(475, 215, exampleCopy('Whole pot: 40% orange', 'القدر: ٤٠٪ برتقالي', 'Olla entera: 40% naranja', 'Casserole entière : 40 % d’orange'), 19);
     const count = st.bites.reduce((n,b) => n+b, 0);
     return { picture, explanation: st.bites.length ? exampleCopy(
       `Orange in the sample: ${count}/${st.bites.length} = ${fmt(100*count/st.bites.length,1)}%. In the whole pot: 40%.`,
-      `البرتقالي في العيّنة: ${count}/${st.bites.length} = ${fmt(100*count/st.bites.length,1)}٪. في القدر كله: ٤٠٪.`, `Naranja en la muestra: ${count}/${st.bites.length} = ${fmt(100*count/st.bites.length,1)}%. En la olla entera: 40%.`)
-      : exampleCopy('Taste a spoonful to compare the sample and population.', 'تذوّق ملعقة لتقارن العيّنة بالمجتمع كله.', 'Prueba una cucharada para comparar la muestra con la población.') };
+      `البرتقالي في العيّنة: ${count}/${st.bites.length} = ${fmt(100*count/st.bites.length,1)}٪. في القدر كله: ٤٠٪.`, `Naranja en la muestra: ${count}/${st.bites.length} = ${fmt(100*count/st.bites.length,1)}%. En la olla entera: 40%.`, `Orange dans l’échantillon : ${count}/${st.bites.length} = ${fmt(100*count/st.bites.length,1)} %. Dans la casserole entière : 40 %.`)
+      : exampleCopy('Taste a spoonful to compare the sample and population.', 'تذوّق ملعقة لتقارن العيّنة بالمجتمع كله.', 'Prueba una cucharada para comparar la muestra con la población.', 'Goûtez une cuillerée pour comparer l’échantillon et la population.') };
   }
 });
 
-registerExample('positiveTest', T('Find the positive tests among 1,000 people', 'ابحث عن نتائج الفحص الإيجابية بين ١٠٠٠ شخص', 'Encuentra las pruebas positivas entre 1000 personas'),
-  T('When you know the test is positive, which group belongs in the denominator?', 'إذا عرفت أن نتيجة الفحص إيجابية، فأي مجموعة نستخدم في المقام؟', 'Cuando sabes que la prueba es positiva, ¿qué grupo va en el denominador?'), {
+registerExample('positiveTest', T('Find the positive tests among 1,000 people', 'ابحث عن نتائج الفحص الإيجابية بين ١٠٠٠ شخص', 'Encuentra las pruebas positivas entre 1000 personas', 'Trouver les tests positifs parmi 1000 personnes'),
+  T('When you know the test is positive, which group belongs in the denominator?', 'إذا عرفت أن نتيجة الفحص إيجابية، فأي مجموعة نستخدم في المقام؟', 'Cuando sabes que la prueba es positiva, ¿qué grupo va en el denominador?', 'Quand on sait que le test est positif, quel groupe va au dénominateur ?'), {
   defaults: { prevalence: 10, positive: 0 }, height: 292,
-  controls: st => exampleChoices('prevalence', [[10,exampleCopy('10 people with the condition', '١٠ أشخاص لديهم الحالة', '10 personas con la enfermedad')],
-    [500,exampleCopy('500 people with the condition', '٥٠٠ شخص لديهم الحالة', '500 personas con la enfermedad')]], st.prevalence) +
-    exampleChoices('positive', [[0,exampleCopy('Everyone', 'الجميع', 'Todos')],[1,exampleCopy('Positive tests only', 'النتائج الإيجابية فقط', 'Solo pruebas positivas')]], st.positive),
+  controls: st => exampleChoices('prevalence', [[10,exampleCopy('10 people with the condition', '١٠ أشخاص لديهم الحالة', '10 personas con la enfermedad', '10 personnes malades')],
+    [500,exampleCopy('500 people with the condition', '٥٠٠ شخص لديهم الحالة', '500 personas con la enfermedad', '500 personnes malades')]], st.prevalence) +
+    exampleChoices('positive', [[0,exampleCopy('Everyone', 'الجميع', 'Todos', 'Tout le monde')],[1,exampleCopy('Positive tests only', 'النتائج الإيجابية فقط', 'Solo pruebas positivas', 'Tests positifs seulement')]], st.positive),
   act(action, value, st) { st[action] = +value; },
   draw(el, st) {
     const sick = st.prevalence, healthy = 1000-sick, truePositive = Math.round(.9*sick), falsePositive = Math.round(.09*healthy);
@@ -701,9 +705,9 @@ registerExample('positiveTest', T('Find the positive tests among 1,000 people', 
       picture += `<circle cx="${24+(index%40)*8}" cy="${30+Math.floor(index/40)*8}" r="2.9" fill="${color}" opacity="${opacity}"/>`;
       index++;
     }
-    const labels = [exampleCopy('Positive','إيجابي', 'Positiva'), exampleCopy('Negative','سلبي', 'Negativa')];
+    const labels = [exampleCopy('Positive','إيجابي', 'Positiva', 'Positif'), exampleCopy('Negative','سلبي', 'Negativa', 'Négatif')];
     labels.forEach((label,i) => { picture += exampleLabel(493+i*91,64,label,16); });
-    [exampleCopy('Condition','الحالة', 'Con la enfermedad'),exampleCopy('No condition','دون الحالة', 'Sin la enfermedad')].forEach((label,i) => {
+    [exampleCopy('Condition','الحالة', 'Con la enfermedad', 'Malade'),exampleCopy('No condition','دون الحالة', 'Sin la enfermedad', 'Non malade')].forEach((label,i) => {
       const y = 113+i*60, row = i ? [falsePositive, healthy-falsePositive] : [truePositive,sick-truePositive];
       picture += exampleLabel(400,y,label,16) + row.map((count,j) =>
         exampleBox(452+j*92,y-24,82,38,j === 0 ? 'var(--predict-bg)' : 'var(--card)','stroke="var(--line)"') +
@@ -711,14 +715,14 @@ registerExample('positiveTest', T('Find the positive tests among 1,000 people', 
     });
     return { picture, explanation: exampleCopy(
       `Among positive tests, $[[${truePositive}|${truePositive + falsePositive}]]≈${fmt(100*truePositive/(truePositive+falsePositive),1)}%$ have the condition. This is an illustrative model.`,
-      `بين أصحاب النتيجة الإيجابية، نسبة من لديهم الحالة هي $[[${truePositive}|${truePositive + falsePositive}]]≈${fmt(100*truePositive/(truePositive+falsePositive),1)}%$. هذا نموذج توضيحي.`, `Entre las pruebas positivas, $[[${truePositive}|${truePositive + falsePositive}]]≈${fmt(100*truePositive/(truePositive+falsePositive),1)}%$ tienen la enfermedad. Es un modelo ilustrativo.`) };
+      `بين أصحاب النتيجة الإيجابية، نسبة من لديهم الحالة هي $[[${truePositive}|${truePositive + falsePositive}]]≈${fmt(100*truePositive/(truePositive+falsePositive),1)}%$. هذا نموذج توضيحي.`, `Entre las pruebas positivas, $[[${truePositive}|${truePositive + falsePositive}]]≈${fmt(100*truePositive/(truePositive+falsePositive),1)}%$ tienen la enfermedad. Es un modelo ilustrativo.`, `Parmi les tests positifs, $[[${truePositive}|${truePositive + falsePositive}]]≈${fmt(100*truePositive/(truePositive+falsePositive),1)}%$ des personnes ont la maladie. C’est un modèle donné à titre d’illustration.`) };
   }
 });
 
-registerExample('secantZoom', T('Zoom around (1, 1)', 'كبّر الرسم حول النقطة (1, 1)', 'Amplía alrededor de (1, 1)'),
-  T('What happens to the secant slope as the neighbouring point gets closer?', 'ماذا يحدث لميل القاطع عندما تقترب النقطة المجاورة؟', '¿Qué le pasa a la pendiente de la secante cuando el punto vecino se acerca?'), {
+registerExample('secantZoom', T('Zoom around (1, 1)', 'كبّر الرسم حول النقطة (1, 1)', 'Amplía alrededor de (1, 1)', 'Zoomer autour de (1, 1)'),
+  T('What happens to the secant slope as the neighbouring point gets closer?', 'ماذا يحدث لميل القاطع عندما تقترب النقطة المجاورة؟', '¿Qué le pasa a la pendiente de la secante cuando el punto vecino se acerca?', 'Que devient la pente de la sécante quand le point voisin se rapproche ?'), {
   defaults: { zoom: 1 }, height: 280,
-  controls: st => exampleSlider(st,'zoom',exampleCopy('Zoom level', 'مستوى التكبير', 'Nivel de ampliación'),0,4),
+  controls: st => exampleSlider(st,'zoom',exampleCopy('Zoom level', 'مستوى التكبير', 'Nivel de ampliación', 'Niveau de zoom'),0,4),
   draw(el, { zoom }) {
     const h = 10 ** (-zoom), x = t => 320 + 192*t, y = t => 142 - 23*t;
     setOut(el,'zoom','×'+10**zoom);
@@ -730,33 +734,33 @@ registerExample('secantZoom', T('Zoom around (1, 1)', 'كبّر الرسم حو�
       examplePath(curve,exampleBlue) + examplePath(`M${x(-1.5)} ${y(-3)} L${x(1.5)} ${y(3)}`,exampleGreen,'stroke-dasharray="7 6"') +
       examplePath(`M320 142 L${x(1)} ${y(2+h)}`,'#b45309') +
       exampleDot(320,142) + exampleDot(x(1),y(2+h),'#b45309') + exampleLabel(320,171,'(1, 1)') +
-      exampleLabel(511,y(2+h)-16,'x = '+fmt(1+h,4)) + exampleLabel(111,244,exampleCopy('Tangent', 'المماس', 'Tangente'),20,exampleGreen),
+      exampleLabel(511,y(2+h)-16,'x = '+fmt(1+h,4)) + exampleLabel(111,244,exampleCopy('Tangent', 'المماس', 'Tangente', 'Tangente'),20,exampleGreen),
       explanation: exampleCopy(`Neighbour step $h=${fmt(h,4)}$. Secant slope $=2+h=${fmt(2+h,4)}$. Tangent slope $=2$.`,
-        `خطوة الجار $h=${fmt(h,4)}$. ميل القاطع $=2+h=${fmt(2+h,4)}$. ميل المماس $=2$.`, `Paso al vecino $h=${fmt(h,4)}$. Pendiente de la secante $=2+h=${fmt(2+h,4)}$. Pendiente de la tangente $=2$.`) };
+        `خطوة الجار $h=${fmt(h,4)}$. ميل القاطع $=2+h=${fmt(2+h,4)}$. ميل المماس $=2$.`, `Paso al vecino $h=${fmt(h,4)}$. Pendiente de la secante $=2+h=${fmt(2+h,4)}$. Pendiente de la tangente $=2$.`, `Écart au point voisin $h=${fmt(h,4)}$. Pente de la sécante $=2+h=${fmt(2+h,4)}$. Pente de la tangente $=2$.`) };
   }
 });
 
-registerExample('decimalGap', T('Zoom into the gap to 1', 'كبّر الفجوة حتى العدد ١', 'Amplía el hueco que falta hasta 1'),
-  T('How does the gap change when you add another digit 9?', 'كيف تتغيّر الفجوة عند إضافة رقم ٩ آخر؟', '¿Cómo cambia el hueco cuando añades otra cifra 9?'), {
+registerExample('decimalGap', T('Zoom into the gap to 1', 'كبّر الفجوة حتى العدد ١', 'Amplía el hueco que falta hasta 1', 'Zoomer sur l’écart jusqu’à 1'),
+  T('How does the gap change when you add another digit 9?', 'كيف تتغيّر الفجوة عند إضافة رقم ٩ آخر؟', '¿Cómo cambia el hueco cuando añades otra cifra 9?', 'Comment l’écart change-t-il quand vous ajoutez un chiffre 9 ?'), {
   defaults: { digits: 2 },
-  controls: st => exampleSlider(st,'digits',exampleCopy('Number of 9s', 'عدد الأرقام ٩', 'Cantidad de nueves'),1,8),
+  controls: st => exampleSlider(st,'digits',exampleCopy('Number of 9s', 'عدد الأرقام ٩', 'Cantidad de nueves', 'Nombre de 9'),1,8),
   draw(el, { digits }) {
     const decimal = '0.'+'9'.repeat(digits), gap = '0.'+'0'.repeat(digits-1)+'1';
     setOut(el,'digits',digits);
-    return { picture: exampleLabel(320,45,exampleCopy('A magnified view near 1','منظر مكبّر قرب العدد ١', 'Vista ampliada cerca de 1'),25) +
+    return { picture: exampleLabel(320,45,exampleCopy('A magnified view near 1','منظر مكبّر قرب العدد ١', 'Vista ampliada cerca de 1', 'Une vue agrandie près de 1'),25) +
       examplePath('M88 118 H551',exampleBlue) + exampleDot(88,118) + exampleDot(551,118) +
       exampleLabel(94,164,decimal,24) + exampleLabel(551,164,'1',26) +
       examplePath('M88 185 v16 H551 v-16',exampleGreen) + exampleLabel(320,238,gap,24,exampleBlue),
       explanation: exampleCopy(`The finite decimal ${decimal} is smaller than 1 by $10^{−${digits}}$. The infinite decimal is the limit as that positive gap tends to 0.`,
-        `العدد العشري المنتهي ${decimal} أصغر من ١ بمقدار $10^{−${digits}}$. العدد العشري غير المنتهي هو النهاية عندما تقترب هذه الفجوة الموجبة من الصفر.`, `El decimal finito ${decimal} es menor que 1 en $10^{−${digits}}$. El decimal infinito es el límite cuando esa diferencia positiva tiende a 0.`) };
+        `العدد العشري المنتهي ${decimal} أصغر من ١ بمقدار $10^{−${digits}}$. العدد العشري غير المنتهي هو النهاية عندما تقترب هذه الفجوة الموجبة من الصفر.`, `El decimal finito ${decimal} es menor que 1 en $10^{−${digits}}$. El decimal infinito es el límite cuando esa diferencia positiva tiende a 0.`, `Le décimal fini ${decimal} est plus petit que 1 de $10^{−${digits}}$. Le développement décimal illimité est la limite quand cet écart positif tend vers 0.`) };
   }
 });
 
-registerExample('similarTriangles', T('Scale a triangle and match its sides', 'كبّر المثلث وطابق أضلاعه', 'Escala un triángulo y empareja sus lados'),
-  T('Which measurements change when you move the slider?', 'ما القياسات التي تتغيّر عند تحريك المؤشر؟', '¿Qué medidas cambian al mover el control?'), {
+registerExample('similarTriangles', T('Scale a triangle and match its sides', 'كبّر المثلث وطابق أضلاعه', 'Escala un triángulo y empareja sus lados', 'Agrandir un triangle et associer ses côtés'),
+  T('Which measurements change when you move the slider?', 'ما القياسات التي تتغيّر عند تحريك المؤشر؟', '¿Qué medidas cambian al mover el control?', 'Quelles mesures changent quand vous déplacez le curseur ?'), {
   defaults: { scale: 2, criterion: 'all' }, height: 250,
-  controls: st => exampleSlider(st, 'scale', exampleCopy('Scale factor', 'معامل التشابه', 'Factor de escala'), .5, 2.5, .25) +
-    exampleChoices('criterion', [['all', exampleCopy('All measurements', 'كل القياسات', 'Todas las medidas')], ['AA', 'AA'], ['SAS', 'SAS'], ['SSS', 'SSS']], st.criterion),
+  controls: st => exampleSlider(st, 'scale', exampleCopy('Scale factor', 'معامل التشابه', 'Factor de escala', 'Facteur d’échelle'), .5, 2.5, .25) +
+    exampleChoices('criterion', [['all', exampleCopy('All measurements', 'كل القياسات', 'Todas las medidas', 'Toutes les mesures')], ['AA', 'AA'], ['SAS', 'SAS'], ['SSS', 'SSS']], st.criterion),
   act(action, value, st) { if (action === 'criterion') st.criterion = value; },
   draw(el, { scale, criterion }) {
     setOut(el, 'scale', fmt(scale, 2));
@@ -777,10 +781,10 @@ registerExample('similarTriangles', T('Scale a triangle and match its sides', '�
         exampleLabel(x-10,y-h-8,i?'F':'C',15);
     }
     const notes = {
-      all: T('A and D stay at 90°, B and E at about 36.87°, and C and F at about 53.13°.', 'تبقى A وD عند ٩٠°، وB وE عند نحو ٣٦٫٨٧°، وC وF عند نحو ٥٣٫١٣°.', 'A y D se mantienen en 90°, B y E en unos 36.87°, y C y F en unos 53.13°.'),
-      AA: T('The two marked angles agree. The third follows from the 180° angle sum.', 'تتساوى الزاويتان المعلّمتان، والثالثة تتحدد من مجموع الزوايا ١٨٠°.', 'Los dos ángulos marcados coinciden. El tercero se deduce de que los ángulos suman 180°.'),
-      SAS: T('The two marked sides scale by the same factor and their included right angle stays equal.', 'يتغيّر الضلعان المعلّمان بالمعامل نفسه وتبقى الزاوية المحصورة بينهما قائمة.', 'Los dos lados marcados se escalan por el mismo factor y el ángulo recto comprendido no cambia.'),
-      SSS: T('All three pairs of corresponding sides have the same ratio.', 'لأزواج الأضلاع المتناظرة الثلاثة النسبة نفسها.', 'Los tres pares de lados correspondientes tienen la misma razón.')
+      all: T('A and D stay at 90°, B and E at about 36.87°, and C and F at about 53.13°.', 'تبقى A وD عند ٩٠°، وB وE عند نحو ٣٦٫٨٧°، وC وF عند نحو ٥٣٫١٣°.', 'A y D se mantienen en 90°, B y E en unos 36.87°, y C y F en unos 53.13°.', 'A et D restent à 90°, B et E à environ 36.87°, C et F à environ 53.13°.'),
+      AA: T('The two marked angles agree. The third follows from the 180° angle sum.', 'تتساوى الزاويتان المعلّمتان، والثالثة تتحدد من مجموع الزوايا ١٨٠°.', 'Los dos ángulos marcados coinciden. El tercero se deduce de que los ángulos suman 180°.', 'Les deux angles marqués sont égaux. Le troisième se déduit de la somme des angles, 180°.'),
+      SAS: T('The two marked sides scale by the same factor and their included right angle stays equal.', 'يتغيّر الضلعان المعلّمان بالمعامل نفسه وتبقى الزاوية المحصورة بينهما قائمة.', 'Los dos lados marcados se escalan por el mismo factor y el ángulo recto comprendido no cambia.', 'Les deux côtés marqués sont multipliés par le même facteur et l’angle droit qu’ils forment reste égal.'),
+      SSS: T('All three pairs of corresponding sides have the same ratio.', 'لأزواج الأضلاع المتناظرة الثلاثة النسبة نفسها.', 'Los tres pares de lados correspondientes tienen la misma razón.', 'Les trois paires de côtés correspondants ont le même rapport.')
     };
     const ratios = ` $[[${fmt(4*scale,2)}|4]] = [[${fmt(5*scale,2)}|5]] = [[${fmt(3*scale,2)}|3]] = ${fmt(scale,2)}$.`;
     return { picture, explanation: L(notes[criterion]) + (criterion === 'all' || criterion === 'SSS' ? ratios : '') };

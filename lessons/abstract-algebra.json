@@ -12,28 +12,33 @@
   "title": {
     "en": "Abstract algebra: groups",
     "ar": "الجبر المجرد: الزمر",
-    "es": "Álgebra abstracta: grupos"
+    "es": "Álgebra abstracta: grupos",
+    "fr": "Algèbre abstraite : les groupes"
   },
   "question": {
     "en": "What do the symmetries of a square, clock arithmetic and the Rubik's cube have in common?",
     "ar": "ما القاسم المشترك بين تماثلات المربع وحساب الساعة ومكعب روبيك؟",
-    "es": "¿Qué tienen en común las simetrías de un cuadrado, la aritmética del reloj y el cubo de Rubik?"
+    "es": "¿Qué tienen en común las simetrías de un cuadrado, la aritmética del reloj y el cubo de Rubik?",
+    "fr": "Qu’ont en commun les symétries d’un carré, l’arithmétique de l’horloge et le Rubik’s Cube ?"
   },
   "objectives": [
     {
       "en": "Define a group by its four rules.",
       "ar": "تعريف الزمرة بقواعدها الأربع.",
-      "es": "Definir un grupo por sus cuatro reglas."
+      "es": "Definir un grupo por sus cuatro reglas.",
+      "fr": "Définir un groupe par ses quatre règles."
     },
     {
       "en": "Recognise groups in symmetry and arithmetic.",
       "ar": "تمييز الزمر في التماثل والحساب.",
-      "es": "Reconocer grupos en la simetría y en la aritmética."
+      "es": "Reconocer grupos en la simetría y en la aritmética.",
+      "fr": "Reconnaître des groupes dans les symétries et l’arithmétique."
     },
     {
       "en": "See why studying structure pays off.",
       "ar": "فهم لماذا تفيد دراسة البنية.",
-      "es": "Ver por qué merece la pena estudiar la estructura."
+      "es": "Ver por qué merece la pena estudiar la estructura.",
+      "fr": "Voir pourquoi étudier la structure est payant."
     }
   ],
   "blocks": [
@@ -42,7 +47,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -50,12 +56,14 @@
       "title": {
         "en": "Turning a square tile",
         "ar": "تدوير بلاطة مربعة",
-        "es": "Girar una baldosa cuadrada"
+        "es": "Girar una baldosa cuadrada",
+        "fr": "Tourner un carreau carré"
       },
       "text": {
         "en": "A square tile fits back into its hole after a quarter turn, a half turn, a three-quarter turn or no turn at all. Doing two of these moves in a row always gives another one of them, every move can be undone, and \"do nothing\" is one of the moves.",
         "ar": "البلاطة المربعة تعود إلى مكانها بعد ربع دورة أو نصف دورة أو ثلاثة أرباع دورة أو دون أي دوران. وتنفيذ حركتين متتاليتين منها يعطي دائماً حركة أخرى منها، وكل حركة يمكن التراجع عنها، و«لا تفعل شيئاً» إحدى الحركات.",
-        "es": "Una baldosa cuadrada vuelve a encajar en su hueco tras un cuarto de vuelta, media vuelta, tres cuartos de vuelta o ninguna. Hacer dos de estos movimientos seguidos siempre da otro de ellos, todo movimiento se puede deshacer y «no hacer nada» es uno de los movimientos."
+        "es": "Una baldosa cuadrada vuelve a encajar en su hueco tras un cuarto de vuelta, media vuelta, tres cuartos de vuelta o ninguna. Hacer dos de estos movimientos seguidos siempre da otro de ellos, todo movimiento se puede deshacer y «no hacer nada» es uno de los movimientos.",
+        "fr": "Un carreau carré se remet dans son logement après un quart de tour, un demi-tour, trois quarts de tour ou aucun tour. Enchaîner deux de ces mouvements en donne toujours un autre de la liste, chaque mouvement peut être annulé, et « ne rien faire » est l’un des mouvements."
       }
     },
     {
@@ -67,7 +75,8 @@
           "label": {
             "en": "Square tile in its frame",
             "ar": "بلاطة مربعة في إطارها",
-            "es": "Baldosa cuadrada en su marco"
+            "es": "Baldosa cuadrada en su marco",
+            "fr": "Carreau carré dans son cadre"
           },
           "value": ""
         },
@@ -76,7 +85,8 @@
           "label": {
             "en": "Quarter turns still fit",
             "ar": "ربع الدورة يبقيها منطبقة",
-            "es": "Los cuartos de vuelta encajan"
+            "es": "Los cuartos de vuelta encajan",
+            "fr": "Les quarts de tour conviennent"
           },
           "value": "90°, 180°, 270°"
         },
@@ -85,7 +95,8 @@
           "label": {
             "en": "Full turn returns it",
             "ar": "دورة كاملة تعيدها",
-            "es": "Una vuelta completa la devuelve"
+            "es": "Una vuelta completa la devuelve",
+            "fr": "Un tour complet le ramène"
           },
           "value": "360°"
         }
@@ -93,7 +104,8 @@
       "caption": {
         "en": "Square tile in its frame, Quarter turns still fit (90°, 180°, 270°), Full turn returns it (360°).",
         "ar": "بلاطة مربعة في إطارها، ربع الدورة يبقيها منطبقة (90°, 180°, 270°)، دورة كاملة تعيدها (360°).",
-        "es": "Baldosa cuadrada en su marco, Los cuartos de vuelta encajan (90°, 180°, 270°), Una vuelta completa la devuelve (360°)."
+        "es": "Baldosa cuadrada en su marco, Los cuartos de vuelta encajan (90°, 180°, 270°), Una vuelta completa la devuelve (360°).",
+        "fr": "Carreau carré dans son cadre, les quarts de tour conviennent (90°, 180°, 270°), un tour complet le ramène (360°)."
       }
     },
     {
@@ -121,14 +133,16 @@
           "label": {
             "en": "360° = 0°",
             "ar": "360° = 0°",
-            "es": "360° = 0°"
+            "es": "360° = 0°",
+            "fr": "360° = 0°"
           }
         }
       ],
       "caption": {
         "en": "The four turns of a square tile; combining any two gives another one.",
         "ar": "دورانات البلاطة المربعة الأربعة؛ وتركيب أي اثنين منها يعطي واحداً آخر.",
-        "es": "Los cuatro giros de una baldosa cuadrada; combinar dos cualesquiera da otro."
+        "es": "Los cuatro giros de una baldosa cuadrada; combinar dos cualesquiera da otro.",
+        "fr": "Les quatre rotations d’un carreau carré ; en combiner deux en donne une autre."
       }
     },
     {
@@ -137,7 +151,8 @@
         {
           "en": "then →",
           "ar": "ثم ←",
-          "es": "y luego →"
+          "es": "y luego →",
+          "fr": "puis →"
         },
         "0°",
         "90°",
@@ -177,7 +192,8 @@
       "caption": {
         "en": "Combining turns works exactly like adding hours on a 4-hour clock.",
         "ar": "تركيب الدورانات يعمل تماماً مثل جمع الساعات على ساعة من ٤ ساعات.",
-        "es": "Combinar giros funciona exactamente como sumar horas en un reloj de 4 horas."
+        "es": "Combinar giros funciona exactamente como sumar horas en un reloj de 4 horas.",
+        "fr": "Combiner des rotations fonctionne exactement comme additionner des heures sur une horloge de 4 heures."
       }
     },
     {
@@ -185,7 +201,8 @@
       "text": {
         "en": "The turn table and the clock table have the same structure. Mathematicians call any collection of moves with these properties (combine, undo, do nothing) a **group**. Studying the structure once answers questions about tiles, clocks, molecules and Rubik's cubes all at once.",
         "ar": "جدول الدورانات وجدول الساعة لهما البنية نفسها. ويسمي الرياضيون أي مجموعة من الحركات لها هذه الخصائص (التركيب، والتراجع، وعدم الفعل) **زمرة**. ودراسة البنية مرة واحدة تجيب عن أسئلة عن البلاط والساعات والجزيئات ومكعبات روبيك معاً.",
-        "es": "La tabla de los giros y la del reloj tienen la misma estructura. En matemáticas, cualquier colección de movimientos con estas propiedades (combinar, deshacer, no hacer nada) se llama **grupo**. Estudiar la estructura una sola vez responde a la vez preguntas sobre baldosas, relojes, moléculas y cubos de Rubik."
+        "es": "La tabla de los giros y la del reloj tienen la misma estructura. En matemáticas, cualquier colección de movimientos con estas propiedades (combinar, deshacer, no hacer nada) se llama **grupo**. Estudiar la estructura una sola vez responde a la vez preguntas sobre baldosas, relojes, moléculas y cubos de Rubik.",
+        "fr": "La table des rotations et celle de l’horloge ont la même structure. Les mathématiciens appellent **groupe** toute collection de mouvements ayant ces propriétés (combiner, annuler, ne rien faire). Étudier la structure une seule fois répond à des questions sur les carreaux, les horloges, les molécules et les Rubik’s Cubes à la fois."
       }
     },
     {
@@ -193,7 +210,8 @@
       "text": {
         "en": "Same rules, different objects",
         "ar": "القواعد نفسها، أشياء مختلفة",
-        "es": "Las mismas reglas, objetos distintos"
+        "es": "Las mismas reglas, objetos distintos",
+        "fr": "Mêmes règles, objets différents"
       }
     },
     {
@@ -201,7 +219,8 @@
       "text": {
         "en": "Rotating a square, adding hours on a clock, and twisting a Rubik's cube look unrelated. Yet each involves actions you can combine, undo, and that include \"do nothing\". Abstract algebra studies these shared **structures**, so one theorem can answer questions about all of them at once.",
         "ar": "تدوير مربع، وجمع الساعات على ساعة الحائط، ولفّ مكعب روبيك أمور تبدو غير مترابطة. لكن كلاً منها يتضمن أفعالاً يمكن تركيبها وعكسها، ومن بينها «لا تفعل شيئاً». والجبر المجرد يدرس هذه **البنى** المشتركة، فتجيب مبرهنة واحدة عن أسئلة تخصها جميعاً في آن واحد.",
-        "es": "Girar un cuadrado, sumar horas en un reloj y mover un cubo de Rubik no parecen tener relación. Sin embargo, en todos hay acciones que puedes combinar y deshacer, y que incluyen «no hacer nada». El álgebra abstracta estudia estas **estructuras** compartidas, para que un solo teorema responda preguntas sobre todas ellas a la vez."
+        "es": "Girar un cuadrado, sumar horas en un reloj y mover un cubo de Rubik no parecen tener relación. Sin embargo, en todos hay acciones que puedes combinar y deshacer, y que incluyen «no hacer nada». El álgebra abstracta estudia estas **estructuras** compartidas, para que un solo teorema responda preguntas sobre todas ellas a la vez.",
+        "fr": "Faire tourner un carré, additionner des heures sur une horloge et manipuler un Rubik’s Cube semblent sans rapport. Pourtant, chacun comporte des actions que l’on peut combiner et annuler, et parmi lesquelles figure « ne rien faire ». L’algèbre abstraite étudie ces **structures** communes : un seul théorème peut alors répondre à des questions sur toutes à la fois."
       }
     },
     {
@@ -209,7 +228,8 @@
       "text": {
         "en": "A **group** is a set with an operation $∗$ that is (1) closed, (2) associative: $(a ∗ b) ∗ c = a ∗ (b ∗ c)$, (3) has an identity $e$ with $a ∗ e = a$, (4) gives every element an inverse $a^{−1}$ with $a ∗ a^{−1} = e$.",
         "ar": "**الزمرة** مجموعة مع عملية $∗$ تكون (١) مغلقة، (٢) تجميعية: $(a ∗ b) ∗ c = a ∗ (b ∗ c)$، (٣) لها عنصر محايد $e$ يحقق $a ∗ e = a$، (٤) لكل عنصر معكوس $a^{−1}$ يحقق $a ∗ a^{−1} = e$.",
-        "es": "Un **grupo** es un conjunto con una operación $∗$ que (1) es cerrada, (2) es asociativa: $(a ∗ b) ∗ c = a ∗ (b ∗ c)$, (3) tiene un elemento neutro $e$ con $a ∗ e = a$, (4) da a cada elemento un inverso $a^{−1}$ con $a ∗ a^{−1} = e$."
+        "es": "Un **grupo** es un conjunto con una operación $∗$ que (1) es cerrada, (2) es asociativa: $(a ∗ b) ∗ c = a ∗ (b ∗ c)$, (3) tiene un elemento neutro $e$ con $a ∗ e = a$, (4) da a cada elemento un inverso $a^{−1}$ con $a ∗ a^{−1} = e$.",
+        "fr": "Un **groupe** est un ensemble muni d’une opération $∗$ qui (1) est interne, (2) est associative : $(a ∗ b) ∗ c = a ∗ (b ∗ c)$, (3) possède un élément neutre $e$ tel que $a ∗ e = a$, (4) donne à chaque élément un inverse $a^{−1}$ tel que $a ∗ a^{−1} = e$."
       }
     },
     {
@@ -258,17 +278,20 @@
       "note": {
         "en": "rotate 90°",
         "ar": "دوران 90°",
-        "es": "girar 90°"
+        "es": "girar 90°",
+        "fr": "rotation de 90°"
       },
       "note2": {
         "en": "4 turns = back to start",
         "ar": "4 دورات = العودة إلى البداية",
-        "es": "4 giros = vuelta al inicio"
+        "es": "4 giros = vuelta al inicio",
+        "fr": "4 rotations = retour au départ"
       },
       "caption": {
         "en": "Symmetries combine like numbers: four quarter turns give the identity (do nothing). Groups study exactly these rules.",
         "ar": "التماثلات تتركب مثل الأعداد: أربع أرباع دورة تعطي التحويل المحايد (لا شيء). والزمر تدرس هذه القواعد بالضبط.",
-        "es": "Las simetrías se combinan como números: cuatro cuartos de vuelta dan la identidad (no hacer nada). Los grupos estudian exactamente estas reglas."
+        "es": "Las simetrías se combinan como números: cuatro cuartos de vuelta dan la identidad (no hacer nada). Los grupos estudian exactamente estas reglas.",
+        "fr": "Les symétries se combinent comme des nombres : quatre quarts de tour donnent l’identité (ne rien faire). Les groupes étudient exactement ces règles."
       }
     },
     {
@@ -276,7 +299,8 @@
       "tex": {
         "en": "examples:  (ℤ, +)      clock hours mod 12      symmetries of a square (8 elements)",
         "ar": "examples:  (ℤ, +)      clock hours mod 12      symmetries of a square (8 elements)",
-        "es": "ejemplos:  (ℤ, +)      horas del reloj mod 12      simetrías de un cuadrado (8 elementos)"
+        "es": "ejemplos:  (ℤ, +)      horas del reloj mod 12      simetrías de un cuadrado (8 elementos)",
+        "fr": "exemples :  (ℤ, +)      heures d’horloge mod 12      symétries d’un carré (8 éléments)"
       }
     },
     {
@@ -284,7 +308,8 @@
       "text": {
         "en": "Once you know something is a group, every theorem about groups applies. For example, Lagrange's theorem says the size of any subgroup divides the size of the group. So the 8 symmetries of a square can only contain subgroups of size 1, 2, 4 or 8, without checking anything by hand.",
         "ar": "بمجرد أن تعرف أن شيئاً ما زمرة، تنطبق عليه كل مبرهنات الزمر. فمثلاً تنص مبرهنة لاغرانج على أن رتبة أي زمرة جزئية تقسم رتبة الزمرة. لذا فإن تماثلات المربع الثمانية لا يمكن أن تحتوي إلا على زمر جزئية رتبتها ١ أو ٢ أو ٤ أو ٨، دون أي فحص يدوي.",
-        "es": "Una vez que sabes que algo es un grupo, se aplican todos los teoremas sobre grupos. Por ejemplo, el teorema de Lagrange dice que el tamaño de cualquier subgrupo divide al tamaño del grupo. Así, las 8 simetrías de un cuadrado solo pueden contener subgrupos de tamaño 1, 2, 4 u 8, sin comprobar nada a mano."
+        "es": "Una vez que sabes que algo es un grupo, se aplican todos los teoremas sobre grupos. Por ejemplo, el teorema de Lagrange dice que el tamaño de cualquier subgrupo divide al tamaño del grupo. Así, las 8 simetrías de un cuadrado solo pueden contener subgrupos de tamaño 1, 2, 4 u 8, sin comprobar nada a mano.",
+        "fr": "Dès que l’on sait qu’un objet est un groupe, tous les théorèmes sur les groupes s’appliquent. Par exemple, le théorème de Lagrange dit que la taille de tout sous-groupe divise celle du groupe. Les 8 symétries d’un carré ne peuvent donc contenir que des sous-groupes de taille 1, 2, 4 ou 8, sans rien vérifier à la main."
       }
     },
     {
@@ -292,23 +317,27 @@
       "title": {
         "en": "Clock arithmetic is a group",
         "ar": "حساب الساعة زمرة",
-        "es": "La aritmética del reloj es un grupo"
+        "es": "La aritmética del reloj es un grupo",
+        "fr": "L’arithmétique de l’horloge est un groupe"
       },
       "steps": [
         {
           "en": "Set {0, 1, …, 11} with addition mod 12.",
           "ar": "المجموعة {٠، ١، …، ١١} مع الجمع بمقياس ١٢.",
-          "es": "Conjunto {0, 1, …, 11} con la suma módulo 12."
+          "es": "Conjunto {0, 1, …, 11} con la suma módulo 12.",
+          "fr": "Ensemble {0, 1, …, 11} avec l’addition modulo 12."
         },
         {
           "en": "Identity: 0. Inverse of 5: 7, because $5 + 7 ≡ 0$.",
           "ar": "العنصر المحايد: ٠. معكوس ٥ هو ٧، لأن $5 + 7 ≡ 0$.",
-          "es": "Neutro: 0. Inverso de 5: 7, porque $5 + 7 ≡ 0$."
+          "es": "Neutro: 0. Inverso de 5: 7, porque $5 + 7 ≡ 0$.",
+          "fr": "Élément neutre : 0. Inverse de 5 : 7, car $5 + 7 ≡ 0$."
         },
         {
           "en": "Addition is closed and associative, so all four rules hold.",
           "ar": "الجمع مغلق وتجميعي، فتتحقق القواعد الأربع.",
-          "es": "La suma es cerrada y asociativa, así que se cumplen las cuatro reglas."
+          "es": "La suma es cerrada y asociativa, así que se cumplen las cuatro reglas.",
+          "fr": "L’addition est interne et associative : les quatre règles sont donc vérifiées."
         }
       ],
       "stepDiagram": true
@@ -318,17 +347,20 @@
       "wrong": {
         "en": "In every group $a ∗ b = b ∗ a$.",
         "ar": "في كل زمرة $a ∗ b = b ∗ a$.",
-        "es": "En todo grupo, $a ∗ b = b ∗ a$."
+        "es": "En todo grupo, $a ∗ b = b ∗ a$.",
+        "fr": "Dans tout groupe, $a ∗ b = b ∗ a$."
       },
       "right": {
         "en": "Not necessarily: for square symmetries, rotate-then-reflect ≠ reflect-then-rotate.",
         "ar": "ليس بالضرورة: في تماثلات المربع، التدوير ثم الانعكاس ≠ الانعكاس ثم التدوير.",
-        "es": "No necesariamente: en las simetrías del cuadrado, girar y luego reflejar ≠ reflejar y luego girar."
+        "es": "No necesariamente: en las simetrías del cuadrado, girar y luego reflejar ≠ reflejar y luego girar.",
+        "fr": "Pas nécessairement : pour les symétries d’un carré, tourner puis réfléchir ≠ réfléchir puis tourner."
       },
       "why": {
         "en": "Groups where order never matters are called abelian; many important groups are not.",
         "ar": "الزمر التي لا يهم فيها الترتيب أبداً تُسمى إبدالية، وكثير من الزمر المهمة ليست كذلك.",
-        "es": "Los grupos en los que el orden nunca importa se llaman abelianos; muchos grupos importantes no lo son."
+        "es": "Los grupos en los que el orden nunca importa se llaman abelianos; muchos grupos importantes no lo son.",
+        "fr": "Les groupes où l’ordre ne compte jamais sont dits abéliens ; beaucoup de groupes importants ne le sont pas."
       }
     },
     {
@@ -338,36 +370,42 @@
           "title": {
             "en": "Chemistry",
             "ar": "الكيمياء",
-            "es": "Química"
+            "es": "Química",
+            "fr": "Chimie"
           },
           "text": {
             "en": "Symmetry groups of molecules predict which light they absorb.",
             "ar": "زمر تماثل الجزيئات تتنبأ بالضوء الذي تمتصه.",
-            "es": "Los grupos de simetría de las moléculas predicen qué luz absorben."
+            "es": "Los grupos de simetría de las moléculas predicen qué luz absorben.",
+            "fr": "Les groupes de symétrie des molécules prédisent quelle lumière elles absorbent."
           }
         },
         {
           "title": {
             "en": "Cryptography",
             "ar": "التشفير",
-            "es": "Criptografía"
+            "es": "Criptografía",
+            "fr": "Cryptographie"
           },
           "text": {
             "en": "Elliptic-curve encryption on phones is based on a group of points on a curve.",
             "ar": "تشفير المنحنيات الإهليلجية في الهواتف مبني على زمرة من النقاط على منحنى.",
-            "es": "El cifrado de curva elíptica de los teléfonos se basa en un grupo de puntos de una curva."
+            "es": "El cifrado de curva elíptica de los teléfonos se basa en un grupo de puntos de una curva.",
+            "fr": "Le chiffrement par courbes elliptiques des téléphones repose sur un groupe de points d’une courbe."
           }
         },
         {
           "title": {
             "en": "Puzzles",
             "ar": "الألغاز",
-            "es": "Rompecabezas"
+            "es": "Rompecabezas",
+            "fr": "Casse-tête"
           },
           "text": {
             "en": "The Rubik's cube positions form a group with about $4.3 × 10^{19}$ elements.",
             "ar": "أوضاع مكعب روبيك تكوّن زمرة فيها نحو $4.3 × 10^{19}$ عنصراً.",
-            "es": "Las posiciones del cubo de Rubik forman un grupo con unos $4.3 × 10^{19}$ elementos."
+            "es": "Las posiciones del cubo de Rubik forman un grupo con unos $4.3 × 10^{19}$ elementos.",
+            "fr": "Les positions du Rubik’s Cube forment un groupe d’environ $4.3 × 10^{19}$ éléments."
           }
         }
       ]
@@ -378,7 +416,8 @@
       "text": {
         "en": "Évariste Galois (1811–1832) used groups of permutations of roots to show why there is no general formula with radicals for polynomial equations of degree five. Emmy Noether later reshaped algebra around abstract structures and linked symmetries to conservation laws in physics (Noether's theorem, 1918).",
         "ar": "استخدم إيفاريست غالوا (١٨١١–١٨٣٢) زمر تباديل الجذور ليبيّن لماذا لا توجد صيغة عامة بالجذور لحل معادلات كثيرات الحدود من الدرجة الخامسة. ثم أعادت إيمي نوثر لاحقاً تشكيل الجبر حول البنى المجردة، وربطت التماثلات بقوانين الحفظ في الفيزياء (مبرهنة نوثر، ١٩١٨).",
-        "es": "Évariste Galois (1811–1832) usó grupos de permutaciones de raíces para mostrar por qué no hay una fórmula general con radicales para las ecuaciones polinómicas de grado cinco. Más tarde, Emmy Noether reformuló el álgebra en torno a estructuras abstractas y vinculó las simetrías con las leyes de conservación de la física (teorema de Noether, 1918)."
+        "es": "Évariste Galois (1811–1832) usó grupos de permutaciones de raíces para mostrar por qué no hay una fórmula general con radicales para las ecuaciones polinómicas de grado cinco. Más tarde, Emmy Noether reformuló el álgebra en torno a estructuras abstractas y vinculó las simetrías con las leyes de conservación de la física (teorema de Noether, 1918).",
+        "fr": "Évariste Galois (1811–1832) utilisa des groupes de permutations des racines pour montrer pourquoi il n’existe pas de formule générale par radicaux pour les équations polynomiales de degré cinq. Emmy Noether refonda plus tard l’algèbre autour des structures abstraites et relia les symétries aux lois de conservation en physique (théorème de Noether, 1918)."
       }
     },
     {
@@ -386,13 +425,15 @@
       "title": {
         "en": "Why an inverse is unique",
         "ar": "لماذا لكل عنصر معكوس واحد؟",
-        "es": "Por qué el inverso es único"
+        "es": "Por qué el inverso es único",
+        "fr": "Pourquoi l’inverse est unique"
       },
       "steps": [
         {
           "en": "If b and c are both inverses of a in a group, write $b=be=b(ac)=(ba)c=ec=c$. Associativity and the identity are the only extra facts needed.",
           "ar": "إذا كان b وc معكوسين لـ a في زمرة فاكتب $b=be=b(ac)=(ba)c=ec=c$. نستخدم التجميعية والعنصر المحايد.",
-          "es": "Si b y c son ambos inversos de a en un grupo, escribe $b=be=b(ac)=(ba)c=ec=c$. La asociatividad y el neutro son los únicos hechos adicionales que hacen falta."
+          "es": "Si b y c son ambos inversos de a en un grupo, escribe $b=be=b(ac)=(ba)c=ec=c$. La asociatividad y el neutro son los únicos hechos adicionales que hacen falta.",
+          "fr": "Si b et c sont tous deux des inverses de a dans un groupe, écrivez $b=be=b(ac)=(ba)c=ec=c$. L’associativité et l’élément neutre sont les seuls autres faits nécessaires."
         }
       ]
     },
@@ -401,23 +442,27 @@
       "title": {
         "en": "Multiplicative inverses modulo 5",
         "ar": "معكوس الضرب بمقياس ٥",
-        "es": "Inversos multiplicativos módulo 5"
+        "es": "Inversos multiplicativos módulo 5",
+        "fr": "Inverses multiplicatifs modulo 5"
       },
       "steps": [
         {
           "en": "Consider the set $\\{1,2,3,4\\}$ under multiplication modulo 5. The identity is 1 because $a×1=a$.",
           "ar": "ننظر إلى المجموعة $\\{1,2,3,4\\}$ مع الضرب بمقياس ٥. العنصر المحايد هو ١ لأن $a×1=a$.",
-          "es": "Considera el conjunto $\\{1,2,3,4\\}$ con la multiplicación módulo 5. El neutro es 1 porque $a×1=a$."
+          "es": "Considera el conjunto $\\{1,2,3,4\\}$ con la multiplicación módulo 5. El neutro es 1 porque $a×1=a$.",
+          "fr": "Considérez l’ensemble $\\{1,2,3,4\\}$ avec la multiplication modulo 5. L’élément neutre est 1, car $a×1=a$."
         },
         {
           "en": "The inverse of 2 is 3 because $2×3=6≡1 \\pmod{5}$. The inverse of 4 is 4 because $4×4=16≡1 \\pmod{5}$.",
           "ar": "معكوس ٢ هو ٣ لأن $2×3=6≡1 \\pmod{5}$، ومعكوس ٤ هو ٤ لأن $4×4=16≡1 \\pmod{5}$.",
-          "es": "El inverso de 2 es 3 porque $2×3=6≡1 \\pmod{5}$. El inverso de 4 es 4 porque $4×4=16≡1 \\pmod{5}$."
+          "es": "El inverso de 2 es 3 porque $2×3=6≡1 \\pmod{5}$. El inverso de 4 es 4 porque $4×4=16≡1 \\pmod{5}$.",
+          "fr": "L’inverse de 2 est 3, car $2×3=6≡1 \\pmod{5}$. L’inverse de 4 est 4, car $4×4=16≡1 \\pmod{5}$."
         },
         {
           "en": "Zero is excluded: multiplying by zero always gives zero.",
           "ar": "لا يدخل الصفر في المجموعة، لأن الضرب في صفر يعطي صفرًا دائمًا.",
-          "es": "El cero se excluye: multiplicar por cero siempre da cero."
+          "es": "El cero se excluye: multiplicar por cero siempre da cero.",
+          "fr": "Zéro est exclu : multiplier par zéro donne toujours zéro."
         }
       ],
       "stepDiagram": true
@@ -427,28 +472,33 @@
       "q": {
         "en": "Which rule lets us move parentheses in $b(ac)=(ba)c$?",
         "ar": "ما القاعدة التي تسمح بنقل الأقواس في $b(ac)=(ba)c$؟",
-        "es": "¿Qué regla nos permite mover los paréntesis en $b(ac)=(ba)c$?"
+        "es": "¿Qué regla nos permite mover los paréntesis en $b(ac)=(ba)c$?",
+        "fr": "Quelle règle permet de déplacer les parenthèses dans $b(ac)=(ba)c$ ?"
       },
       "explain": {
         "en": "The factors keep their order while their grouping changes.",
         "ar": "يبقى ترتيب العوامل بينما يتغيّر تجميعها.",
-        "es": "Los factores mantienen su orden y solo cambia su agrupación."
+        "es": "Los factores mantienen su orden y solo cambia su agrupación.",
+        "fr": "Les facteurs gardent leur ordre, seul leur regroupement change."
       },
       "options": [
         {
           "en": "Associativity",
           "ar": "التجميعية",
-          "es": "Asociatividad"
+          "es": "Asociatividad",
+          "fr": "Associativité"
         },
         {
           "en": "Commutativity",
           "ar": "الإبدالية",
-          "es": "Conmutatividad"
+          "es": "Conmutatividad",
+          "fr": "Commutativité"
         },
         {
           "en": "Distributivity",
           "ar": "التوزيعية",
-          "es": "Distributividad"
+          "es": "Distributividad",
+          "fr": "Distributivité"
         }
       ],
       "answer": 0
@@ -458,13 +508,15 @@
       "q": {
         "en": "Give the additive inverse of 8 modulo 12 between 0 and 11.",
         "ar": "أعطِ المعكوس الجمعي للعدد ٨ بمقياس ١٢ بين ٠ و١١.",
-        "es": "Da el inverso aditivo de 8 módulo 12 entre 0 y 11."
+        "es": "Da el inverso aditivo de 8 módulo 12 entre 0 y 11.",
+        "fr": "Donnez l’opposé de 8 modulo 12, entre 0 et 11."
       },
       "answer": 4,
       "solution": {
         "en": "$8+4=12≡0$.",
         "ar": "$8+4=12≡0$.",
-        "es": "$8+4=12≡0$."
+        "es": "$8+4=12≡0$.",
+        "fr": "$8+4=12≡0$."
       },
       "tol": 0
     },
@@ -473,7 +525,8 @@
       "q": {
         "en": "In addition mod 10, what is the inverse of 3?",
         "ar": "في الجمع بمقياس ١٠، ما معكوس العدد ٣؟",
-        "es": "En la suma módulo 10, ¿cuál es el inverso de 3?"
+        "es": "En la suma módulo 10, ¿cuál es el inverso de 3?",
+        "fr": "Pour l’addition modulo 10, quel est l’inverse de 3 ?"
       },
       "options": [
         "7",
@@ -485,7 +538,8 @@
       "explain": {
         "en": "$3 + 7 = 10 ≡ 0$, the identity.",
         "ar": "$3 + 7 = 10 ≡ 0$، وهو العنصر المحايد.",
-        "es": "$3 + 7 = 10 ≡ 0$, el neutro."
+        "es": "$3 + 7 = 10 ≡ 0$, el neutro.",
+        "fr": "$3 + 7 = 10 ≡ 0$, l’élément neutre."
       }
     },
     {
@@ -493,14 +547,16 @@
       "q": {
         "en": "How many symmetries (rotations and reflections) does an equilateral triangle have?",
         "ar": "كم تماثلاً (دورانات وانعكاسات) للمثلث المتساوي الأضلاع؟",
-        "es": "¿Cuántas simetrías (rotaciones y reflexiones) tiene un triángulo equilátero?"
+        "es": "¿Cuántas simetrías (rotaciones y reflexiones) tiene un triángulo equilátero?",
+        "fr": "Combien de symétries (rotations et réflexions) un triangle équilatéral a-t-il ?"
       },
       "answer": 6,
       "tol": 0,
       "solution": {
         "en": "3 rotations (0°, 120°, 240°) and 3 reflections.",
         "ar": "٣ دورانات ($0°$ و $120°$ و $240°$) و٣ انعكاسات.",
-        "es": "3 rotaciones (0°, 120°, 240°) y 3 reflexiones."
+        "es": "3 rotaciones (0°, 120°, 240°) y 3 reflexiones.",
+        "fr": "3 rotations (0°, 120°, 240°) et 3 réflexions."
       }
     },
     {
@@ -509,17 +565,20 @@
         {
           "en": "A group: combine, identity, inverses, associativity.",
           "ar": "الزمرة: تركيب، وعنصر محايد، ومعكوسات، وتجميعية.",
-          "es": "Un grupo: combinar, neutro, inversos, asociatividad."
+          "es": "Un grupo: combinar, neutro, inversos, asociatividad.",
+          "fr": "Un groupe : combiner, élément neutre, inverses, associativité."
         },
         {
           "en": "Symmetries and modular arithmetic are groups.",
           "ar": "التماثلات والحساب المعياري زمر.",
-          "es": "Las simetrías y la aritmética modular son grupos."
+          "es": "Las simetrías y la aritmética modular son grupos.",
+          "fr": "Les symétries et l’arithmétique modulaire forment des groupes."
         },
         {
           "en": "Studying structure lets one theorem solve many problems.",
           "ar": "دراسة البنية تمكّن مبرهنة واحدة من حل مسائل كثيرة.",
-          "es": "Estudiar la estructura permite que un teorema resuelva muchos problemas."
+          "es": "Estudiar la estructura permite que un teorema resuelva muchos problemas.",
+          "fr": "Étudier la structure permet à un seul théorème de résoudre beaucoup de problèmes."
         }
       ]
     }
@@ -531,7 +590,8 @@
       "note": {
         "en": "definition, examples and history",
         "ar": "التعريف والأمثلة والتاريخ",
-        "es": "definición, ejemplos e historia"
+        "es": "definición, ejemplos e historia",
+        "fr": "définition, exemples et histoire"
       }
     },
     {
@@ -540,7 +600,8 @@
       "note": {
         "en": "intuitive articles on algebra and beyond",
         "ar": "مقالات حدسية في الجبر وما بعده",
-        "es": "artículos intuitivos sobre álgebra y más"
+        "es": "artículos intuitivos sobre álgebra y más",
+        "fr": "articles intuitifs sur l’algèbre et au-delà"
       }
     },
     {
@@ -549,7 +610,8 @@
       "note": {
         "en": "the origin of group theory",
         "ar": "نشأة نظرية الزمر",
-        "es": "el origen de la teoría de grupos"
+        "es": "el origen de la teoría de grupos",
+        "fr": "l’origine de la théorie des groupes"
       }
     },
     {
@@ -558,13 +620,15 @@
       "note": {
         "en": "modern abstract algebra",
         "ar": "الجبر المجرد الحديث",
-        "es": "álgebra abstracta moderna"
+        "es": "álgebra abstracta moderna",
+        "fr": "algèbre abstraite moderne"
       }
     }
   ],
   "definition": {
     "en": "Abstract algebra studies sets equipped with operations and the rules those operations obey. A group is one example of such a structure.",
     "ar": "الجبر المجرّد يدرس المجموعات المزوّدة بعمليات والقواعد التي تخضع لها هذه العمليات. والزمرة مثال على هذه البنى.",
-    "es": "El álgebra abstracta estudia conjuntos dotados de operaciones y las reglas que esas operaciones cumplen. Un grupo es un ejemplo de esas estructuras."
+    "es": "El álgebra abstracta estudia conjuntos dotados de operaciones y las reglas que esas operaciones cumplen. Un grupo es un ejemplo de esas estructuras.",
+    "fr": "L’algèbre abstraite étudie des ensembles munis d’opérations et les règles que ces opérations respectent. Un groupe est un exemple d’une telle structure."
   }
 }

@@ -13,28 +13,33 @@
   "title": {
     "en": "The bisection method",
     "ar": "طريقة التنصيف",
-    "es": "El método de bisección"
+    "es": "El método de bisección",
+    "fr": "La méthode de dichotomie"
   },
   "question": {
     "en": "How can a computer find the solution of an equation it cannot solve with algebra, just by halving an interval again and again?",
     "ar": "كيف يجد الحاسوب حل معادلة لا يستطيع حلها جبرياً، بمجرد تنصيف فترة مرة بعد مرة؟",
-    "es": "¿Cómo puede una computadora hallar la solución de una ecuación que no puede resolver con álgebra, con solo partir un intervalo por la mitad una y otra vez?"
+    "es": "¿Cómo puede una computadora hallar la solución de una ecuación que no puede resolver con álgebra, con solo partir un intervalo por la mitad una y otra vez?",
+    "fr": "Comment un ordinateur peut-il trouver la solution d’une équation qu’il ne sait pas résoudre par l’algèbre, simplement en divisant un intervalle par deux encore et encore ?"
   },
   "objectives": [
     {
       "en": "Use a sign change to know a root lies in an interval.",
       "ar": "استخدام تغيّر الإشارة لمعرفة أن جذراً يقع في فترة.",
-      "es": "Usar un cambio de signo para saber que hay una raíz en un intervalo."
+      "es": "Usar un cambio de signo para saber que hay una raíz en un intervalo.",
+      "fr": "Utiliser un changement de signe pour savoir qu’une racine se trouve dans un intervalle."
     },
     {
       "en": "Carry out bisection steps and track the shrinking interval.",
       "ar": "تنفيذ خطوات التنصيف وتتبّع الفترة المتقلصة.",
-      "es": "Realizar pasos de bisección y seguir el intervalo que se reduce."
+      "es": "Realizar pasos de bisección y seguir el intervalo que se reduce.",
+      "fr": "Effectuer des étapes de dichotomie et suivre l’intervalle qui rétrécit."
     },
     {
       "en": "Predict how many steps give a required accuracy.",
       "ar": "توقّع عدد الخطوات التي تعطي الدقة المطلوبة.",
-      "es": "Predecir cuántos pasos dan la precisión deseada."
+      "es": "Predecir cuántos pasos dan la precisión deseada.",
+      "fr": "Prévoir combien d’étapes donnent une précision voulue."
     }
   ],
   "blocks": [
@@ -43,7 +48,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -51,12 +57,14 @@
       "title": {
         "en": "The guessing game",
         "ar": "لعبة التخمين",
-        "es": "El juego de adivinar"
+        "es": "El juego de adivinar",
+        "fr": "Le jeu des devinettes"
       },
       "text": {
         "en": "A friend thinks of a whole number from 1 to 1000 and answers only \"higher\" or \"lower\". The smart strategy is to guess the **middle** every time: 500, then 250 or 750, and so on. Each answer throws away half of the possibilities.",
         "ar": "يفكّر صديقك في عدد صحيح من ١ إلى ١٠٠٠ ولا يجيب إلا بـ«أكبر» أو «أصغر». والاستراتيجية الذكية أن تخمّن **المنتصف** في كل مرة: ٥٠٠، ثم ٢٥٠ أو ٧٥٠، وهكذا. كل إجابة تستبعد نصف الاحتمالات.",
-        "es": "Una amiga piensa un número entero del 1 al 1000 y solo responde «mayor» o «menor». La estrategia inteligente es decir siempre el número **central**: 500, luego 250 o 750, y así sucesivamente. Cada respuesta descarta la mitad de las posibilidades."
+        "es": "Una amiga piensa un número entero del 1 al 1000 y solo responde «mayor» o «menor». La estrategia inteligente es decir siempre el número **central**: 500, luego 250 o 750, y así sucesivamente. Cada respuesta descarta la mitad de las posibilidades.",
+        "fr": "Quelqu’un pense à un nombre entier de 1 à 1000 et répond seulement « plus grand » ou « plus petit ». La stratégie astucieuse est de proposer chaque fois le **milieu** : 500, puis 250 ou 750, et ainsi de suite. Chaque réponse élimine la moitié des possibilités."
       }
     },
     {
@@ -68,7 +76,8 @@
           "label": {
             "en": "Possible numbers",
             "ar": "الأعداد الممكنة",
-            "es": "Números posibles"
+            "es": "Números posibles",
+            "fr": "Nombres possibles"
           },
           "value": "1–1000"
         },
@@ -77,7 +86,8 @@
           "label": {
             "en": "First guess",
             "ar": "التخمين الأول",
-            "es": "Primer intento"
+            "es": "Primer intento",
+            "fr": "Premier essai"
           },
           "value": "500"
         },
@@ -86,7 +96,8 @@
           "label": {
             "en": "Keep the indicated half",
             "ar": "أبقِ النصف الذي يشير إليه الجواب",
-            "es": "Quédate con la mitad indicada"
+            "es": "Quédate con la mitad indicada",
+            "fr": "Garder la moitié indiquée"
           },
           "value": ""
         }
@@ -94,7 +105,8 @@
       "caption": {
         "en": "Possible numbers (1–1000), First guess (500), Keep the indicated half.",
         "ar": "الأعداد الممكنة (1–1000)، التخمين الأول (500)، أبقِ النصف الذي يشير إليه الجواب.",
-        "es": "Números posibles (1–1000), Primer intento (500), Quédate con la mitad indicada."
+        "es": "Números posibles (1–1000), Primer intento (500), Quédate con la mitad indicada.",
+        "fr": "Nombres possibles (1–1000), premier essai (500), garder la moitié indiquée."
       }
     },
     {
@@ -107,7 +119,8 @@
         {
           "en": "Guesses",
           "ar": "التخمينات",
-          "es": "Intentos"
+          "es": "Intentos",
+          "fr": "Essais"
         },
         "0",
         "1",
@@ -121,7 +134,8 @@
           {
             "en": "Numbers still possible",
             "ar": "الأعداد الممكنة المتبقية",
-            "es": "Números aún posibles"
+            "es": "Números aún posibles",
+            "fr": "Nombres encore possibles"
           },
           "1000",
           "500",
@@ -134,7 +148,8 @@
       "caption": {
         "en": "Halving 10 times shrinks 1000 possibilities to about 1.",
         "ar": "التنصيف ١٠ مرات يقلّص ١٠٠٠ احتمال إلى نحو احتمال واحد.",
-        "es": "Partir por la mitad 10 veces reduce 1000 posibilidades a aproximadamente 1."
+        "es": "Partir por la mitad 10 veces reduce 1000 posibilidades a aproximadamente 1.",
+        "fr": "Diviser 10 fois par deux ramène 1000 possibilités à environ 1."
       }
     },
     {
@@ -142,7 +157,8 @@
       "text": {
         "en": "The **bisection method** plays the same game with an equation. To solve $x^2 − 2 = 0$ (that is, find $√2$), note that $f(1) = −1$ is negative and $f(2) = 2$ is positive. A smooth graph that goes from below to above the axis must cross it somewhere in between. Test the middle, keep the half where the sign changes, repeat.",
         "ar": "**طريقة التنصيف** تلعب اللعبة نفسها مع معادلة. لحل $x^2 − 2 = 0$ (أي إيجاد $√2$)، لاحظ أن $f(1) = −1$ سالب و $f(2) = 2$ موجب. والمنحنى المتصل الذي ينتقل من تحت المحور إلى فوقه لا بد أن يقطعه في مكان ما بينهما. اختبر المنتصف، واحتفظ بالنصف الذي تتغير فيه الإشارة، وكرّر.",
-        "es": "El **método de bisección** juega a lo mismo con una ecuación. Para resolver $x^2 − 2 = 0$ (es decir, hallar $√2$), observa que $f(1) = −1$ es negativo y $f(2) = 2$ es positivo. Una gráfica suave que pasa de debajo a encima del eje debe cortarlo en algún punto intermedio. Prueba el centro, quédate con la mitad donde cambia el signo y repite."
+        "es": "El **método de bisección** juega a lo mismo con una ecuación. Para resolver $x^2 − 2 = 0$ (es decir, hallar $√2$), observa que $f(1) = −1$ es negativo y $f(2) = 2$ es positivo. Una gráfica suave que pasa de debajo a encima del eje debe cortarlo en algún punto intermedio. Prueba el centro, quédate con la mitad donde cambia el signo y repite.",
+        "fr": "La **méthode de dichotomie** joue au même jeu avec une équation. Pour résoudre $x^2 − 2 = 0$ (c’est-à-dire trouver $√2$), remarquez que $f(1) = −1$ est négatif et $f(2) = 2$ positif. Une courbe continue qui passe d’au-dessous à au-dessus de l’axe le coupe forcément quelque part entre les deux. Testez le milieu, gardez la moitié où le signe change, recommencez."
       }
     },
     {
@@ -150,7 +166,8 @@
       "text": {
         "en": "Sign change on [a, b] → a root inside. Halve, keep the half with the sign change, repeat.",
         "ar": "تغيّر الإشارة على [a, b] ← جذر بينهما. نصّف، واحتفظ بالنصف الذي تتغير فيه الإشارة، وكرّر.",
-        "es": "Cambio de signo en [a, b] → hay una raíz dentro. Parte por la mitad, quédate con la mitad donde cambia el signo y repite."
+        "es": "Cambio de signo en [a, b] → hay una raíz dentro. Parte por la mitad, quédate con la mitad donde cambia el signo y repite.",
+        "fr": "Changement de signe sur [a, b] → une racine à l’intérieur. Divisez par deux, gardez la moitié où le signe change, recommencez."
       }
     },
     {
@@ -158,7 +175,8 @@
       "text": {
         "en": "If $f$ is continuous and $f(a)$, $f(b)$ have opposite signs, compute $m = [[a + b|2]]$. If $f(a)$ and $f(m)$ have opposite signs, the new interval is $[a, m]$; otherwise it is $[m, b]$. After $n$ steps the interval has width $[[b − a|2^n]]$.",
         "ar": "إذا كانت $f$ متصلة وكان $f(a)$ و $f(b)$ مختلفتين في الإشارة، احسب $m = [[a + b|2]]$. فإذا اختلفت إشارتا $f(a)$ و $f(m)$ تكون الفترة الجديدة $[a, m]$، وإلا فهي $[m, b]$. وبعد $n$ خطوة يصبح عرض الفترة $[[b − a|2^n]]$.",
-        "es": "Si $f$ es continua y $f(a)$, $f(b)$ tienen signos opuestos, calcula $m = [[a + b|2]]$. Si $f(a)$ y $f(m)$ tienen signos opuestos, el nuevo intervalo es $[a, m]$; si no, es $[m, b]$. Después de $n$ pasos, el intervalo tiene longitud $[[b − a|2^n]]$."
+        "es": "Si $f$ es continua y $f(a)$, $f(b)$ tienen signos opuestos, calcula $m = [[a + b|2]]$. Si $f(a)$ y $f(m)$ tienen signos opuestos, el nuevo intervalo es $[a, m]$; si no, es $[m, b]$. Después de $n$ pasos, el intervalo tiene longitud $[[b − a|2^n]]$.",
+        "fr": "Si $f$ est continue et si $f(a)$ et $f(b)$ sont de signes contraires, calculez $m = [[a + b|2]]$. Si $f(a)$ et $f(m)$ sont de signes contraires, le nouvel intervalle est $[a, m]$ ; sinon, c’est $[m, b]$. Après $n$ étapes, l’intervalle a pour largeur $[[b − a|2^n]]$."
       }
     },
     {
@@ -166,7 +184,8 @@
       "tex": {
         "en": "m = [[a + b|2]]        width after n steps = [[b − a|2ⁿ]]",
         "ar": "m = [[a + b|2]]        width after n steps = [[b − a|2ⁿ]]",
-        "es": "m = [[a + b|2]]        ancho tras n pasos = [[b − a|2ⁿ]]"
+        "es": "m = [[a + b|2]]        ancho tras n pasos = [[b − a|2ⁿ]]",
+        "fr": "m = [[a + b|2]]        largeur après n étapes = [[b − a|2ⁿ]]"
       }
     },
     {
@@ -207,7 +226,8 @@
       "caption": {
         "en": "The interval that must contain the root halves at every step.",
         "ar": "الفترة التي يجب أن تحتوي الجذر تنصّف في كل خطوة.",
-        "es": "El intervalo que debe contener la raíz se reduce a la mitad en cada paso."
+        "es": "El intervalo que debe contener la raíz se reduce a la mitad en cada paso.",
+        "fr": "L’intervalle qui contient forcément la racine est divisé par deux à chaque étape."
       }
     },
     {
@@ -215,7 +235,8 @@
       "text": {
         "en": "This is guaranteed by the **intermediate value theorem**: a continuous function cannot jump from negative to positive without passing through zero. Each step keeps a sign change, so the root is always trapped, and the trap shrinks by half every time. Slow, but it never fails.",
         "ar": "هذا مضمون بـ**مبرهنة القيمة الوسطى**: الدالة المتصلة لا يمكن أن تقفز من سالب إلى موجب دون أن تمر بالصفر. كل خطوة تحافظ على تغيّر الإشارة، فيبقى الجذر محاصراً دائماً، والمصيدة تصغر إلى النصف في كل مرة. بطيئة لكنها لا تفشل أبداً.",
-        "es": "Lo garantiza el **teorema del valor intermedio**: una función continua no puede saltar de negativa a positiva sin pasar por cero. Cada paso conserva un cambio de signo, así que la raíz siempre está atrapada, y la trampa se reduce a la mitad cada vez. Es lento, pero nunca falla."
+        "es": "Lo garantiza el **teorema del valor intermedio**: una función continua no puede saltar de negativa a positiva sin pasar por cero. Cada paso conserva un cambio de signo, así que la raíz siempre está atrapada, y la trampa se reduce a la mitad cada vez. Es lento, pero nunca falla.",
+        "fr": "C’est garanti par le **théorème des valeurs intermédiaires** : une fonction continue ne peut pas passer du négatif au positif sans s’annuler. Chaque étape conserve un changement de signe ; la racine est donc toujours piégée, et le piège rétrécit de moitié à chaque fois. C’est lent, mais cela n’échoue jamais."
       }
     },
     {
@@ -223,18 +244,21 @@
       "title": {
         "en": "How many steps for 3 decimal places?",
         "ar": "كم خطوة لثلاث منازل عشرية؟",
-        "es": "¿Cuántos pasos para 3 cifras decimales?"
+        "es": "¿Cuántos pasos para 3 cifras decimales?",
+        "fr": "Combien d’étapes pour 3 décimales ?"
       },
       "steps": [
         {
           "en": "Start with width 1 on [1, 2]. We need width below 0.001.",
           "ar": "نبدأ بعرض ١ على [1, 2]، ونحتاج إلى عرض أقل من 0.001.",
-          "es": "Empieza con longitud 1 en [1, 2]. Necesitamos una longitud menor que 0.001."
+          "es": "Empieza con longitud 1 en [1, 2]. Necesitamos una longitud menor que 0.001.",
+          "fr": "On part d’une largeur 1 sur [1, 2]. Il faut une largeur inférieure à 0.001."
         },
         {
           "en": "$[[1|2^n]] < 0.001$ means $2^n > 1000$, so $n = 10$ steps ($2^{10} = 1024$).",
           "ar": "$[[1|2^n]] < 0.001$ تعني $2^n > 1000$، إذن $n = 10$ خطوات ($2^{10} = 1024$).",
-          "es": "$[[1|2^n]] < 0.001$ significa $2^n > 1000$, así que $n = 10$ pasos ($2^{10} = 1024$)."
+          "es": "$[[1|2^n]] < 0.001$ significa $2^n > 1000$, así que $n = 10$ pasos ($2^{10} = 1024$).",
+          "fr": "$[[1|2^n]] < 0.001$ signifie $2^n > 1000$, donc $n = 10$ étapes ($2^{10} = 1024$)."
         }
       ],
       "stepDiagram": true
@@ -244,17 +268,20 @@
       "wrong": {
         "en": "Bisection works on any interval.",
         "ar": "التنصيف يعمل على أي فترة.",
-        "es": "La bisección funciona en cualquier intervalo."
+        "es": "La bisección funciona en cualquier intervalo.",
+        "fr": "La dichotomie marche sur n’importe quel intervalle."
       },
       "right": {
         "en": "It needs $f(a)$ and $f(b)$ with opposite signs (and a continuous $f$).",
         "ar": "يحتاج إلى أن تكون $f(a)$ و $f(b)$ مختلفتين في الإشارة (وأن تكون $f$ متصلة).",
-        "es": "Necesita que $f(a)$ y $f(b)$ tengan signos opuestos (y que $f$ sea continua)."
+        "es": "Necesita que $f(a)$ y $f(b)$ tengan signos opuestos (y que $f$ sea continua).",
+        "fr": "Il faut que $f(a)$ et $f(b)$ soient de signes contraires (et que $f$ soit continue)."
       },
       "why": {
         "en": "$f(x) = x^2 + 1$ on $[−1, 1]$ is positive at both ends and has no real root at all.",
         "ar": "الدالة $f(x) = x^2 + 1$ على $[−1, 1]$ موجبة عند الطرفين وليس لها جذر حقيقي أصلاً.",
-        "es": "$f(x) = x^2 + 1$ en $[−1, 1]$ es positiva en ambos extremos y no tiene ninguna raíz real."
+        "es": "$f(x) = x^2 + 1$ en $[−1, 1]$ es positiva en ambos extremos y no tiene ninguna raíz real.",
+        "fr": "$f(x) = x^2 + 1$ sur $[−1, 1]$ est positive aux deux extrémités et n’a aucune racine réelle."
       }
     },
     {
@@ -264,36 +291,42 @@
           "title": {
             "en": "Engineering",
             "ar": "الهندسة",
-            "es": "Ingeniería"
+            "es": "Ingeniería",
+            "fr": "Ingénierie"
           },
           "text": {
             "en": "Finding the load at which a beam starts to bend too much.",
             "ar": "إيجاد الحمل الذي يبدأ عنده عارض في الانحناء أكثر من اللازم.",
-            "es": "Hallar la carga con la que una viga empieza a doblarse demasiado."
+            "es": "Hallar la carga con la que una viga empieza a doblarse demasiado.",
+            "fr": "Trouver la charge à partir de laquelle une poutre fléchit trop."
           }
         },
         {
           "title": {
             "en": "Finance",
             "ar": "المال",
-            "es": "Finanzas"
+            "es": "Finanzas",
+            "fr": "Finance"
           },
           "text": {
             "en": "Finding the interest rate that makes an investment worth a target amount.",
             "ar": "إيجاد سعر الفائدة الذي يجعل استثماراً يبلغ قيمة مستهدفة.",
-            "es": "Hallar la tasa de interés que hace que una inversión alcance un importe objetivo."
+            "es": "Hallar la tasa de interés que hace que una inversión alcance un importe objetivo.",
+            "fr": "Trouver le taux d’intérêt pour qu’un placement atteigne un montant visé."
           }
         },
         {
           "title": {
             "en": "Debugging",
             "ar": "تتبّع الأخطاء",
-            "es": "Depuración de programas"
+            "es": "Depuración de programas",
+            "fr": "Débogage"
           },
           "text": {
             "en": "Programmers halve a list of changes to find the one that broke the code (\"git bisect\").",
             "ar": "ينصّف المبرمجون قائمة التعديلات لإيجاد التعديل الذي أفسد البرنامج («git bisect»).",
-            "es": "Los programadores dividen a la mitad una lista de cambios para encontrar el que rompió el código («git bisect»)."
+            "es": "Los programadores dividen a la mitad una lista de cambios para encontrar el que rompió el código («git bisect»).",
+            "fr": "Les programmeurs divisent par deux une liste de modifications pour trouver celle qui a cassé le code (« git bisect »)."
           }
         }
       ]
@@ -303,7 +336,8 @@
       "q": {
         "en": "$f(2) = −3$ and $f(4) = 5$. What is the next interval if $f(3) = 1$?",
         "ar": "$f(2) = −3$ و $f(4) = 5$. ما الفترة التالية إذا كان $f(3) = 1$؟",
-        "es": "$f(2) = −3$ y $f(4) = 5$. ¿Cuál es el siguiente intervalo si $f(3) = 1$?"
+        "es": "$f(2) = −3$ y $f(4) = 5$. ¿Cuál es el siguiente intervalo si $f(3) = 1$?",
+        "fr": "$f(2) = −3$ et $f(4) = 5$. Quel est l’intervalle suivant si $f(3) = 1$ ?"
       },
       "options": [
         "[2, 3]",
@@ -315,7 +349,8 @@
       "explain": {
         "en": "The sign changes between 2 (negative) and 3 (positive).",
         "ar": "الإشارة تتغير بين ٢ (سالب) و٣ (موجب).",
-        "es": "El signo cambia entre 2 (negativo) y 3 (positivo)."
+        "es": "El signo cambia entre 2 (negativo) y 3 (positivo).",
+        "fr": "Le signe change entre 2 (négatif) et 3 (positif)."
       }
     },
     {
@@ -323,14 +358,16 @@
       "q": {
         "en": "Starting with an interval of width 8, how wide is it after 5 bisection steps?",
         "ar": "بدءاً من فترة عرضها ٨، كم يصبح عرضها بعد ٥ خطوات تنصيف؟",
-        "es": "Si se empieza con un intervalo de longitud 8, ¿cuánto mide después de 5 pasos de bisección?"
+        "es": "Si se empieza con un intervalo de longitud 8, ¿cuánto mide después de 5 pasos de bisección?",
+        "fr": "En partant d’un intervalle de largeur 8, quelle est sa largeur après 5 étapes de dichotomie ?"
       },
       "answer": 0.25,
       "tol": 0.0001,
       "solution": {
         "en": "$[[8|2^5]] = [[8|32]] = 0.25$.",
         "ar": "$[[8|2^5]] = [[8|32]] = 0.25$.",
-        "es": "$[[8|2^5]] = [[8|32]] = 0.25$."
+        "es": "$[[8|2^5]] = [[8|32]] = 0.25$.",
+        "fr": "$[[8|2^5]] = [[8|32]] = 0.25$."
       }
     },
     {
@@ -338,14 +375,16 @@
       "q": {
         "en": "After identifying [2,3] as the sign-changing half, what point should bisection test next?",
         "ar": "بعد تحديد [2,3] نصف الفترة الذي تتغيّر فيه الإشارة، ما النقطة التالية التي نختبرها بالتنصيف؟",
-        "es": "Después de identificar [2,3] como la mitad donde cambia el signo, ¿qué punto debe probar ahora la bisección?"
+        "es": "Después de identificar [2,3] como la mitad donde cambia el signo, ¿qué punto debe probar ahora la bisección?",
+        "fr": "Après avoir retenu [2,3] comme la moitié où le signe change, quel point la dichotomie teste-t-elle ensuite ?"
       },
       "answer": 2.5,
       "tol": 0,
       "solution": {
         "en": "Use the midpoint $(2+3)/2=2.5$.",
         "ar": "استخدم نقطة المنتصف $(2+3)/2=2.5$.",
-        "es": "Usa el punto medio $(2+3)/2=2.5$."
+        "es": "Usa el punto medio $(2+3)/2=2.5$.",
+        "fr": "Prenez le milieu $(2+3)/2=2.5$."
       }
     },
     {
@@ -354,17 +393,20 @@
         {
           "en": "A sign change on a continuous graph traps a root.",
           "ar": "تغيّر الإشارة على منحنى متصل يحاصر جذراً.",
-          "es": "Un cambio de signo en una gráfica continua atrapa una raíz."
+          "es": "Un cambio de signo en una gráfica continua atrapa una raíz.",
+          "fr": "Un changement de signe sur une courbe continue piège une racine."
         },
         {
           "en": "Each step halves the interval: width $[[b − a|2^n]]$.",
           "ar": "كل خطوة تنصّف الفترة: العرض $[[b − a|2^n]]$.",
-          "es": "Cada paso reduce el intervalo a la mitad: longitud $[[b − a|2^n]]$."
+          "es": "Cada paso reduce el intervalo a la mitad: longitud $[[b − a|2^n]]$.",
+          "fr": "Chaque étape divise l’intervalle par deux : largeur $[[b − a|2^n]]$."
         },
         {
           "en": "Reliable but slow: about 3.3 steps per extra decimal digit.",
           "ar": "موثوقة لكنها بطيئة: نحو ٣٫٣ خطوات لكل منزلة عشرية إضافية.",
-          "es": "Fiable pero lento: unos 3.3 pasos por cada cifra decimal adicional."
+          "es": "Fiable pero lento: unos 3.3 pasos por cada cifra decimal adicional.",
+          "fr": "Fiable mais lente : environ 3.3 étapes par décimale supplémentaire."
         }
       ]
     }
@@ -376,7 +418,8 @@
       "note": {
         "en": "step through bisection on a graph",
         "ar": "تتبّع التنصيف خطوة بخطوة على منحنى",
-        "es": "recorre la bisección paso a paso en una gráfica"
+        "es": "recorre la bisección paso a paso en una gráfica",
+        "fr": "suivre la dichotomie pas à pas sur un graphique"
       }
     },
     {
@@ -385,7 +428,8 @@
       "note": {
         "en": "the intermediate value theorem behind bisection",
         "ar": "مبرهنة القيمة الوسطى التي يقوم عليها التنصيف",
-        "es": "el teorema del valor intermedio en que se basa la bisección"
+        "es": "el teorema del valor intermedio en que se basa la bisección",
+        "fr": "le théorème des valeurs intermédiaires derrière la dichotomie"
       }
     },
     {
@@ -394,13 +438,15 @@
       "note": {
         "en": "interactive calculus applets",
         "ar": "تطبيقات تفاعلية في التفاضل",
-        "es": "applets interactivos de cálculo"
+        "es": "applets interactivos de cálculo",
+        "fr": "applets interactives d’analyse"
       }
     }
   ],
   "definition": {
     "en": "Bisection approximates a root by repeatedly halving an interval for a continuous function and keeping the half whose endpoints have opposite signs, unless the midpoint is already a root.",
     "ar": "التنصيف يقرّب جذراً لدالة متصلة بتقسيم الفترة إلى نصفين مراراً والاحتفاظ بالنصف الذي تختلف فيه إشارتا الدالة عند الطرفين، إلا إذا كانت نقطة المنتصف جذراً بالفعل.",
-    "es": "La bisección aproxima una raíz de una función continua partiendo repetidamente un intervalo por la mitad y conservando la mitad cuyos extremos tienen signos opuestos, salvo que el punto medio ya sea una raíz."
+    "es": "La bisección aproxima una raíz de una función continua partiendo repetidamente un intervalo por la mitad y conservando la mitad cuyos extremos tienen signos opuestos, salvo que el punto medio ya sea una raíz.",
+    "fr": "La dichotomie approche une racine d’une fonction continue en divisant un intervalle par deux de façon répétée et en gardant la moitié dont les extrémités donnent des signes contraires, sauf si le milieu est déjà une racine."
   }
 }

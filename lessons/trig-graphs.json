@@ -14,28 +14,33 @@
   "title": {
     "en": "Graphs of sine, cosine and tangent",
     "ar": "منحنيات الجيب وجيب التمام والظل",
-    "es": "Gráficas de seno, coseno y tangente"
+    "es": "Gráficas de seno, coseno y tangente",
+    "fr": "Courbes du sinus, du cosinus et de la tangente"
   },
   "question": {
     "en": "What do the graphs of sin, cos and tan look like, and how do tides, Ferris wheels and sound waves follow them?",
     "ar": "كيف تبدو منحنيات الجيب وجيب التمام والظل؟ وكيف يتبعها المد والجزر والعجلة الدوّارة وموجات الصوت؟",
-    "es": "¿Cómo son las gráficas de sen, cos y tan, y cómo las siguen las mareas, las ruedas de la fortuna y las ondas sonoras?"
+    "es": "¿Cómo son las gráficas de sen, cos y tan, y cómo las siguen las mareas, las ruedas de la fortuna y las ondas sonoras?",
+    "fr": "À quoi ressemblent les courbes de sin, cos et tan, et comment les marées, les grandes roues et les ondes sonores les suivent-elles ?"
   },
   "objectives": [
     {
       "en": "Sketch $y = \\sin x$, $y = \\cos x$ and $y = \\tan x$ and describe their key features.",
       "ar": "رسم $y = \\sin x$ و $y = \\cos x$ و $y = \\tan x$ ووصف خصائصها الأساسية.",
-      "es": "Esbozar $y = \\sin x$, $y = \\cos x$ e $y = \\tan x$ y describir sus características principales."
+      "es": "Esbozar $y = \\sin x$, $y = \\cos x$ e $y = \\tan x$ y describir sus características principales.",
+      "fr": "Esquisser $y = \\sin x$, $y = \\cos x$ et $y = \\tan x$ et décrire leurs caractéristiques principales."
     },
     {
       "en": "Explain amplitude, period, phase shift and vertical shift in $y = A \\sin(B(x − C)) + D$.",
       "ar": "تفسير السعة والدور والإزاحة الأفقية والرأسية في $y = A \\sin(B(x − C)) + D$.",
-      "es": "Explicar la amplitud, el periodo, el desfase y el desplazamiento vertical en $y = A \\sin(B(x − C)) + D$."
+      "es": "Explicar la amplitud, el periodo, el desfase y el desplazamiento vertical en $y = A \\sin(B(x − C)) + D$.",
+      "fr": "Expliquer l’amplitude, la période, le déphasage et le décalage vertical dans $y = A \\sin(B(x − C)) + D$."
     },
     {
       "en": "Model real periodic situations with sine and cosine, and heights with tangent.",
       "ar": "نمذجة مواقف دورية حقيقية بالجيب وجيب التمام، والارتفاعات بالظل.",
-      "es": "Modelar situaciones periódicas reales con seno y coseno, y alturas con la tangente."
+      "es": "Modelar situaciones periódicas reales con seno y coseno, y alturas con la tangente.",
+      "fr": "Modéliser des situations périodiques réelles avec le sinus et le cosinus, et des hauteurs avec la tangente."
     }
   ],
   "blocks": [
@@ -44,7 +49,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -52,12 +58,14 @@
       "title": {
         "en": "Tides at a harbour",
         "ar": "المد والجزر في ميناء",
-        "es": "Mareas en un puerto"
+        "es": "Mareas en un puerto",
+        "fr": "Les marées dans un port"
       },
       "text": {
         "en": "At a harbour the water is 2 m deep on average. It rises to 3.5 m at high tide and falls to 0.5 m at low tide, about every 12 hours. Boats need to know when the water is deep enough. Plot the depth over a day and a smooth repeating wave appears: a **sine curve**.",
         "ar": "في ميناء يبلغ متوسط عمق الماء ٢ م، فيرتفع إلى ٣٫٥ م عند المد وينخفض إلى ٠٫٥ م عند الجزر، كل ١٢ ساعة تقريباً. وتحتاج القوارب إلى معرفة متى يكون الماء عميقاً بما يكفي. ارسم العمق على مدار يوم فتظهر موجة ملساء متكررة: **منحنى جيبي**.",
-        "es": "En un puerto, el agua tiene en promedio 2 m de profundidad. Sube a 3.5 m con la marea alta y baja a 0.5 m con la marea baja, aproximadamente cada 12 horas. Los barcos necesitan saber cuándo hay suficiente profundidad. Representa la profundidad a lo largo de un día y aparece una onda suave que se repite: una **curva senoidal**."
+        "es": "En un puerto, el agua tiene en promedio 2 m de profundidad. Sube a 3.5 m con la marea alta y baja a 0.5 m con la marea baja, aproximadamente cada 12 horas. Los barcos necesitan saber cuándo hay suficiente profundidad. Representa la profundidad a lo largo de un día y aparece una onda suave que se repite: una **curva senoidal**.",
+        "fr": "Dans un port, l’eau a en moyenne 2 m de profondeur. Elle monte à 3.5 m à marée haute et descend à 0.5 m à marée basse, environ toutes les 12 heures. Les bateaux doivent savoir quand il y a assez d’eau. Tracez la profondeur sur une journée : une onde lisse et répétée apparaît, une **sinusoïde**."
       }
     },
     {
@@ -69,7 +77,8 @@
           "label": {
             "en": "High tide",
             "ar": "المدّ",
-            "es": "Marea alta"
+            "es": "Marea alta",
+            "fr": "Marée haute"
           },
           "value": "3.5 m"
         },
@@ -78,7 +87,8 @@
           "label": {
             "en": "Low tide",
             "ar": "الجزر",
-            "es": "Marea baja"
+            "es": "Marea baja",
+            "fr": "Marée basse"
           },
           "value": "0.5 m"
         },
@@ -87,7 +97,8 @@
           "label": {
             "en": "Cycle repeats",
             "ar": "تتكرر الدورة",
-            "es": "El ciclo se repite"
+            "es": "El ciclo se repite",
+            "fr": "Le cycle se répète"
           },
           "value": "12 h"
         }
@@ -95,7 +106,8 @@
       "caption": {
         "en": "High tide (3.5 m), Low tide (0.5 m), Cycle repeats (12 h).",
         "ar": "المدّ (3.5 m)، الجزر (0.5 m)، تتكرر الدورة (12 h).",
-        "es": "Marea alta (3.5 m), Marea baja (0.5 m), El ciclo se repite (12 h)."
+        "es": "Marea alta (3.5 m), Marea baja (0.5 m), El ciclo se repite (12 h).",
+        "fr": "Marée haute (3.5 m), marée basse (0.5 m), le cycle se répète (12 h)."
       }
     },
     {
@@ -107,7 +119,8 @@
           "label": {
             "en": "0 h",
             "ar": "٠ س",
-            "es": "0 h"
+            "es": "0 h",
+            "fr": "0 h"
           },
           "value": 2
         },
@@ -115,7 +128,8 @@
           "label": {
             "en": "3 h",
             "ar": "٣ س",
-            "es": "3 h"
+            "es": "3 h",
+            "fr": "3 h"
           },
           "value": 3.5,
           "color": "#2563eb"
@@ -124,7 +138,8 @@
           "label": {
             "en": "6 h",
             "ar": "٦ س",
-            "es": "6 h"
+            "es": "6 h",
+            "fr": "6 h"
           },
           "value": 2
         },
@@ -132,7 +147,8 @@
           "label": {
             "en": "9 h",
             "ar": "٩ س",
-            "es": "9 h"
+            "es": "9 h",
+            "fr": "9 h"
           },
           "value": 0.5,
           "color": "#e11d48"
@@ -141,7 +157,8 @@
           "label": {
             "en": "12 h",
             "ar": "١٢ س",
-            "es": "12 h"
+            "es": "12 h",
+            "fr": "12 h"
           },
           "value": 2
         }
@@ -149,7 +166,8 @@
       "caption": {
         "en": "Water depth (m): high tide at 3 h, low tide at 9 h.",
         "ar": "عمق الماء (م): المد عند ٣ س، والجزر عند ٩ س.",
-        "es": "Profundidad del agua (m): marea alta a las 3 h, marea baja a las 9 h."
+        "es": "Profundidad del agua (m): marea alta a las 3 h, marea baja a las 9 h.",
+        "fr": "Profondeur de l’eau (m) : marée haute à 3 h, marée basse à 9 h."
       }
     },
     {
@@ -158,7 +176,8 @@
         {
           "en": "Time (h)",
           "ar": "الزمن (س)",
-          "es": "Tiempo (h)"
+          "es": "Tiempo (h)",
+          "fr": "Temps (h)"
         },
         "0",
         "3",
@@ -173,7 +192,8 @@
           {
             "en": "Depth (m)",
             "ar": "العمق (م)",
-            "es": "Profundidad (m)"
+            "es": "Profundidad (m)",
+            "fr": "Profondeur (m)"
           },
           "2",
           "3.5",
@@ -187,7 +207,8 @@
       "caption": {
         "en": "Up, down, up again: the pattern repeats every 12 hours.",
         "ar": "صعود ثم نزول ثم صعود: النمط يتكرر كل ١٢ ساعة.",
-        "es": "Sube, baja y vuelve a subir: el patrón se repite cada 12 horas."
+        "es": "Sube, baja y vuelve a subir: el patrón se repite cada 12 horas.",
+        "fr": "Monter, descendre, remonter : le motif se répète toutes les 12 heures."
       }
     },
     {
@@ -195,7 +216,8 @@
       "text": {
         "en": "The depth swings 1.5 m above and below the middle level of 2 m. In the language of graphs: **amplitude** 1.5, **midline** 2, **period** 12 hours. The model is $d = 2 + 1.5 \\sin(30t)$, with $t$ in hours and the angle in degrees ($30° × 12 = 360°$, one full cycle).",
         "ar": "يتأرجح العمق ١٫٥ م فوق المستوى الأوسط ٢ م وتحته. وبلغة المنحنيات: **السعة** ١٫٥، و**خط المنتصف** ٢، و**الدور** ١٢ ساعة. والنموذج هو $d = 2 + 1.5 \\sin(30t)$، حيث $t$ بالساعات والزاوية بالدرجات ($30° × 12 = 360°$، دورة كاملة).",
-        "es": "La profundidad oscila 1.5 m por encima y por debajo del nivel medio de 2 m. En el lenguaje de las gráficas: **amplitud** 1.5, **línea media** 2, **periodo** 12 horas. El modelo es $d = 2 + 1.5 \\sin(30t)$, con $t$ en horas y el ángulo en grados ($30° × 12 = 360°$, un ciclo completo)."
+        "es": "La profundidad oscila 1.5 m por encima y por debajo del nivel medio de 2 m. En el lenguaje de las gráficas: **amplitud** 1.5, **línea media** 2, **periodo** 12 horas. El modelo es $d = 2 + 1.5 \\sin(30t)$, con $t$ en horas y el ángulo en grados ($30° × 12 = 360°$, un ciclo completo).",
+        "fr": "La profondeur oscille de 1.5 m au-dessus et au-dessous du niveau moyen de 2 m. Dans le langage des courbes : **amplitude** 1.5, **ligne médiane** 2, **période** 12 heures. Le modèle est $d = 2 + 1.5 \\sin(30t)$, avec $t$ en heures et l’angle en degrés ($30° × 12 = 360°$, un cycle complet)."
       }
     },
     {
@@ -203,7 +225,8 @@
       "text": {
         "en": "Draw the graphs from the circle",
         "ar": "ارسم المنحنيات من الدائرة",
-        "es": "Dibuja las gráficas a partir de la circunferencia"
+        "es": "Dibuja las gráficas a partir de la circunferencia",
+        "fr": "Tracer les courbes à partir du cercle"
       }
     },
     {
@@ -211,7 +234,8 @@
       "text": {
         "en": "Press play and watch a point travel round the unit circle. Its **height** draws the sine graph, its **horizontal position** draws the cosine graph, and the point where its ray meets the vertical line $x = 1$ draws the tangent graph. Then change the sliders to stretch and shift the curve.",
         "ar": "اضغط تشغيل وراقب نقطة تدور على دائرة الوحدة. **ارتفاعها** يرسم منحنى الجيب، و**موضعها الأفقي** يرسم منحنى جيب التمام، ونقطة التقاء شعاعها بالمستقيم الرأسي $x = 1$ ترسم منحنى الظل. ثم غيّر المؤشرات لتمدّ المنحنى وتزيحه.",
-        "es": "Presiona reproducir y observa un punto que recorre la circunferencia unitaria. Su **altura** dibuja la gráfica del seno, su **posición horizontal** dibuja la del coseno y el punto donde su semirrecta corta la recta vertical $x = 1$ dibuja la de la tangente. Luego mueve los controles para estirar y desplazar la curva."
+        "es": "Presiona reproducir y observa un punto que recorre la circunferencia unitaria. Su **altura** dibuja la gráfica del seno, su **posición horizontal** dibuja la del coseno y el punto donde su semirrecta corta la recta vertical $x = 1$ dibuja la de la tangente. Luego mueve los controles para estirar y desplazar la curva.",
+        "fr": "Lancez l’animation et regardez un point parcourir le cercle trigonométrique. Sa **hauteur** trace la courbe du sinus, sa **position horizontale** celle du cosinus, et le point où son rayon prolongé rencontre la droite verticale $x = 1$ celle de la tangente. Changez ensuite les curseurs pour étirer et décaler la courbe."
       }
     },
     {
@@ -224,7 +248,8 @@
         {
           "en": "Feature",
           "ar": "الخاصية",
-          "es": "Característica"
+          "es": "Característica",
+          "fr": "Caractéristique"
         },
         "y = sin x",
         "y = cos x",
@@ -235,7 +260,8 @@
           {
             "en": "Starts at x = 0",
             "ar": "البداية عند x = 0",
-            "es": "Empieza en x = 0"
+            "es": "Empieza en x = 0",
+            "fr": "Part, en x = 0, de"
           },
           "0",
           "1",
@@ -245,29 +271,34 @@
           {
             "en": "Range",
             "ar": "المدى",
-            "es": "Rango"
+            "es": "Rango",
+            "fr": "Étendue"
           },
           {
             "en": "−1 to 1",
             "ar": "من −١ إلى ١",
-            "es": "De −1 a 1"
+            "es": "De −1 a 1",
+            "fr": "−1 à 1"
           },
           {
             "en": "−1 to 1",
             "ar": "من −١ إلى ١",
-            "es": "De −1 a 1"
+            "es": "De −1 a 1",
+            "fr": "−1 à 1"
           },
           {
             "en": "all real numbers",
             "ar": "كل الأعداد الحقيقية",
-            "es": "todos los números reales"
+            "es": "todos los números reales",
+            "fr": "tous les nombres réels"
           }
         ],
         [
           {
             "en": "Period",
             "ar": "الدور",
-            "es": "Período"
+            "es": "Período",
+            "fr": "Période"
           },
           "360°",
           "360°",
@@ -277,7 +308,8 @@
           {
             "en": "Zeros",
             "ar": "الأصفار",
-            "es": "Ceros"
+            "es": "Ceros",
+            "fr": "Zéros"
           },
           "0°, 180°, 360°",
           "90°, 270°",
@@ -287,17 +319,20 @@
           {
             "en": "Asymptotes",
             "ar": "خطوط التقارب",
-            "es": "Asíntotas"
+            "es": "Asíntotas",
+            "fr": "Asymptotes"
           },
           {
             "en": "none",
             "ar": "لا يوجد",
-            "es": "ninguna"
+            "es": "ninguna",
+            "fr": "aucune"
           },
           {
             "en": "none",
             "ar": "لا يوجد",
-            "es": "ninguna"
+            "es": "ninguna",
+            "fr": "aucune"
           },
           "90°, 270°, …"
         ]
@@ -305,7 +340,8 @@
       "caption": {
         "en": "Cosine is the sine graph shifted 90° to the left.",
         "ar": "منحنى جيب التمام هو منحنى الجيب مُزاحاً 90° إلى اليسار.",
-        "es": "El coseno es la gráfica del seno desplazada 90° a la izquierda."
+        "es": "El coseno es la gráfica del seno desplazada 90° a la izquierda.",
+        "fr": "La courbe du cosinus est celle du sinus décalée de 90° vers la gauche."
       }
     },
     {
@@ -313,7 +349,8 @@
       "text": {
         "en": "In $y = A \\sin(B(x − C)) + D$: $A$ stretches up and down, $B$ squeezes the waves, $C$ slides sideways, $D$ lifts the midline.",
         "ar": "في $y = A \\sin(B(x − C)) + D$: يمدّ $A$ المنحنى رأسياً، ويضغط $B$ الموجات، ويزيحه $C$ أفقياً، ويرفع $D$ خط المنتصف.",
-        "es": "En $y = A \\sin(B(x − C)) + D$: $A$ estira hacia arriba y hacia abajo, $B$ comprime las ondas, $C$ desliza hacia los lados y $D$ sube la línea media."
+        "es": "En $y = A \\sin(B(x − C)) + D$: $A$ estira hacia arriba y hacia abajo, $B$ comprime las ondas, $C$ desliza hacia los lados y $D$ sube la línea media.",
+        "fr": "Dans $y = A \\sin(B(x − C)) + D$ : $A$ étire verticalement, $B$ resserre les ondes, $C$ décale horizontalement, $D$ élève la ligne médiane."
       }
     },
     {
@@ -321,7 +358,8 @@
       "text": {
         "en": "For $y = A \\sin(B(x − C)) + D$ (and the same with cos): **amplitude** $= |A|$, **period** $= [[360°|B]]$ (or $[[2π|B]]$ in radians), **phase shift** $= C$, **midline** $y = D$. For $y = \\tan(Bx)$ the period is $[[180°|B]]$ and there are vertical asymptotes where $\\cos(Bx) = 0$.",
         "ar": "في $y = A \\sin(B(x − C)) + D$ (وكذلك مع جيب التمام): **السعة** $= |A|$، و**الدور** $= [[360°|B]]$ (أو $[[2π|B]]$ بالراديان)، و**الإزاحة الأفقية** $= C$، و**خط المنتصف** $y = D$. وفي $y = \\tan(Bx)$ يكون الدور $[[180°|B]]$، وتوجد خطوط تقارب رأسية حيث $\\cos(Bx) = 0$.",
-        "es": "Para $y = A \\sin(B(x − C)) + D$ (y lo mismo con cos): **amplitud** $= |A|$, **periodo** $= [[360°|B]]$ (o $[[2π|B]]$ en radianes), **desfase** $= C$, **línea media** $y = D$. Para $y = \\tan(Bx)$ el periodo es $[[180°|B]]$ y hay asíntotas verticales donde $\\cos(Bx) = 0$."
+        "es": "Para $y = A \\sin(B(x − C)) + D$ (y lo mismo con cos): **amplitud** $= |A|$, **periodo** $= [[360°|B]]$ (o $[[2π|B]]$ en radianes), **desfase** $= C$, **línea media** $y = D$. Para $y = \\tan(Bx)$ el periodo es $[[180°|B]]$ y hay asíntotas verticales donde $\\cos(Bx) = 0$.",
+        "fr": "Pour $y = A \\sin(B(x − C)) + D$ (et de même avec cos), quand $B > 0$ : **amplitude** $= |A|$, **période** $= [[360°|B]]$ (ou $[[2π|B]]$ en radians), **déphasage** $= C$, **ligne médiane** $y = D$. Pour $y = \\tan(Bx)$, la période est $[[180°|B]]$ et il y a des asymptotes verticales là où $\\cos(Bx) = 0$."
       }
     },
     {
@@ -329,7 +367,8 @@
       "tex": {
         "en": "y = A sin(B(x − C)) + D        amplitude = |A|        period = [[360°|B]]",
         "ar": "y = A sin(B(x − C)) + D        amplitude = |A|        period = [[360°|B]]",
-        "es": "y = A sen(B(x − C)) + D        amplitud = |A|        período = [[360°|B]]"
+        "es": "y = A sen(B(x − C)) + D        amplitud = |A|        período = [[360°|B]]",
+        "fr": "y = A sin(B(x − C)) + D        amplitude = |A|        période = [[360°|B]]"
       }
     },
     {
@@ -337,7 +376,8 @@
       "text": {
         "en": "Sine and cosine are coordinates of a point going round a circle, so they repeat after every full turn (360°) and never go beyond 1 or −1. Tangent is $[[\\sin|\\cos]]$: when cos is 0 (at 90°, 270°, …) we would divide by zero, so the graph shoots up to infinity and the curve breaks into separate pieces. Because $\\tan(x + 180°) = \\tan x$, its period is only 180°.",
         "ar": "الجيب وجيب التمام إحداثيا نقطة تدور على دائرة، لذا يتكرران بعد كل دورة كاملة (360°) ولا يتجاوزان ١ أو −١ أبداً. أما الظل فهو $[[\\sin|\\cos]]$: وعندما يكون جيب التمام صفراً (عند 90° و270° …) نقسم على صفر، فيرتفع المنحنى إلى ما لا نهاية وينقسم إلى أجزاء منفصلة. ولأن $\\tan(x + 180°) = \\tan x$ فدوره 180° فقط.",
-        "es": "El seno y el coseno son coordenadas de un punto que da vueltas en una circunferencia, así que se repiten tras cada vuelta completa (360°) y nunca pasan de 1 ni de −1. La tangente es $[[\\sin|\\cos]]$: cuando cos es 0 (en 90°, 270°, …) dividiríamos entre cero, así que la gráfica se dispara hacia el infinito y la curva se rompe en partes separadas. Como $\\tan(x + 180°) = \\tan x$, su periodo es de solo 180°."
+        "es": "El seno y el coseno son coordenadas de un punto que da vueltas en una circunferencia, así que se repiten tras cada vuelta completa (360°) y nunca pasan de 1 ni de −1. La tangente es $[[\\sin|\\cos]]$: cuando cos es 0 (en 90°, 270°, …) dividiríamos entre cero, así que la gráfica se dispara hacia el infinito y la curva se rompe en partes separadas. Como $\\tan(x + 180°) = \\tan x$, su periodo es de solo 180°.",
+        "fr": "Le sinus et le cosinus sont les coordonnées d’un point qui parcourt un cercle : ils se répètent donc après chaque tour complet (360°) et ne dépassent jamais 1 ni −1. La tangente est $[[\\sin|\\cos]]$ : quand cos vaut 0 (à 90°, 270°, …), il faudrait diviser par zéro ; la courbe file donc vers l’infini et se casse en morceaux séparés. Comme $\\tan(x + 180°) = \\tan x$, sa période n’est que de 180°."
       }
     },
     {
@@ -345,23 +385,27 @@
       "title": {
         "en": "Read the features of $y = 3 \\sin(2x) + 1$",
         "ar": "اقرأ خصائص $y = 3 \\sin(2x) + 1$",
-        "es": "Lee las características de $y = 3 \\sin(2x) + 1$"
+        "es": "Lee las características de $y = 3 \\sin(2x) + 1$",
+        "fr": "Lire les caractéristiques de $y = 3 \\sin(2x) + 1$"
       },
       "steps": [
         {
           "en": "Amplitude 3, midline $y = 1$.",
           "ar": "السعة ٣، وخط المنتصف $y = 1$.",
-          "es": "Amplitud 3, línea media $y = 1$."
+          "es": "Amplitud 3, línea media $y = 1$.",
+          "fr": "Amplitude 3, ligne médiane $y = 1$."
         },
         {
           "en": "Period $[[360°|2]] = 180°$: two full waves in 360°.",
           "ar": "الدور $[[360°|2]] = 180°$: موجتان كاملتان في 360°.",
-          "es": "Periodo $[[360°|2]] = 180°$: dos ondas completas en 360°."
+          "es": "Periodo $[[360°|2]] = 180°$: dos ondas completas en 360°.",
+          "fr": "Période $[[360°|2]] = 180°$ : deux ondes complètes en 360°."
         },
         {
           "en": "Maximum $1 + 3 = 4$, minimum $1 − 3 = −2$.",
           "ar": "القيمة العظمى $1 + 3 = 4$، والصغرى $1 − 3 = −2$.",
-          "es": "Máximo $1 + 3 = 4$, mínimo $1 − 3 = −2$."
+          "es": "Máximo $1 + 3 = 4$, mínimo $1 − 3 = −2$.",
+          "fr": "Maximum $1 + 3 = 4$, minimum $1 − 3 = −2$."
         }
       ],
       "stepDiagram": true
@@ -371,7 +415,8 @@
       "text": {
         "en": "Applications",
         "ar": "تطبيقات",
-        "es": "Aplicaciones"
+        "es": "Aplicaciones",
+        "fr": "Applications"
       }
     },
     {
@@ -379,23 +424,27 @@
       "title": {
         "en": "A Ferris wheel",
         "ar": "العجلة الدوّارة",
-        "es": "Una noria"
+        "es": "Una noria",
+        "fr": "Une grande roue"
       },
       "steps": [
         {
           "en": "Radius 10 m, centre 12 m high, one turn every 8 minutes, starting at the bottom.",
           "ar": "نصف القطر ١٠ م، والمركز على ارتفاع ١٢ م، ودورة كل ٨ دقائق، والبداية من القاع.",
-          "es": "Radio de 10 m, centro a 12 m de altura, una vuelta cada 8 minutos, empezando abajo."
+          "es": "Radio de 10 m, centro a 12 m de altura, una vuelta cada 8 minutos, empezando abajo.",
+          "fr": "Rayon 10 m, centre à 12 m de haut, un tour toutes les 8 minutes, départ en bas."
         },
         {
           "en": "Height $h = 12 − 10 \\cos(45t)$, $t$ in minutes ($45° × 8 = 360°$).",
           "ar": "الارتفاع $h = 12 − 10 \\cos(45t)$، حيث $t$ بالدقائق ($45° × 8 = 360°$).",
-          "es": "Altura $h = 12 − 10 \\cos(45t)$, $t$ en minutos ($45° × 8 = 360°$)."
+          "es": "Altura $h = 12 − 10 \\cos(45t)$, $t$ en minutos ($45° × 8 = 360°$).",
+          "fr": "Hauteur $h = 12 − 10 \\cos(45t)$, $t$ en minutes ($45° × 8 = 360°$)."
         },
         {
           "en": "At $t = 4$: $h = 12 − 10 \\cos 180° = 22$ m, the top.",
           "ar": "عند $t = 4$: $h = 12 − 10 \\cos 180° = 22$ م، أي القمة.",
-          "es": "En $t = 4$: $h = 12 − 10 \\cos 180° = 22$ m, el punto más alto."
+          "es": "En $t = 4$: $h = 12 − 10 \\cos 180° = 22$ m, el punto más alto.",
+          "fr": "À $t = 4$ : $h = 12 − 10 \\cos 180° = 22$ m, le sommet."
         }
       ],
       "stepDiagram": true
@@ -409,7 +458,8 @@
           "label": {
             "en": "Dec",
             "ar": "ديسمبر",
-            "es": "Dic"
+            "es": "Dic",
+            "fr": "déc."
           },
           "value": 8,
           "color": "#2563eb"
@@ -418,7 +468,8 @@
           "label": {
             "en": "Mar",
             "ar": "مارس",
-            "es": "Mar"
+            "es": "Mar",
+            "fr": "mars"
           },
           "value": 12
         },
@@ -426,7 +477,8 @@
           "label": {
             "en": "Jun",
             "ar": "يونيو",
-            "es": "Jun"
+            "es": "Jun",
+            "fr": "juin"
           },
           "value": 16.5,
           "color": "#f59e0b"
@@ -435,7 +487,8 @@
           "label": {
             "en": "Sep",
             "ar": "سبتمبر",
-            "es": "Sep"
+            "es": "Sep",
+            "fr": "sept."
           },
           "value": 12
         },
@@ -443,7 +496,8 @@
           "label": {
             "en": "Dec",
             "ar": "ديسمبر",
-            "es": "Dic"
+            "es": "Dic",
+            "fr": "déc."
           },
           "value": 8,
           "color": "#2563eb"
@@ -452,7 +506,8 @@
       "caption": {
         "en": "Hours of daylight in a city about 50° north (approximate): a sine wave with a period of one year. Near the equator the amplitude is much smaller.",
         "ar": "ساعات النهار في مدينة على خط عرض نحو 50° شمالاً (تقريباً): موجة جيبية دورها سنة. وقرب خط الاستواء تكون السعة أصغر بكثير.",
-        "es": "Horas de luz en una ciudad a unos 50° norte (aproximadas): una onda senoidal con periodo de un año. Cerca del ecuador la amplitud es mucho menor."
+        "es": "Horas de luz en una ciudad a unos 50° norte (aproximadas): una onda senoidal con periodo de un año. Cerca del ecuador la amplitud es mucho menor.",
+        "fr": "Heures de jour dans une ville à environ 50° nord (valeurs approchées) : une sinusoïde de période un an. Près de l’équateur, l’amplitude est bien plus petite."
       }
     },
     {
@@ -460,18 +515,21 @@
       "title": {
         "en": "A musical note",
         "ar": "نغمة موسيقية",
-        "es": "Una nota musical"
+        "es": "Una nota musical",
+        "fr": "Une note de musique"
       },
       "steps": [
         {
           "en": "The note A vibrates 440 times per second: $y = \\sin(360° × 440t)$.",
           "ar": "النغمة «لا» تهتز ٤٤٠ مرة في الثانية: $y = \\sin(360° × 440t)$.",
-          "es": "La nota la vibra 440 veces por segundo: $y = \\sin(360° × 440t)$."
+          "es": "La nota la vibra 440 veces por segundo: $y = \\sin(360° × 440t)$.",
+          "fr": "La note la vibre 440 fois par seconde : $y = \\sin(360° × 440t)$."
         },
         {
           "en": "Period $[[1|440]]$ s ≈ 2.3 ms. A louder note has a bigger amplitude, a higher note a shorter period.",
           "ar": "الدور $[[1|440]]$ ثانية ≈ ٢٫٣ ملّي ثانية. النغمة الأعلى صوتاً سعتها أكبر، والأعلى حدةً دورها أقصر.",
-          "es": "Periodo $[[1|440]]$ s ≈ 2.3 ms. Una nota más fuerte tiene mayor amplitud; una más aguda, un periodo más corto."
+          "es": "Periodo $[[1|440]]$ s ≈ 2.3 ms. Una nota más fuerte tiene mayor amplitud; una más aguda, un periodo más corto.",
+          "fr": "Période $[[1|440]]$ s ≈ 2.3 ms. Une note plus forte a une plus grande amplitude, une note plus aiguë une période plus courte."
         }
       ],
       "stepDiagram": true
@@ -481,18 +539,21 @@
       "title": {
         "en": "Tangent: how tall is the building?",
         "ar": "الظل: ما ارتفاع المبنى؟",
-        "es": "Tangente: ¿qué altura tiene el edificio?"
+        "es": "Tangente: ¿qué altura tiene el edificio?",
+        "fr": "La tangente : quelle est la hauteur du bâtiment ?"
       },
       "steps": [
         {
           "en": "Standing 50 m from a building, the angle up to the top is 60°.",
           "ar": "تقف على بعد ٥٠ م من مبنى، والزاوية إلى قمته 60°.",
-          "es": "A 50 m de un edificio, el ángulo hasta lo más alto es de 60°."
+          "es": "A 50 m de un edificio, el ángulo hasta lo más alto es de 60°.",
+          "fr": "À 50 m d’un bâtiment, l’angle vers son sommet est de 60°."
         },
         {
           "en": "$h = 50 × \\tan 60° ≈ 50 × 1.732 ≈ 86.6$ m.",
           "ar": "$h = 50 × \\tan 60° ≈ 50 × 1.732 ≈ 86.6$ م.",
-          "es": "$h = 50 × \\tan 60° ≈ 50 × 1.732 ≈ 86.6$ m."
+          "es": "$h = 50 × \\tan 60° ≈ 50 × 1.732 ≈ 86.6$ m.",
+          "fr": "$h = 50 × \\tan 60° ≈ 50 × 1.732 ≈ 86.6$ m."
         }
       ]
     },
@@ -526,7 +587,8 @@
       "caption": {
         "en": "Height seen at different angles from 50 m away: $50 \\tan θ$ grows slowly, then explodes near 90°, just like the tangent graph.",
         "ar": "الارتفاع المرئي بزوايا مختلفة من مسافة ٥٠ م: $50 \\tan θ$ يزداد ببطء ثم ينفجر قرب 90°، تماماً مثل منحنى الظل.",
-        "es": "Altura vista con distintos ángulos a 50 m de distancia: $50 \\tan θ$ crece despacio y luego se dispara cerca de 90°, igual que la gráfica de la tangente."
+        "es": "Altura vista con distintos ángulos a 50 m de distancia: $50 \\tan θ$ crece despacio y luego se dispara cerca de 90°, igual que la gráfica de la tangente.",
+        "fr": "Hauteur vue sous différents angles à 50 m : $50 \\tan θ$ augmente lentement, puis explose près de 90°, exactement comme la courbe de la tangente."
       }
     },
     {
@@ -534,17 +596,20 @@
       "wrong": {
         "en": "The period of $y = \\sin(2x)$ is 720°.",
         "ar": "دور $y = \\sin(2x)$ يساوي 720°.",
-        "es": "El periodo de $y = \\sin(2x)$ es 720°."
+        "es": "El periodo de $y = \\sin(2x)$ es 720°.",
+        "fr": "La période de $y = \\sin(2x)$ est 720°."
       },
       "right": {
         "en": "It is $[[360°|2]] = 180°$: the waves are squeezed, not stretched.",
         "ar": "إنه $[[360°|2]] = 180°$: الموجات تنضغط ولا تتمدد.",
-        "es": "Es $[[360°|2]] = 180°$: las ondas se comprimen, no se estiran."
+        "es": "Es $[[360°|2]] = 180°$: las ondas se comprimen, no se estiran.",
+        "fr": "C’est $[[360°|2]] = 180°$ : les ondes sont resserrées, pas étirées."
       },
       "why": {
         "en": "$2x$ reaches 360° when $x$ is only 180°, so one full wave fits into 180°.",
         "ar": "$2x$ يبلغ 360° عندما تكون $x$ مساوية 180° فقط، لذا تتسع موجة كاملة في 180°.",
-        "es": "$2x$ llega a 360° cuando $x$ es solo 180°, así que una onda completa cabe en 180°."
+        "es": "$2x$ llega a 360° cuando $x$ es solo 180°, así que una onda completa cabe en 180°.",
+        "fr": "$2x$ atteint 360° quand $x$ n’est qu’à 180° : une onde complète tient donc dans 180°."
       }
     },
     {
@@ -552,17 +617,20 @@
       "wrong": {
         "en": "tan 90° is a very large number.",
         "ar": "ظل 90° عدد كبير جداً.",
-        "es": "tan 90° es un número muy grande."
+        "es": "tan 90° es un número muy grande.",
+        "fr": "tan 90° est un très grand nombre."
       },
       "right": {
         "en": "tan 90° is undefined: the graph has a vertical asymptote there.",
         "ar": "ظل 90° غير معرّف: للمنحنى خط تقارب رأسي هناك.",
-        "es": "tan 90° no está definida: la gráfica tiene ahí una asíntota vertical."
+        "es": "tan 90° no está definida: la gráfica tiene ahí una asíntota vertical.",
+        "fr": "tan 90° n’est pas définie : la courbe y a une asymptote verticale."
       },
       "why": {
         "en": "$\\cos 90° = 0$, and you cannot divide by zero.",
         "ar": "$\\cos 90° = 0$، ولا يمكن القسمة على صفر.",
-        "es": "$\\cos 90° = 0$, y no se puede dividir entre cero."
+        "es": "$\\cos 90° = 0$, y no se puede dividir entre cero.",
+        "fr": "$\\cos 90° = 0$, et l’on ne peut pas diviser par zéro."
       }
     },
     {
@@ -572,36 +640,42 @@
           "title": {
             "en": "Electricity",
             "ar": "الكهرباء",
-            "es": "Electricidad"
+            "es": "Electricidad",
+            "fr": "Électricité"
           },
           "text": {
             "en": "Mains voltage is a sine wave with a period of 1/50 or 1/60 of a second.",
             "ar": "جهد الكهرباء المنزلية موجة جيبية دورها ١/٥٠ أو ١/٦٠ من الثانية.",
-            "es": "El voltaje de la red eléctrica es una onda senoidal con periodo de 1/50 o 1/60 de segundo."
+            "es": "El voltaje de la red eléctrica es una onda senoidal con periodo de 1/50 o 1/60 de segundo.",
+            "fr": "La tension du secteur est une sinusoïde de période 1/50 ou 1/60 de seconde."
           }
         },
         {
           "title": {
             "en": "Biology and health",
             "ar": "الأحياء والصحة",
-            "es": "Biología y salud"
+            "es": "Biología y salud",
+            "fr": "Biologie et santé"
           },
           "text": {
             "en": "Breathing, heartbeats and daily body temperature follow roughly periodic patterns.",
             "ar": "التنفس ونبضات القلب ودرجة حرارة الجسم اليومية تتبع أنماطاً دورية تقريباً.",
-            "es": "La respiración, los latidos y la temperatura corporal diaria siguen patrones aproximadamente periódicos."
+            "es": "La respiración, los latidos y la temperatura corporal diaria siguen patrones aproximadamente periódicos.",
+            "fr": "La respiration, le cœur et la température du corps au cours de la journée suivent des rythmes à peu près périodiques."
           }
         },
         {
           "title": {
             "en": "Engineering",
             "ar": "الهندسة",
-            "es": "Ingeniería"
+            "es": "Ingeniería",
+            "fr": "Ingénierie"
           },
           "text": {
             "en": "Vibrations of bridges and buildings are analysed with sine and cosine.",
             "ar": "تُحلَّل اهتزازات الجسور والمباني بالجيب وجيب التمام.",
-            "es": "Las vibraciones de puentes y edificios se analizan con seno y coseno."
+            "es": "Las vibraciones de puentes y edificios se analizan con seno y coseno.",
+            "fr": "On analyse les vibrations des ponts et des bâtiments avec le sinus et le cosinus."
           }
         }
       ]
@@ -611,35 +685,41 @@
       "q": {
         "en": "What is the amplitude and period of $y = 4 \\cos(3x)$?",
         "ar": "ما سعة $y = 4 \\cos(3x)$ ودورها؟",
-        "es": "¿Cuáles son la amplitud y el periodo de $y = 4 \\cos(3x)$?"
+        "es": "¿Cuáles son la amplitud y el periodo de $y = 4 \\cos(3x)$?",
+        "fr": "Quelles sont l’amplitude et la période de $y = 4 \\cos(3x)$ ?"
       },
       "options": [
         {
           "en": "4 and 120°",
           "ar": "٤ و120°",
-          "es": "4 y 120°"
+          "es": "4 y 120°",
+          "fr": "4 et 120°"
         },
         {
           "en": "3 and 120°",
           "ar": "٣ و120°",
-          "es": "3 y 120°"
+          "es": "3 y 120°",
+          "fr": "3 et 120°"
         },
         {
           "en": "4 and 1080°",
           "ar": "٤ و1080°",
-          "es": "4 y 1080°"
+          "es": "4 y 1080°",
+          "fr": "4 et 1080°"
         },
         {
           "en": "12 and 360°",
           "ar": "١٢ و360°",
-          "es": "12 y 360°"
+          "es": "12 y 360°",
+          "fr": "12 et 360°"
         }
       ],
       "answer": 0,
       "explain": {
         "en": "Amplitude $|A| = 4$; period $[[360°|3]] = 120°$.",
         "ar": "السعة $|A| = 4$، والدور $[[360°|3]] = 120°$.",
-        "es": "Amplitud $|A| = 4$; periodo $[[360°|3]] = 120°$."
+        "es": "Amplitud $|A| = 4$; periodo $[[360°|3]] = 120°$.",
+        "fr": "Amplitude $|A| = 4$ ; période $[[360°|3]] = 120°$."
       }
     },
     {
@@ -647,14 +727,16 @@
       "q": {
         "en": "The tide model is $d = 2 + 1.5 \\sin(30t)$. What is the greatest depth (m)?",
         "ar": "نموذج المد هو $d = 2 + 1.5 \\sin(30t)$. ما أكبر عمق (م)؟",
-        "es": "El modelo de la marea es $d = 2 + 1.5 \\sin(30t)$. ¿Cuál es la mayor profundidad (m)?"
+        "es": "El modelo de la marea es $d = 2 + 1.5 \\sin(30t)$. ¿Cuál es la mayor profundidad (m)?",
+        "fr": "Le modèle de la marée est $d = 2 + 1.5 \\sin(30t)$. Quelle est la plus grande profondeur (m) ?"
       },
       "answer": 3.5,
       "tol": 0.001,
       "solution": {
         "en": "Midline 2 plus amplitude 1.5: $3.5$ m.",
         "ar": "خط المنتصف ٢ زائد السعة ١٫٥: $3.5$ م.",
-        "es": "Línea media 2 más amplitud 1.5: $3.5$ m."
+        "es": "Línea media 2 más amplitud 1.5: $3.5$ m.",
+        "fr": "Ligne médiane 2 plus amplitude 1.5 : $3.5$ m."
       }
     },
     {
@@ -662,14 +744,16 @@
       "q": {
         "en": "What is the period (degrees) of $y = \\tan(2x)$?",
         "ar": "ما دور $y = \\tan(2x)$ (بالدرجات)؟",
-        "es": "¿Cuál es el periodo (en grados) de $y = \\tan(2x)$?"
+        "es": "¿Cuál es el periodo (en grados) de $y = \\tan(2x)$?",
+        "fr": "Quelle est la période (en degrés) de $y = \\tan(2x)$ ?"
       },
       "answer": 90,
       "tol": 0,
       "solution": {
         "en": "$[[180°|2]] = 90°$.",
         "ar": "$[[180°|2]] = 90°$.",
-        "es": "$[[180°|2]] = 90°$."
+        "es": "$[[180°|2]] = 90°$.",
+        "fr": "$[[180°|2]] = 90°$."
       }
     },
     {
@@ -678,17 +762,20 @@
         {
           "en": "sin and cos: smooth waves between −1 and 1, period 360°; cos is sin shifted 90°.",
           "ar": "الجيب وجيب التمام: موجات ملساء بين −١ و١ دورها 360°، وجيب التمام هو الجيب مُزاحاً 90°.",
-          "es": "sen y cos: ondas suaves entre −1 y 1, periodo 360°; cos es sen desplazado 90°."
+          "es": "sen y cos: ondas suaves entre −1 y 1, periodo 360°; cos es sen desplazado 90°.",
+          "fr": "sin et cos : ondes lisses entre −1 et 1, période 360° ; cos est sin décalé de 90°."
         },
         {
           "en": "tan: period 180°, all real values, asymptotes where cos = 0.",
           "ar": "الظل: دوره 180°، ويأخذ كل القيم الحقيقية، وله خطوط تقارب حيث جيب التمام = ٠.",
-          "es": "tan: periodo 180°, todos los valores reales, asíntotas donde cos = 0."
+          "es": "tan: periodo 180°, todos los valores reales, asíntotas donde cos = 0.",
+          "fr": "tan : période 180°, toutes les valeurs réelles, asymptotes là où cos = 0."
         },
         {
           "en": "$y = A \\sin(B(x − C)) + D$ models tides, wheels, sound and seasons.",
           "ar": "$y = A \\sin(B(x − C)) + D$ ينمذج المد والعجلات والصوت والفصول.",
-          "es": "$y = A \\sin(B(x − C)) + D$ modela mareas, ruedas, sonidos y estaciones."
+          "es": "$y = A \\sin(B(x − C)) + D$ modela mareas, ruedas, sonidos y estaciones.",
+          "fr": "$y = A \\sin(B(x − C)) + D$ modélise les marées, les roues, le son et les saisons."
         }
       ]
     }
@@ -700,7 +787,8 @@
       "note": {
         "en": "compare the three graphs",
         "ar": "قارن المنحنيات الثلاثة",
-        "es": "compara las tres gráficas"
+        "es": "compara las tres gráficas",
+        "fr": "comparer les trois courbes"
       }
     },
     {
@@ -709,7 +797,8 @@
       "note": {
         "en": "watch the circle trace the waves",
         "ar": "شاهد الدائرة ترسم الموجات",
-        "es": "observa cómo la circunferencia traza las ondas"
+        "es": "observa cómo la circunferencia traza las ondas",
+        "fr": "regarder le cercle tracer les ondes"
       }
     },
     {
@@ -718,7 +807,8 @@
       "note": {
         "en": "sliders for A, B, C and D",
         "ar": "مؤشرات لـ A و B و C و D",
-        "es": "controles para A, B, C y D"
+        "es": "controles para A, B, C y D",
+        "fr": "curseurs pour A, B, C et D"
       }
     },
     {
@@ -727,7 +817,8 @@
       "note": {
         "en": "amplitude, period, shifts and modelling",
         "ar": "السعة والدور والإزاحات والنمذجة",
-        "es": "amplitud, periodo, desplazamientos y modelización"
+        "es": "amplitud, periodo, desplazamientos y modelización",
+        "fr": "amplitude, période, décalages et modélisation"
       }
     },
     {
@@ -736,7 +827,8 @@
       "note": {
         "en": "the tangent graph and its asymptotes",
         "ar": "منحنى الظل وخطوط تقاربه",
-        "es": "la gráfica de la tangente y sus asíntotas"
+        "es": "la gráfica de la tangente y sus asíntotas",
+        "fr": "la courbe de la tangente et ses asymptotes"
       }
     },
     {
@@ -745,7 +837,8 @@
       "note": {
         "en": "simple pictures of the three graphs",
         "ar": "صور بسيطة للمنحنيات الثلاثة",
-        "es": "dibujos sencillos de las tres gráficas"
+        "es": "dibujos sencillos de las tres gráficas",
+        "fr": "images simples des trois courbes"
       }
     },
     {
@@ -754,13 +847,15 @@
       "note": {
         "en": "graph your own models",
         "ar": "ارسم نماذجك بنفسك",
-        "es": "representa tus propios modelos"
+        "es": "representa tus propios modelos",
+        "fr": "tracez vos propres modèles"
       }
     }
   ],
   "definition": {
     "en": "A trigonometric graph pairs each allowed angle with its trigonometric value. The period tells how far the graph shifts horizontally before the same pattern repeats.",
     "ar": "الرسم المثلثي يربط كل زاوية مسموح بها بقيمتها المثلثية. والدورة هي أصغر مسافة أفقية يتكرّر بعدها النمط نفسه.",
-    "es": "Una gráfica trigonométrica empareja cada ángulo permitido con su valor trigonométrico. El periodo indica cuánto se desplaza la gráfica en horizontal antes de que se repita el mismo patrón."
+    "es": "Una gráfica trigonométrica empareja cada ángulo permitido con su valor trigonométrico. El periodo indica cuánto se desplaza la gráfica en horizontal antes de que se repita el mismo patrón.",
+    "fr": "Une courbe trigonométrique associe à chaque angle permis sa valeur trigonométrique. La période indique de combien il faut décaler la courbe horizontalement pour retrouver le même motif."
   }
 }

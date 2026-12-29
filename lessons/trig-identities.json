@@ -11,28 +11,33 @@
   "title": {
     "en": "Trigonometric identities",
     "ar": "المتطابقات المثلثية",
-    "es": "Identidades trigonométricas"
+    "es": "Identidades trigonométricas",
+    "fr": "Identités trigonométriques"
   },
   "question": {
     "en": "Why do so many trigonometric formulas exist, and how are they all connected?",
     "ar": "لماذا توجد صيغ مثلثية كثيرة؟ وكيف ترتبط جميعها ببعضها؟",
-    "es": "¿Por qué existen tantas fórmulas trigonométricas y cómo se relacionan todas?"
+    "es": "¿Por qué existen tantas fórmulas trigonométricas y cómo se relacionan todas?",
+    "fr": "Pourquoi y a-t-il tant de formules trigonométriques, et comment sont-elles toutes liées ?"
   },
   "objectives": [
     {
       "en": "Use the Pythagorean identity.",
       "ar": "استخدام متطابقة فيثاغورس.",
-      "es": "Usar la identidad pitagórica."
+      "es": "Usar la identidad pitagórica.",
+      "fr": "Utiliser l’identité de Pythagore."
     },
     {
       "en": "Use the angle-sum, double-angle and half-angle formulas.",
       "ar": "استخدام صيغ مجموع زاويتين وضعف الزاوية ونصفها.",
-      "es": "Usar las fórmulas de la suma, del ángulo doble y del ángulo mitad."
+      "es": "Usar las fórmulas de la suma, del ángulo doble y del ángulo mitad.",
+      "fr": "Utiliser les formules d’addition, d’angle double et d’angle moitié."
     },
     {
       "en": "Simplify expressions with identities.",
       "ar": "تبسيط المقادير باستخدام المتطابقات.",
-      "es": "Simplificar expresiones con identidades."
+      "es": "Simplificar expresiones con identidades.",
+      "fr": "Simplifier des expressions avec des identités."
     }
   ],
   "blocks": [
@@ -41,7 +46,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -49,12 +55,14 @@
       "title": {
         "en": "A navigation app",
         "ar": "تطبيق ملاحة",
-        "es": "Una aplicación de navegación"
+        "es": "Una aplicación de navegación",
+        "fr": "Une application de navigation"
       },
       "text": {
         "en": "A phone knows a car is heading at 30° and then turns by another 45°. To update the map it needs $\\sin 75°$ and $\\cos 75°$. Instead of storing a table for every angle, it can combine the values for 30° and 45° using an identity. Identities are reliable shortcuts that are true for **every** angle.",
         "ar": "يعرف الهاتف أن السيارة تتجه بزاوية $30°$ ثم تنعطف $45°$ أخرى. ولتحديث الخريطة يحتاج إلى $\\sin 75°$ و $\\cos 75°$. وبدلاً من تخزين جدول لكل زاوية، يمكنه دمج قيم $30°$ و $45°$ باستخدام متطابقة. فالمتطابقات اختصارات موثوقة صحيحة لـ**كل** زاوية.",
-        "es": "Un teléfono sabe que un auto avanza con rumbo de 30° y luego gira otros 45°. Para actualizar el mapa necesita $\\sin 75°$ y $\\cos 75°$. En lugar de guardar una tabla para cada ángulo, puede combinar los valores de 30° y 45° con una identidad. Las identidades son atajos fiables que se cumplen para **todos** los ángulos."
+        "es": "Un teléfono sabe que un auto avanza con rumbo de 30° y luego gira otros 45°. Para actualizar el mapa necesita $\\sin 75°$ y $\\cos 75°$. En lugar de guardar una tabla para cada ángulo, puede combinar los valores de 30° y 45° con una identidad. Las identidades son atajos fiables que se cumplen para **todos** los ángulos.",
+        "fr": "Un téléphone sait qu’une voiture se dirige à 30°, puis tourne encore de 45°. Pour actualiser la carte, il a besoin de $\\sin 75°$ et $\\cos 75°$. Au lieu de stocker une table pour chaque angle, il peut combiner les valeurs de 30° et de 45° grâce à une identité. Les identités sont des raccourcis fiables, vrais pour **tout** angle."
       }
     },
     {
@@ -66,7 +74,8 @@
           "label": {
             "en": "Original direction",
             "ar": "الاتجاه الأصلي",
-            "es": "Dirección original"
+            "es": "Dirección original",
+            "fr": "Direction de départ"
           },
           "value": "30°"
         },
@@ -75,7 +84,8 @@
           "label": {
             "en": "Turn again",
             "ar": "استدر مرة أخرى",
-            "es": "Gira otra vez"
+            "es": "Gira otra vez",
+            "fr": "Tourner encore"
           },
           "value": "+45°"
         },
@@ -84,7 +94,8 @@
           "label": {
             "en": "New heading",
             "ar": "الاتجاه الجديد",
-            "es": "Nuevo rumbo"
+            "es": "Nuevo rumbo",
+            "fr": "Nouveau cap"
           },
           "value": "75°"
         }
@@ -92,7 +103,8 @@
       "caption": {
         "en": "Original direction (30°), Turn again (+45°), New heading (75°).",
         "ar": "الاتجاه الأصلي (30°)، استدر مرة أخرى (+45°)، الاتجاه الجديد (75°).",
-        "es": "Dirección original (30°), Gira otra vez (+45°), Nuevo rumbo (75°)."
+        "es": "Dirección original (30°), Gira otra vez (+45°), Nuevo rumbo (75°).",
+        "fr": "Direction de départ (30°), tourner encore (+45°), nouveau cap (75°)."
       }
     },
     {
@@ -121,7 +133,8 @@
       "caption": {
         "en": "At 30°: $\\sin^2 = [[1|4]]$ and $\\cos^2 = [[3|4]]$; together they always make 1.",
         "ar": "عند $30°$: $\\sin^2 = [[1|4]]$ و $\\cos^2 = [[3|4]]$، ومعاً يساويان دائماً ١.",
-        "es": "A 30°: $\\sin^2 = [[1|4]]$ y $\\cos^2 = [[3|4]]$; juntos siempre suman 1."
+        "es": "A 30°: $\\sin^2 = [[1|4]]$ y $\\cos^2 = [[3|4]]$; juntos siempre suman 1.",
+        "fr": "À 30° : $\\sin^2 = [[1|4]]$ et $\\cos^2 = [[3|4]]$ ; ensemble, ils font toujours 1."
       }
     },
     {
@@ -130,7 +143,8 @@
         {
           "en": "Angle",
           "ar": "الزاوية",
-          "es": "Ángulo"
+          "es": "Ángulo",
+          "fr": "Angle"
         },
         "$\\sin$",
         "$\\cos$",
@@ -159,7 +173,8 @@
       "caption": {
         "en": "Whatever the angle, sin² + cos² is always 1: a first identity.",
         "ar": "مهما كانت الزاوية فإن $\\sin^2 + \\cos^2$ يساوي ١ دائماً: وهذه أولى المتطابقات.",
-        "es": "Sea cual sea el ángulo, sen² + cos² siempre es 1: una primera identidad."
+        "es": "Sea cual sea el ángulo, sen² + cos² siempre es 1: una primera identidad.",
+        "fr": "Quel que soit l’angle, sin² + cos² vaut toujours 1 : une première identité."
       }
     },
     {
@@ -167,7 +182,8 @@
       "text": {
         "en": "One circle, many facts",
         "ar": "دائرة واحدة وحقائق كثيرة",
-        "es": "Una circunferencia, muchos hechos"
+        "es": "Una circunferencia, muchos hechos",
+        "fr": "Un cercle, beaucoup de faits"
       }
     },
     {
@@ -175,7 +191,8 @@
       "text": {
         "en": "Every trigonometric identity is a fact about the unit circle written as an equation. Because the point $(\\cos θ, \\sin θ)$ is always at distance 1 from the centre, and because rotations combine in a simple way, a few core identities generate all the others.",
         "ar": "كل متطابقة مثلثية حقيقة عن دائرة الوحدة مكتوبة على صورة معادلة. ولأن النقطة $(\\cos θ, \\sin θ)$ تبعد دائماً ١ عن المركز، ولأن الدورانات تتركب بطريقة بسيطة، فإن عدداً قليلاً من المتطابقات الأساسية يولّد جميع المتطابقات الأخرى.",
-        "es": "Toda identidad trigonométrica es un hecho de la circunferencia unitaria escrito como ecuación. Como el punto $(\\cos θ, \\sin θ)$ siempre está a distancia 1 del centro, y como las rotaciones se combinan de forma sencilla, unas pocas identidades básicas generan todas las demás."
+        "es": "Toda identidad trigonométrica es un hecho de la circunferencia unitaria escrito como ecuación. Como el punto $(\\cos θ, \\sin θ)$ siempre está a distancia 1 del centro, y como las rotaciones se combinan de forma sencilla, unas pocas identidades básicas generan todas las demás.",
+        "fr": "Chaque identité trigonométrique est un fait sur le cercle trigonométrique écrit sous forme d’équation. Comme le point $(\\cos θ, \\sin θ)$ est toujours à la distance 1 du centre, et que les rotations se combinent simplement, quelques identités de base engendrent toutes les autres."
       }
     },
     {
@@ -183,7 +200,8 @@
       "tex": {
         "en": "sin²θ + cos²θ = 1      sin(a + b) = sin a cos b + cos a sin b      sin 2θ = 2 sin θ cos θ",
         "ar": "sin²θ + cos²θ = 1      sin(a + b) = sin a cos b + cos a sin b      sin 2θ = 2 sin θ cos θ",
-        "es": "sen²θ + cos²θ = 1      sen(a + b) = sen a cos b + cos a sen b      sen 2θ = 2 sen θ cos θ"
+        "es": "sen²θ + cos²θ = 1      sen(a + b) = sen a cos b + cos a sen b      sen 2θ = 2 sen θ cos θ",
+        "fr": "sin²θ + cos²θ = 1      sin(a + b) = sin a cos b + cos a sin b      sin 2θ = 2 sin θ cos θ"
       }
     },
     {
@@ -191,7 +209,8 @@
       "text": {
         "en": "A trigonometric **identity** is an equation that holds for every angle where both sides are defined.",
         "ar": "**المتطابقة المثلثية** معادلة صحيحة لكل زاوية يكون عندها الطرفان معرّفين.",
-        "es": "Una **identidad** trigonométrica es una ecuación que se cumple para todos los ángulos en los que ambos lados están definidos."
+        "es": "Una **identidad** trigonométrica es una ecuación que se cumple para todos los ángulos en los que ambos lados están definidos.",
+        "fr": "Une **identité** trigonométrique est une égalité vraie pour tout angle où les deux membres sont définis."
       }
     },
     {
@@ -199,7 +218,8 @@
       "text": {
         "en": "The double-angle formula is just the angle-sum formula with $a = b = θ$: $\\sin(θ + θ) = \\sin θ \\cos θ + \\cos θ \\sin θ = 2\\sin θ \\cos θ$. Dividing the Pythagorean identity by $\\cos^2θ$ gives $\\tan^2θ + 1 = \\sec^2θ$. Learn a few, derive the rest.",
         "ar": "صيغة ضعف الزاوية هي صيغة المجموع نفسها مع $a = b = θ$: $\\sin(θ + θ) = \\sin θ \\cos θ + \\cos θ \\sin θ = 2\\sin θ \\cos θ$. وقسمة متطابقة فيثاغورس على $\\cos^2θ$ تعطي $\\tan^2θ + 1 = \\sec^2θ$. تعلّم القليل واستنتج الباقي.",
-        "es": "La fórmula del ángulo doble no es más que la de la suma con $a = b = θ$: $\\sin(θ + θ) = \\sin θ \\cos θ + \\cos θ \\sin θ = 2\\sin θ \\cos θ$. Al dividir la identidad pitagórica entre $\\cos^2θ$ se obtiene $\\tan^2θ + 1 = \\sec^2θ$. Aprende unas pocas y deduce el resto."
+        "es": "La fórmula del ángulo doble no es más que la de la suma con $a = b = θ$: $\\sin(θ + θ) = \\sin θ \\cos θ + \\cos θ \\sin θ = 2\\sin θ \\cos θ$. Al dividir la identidad pitagórica entre $\\cos^2θ$ se obtiene $\\tan^2θ + 1 = \\sec^2θ$. Aprende unas pocas y deduce el resto.",
+        "fr": "La formule de l’angle double est simplement la formule d’addition avec $a = b = θ$ : $\\sin(θ + θ) = \\sin θ \\cos θ + \\cos θ \\sin θ = 2\\sin θ \\cos θ$. En divisant l’identité de Pythagore par $\\cos^2θ$, on obtient $\\tan^2θ + 1 = \\sec^2θ$. Apprenez-en quelques-unes et retrouvez les autres."
       }
     },
     {
@@ -240,7 +260,8 @@
       "caption": {
         "en": "Wherever one wave is high the other is low: added together they are always exactly 1.",
         "ar": "حيثما تكون إحدى الموجتين مرتفعة تكون الأخرى منخفضة: ومجموعهما دائماً 1 تماماً.",
-        "es": "Donde una onda está alta, la otra está baja: sumadas dan siempre exactamente 1."
+        "es": "Donde una onda está alta, la otra está baja: sumadas dan siempre exactamente 1.",
+        "fr": "Là où une onde est haute, l’autre est basse : leur somme vaut toujours exactement 1."
       }
     },
     {
@@ -248,23 +269,27 @@
       "title": {
         "en": "Find $\\sin 75°$ exactly",
         "ar": "أوجد $\\sin 75°$ بدقة",
-        "es": "Halla $\\sin 75°$ de forma exacta"
+        "es": "Halla $\\sin 75°$ de forma exacta",
+        "fr": "Trouver la valeur exacte de $\\sin 75°$"
       },
       "steps": [
         {
           "en": "$75° = 45° + 30°$.",
           "ar": "$75° = 45° + 30°$.",
-          "es": "$75° = 45° + 30°$."
+          "es": "$75° = 45° + 30°$.",
+          "fr": "$75° = 45° + 30°$."
         },
         {
           "en": "$\\sin 75° = \\sin 45° \\cos 30° + \\cos 45° \\sin 30° = [[√2|2]] · [[√3|2]] + [[√2|2]] · [[1|2]]$.",
           "ar": "$\\sin 75° = \\sin 45° \\cos 30° + \\cos 45° \\sin 30° = [[√2|2]] · [[√3|2]] + [[√2|2]] · [[1|2]]$.",
-          "es": "$\\sin 75° = \\sin 45° \\cos 30° + \\cos 45° \\sin 30° = [[√2|2]] · [[√3|2]] + [[√2|2]] · [[1|2]]$."
+          "es": "$\\sin 75° = \\sin 45° \\cos 30° + \\cos 45° \\sin 30° = [[√2|2]] · [[√3|2]] + [[√2|2]] · [[1|2]]$.",
+          "fr": "$\\sin 75° = \\sin 45° \\cos 30° + \\cos 45° \\sin 30° = [[√2|2]] · [[√3|2]] + [[√2|2]] · [[1|2]]$."
         },
         {
           "en": "$= [[√6 + √2|4]] ≈ 0.966$.",
           "ar": "$= [[√6 + √2|4]] ≈ 0.966$.",
-          "es": "$= [[√6 + √2|4]] ≈ 0.966$."
+          "es": "$= [[√6 + √2|4]] ≈ 0.966$.",
+          "fr": "$= [[√6 + √2|4]] ≈ 0.966$."
         }
       ],
       "stepDiagram": true
@@ -274,7 +299,8 @@
       "text": {
         "en": "Double angles are two equal turns",
         "ar": "ضعف الزاوية يعني دورانين متساويين",
-        "es": "El ángulo doble son dos giros iguales"
+        "es": "El ángulo doble son dos giros iguales",
+        "fr": "Un angle double, c’est deux rotations égales"
       }
     },
     {
@@ -282,7 +308,8 @@
       "text": {
         "en": "Turn by $θ$ and then turn by $θ$ again. You land at $2θ$. In the sum formulas, set both angles to $θ$. The two sine terms match and add, while the cosine formula subtracts the two squares. Dividing the new sine by the new cosine gives the tangent formula where both sides are defined.",
         "ar": "أدر نصف القطر بزاوية $θ$ ثم أدره بالزاوية نفسها مرة أخرى، فتصل إلى $2θ$. في صيغ الجمع اجعل الزاويتين تساويان $θ$. يُجمع حدّا الجيب المتساويان، بينما تطرح صيغة جيب التمام أحد المربعين من الآخر. وبقسمة الجيب الجديد على جيب التمام الجديد نحصل على صيغة الظل حيث يكون الطرفان معرّفين.",
-        "es": "Gira $θ$ y luego vuelve a girar $θ$. Llegas a $2θ$. En las fórmulas de la suma, pon ambos ángulos iguales a $θ$. Los dos términos del seno coinciden y se suman, mientras que la fórmula del coseno resta los dos cuadrados. Al dividir el nuevo seno entre el nuevo coseno se obtiene la fórmula de la tangente donde ambos lados están definidos."
+        "es": "Gira $θ$ y luego vuelve a girar $θ$. Llegas a $2θ$. En las fórmulas de la suma, pon ambos ángulos iguales a $θ$. Los dos términos del seno coinciden y se suman, mientras que la fórmula del coseno resta los dos cuadrados. Al dividir el nuevo seno entre el nuevo coseno se obtiene la fórmula de la tangente donde ambos lados están definidos.",
+        "fr": "Tournez de $θ$, puis encore de $θ$. Vous arrivez à $2θ$. Dans les formules d’addition, donnez aux deux angles la valeur $θ$. Les deux termes du sinus sont égaux et s’additionnent, tandis que la formule du cosinus soustrait les deux carrés. En divisant le nouveau sinus par le nouveau cosinus, on obtient la formule de la tangente là où les deux membres sont définis."
       }
     },
     {
@@ -290,7 +317,8 @@
       "tex": {
         "en": "sin(2θ) = 2 sin θ cos θ",
         "ar": "sin(2θ) = 2 sin θ cos θ",
-        "es": "sen(2θ) = 2 sen θ cos θ"
+        "es": "sen(2θ) = 2 sen θ cos θ",
+        "fr": "sin(2θ) = 2 sin θ cos θ"
       }
     },
     {
@@ -298,7 +326,8 @@
       "tex": {
         "en": "cos(2θ) = cos²θ − sin²θ = 1 − 2 sin²θ = 2 cos²θ − 1",
         "ar": "cos(2θ) = cos²θ − sin²θ = 1 − 2 sin²θ = 2 cos²θ − 1",
-        "es": "cos(2θ) = cos²θ − sen²θ = 1 − 2 sen²θ = 2 cos²θ − 1"
+        "es": "cos(2θ) = cos²θ − sen²θ = 1 − 2 sen²θ = 2 cos²θ − 1",
+        "fr": "cos(2θ) = cos²θ − sin²θ = 1 − 2 sin²θ = 2 cos²θ − 1"
       }
     },
     {
@@ -310,7 +339,8 @@
       "text": {
         "en": "The last two cosine forms come from replacing one square using $\\sin²θ+\\cos²θ=1$. Choose the form that uses the value you already know. For instance, with $θ=60°$ the radius lands at $120°$ after two turns. The point is left of the vertical axis, so $\\cos 120°=−[[1|2]]$.",
         "ar": "نحصل على الصورتين الأخيرتين لجيب التمام بتعويض أحد المربعين من $\\sin²θ+\\cos²θ=1$. اختر الصورة التي تستعمل القيمة المعروفة لديك. مثلاً، عندما تكون $θ=60°$ يصل نصف القطر إلى $120°$ بعد الدوران مرتين. تقع النقطة يسار المحور الرأسي، لذا فإن $\\cos 120°=−[[1|2]]$.",
-        "es": "Las dos últimas formas del coseno se obtienen al sustituir uno de los cuadrados con $\\sin²θ+\\cos²θ=1$. Elige la forma que use el valor que ya conoces. Por ejemplo, con $θ=60°$ el radio llega a $120°$ después de dos giros. El punto está a la izquierda del eje vertical, así que $\\cos 120°=−[[1|2]]$."
+        "es": "Las dos últimas formas del coseno se obtienen al sustituir uno de los cuadrados con $\\sin²θ+\\cos²θ=1$. Elige la forma que use el valor que ya conoces. Por ejemplo, con $θ=60°$ el radio llega a $120°$ después de dos giros. El punto está a la izquierda del eje vertical, así que $\\cos 120°=−[[1|2]]$.",
+        "fr": "Les deux dernières formes du cosinus s’obtiennent en remplaçant un carré grâce à $\\sin²θ+\\cos²θ=1$. Choisissez la forme qui utilise la valeur que vous connaissez déjà. Par exemple, avec $θ=60°$, le rayon arrive à $120°$ après deux rotations. Le point est à gauche de l’axe vertical, donc $\\cos 120°=−[[1|2]]$."
       }
     },
     {
@@ -318,7 +348,8 @@
       "text": {
         "en": "Half angles undo the doubling",
         "ar": "نصف الزاوية يعكس عملية المضاعفة",
-        "es": "El ángulo mitad deshace la duplicación"
+        "es": "El ángulo mitad deshace la duplicación",
+        "fr": "L’angle moitié défait le doublement"
       }
     },
     {
@@ -326,7 +357,8 @@
       "text": {
         "en": "Replace $θ$ in the double-angle cosine formulas with $θ/2$. Now the left side is $\\cos θ$. Solve for the squares of the sine and cosine of $θ/2$. The square root gives a magnitude. Choose its sign by checking where the **half-angle point** lies on the circle. Above or below the horizontal axis gives the sign of sine. Right or left of the vertical axis gives the sign of cosine. On the relevant axis, the coordinate is zero.",
         "ar": "عوّض بـ $θ/2$ مكان $θ$ في صيغ جيب التمام لضعف الزاوية. يصبح الطرف الأيسر $\\cos θ$. أوجد مربّعي جيب وجيب تمام نصف الزاوية. يعطي الجذر التربيعي المقدار، وتُحدّد الإشارة من موضع **نقطة نصف الزاوية** على الدائرة. فوق المحور الأفقي يكون الجيب موجباً وتحته يكون سالباً. يمين المحور الرأسي يكون جيب التمام موجباً ويساره يكون سالباً. وعلى المحور المعني يساوي الإحداثي صفراً.",
-        "es": "Sustituye $θ$ por $θ/2$ en las fórmulas del coseno del ángulo doble. Ahora el lado izquierdo es $\\cos θ$. Despeja los cuadrados del seno y del coseno de $θ/2$. La raíz cuadrada da una magnitud. Elige su signo viendo en qué parte de la circunferencia está el **punto del ángulo mitad**. Que esté encima o debajo del eje horizontal da el signo del seno. Que esté a la derecha o a la izquierda del eje vertical da el signo del coseno. Sobre el eje correspondiente, la coordenada es cero."
+        "es": "Sustituye $θ$ por $θ/2$ en las fórmulas del coseno del ángulo doble. Ahora el lado izquierdo es $\\cos θ$. Despeja los cuadrados del seno y del coseno de $θ/2$. La raíz cuadrada da una magnitud. Elige su signo viendo en qué parte de la circunferencia está el **punto del ángulo mitad**. Que esté encima o debajo del eje horizontal da el signo del seno. Que esté a la derecha o a la izquierda del eje vertical da el signo del coseno. Sobre el eje correspondiente, la coordenada es cero.",
+        "fr": "Remplacez $θ$ par $θ/2$ dans les formules du cosinus de l’angle double. Le membre de gauche devient $\\cos θ$. Isolez les carrés du sinus et du cosinus de $θ/2$. La racine carrée donne une valeur absolue. Choisissez le signe en regardant où se trouve le **point de l’angle moitié** sur le cercle. Au-dessus ou au-dessous de l’axe horizontal : signe du sinus. À droite ou à gauche de l’axe vertical : signe du cosinus. Sur l’axe concerné, la coordonnée est nulle."
       }
     },
     {
@@ -334,7 +366,8 @@
       "tex": {
         "en": "sin(θ/2) = ±√([[1 − cos θ|2]])",
         "ar": "sin(θ/2) = ±√([[1 − cos θ|2]])",
-        "es": "sen(θ/2) = ±√([[1 − cos θ|2]])"
+        "es": "sen(θ/2) = ±√([[1 − cos θ|2]])",
+        "fr": "sin(θ/2) = ±√([[1 − cos θ|2]])"
       }
     },
     {
@@ -346,7 +379,8 @@
       "tex": {
         "en": "tan(θ/2) = [[sin(θ/2)|cos(θ/2)]] = ±√([[1 − cos θ|1 + cos θ]])",
         "ar": "tan(θ/2) = [[sin(θ/2)|cos(θ/2)]] = ±√([[1 − cos θ|1 + cos θ]])",
-        "es": "tan(θ/2) = [[sen(θ/2)|cos(θ/2)]] = ±√([[1 − cos θ|1 + cos θ]])"
+        "es": "tan(θ/2) = [[sen(θ/2)|cos(θ/2)]] = ±√([[1 − cos θ|1 + cos θ]])",
+        "fr": "tan(θ/2) = [[sin(θ/2)|cos(θ/2)]] = ±√([[1 − cos θ|1 + cos θ]])"
       }
     },
     {
@@ -354,7 +388,8 @@
       "text": {
         "en": "For example, half of $240°$ is $120°$. Its point lies above the horizontal axis and to the left of the vertical axis. So $\\sin 120°=[[√3|2]]$, $\\cos 120°=−[[1|2]]$, and $\\tan 120°=−√3$. Tangent is defined only when its cosine denominator is nonzero.",
         "ar": "مثلاً، نصف $240°$ هو $120°$. تقع نقطته فوق المحور الأفقي ويسار المحور الرأسي. إذن $\\sin 120°=[[√3|2]]$ و$\\cos 120°=−[[1|2]]$ و$\\tan 120°=−√3$. ويكون الظل معرّفاً فقط عندما يكون جيب التمام في المقام غير صفري.",
-        "es": "Por ejemplo, la mitad de $240°$ es $120°$. Su punto está encima del eje horizontal y a la izquierda del eje vertical. Así, $\\sin 120°=[[√3|2]]$, $\\cos 120°=−[[1|2]]$ y $\\tan 120°=−√3$. La tangente solo está definida cuando el coseno de su denominador no es cero."
+        "es": "Por ejemplo, la mitad de $240°$ es $120°$. Su punto está encima del eje horizontal y a la izquierda del eje vertical. Así, $\\sin 120°=[[√3|2]]$, $\\cos 120°=−[[1|2]]$ y $\\tan 120°=−√3$. La tangente solo está definida cuando el coseno de su denominador no es cero.",
+        "fr": "Par exemple, la moitié de $240°$ est $120°$. Son point est au-dessus de l’axe horizontal et à gauche de l’axe vertical. Donc $\\sin 120°=[[√3|2]]$, $\\cos 120°=−[[1|2]]$ et $\\tan 120°=−√3$. La tangente n’est définie que si le cosinus au dénominateur n’est pas nul."
       }
     },
     {
@@ -366,17 +401,20 @@
       "wrong": {
         "en": "$\\sin 2θ = 2 \\sin θ$",
         "ar": "$\\sin 2θ = 2 \\sin θ$",
-        "es": "$\\sin 2θ = 2 \\sin θ$"
+        "es": "$\\sin 2θ = 2 \\sin θ$",
+        "fr": "$\\sin 2θ = 2 \\sin θ$"
       },
       "right": {
         "en": "$\\sin 2θ = 2 \\sin θ \\cos θ$",
         "ar": "$\\sin 2θ = 2 \\sin θ \\cos θ$",
-        "es": "$\\sin 2θ = 2 \\sin θ \\cos θ$"
+        "es": "$\\sin 2θ = 2 \\sin θ \\cos θ$",
+        "fr": "$\\sin 2θ = 2 \\sin θ \\cos θ$"
       },
       "why": {
         "en": "Try $θ = 90°$: $\\sin 180° = 0$, but $2 \\sin 90° = 2$.",
         "ar": "جرّب $θ = 90°$: $\\sin 180° = 0$، بينما $2 \\sin 90° = 2$.",
-        "es": "Prueba con $θ = 90°$: $\\sin 180° = 0$, pero $2 \\sin 90° = 2$."
+        "es": "Prueba con $θ = 90°$: $\\sin 180° = 0$, pero $2 \\sin 90° = 2$.",
+        "fr": "Essayez $θ = 90°$ : $\\sin 180° = 0$, mais $2 \\sin 90° = 2$."
       }
     },
     {
@@ -386,36 +424,42 @@
           "title": {
             "en": "Sound mixing",
             "ar": "مزج الأصوات",
-            "es": "Mezcla de sonido"
+            "es": "Mezcla de sonido",
+            "fr": "Mixage sonore"
           },
           "text": {
             "en": "Sum formulas explain \"beats\" when two close musical notes are played together.",
             "ar": "صيغ المجموع تفسّر «النبضات» عند عزف نغمتين متقاربتين معاً.",
-            "es": "Las fórmulas de la suma explican los «batidos» que se oyen cuando suenan juntas dos notas musicales cercanas."
+            "es": "Las fórmulas de la suma explican los «batidos» que se oyen cuando suenan juntas dos notas musicales cercanas.",
+            "fr": "Les formules d’addition expliquent les « battements » entendus quand deux notes proches sont jouées ensemble."
           }
         },
         {
           "title": {
             "en": "Engineering",
             "ar": "الهندسة",
-            "es": "Ingeniería"
+            "es": "Ingeniería",
+            "fr": "Ingénierie"
           },
           "text": {
             "en": "Identities simplify calculations of forces at angles and of alternating current power.",
             "ar": "المتطابقات تبسّط حساب القوى المائلة وقدرة التيار المتردد.",
-            "es": "Las identidades simplifican los cálculos de fuerzas en ángulo y de la potencia en corriente alterna."
+            "es": "Las identidades simplifican los cálculos de fuerzas en ángulo y de la potencia en corriente alterna.",
+            "fr": "Les identités simplifient les calculs de forces obliques et de puissance en courant alternatif."
           }
         },
         {
           "title": {
             "en": "Computer graphics",
             "ar": "رسوميات الحاسوب",
-            "es": "Gráficos por computadora"
+            "es": "Gráficos por computadora",
+            "fr": "Images de synthèse"
           },
           "text": {
             "en": "Rotating an object twice is computed with angle-sum formulas.",
             "ar": "تدوير جسم مرتين يُحسب بصيغ مجموع الزوايا.",
-            "es": "Girar un objeto dos veces se calcula con las fórmulas de la suma de ángulos."
+            "es": "Girar un objeto dos veces se calcula con las fórmulas de la suma de ángulos.",
+            "fr": "Faire tourner un objet deux fois se calcule avec les formules d’addition des angles."
           }
         }
       ]
@@ -425,7 +469,8 @@
       "q": {
         "en": "If $\\sin θ = 0.6$ and $\\cos θ = 0.8$, what is $\\sin 2θ$?",
         "ar": "إذا كان $\\sin θ = 0.6$ و $\\cos θ = 0.8$، فما قيمة $\\sin 2θ$؟",
-        "es": "Si $\\sin θ = 0.6$ y $\\cos θ = 0.8$, ¿cuánto vale $\\sin 2θ$?"
+        "es": "Si $\\sin θ = 0.6$ y $\\cos θ = 0.8$, ¿cuánto vale $\\sin 2θ$?",
+        "fr": "Si $\\sin θ = 0.6$ et $\\cos θ = 0.8$, combien vaut $\\sin 2θ$ ?"
       },
       "options": [
         "0.96",
@@ -437,7 +482,8 @@
       "explain": {
         "en": "$2 × 0.6 × 0.8 = 0.96$.",
         "ar": "$2 × 0.6 × 0.8 = 0.96$.",
-        "es": "$2 × 0.6 × 0.8 = 0.96$."
+        "es": "$2 × 0.6 × 0.8 = 0.96$.",
+        "fr": "$2 × 0.6 × 0.8 = 0.96$."
       }
     },
     {
@@ -445,30 +491,35 @@
       "q": {
         "en": "Why is the cosine of half of 240° negative?",
         "ar": "لماذا يكون جيب تمام نصف ٢٤٠° سالباً؟",
-        "es": "¿Por qué es negativo el coseno de la mitad de 240°?"
+        "es": "¿Por qué es negativo el coseno de la mitad de 240°?",
+        "fr": "Pourquoi le cosinus de la moitié de 240° est-il négatif ?"
       },
       "options": [
         {
           "en": "The point for 120° lies left of the vertical axis.",
           "ar": "تقع نقطة ١٢٠° يسار المحور الرأسي.",
-          "es": "El punto de 120° está a la izquierda del eje vertical."
+          "es": "El punto de 120° está a la izquierda del eje vertical.",
+          "fr": "Le point de 120° est à gauche de l’axe vertical."
         },
         {
           "en": "The point for 120° lies below the horizontal axis.",
           "ar": "تقع نقطة ١٢٠° تحت المحور الأفقي.",
-          "es": "El punto de 120° está debajo del eje horizontal."
+          "es": "El punto de 120° está debajo del eje horizontal.",
+          "fr": "Le point de 120° est au-dessous de l’axe horizontal."
         },
         {
           "en": "Taking half of an angle always gives a negative cosine.",
           "ar": "يكون جيب تمام نصف الزاوية سالباً دائماً.",
-          "es": "Tomar la mitad de un ángulo siempre da un coseno negativo."
+          "es": "Tomar la mitad de un ángulo siempre da un coseno negativo.",
+          "fr": "Prendre la moitié d’un angle donne toujours un cosinus négatif."
         }
       ],
       "answer": 0,
       "explain": {
         "en": "Cosine is the horizontal coordinate, which is negative on the left.",
         "ar": "جيب التمام هو الإحداثي الأفقي، ويكون سالباً على اليسار.",
-        "es": "El coseno es la coordenada horizontal, que es negativa a la izquierda."
+        "es": "El coseno es la coordenada horizontal, que es negativa a la izquierda.",
+        "fr": "Le cosinus est la coordonnée horizontale, négative à gauche."
       }
     },
     {
@@ -476,14 +527,16 @@
       "q": {
         "en": "Simplify $\\sin^2 40° + \\cos^2 40°$.",
         "ar": "بسّط $\\sin^2 40° + \\cos^2 40°$.",
-        "es": "Simplifica $\\sin^2 40° + \\cos^2 40°$."
+        "es": "Simplifica $\\sin^2 40° + \\cos^2 40°$.",
+        "fr": "Simplifiez $\\sin^2 40° + \\cos^2 40°$."
       },
       "answer": 1,
       "tol": 0,
       "solution": {
         "en": "The Pythagorean identity gives 1 for every angle.",
         "ar": "متطابقة فيثاغورس تعطي ١ لكل زاوية.",
-        "es": "La identidad pitagórica da 1 para todos los ángulos."
+        "es": "La identidad pitagórica da 1 para todos los ángulos.",
+        "fr": "L’identité de Pythagore donne 1 pour tout angle."
       }
     },
     {
@@ -492,17 +545,20 @@
         {
           "en": "Identities are unit-circle facts true for all angles.",
           "ar": "المتطابقات حقائق عن دائرة الوحدة صحيحة لكل الزوايا.",
-          "es": "Las identidades son hechos de la circunferencia unitaria que valen para todos los ángulos."
+          "es": "Las identidades son hechos de la circunferencia unitaria que valen para todos los ángulos.",
+          "fr": "Les identités sont des faits sur le cercle trigonométrique, vrais pour tous les angles."
         },
         {
           "en": "Core: $\\sin^2 + \\cos^2 = 1$ and the angle-sum formulas.",
           "ar": "الأساس: $\\sin^2 + \\cos^2 = 1$ وصيغ مجموع زاويتين.",
-          "es": "Lo esencial: $\\sin^2 + \\cos^2 = 1$ y las fórmulas de la suma de ángulos."
+          "es": "Lo esencial: $\\sin^2 + \\cos^2 = 1$ y las fórmulas de la suma de ángulos.",
+          "fr": "L’essentiel : $\\sin^2 + \\cos^2 = 1$ et les formules d’addition."
         },
         {
           "en": "Double-angle formulas use two equal turns. Half-angle formulas use the same identities and the signs of the half-angle point.",
           "ar": "تستخدم صيغ ضعف الزاوية دورانين متساويين. وتستخدم صيغ نصف الزاوية المتطابقات نفسها وإشارتَي إحداثيَي نقطة نصف الزاوية.",
-          "es": "Las fórmulas del ángulo doble usan dos giros iguales. Las del ángulo mitad usan las mismas identidades y los signos del punto del ángulo mitad."
+          "es": "Las fórmulas del ángulo doble usan dos giros iguales. Las del ángulo mitad usan las mismas identidades y los signos del punto del ángulo mitad.",
+          "fr": "Les formules d’angle double utilisent deux rotations égales. Celles d’angle moitié utilisent les mêmes identités et les signes du point de l’angle moitié."
         }
       ]
     }
@@ -514,7 +570,8 @@
       "note": {
         "en": "angle-sum formulas with exact values",
         "ar": "صيغ مجموع الزوايا مع قيم دقيقة",
-        "es": "fórmulas de la suma con valores exactos"
+        "es": "fórmulas de la suma con valores exactos",
+        "fr": "formules d’addition avec des valeurs exactes"
       }
     },
     {
@@ -523,7 +580,8 @@
       "note": {
         "en": "a compact list with explanations",
         "ar": "قائمة مختصرة مع شروح",
-        "es": "una lista compacta con explicaciones"
+        "es": "una lista compacta con explicaciones",
+        "fr": "une liste compacte avec des explications"
       }
     },
     {
@@ -532,13 +590,15 @@
       "note": {
         "en": "interactive journey from circles to waves",
         "ar": "رحلة تفاعلية من الدائرة إلى الموجة",
-        "es": "recorrido interactivo de las circunferencias a las ondas"
+        "es": "recorrido interactivo de las circunferencias a las ondas",
+        "fr": "parcours interactif des cercles aux ondes"
       }
     }
   ],
   "definition": {
     "en": "A trigonometric identity is an equality between trigonometric expressions that holds for every angle where both sides are defined.",
     "ar": "المتطابقة المثلثية مساواة بين تعبيرات مثلثية تصحّ لكل زاوية يكون الطرفان معرّفين عندها.",
-    "es": "Una identidad trigonométrica es una igualdad entre expresiones trigonométricas que se cumple para todos los ángulos en los que ambos lados están definidos."
+    "es": "Una identidad trigonométrica es una igualdad entre expresiones trigonométricas que se cumple para todos los ángulos en los que ambos lados están definidos.",
+    "fr": "Une identité trigonométrique est une égalité entre des expressions trigonométriques, vraie pour tout angle où les deux membres sont définis."
   }
 }

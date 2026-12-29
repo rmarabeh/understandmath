@@ -12,28 +12,33 @@
   "title": {
     "en": "Prime numbers",
     "ar": "الأعداد الأولية",
-    "es": "Números primos"
+    "es": "Números primos",
+    "fr": "Nombres premiers"
   },
   "question": {
     "en": "Why can 12 chairs form several equal rows, while 13 chairs can only form one row or one column?",
     "ar": "لماذا يمكن ترتيب ١٢ كرسيًا في صفوف متساوية بطرق مختلفة، بينما لا يعطي ١٣ كرسيًا إلا صفًا واحدًا أو عمودًا واحدًا؟",
-    "es": "¿Por qué 12 sillas pueden formar varias filas iguales, mientras que 13 sillas solo pueden formar una fila o una columna?"
+    "es": "¿Por qué 12 sillas pueden formar varias filas iguales, mientras que 13 sillas solo pueden formar una fila o una columna?",
+    "fr": "Pourquoi 12 chaises peuvent-elles former plusieurs rangées égales, alors que 13 chaises ne forment qu’une seule rangée ou une seule colonne ?"
   },
   "objectives": [
     {
       "en": "Identify prime and composite numbers.",
       "ar": "تمييز الأعداد الأولية والأعداد المؤلفة.",
-      "es": "Identificar números primos y compuestos."
+      "es": "Identificar números primos y compuestos.",
+      "fr": "Reconnaître les nombres premiers et composés."
     },
     {
       "en": "Write a number as a product of primes.",
       "ar": "كتابة العدد على صورة حاصل ضرب أعداد أولية.",
-      "es": "Escribir un número como producto de primos."
+      "es": "Escribir un número como producto de primos.",
+      "fr": "Écrire un nombre comme un produit de nombres premiers."
     },
     {
       "en": "Follow Euclid's proof that primes never run out.",
       "ar": "تتبّع برهان إقليدس على أن الأعداد الأولية لا تنتهي.",
-      "es": "Seguir la demostración de Euclides de que los primos nunca se acaban."
+      "es": "Seguir la demostración de Euclides de que los primos nunca se acaban.",
+      "fr": "Suivre la preuve d’Euclide selon laquelle il y a toujours d’autres nombres premiers."
     }
   ],
   "blocks": [
@@ -42,7 +47,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -50,12 +56,14 @@
       "title": {
         "en": "Arranging chairs",
         "ar": "ترتيب الكراسي",
-        "es": "Colocar sillas"
+        "es": "Colocar sillas",
+        "fr": "Disposer des chaises"
       },
       "text": {
         "en": "A school hall needs chairs arranged in equal rows. With 12 chairs there are several choices. With 13 chairs, a full rectangle requires one long row or one long column. Which numbers allow many arrangements, and which allow only one?",
         "ar": "تحتاج قاعة مدرسة إلى ترتيب الكراسي في صفوف متساوية. مع ١٢ كرسياً هناك عدة خيارات، أما مع ١٣ كرسياً، فلا يكتمل المستطيل إلا بصف واحد طويل أو عمود واحد طويل. أي الأعداد تسمح بترتيبات كثيرة، وأيها تسمح بترتيب واحد فقط؟",
-        "es": "En el salón de una escuela hay que colocar sillas en filas iguales. Con 12 sillas hay varias opciones. Con 13 sillas, un rectángulo completo exige una sola fila larga o una sola columna larga. ¿Qué números permiten muchas disposiciones y cuáles solo una?"
+        "es": "En el salón de una escuela hay que colocar sillas en filas iguales. Con 12 sillas hay varias opciones. Con 13 sillas, un rectángulo completo exige una sola fila larga o una sola columna larga. ¿Qué números permiten muchas disposiciones y cuáles solo una?",
+        "fr": "Dans une salle d’école, il faut disposer des chaises en rangées égales. Avec 12 chaises, il y a plusieurs choix. Avec 13 chaises, un rectangle complet impose une longue rangée ou une longue colonne. Quels nombres permettent beaucoup de dispositions, et lesquels n’en permettent qu’une ?"
       }
     },
     {
@@ -65,7 +73,8 @@
       "caption": {
         "en": "Twelve chairs fit into 3 rows of 4 or 2 rows of 6. With 13 chairs, two equal rows of six leave one chair over. A full rectangle for 13 is 1 × 13, or 13 × 1 if turned.",
         "ar": "يمكن ترتيب ١٢ كرسياً في ٣ صفوف من ٤ أو صفّين من ٦. ومع ١٣ كرسياً، يتبقى كرسي إذا جرّبنا صفّين من ٦. المستطيل الكامل للعدد ١٣ هو ١ × ١٣، أو ١٣ × ١ بعد تدويره.",
-        "es": "Doce sillas caben en 3 filas de 4 o en 2 filas de 6. Con 13 sillas, dos filas iguales de seis dejan una silla suelta. Un rectángulo completo para 13 es 1 × 13, o 13 × 1 si se gira."
+        "es": "Doce sillas caben en 3 filas de 4 o en 2 filas de 6. Con 13 sillas, dos filas iguales de seis dejan una silla suelta. Un rectángulo completo para 13 es 1 × 13, o 13 × 1 si se gira.",
+        "fr": "Douze chaises forment 3 rangées de 4 ou 2 rangées de 6. Avec 13 chaises, deux rangées égales de six en laissent une de côté. Un rectangle complet pour 13 est 1 × 13, ou 13 × 1 si on le tourne."
       }
     },
     {
@@ -74,17 +83,20 @@
         {
           "en": "Chairs",
           "ar": "الكراسي",
-          "es": "Sillas"
+          "es": "Sillas",
+          "fr": "Chaises"
         },
         {
           "en": "Possible rectangles (rows × chairs)",
           "ar": "المستطيلات الممكنة (صفوف × كراسٍ)",
-          "es": "Rectángulos posibles (filas × sillas)"
+          "es": "Rectángulos posibles (filas × sillas)",
+          "fr": "Rectangles possibles (rangées × chaises)"
         },
         {
           "en": "Type",
           "ar": "النوع",
-          "es": "Tipo"
+          "es": "Tipo",
+          "fr": "Type"
         }
       ],
       "rows": [
@@ -94,7 +106,8 @@
           {
             "en": "composite",
             "ar": "مؤلف",
-            "es": "compuesto"
+            "es": "compuesto",
+            "fr": "composé"
           }
         ],
         [
@@ -103,7 +116,8 @@
           {
             "en": "prime",
             "ar": "أولي",
-            "es": "primo"
+            "es": "primo",
+            "fr": "premier"
           }
         ],
         [
@@ -112,7 +126,8 @@
           {
             "en": "composite",
             "ar": "مؤلف",
-            "es": "compuesto"
+            "es": "compuesto",
+            "fr": "composé"
           }
         ],
         [
@@ -121,7 +136,8 @@
           {
             "en": "prime",
             "ar": "أولي",
-            "es": "primo"
+            "es": "primo",
+            "fr": "premier"
           }
         ],
         [
@@ -130,14 +146,16 @@
           {
             "en": "composite",
             "ar": "مؤلف",
-            "es": "compuesto"
+            "es": "compuesto",
+            "fr": "composé"
           }
         ]
       ],
       "caption": {
         "en": "Prime numbers can only be arranged as a single row.",
         "ar": "الأعداد الأولية لا يمكن ترتيبها إلا صفاً واحداً.",
-        "es": "Los números primos solo se pueden colocar en una única fila."
+        "es": "Los números primos solo se pueden colocar en una única fila.",
+        "fr": "Les nombres premiers ne se disposent qu’en une seule rangée."
       }
     },
     {
@@ -145,7 +163,8 @@
       "text": {
         "en": "Numbers like 13 and 17 cannot be split into equal groups other than 1 and themselves; they are **prime**. Every other number can be built by multiplying primes together, the way molecules are built from atoms: $12 = 2 × 2 × 3$. Primes are the atoms of multiplication.",
         "ar": "الأعداد مثل ١٣ و١٧ لا يمكن تقسيمها إلى مجموعات متساوية إلا بـ ١ وبنفسها، وهي **أعداد أولية**. وكل عدد آخر يمكن بناؤه بضرب أعداد أولية معاً، كما تُبنى الجزيئات من الذرات: $12 = 2 × 2 × 3$. فالأعداد الأولية هي ذرات عملية الضرب.",
-        "es": "Números como 13 y 17 no se pueden dividir en grupos iguales, salvo de 1 o de ellos mismos; son **primos**. Todos los demás números mayores que 1 se pueden construir multiplicando primos, como las moléculas se construyen con átomos: $12 = 2 × 2 × 3$. Los primos son los átomos de la multiplicación."
+        "es": "Números como 13 y 17 no se pueden dividir en grupos iguales, salvo de 1 o de ellos mismos; son **primos**. Todos los demás números mayores que 1 se pueden construir multiplicando primos, como las moléculas se construyen con átomos: $12 = 2 × 2 × 3$. Los primos son los átomos de la multiplicación.",
+        "fr": "Des nombres comme 13 et 17 ne se partagent pas en groupes égaux autres que 1 et eux-mêmes ; ils sont **premiers**. Tout autre nombre se construit en multipliant des nombres premiers, comme les molécules se construisent à partir d’atomes : $12 = 2 × 2 × 3$. Les nombres premiers sont les atomes de la multiplication."
       }
     },
     {
@@ -157,7 +176,8 @@
           "label": {
             "en": "12 chairs",
             "ar": "١٢ كرسياً",
-            "es": "12 sillas"
+            "es": "12 sillas",
+            "fr": "12 chaises"
           },
           "value": 3
         },
@@ -165,7 +185,8 @@
           "label": {
             "en": "13 chairs",
             "ar": "١٣ كرسياً",
-            "es": "13 sillas"
+            "es": "13 sillas",
+            "fr": "13 chaises"
           },
           "value": 1,
           "color": "#e11d48"
@@ -174,7 +195,8 @@
           "label": {
             "en": "15 chairs",
             "ar": "١٥ كرسياً",
-            "es": "15 sillas"
+            "es": "15 sillas",
+            "fr": "15 chaises"
           },
           "value": 2
         },
@@ -182,7 +204,8 @@
           "label": {
             "en": "17 chairs",
             "ar": "١٧ كرسياً",
-            "es": "17 sillas"
+            "es": "17 sillas",
+            "fr": "17 chaises"
           },
           "value": 1,
           "color": "#e11d48"
@@ -191,7 +214,8 @@
           "label": {
             "en": "18 chairs",
             "ar": "١٨ كرسياً",
-            "es": "18 sillas"
+            "es": "18 sillas",
+            "fr": "18 chaises"
           },
           "value": 3
         }
@@ -199,7 +223,8 @@
       "caption": {
         "en": "Number of different rectangle arrangements. Primes (red) have only one: a single row.",
         "ar": "عدد ترتيبات المستطيل المختلفة. الأعداد الأولية (بالأحمر) لها ترتيب واحد فقط: صف واحد.",
-        "es": "Número de disposiciones rectangulares distintas. Los primos (en rojo) solo tienen una: una única fila."
+        "es": "Número de disposiciones rectangulares distintas. Los primos (en rojo) solo tienen una: una única fila.",
+        "fr": "Nombre de dispositions rectangulaires différentes. Les nombres premiers (en rouge) n’en ont qu’une : une seule rangée."
       }
     },
     {
@@ -207,7 +232,8 @@
       "text": {
         "en": "Rectangles of dots",
         "ar": "مستطيلات من النقاط",
-        "es": "Rectángulos de puntos"
+        "es": "Rectángulos de puntos",
+        "fr": "Des rectangles de points"
       }
     },
     {
@@ -215,7 +241,8 @@
       "text": {
         "en": "Try arranging 12 dots into a rectangle: 3 × 4, 2 × 6 and 1 × 12 all work. Now try 7 dots: the only rectangle is a single row, 1 × 7. Numbers like 7 cannot be split into equal rows; they are **prime**.",
         "ar": "حاول ترتيب ١٢ نقطة في مستطيل: تنجح الترتيبات ٣ × ٤ و٢ × ٦ و١ × ١٢. والآن جرّب ٧ نقاط: المستطيل الوحيد صف واحد ١ × ٧. الأعداد مثل ٧ لا يمكن تقسيمها إلى صفوف متساوية، وهي **أعداد أولية**.",
-        "es": "Intenta colocar 12 puntos en un rectángulo: 3 × 4, 2 × 6 y 1 × 12 funcionan. Ahora prueba con 7 puntos: el único rectángulo es una sola fila, 1 × 7. Los números como el 7 no se pueden dividir en filas iguales; son **primos**."
+        "es": "Intenta colocar 12 puntos en un rectángulo: 3 × 4, 2 × 6 y 1 × 12 funcionan. Ahora prueba con 7 puntos: el único rectángulo es una sola fila, 1 × 7. Los números como el 7 no se pueden dividir en filas iguales; son **primos**.",
+        "fr": "Essayez de disposer 12 points en rectangle : 3 × 4, 2 × 6 et 1 × 12 conviennent. Essayez maintenant avec 7 points : le seul rectangle est une rangée unique, 1 × 7. Les nombres comme 7 ne se partagent pas en rangées égales ; ils sont **premiers**."
       }
     },
     {
@@ -223,7 +250,8 @@
       "text": {
         "en": "A **prime number** is a whole number greater than 1 whose only positive divisors are 1 and itself. A whole number greater than 1 that is not prime is **composite**. The number 1 is neither.",
         "ar": "**العدد الأولي** عدد صحيح أكبر من ١ ليس له قواسم موجبة سوى ١ ونفسه. والعدد الصحيح الأكبر من ١ غير الأولي يُسمى **عدداً مؤلفاً**. أما العدد ١ فليس أولياً ولا مؤلفاً.",
-        "es": "Un **número primo** es un número natural mayor que 1 cuyos únicos divisores positivos son 1 y él mismo. Un número natural mayor que 1 que no es primo es **compuesto**. El número 1 no es ninguna de las dos cosas."
+        "es": "Un **número primo** es un número natural mayor que 1 cuyos únicos divisores positivos son 1 y él mismo. Un número natural mayor que 1 que no es primo es **compuesto**. El número 1 no es ninguna de las dos cosas.",
+        "fr": "Un **nombre premier** est un entier supérieur à 1 dont les seuls diviseurs positifs sont 1 et lui-même. Un entier supérieur à 1 qui n’est pas premier est **composé**. Le nombre 1 n’est ni l’un ni l’autre."
       }
     },
     {
@@ -235,13 +263,15 @@
       "label": {
         "en": "12 = 3 × 4: a rectangle, so 12 is composite",
         "ar": "12 = 3 × 4: مستطيل، إذن 12 عدد مؤلف",
-        "es": "12 = 3 × 4: un rectángulo, así que 12 es compuesto"
+        "es": "12 = 3 × 4: un rectángulo, así que 12 es compuesto",
+        "fr": "12 = 3 × 4 : un rectangle, donc 12 est composé"
       },
       "dur": 1600,
       "caption": {
         "en": "12 dots can make a real rectangle (also 2 × 6).",
         "ar": "12 نقطة يمكن أن تكوّن مستطيلاً حقيقياً (وكذلك 2 × 6).",
-        "es": "12 puntos pueden formar un rectángulo de verdad (también 2 × 6)."
+        "es": "12 puntos pueden formar un rectángulo de verdad (también 2 × 6).",
+        "fr": "12 points forment un vrai rectangle (aussi 2 × 6)."
       }
     },
     {
@@ -253,13 +283,15 @@
       "label": {
         "en": "7 dots: only one long line, so 7 is prime",
         "ar": "7 نقاط: خط طويل واحد فقط، إذن 7 عدد أولي",
-        "es": "7 puntos: solo una línea larga, así que 7 es primo"
+        "es": "7 puntos: solo una línea larga, así que 7 es primo",
+        "fr": "7 points : une seule longue ligne, donc 7 est premier"
       },
       "dur": 1600,
       "caption": {
         "en": "A prime number of dots can only be arranged in a single row.",
         "ar": "العدد الأولي من النقاط لا يُرتب إلا في صف واحد.",
-        "es": "Un número primo de puntos solo se puede colocar en una única fila."
+        "es": "Un número primo de puntos solo se puede colocar en una única fila.",
+        "fr": "Un nombre premier de points ne peut se disposer qu’en une seule rangée."
       }
     },
     {
@@ -267,12 +299,14 @@
       "title": {
         "en": "Fundamental theorem of arithmetic",
         "ar": "المبرهنة الأساسية في الحساب",
-        "es": "Teorema fundamental de la aritmética"
+        "es": "Teorema fundamental de la aritmética",
+        "fr": "Théorème fondamental de l’arithmétique"
       },
       "text": {
         "en": "Every whole number greater than 1 can be written as a product of primes in exactly one way, apart from the order of the factors.",
         "ar": "كل عدد صحيح أكبر من ١ يمكن كتابته على صورة حاصل ضرب أعداد أولية بطريقة واحدة فقط، بصرف النظر عن ترتيب العوامل.",
-        "es": "Todo número natural mayor que 1 se puede escribir como producto de primos de una única forma, salvo el orden de los factores."
+        "es": "Todo número natural mayor que 1 se puede escribir como producto de primos de una única forma, salvo el orden de los factores.",
+        "fr": "Tout entier supérieur à 1 s’écrit comme un produit de nombres premiers d’une seule façon, à l’ordre des facteurs près."
       }
     },
     {
@@ -284,23 +318,27 @@
       "title": {
         "en": "There are infinitely many primes (Euclid)",
         "ar": "الأعداد الأولية لا نهائية (إقليدس)",
-        "es": "Hay infinitos números primos (Euclides)"
+        "es": "Hay infinitos números primos (Euclides)",
+        "fr": "Il existe une infinité de nombres premiers (Euclide)"
       },
       "steps": [
         {
           "en": "Suppose there were only finitely many primes $p_1, p_2, …, p_k$.",
           "ar": "لنفترض أن الأعداد الأولية منتهية العدد: $p_1, p_2, …, p_k$.",
-          "es": "Supón que solo hubiera un número finito de primos $p_1, p_2, …, p_k$."
+          "es": "Supón que solo hubiera un número finito de primos $p_1, p_2, …, p_k$.",
+          "fr": "Supposons qu’il n’y ait qu’un nombre fini de nombres premiers $p_1, p_2, …, p_k$."
         },
         {
           "en": "Form $N = p_1 p_2 ⋯ p_k + 1$. Dividing $N$ by any $p_i$ leaves remainder 1.",
           "ar": "نكوّن $N = p_1 p_2 ⋯ p_k + 1$. قسمة $N$ على أي $p_i$ تترك باقياً ١.",
-          "es": "Forma $N = p_1 p_2 ⋯ p_k + 1$. Al dividir $N$ entre cualquier $p_i$ queda resto 1."
+          "es": "Forma $N = p_1 p_2 ⋯ p_k + 1$. Al dividir $N$ entre cualquier $p_i$ queda resto 1.",
+          "fr": "Formez $N = p_1 p_2 ⋯ p_k + 1$. La division de $N$ par n’importe quel $p_i$ laisse un reste de 1."
         },
         {
           "en": "But $N > 1$ has some prime factor, and it cannot be any of the $p_i$. That contradicts the list being complete. ∎",
           "ar": "لكن $N > 1$ له عامل أولي ما، ولا يمكن أن يكون أياً من $p_i$، وهذا يناقض أن القائمة كاملة. ∎",
-          "es": "Pero $N > 1$ tiene algún factor primo, y no puede ser ninguno de los $p_i$. Eso contradice que la lista esté completa. ∎"
+          "es": "Pero $N > 1$ tiene algún factor primo, y no puede ser ninguno de los $p_i$. Eso contradice que la lista esté completa. ∎",
+          "fr": "Mais $N > 1$ possède un facteur premier, qui ne peut être aucun des $p_i$. Cela contredit le fait que la liste soit complète. ∎"
         }
       ]
     },
@@ -309,18 +347,21 @@
       "title": {
         "en": "Factor 84 into primes",
         "ar": "حلّل ٨٤ إلى عوامله الأولية",
-        "es": "Factoriza 84 en primos"
+        "es": "Factoriza 84 en primos",
+        "fr": "Décomposer 84 en facteurs premiers"
       },
       "steps": [
         {
           "en": "$84 = 2 × 42 = 2 × 2 × 21 = 2 × 2 × 3 × 7$.",
           "ar": "$84 = 2 × 42 = 2 × 2 × 21 = 2 × 2 × 3 × 7$.",
-          "es": "$84 = 2 × 42 = 2 × 2 × 21 = 2 × 2 × 3 × 7$."
+          "es": "$84 = 2 × 42 = 2 × 2 × 21 = 2 × 2 × 3 × 7$.",
+          "fr": "$84 = 2 × 42 = 2 × 2 × 21 = 2 × 2 × 3 × 7$."
         },
         {
           "en": "So $84 = 2^2 × 3 × 7$.",
           "ar": "إذن $84 = 2^2 × 3 × 7$.",
-          "es": "Por tanto, $84 = 2^2 × 3 × 7$."
+          "es": "Por tanto, $84 = 2^2 × 3 × 7$.",
+          "fr": "Donc $84 = 2^2 × 3 × 7$."
         }
       ]
     },
@@ -330,7 +371,8 @@
       "caption": {
         "en": "Each fork splits one number into two factors. Stop at the leaves 2, 2, 3 and 7 because they are prime.",
         "ar": "يقسم كل تفرّع عدداً إلى عاملين. نتوقّف عند الأطراف ٢، ٢، ٣، ٧ لأنها أعداد أولية.",
-        "es": "Cada bifurcación divide un número en dos factores. Detente en las hojas 2, 2, 3 y 7 porque son primos."
+        "es": "Cada bifurcación divide un número en dos factores. Detente en las hojas 2, 2, 3 y 7 porque son primos.",
+        "fr": "Chaque embranchement partage un nombre en deux facteurs. Arrêtez-vous aux feuilles 2, 2, 3 et 7, car elles sont premières."
       }
     },
     {
@@ -338,17 +380,20 @@
       "wrong": {
         "en": "1 is a prime number.",
         "ar": "العدد ١ عدد أولي.",
-        "es": "1 es un número primo."
+        "es": "1 es un número primo.",
+        "fr": "1 est un nombre premier."
       },
       "right": {
         "en": "1 is not prime.",
         "ar": "العدد ١ ليس أولياً.",
-        "es": "1 no es primo."
+        "es": "1 no es primo.",
+        "fr": "1 n’est pas premier."
       },
       "why": {
         "en": "If 1 were prime, factorisation would not be unique: $6 = 2 × 3 = 1 × 2 × 3 = 1 × 1 × 2 × 3$…",
         "ar": "لو كان ١ أولياً لما كان التحليل وحيداً: $6 = 2 × 3 = 1 × 2 × 3 = 1 × 1 × 2 × 3$…",
-        "es": "Si 1 fuera primo, la factorización no sería única: $6 = 2 × 3 = 1 × 2 × 3 = 1 × 1 × 2 × 3$…"
+        "es": "Si 1 fuera primo, la factorización no sería única: $6 = 2 × 3 = 1 × 2 × 3 = 1 × 1 × 2 × 3$…",
+        "fr": "Si 1 était premier, la décomposition ne serait pas unique : $6 = 2 × 3 = 1 × 2 × 3 = 1 × 1 × 2 × 3$…"
       }
     },
     {
@@ -356,17 +401,20 @@
       "wrong": {
         "en": "All odd numbers are prime.",
         "ar": "جميع الأعداد الفردية أولية.",
-        "es": "Todos los números impares son primos."
+        "es": "Todos los números impares son primos.",
+        "fr": "Tous les nombres impairs sont premiers."
       },
       "right": {
         "en": "9, 15, 21 and 25 are odd but composite.",
         "ar": "الأعداد ٩ و١٥ و٢١ و٢٥ فردية لكنها مؤلفة.",
-        "es": "9, 15, 21 y 25 son impares, pero compuestos."
+        "es": "9, 15, 21 y 25 son impares, pero compuestos.",
+        "fr": "9, 15, 21 et 25 sont impairs mais composés."
       },
       "why": {
         "en": "Being odd only rules out the factor 2.",
         "ar": "كون العدد فردياً يستبعد العامل ٢ فقط.",
-        "es": "Ser impar solo descarta el factor 2."
+        "es": "Ser impar solo descarta el factor 2.",
+        "fr": "Être impair n’exclut que le facteur 2."
       }
     },
     {
@@ -376,24 +424,28 @@
           "title": {
             "en": "Internet security",
             "ar": "أمن الإنترنت",
-            "es": "Seguridad en internet"
+            "es": "Seguridad en internet",
+            "fr": "Sécurité sur Internet"
           },
           "text": {
             "en": "Encryption such as RSA relies on how hard it is to factor a product of two huge primes.",
             "ar": "يعتمد التشفير مثل RSA على صعوبة تحليل حاصل ضرب عددين أوليين ضخمين.",
-            "es": "Cifrados como RSA se basan en lo difícil que es factorizar el producto de dos primos enormes."
+            "es": "Cifrados como RSA se basan en lo difícil que es factorizar el producto de dos primos enormes.",
+            "fr": "Un chiffrement comme RSA repose sur la difficulté de factoriser le produit de deux immenses nombres premiers."
           }
         },
         {
           "title": {
             "en": "Nature",
             "ar": "الطبيعة",
-            "es": "Naturaleza"
+            "es": "Naturaleza",
+            "fr": "Nature"
           },
           "text": {
             "en": "Some cicadas emerge every 13 or 17 years, both prime; biologists debate why.",
             "ar": "تظهر بعض حشرات الزيز كل ١٣ أو ١٧ سنة، وكلاهما عدد أولي، ويتناقش علماء الأحياء في السبب.",
-            "es": "Algunas cigarras emergen cada 13 o 17 años, ambos primos; los biólogos debaten por qué."
+            "es": "Algunas cigarras emergen cada 13 o 17 años, ambos primos; los biólogos debaten por qué.",
+            "fr": "Certaines cigales sortent tous les 13 ou 17 ans, deux nombres premiers ; les biologistes débattent des raisons."
           }
         }
       ]
@@ -404,7 +456,8 @@
       "text": {
         "en": "Euclid's Elements (about 300 BCE, Book IX, Proposition 20) contains the proof that there are more primes than any given list. Eratosthenes is credited with the \"sieve\" for listing primes. Kamal al-Din al-Farisi (about 1300) gave an early careful treatment of factorisation into primes.",
         "ar": "يحتوي كتاب «العناصر» لإقليدس (نحو ٣٠٠ ق.م.، المقالة التاسعة، القضية ٢٠) على البرهان بأن الأعداد الأولية أكثر من أي قائمة معطاة. ويُنسب إلى إراتوستينس «الغربال» لاستخراج الأعداد الأولية. وقدّم كمال الدين الفارسي (نحو ١٣٠٠م) معالجة مبكرة دقيقة لتحليل الأعداد إلى عوامل أولية.",
-        "es": "Los Elementos de Euclides (hacia 300 a. C., Libro IX, proposición 20) contienen la demostración de que hay más primos que en cualquier lista dada. A Eratóstenes se le atribuye la «criba» para listar primos. Kamal al-Din al-Farisi (hacia 1300) hizo uno de los primeros estudios cuidadosos de la factorización en primos."
+        "es": "Los Elementos de Euclides (hacia 300 a. C., Libro IX, proposición 20) contienen la demostración de que hay más primos que en cualquier lista dada. A Eratóstenes se le atribuye la «criba» para listar primos. Kamal al-Din al-Farisi (hacia 1300) hizo uno de los primeros estudios cuidadosos de la factorización en primos.",
+        "fr": "Les Éléments d’Euclide (vers 300 av. J.-C., livre IX, proposition 20) contiennent la preuve qu’il y a plus de nombres premiers que dans toute liste donnée. On attribue à Ératosthène le « crible » qui en dresse la liste. Kamal al-Din al-Farisi (vers 1300) donna l’une des premières études soigneuses de la décomposition en facteurs premiers."
       }
     },
     {
@@ -412,7 +465,8 @@
       "q": {
         "en": "Which of these is prime?",
         "ar": "أي هذه الأعداد أولي؟",
-        "es": "¿Cuál de estos es primo?"
+        "es": "¿Cuál de estos es primo?",
+        "fr": "Lequel de ces nombres est premier ?"
       },
       "options": [
         "29",
@@ -424,7 +478,8 @@
       "explain": {
         "en": "29 has no divisor between 2 and $√29 ≈ 5.4$. $27 = 3 × 9$, $21 = 3 × 7$, $51 = 3 × 17$.",
         "ar": "ليس للعدد ٢٩ قاسم بين ٢ و $√29 ≈ 5.4$. أما $27 = 3 × 9$ و $21 = 3 × 7$ و $51 = 3 × 17$.",
-        "es": "29 no tiene ningún divisor entre 2 y $√29 ≈ 5.4$. $27 = 3 × 9$, $21 = 3 × 7$, $51 = 3 × 17$."
+        "es": "29 no tiene ningún divisor entre 2 y $√29 ≈ 5.4$. $27 = 3 × 9$, $21 = 3 × 7$, $51 = 3 × 17$.",
+        "fr": "29 n’a pas de diviseur entre 2 et $√29 ≈ 5.4$. $27 = 3 × 9$, $21 = 3 × 7$, $51 = 3 × 17$."
       }
     },
     {
@@ -432,14 +487,16 @@
       "q": {
         "en": "How many prime numbers are there between 1 and 20?",
         "ar": "كم عدداً أولياً يوجد بين ١ و٢٠؟",
-        "es": "¿Cuántos números primos hay entre 1 y 20?"
+        "es": "¿Cuántos números primos hay entre 1 y 20?",
+        "fr": "Combien y a-t-il de nombres premiers entre 1 et 20 ?"
       },
       "answer": 8,
       "tol": 0,
       "solution": {
         "en": "2, 3, 5, 7, 11, 13, 17, 19: eight primes.",
         "ar": "٢، ٣، ٥، ٧، ١١، ١٣، ١٧، ١٩: ثمانية أعداد.",
-        "es": "2, 3, 5, 7, 11, 13, 17, 19: ocho primos."
+        "es": "2, 3, 5, 7, 11, 13, 17, 19: ocho primos.",
+        "fr": "2, 3, 5, 7, 11, 13, 17, 19 : huit nombres premiers."
       }
     },
     {
@@ -447,14 +504,16 @@
       "q": {
         "en": "What is the smallest prime divisor of 49?",
         "ar": "ما أصغر قاسم أولي للعدد ٤٩؟",
-        "es": "¿Cuál es el menor divisor primo de 49?"
+        "es": "¿Cuál es el menor divisor primo de 49?",
+        "fr": "Quel est le plus petit diviseur premier de 49 ?"
       },
       "answer": 7,
       "tol": 0,
       "solution": {
         "en": "The positive divisors are 1, 7, and 49. Only 7 is prime.",
         "ar": "القواسم الموجبة ١ و٧ و٤٩، والأولي منها هو ٧.",
-        "es": "Los divisores positivos son 1, 7 y 49. Solo 7 es primo."
+        "es": "Los divisores positivos son 1, 7 y 49. Solo 7 es primo.",
+        "fr": "Les diviseurs positifs sont 1, 7 et 49. Seul 7 est premier."
       }
     },
     {
@@ -463,17 +522,20 @@
         {
           "en": "Primes have exactly two divisors: 1 and themselves.",
           "ar": "للعدد الأولي قاسمان فقط: ١ ونفسه.",
-          "es": "Los primos tienen exactamente dos divisores: 1 y ellos mismos."
+          "es": "Los primos tienen exactamente dos divisores: 1 y ellos mismos.",
+          "fr": "Les nombres premiers ont exactement deux diviseurs : 1 et eux-mêmes."
         },
         {
           "en": "Every whole number > 1 factors uniquely into primes.",
           "ar": "كل عدد صحيح أكبر من ١ يتحلل إلى أعداد أولية بطريقة وحيدة.",
-          "es": "Todo número natural > 1 se factoriza en primos de forma única."
+          "es": "Todo número natural > 1 se factoriza en primos de forma única.",
+          "fr": "Tout entier > 1 se décompose de façon unique en facteurs premiers."
         },
         {
           "en": "There are infinitely many primes.",
           "ar": "الأعداد الأولية لا نهائية.",
-          "es": "Hay infinitos números primos."
+          "es": "Hay infinitos números primos.",
+          "fr": "Il existe une infinité de nombres premiers."
         }
       ]
     }
@@ -485,7 +547,8 @@
       "note": {
         "en": "factor trees and prime factorisation",
         "ar": "أشجار العوامل والتحليل إلى عوامل أولية",
-        "es": "árboles de factores y factorización en primos"
+        "es": "árboles de factores y factorización en primos",
+        "fr": "arbres de facteurs et décomposition en facteurs premiers"
       }
     },
     {
@@ -494,7 +557,8 @@
       "note": {
         "en": "the rectangle idea with pictures",
         "ar": "فكرة المستطيلات بالصور",
-        "es": "la idea de los rectángulos con dibujos"
+        "es": "la idea de los rectángulos con dibujos",
+        "fr": "l’idée des rectangles en images"
       }
     },
     {
@@ -503,7 +567,8 @@
       "note": {
         "en": "the proof that primes never end",
         "ar": "برهان أن الأعداد الأولية لا تنتهي",
-        "es": "la demostración de que los primos nunca se acaban"
+        "es": "la demostración de que los primos nunca se acaban",
+        "fr": "la preuve que les nombres premiers ne s’arrêtent jamais"
       }
     },
     {
@@ -512,13 +577,15 @@
       "note": {
         "en": "Arabic explanations and practice",
         "ar": "شروح وتمارين بالعربية",
-        "es": "explicaciones y práctica en árabe"
+        "es": "explicaciones y práctica en árabe",
+        "fr": "explications et exercices en arabe"
       }
     }
   ],
   "definition": {
     "en": "A prime number is a whole number greater than 1 whose only positive divisors are 1 and itself.",
     "ar": "العدد الأولي عدد صحيح أكبر من ١، قواسِمه الموجبة الوحيدة هي ١ والعدد نفسه.",
-    "es": "Un número primo es un número natural mayor que 1 cuyos únicos divisores positivos son 1 y él mismo."
+    "es": "Un número primo es un número natural mayor que 1 cuyos únicos divisores positivos son 1 y él mismo.",
+    "fr": "Un nombre premier est un entier supérieur à 1 dont les seuls diviseurs positifs sont 1 et lui-même."
   }
 }

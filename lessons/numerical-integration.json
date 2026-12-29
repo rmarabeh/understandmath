@@ -12,28 +12,33 @@
   "title": {
     "en": "Numerical integration: trapezoid and Simpson",
     "ar": "التكامل العددي: شبه المنحرف وسمبسون",
-    "es": "Integración numérica: trapecio y Simpson"
+    "es": "Integración numérica: trapecio y Simpson",
+    "fr": "Intégration numérique : trapèzes et Simpson"
   },
   "question": {
     "en": "How do you find an area when you only have measurements, or a function with no antiderivative?",
     "ar": "كيف تجد مساحة عندما لا تملك إلا قياسات، أو دالة ليس لها دالة أصلية معروفة؟",
-    "es": "¿Cómo hallas un área cuando solo tienes mediciones, o una función sin antiderivada?"
+    "es": "¿Cómo hallas un área cuando solo tienes mediciones, o una función sin antiderivada?",
+    "fr": "Comment trouver une aire quand on n’a que des mesures, ou une fonction sans primitive simple ?"
   },
   "objectives": [
     {
       "en": "Estimate an integral with the midpoint and trapezoid rules.",
       "ar": "تقدير التكامل بقاعدتي النقطة الوسطى وشبه المنحرف.",
-      "es": "Estimar una integral con las reglas del punto medio y del trapecio."
+      "es": "Estimar una integral con las reglas del punto medio y del trapecio.",
+      "fr": "Estimer une intégrale avec les méthodes du point milieu et des trapèzes."
     },
     {
       "en": "Use Simpson's rule with parabolas.",
       "ar": "استخدام قاعدة سمبسون بالقطوع المكافئة.",
-      "es": "Usar la regla de Simpson con parábolas."
+      "es": "Usar la regla de Simpson con parábolas.",
+      "fr": "Utiliser la méthode de Simpson avec des paraboles."
     },
     {
       "en": "Compare the errors and how they shrink as strips get thinner.",
       "ar": "مقارنة الأخطاء وكيف تصغر كلما رقّت الشرائح.",
-      "es": "Comparar los errores y cómo se reducen al estrechar las franjas."
+      "es": "Comparar los errores y cómo se reducen al estrechar las franjas.",
+      "fr": "Comparer les erreurs et voir comment elles diminuent quand les bandes s’amincissent."
     }
   ],
   "blocks": [
@@ -42,7 +47,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -50,12 +56,14 @@
       "title": {
         "en": "How much water is in the pool?",
         "ar": "كم ماء في المسبح؟",
-        "es": "¿Cuánta agua hay en la piscina?"
+        "es": "¿Cuánta agua hay en la piscina?",
+        "fr": "Combien d’eau y a-t-il dans la piscine ?"
       },
       "text": {
         "en": "A pool is 10 m long and 4 m wide, but its bottom slopes and curves. A lifeguard measures the depth every 2.5 m along its length. There is no formula for the shape, only measurements. How can we estimate the volume of water?",
         "ar": "طول مسبح ١٠ م وعرضه ٤ م، لكن قاعه منحدر ومنحنٍ. يقيس المنقذ العمق كل ٢٫٥ م على طوله. لا توجد صيغة للشكل، بل قياسات فقط. كيف نقدّر حجم الماء؟",
-        "es": "Una piscina mide 10 m de largo y 4 m de ancho, pero su fondo es inclinado y curvo. Un socorrista mide la profundidad cada 2.5 m a lo largo. No hay fórmula para la forma, solo mediciones. ¿Cómo podemos estimar el volumen de agua?"
+        "es": "Una piscina mide 10 m de largo y 4 m de ancho, pero su fondo es inclinado y curvo. Un socorrista mide la profundidad cada 2.5 m a lo largo. No hay fórmula para la forma, solo mediciones. ¿Cómo podemos estimar el volumen de agua?",
+        "fr": "Une piscine mesure 10 m de long et 4 m de large, mais son fond est en pente et courbe. On mesure la profondeur tous les 2.5 m sur la longueur. Il n’y a pas de formule pour cette forme, seulement des mesures. Comment estimer le volume d’eau ?"
       }
     },
     {
@@ -67,7 +75,8 @@
           "label": {
             "en": "Pool dimensions",
             "ar": "أبعاد المسبح",
-            "es": "Dimensiones de la piscina"
+            "es": "Dimensiones de la piscina",
+            "fr": "Dimensions de la piscine"
           },
           "value": "10 × 4 m"
         },
@@ -76,7 +85,8 @@
           "label": {
             "en": "Measure depth every",
             "ar": "قِس العمق كل",
-            "es": "Mide la profundidad cada"
+            "es": "Mide la profundidad cada",
+            "fr": "Mesurer la profondeur tous les"
           },
           "value": "2.5 m"
         },
@@ -85,7 +95,8 @@
           "label": {
             "en": "Estimate total volume",
             "ar": "قدّر الحجم الكلّي",
-            "es": "Estima el volumen total"
+            "es": "Estima el volumen total",
+            "fr": "Estimer le volume total"
           },
           "value": "? m³"
         }
@@ -93,7 +104,8 @@
       "caption": {
         "en": "Pool dimensions (10 × 4 m), Measure depth every (2.5 m), Estimate total volume (? m³).",
         "ar": "أبعاد المسبح (10 × 4 m)، قِس العمق كل (2.5 m)، قدّر الحجم الكلّي (? m³).",
-        "es": "Dimensiones de la piscina (10 × 4 m), Mide la profundidad cada (2.5 m), Estima el volumen total (? m³)."
+        "es": "Dimensiones de la piscina (10 × 4 m), Mide la profundidad cada (2.5 m), Estima el volumen total (? m³).",
+        "fr": "Dimensions de la piscine (10 × 4 m), mesurer la profondeur tous les (2.5 m), estimer le volume total (? m³)."
       }
     },
     {
@@ -106,7 +118,8 @@
         {
           "en": "Distance (m)",
           "ar": "المسافة (م)",
-          "es": "Distancia (m)"
+          "es": "Distancia (m)",
+          "fr": "Distance (m)"
         },
         "0",
         "2.5",
@@ -119,7 +132,8 @@
           {
             "en": "Depth (m)",
             "ar": "العمق (م)",
-            "es": "Profundidad (m)"
+            "es": "Profundidad (m)",
+            "fr": "Profondeur (m)"
           },
           "1.0",
           "1.4",
@@ -131,7 +145,8 @@
       "caption": {
         "en": "Five measurements of the depth along the pool.",
         "ar": "خمسة قياسات للعمق على طول المسبح.",
-        "es": "Cinco mediciones de la profundidad a lo largo de la piscina."
+        "es": "Cinco mediciones de la profundidad a lo largo de la piscina.",
+        "fr": "Cinq mesures de la profondeur le long de la piscine."
       }
     },
     {
@@ -139,7 +154,8 @@
       "text": {
         "en": "Join neighbouring measurements with straight lines: each strip becomes a **trapezoid** whose area is width × average of the two depths. Side area $≈ 2.5 × ([[1.0 + 1.4|2]] + [[1.4 + 2.0|2]] + [[2.0 + 2.6|2]] + [[2.6 + 2.8|2]]) = 2.5 × 7.9 = 19.75$ m², so the volume is about $19.75 × 4 = 79$ m³. This is the **trapezoid rule**.",
         "ar": "صِل كل قياسين متجاورين بخط مستقيم: فتصبح كل شريحة **شبه منحرف** مساحته العرض × متوسط العمقين. مساحة المقطع الجانبي $≈ 2.5 × ([[1.0 + 1.4|2]] + [[1.4 + 2.0|2]] + [[2.0 + 2.6|2]] + [[2.6 + 2.8|2]]) = 2.5 × 7.9 = 19.75$ م²، لذا فالحجم نحو $19.75 × 4 = 79$ م³. وهذه **قاعدة شبه المنحرف**.",
-        "es": "Une las mediciones vecinas con segmentos: cada franja se convierte en un **trapecio** cuya área es ancho × promedio de las dos profundidades. Área lateral $≈ 2.5 × ([[1.0 + 1.4|2]] + [[1.4 + 2.0|2]] + [[2.0 + 2.6|2]] + [[2.6 + 2.8|2]]) = 2.5 × 7.9 = 19.75$ m², así que el volumen es de unos $19.75 × 4 = 79$ m³. Esta es la **regla del trapecio**."
+        "es": "Une las mediciones vecinas con segmentos: cada franja se convierte en un **trapecio** cuya área es ancho × promedio de las dos profundidades. Área lateral $≈ 2.5 × ([[1.0 + 1.4|2]] + [[1.4 + 2.0|2]] + [[2.0 + 2.6|2]] + [[2.6 + 2.8|2]]) = 2.5 × 7.9 = 19.75$ m², así que el volumen es de unos $19.75 × 4 = 79$ m³. Esta es la **regla del trapecio**.",
+        "fr": "Reliez les mesures voisines par des segments : chaque bande devient un **trapèze** dont l’aire est largeur × moyenne des deux profondeurs. Aire latérale $≈ 2.5 × ([[1.0 + 1.4|2]] + [[1.4 + 2.0|2]] + [[2.0 + 2.6|2]] + [[2.6 + 2.8|2]]) = 2.5 × 7.9 = 19.75$ m², donc le volume est d’environ $19.75 × 4 = 79$ m³. C’est la **méthode des trapèzes**."
       }
     },
     {
@@ -147,7 +163,8 @@
       "text": {
         "en": "Cut the area into thin strips, approximate each strip by a simple shape, add them up.",
         "ar": "قسّم المساحة إلى شرائح رفيعة، وقرّب كل شريحة بشكل بسيط، ثم اجمعها.",
-        "es": "Corta el área en franjas finas, aproxima cada franja con una figura sencilla y súmalas."
+        "es": "Corta el área en franjas finas, aproxima cada franja con una figura sencilla y súmalas.",
+        "fr": "Découpez l’aire en bandes minces, approchez chaque bande par une forme simple, additionnez."
       }
     },
     {
@@ -155,7 +172,8 @@
       "text": {
         "en": "With $n$ strips of width $h = [[b − a|n]]$ and points $x_0, x_1, …, x_n$: **Trapezoid** $T = [[h|2]](f_0 + 2f_1 + ⋯ + 2f_{n−1} + f_n)$. **Simpson** ($n$ even) $S = [[h|3]](f_0 + 4f_1 + 2f_2 + 4f_3 + ⋯ + 4f_{n−1} + f_n)$.",
         "ar": "مع $n$ من الشرائح عرض كل منها $h = [[b − a|n]]$ والنقاط $x_0, x_1, …, x_n$: **شبه المنحرف** $T = [[h|2]](f_0 + 2f_1 + ⋯ + 2f_{n−1} + f_n)$. **سمبسون** ($n$ زوجي) $S = [[h|3]](f_0 + 4f_1 + 2f_2 + 4f_3 + ⋯ + 4f_{n−1} + f_n)$.",
-        "es": "Con $n$ franjas de ancho $h = [[b − a|n]]$ y puntos $x_0, x_1, …, x_n$: **Trapecio** $T = [[h|2]](f_0 + 2f_1 + ⋯ + 2f_{n−1} + f_n)$. **Simpson** ($n$ par) $S = [[h|3]](f_0 + 4f_1 + 2f_2 + 4f_3 + ⋯ + 4f_{n−1} + f_n)$."
+        "es": "Con $n$ franjas de ancho $h = [[b − a|n]]$ y puntos $x_0, x_1, …, x_n$: **Trapecio** $T = [[h|2]](f_0 + 2f_1 + ⋯ + 2f_{n−1} + f_n)$. **Simpson** ($n$ par) $S = [[h|3]](f_0 + 4f_1 + 2f_2 + 4f_3 + ⋯ + 4f_{n−1} + f_n)$.",
+        "fr": "Avec $n$ bandes de largeur $h = [[b − a|n]]$ et les points $x_0, x_1, …, x_n$ : **Trapèzes** $T = [[h|2]](f_0 + 2f_1 + ⋯ + 2f_{n−1} + f_n)$. **Simpson** ($n$ pair) $S = [[h|3]](f_0 + 4f_1 + 2f_2 + 4f_3 + ⋯ + 4f_{n−1} + f_n)$."
       }
     },
     {
@@ -189,7 +207,8 @@
       "caption": {
         "en": "The exact area under $\\sin x$ from 0 to π is 2; numerical methods estimate it by adding up simple shapes.",
         "ar": "المساحة الدقيقة تحت $\\sin x$ من 0 إلى π تساوي 2، والطرق العددية تقدّرها بجمع أشكال بسيطة.",
-        "es": "El área exacta bajo $\\sin x$ de 0 a π es 2; los métodos numéricos la estiman sumando figuras sencillas."
+        "es": "El área exacta bajo $\\sin x$ de 0 a π es 2; los métodos numéricos la estiman sumando figuras sencillas.",
+        "fr": "L’aire exacte sous $\\sin x$ de 0 à π est 2 ; les méthodes numériques l’estiment en additionnant des formes simples."
       }
     },
     {
@@ -201,7 +220,8 @@
       "text": {
         "en": "Trapezoids replace the curve by straight segments, so they miss the bend; doubling the number of strips cuts the error to about a quarter. Simpson's rule fits a **parabola** through every three points, which follows the bend much better; doubling the strips cuts its error to about a sixteenth.",
         "ar": "أشباه المنحرف تستبدل المنحنى بقطع مستقيمة، فتفوّت الانحناء؛ ومضاعفة عدد الشرائح تقلّص الخطأ إلى نحو الربع. أما قاعدة سمبسون فترسم **قطعاً مكافئاً** عبر كل ثلاث نقاط، فتتبع الانحناء أفضل بكثير؛ ومضاعفة الشرائح تقلّص خطأها إلى نحو جزء من ستة عشر.",
-        "es": "Los trapecios sustituyen la curva por segmentos rectos, así que no siguen su curvatura; duplicar el número de franjas reduce el error a aproximadamente un cuarto. La regla de Simpson ajusta una **parábola** por cada tres puntos, que sigue mucho mejor la curvatura; duplicar las franjas reduce su error a aproximadamente un dieciseisavo."
+        "es": "Los trapecios sustituyen la curva por segmentos rectos, así que no siguen su curvatura; duplicar el número de franjas reduce el error a aproximadamente un cuarto. La regla de Simpson ajusta una **parábola** por cada tres puntos, que sigue mucho mejor la curvatura; duplicar las franjas reduce su error a aproximadamente un dieciseisavo.",
+        "fr": "Les trapèzes remplacent la courbe par des segments et manquent donc sa courbure ; doubler le nombre de bandes réduit l’erreur à environ un quart. La méthode de Simpson fait passer une **parabole** par trois points à la fois, ce qui suit bien mieux la courbure ; doubler les bandes réduit son erreur à environ un seizième."
       }
     },
     {
@@ -210,17 +230,20 @@
         {
           "en": "Method (n = 4)",
           "ar": "الطريقة (n = 4)",
-          "es": "Método (n = 4)"
+          "es": "Método (n = 4)",
+          "fr": "Méthode (n = 4)"
         },
         {
           "en": "Estimate of $∫_0^π \\sin x\\,dx$",
           "ar": "تقدير $∫_0^π \\sin x\\,dx$",
-          "es": "Estimación de $∫_0^π \\sin x\\,dx$"
+          "es": "Estimación de $∫_0^π \\sin x\\,dx$",
+          "fr": "Estimation de $∫_0^π \\sin x\\,dx$"
         },
         {
           "en": "Error",
           "ar": "الخطأ",
-          "es": "Error"
+          "es": "Error",
+          "fr": "Erreur"
         }
       ],
       "rows": [
@@ -228,7 +251,8 @@
           {
             "en": "Midpoint",
             "ar": "النقطة الوسطى",
-            "es": "Punto medio"
+            "es": "Punto medio",
+            "fr": "Point milieu"
           },
           "2.0523",
           "+0.052"
@@ -237,7 +261,8 @@
           {
             "en": "Trapezoid",
             "ar": "شبه المنحرف",
-            "es": "Trapecio"
+            "es": "Trapecio",
+            "fr": "Trapèzes"
           },
           "1.8961",
           "−0.104"
@@ -251,7 +276,8 @@
       "caption": {
         "en": "Exact value 2. With the same 4 strips, Simpson is about 20 times more accurate.",
         "ar": "القيمة الدقيقة ٢. وبالشرائح الأربع نفسها تكون قاعدة سمبسون أدق بنحو ٢٠ مرة.",
-        "es": "Valor exacto: 2. Con las mismas 4 franjas, Simpson es unas 20 veces más preciso."
+        "es": "Valor exacto: 2. Con las mismas 4 franjas, Simpson es unas 20 veces más preciso.",
+        "fr": "Valeur exacte 2. Avec les mêmes 4 bandes, Simpson est environ 20 fois plus précis."
       }
     },
     {
@@ -259,37 +285,43 @@
       "title": {
         "en": "Simpson for the pool",
         "ar": "سمبسون للمسبح",
-        "es": "Simpson para la piscina"
+        "es": "Simpson para la piscina",
+        "fr": "Simpson pour la piscine"
       },
       "steps": [
         {
           "en": "The four intervals have equal length $h=2.5$ m. Four is even, so Simpson’s rule applies.",
           "ar": "الفواصل الأربعة متساوية وطول كل منها $h=2.5$ م. والعدد ٤ زوجي، لذا يمكن استخدام قاعدة سمبسون.",
-          "es": "Los cuatro intervalos tienen la misma longitud, $h=2.5$ m. Cuatro es par, así que se aplica la regla de Simpson."
+          "es": "Los cuatro intervalos tienen la misma longitud, $h=2.5$ m. Cuatro es par, así que se aplica la regla de Simpson.",
+          "fr": "Les quatre intervalles ont la même longueur $h=2.5$ m. Quatre est pair, la méthode de Simpson s’applique donc."
         },
         {
           "en": "Apply the weights $1,4,2,4,1$ to the depths. The weighted sum is $1.0+4×1.4+2×2.0+4×2.6+2.8=23.8$.",
           "ar": "نضرب الأعماق في الأوزان $1,4,2,4,1$. مجموعها الموزون $1.0+4×1.4+2×2.0+4×2.6+2.8=23.8$.",
-          "es": "Aplica los pesos $1,4,2,4,1$ a las profundidades. La suma ponderada es $1.0+4×1.4+2×2.0+4×2.6+2.8=23.8$."
+          "es": "Aplica los pesos $1,4,2,4,1$ a las profundidades. La suma ponderada es $1.0+4×1.4+2×2.0+4×2.6+2.8=23.8$.",
+          "fr": "Appliquez les coefficients $1,4,2,4,1$ aux profondeurs. La somme pondérée est $1.0+4×1.4+2×2.0+4×2.6+2.8=23.8$."
         },
         {
           "en": "Multiply by $[[2.5|3]]$ to estimate the side cross-section at $19.83$ m². Multiply by the constant width of 4 m to get approximately $79.3$ m³.",
           "ar": "نضرب المجموع في $[[2.5|3]]$ فتبلغ مساحة المقطع الجانبي نحو $19.83$ م². ثم نضربها في العرض الثابت، ٤ م، فيكون الحجم نحو $79.3$ م³.",
-          "es": "Multiplica por $[[2.5|3]]$ para estimar la sección lateral en $19.83$ m². Multiplica por el ancho constante de 4 m para obtener aproximadamente $79.3$ m³."
+          "es": "Multiplica por $[[2.5|3]]$ para estimar la sección lateral en $19.83$ m². Multiplica por el ancho constante de 4 m para obtener aproximadamente $79.3$ m³.",
+          "fr": "Multipliez par $[[2.5|3]]$ : la section latérale est estimée à $19.83$ m². Multipliez par la largeur constante de 4 m pour obtenir environ $79.3$ m³."
         }
       ],
       "stepDiagram": true,
       "intro": {
         "en": "A pool is 10 m long and 4 m wide. Its depth was measured every 2.5 m along its length. Estimate the volume.",
         "ar": "طول المسبح ١٠ م وعرضه ٤ م. قيس عمق الماء كل ٢٫٥ م على امتداد طوله. قدّر حجم الماء.",
-        "es": "Una piscina mide 10 m de largo y 4 m de ancho. Se midió su profundidad cada 2.5 m a lo largo. Estima el volumen."
+        "es": "Una piscina mide 10 m de largo y 4 m de ancho. Se midió su profundidad cada 2.5 m a lo largo. Estima el volumen.",
+        "fr": "Une piscine mesure 10 m de long et 4 m de large. On a mesuré sa profondeur tous les 2.5 m sur la longueur. Estimez le volume."
       },
       "table": {
         "head": [
           {
             "en": "Distance (m)",
             "ar": "المسافة (م)",
-            "es": "Distancia (m)"
+            "es": "Distancia (m)",
+            "fr": "Distance (m)"
           },
           "0",
           "2.5",
@@ -302,7 +334,8 @@
             {
               "en": "Depth (m)",
               "ar": "العمق (م)",
-              "es": "Profundidad (m)"
+              "es": "Profundidad (m)",
+              "fr": "Profondeur (m)"
             },
             "1.0",
             "1.4",
@@ -318,17 +351,20 @@
       "wrong": {
         "en": "Using Simpson's rule with an odd number of strips.",
         "ar": "استخدام قاعدة سمبسون بعدد فردي من الشرائح.",
-        "es": "Usar la regla de Simpson con un número impar de franjas."
+        "es": "Usar la regla de Simpson con un número impar de franjas.",
+        "fr": "Utiliser la méthode de Simpson avec un nombre impair de bandes."
       },
       "right": {
         "en": "Simpson's rule needs an **even** number of strips (pairs for each parabola).",
         "ar": "قاعدة سمبسون تحتاج إلى عدد **زوجي** من الشرائح (زوج لكل قطع مكافئ).",
-        "es": "La regla de Simpson necesita un número **par** de franjas (dos por cada parábola)."
+        "es": "La regla de Simpson necesita un número **par** de franjas (dos por cada parábola).",
+        "fr": "La méthode de Simpson exige un nombre **pair** de bandes (deux par parabole)."
       },
       "why": {
         "en": "Each parabola uses 3 points, which span 2 strips.",
         "ar": "كل قطع مكافئ يستخدم ٣ نقاط تغطي شريحتين.",
-        "es": "Cada parábola usa 3 puntos, que abarcan 2 franjas."
+        "es": "Cada parábola usa 3 puntos, que abarcan 2 franjas.",
+        "fr": "Chaque parabole utilise 3 points, qui couvrent 2 bandes."
       }
     },
     {
@@ -338,36 +374,42 @@
           "title": {
             "en": "Surveying and shipbuilding",
             "ar": "المساحة وبناء السفن",
-            "es": "Topografía y construcción naval"
+            "es": "Topografía y construcción naval",
+            "fr": "Topographie et construction navale"
           },
           "text": {
             "en": "Areas of land plots and volumes of hulls are computed from measurements with Simpson's rule.",
             "ar": "تُحسب مساحات الأراضي وأحجام هياكل السفن من القياسات بقاعدة سمبسون.",
-            "es": "Las áreas de terrenos y los volúmenes de cascos se calculan a partir de mediciones con la regla de Simpson."
+            "es": "Las áreas de terrenos y los volúmenes de cascos se calculan a partir de mediciones con la regla de Simpson.",
+            "fr": "On calcule l’aire des terrains et le volume des coques à partir de mesures avec la méthode de Simpson."
           }
         },
         {
           "title": {
             "en": "Medicine",
             "ar": "الطب",
-            "es": "Medicina"
+            "es": "Medicina",
+            "fr": "Médecine"
           },
           "text": {
             "en": "The total amount of a drug absorbed is the area under a concentration–time curve measured at intervals.",
             "ar": "الكمية الكلية الممتصة من الدواء هي المساحة تحت منحنى التركيز–الزمن المقيس على فترات.",
-            "es": "La cantidad total de un medicamento que se absorbe es el área bajo una curva concentración–tiempo medida a intervalos."
+            "es": "La cantidad total de un medicamento que se absorbe es el área bajo una curva concentración–tiempo medida a intervalos.",
+            "fr": "La quantité totale de médicament absorbée se déduit de l’aire sous une courbe concentration–temps mesurée à intervalles réguliers."
           }
         },
         {
           "title": {
             "en": "Statistics",
             "ar": "الإحصاء",
-            "es": "Estadística"
+            "es": "Estadística",
+            "fr": "Statistiques"
           },
           "text": {
             "en": "Areas under the normal curve have no simple formula and are computed numerically.",
             "ar": "المساحات تحت المنحنى الطبيعي ليس لها صيغة بسيطة، وتُحسب عددياً.",
-            "es": "Las áreas bajo la curva normal no tienen una fórmula sencilla y se calculan numéricamente."
+            "es": "Las áreas bajo la curva normal no tienen una fórmula sencilla y se calculan numéricamente.",
+            "fr": "Les aires sous la courbe normale n’ont pas de formule simple et se calculent numériquement."
           }
         }
       ]
@@ -378,7 +420,8 @@
       "text": {
         "en": "Thomas Simpson popularised the rule in 1743, though it had been used earlier by Bonaventura Cavalieri and James Gregory. Johannes Kepler used a similar rule in 1615 to estimate the volumes of wine barrels.",
         "ar": "نشر توماس سمبسون القاعدة عام ١٧٤٣، وإن كان بونافنتورا كافالييري وجيمس غريغوري قد استخدماها قبله. واستخدم يوهانس كبلر قاعدة مشابهة عام ١٦١٥ لتقدير أحجام براميل النبيذ.",
-        "es": "Thomas Simpson popularizó la regla en 1743, aunque Bonaventura Cavalieri y James Gregory la habían usado antes. Johannes Kepler usó una regla parecida en 1615 para estimar el volumen de barriles de vino."
+        "es": "Thomas Simpson popularizó la regla en 1743, aunque Bonaventura Cavalieri y James Gregory la habían usado antes. Johannes Kepler usó una regla parecida en 1615 para estimar el volumen de barriles de vino.",
+        "fr": "Thomas Simpson popularisa la règle en 1743, bien qu’elle ait été utilisée auparavant par Bonaventura Cavalieri et James Gregory. Johannes Kepler employa une règle semblable en 1615 pour estimer le volume de tonneaux de vin."
       }
     },
     {
@@ -386,35 +429,41 @@
       "q": {
         "en": "Which rule fits parabolas through the data points?",
         "ar": "أي قاعدة ترسم قطوعاً مكافئة عبر نقاط البيانات؟",
-        "es": "¿Qué regla ajusta parábolas a los puntos de los datos?"
+        "es": "¿Qué regla ajusta parábolas a los puntos de los datos?",
+        "fr": "Quelle méthode fait passer des paraboles par les points ?"
       },
       "options": [
         {
           "en": "Simpson's rule",
           "ar": "قاعدة سمبسون",
-          "es": "La regla de Simpson"
+          "es": "La regla de Simpson",
+          "fr": "Méthode de Simpson"
         },
         {
           "en": "Trapezoid rule",
           "ar": "قاعدة شبه المنحرف",
-          "es": "La regla del trapecio"
+          "es": "La regla del trapecio",
+          "fr": "Méthode des trapèzes"
         },
         {
           "en": "Midpoint rule",
           "ar": "قاعدة النقطة الوسطى",
-          "es": "La regla del punto medio"
+          "es": "La regla del punto medio",
+          "fr": "Méthode du point milieu"
         },
         {
           "en": "Bisection",
           "ar": "التنصيف",
-          "es": "La bisección"
+          "es": "La bisección",
+          "fr": "Dichotomie"
         }
       ],
       "answer": 0,
       "explain": {
         "en": "Simpson uses a parabola through each set of 3 points.",
         "ar": "قاعدة سمبسون تستخدم قطعاً مكافئاً عبر كل ثلاث نقاط.",
-        "es": "Simpson usa una parábola por cada grupo de 3 puntos."
+        "es": "Simpson usa una parábola por cada grupo de 3 puntos.",
+        "fr": "Simpson utilise une parabole passant par chaque groupe de 3 points."
       }
     },
     {
@@ -422,14 +471,16 @@
       "q": {
         "en": "Use the trapezoid rule with one strip for $∫_0^2 x^2\\,dx$.",
         "ar": "استخدم قاعدة شبه المنحرف بشريحة واحدة لـ $∫_0^2 x^2\\,dx$.",
-        "es": "Usa la regla del trapecio con una franja para $∫_0^2 x^2\\,dx$."
+        "es": "Usa la regla del trapecio con una franja para $∫_0^2 x^2\\,dx$.",
+        "fr": "Utilisez la méthode des trapèzes avec une seule bande pour $∫_0^2 x^2\\,dx$."
       },
       "answer": 4,
       "tol": 0,
       "solution": {
         "en": "$[[2|2]](0 + 4) = 4$ (exact $[[8|3]] ≈ 2.67$: one strip is a poor estimate).",
         "ar": "$[[2|2]](0 + 4) = 4$ (الدقيقة $[[8|3]] ≈ 2.67$: شريحة واحدة تقدير ضعيف).",
-        "es": "$[[2|2]](0 + 4) = 4$ (exacto $[[8|3]] ≈ 2.67$: una sola franja da una mala estimación)."
+        "es": "$[[2|2]](0 + 4) = 4$ (exacto $[[8|3]] ≈ 2.67$: una sola franja da una mala estimación).",
+        "fr": "$[[2|2]](0 + 4) = 4$ (valeur exacte $[[8|3]] ≈ 2.67$ : une seule bande donne une mauvaise estimation)."
       }
     },
     {
@@ -437,14 +488,16 @@
       "q": {
         "en": "A linear rate rises from 1 to 3 over 4 time units. Find the area of its trapezoid.",
         "ar": "يزداد معدّل خطيّ من ١ إلى ٣ خلال ٤ وحدات زمنية. أوجد مساحة شبه المنحرف.",
-        "es": "Una tasa lineal sube de 1 a 3 en 4 unidades de tiempo. Halla el área de su trapecio."
+        "es": "Una tasa lineal sube de 1 a 3 en 4 unidades de tiempo. Halla el área de su trapecio.",
+        "fr": "Un débit linéaire passe de 1 à 3 en 4 unités de temps. Trouvez l’aire de son trapèze."
       },
       "answer": 8,
       "tol": 0,
       "solution": {
         "en": "Average the endpoint heights and multiply by 4 to get 8.",
         "ar": "احسب متوسط ارتفاعَي الطرفين واضرب في ٤ لتحصل على ٨.",
-        "es": "Promedia las alturas de los extremos y multiplica por 4 para obtener 8."
+        "es": "Promedia las alturas de los extremos y multiplica por 4 para obtener 8.",
+        "fr": "Faites la moyenne des hauteurs aux extrémités et multipliez par 4 pour obtenir 8."
       }
     },
     {
@@ -453,17 +506,20 @@
         {
           "en": "Numerical integration adds up simple shapes over thin strips.",
           "ar": "التكامل العددي يجمع أشكالاً بسيطة على شرائح رفيعة.",
-          "es": "La integración numérica suma figuras sencillas sobre franjas finas."
+          "es": "La integración numérica suma figuras sencillas sobre franjas finas.",
+          "fr": "L’intégration numérique additionne des formes simples sur des bandes minces."
         },
         {
           "en": "Trapezoid: straight tops. Simpson: parabolic tops, far more accurate.",
           "ar": "شبه المنحرف: قمم مستقيمة. سمبسون: قمم مكافئة، أدق بكثير.",
-          "es": "Trapecio: bordes superiores rectos. Simpson: bordes parabólicos, mucho más preciso."
+          "es": "Trapecio: bordes superiores rectos. Simpson: bordes parabólicos, mucho más preciso.",
+          "fr": "Trapèzes : sommets droits. Simpson : sommets paraboliques, bien plus précis."
         },
         {
           "en": "Works with measured data and with functions that have no antiderivative.",
           "ar": "تعمل مع البيانات المقيسة ومع الدوال التي ليس لها دالة أصلية.",
-          "es": "Funciona con datos medidos y con funciones que no tienen antiderivada."
+          "es": "Funciona con datos medidos y con funciones que no tienen antiderivada.",
+          "fr": "Elle marche avec des données mesurées et avec des fonctions sans primitive simple."
         }
       ]
     }
@@ -475,7 +531,8 @@
       "note": {
         "en": "compare the two rules side by side",
         "ar": "قارن القاعدتين جنباً إلى جنب",
-        "es": "compara las dos reglas lado a lado"
+        "es": "compara las dos reglas lado a lado",
+        "fr": "comparer les deux méthodes côte à côte"
       }
     },
     {
@@ -484,7 +541,8 @@
       "note": {
         "en": "midpoint, trapezoid and Simpson rules with error bounds",
         "ar": "قواعد النقطة الوسطى وشبه المنحرف وسمبسون مع حدود الخطأ",
-        "es": "reglas del punto medio, del trapecio y de Simpson con cotas de error"
+        "es": "reglas del punto medio, del trapecio y de Simpson con cotas de error",
+        "fr": "méthodes du point milieu, des trapèzes et de Simpson, avec majoration de l’erreur"
       }
     },
     {
@@ -493,13 +551,15 @@
       "note": {
         "en": "interactive calculus applets",
         "ar": "تطبيقات تفاعلية في التفاضل",
-        "es": "applets interactivos de cálculo"
+        "es": "applets interactivos de cálculo",
+        "fr": "applets interactives d’analyse"
       }
     }
   ],
   "definition": {
     "en": "Numerical integration approximates an integral by adding contributions from small pieces, such as rectangles or trapezoids.",
     "ar": "التكامل العددي يقرّب قيمة التكامل بجمع مساهمات أجزاء صغيرة، مثل المستطيلات أو أشباه المنحرفات.",
-    "es": "La integración numérica aproxima una integral sumando las aportaciones de piezas pequeñas, como rectángulos o trapecios."
+    "es": "La integración numérica aproxima una integral sumando las aportaciones de piezas pequeñas, como rectángulos o trapecios.",
+    "fr": "L’intégration numérique approche une intégrale en additionnant les contributions de petits morceaux, comme des rectangles ou des trapèzes."
   }
 }

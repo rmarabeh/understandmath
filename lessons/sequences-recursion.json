@@ -15,28 +15,33 @@
   "title": {
     "en": "Sequences and recursion",
     "ar": "المتتاليات والاستدعاء الذاتي",
-    "es": "Sucesiones y recursión"
+    "es": "Sucesiones y recursión",
+    "fr": "Suites et récurrence"
   },
   "question": {
     "en": "How can each step of a pattern be built from the steps before it?",
     "ar": "كيف يمكن بناء كل خطوة في نمط من الخطوات التي سبقتها؟",
-    "es": "¿Cómo se puede construir cada paso de un patrón a partir de los pasos anteriores?"
+    "es": "¿Cómo se puede construir cada paso de un patrón a partir de los pasos anteriores?",
+    "fr": "Comment construire chaque étape d’une régularité à partir des précédentes ?"
   },
   "objectives": [
     {
       "en": "Recognise arithmetic and geometric sequences.",
       "ar": "تمييز المتتاليات الحسابية والهندسية.",
-      "es": "Reconocer sucesiones aritméticas y geométricas."
+      "es": "Reconocer sucesiones aritméticas y geométricas.",
+      "fr": "Reconnaître les suites arithmétiques et géométriques."
     },
     {
       "en": "Write explicit and recursive formulas.",
       "ar": "كتابة الصيغ الصريحة والصيغ الاستدعائية.",
-      "es": "Escribir fórmulas explícitas y recursivas."
+      "es": "Escribir fórmulas explícitas y recursivas.",
+      "fr": "Écrire des formules explicites et par récurrence."
     },
     {
       "en": "Sum arithmetic and geometric series.",
       "ar": "جمع المتسلسلات الحسابية والهندسية.",
-      "es": "Sumar series aritméticas y geométricas."
+      "es": "Sumar series aritméticas y geométricas.",
+      "fr": "Additionner les termes de suites arithmétiques et géométriques."
     }
   ],
   "blocks": [
@@ -45,7 +50,8 @@
       "text": {
         "en": "A sequence asks how its individual terms behave. A series asks how their running totals behave. See the related lesson on convergence to compare both graphs.",
         "ar": "تسأل المتتالية عن سلوك الحدود المفردة، وتسأل المتسلسلة عن سلوك المجاميع الجزئية. انظر درس التقارب المرتبط للمقارنة بين الرسمين.",
-        "es": "En una sucesión se pregunta cómo se comportan sus términos uno a uno. En una serie se pregunta cómo se comportan sus sumas acumuladas. Mira la lección relacionada sobre convergencia para comparar ambas gráficas."
+        "es": "En una sucesión se pregunta cómo se comportan sus términos uno a uno. En una serie se pregunta cómo se comportan sus sumas acumuladas. Mira la lección relacionada sobre convergencia para comparar ambas gráficas.",
+        "fr": "Avec une suite, on se demande comment se comportent ses termes. Avec une série, on se demande comment se comportent ses sommes cumulées. Voyez la leçon associée sur la convergence pour comparer les deux graphiques."
       }
     },
     {
@@ -53,7 +59,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -61,12 +68,14 @@
       "title": {
         "en": "Building with matchsticks",
         "ar": "البناء بأعواد الثقاب",
-        "es": "Construir con cerillas"
+        "es": "Construir con cerillas",
+        "fr": "Construire avec des allumettes"
       },
       "text": {
         "en": "Make a row of squares from matchsticks. One square needs 4 sticks, two squares in a row need 7, three need 10. Each new square shares a side with the previous one.",
         "ar": "اصنع صفاً من المربعات بأعواد الثقاب. المربع الواحد يحتاج إلى ٤ أعواد، والمربعان المتجاوران إلى ٧، والثلاثة إلى ١٠. كل مربع جديد يشترك في ضلع مع المربع الذي قبله.",
-        "es": "Haz una fila de cuadrados con cerillas. Un cuadrado necesita 4 cerillas, dos cuadrados en fila necesitan 7 y tres necesitan 10. Cada cuadrado nuevo comparte un lado con el anterior."
+        "es": "Haz una fila de cuadrados con cerillas. Un cuadrado necesita 4 cerillas, dos cuadrados en fila necesitan 7 y tres necesitan 10. Cada cuadrado nuevo comparte un lado con el anterior.",
+        "fr": "Formez une rangée de carrés avec des allumettes. Un carré en demande 4, deux carrés côte à côte 7, trois en demandent 10. Chaque nouveau carré partage un côté avec le précédent."
       }
     },
     {
@@ -75,7 +84,8 @@
       "caption": {
         "en": "The first square uses four matches. Each next square shares a side, so only three new matches are needed.",
         "ar": "يحتاج المربع الأول إلى أربعة أعواد. ويشترك كل مربع جديد في ضلع مع سابقه، فتحتاج إلى ثلاثة أعواد إضافية فقط.",
-        "es": "El primer cuadrado usa cuatro cerillas. Cada cuadrado siguiente comparte un lado, así que solo hacen falta tres cerillas nuevas."
+        "es": "El primer cuadrado usa cuatro cerillas. Cada cuadrado siguiente comparte un lado, así que solo hacen falta tres cerillas nuevas.",
+        "fr": "Le premier carré utilise quatre allumettes. Chaque carré suivant partage un côté : il ne faut donc que trois nouvelles allumettes."
       }
     },
     {
@@ -87,7 +97,8 @@
           "label": {
             "en": "1 square",
             "ar": "مربع",
-            "es": "1 cuadrado"
+            "es": "1 cuadrado",
+            "fr": "1 carré"
           },
           "value": 4
         },
@@ -95,7 +106,8 @@
           "label": {
             "en": "2 squares",
             "ar": "مربعان",
-            "es": "2 cuadrados"
+            "es": "2 cuadrados",
+            "fr": "2 carrés"
           },
           "value": 7
         },
@@ -103,7 +115,8 @@
           "label": {
             "en": "3 squares",
             "ar": "٣ مربعات",
-            "es": "3 cuadrados"
+            "es": "3 cuadrados",
+            "fr": "3 carrés"
           },
           "value": 10
         },
@@ -111,7 +124,8 @@
           "label": {
             "en": "4 squares",
             "ar": "٤ مربعات",
-            "es": "4 cuadrados"
+            "es": "4 cuadrados",
+            "fr": "4 carrés"
           },
           "value": 13
         }
@@ -119,7 +133,8 @@
       "caption": {
         "en": "Matchsticks needed: +3 for each new square.",
         "ar": "الأعواد المطلوبة: +٣ لكل مربع جديد.",
-        "es": "Cerillas necesarias: +3 por cada cuadrado nuevo."
+        "es": "Cerillas necesarias: +3 por cada cuadrado nuevo.",
+        "fr": "Allumettes nécessaires : +3 par nouveau carré."
       }
     },
     {
@@ -128,7 +143,8 @@
         {
           "en": "Squares $n$",
           "ar": "المربعات $n$",
-          "es": "Cuadrados $n$"
+          "es": "Cuadrados $n$",
+          "fr": "Carrés $n$"
         },
         "1",
         "2",
@@ -142,7 +158,8 @@
           {
             "en": "Sticks",
             "ar": "الأعواد",
-            "es": "Cerillas"
+            "es": "Cerillas",
+            "fr": "Allumettes"
           },
           "4",
           "7",
@@ -155,7 +172,8 @@
       "caption": {
         "en": "Recursive view: add 3 each time. Explicit view: $3n + 1$.",
         "ar": "النظرة الاستدعائية: نضيف ٣ في كل مرة. النظرة الصريحة: $3n + 1$.",
-        "es": "Visión recursiva: suma 3 cada vez. Visión explícita: $3n + 1$."
+        "es": "Visión recursiva: suma 3 cada vez. Visión explícita: $3n + 1$.",
+        "fr": "Par récurrence : ajouter 3 à chaque fois. Forme explicite : $3n + 1$."
       }
     },
     {
@@ -163,7 +181,8 @@
       "text": {
         "en": "There are two ways to describe the pattern. **Recursively**: start at 4 and add 3 for each new square. **Explicitly**: the $n$th term is $3n + 1$, which jumps straight to any term. Recursive rules are natural for computers and for growth that builds on itself; explicit formulas are faster for far-away terms.",
         "ar": "هناك طريقتان لوصف النمط. **استدعائياً**: نبدأ من ٤ ونضيف ٣ لكل مربع جديد. **صراحةً**: الحد النوني $3n + 1$، وهو يقفز مباشرة إلى أي حد. القواعد الاستدعائية طبيعية للحواسيب وللنمو الذي يبني على نفسه، والصيغ الصريحة أسرع للحدود البعيدة.",
-        "es": "Hay dos formas de describir el patrón. **Recursivamente**: empieza en 4 y suma 3 por cada cuadrado nuevo. **Explícitamente**: el término $n$-ésimo es $3n + 1$, que lleva directamente a cualquier término. Las reglas recursivas son naturales para las computadoras y para los crecimientos que se apoyan en sí mismos; las fórmulas explícitas son más rápidas para términos lejanos."
+        "es": "Hay dos formas de describir el patrón. **Recursivamente**: empieza en 4 y suma 3 por cada cuadrado nuevo. **Explícitamente**: el término $n$-ésimo es $3n + 1$, que lleva directamente a cualquier término. Las reglas recursivas son naturales para las computadoras y para los crecimientos que se apoyan en sí mismos; las fórmulas explícitas son más rápidas para términos lejanos.",
+        "fr": "Il y a deux façons de décrire la régularité. **Par récurrence** : partir de 4 et ajouter 3 pour chaque nouveau carré. **Explicitement** : le $n$-ième terme est $3n + 1$, ce qui mène directement à n’importe quel terme. Les règles de récurrence conviennent aux ordinateurs et à une croissance qui s’appuie sur elle-même ; les formules explicites sont plus rapides pour les termes éloignés."
       }
     },
     {
@@ -171,7 +190,8 @@
       "text": {
         "en": "Next term, please",
         "ar": "الحد التالي من فضلك",
-        "es": "El siguiente término, por favor"
+        "es": "El siguiente término, por favor",
+        "fr": "Le terme suivant, s’il vous plaît"
       }
     },
     {
@@ -179,7 +199,8 @@
       "text": {
         "en": "2, 5, 8, 11… add 3 each time. 3, 6, 12, 24… double each time. 1, 1, 2, 3, 5, 8… add the previous two. Each rule says how to get the **next** term from earlier ones; that is **recursion**, the same idea computers use to repeat a step.",
         "ar": "٢، ٥، ٨، ١١… أضف ٣ في كل مرة. ٣، ٦، ١٢، ٢٤… ضاعف في كل مرة. ١، ١، ٢، ٣، ٥، ٨… اجمع الحدين السابقين. كل قاعدة تقول كيف نحصل على الحد **التالي** من الحدود السابقة، وهذا هو **الاستدعاء الذاتي**، الفكرة نفسها التي تستخدمها الحواسيب لتكرار خطوة.",
-        "es": "2, 5, 8, 11… suma 3 cada vez. 3, 6, 12, 24… duplica cada vez. 1, 1, 2, 3, 5, 8… suma los dos anteriores. Cada regla dice cómo obtener el término **siguiente** a partir de los anteriores; eso es la **recursión**, la misma idea que usan las computadoras para repetir un paso."
+        "es": "2, 5, 8, 11… suma 3 cada vez. 3, 6, 12, 24… duplica cada vez. 1, 1, 2, 3, 5, 8… suma los dos anteriores. Cada regla dice cómo obtener el término **siguiente** a partir de los anteriores; eso es la **recursión**, la misma idea que usan las computadoras para repetir un paso.",
+        "fr": "2, 5, 8, 11… ajouter 3 à chaque fois. 3, 6, 12, 24… doubler à chaque fois. 1, 1, 2, 3, 5, 8… additionner les deux précédents. Chaque règle dit comment obtenir le terme **suivant** à partir des précédents ; c’est la **récurrence**, l’idée même qu’utilisent les ordinateurs pour répéter une étape."
       }
     },
     {
@@ -187,7 +208,8 @@
       "text": {
         "en": "**Arithmetic** sequence: add a constant $d$, so $a_n = a_1 + (n − 1)d$. **Geometric** sequence: multiply by a constant $r$, so $a_n = a_1 r^{n−1}$. A **recursive** formula gives $a_{n+1}$ in terms of earlier terms.",
         "ar": "المتتالية **الحسابية**: نضيف ثابتاً $d$، فيكون $a_n = a_1 + (n − 1)d$. المتتالية **الهندسية**: نضرب في ثابت $r$، فيكون $a_n = a_1 r^{n−1}$. والصيغة **الاستدعائية** تعطي $a_{n+1}$ بدلالة الحدود السابقة.",
-        "es": "Sucesión **aritmética**: suma una constante $d$, así que $a_n = a_1 + (n − 1)d$. Sucesión **geométrica**: multiplica por una constante $r$, así que $a_n = a_1 r^{n−1}$. Una fórmula **recursiva** da $a_{n+1}$ en función de términos anteriores."
+        "es": "Sucesión **aritmética**: suma una constante $d$, así que $a_n = a_1 + (n − 1)d$. Sucesión **geométrica**: multiplica por una constante $r$, así que $a_n = a_1 r^{n−1}$. Una fórmula **recursiva** da $a_{n+1}$ en función de términos anteriores.",
+        "fr": "Suite **arithmétique** : ajouter une constante $d$, donc $a_n = a_1 + (n − 1)d$. Suite **géométrique** : multiplier par une constante $r$, donc $a_n = a_1 r^{n−1}$. Une formule **de récurrence** donne $a_{n+1}$ en fonction des termes précédents."
       }
     },
     {
@@ -210,7 +232,8 @@
           "label": {
             "en": "add 3 each step",
             "ar": "أضف 3 كل خطوة",
-            "es": "sumar 3 en cada paso"
+            "es": "sumar 3 en cada paso",
+            "fr": "ajouter 3 à chaque pas"
           },
           "lx": 5.3
         },
@@ -220,7 +243,8 @@
           "label": {
             "en": "multiply by 1.5",
             "ar": "اضرب في 1.5",
-            "es": "multiplicar por 1.5"
+            "es": "multiplicar por 1.5",
+            "fr": "multiplier par 1.5"
           },
           "lx": 5.8
         }
@@ -314,7 +338,8 @@
       "caption": {
         "en": "An arithmetic sequence grows by equal steps (a straight line of dots); a geometric sequence grows by equal factors and eventually overtakes it.",
         "ar": "المتتالية الحسابية تنمو بخطوات متساوية (نقاط على خط مستقيم)، والمتتالية الهندسية تنمو بعوامل متساوية وتتجاوزها في النهاية.",
-        "es": "Una sucesión aritmética crece con pasos iguales (una recta de puntos); una geométrica crece con factores iguales y acaba superándola."
+        "es": "Una sucesión aritmética crece con pasos iguales (una recta de puntos); una geométrica crece con factores iguales y acaba superándola.",
+        "fr": "Une suite arithmétique croît par pas égaux (des points alignés) ; une suite géométrique croît par facteurs égaux et finit par la dépasser."
       }
     },
     {
@@ -322,7 +347,8 @@
       "text": {
         "en": "Arithmetic sequences: add the same amount",
         "ar": "المتتاليات الحسابية: أضف المقدار نفسه",
-        "es": "Sucesiones aritméticas: suma la misma cantidad"
+        "es": "Sucesiones aritméticas: suma la misma cantidad",
+        "fr": "Suites arithmétiques : ajouter toujours la même quantité"
       }
     },
     {
@@ -330,7 +356,8 @@
       "text": {
         "en": "Start with 2 counters and add 2 each round. The counts are **2, 4, 6, 8, 10**. Subtract each term from the next. The answer is always 2, so the **common difference** is $d=2$. On the graph, every step of one term to the right adds the same height.",
         "ar": "ابدأ بقطعتين وأضف قطعتين في كل جولة. الأعداد هي **٢، ٤، ٦، ٨، ١٠**. اطرح كل حد من الحد الذي يليه. الناتج دائماً ٢، لذا فإن **الفرق المشترك** هو $d=2$. في الرسم، يقابل الانتقال خطوة واحدة يميناً الارتفاع نفسه في كل مرة.",
-        "es": "Empieza con 2 fichas y añade 2 en cada ronda. Los recuentos son **2, 4, 6, 8, 10**. Resta cada término del siguiente. La respuesta siempre es 2, así que la **diferencia común** es $d=2$. En la gráfica, cada paso de un término a la derecha suma la misma altura."
+        "es": "Empieza con 2 fichas y añade 2 en cada ronda. Los recuentos son **2, 4, 6, 8, 10**. Resta cada término del siguiente. La respuesta siempre es 2, así que la **diferencia común** es $d=2$. En la gráfica, cada paso de un término a la derecha suma la misma altura.",
+        "fr": "Partez de 2 jetons et ajoutez-en 2 à chaque tour. Les nombres sont **2, 4, 6, 8, 10**. Soustrayez chaque terme du suivant. La réponse est toujours 2, donc la **raison** est $d=2$. Sur le graphique, chaque pas d’un terme vers la droite ajoute la même hauteur."
       }
     },
     {
@@ -347,7 +374,8 @@
       "caption": {
         "en": "Arithmetic growth. The points line up because the vertical change is +2 at every step. Each point shows (term number, term value).",
         "ar": "النمو الحسابي. تقع النقاط على مستقيم لأن التغيّر الرأسي +٢ في كل خطوة. تمثّل كل نقطة (رقم الحد، قيمة الحد).",
-        "es": "Crecimiento aritmético. Los puntos están alineados porque el cambio vertical es +2 en cada paso. Cada punto muestra (número del término, valor del término)."
+        "es": "Crecimiento aritmético. Los puntos están alineados porque el cambio vertical es +2 en cada paso. Cada punto muestra (número del término, valor del término).",
+        "fr": "Croissance arithmétique. Les points sont alignés car la variation verticale est de +2 à chaque pas. Chaque point montre (rang du terme, valeur du terme)."
       }
     },
     {
@@ -355,18 +383,21 @@
       "title": {
         "en": "Find the 10th arithmetic term without listing all the terms",
         "ar": "أوجد الحد الحسابي العاشر دون كتابة كل الحدود",
-        "es": "Halla el 10.º término aritmético sin escribir todos los términos"
+        "es": "Halla el 10.º término aritmético sin escribir todos los términos",
+        "fr": "Trouver le 10e terme arithmétique sans tous les écrire"
       },
       "steps": [
         {
           "en": "From term 1 to term 10 there are nine steps. Start at 2 and add 2 nine times: $a_{10}=2+9×2=20$.",
           "ar": "من الحد الأول إلى الحد العاشر تسع خطوات. ابدأ من ٢ وأضف ٢ تسع مرات: $a_{10}=2+9×2=20$.",
-          "es": "Del término 1 al término 10 hay nueve pasos. Empieza en 2 y suma 2 nueve veces: $a_{10}=2+9×2=20$."
+          "es": "Del término 1 al término 10 hay nueve pasos. Empieza en 2 y suma 2 nueve veces: $a_{10}=2+9×2=20$.",
+          "fr": "Du terme 1 au terme 10, il y a neuf pas. Partez de 2 et ajoutez 2 neuf fois : $a_{10}=2+9×2=20$."
         },
         {
           "en": "For term $n$, use $a_n=a_1+(n−1)d$. The difference can also be negative. In 12, 9, 6, 3, …, each step adds $−3$.",
           "ar": "لإيجاد الحد رقم $n$، استخدم $a_n=a_1+(n−1)d$. وقد يكون الفرق سالباً. في ١٢، ٩، ٦، ٣، … نضيف $−3$ في كل خطوة.",
-          "es": "Para el término $n$, usa $a_n=a_1+(n−1)d$. La diferencia también puede ser negativa. En 12, 9, 6, 3, …, cada paso suma $−3$."
+          "es": "Para el término $n$, usa $a_n=a_1+(n−1)d$. La diferencia también puede ser negativa. En 12, 9, 6, 3, …, cada paso suma $−3$.",
+          "fr": "Pour le terme $n$, utilisez $a_n=a_1+(n−1)d$. La raison peut aussi être négative. Dans 12, 9, 6, 3, …, chaque pas ajoute $−3$."
         }
       ],
       "stepDiagram": true
@@ -376,7 +407,8 @@
       "text": {
         "en": "Geometric sequences: multiply by the same factor",
         "ar": "المتتاليات الهندسية: اضرب في العامل نفسه",
-        "es": "Sucesiones geométricas: multiplica por el mismo factor"
+        "es": "Sucesiones geométricas: multiplica por el mismo factor",
+        "fr": "Suites géométriques : multiplier toujours par le même facteur"
       }
     },
     {
@@ -384,7 +416,8 @@
       "text": {
         "en": "Start with 2 counters and double the whole collection each round. The counts are **2, 4, 8, 16, 32**. Divide each term by the one before it. The answer is always 2, so the **common ratio** is $r=2$. The collection gets bigger, so doubling it adds more counters each time.",
         "ar": "ابدأ بقطعتين وضاعف المجموعة كلها في كل جولة. الأعداد هي **٢، ٤، ٨، ١٦، ٣٢**. اقسم كل حد على الحد الذي قبله. الناتج دائماً ٢، لذا فإن **النسبة المشتركة** هي $r=2$. تكبر المجموعة، فتضيف مضاعفتها عدداً أكبر من القطع في كل مرة.",
-        "es": "Empieza con 2 fichas y duplica toda la colección en cada ronda. Los recuentos son **2, 4, 8, 16, 32**. Divide cada término entre el anterior. La respuesta siempre es 2, así que la **razón común** es $r=2$. La colección crece, así que duplicarla añade más fichas cada vez."
+        "es": "Empieza con 2 fichas y duplica toda la colección en cada ronda. Los recuentos son **2, 4, 8, 16, 32**. Divide cada término entre el anterior. La respuesta siempre es 2, así que la **razón común** es $r=2$. La colección crece, así que duplicarla añade más fichas cada vez.",
+        "fr": "Partez de 2 jetons et doublez toute la collection à chaque tour. Les nombres sont **2, 4, 8, 16, 32**. Divisez chaque terme par le précédent. La réponse est toujours 2, donc la **raison** est $r=2$. La collection grandit, donc la doubler ajoute chaque fois plus de jetons."
       }
     },
     {
@@ -401,7 +434,8 @@
       "caption": {
         "en": "Geometric growth, on the same axes as the previous graph. Each point is twice as high as the previous one. The increases are 2, 4, 8 and 16.",
         "ar": "النمو الهندسي على مقياس الرسم السابق نفسه. ارتفاع كل نقطة ضعف ارتفاع سابقتها. الزيادات هي ٢، ٤، ٨، ١٦.",
-        "es": "Crecimiento geométrico, en los mismos ejes que la gráfica anterior. Cada punto está el doble de alto que el anterior. Los aumentos son 2, 4, 8 y 16."
+        "es": "Crecimiento geométrico, en los mismos ejes que la gráfica anterior. Cada punto está el doble de alto que el anterior. Los aumentos son 2, 4, 8 y 16.",
+        "fr": "Croissance géométrique, sur les mêmes axes que le graphique précédent. Chaque point est deux fois plus haut que le précédent. Les augmentations sont 2, 4, 8 et 16."
       }
     },
     {
@@ -409,18 +443,21 @@
       "title": {
         "en": "Find the 6th geometric term",
         "ar": "أوجد الحد الهندسي السادس",
-        "es": "Halla el 6.º término geométrico"
+        "es": "Halla el 6.º término geométrico",
+        "fr": "Trouver le 6e terme géométrique"
       },
       "steps": [
         {
           "en": "From term 1 to term 6 there are five steps. Double five times: $a_6=2×2^5=64$. In general, $a_n=a_1×r^{n−1}$.",
           "ar": "من الحد الأول إلى الحد السادس خمس خطوات. ضاعف خمس مرات: $a_6=2×2^5=64$. وبصورة عامة، $a_n=a_1×r^{n−1}$.",
-          "es": "Del término 1 al término 6 hay cinco pasos. Duplica cinco veces: $a_6=2×2^5=64$. En general, $a_n=a_1×r^{n−1}$."
+          "es": "Del término 1 al término 6 hay cinco pasos. Duplica cinco veces: $a_6=2×2^5=64$. En general, $a_n=a_1×r^{n−1}$.",
+          "fr": "Du terme 1 au terme 6, il y a cinq pas. Doublez cinq fois : $a_6=2×2^5=64$. En général, $a_n=a_1×r^{n−1}$."
         },
         {
           "en": "A factor between 0 and 1 shrinks positive terms. For example, 48, 24, 12, 6, … uses $r=[[1|2]]$. Each step halves the previous term.",
           "ar": "إذا كان العامل بين ٠ و١، تصغر الحدود الموجبة. مثلاً، في ٤٨، ٢٤، ١٢، ٦، … تكون $r=[[1|2]]$. كل حد نصف الحد السابق.",
-          "es": "Un factor entre 0 y 1 reduce los términos positivos. Por ejemplo, 48, 24, 12, 6, … usa $r=[[1|2]]$. Cada paso deja el término anterior en la mitad."
+          "es": "Un factor entre 0 y 1 reduce los términos positivos. Por ejemplo, 48, 24, 12, 6, … usa $r=[[1|2]]$. Cada paso deja el término anterior en la mitad.",
+          "fr": "Un facteur entre 0 et 1 fait diminuer des termes positifs. Par exemple, 48, 24, 12, 6, … utilise $r=[[1|2]]$. Chaque pas divise le terme précédent par deux."
         }
       ]
     },
@@ -457,7 +494,8 @@
       "caption": {
         "en": "Each bar is double the preceding one. There are five doublings between term 1 and term 6.",
         "ar": "كل عمود ضعف العمود السابق. بين الحد الأول والحد السادس خمس مضاعفات.",
-        "es": "Cada barra es el doble de la anterior. Hay cinco duplicaciones entre el término 1 y el término 6."
+        "es": "Cada barra es el doble de la anterior. Hay cinco duplicaciones entre el término 1 y el término 6.",
+        "fr": "Chaque barre est le double de la précédente. Il y a cinq doublements entre le terme 1 et le terme 6."
       }
     },
     {
@@ -465,7 +503,8 @@
       "text": {
         "en": "Both examples start 2, 4. Those two terms fit both rules. Compare the third term: adding 2 gives 6, while doubling gives 8. Each graph marks whole-number term positions only.",
         "ar": "يبدأ المثالان بالحدّين ٢، ٤، وهما يوافقان القاعدتين. قارن الحد الثالث: إضافة ٢ تعطي ٦، والمضاعفة تعطي ٨. يعرض كل رسم نقاطاً عند أرقام الحدود الصحيحة فقط.",
-        "es": "Ambos ejemplos empiezan con 2, 4. Esos dos términos cumplen ambas reglas. Compara el tercer término: sumar 2 da 6, mientras que duplicar da 8. Cada gráfica marca solo posiciones enteras de los términos."
+        "es": "Ambos ejemplos empiezan con 2, 4. Esos dos términos cumplen ambas reglas. Compara el tercer término: sumar 2 da 6, mientras que duplicar da 8. Cada gráfica marca solo posiciones enteras de los términos.",
+        "fr": "Les deux exemples commencent par 2, 4. Ces deux termes conviennent aux deux règles. Comparez le troisième : ajouter 2 donne 6, alors que doubler donne 8. Chaque graphique ne marque que les rangs entiers."
       }
     },
     {
@@ -473,7 +512,8 @@
       "text": {
         "en": "From sequences to sums",
         "ar": "من المتتاليات إلى المجاميع",
-        "es": "De las sucesiones a las sumas"
+        "es": "De las sucesiones a las sumas",
+        "fr": "Des suites aux sommes"
       }
     },
     {
@@ -481,7 +521,8 @@
       "tex": {
         "en": "Sₙ = [[n(a₁ + aₙ)|2]]  (arithmetic)        Sₙ = a₁ [[1 − rⁿ|1 − r]]  (geometric, r ≠ 1)",
         "ar": "Sₙ = [[n(a₁ + aₙ)|2]]  (arithmetic)        Sₙ = a₁ [[1 − rⁿ|1 − r]]  (geometric, r ≠ 1)",
-        "es": "Sₙ = [[n(a₁ + aₙ)|2]]  (aritmética)        Sₙ = a₁ [[1 − rⁿ|1 − r]]  (geométrica, r ≠ 1)"
+        "es": "Sₙ = [[n(a₁ + aₙ)|2]]  (aritmética)        Sₙ = a₁ [[1 − rⁿ|1 − r]]  (geométrica, r ≠ 1)",
+        "fr": "Sₙ = [[n(a₁ + aₙ)|2]]  (arithmétique)        Sₙ = a₁ [[1 − rⁿ|1 − r]]  (géométrique, r ≠ 1)"
       }
     },
     {
@@ -492,7 +533,8 @@
           "text": {
             "en": "For an arithmetic sum, write it forwards and backwards and add: each pair of terms gives the same total $a_1 + a_n$, and there are $n$ pairs counting each term twice, so divide by 2. For a geometric sum $S$, the trick is that $S − rS$ cancels almost every term.",
             "ar": "في المجموع الحسابي، اكتبه من البداية ومن النهاية واجمع: كل زوج من الحدود يعطي المجموع نفسه $a_1 + a_n$، وهناك $n$ من الأزواج يُحسب فيها كل حد مرتين، فنقسم على ٢. وفي المجموع الهندسي $S$ تكمن الحيلة في أن $S − rS$ تلغي معظم الحدود.",
-            "es": "Para una suma aritmética, escríbela hacia delante y hacia atrás y suma: cada pareja de términos da el mismo total $a_1 + a_n$, y hay $n$ parejas que cuentan cada término dos veces, así que divide entre 2. Para una suma geométrica $S$, el truco es que $S − rS$ cancela casi todos los términos."
+            "es": "Para una suma aritmética, escríbela hacia delante y hacia atrás y suma: cada pareja de términos da el mismo total $a_1 + a_n$, y hay $n$ parejas que cuentan cada término dos veces, así que divide entre 2. Para una suma geométrica $S$, el truco es que $S − rS$ cancela casi todos los términos.",
+            "fr": "Pour une somme arithmétique, écrivez-la à l’endroit et à l’envers puis additionnez : chaque paire de termes donne le même total $a_1 + a_n$, et il y a $n$ paires qui comptent chaque terme deux fois ; on divise donc par 2. Pour une somme géométrique $S$, l’astuce est que presque tous les termes s’annulent dans $S − rS$."
           }
         },
         {
@@ -500,7 +542,8 @@
           "text": {
             "en": "Gauss’s classroom story: add from 1 to n",
             "ar": "قصة غاوس في المدرسة: جمع الأعداد من ١ إلى n",
-            "es": "La historia escolar de Gauss: sumar de 1 a n"
+            "es": "La historia escolar de Gauss: sumar de 1 a n",
+            "fr": "L’histoire de Gauss à l’école : additionner de 1 à n"
           }
         },
         {
@@ -509,7 +552,8 @@
           "text": {
             "en": "A story told about the young Carl Friedrich Gauss says that he surprised his teacher by adding a long list of consecutive numbers very quickly. The familiar version uses the numbers 1 to 100, although the exact classroom problem is uncertain.",
             "ar": "تروي حكاية عن كارل فريدريش غاوس في طفولته أنه أدهش معلّمه حين جمع قائمة طويلة من الأعداد المتتالية بسرعة. في الرواية الشائعة يجمع الأعداد من ١ إلى ١٠٠، وتفاصيل المسألة الأصلية غير مؤكّدة.",
-            "es": "Una historia sobre el joven Carl Friedrich Gauss cuenta que sorprendió a su maestro al sumar muy rápido una larga lista de números consecutivos. La versión más conocida usa los números del 1 al 100, aunque no se sabe con certeza cuál fue el problema exacto de la clase."
+            "es": "Una historia sobre el joven Carl Friedrich Gauss cuenta que sorprendió a su maestro al sumar muy rápido una larga lista de números consecutivos. La versión más conocida usa los números del 1 al 100, aunque no se sabe con certeza cuál fue el problema exacto de la clase.",
+            "fr": "On raconte que le jeune Carl Friedrich Gauss surprit son maître en additionnant très vite une longue liste de nombres consécutifs. La version habituelle utilise les nombres de 1 à 100, bien que le problème exact posé en classe soit incertain."
           }
         },
         {
@@ -518,7 +562,8 @@
             {
               "en": "Column",
               "ar": "العمود",
-              "es": "Columna"
+              "es": "Columna",
+              "fr": "Colonne"
             },
             "1",
             "2",
@@ -531,7 +576,8 @@
               {
                 "en": "Forward",
                 "ar": "ترتيب تصاعدي",
-                "es": "Hacia delante"
+                "es": "Hacia delante",
+                "fr": "À l’endroit"
               },
               "1",
               "2",
@@ -543,7 +589,8 @@
               {
                 "en": "Backward",
                 "ar": "ترتيب تنازلي",
-                "es": "Hacia atrás"
+                "es": "Hacia atrás",
+                "fr": "À l’envers"
               },
               "$n$",
               "$n−1$",
@@ -555,7 +602,8 @@
               {
                 "en": "Column sum",
                 "ar": "مجموع العمود",
-                "es": "Suma de la columna"
+                "es": "Suma de la columna",
+                "fr": "Somme de la colonne"
               },
               "$n+1$",
               "$n+1$",
@@ -567,7 +615,8 @@
           "caption": {
             "en": "Moving one column to the right adds 1 in the top row and subtracts 1 in the bottom row. The total in every column stays the same.",
             "ar": "بالانتقال عمودًا إلى اليمين يزيد العدد في الصف العلوي ١ وينقص العدد في الصف السفلي ١، فيبقى مجموع كل عمود ثابتًا.",
-            "es": "Al avanzar una columna a la derecha se suma 1 en la fila superior y se resta 1 en la inferior. El total de cada columna no cambia."
+            "es": "Al avanzar una columna a la derecha se suma 1 en la fila superior y se resta 1 en la inferior. El total de cada columna no cambia.",
+            "fr": "Avancer d’une colonne vers la droite ajoute 1 sur la ligne du haut et retire 1 sur celle du bas. Le total de chaque colonne reste le même."
           }
         },
         {
@@ -575,23 +624,27 @@
           "title": {
             "en": "Why the sum is n(n + 1) ÷ 2",
             "ar": "لماذا يساوي المجموع n(n + 1) ÷ 2؟",
-            "es": "Por qué la suma es n(n + 1) ÷ 2"
+            "es": "Por qué la suma es n(n + 1) ÷ 2",
+            "fr": "Pourquoi la somme est n(n + 1) ÷ 2"
           },
           "steps": [
             {
               "en": "Let $S$ be the sum from $1$ to $n$. The two rows above contain the same numbers in opposite orders, so their combined total is $2S$.",
               "ar": "ليكن $S$ مجموع الأعداد من $1$ إلى $n$. الصفان يحتويان على الأعداد نفسها بترتيبين متعاكسين، ولذلك مجموعهما معًا هو $2S$.",
-              "es": "Sea $S$ la suma de $1$ a $n$. Las dos filas anteriores contienen los mismos números en orden contrario, así que juntas suman $2S$."
+              "es": "Sea $S$ la suma de $1$ a $n$. Las dos filas anteriores contienen los mismos números en orden contrario, así que juntas suman $2S$.",
+              "fr": "Soit $S$ la somme de $1$ à $n$. Les deux lignes ci-dessus contiennent les mêmes nombres dans des ordres opposés, donc leur total est $2S$."
             },
             {
               "en": "There are $n$ columns, each with total $n+1$. So $2S = n(n+1)$ and $S = [[n(n+1)|2]]$. This works for odd and even $n$.",
               "ar": "هناك $n$ أعمدة ومجموع كل عمود $n+1$. إذن $2S = n(n+1)$ ومنه $S = [[n(n+1)|2]]$. وتصح الطريقة سواء كان $n$ فرديًا أم زوجيًا.",
-              "es": "Hay $n$ columnas, cada una con total $n+1$. Así, $2S = n(n+1)$ y $S = [[n(n+1)|2]]$. Funciona para $n$ par e impar."
+              "es": "Hay $n$ columnas, cada una con total $n+1$. Así, $2S = n(n+1)$ y $S = [[n(n+1)|2]]$. Funciona para $n$ par e impar.",
+              "fr": "Il y a $n$ colonnes, chacune de total $n+1$. Donc $2S = n(n+1)$ et $S = [[n(n+1)|2]]$. Cela marche que $n$ soit pair ou impair."
             },
             {
               "en": "For $n = 100$, the sum is $100 × 101 ÷ 2 = 5050$. We divide by 2 because we added two copies of the same list.",
               "ar": "عندما يكون $n = 100$، يكون المجموع $100 × 101 ÷ 2 = 5050$. نقسم على ٢ لأننا جمعنا نسختين من القائمة نفسها.",
-              "es": "Para $n = 100$, la suma es $100 × 101 ÷ 2 = 5050$. Dividimos entre 2 porque sumamos dos copias de la misma lista."
+              "es": "Para $n = 100$, la suma es $100 × 101 ÷ 2 = 5050$. Dividimos entre 2 porque sumamos dos copias de la misma lista.",
+              "fr": "Pour $n = 100$, la somme est $100 × 101 ÷ 2 = 5050$. On divise par 2 car on a additionné deux copies de la même liste."
             }
           ]
         }
@@ -602,23 +655,27 @@
       "title": {
         "en": "Saving each month",
         "ar": "الادخار شهرياً",
-        "es": "Ahorrar cada mes"
+        "es": "Ahorrar cada mes",
+        "fr": "Épargner chaque mois"
       },
       "steps": [
         {
           "en": "You save 100 in month 1, 120 in month 2, 140 in month 3… ($d = 20$).",
           "ar": "تدّخر ١٠٠ في الشهر الأول، و١٢٠ في الثاني، و١٤٠ في الثالث… ($d = 20$).",
-          "es": "Ahorras 100 en el mes 1, 120 en el mes 2, 140 en el mes 3… ($d = 20$)."
+          "es": "Ahorras 100 en el mes 1, 120 en el mes 2, 140 en el mes 3… ($d = 20$).",
+          "fr": "Vous épargnez 100 le mois 1, 120 le mois 2, 140 le mois 3… ($d = 20$)."
         },
         {
           "en": "Month 12: $a_{12} = 100 + 11 × 20 = 320$.",
           "ar": "الشهر الثاني عشر: $a_{12} = 100 + 11 × 20 = 320$.",
-          "es": "Mes 12: $a_{12} = 100 + 11 × 20 = 320$."
+          "es": "Mes 12: $a_{12} = 100 + 11 × 20 = 320$.",
+          "fr": "Mois 12 : $a_{12} = 100 + 11 × 20 = 320$."
         },
         {
           "en": "Total: $S_{12} = [[12(100 + 320)|2]] = 2520$.",
           "ar": "المجموع: $S_{12} = [[12(100 + 320)|2]] = 2520$.",
-          "es": "Total: $S_{12} = [[12(100 + 320)|2]] = 2520$."
+          "es": "Total: $S_{12} = [[12(100 + 320)|2]] = 2520$.",
+          "fr": "Total : $S_{12} = [[12(100 + 320)|2]] = 2520$."
         }
       ],
       "stepDiagram": true
@@ -628,17 +685,20 @@
       "wrong": {
         "en": "The 10th term of 5, 8, 11, … is $5 + 10 × 3 = 35$.",
         "ar": "الحد العاشر في ٥، ٨، ١١، … هو $5 + 10 × 3 = 35$.",
-        "es": "El 10.º término de 5, 8, 11, … es $5 + 10 × 3 = 35$."
+        "es": "El 10.º término de 5, 8, 11, … es $5 + 10 × 3 = 35$.",
+        "fr": "Le 10e terme de 5, 8, 11, … est $5 + 10 × 3 = 35$."
       },
       "right": {
         "en": "$5 + 9 × 3 = 32$.",
         "ar": "$5 + 9 × 3 = 32$.",
-        "es": "$5 + 9 × 3 = 32$."
+        "es": "$5 + 9 × 3 = 32$.",
+        "fr": "$5 + 9 × 3 = 32$."
       },
       "why": {
         "en": "From the 1st term to the 10th there are only 9 steps.",
         "ar": "من الحد الأول إلى العاشر ٩ خطوات فقط.",
-        "es": "Del 1.er término al 10.º solo hay 9 pasos."
+        "es": "Del 1.er término al 10.º solo hay 9 pasos.",
+        "fr": "Du 1er au 10e terme, il n’y a que 9 pas."
       }
     },
     {
@@ -648,36 +708,42 @@
           "title": {
             "en": "Loans",
             "ar": "القروض",
-            "es": "Préstamos"
+            "es": "Préstamos",
+            "fr": "Prêts"
           },
           "text": {
             "en": "Monthly balances follow a recursive rule: new balance = old × (1 + rate) − payment.",
             "ar": "يتبع الرصيد الشهري قاعدة استدعائية: الرصيد الجديد = القديم × (١ + الفائدة) − القسط.",
-            "es": "Los saldos mensuales siguen una regla recursiva: saldo nuevo = anterior × (1 + tasa) − pago."
+            "es": "Los saldos mensuales siguen una regla recursiva: saldo nuevo = anterior × (1 + tasa) − pago.",
+            "fr": "Les soldes mensuels suivent une règle de récurrence : nouveau solde = ancien × (1 + taux) − remboursement."
           }
         },
         {
           "title": {
             "en": "Nature",
             "ar": "الطبيعة",
-            "es": "Naturaleza"
+            "es": "Naturaleza",
+            "fr": "Nature"
           },
           "text": {
             "en": "Fibonacci numbers appear in the spiral counts of many sunflower heads and pine cones.",
             "ar": "تظهر أعداد فيبوناتشي في أعداد الحلزونات في كثير من أزهار عباد الشمس والأكواز الصنوبرية.",
-            "es": "Los números de Fibonacci aparecen al contar las espirales de muchos girasoles y piñas de pino."
+            "es": "Los números de Fibonacci aparecen al contar las espirales de muchos girasoles y piñas de pino.",
+            "fr": "Les nombres de Fibonacci apparaissent dans le nombre de spirales de beaucoup de tournesols et de pommes de pin."
           }
         },
         {
           "title": {
             "en": "Programming",
             "ar": "البرمجة",
-            "es": "Programación"
+            "es": "Programación",
+            "fr": "Programmation"
           },
           "text": {
             "en": "Recursive functions solve big problems by calling themselves on smaller ones.",
             "ar": "الدوال الاستدعائية تحل المسائل الكبيرة باستدعاء نفسها على مسائل أصغر.",
-            "es": "Las funciones recursivas resuelven problemas grandes llamándose a sí mismas con otros más pequeños."
+            "es": "Las funciones recursivas resuelven problemas grandes llamándose a sí mismas con otros más pequeños.",
+            "fr": "Les fonctions récursives résolvent de gros problèmes en s’appelant elles-mêmes sur de plus petits."
           }
         }
       ]
@@ -688,7 +754,8 @@
       "text": {
         "en": "Fibonacci's Liber Abaci (1202) posed a puzzle about breeding rabbits whose answer is the sequence 1, 1, 2, 3, 5, 8, … The sequence had appeared earlier in Indian work on the rhythms of Sanskrit poetry.",
         "ar": "طرح كتاب «ليبر أباتشي» لفيبوناتشي (١٢٠٢م) لغزاً عن تكاثر الأرانب جوابه المتتالية ١، ١، ٢، ٣، ٥، ٨، … وكانت هذه المتتالية قد ظهرت قبل ذلك في أعمال هندية عن أوزان الشعر السنسكريتي.",
-        "es": "El Liber Abaci de Fibonacci (1202) planteaba un acertijo sobre la cría de conejos cuya respuesta es la sucesión 1, 1, 2, 3, 5, 8, … La sucesión había aparecido antes en trabajos indios sobre los ritmos de la poesía sánscrita."
+        "es": "El Liber Abaci de Fibonacci (1202) planteaba un acertijo sobre la cría de conejos cuya respuesta es la sucesión 1, 1, 2, 3, 5, 8, … La sucesión había aparecido antes en trabajos indios sobre los ritmos de la poesía sánscrita.",
+        "fr": "Le Liber Abaci de Fibonacci (1202) posa une énigme sur l’élevage de lapins dont la réponse est la suite 1, 1, 2, 3, 5, 8, … Cette suite était apparue plus tôt en Inde, dans des travaux sur les rythmes de la poésie sanskrite."
       }
     },
     {
@@ -696,12 +763,14 @@
       "text": {
         "en": "Nature and growth",
         "ar": "الطبيعة والنمو",
-        "es": "Naturaleza y crecimiento"
+        "es": "Naturaleza y crecimiento",
+        "fr": "Nature et croissance"
       },
       "searchText": {
         "en": "Sunflowers, pine cones and shells hide number patterns.",
         "ar": "عباد الشمس والأكواز الصنوبرية والأصداف تخفي أنماطاً عددية.",
-        "es": "Los girasoles, las piñas de pino y las conchas esconden patrones numéricos."
+        "es": "Los girasoles, las piñas de pino y las conchas esconden patrones numéricos.",
+        "fr": "Les tournesols, les pommes de pin et les coquillages cachent des régularités numériques."
       }
     },
     {
@@ -709,7 +778,8 @@
       "text": {
         "en": "Count the spirals in the head of many sunflowers and you often find neighbouring **Fibonacci numbers**, such as 34 and 55. Each Fibonacci number is the sum of the two before it.",
         "ar": "اعدد الحلزونات في رأس كثير من أزهار عباد الشمس فتجد غالباً **عددين متتاليين من أعداد فيبوناتشي**، مثل ٣٤ و٥٥. وكل عدد من أعداد فيبوناتشي مجموع العددين اللذين قبله.",
-        "es": "Cuenta las espirales de muchos girasoles y a menudo hallarás **números de Fibonacci** vecinos, como 34 y 55. Cada número de Fibonacci es la suma de los dos anteriores."
+        "es": "Cuenta las espirales de muchos girasoles y a menudo hallarás **números de Fibonacci** vecinos, como 34 y 55. Cada número de Fibonacci es la suma de los dos anteriores.",
+        "fr": "Comptez les spirales au cœur d’un tournesol et vous trouverez souvent des **nombres de Fibonacci** voisins, comme 34 et 55. Chaque nombre de Fibonacci est la somme des deux précédents."
       }
     },
     {
@@ -753,7 +823,8 @@
       "caption": {
         "en": "Each bar is the sum of the two above it.",
         "ar": "كل عمود مجموع العمودين اللذين فوقه.",
-        "es": "Cada barra es la suma de las dos que tiene encima."
+        "es": "Cada barra es la suma de las dos que tiene encima.",
+        "fr": "Chaque barre est la somme des deux qui la précèdent."
       }
     },
     {
@@ -762,12 +833,14 @@
         {
           "en": "A recursive sequence: $F_{n+1} = F_n + F_{n−1}$.",
           "ar": "متتالية استدعائية: $F_{n+1} = F_n + F_{n−1}$.",
-          "es": "Una sucesión recursiva: $F_{n+1} = F_n + F_{n−1}$."
+          "es": "Una sucesión recursiva: $F_{n+1} = F_n + F_{n−1}$.",
+          "fr": "Une suite définie par récurrence : $F_{n+1} = F_n + F_{n−1}$."
         },
         {
           "en": "Ratios of neighbours approach the golden ratio ≈ 1.618.",
           "ar": "نسبة كل عدد إلى الذي قبله تقترب من النسبة الذهبية ≈ 1.618.",
-          "es": "Las razones entre vecinos se acercan a la razón áurea ≈ 1.618."
+          "es": "Las razones entre vecinos se acercan a la razón áurea ≈ 1.618.",
+          "fr": "Les rapports de termes voisins s’approchent du nombre d’or ≈ 1.618."
         }
       ]
     },
@@ -776,18 +849,21 @@
       "title": {
         "en": "Next numbers and the ratio",
         "ar": "الأعداد التالية والنسبة",
-        "es": "Los números siguientes y la razón"
+        "es": "Los números siguientes y la razón",
+        "fr": "Les nombres suivants et leur rapport"
       },
       "steps": [
         {
           "en": "After 13, 21 come $34$ and $55$.",
           "ar": "بعد ١٣ و٢١ يأتي $34$ و $55$.",
-          "es": "Después de 13 y 21 vienen $34$ y $55$."
+          "es": "Después de 13 y 21 vienen $34$ y $55$.",
+          "fr": "Après 13, 21 viennent $34$ et $55$."
         },
         {
           "en": "$[[55|34]] ≈ 1.618$: very close to the golden ratio.",
           "ar": "$[[55|34]] ≈ 1.618$: قريبة جداً من النسبة الذهبية.",
-          "es": "$[[55|34]] ≈ 1.618$: muy cerca de la razón áurea."
+          "es": "$[[55|34]] ≈ 1.618$: muy cerca de la razón áurea.",
+          "fr": "$[[55|34]] ≈ 1.618$ : très proche du nombre d’or."
         }
       ],
       "stepDiagram": true
@@ -797,13 +873,15 @@
       "q": {
         "en": "A pattern starts 3, 9, 27, … with a common ratio. Find the fourth term.",
         "ar": "يبدأ نمط بـ٣، ٩، ٢٧، … وله نسبة مشتركة. أوجد الحد الرابع.",
-        "es": "Un patrón empieza 3, 9, 27, … con una razón común. Halla el cuarto término."
+        "es": "Un patrón empieza 3, 9, 27, … con una razón común. Halla el cuarto término.",
+        "fr": "Une suite commence par 3, 9, 27, … avec un rapport constant. Trouvez le quatrième terme."
       },
       "answer": 81,
       "solution": {
         "en": "Each step triples the previous term. The fourth is $27×3=81$.",
         "ar": "في كل خطوة نضرب الحد السابق في ٣. الحد الرابع $27×3=81$.",
-        "es": "Cada paso triplica el término anterior. El cuarto es $27×3=81$."
+        "es": "Cada paso triplica el término anterior. El cuarto es $27×3=81$.",
+        "fr": "Chaque pas triple le terme précédent. Le quatrième est $27×3=81$."
       }
     },
     {
@@ -811,7 +889,8 @@
       "q": {
         "en": "Both patterns begin 2, 4. Which third term gives an arithmetic sequence?",
         "ar": "يبدأ النمطان بـ٢، ٤. أيُّ حد ثالث يعطي متتالية حسابية؟",
-        "es": "Ambos patrones empiezan 2, 4. ¿Qué tercer término da una sucesión aritmética?"
+        "es": "Ambos patrones empiezan 2, 4. ¿Qué tercer término da una sucesión aritmética?",
+        "fr": "Les deux suites commencent par 2, 4. Quel troisième terme donne une suite arithmétique ?"
       },
       "options": [
         "6",
@@ -823,7 +902,8 @@
       "explain": {
         "en": "The first difference is $4−2=2$. Add that same difference to 4 to get 6.",
         "ar": "الفرق الأول هو $4−2=2$. أضف الفرق نفسه إلى ٤ لتحصل على ٦.",
-        "es": "La primera diferencia es $4−2=2$. Suma esa misma diferencia a 4 para obtener 6."
+        "es": "La primera diferencia es $4−2=2$. Suma esa misma diferencia a 4 para obtener 6.",
+        "fr": "La première différence est $4−2=2$. Ajoutez cette même différence à 4 pour obtenir 6."
       }
     },
     {
@@ -831,7 +911,8 @@
       "q": {
         "en": "What is the next term of 2, 6, 18, 54, …?",
         "ar": "ما الحد التالي في ٢، ٦، ١٨، ٥٤، …؟",
-        "es": "¿Cuál es el siguiente término de 2, 6, 18, 54, …?"
+        "es": "¿Cuál es el siguiente término de 2, 6, 18, 54, …?",
+        "fr": "Quel est le terme suivant de 2, 6, 18, 54, … ?"
       },
       "options": [
         "162",
@@ -843,7 +924,8 @@
       "explain": {
         "en": "Geometric with ratio 3: $54 × 3 = 162$.",
         "ar": "متتالية هندسية أساسها ٣: $54 × 3 = 162$.",
-        "es": "Geométrica de razón 3: $54 × 3 = 162$."
+        "es": "Geométrica de razón 3: $54 × 3 = 162$.",
+        "fr": "Géométrique de raison 3 : $54 × 3 = 162$."
       }
     },
     {
@@ -851,14 +933,16 @@
       "q": {
         "en": "Find $1 + 2 + 4 + 8 + ⋯ + 512$ (10 terms).",
         "ar": "أوجد $1 + 2 + 4 + 8 + ⋯ + 512$ (١٠ حدود).",
-        "es": "Halla $1 + 2 + 4 + 8 + ⋯ + 512$ (10 términos)."
+        "es": "Halla $1 + 2 + 4 + 8 + ⋯ + 512$ (10 términos).",
+        "fr": "Trouvez $1 + 2 + 4 + 8 + ⋯ + 512$ (10 termes)."
       },
       "answer": 1023,
       "tol": 0,
       "solution": {
         "en": "$[[2^{10} − 1|2 − 1]] = 1023$.",
         "ar": "$[[2^{10} − 1|2 − 1]] = 1023$.",
-        "es": "$[[2^{10} − 1|2 − 1]] = 1023$."
+        "es": "$[[2^{10} − 1|2 − 1]] = 1023$.",
+        "fr": "$[[2^{10} − 1|2 − 1]] = 1023$."
       }
     },
     {
@@ -867,17 +951,20 @@
         {
           "en": "Arithmetic: add a constant; geometric: multiply by a constant.",
           "ar": "الحسابية: نضيف ثابتاً؛ الهندسية: نضرب في ثابت.",
-          "es": "Aritmética: suma una constante; geométrica: multiplica por una constante."
+          "es": "Aritmética: suma una constante; geométrica: multiplica por una constante.",
+          "fr": "Arithmétique : ajouter une constante ; géométrique : multiplier par une constante."
         },
         {
           "en": "Recursion defines each term from earlier terms.",
           "ar": "الاستدعاء الذاتي يعرّف كل حد بدلالة الحدود السابقة.",
-          "es": "La recursión define cada término a partir de los anteriores."
+          "es": "La recursión define cada término a partir de los anteriores.",
+          "fr": "Une récurrence définit chaque terme à partir des précédents."
         },
         {
           "en": "Pairing and cancelling tricks give quick sum formulas.",
           "ar": "حيل الاقتران والحذف تعطي صيغ جمع سريعة.",
-          "es": "Los trucos de emparejar y cancelar dan fórmulas rápidas para las sumas."
+          "es": "Los trucos de emparejar y cancelar dan fórmulas rápidas para las sumas.",
+          "fr": "Former des paires ou annuler des termes donne vite des formules de sommes."
         }
       ]
     }
@@ -889,7 +976,8 @@
       "note": {
         "en": "recursive and explicit formulas",
         "ar": "الصيغ الاستدعائية والصريحة",
-        "es": "fórmulas recursivas y explícitas"
+        "es": "fórmulas recursivas y explícitas",
+        "fr": "formules de récurrence et formules explicites"
       }
     },
     {
@@ -898,7 +986,8 @@
       "note": {
         "en": "growth by a constant ratio",
         "ar": "النمو بنسبة ثابتة",
-        "es": "crecimiento con razón constante"
+        "es": "crecimiento con razón constante",
+        "fr": "croissance de rapport constant"
       }
     },
     {
@@ -907,7 +996,8 @@
       "note": {
         "en": "friendly introduction",
         "ar": "مدخل ميسّر",
-        "es": "introducción amena"
+        "es": "introducción amena",
+        "fr": "introduction accessible"
       }
     },
     {
@@ -916,7 +1006,8 @@
       "note": {
         "en": "Arabic explanations and practice",
         "ar": "شروح وتمارين بالعربية",
-        "es": "explicaciones y práctica en árabe"
+        "es": "explicaciones y práctica en árabe",
+        "fr": "explications et exercices en arabe"
       }
     },
     {
@@ -925,13 +1016,15 @@
       "note": {
         "en": "the different versions of the schoolroom story",
         "ar": "الروايات المختلفة لقصة غاوس في المدرسة",
-        "es": "las distintas versiones de la historia escolar"
+        "es": "las distintas versiones de la historia escolar",
+        "fr": "les différentes versions de l’histoire de l’école"
       }
     }
   ],
   "definition": {
     "en": "A sequence is an ordered list of terms. A recursive rule gives new terms from earlier ones. An arithmetic sequence adds a fixed amount each step, and a geometric sequence multiplies by a fixed factor.",
     "ar": "المتتالية قائمة مرتّبة من الحدود. والقاعدة التكرارية تعطي حدوداً جديدة باستخدام حدود سابقة. في المتتالية الحسابية نضيف مقداراً ثابتاً، وفي الهندسية نضرب في عامل ثابت.",
-    "es": "Una sucesión es una lista ordenada de términos. Una regla recursiva da términos nuevos a partir de los anteriores. Una sucesión aritmética suma una cantidad fija en cada paso, y una geométrica multiplica por un factor fijo."
+    "es": "Una sucesión es una lista ordenada de términos. Una regla recursiva da términos nuevos a partir de los anteriores. Una sucesión aritmética suma una cantidad fija en cada paso, y una geométrica multiplica por un factor fijo.",
+    "fr": "Une suite est une liste ordonnée de termes. Une règle de récurrence donne les nouveaux termes à partir des précédents. Une suite arithmétique ajoute une quantité fixe à chaque pas, et une suite géométrique multiplie par un facteur fixe."
   }
 }

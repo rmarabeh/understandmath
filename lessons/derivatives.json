@@ -14,28 +14,33 @@
   "title": {
     "en": "Introduction to derivatives",
     "ar": "مدخل إلى المشتقات",
-    "es": "Introducción a las derivadas"
+    "es": "Introducción a las derivadas",
+    "fr": "Introduction aux dérivées"
   },
   "question": {
     "en": "How fast is something changing at one exact instant?",
     "ar": "ما سرعة تغيّر شيء ما في لحظة واحدة بعينها؟",
-    "es": "¿A qué ritmo cambia algo en un instante exacto?"
+    "es": "¿A qué ritmo cambia algo en un instante exacto?",
+    "fr": "À quelle vitesse quelque chose change-t-il à un instant précis ?"
   },
   "objectives": [
     {
       "en": "Interpret the derivative as the slope of a tangent line and an instantaneous rate of change.",
       "ar": "تفسير المشتقة على أنها ميل المماس ومعدل التغيّر اللحظي.",
-      "es": "Interpretar la derivada como la pendiente de una recta tangente y como una tasa de cambio instantánea."
+      "es": "Interpretar la derivada como la pendiente de una recta tangente y como una tasa de cambio instantánea.",
+      "fr": "Interpréter la dérivée comme la pente d’une tangente et comme un taux de variation instantané."
     },
     {
       "en": "Compute a derivative from the limit definition for $x²$.",
       "ar": "حساب مشتقة $x²$ من تعريف النهاية.",
-      "es": "Calcular una derivada a partir de la definición de límite para $x²$."
+      "es": "Calcular una derivada a partir de la definición de límite para $x²$.",
+      "fr": "Calculer une dérivée à partir de la définition par la limite pour $x²$."
     },
     {
       "en": "Use the power rule to find velocities and turning points.",
       "ar": "استخدام قاعدة القوة لإيجاد السرعات ونقاط التحول.",
-      "es": "Usar la regla de la potencia para hallar velocidades y extremos locales."
+      "es": "Usar la regla de la potencia para hallar velocidades y extremos locales.",
+      "fr": "Utiliser la règle des puissances pour trouver des vitesses et des points stationnaires."
     }
   ],
   "blocks": [
@@ -44,7 +49,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -52,12 +58,14 @@
       "title": {
         "en": "What does the speedometer show?",
         "ar": "ماذا يُظهر عدّاد السرعة؟",
-        "es": "¿Qué muestra el velocímetro?"
+        "es": "¿Qué muestra el velocímetro?",
+        "fr": "Que montre le compteur de vitesse ?"
       },
       "text": {
         "en": "A car pulls away from traffic lights. Its distance from the lights after $t$ seconds is $s = 5t²$ metres. We can always compute an **average** speed = distance ÷ time over an interval. But the speedometer shows the speed at **one instant**, say exactly $t = 2$ s. How can an interval of zero length give a speed?",
         "ar": "تنطلق سيارة من إشارة مرور، وبعدها عن الإشارة بعد $t$ ثانية هو $s = 5t²$ متراً. يمكننا دائماً حساب السرعة **المتوسطة** = المسافة ÷ الزمن على فترة ما. لكن عدّاد السرعة يُظهر السرعة في **لحظة واحدة**، ولتكن $t = 2$ ثانية تماماً. كيف يمكن لفترة طولها صفر أن تعطي سرعة؟",
-        "es": "Un automóvil arranca en un semáforo. Su distancia al semáforo tras $t$ segundos es $s = 5t²$ metros. Siempre podemos calcular una velocidad **media** = distancia ÷ tiempo en un intervalo. Pero el velocímetro muestra la velocidad en **un instante**, por ejemplo exactamente en $t = 2$ s. ¿Cómo puede dar una velocidad un intervalo de longitud cero?"
+        "es": "Un automóvil arranca en un semáforo. Su distancia al semáforo tras $t$ segundos es $s = 5t²$ metros. Siempre podemos calcular una velocidad **media** = distancia ÷ tiempo en un intervalo. Pero el velocímetro muestra la velocidad en **un instante**, por ejemplo exactamente en $t = 2$ s. ¿Cómo puede dar una velocidad un intervalo de longitud cero?",
+        "fr": "Une voiture démarre à un feu. Sa distance au feu après $t$ secondes est $s = 5t²$ mètres. On peut toujours calculer une vitesse **moyenne** = distance ÷ temps sur un intervalle. Mais le compteur indique la vitesse à **un instant**, par exemple exactement à $t = 2$ s. Comment un intervalle de durée nulle peut-il donner une vitesse ?"
       }
     },
     {
@@ -70,22 +78,26 @@
         {
           "en": "Interval",
           "ar": "الفترة",
-          "es": "Intervalo"
+          "es": "Intervalo",
+          "fr": "Intervalle"
         },
         {
           "en": "Distance covered (m)",
           "ar": "المسافة المقطوعة (م)",
-          "es": "Distancia recorrida (m)"
+          "es": "Distancia recorrida (m)",
+          "fr": "Distance parcourue (m)"
         },
         {
           "en": "Time (s)",
           "ar": "الزمن (ث)",
-          "es": "Tiempo (s)"
+          "es": "Tiempo (s)",
+          "fr": "Temps (s)"
         },
         {
           "en": "Average speed (m/s)",
           "ar": "السرعة المتوسطة (م/ث)",
-          "es": "Velocidad media (m/s)"
+          "es": "Velocidad media (m/s)",
+          "fr": "Vitesse moyenne (m/s)"
         }
       ],
       "rows": [
@@ -117,7 +129,8 @@
       "caption": {
         "en": "As the interval shrinks, the average speed homes in on 20 m/s.",
         "ar": "كلما قصرت الفترة اقتربت السرعة المتوسطة من ٢٠ م/ث.",
-        "es": "Al reducirse el intervalo, la velocidad media se va acercando a 20 m/s."
+        "es": "Al reducirse el intervalo, la velocidad media se va acercando a 20 m/s.",
+        "fr": "Quand l’intervalle rétrécit, la vitesse moyenne se rapproche de 20 m/s."
       }
     },
     {
@@ -125,7 +138,8 @@
       "text": {
         "en": "We never divide by zero. Instead we shrink the interval and watch where the average speeds are heading: 25, 22.5, 20.5, 20.05… They approach **20 m/s**, the speed at the instant $t = 2$. That limiting value is the **derivative**. On the graph of $s$ against $t$, each average speed is the slope of a line through two points (a secant); as the points merge, it becomes the slope of the tangent.",
         "ar": "نحن لا نقسم على الصفر أبداً، بل نقصّر الفترة ونراقب إلى أين تتجه السرعات المتوسطة: ٢٥، ٢٢٫٥، ٢٠٫٥، ٢٠٫٠٥… إنها تقترب من **٢٠ م/ث**، وهي السرعة في اللحظة $t = 2$. وهذه القيمة النهائية هي **المشتقة**. وعلى رسم $s$ مقابل $t$ تكون كل سرعة متوسطة ميلَ مستقيم يمر بنقطتين (قاطع)، وعندما تنطبق النقطتان يصبح ميلَ المماس.",
-        "es": "Nunca dividimos entre cero. Lo que hacemos es reducir el intervalo y observar hacia dónde van las velocidades medias: 25, 22.5, 20.5, 20.05… Se acercan a **20 m/s**, la velocidad en el instante $t = 2$. Ese valor límite es la **derivada**. En la gráfica de $s$ según $t$, cada velocidad media es la pendiente de una recta que pasa por dos puntos (una secante); cuando los puntos se juntan, se convierte en la pendiente de la tangente."
+        "es": "Nunca dividimos entre cero. Lo que hacemos es reducir el intervalo y observar hacia dónde van las velocidades medias: 25, 22.5, 20.5, 20.05… Se acercan a **20 m/s**, la velocidad en el instante $t = 2$. Ese valor límite es la **derivada**. En la gráfica de $s$ según $t$, cada velocidad media es la pendiente de una recta que pasa por dos puntos (una secante); cuando los puntos se juntan, se convierte en la pendiente de la tangente.",
+        "fr": "On ne divise jamais par zéro. On réduit plutôt l’intervalle et on observe vers quoi tendent les vitesses moyennes : 25, 22.5, 20.5, 20.05… Elles s’approchent de **20 m/s**, la vitesse à l’instant $t = 2$. Cette valeur limite est la **dérivée**. Sur le graphique de $s$ en fonction de $t$, chaque vitesse moyenne est la pente d’une droite passant par deux points (une sécante) ; quand les points se confondent, elle devient la pente de la tangente."
       }
     },
     {
@@ -133,7 +147,8 @@
       "text": {
         "en": "From average to instant",
         "ar": "من المتوسط إلى اللحظة",
-        "es": "De la media al instante"
+        "es": "De la media al instante",
+        "fr": "De la moyenne à l’instant"
       }
     },
     {
@@ -141,7 +156,8 @@
       "text": {
         "en": "A car's speedometer shows speed at an instant, yet speed is distance ÷ time, which needs two moments. The trick: take the average over a shorter and shorter interval and see what it approaches. Geometrically, a **secant** line through two points of a curve turns into the **tangent** line as the points merge.",
         "ar": "يُظهر عدّاد السرعة في السيارة السرعة في لحظة معينة، مع أن السرعة هي المسافة ÷ الزمن، وهذا يحتاج إلى لحظتين. والحيلة أن نأخذ المتوسط على فترة تقصر أكثر فأكثر ونرى إلى أي قيمة يقترب. وهندسياً، يتحول **القاطع** المار بنقطتين على المنحنى إلى **المماس** عندما تقترب النقطتان حتى تنطبقا.",
-        "es": "El velocímetro muestra la velocidad en un instante, pero la velocidad es distancia ÷ tiempo, y para eso hacen falta dos momentos. El truco: toma la media en un intervalo cada vez más corto y mira a qué se acerca. Geométricamente, una recta **secante** por dos puntos de una curva se convierte en la recta **tangente** cuando los puntos se juntan."
+        "es": "El velocímetro muestra la velocidad en un instante, pero la velocidad es distancia ÷ tiempo, y para eso hacen falta dos momentos. El truco: toma la media en un intervalo cada vez más corto y mira a qué se acerca. Geométricamente, una recta **secante** por dos puntos de una curva se convierte en la recta **tangente** cuando los puntos se juntan.",
+        "fr": "Le compteur d’une voiture indique la vitesse à un instant ; pourtant la vitesse est distance ÷ temps, ce qui demande deux instants. L’astuce : prendre la moyenne sur un intervalle de plus en plus court et voir vers quoi elle tend. Géométriquement, une **sécante** passant par deux points d’une courbe devient la **tangente** quand les points se confondent."
       }
     },
     {
@@ -153,7 +169,8 @@
       "text": {
         "en": "The **derivative** of $f$ at $a$ is the limit of the slopes of secant lines: $f′(a) = \\lim_{h→0} [[f(a + h) − f(a)|h]]$, when this limit exists. It is the slope of the tangent line at $x = a$.",
         "ar": "**مشتقة** الدالة $f$ عند $a$ هي نهاية ميول القواطع: $f′(a) = \\lim_{h→0} [[f(a + h) − f(a)|h]]$ إن وُجدت هذه النهاية، وهي ميل المماس عند $x = a$.",
-        "es": "La **derivada** de $f$ en $a$ es el límite de las pendientes de las rectas secantes: $f′(a) = \\lim_{h→0} [[f(a + h) − f(a)|h]]$, cuando este límite existe. Es la pendiente de la recta tangente en $x = a$."
+        "es": "La **derivada** de $f$ en $a$ es el límite de las pendientes de las rectas secantes: $f′(a) = \\lim_{h→0} [[f(a + h) − f(a)|h]]$, cuando este límite existe. Es la pendiente de la recta tangente en $x = a$.",
+        "fr": "La **dérivée** de $f$ en $a$ est la limite des pentes des sécantes : $f′(a) = \\lim_{h→0} [[f(a + h) − f(a)|h]]$, quand cette limite existe. C’est la pente de la tangente en $x = a$."
       }
     },
     {
@@ -182,7 +199,8 @@
           "label": {
             "en": "tangent, slope 2",
             "ar": "المماس، الميل 2",
-            "es": "tangente, pendiente 2"
+            "es": "tangente, pendiente 2",
+            "fr": "tangente, pente 2"
           },
           "lx": 2.6,
           "dash": true
@@ -193,7 +211,8 @@
           "label": {
             "en": "secant, slope 3",
             "ar": "القاطع، الميل 3",
-            "es": "secante, pendiente 3"
+            "es": "secante, pendiente 3",
+            "fr": "sécante, pente 3"
           },
           "lx": 0.4,
           "dash": true
@@ -217,7 +236,8 @@
       "caption": {
         "en": "The secant through (1, 1) and (2, 4) has slope 3. Slide the second point closer and the secant turns into the tangent with slope 2: that limit is the derivative.",
         "ar": "القاطع المار بـ (1, 1) و (2, 4) ميله 3. قرّب النقطة الثانية فيتحول القاطع إلى المماس ذي الميل 2: وهذه النهاية هي المشتقة.",
-        "es": "La secante por (1, 1) y (2, 4) tiene pendiente 3. Acerca el segundo punto y la secante se convierte en la tangente, de pendiente 2: ese límite es la derivada."
+        "es": "La secante por (1, 1) y (2, 4) tiene pendiente 3. Acerca el segundo punto y la secante se convierte en la tangente, de pendiente 2: ese límite es la derivada.",
+        "fr": "La sécante passant par (1, 1) et (2, 4) a pour pente 3. Rapprochez le second point et la sécante devient la tangente de pente 2 : cette limite est la dérivée."
       }
     },
     {
@@ -229,23 +249,27 @@
       "title": {
         "en": "The derivative of $x²$ is $2x$",
         "ar": "مشتقة $x²$ هي $2x$",
-        "es": "La derivada de $x²$ es $2x$"
+        "es": "La derivada de $x²$ es $2x$",
+        "fr": "La dérivée de $x²$ est $2x$"
       },
       "steps": [
         {
           "en": "$[[(a + h)² − a²|h]] = [[a² + 2ah + h² − a²|h]] = [[2ah + h²|h]]$.",
           "ar": "$[[(a + h)² − a²|h]] = [[a² + 2ah + h² − a²|h]] = [[2ah + h²|h]]$.",
-          "es": "$[[(a + h)² − a²|h]] = [[a² + 2ah + h² − a²|h]] = [[2ah + h²|h]]$."
+          "es": "$[[(a + h)² − a²|h]] = [[a² + 2ah + h² − a²|h]] = [[2ah + h²|h]]$.",
+          "fr": "$[[(a + h)² − a²|h]] = [[a² + 2ah + h² − a²|h]] = [[2ah + h²|h]]$."
         },
         {
           "en": "For $h ≠ 0$ divide by $h$: the secant slope is $2a + h$.",
           "ar": "عندما $h ≠ 0$ نقسم على $h$، فيكون ميل القاطع $2a + h$.",
-          "es": "Para $h ≠ 0$ divide entre $h$: la pendiente de la secante es $2a + h$."
+          "es": "Para $h ≠ 0$ divide entre $h$: la pendiente de la secante es $2a + h$.",
+          "fr": "Pour $h ≠ 0$, divisez par $h$ : la pente de la sécante est $2a + h$."
         },
         {
           "en": "As $h → 0$ this approaches $2a$. So $f′(a) = 2a$. ∎",
           "ar": "عندما $h → 0$ يقترب هذا من $2a$، إذن $f′(a) = 2a$. ∎",
-          "es": "Cuando $h → 0$, esto se acerca a $2a$. Por tanto, $f′(a) = 2a$. ∎"
+          "es": "Cuando $h → 0$, esto se acerca a $2a$. Por tanto, $f′(a) = 2a$. ∎",
+          "fr": "Quand $h → 0$, cela tend vers $2a$. Donc $f′(a) = 2a$. ∎"
         }
       ]
     },
@@ -254,7 +278,8 @@
       "title": {
         "en": "The ε–δ definition of the derivative",
         "ar": "تعريف المشتقة بإبسيلون ودلتا",
-        "es": "La definición ε–δ de la derivada"
+        "es": "La definición ε–δ de la derivada",
+        "fr": "La définition ε–δ de la dérivée"
       },
       "blocks": [
         {
@@ -262,7 +287,8 @@
           "text": {
             "en": "Suppose $f(a)$ is defined and its domain has other points arbitrarily close to $a$. The derivative equals $m$ if **for every** $ε>0$ there is a $δ>0$ such that whenever $0<|h|<δ$ and $a+h$ is in the domain, $|[[f(a+h)−f(a)|h]]−m|<ε$.",
             "ar": "لنفترض أن $f(a)$ معرّفة وأن في مجال الدالة نقاطاً غير $a$ تقترب منها كما نشاء. المشتقة تساوي $m$ إذا كان **لكل** $ε>0$ عدد $δ>0$ بحيث إنه كلما تحقّق $0<|h|<δ$ وكان $a+h$ في المجال، تحقّق $|[[f(a+h)−f(a)|h]]−m|<ε$.",
-            "es": "Supón que $f(a)$ está definida y que su dominio tiene otros puntos tan cerca de $a$ como se quiera. La derivada es igual a $m$ si **para todo** $ε>0$ existe un $δ>0$ tal que siempre que $0<|h|<δ$ y $a+h$ esté en el dominio, $|[[f(a+h)−f(a)|h]]−m|<ε$."
+            "es": "Supón que $f(a)$ está definida y que su dominio tiene otros puntos tan cerca de $a$ como se quiera. La derivada es igual a $m$ si **para todo** $ε>0$ existe un $δ>0$ tal que siempre que $0<|h|<δ$ y $a+h$ esté en el dominio, $|[[f(a+h)−f(a)|h]]−m|<ε$.",
+            "fr": "Supposons que $f(a)$ soit défini et que le domaine contienne d’autres points aussi proches de $a$ que l’on veut. La dérivée est égale à $m$ si, **pour tout** $ε>0$, il existe un $δ>0$ tel que, dès que $0<|h|<δ$ et que $a+h$ est dans le domaine, $|[[f(a+h)−f(a)|h]]−m|<ε$."
           }
         },
         {
@@ -270,7 +296,8 @@
           "text": {
             "en": "For $f(x)=x²$ at $a=1$, the secant slope at any nonzero step is $2+h$. In the graph below, the horizontal axis is the step $h$ and the vertical axis is the secant slope. The hole at $h=0$ marks the step where the original quotient is undefined. The slope error is $|(2+h)−2|=|h|$, so choosing $δ=ε$ works for every tolerance. This shows that $f′(1)=2$.",
             "ar": "للدالة $f(x)=x²$ عند $a=1$، ميل القاطع هو $2+h$ لأي خطوة غير صفرية. في الرسم أدناه المحور الأفقي يمثّل الخطوة $h$، والمحور الرأسي يمثّل ميل القاطع. الدائرة المفتوحة عند $h=0$ تشير إلى أن الكسر الأصلي غير معرّف هناك. مقدار الخطأ في الميل هو $|(2+h)−2|=|h|$، لذلك يكفي اختيار $δ=ε$ لأي دقّة مطلوبة. وهذا يبيّن أن $f′(1)=2$.",
-            "es": "Para $f(x)=x²$ en $a=1$, la pendiente de la secante con cualquier paso no nulo es $2+h$. En la gráfica de abajo, el eje horizontal es el paso $h$ y el vertical es la pendiente de la secante. El hueco en $h=0$ marca el paso donde el cociente original no está definido. El error de la pendiente es $|(2+h)−2|=|h|$, así que elegir $δ=ε$ sirve para cualquier tolerancia. Esto muestra que $f′(1)=2$."
+            "es": "Para $f(x)=x²$ en $a=1$, la pendiente de la secante con cualquier paso no nulo es $2+h$. En la gráfica de abajo, el eje horizontal es el paso $h$ y el vertical es la pendiente de la secante. El hueco en $h=0$ marca el paso donde el cociente original no está definido. El error de la pendiente es $|(2+h)−2|=|h|$, así que elegir $δ=ε$ sirve para cualquier tolerancia. Esto muestra que $f′(1)=2$.",
+            "fr": "Pour $f(x)=x²$ en $a=1$, la pente de la sécante pour tout pas non nul est $2+h$. Sur le graphique ci-dessous, l’axe horizontal est le pas $h$ et l’axe vertical est la pente de la sécante. Le trou en $h=0$ marque le pas où le quotient de départ n’est pas défini. L’erreur sur la pente est $|(2+h)−2|=|h|$, donc choisir $δ=ε$ convient pour toute tolérance. Cela montre que $f′(1)=2$."
           }
         },
         {
@@ -284,7 +311,8 @@
       "text": {
         "en": "For positive integer $n$, the same calculation for $xⁿ$ (using the binomial expansion) gives the **power rule**: the derivative of $xⁿ$ is $n xⁿ⁻¹$. Derivatives also add: the derivative of $f + g$ is $f′ + g′$, and constants factor out.",
         "ar": "عندما يكون $n$ عدداً صحيحاً موجباً، فإن الحساب نفسه مع $xⁿ$ (باستخدام مفكوك ذي الحدين) يعطي **قاعدة القوة**: مشتقة $xⁿ$ هي $n xⁿ⁻¹$. كما أن مشتقة المجموع $f + g$ هي $f′ + g′$، والثوابت تخرج عاملاً مشتركاً.",
-        "es": "Para un entero positivo $n$, el mismo cálculo con $xⁿ$ (usando el desarrollo del binomio) da la **regla de la potencia**: la derivada de $xⁿ$ es $n xⁿ⁻¹$. Las derivadas también se suman: la derivada de $f + g$ es $f′ + g′$, y las constantes salen como factor."
+        "es": "Para un entero positivo $n$, el mismo cálculo con $xⁿ$ (usando el desarrollo del binomio) da la **regla de la potencia**: la derivada de $xⁿ$ es $n xⁿ⁻¹$. Las derivadas también se suman: la derivada de $f + g$ es $f′ + g′$, y las constantes salen como factor.",
+        "fr": "Pour un entier $n$ positif, le même calcul pour $xⁿ$ (avec la formule du binôme) donne la **règle des puissances** : la dérivée de $xⁿ$ est $n xⁿ⁻¹$. Les dérivées s’additionnent aussi : la dérivée de $f + g$ est $f′ + g′$, et les constantes sortent en facteur."
       }
     },
     {
@@ -296,23 +324,27 @@
       "title": {
         "en": "Velocity from position",
         "ar": "السرعة من الموضع",
-        "es": "La velocidad a partir de la posición"
+        "es": "La velocidad a partir de la posición",
+        "fr": "La vitesse à partir de la position"
       },
       "steps": [
         {
           "en": "An object's position is $s(t) = 5t²$ metres.",
           "ar": "موضع جسم $s(t) = 5t²$ متراً.",
-          "es": "La posición de un objeto es $s(t) = 5t²$ metros."
+          "es": "La posición de un objeto es $s(t) = 5t²$ metros.",
+          "fr": "La position d’un objet est $s(t) = 5t²$ mètres."
         },
         {
           "en": "Velocity is the derivative: $v(t) = s′(t) = 10t$.",
           "ar": "السرعة هي المشتقة: $v(t) = s′(t) = 10t$.",
-          "es": "La velocidad es la derivada: $v(t) = s′(t) = 10t$."
+          "es": "La velocidad es la derivada: $v(t) = s′(t) = 10t$.",
+          "fr": "La vitesse est la dérivée : $v(t) = s′(t) = 10t$."
         },
         {
           "en": "At $t = 3$ s: $v = 30$ m/s.",
           "ar": "عند $t = 3$ ثوانٍ: $v = 30$ م/ث.",
-          "es": "En $t = 3$ s: $v = 30$ m/s."
+          "es": "En $t = 3$ s: $v = 30$ m/s.",
+          "fr": "À $t = 3$ s : $v = 30$ m/s."
         }
       ],
       "stepDiagram": true
@@ -322,18 +354,21 @@
       "title": {
         "en": "Turning points of $f(x) = x³ − 3x$",
         "ar": "نقاط التحول للدالة $f(x) = x³ − 3x$",
-        "es": "Extremos locales de $f(x) = x³ − 3x$"
+        "es": "Extremos locales de $f(x) = x³ − 3x$",
+        "fr": "Points stationnaires de $f(x) = x³ − 3x$"
       },
       "steps": [
         {
           "en": "$f′(x) = 3x² − 3$. The tangent is horizontal where $f′(x) = 0$: $x = ±1$.",
           "ar": "$f′(x) = 3x² − 3$. يكون المماس أفقياً حيث $f′(x) = 0$، أي $x = ±1$.",
-          "es": "$f′(x) = 3x² − 3$. La tangente es horizontal donde $f′(x) = 0$: $x = ±1$."
+          "es": "$f′(x) = 3x² − 3$. La tangente es horizontal donde $f′(x) = 0$: $x = ±1$.",
+          "fr": "$f′(x) = 3x² − 3$. La tangente est horizontale là où $f′(x) = 0$ : $x = ±1$."
         },
         {
           "en": "$f(−1) = 2$ is a local maximum and $f(1) = −2$ is a local minimum.",
           "ar": "$f(−1) = 2$ قيمة عظمى محلية، و $f(1) = −2$ قيمة صغرى محلية.",
-          "es": "$f(−1) = 2$ es un máximo local y $f(1) = −2$ es un mínimo local."
+          "es": "$f(−1) = 2$ es un máximo local y $f(1) = −2$ es un mínimo local.",
+          "fr": "$f(−1) = 2$ est un maximum local et $f(1) = −2$ est un minimum local."
         }
       ],
       "stepDiagram": true
@@ -343,17 +378,20 @@
       "wrong": {
         "en": "Put $h = 0$ straight into $[[f(a + h) − f(a)|h]]$.",
         "ar": "التعويض مباشرة بـ $h = 0$ في $[[f(a + h) − f(a)|h]]$.",
-        "es": "Poner $h = 0$ directamente en $[[f(a + h) − f(a)|h]]$."
+        "es": "Poner $h = 0$ directamente en $[[f(a + h) − f(a)|h]]$.",
+        "fr": "Mettre directement $h = 0$ dans $[[f(a + h) − f(a)|h]]$."
       },
       "right": {
         "en": "Simplify first, then let $h → 0$.",
         "ar": "بسّط أولاً، ثم اجعل $h → 0$.",
-        "es": "Simplifica primero y luego haz $h → 0$."
+        "es": "Simplifica primero y luego haz $h → 0$.",
+        "fr": "Simplifiez d’abord, puis faites tendre $h → 0$."
       },
       "why": {
         "en": "Substituting $h = 0$ gives $[[0|0]]$, which has no value. The limit asks what the quotient approaches, not its value at $h = 0$.",
         "ar": "التعويض بـ $h = 0$ يعطي $[[0|0]]$ وهو مقدار لا قيمة له. النهاية تسأل عمّا يقترب منه الكسر، لا عن قيمته عند $h = 0$.",
-        "es": "Al sustituir $h = 0$ se obtiene $[[0|0]]$, que no tiene valor. El límite pregunta a qué se acerca el cociente, no cuánto vale en $h = 0$."
+        "es": "Al sustituir $h = 0$ se obtiene $[[0|0]]$, que no tiene valor. El límite pregunta a qué se acerca el cociente, no cuánto vale en $h = 0$.",
+        "fr": "Remplacer $h$ par $0$ donne $[[0|0]]$, qui n’a pas de valeur. La limite demande vers quoi tend le quotient, et non sa valeur en $h = 0$."
       }
     },
     {
@@ -361,17 +399,20 @@
       "wrong": {
         "en": "$(x² · x³)′ = 2x · 3x²$",
         "ar": "$(x² · x³)′ = 2x · 3x²$",
-        "es": "$(x² · x³)′ = 2x · 3x²$"
+        "es": "$(x² · x³)′ = 2x · 3x²$",
+        "fr": "$(x² · x³)′ = 2x · 3x²$"
       },
       "right": {
         "en": "$(x⁵)′ = 5x⁴$",
         "ar": "$(x⁵)′ = 5x⁴$",
-        "es": "$(x⁵)′ = 5x⁴$"
+        "es": "$(x⁵)′ = 5x⁴$",
+        "fr": "$(x⁵)′ = 5x⁴$"
       },
       "why": {
         "en": "The derivative of a product is not the product of the derivatives ($2x · 3x² = 6x³$). The product rule is $(fg)′ = f′g + fg′$.",
         "ar": "مشتقة حاصل الضرب ليست حاصل ضرب المشتقتين ($2x · 3x² = 6x³$)، وإنما $(fg)′ = f′g + fg′$.",
-        "es": "La derivada de un producto no es el producto de las derivadas ($2x · 3x² = 6x³$). La regla del producto es $(fg)′ = f′g + fg′$."
+        "es": "La derivada de un producto no es el producto de las derivadas ($2x · 3x² = 6x³$). La regla del producto es $(fg)′ = f′g + fg′$.",
+        "fr": "La dérivée d’un produit n’est pas le produit des dérivées ($2x · 3x² = 6x³$). La règle du produit est $(fg)′ = f′g + fg′$."
       }
     },
     {
@@ -381,36 +422,42 @@
           "title": {
             "en": "Motion",
             "ar": "الحركة",
-            "es": "Movimiento"
+            "es": "Movimiento",
+            "fr": "Mouvement"
           },
           "text": {
             "en": "Velocity is the derivative of position; acceleration is the derivative of velocity.",
             "ar": "السرعة مشتقة الموضع، والتسارع مشتقة السرعة.",
-            "es": "La velocidad es la derivada de la posición; la aceleración es la derivada de la velocidad."
+            "es": "La velocidad es la derivada de la posición; la aceleración es la derivada de la velocidad.",
+            "fr": "La vitesse est la dérivée de la position ; l’accélération est la dérivée de la vitesse."
           }
         },
         {
           "title": {
             "en": "Economics",
             "ar": "الاقتصاد",
-            "es": "Economía"
+            "es": "Economía",
+            "fr": "Économie"
           },
           "text": {
             "en": "Marginal cost is the derivative of total cost with respect to quantity.",
             "ar": "التكلفة الحدّية هي مشتقة التكلفة الكلية بالنسبة إلى الكمية.",
-            "es": "El costo marginal es la derivada del costo total respecto a la cantidad."
+            "es": "El costo marginal es la derivada del costo total respecto a la cantidad.",
+            "fr": "Le coût marginal est la dérivée du coût total par rapport à la quantité."
           }
         },
         {
           "title": {
             "en": "Machine learning",
             "ar": "تعلّم الآلة",
-            "es": "Aprendizaje automático"
+            "es": "Aprendizaje automático",
+            "fr": "Apprentissage automatique"
           },
           "text": {
             "en": "Gradient descent follows derivatives downhill to reduce a model's error.",
             "ar": "تتبع طريقة الانحدار التدريجي المشتقات نزولاً لتقليل خطأ النموذج.",
-            "es": "El descenso de gradiente sigue las derivadas cuesta abajo para reducir el error de un modelo."
+            "es": "El descenso de gradiente sigue las derivadas cuesta abajo para reducir el error de un modelo.",
+            "fr": "La descente de gradient suit les dérivées vers le bas pour réduire l’erreur d’un modèle."
           }
         }
       ]
@@ -421,7 +468,8 @@
       "text": {
         "en": "Pierre de Fermat found tangents and maxima with a method close to the derivative in the 1630s. Isaac Newton (his \"fluxions\", from the 1660s) and Gottfried Wilhelm Leibniz (who published in 1684 and introduced the notation $[[dy|dx]]$) developed calculus independently, which led to a bitter priority dispute. The precise limit definition came in the 19th century with Cauchy and Weierstrass.",
         "ar": "توصّل بيير دي فيرما في ثلاثينيات القرن السابع عشر إلى المماسات والقيم العظمى بطريقة قريبة من المشتقة. وطوّر إسحاق نيوتن («التدفقات» منذ ستينيات القرن السابع عشر) وغوتفريد لايبنتز (الذي نشر عام ١٦٨٤ وأدخل الرمز $[[dy|dx]]$) حساب التفاضل كلٌّ على حدة، مما أدى إلى نزاع مرير على الأسبقية. أما تعريف النهاية الدقيق فجاء في القرن التاسع عشر على يد كوشي وفايرشتراس.",
-        "es": "Pierre de Fermat halló tangentes y máximos con un método cercano a la derivada en la década de 1630. Isaac Newton (sus «fluxiones», desde la década de 1660) y Gottfried Wilhelm Leibniz (que publicó en 1684 e introdujo la notación $[[dy|dx]]$) desarrollaron el cálculo de forma independiente, lo que provocó una amarga disputa por la prioridad. La definición precisa de límite llegó en el siglo XIX con Cauchy y Weierstrass."
+        "es": "Pierre de Fermat halló tangentes y máximos con un método cercano a la derivada en la década de 1630. Isaac Newton (sus «fluxiones», desde la década de 1660) y Gottfried Wilhelm Leibniz (que publicó en 1684 e introdujo la notación $[[dy|dx]]$) desarrollaron el cálculo de forma independiente, lo que provocó una amarga disputa por la prioridad. La definición precisa de límite llegó en el siglo XIX con Cauchy y Weierstrass.",
+        "fr": "Dans les années 1630, Pierre de Fermat trouva des tangentes et des maximums par une méthode proche de la dérivée. Isaac Newton (ses « fluxions », à partir des années 1660) et Gottfried Wilhelm Leibniz (qui publia en 1684 et introduisit la notation $[[dy|dx]]$) développèrent le calcul infinitésimal indépendamment, ce qui provoqua une âpre querelle de priorité. La définition précise par la limite est venue au XIXe siècle avec Cauchy et Weierstrass."
       }
     },
     {
@@ -429,12 +477,14 @@
       "text": {
         "en": "Sport and motion",
         "ar": "الرياضة والحركة",
-        "es": "Deporte y movimiento"
+        "es": "Deporte y movimiento",
+        "fr": "Sport et mouvement"
       },
       "searchText": {
         "en": "Every throw, kick and jump follows a parabola. The top of the curve is the vertex.",
         "ar": "كل رمية وركلة وقفزة تتبع قطعاً مكافئاً، وقمة المنحنى هي الرأس.",
-        "es": "Todo lanzamiento, patada o salto sigue una parábola. El punto más alto de la curva es el vértice."
+        "es": "Todo lanzamiento, patada o salto sigue una parábola. El punto más alto de la curva es el vértice.",
+        "fr": "Chaque lancer, tir ou saut suit une parabole. Le point le plus haut de la courbe est le sommet."
       }
     },
     {
@@ -442,7 +492,8 @@
       "text": {
         "en": "Throw a ball straight up at 20 m/s. Gravity slows it by about 10 m/s every second, so it rises, stops for an instant at the top, and falls back. Its height over time is a **parabola**.",
         "ar": "اقذف كرة إلى الأعلى بسرعة ٢٠ م/ث. تبطئها الجاذبية نحو ١٠ م/ث كل ثانية، فترتفع، وتتوقف لحظة في القمة، ثم تعود. وارتفاعها عبر الزمن **قطع مكافئ**.",
-        "es": "Lanza una pelota verticalmente hacia arriba a 20 m/s. La gravedad la frena unos 10 m/s cada segundo, así que sube, se detiene un instante en lo más alto y vuelve a caer. Su altura a lo largo del tiempo es una **parábola**."
+        "es": "Lanza una pelota verticalmente hacia arriba a 20 m/s. La gravedad la frena unos 10 m/s cada segundo, así que sube, se detiene un instante en lo más alto y vuelve a caer. Su altura a lo largo del tiempo es una **parábola**.",
+        "fr": "Lancez une balle verticalement à 20 m/s. La gravité la ralentit d’environ 10 m/s chaque seconde : elle monte, s’arrête un instant en haut, puis retombe. Sa hauteur en fonction du temps est une **parabole**."
       }
     },
     {
@@ -455,12 +506,14 @@
         {
           "en": "Height $h = 20t − 5t²$ is a quadratic function.",
           "ar": "الارتفاع $h = 20t − 5t²$ دالة تربيعية.",
-          "es": "La altura $h = 20t − 5t²$ es una función cuadrática."
+          "es": "La altura $h = 20t − 5t²$ es una función cuadrática.",
+          "fr": "La hauteur $h = 20t − 5t²$ est une fonction du second degré."
         },
         {
           "en": "The derivative is the vertical velocity: it is positive while the ball rises and negative while it falls.",
           "ar": "المشتقة هي السرعة الرأسية: تكون موجبة عند صعود الكرة وسالبة عند هبوطها.",
-          "es": "La derivada es la velocidad vertical: es positiva mientras la pelota sube y negativa mientras cae."
+          "es": "La derivada es la velocidad vertical: es positiva mientras la pelota sube y negativa mientras cae.",
+          "fr": "La dérivée est la vitesse verticale : elle est positive quand la balle monte et négative quand elle descend."
         }
       ]
     },
@@ -469,35 +522,41 @@
       "title": {
         "en": "How high does it go?",
         "ar": "إلى أي ارتفاع تصل الكرة؟",
-        "es": "¿Hasta qué altura llega?"
+        "es": "¿Hasta qué altura llega?",
+        "fr": "À quelle hauteur monte-t-elle ?"
       },
       "steps": [
         {
           "en": "Differentiate the height $h(t) = 20t − 5t²$. The vertical velocity is $h′(t) = 20 − 10t$.",
           "ar": "اشتق دالة الارتفاع $h(t) = 20t − 5t²$. نحصل على السرعة الرأسية $h′(t) = 20 − 10t$.",
-          "es": "Deriva la altura $h(t) = 20t − 5t²$. La velocidad vertical es $h′(t) = 20 − 10t$."
+          "es": "Deriva la altura $h(t) = 20t − 5t²$. La velocidad vertical es $h′(t) = 20 − 10t$.",
+          "fr": "Dérivez la hauteur $h(t) = 20t − 5t²$. La vitesse verticale est $h′(t) = 20 − 10t$."
         },
         {
           "en": "Solve $h′(t) = 0$: $20 − 10t = 0$, so $t = 2$ seconds. The velocity changes from positive to negative there, so the ball reaches its highest point.",
           "ar": "حل المعادلة $h′(t) = 0$: من $20 − 10t = 0$ نجد أن $t = 2$ ثانية. تتغيّر إشارة السرعة من موجبة إلى سالبة، فتكون الكرة عند أعلى نقطة.",
-          "es": "Resuelve $h′(t) = 0$: $20 − 10t = 0$, así que $t = 2$ segundos. Ahí la velocidad pasa de positiva a negativa, así que la pelota alcanza su punto más alto."
+          "es": "Resuelve $h′(t) = 0$: $20 − 10t = 0$, así que $t = 2$ segundos. Ahí la velocidad pasa de positiva a negativa, así que la pelota alcanza su punto más alto.",
+          "fr": "Résolvez $h′(t) = 0$ : $20 − 10t = 0$, donc $t = 2$ secondes. La vitesse y passe du positif au négatif : la balle atteint donc son point le plus haut."
         },
         {
           "en": "Substitute back into the height: $h(2) = 40 − 20 = 20$ metres.",
           "ar": "عوّض في دالة الارتفاع: $h(2) = 40 − 20 = 20$ مترًا.",
-          "es": "Sustituye en la altura: $h(2) = 40 − 20 = 20$ metros."
+          "es": "Sustituye en la altura: $h(2) = 40 − 20 = 20$ metros.",
+          "fr": "Remplacez dans la hauteur : $h(2) = 40 − 20 = 20$ mètres."
         },
         {
           "en": "The ball returns to the ground when $5t(4−t)=0$. The root after launch is $t=4$ seconds.",
           "ar": "تعود الكرة إلى الأرض عندما $5t(4−t)=0$. والحل بعد لحظة القذف هو $t=4$ ثوانٍ.",
-          "es": "La pelota vuelve al suelo cuando $5t(4−t)=0$. La raíz posterior al lanzamiento es $t=4$ segundos."
+          "es": "La pelota vuelve al suelo cuando $5t(4−t)=0$. La raíz posterior al lanzamiento es $t=4$ segundos.",
+          "fr": "La balle revient au sol quand $5t(4−t)=0$. La racine après le lancer est $t=4$ secondes."
         }
       ],
       "stepDiagram": true,
       "intro": {
         "en": "A ball is thrown straight up from ground level. Its height in metres after $t$ seconds is $h(t)=20t−5t²$.",
         "ar": "قُذفت كرة عموديًا من مستوى الأرض. ارتفاعها بالمتر بعد $t$ ثانية هو $h(t)=20t−5t²$.",
-        "es": "Se lanza una pelota verticalmente hacia arriba desde el suelo. Su altura en metros tras $t$ segundos es $h(t)=20t−5t²$."
+        "es": "Se lanza una pelota verticalmente hacia arriba desde el suelo. Su altura en metros tras $t$ segundos es $h(t)=20t−5t²$.",
+        "fr": "On lance une balle verticalement depuis le sol. Sa hauteur en mètres après $t$ secondes est $h(t)=20t−5t²$."
       }
     },
     {
@@ -505,7 +564,8 @@
       "text": {
         "en": "Zoom until the curve looks straight",
         "ar": "كبّر حتى يبدو المنحنى مستقيماً",
-        "es": "Amplía hasta que la curva parezca recta"
+        "es": "Amplía hasta que la curva parezca recta",
+        "fr": "Zoomer jusqu’à ce que la courbe paraisse droite"
       }
     },
     {
@@ -513,7 +573,8 @@
       "text": {
         "en": "Zoom in on $(1,1)$ on the graph of $y=x²$. Track the slope from that fixed point to its neighbour as the distance shrinks.",
         "ar": "كبّر الرسم حول $(1,1)$ على منحنى $y=x²$. تتبّع الميل بين هذه النقطة الثابتة ونقطة مجاورة كلّما صغرت المسافة.",
-        "es": "Amplía alrededor de $(1,1)$ en la gráfica de $y=x²$. Sigue la pendiente desde ese punto fijo hasta su vecino a medida que la distancia se reduce."
+        "es": "Amplía alrededor de $(1,1)$ en la gráfica de $y=x²$. Sigue la pendiente desde ese punto fijo hasta su vecino a medida que la distancia se reduce.",
+        "fr": "Zoomez sur $(1,1)$ dans le graphique de $y=x²$. Suivez la pente entre ce point fixe et son voisin quand la distance diminue."
       }
     },
     {
@@ -525,14 +586,16 @@
       "text": {
         "en": "The secant slope is $[(1+h)²−1]/h=2+h$. As $h$ tends to zero it tends to 2, the tangent slope. The graph increasingly resembles its tangent near the chosen point.",
         "ar": "ميل القاطع $[(1+h)²−1]/h=2+h$. عندما تقترب $h$ من الصفر يقترب الميل من ٢، وهو ميل المماس. ويزداد شبه المنحنى بمماسه قرب النقطة.",
-        "es": "La pendiente de la secante es $[(1+h)²−1]/h=2+h$. Cuando $h$ tiende a cero, tiende a 2, la pendiente de la tangente. Cerca del punto elegido, la gráfica se parece cada vez más a su tangente."
+        "es": "La pendiente de la secante es $[(1+h)²−1]/h=2+h$. Cuando $h$ tiende a cero, tiende a 2, la pendiente de la tangente. Cerca del punto elegido, la gráfica se parece cada vez más a su tangente.",
+        "fr": "La pente de la sécante est $[(1+h)²−1]/h=2+h$. Quand $h$ tend vers zéro, elle tend vers 2, la pente de la tangente. Près du point choisi, le graphique ressemble de plus en plus à sa tangente."
       }
     },
     {
       "q": {
         "en": "Use $(1.001)²=1.002001$. What is the secant slope from $x=1$ to $x=1.001$?",
         "ar": "استخدم $(1.001)²=1.002001$. ما ميل القاطع من $x=1$ إلى $x=1.001$؟",
-        "es": "Usa $(1.001)²=1.002001$. ¿Cuál es la pendiente de la secante de $x=1$ a $x=1.001$?"
+        "es": "Usa $(1.001)²=1.002001$. ¿Cuál es la pendiente de la secante de $x=1$ a $x=1.001$?",
+        "fr": "Utilisez $(1.001)²=1.002001$. Quelle est la pente de la sécante de $x=1$ à $x=1.001$ ?"
       },
       "inlinePractice": true,
       "t": "num",
@@ -541,7 +604,8 @@
       "solution": {
         "en": "The rise is 0.002001 and the run is 0.001, so the slope is 2.001.",
         "ar": "التغيّر الرأسي ٠٫٠٠٢٠٠١ والأفقي ٠٫٠٠١، فالميل ٢٫٠٠١.",
-        "es": "La subida es 0.002001 y el avance es 0.001, así que la pendiente es 2.001."
+        "es": "La subida es 0.002001 y el avance es 0.001, así que la pendiente es 2.001.",
+        "fr": "La variation verticale est 0.002001 et la variation horizontale 0.001, donc la pente est 2.001."
       }
     },
     {
@@ -549,7 +613,8 @@
       "text": {
         "en": "What does a speedometer measure?",
         "ar": "ماذا يقيس عدّاد السرعة؟",
-        "es": "¿Qué mide un velocímetro?"
+        "es": "¿Qué mide un velocímetro?",
+        "fr": "Que mesure un compteur de vitesse ?"
       }
     },
     {
@@ -557,7 +622,8 @@
       "text": {
         "en": "A test car travels along a straight road. After $t$ seconds its distance is $s(t)=2t²$ metres. Its average speed from second 2 to second 3 is 10 m/s. What does the speedometer show at exactly second 3?",
         "ar": "تسير سيارة اختبار على طريق مستقيم. بعد $t$ ثانية تكون المسافة $s(t)=2t²$ متراً. سرعتها المتوسطة من الثانية ٢ إلى الثانية ٣ تساوي ١٠ م/ث. ماذا يعرض العدّاد عند الثانية ٣ بالضبط؟",
-        "es": "Un automóvil de pruebas avanza por un camino recto. Tras $t$ segundos su distancia es $s(t)=2t²$ metros. Su velocidad media del segundo 2 al segundo 3 es de 10 m/s. ¿Qué muestra el velocímetro exactamente en el segundo 3?"
+        "es": "Un automóvil de pruebas avanza por un camino recto. Tras $t$ segundos su distancia es $s(t)=2t²$ metros. Su velocidad media del segundo 2 al segundo 3 es de 10 m/s. ¿Qué muestra el velocímetro exactamente en el segundo 3?",
+        "fr": "Une voiture d’essai roule sur une route droite. Après $t$ secondes, sa distance est $s(t)=2t²$ mètres. Sa vitesse moyenne entre la 2e et la 3e seconde est de 10 m/s. Qu’indique le compteur exactement à la 3e seconde ?"
       }
     },
     {
@@ -569,18 +635,21 @@
       "title": {
         "en": "From average speed to instantaneous speed",
         "ar": "من السرعة المتوسطة إلى السرعة اللحظية",
-        "es": "De la velocidad media a la velocidad instantánea"
+        "es": "De la velocidad media a la velocidad instantánea",
+        "fr": "De la vitesse moyenne à la vitesse instantanée"
       },
       "steps": [
         {
           "en": "Over any nonzero time step $h$, use change in distance divided by change in time: $[[s(3+h)−s(3)|h]]=12+2h$. The same expression works for negative $h$, which uses an earlier point.",
           "ar": "عند خطوة زمنية غير صفرية $h$، اقسم تغيّر المسافة على تغيّر الزمن: $[[s(3+h)−s(3)|h]]=12+2h$. وتعمل الصيغة نفسها عندما تكون $h$ سالبة، أي عند استخدام نقطة أسبق.",
-          "es": "En cualquier paso de tiempo no nulo $h$, usa cambio de distancia entre cambio de tiempo: $[[s(3+h)−s(3)|h]]=12+2h$. La misma expresión sirve para $h$ negativo, que usa un punto anterior."
+          "es": "En cualquier paso de tiempo no nulo $h$, usa cambio de distancia entre cambio de tiempo: $[[s(3+h)−s(3)|h]]=12+2h$. La misma expresión sirve para $h$ negativo, que usa un punto anterior.",
+          "fr": "Sur tout pas de temps $h$ non nul, divisez la variation de distance par la variation de temps : $[[s(3+h)−s(3)|h]]=12+2h$. La même expression convient pour $h$ négatif, qui utilise un point antérieur."
         },
         {
           "en": "From 3 to 3.1 seconds the average is 12.2 m/s. From 2.9 to 3 seconds it is 11.8 m/s. Both approach 12 m/s as the interval shrinks. The derivative is the slope of the tangent and the instantaneous speed here.",
           "ar": "من ٣ إلى ٣٫١ ث تكون السرعة المتوسطة ١٢٫٢ م/ث، ومن ٢٫٩ إلى ٣ ث تكون ١١٫٨ م/ث. تقترب القيمتان من ١٢ م/ث عندما تصغر الفترة. المشتقة هي ميل المماس، وتمثّل هنا السرعة اللحظية.",
-          "es": "De 3 a 3.1 segundos la media es 12.2 m/s. De 2.9 a 3 segundos es 11.8 m/s. Ambas se acercan a 12 m/s cuando el intervalo se reduce. La derivada es aquí la pendiente de la tangente y la velocidad instantánea."
+          "es": "De 3 a 3.1 segundos la media es 12.2 m/s. De 2.9 a 3 segundos es 11.8 m/s. Ambas se acercan a 12 m/s cuando el intervalo se reduce. La derivada es aquí la pendiente de la tangente y la velocidad instantánea.",
+          "fr": "De 3 à 3.1 secondes, la moyenne est 12.2 m/s. De 2.9 à 3 secondes, elle est 11.8 m/s. Les deux tendent vers 12 m/s quand l’intervalle rétrécit. La dérivée est la pente de la tangente et, ici, la vitesse instantanée."
         }
       ]
     },
@@ -590,14 +659,16 @@
       "q": {
         "en": "What average speed does the car have from 3 to 3.01 seconds, in m/s?",
         "ar": "ما السرعة المتوسطة للسيارة من ٣ إلى ٣٫٠١ ث، بالمتر في الثانية؟",
-        "es": "¿Qué velocidad media tiene el automóvil de 3 a 3.01 segundos, en m/s?"
+        "es": "¿Qué velocidad media tiene el automóvil de 3 a 3.01 segundos, en m/s?",
+        "fr": "Quelle est la vitesse moyenne de la voiture entre 3 et 3.01 secondes, en m/s ?"
       },
       "answer": 12.02,
       "tol": 0,
       "solution": {
         "en": "$12+2×0.01=12.02$ m/s.",
         "ar": "$12+2×0.01=12.02$ م/ث.",
-        "es": "$12+2×0.01=12.02$ m/s."
+        "es": "$12+2×0.01=12.02$ m/s.",
+        "fr": "$12+2×0.01=12.02$ m/s."
       }
     },
     {
@@ -605,13 +676,15 @@
       "q": {
         "en": "Find the derivative of $(2x+1)^3$ at $x=0$.",
         "ar": "أوجد مشتقة $(2x+1)^3$ عند $x=0$.",
-        "es": "Halla la derivada de $(2x+1)^3$ en $x=0$."
+        "es": "Halla la derivada de $(2x+1)^3$ en $x=0$.",
+        "fr": "Calculez la dérivée de $(2x+1)^3$ en $x=0$."
       },
       "answer": 6,
       "solution": {
         "en": "The outer cube contributes $3(2x+1)^2$ and the inner expression contributes 2. At 0 the product is 6.",
         "ar": "مشتقة التكعيب الخارجي $3(2x+1)^2$ ومشتقة العبارة الداخلية ٢. عند الصفر حاصل ضربهما ٦.",
-        "es": "El cubo exterior aporta $3(2x+1)^2$ y la expresión interior aporta 2. En 0 el producto es 6."
+        "es": "El cubo exterior aporta $3(2x+1)^2$ y la expresión interior aporta 2. En 0 el producto es 6.",
+        "fr": "Le cube extérieur apporte $3(2x+1)^2$ et l’expression intérieure apporte 2. En 0, le produit vaut 6."
       }
     },
     {
@@ -619,7 +692,8 @@
       "q": {
         "en": "What is the derivative of $x⁴$?",
         "ar": "ما مشتقة $x⁴$؟",
-        "es": "¿Cuál es la derivada de $x⁴$?"
+        "es": "¿Cuál es la derivada de $x⁴$?",
+        "fr": "Quelle est la dérivée de $x⁴$ ?"
       },
       "options": [
         "$4x³$",
@@ -631,7 +705,8 @@
       "explain": {
         "en": "Power rule: bring the 4 down and reduce the power by one: $4x³$.",
         "ar": "قاعدة القوة: ننزل الأس ٤ معاملاً ونطرح واحداً من الأس: $4x³$.",
-        "es": "Regla de la potencia: baja el 4 y reduce la potencia en uno: $4x³$."
+        "es": "Regla de la potencia: baja el 4 y reduce la potencia en uno: $4x³$.",
+        "fr": "Règle des puissances : descendez le 4 et diminuez la puissance de un : $4x³$."
       }
     },
     {
@@ -639,14 +714,16 @@
       "q": {
         "en": "What is the slope of the tangent to $y = x²$ at $x = 3$?",
         "ar": "ما ميل المماس للمنحنى $y = x²$ عند $x = 3$؟",
-        "es": "¿Cuál es la pendiente de la tangente a $y = x²$ en $x = 3$?"
+        "es": "¿Cuál es la pendiente de la tangente a $y = x²$ en $x = 3$?",
+        "fr": "Quelle est la pente de la tangente à $y = x²$ en $x = 3$ ?"
       },
       "answer": 6,
       "tol": 0,
       "solution": {
         "en": "$y′ = 2x = 6$.",
         "ar": "$y′ = 2x = 6$.",
-        "es": "$y′ = 2x = 6$."
+        "es": "$y′ = 2x = 6$.",
+        "fr": "$y′ = 2x = 6$."
       }
     },
     {
@@ -654,14 +731,16 @@
       "q": {
         "en": "Position $s(t) = 4t²$ m. What is the velocity at $t = 2$ s (in m/s)?",
         "ar": "الموضع $s(t) = 4t²$ متراً. ما السرعة عند $t = 2$ ثانية (م/ث)؟",
-        "es": "La posición es $s(t) = 4t²$ m. ¿Cuál es la velocidad en $t = 2$ s (en m/s)?"
+        "es": "La posición es $s(t) = 4t²$ m. ¿Cuál es la velocidad en $t = 2$ s (en m/s)?",
+        "fr": "Position $s(t) = 4t²$ m. Quelle est la vitesse à $t = 2$ s (en m/s) ?"
       },
       "answer": 16,
       "tol": 0,
       "solution": {
         "en": "$s′(t) = 8t$, so $s′(2) = 16$ m/s.",
         "ar": "$s′(t) = 8t$، إذن $s′(2) = 16$ م/ث.",
-        "es": "$s′(t) = 8t$, así que $s′(2) = 16$ m/s."
+        "es": "$s′(t) = 8t$, así que $s′(2) = 16$ m/s.",
+        "fr": "$s′(t) = 8t$, donc $s′(2) = 16$ m/s."
       }
     },
     {
@@ -670,17 +749,20 @@
         {
           "en": "The derivative is the limit of secant slopes: the slope of the tangent.",
           "ar": "المشتقة هي نهاية ميول القواطع، أي ميل المماس.",
-          "es": "La derivada es el límite de las pendientes de las secantes: la pendiente de la tangente."
+          "es": "La derivada es el límite de las pendientes de las secantes: la pendiente de la tangente.",
+          "fr": "La dérivée est la limite des pentes des sécantes : la pente de la tangente."
         },
         {
           "en": "Power rule: $(xⁿ)′ = n xⁿ⁻¹$.",
           "ar": "قاعدة القوة: $(xⁿ)′ = n xⁿ⁻¹$.",
-          "es": "Regla de la potencia: $(xⁿ)′ = n xⁿ⁻¹$."
+          "es": "Regla de la potencia: $(xⁿ)′ = n xⁿ⁻¹$.",
+          "fr": "Règle des puissances : $(xⁿ)′ = n xⁿ⁻¹$."
         },
         {
           "en": "Where $f′ = 0$ the graph can have a maximum or a minimum.",
           "ar": "حيث $f′ = 0$ قد يكون للمنحنى قيمة عظمى أو صغرى.",
-          "es": "Donde $f′ = 0$, la gráfica puede tener un máximo o un mínimo."
+          "es": "Donde $f′ = 0$, la gráfica puede tener un máximo o un mínimo.",
+          "fr": "Là où $f′ = 0$, le graphique peut avoir un maximum ou un minimum."
         }
       ]
     }
@@ -692,7 +774,8 @@
       "note": {
         "en": "secant and tangent slopes, instantaneous velocity",
         "ar": "ميول القواطع والمماسات والسرعة اللحظية",
-        "es": "pendientes de secantes y tangentes, velocidad instantánea"
+        "es": "pendientes de secantes y tangentes, velocidad instantánea",
+        "fr": "pentes des sécantes et des tangentes, vitesse instantanée"
       }
     },
     {
@@ -701,7 +784,8 @@
       "note": {
         "en": "the same idea with simple pictures",
         "ar": "الفكرة نفسها بصور بسيطة",
-        "es": "la misma idea con dibujos sencillos"
+        "es": "la misma idea con dibujos sencillos",
+        "fr": "la même idée avec des images simples"
       }
     },
     {
@@ -710,7 +794,8 @@
       "note": {
         "en": "videos and practice",
         "ar": "فيديوهات وتمارين",
-        "es": "videos y práctica"
+        "es": "videos y práctica",
+        "fr": "vidéos et exercices"
       }
     },
     {
@@ -719,7 +804,8 @@
       "note": {
         "en": "the dy/dx notation",
         "ar": "رمز dy/dx",
-        "es": "la notación dy/dx"
+        "es": "la notación dy/dx",
+        "fr": "la notation dy/dx"
       }
     },
     {
@@ -728,7 +814,8 @@
       "note": {
         "en": "fluxions and motion",
         "ar": "التدفقات والحركة",
-        "es": "las fluxiones y el movimiento"
+        "es": "las fluxiones y el movimiento",
+        "fr": "les fluxions et le mouvement"
       }
     },
     {
@@ -737,7 +824,8 @@
       "note": {
         "en": "discovery-oriented calculus activities",
         "ar": "أنشطة تفاضل وتكامل قائمة على الاكتشاف",
-        "es": "actividades de cálculo orientadas al descubrimiento"
+        "es": "actividades de cálculo orientadas al descubrimiento",
+        "fr": "activités de calcul différentiel fondées sur la découverte"
       }
     },
     {
@@ -746,7 +834,8 @@
       "note": {
         "en": "a classic, friendly introduction (public domain)",
         "ar": "مقدمة كلاسيكية ميسّرة (ملكية عامة)",
-        "es": "una introducción clásica y amena (dominio público)"
+        "es": "una introducción clásica y amena (dominio público)",
+        "fr": "une introduction classique et accessible (domaine public)"
       }
     },
     {
@@ -755,7 +844,8 @@
       "note": {
         "en": "visual videos on calculus, linear algebra and probability",
         "ar": "فيديوهات بصرية في التفاضل والجبر الخطي والاحتمالات",
-        "es": "videos visuales sobre cálculo, álgebra lineal y probabilidad"
+        "es": "videos visuales sobre cálculo, álgebra lineal y probabilidad",
+        "fr": "vidéos visuelles sur l’analyse, l’algèbre linéaire et les probabilités"
       }
     },
     {
@@ -764,13 +854,15 @@
       "note": {
         "en": "Arabic Short by تقنية في دقيقة. The worked example and diagram were created for Understand Math.",
         "ar": "مقطع عربي من قناة «تقنية في دقيقة». المثال المحلول والرسم من إعداد موقع افهم الرياضيات.",
-        "es": "Video corto en árabe de تقنية في دقيقة. El ejemplo resuelto y el diagrama se crearon para Entiende las Matemáticas."
+        "es": "Video corto en árabe de تقنية في دقيقة. El ejemplo resuelto y el diagrama se crearon para Entiende las Matemáticas.",
+        "fr": "Short en arabe de la chaîne تقنية في دقيقة. L’exemple résolu et le schéma ont été créés pour Comprendre les Mathématiques."
       }
     }
   ],
   "definition": {
     "en": "A derivative measures the instantaneous rate of change of a function. On its graph, it is the slope of the tangent at the point.",
     "ar": "المشتقة تقيس معدل تغيّر الدالة عند لحظة أو قيمة معيّنة. وعلى الرسم هي ميل المماس عند النقطة.",
-    "es": "Una derivada mide la tasa de cambio instantánea de una función. En su gráfica, es la pendiente de la tangente en el punto."
+    "es": "Una derivada mide la tasa de cambio instantánea de una función. En su gráfica, es la pendiente de la tangente en el punto.",
+    "fr": "Une dérivée mesure le taux de variation instantané d’une fonction. Sur son graphique, c’est la pente de la tangente au point considéré."
   }
 }

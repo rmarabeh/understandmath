@@ -13,28 +13,33 @@
   "title": {
     "en": "Mean, median and spread",
     "ar": "المتوسط والوسيط والتشتت",
-    "es": "Media, mediana y dispersión"
+    "es": "Media, mediana y dispersión",
+    "fr": "Moyenne, médiane et dispersion"
   },
   "question": {
     "en": "What is a \"typical\" value, and why is the average salary often misleading?",
     "ar": "ما القيمة «النموذجية»؟ ولماذا يكون متوسط الرواتب مضللاً في كثير من الأحيان؟",
-    "es": "¿Qué es un valor «típico» y por qué el salario promedio suele ser engañoso?"
+    "es": "¿Qué es un valor «típico» y por qué el salario promedio suele ser engañoso?",
+    "fr": "Qu’est-ce qu’une valeur « typique », et pourquoi le salaire moyen est-il souvent trompeur ?"
   },
   "objectives": [
     {
       "en": "Read a frequency table and compute mean, median and mode.",
       "ar": "قراءة جدول التكرار وحساب المتوسط الحسابي والوسيط والمنوال.",
-      "es": "Leer una tabla de frecuencias y calcular la media, la mediana y la moda."
+      "es": "Leer una tabla de frecuencias y calcular la media, la mediana y la moda.",
+      "fr": "Lire un tableau d’effectifs et calculer la moyenne, la médiane et le mode."
     },
     {
       "en": "Measure spread with range and standard deviation.",
       "ar": "قياس التشتت بالمدى والانحراف المعياري.",
-      "es": "Medir la dispersión con el rango y la desviación estándar."
+      "es": "Medir la dispersión con el rango y la desviación estándar.",
+      "fr": "Mesurer la dispersion avec l’étendue et l’écart-type."
     },
     {
       "en": "Choose the right summary for the data.",
       "ar": "اختيار المقياس المناسب للبيانات.",
-      "es": "Elegir el resumen adecuado para los datos."
+      "es": "Elegir el resumen adecuado para los datos.",
+      "fr": "Choisir le bon résumé pour les données."
     }
   ],
   "blocks": [
@@ -43,7 +48,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -51,12 +57,14 @@
       "title": {
         "en": "Two basketball players",
         "ar": "لاعبا كرة سلة",
-        "es": "Dos jugadores de baloncesto"
+        "es": "Dos jugadores de baloncesto",
+        "fr": "Deux joueurs de basket"
       },
       "text": {
         "en": "Over five games, Ali scores 10, 11, 9, 10, 10 points and Hassan scores 2, 20, 4, 18, 6. A coach needs someone reliable. Who is better?",
         "ar": "في خمس مباريات سجّل علي ١٠ و١١ و٩ و١٠ و١٠ نقاط، وسجّل حسن ٢ و٢٠ و٤ و١٨ و٦. يحتاج المدرب إلى لاعب يمكن الاعتماد عليه. أيهما أفضل؟",
-        "es": "En cinco partidos, Ali anota 10, 11, 9, 10 y 10 puntos, y Hassan, 2, 20, 4, 18 y 6. El equipo necesita a alguien constante. ¿Quién es mejor?"
+        "es": "En cinco partidos, Ali anota 10, 11, 9, 10 y 10 puntos, y Hassan, 2, 20, 4, 18 y 6. El equipo necesita a alguien constante. ¿Quién es mejor?",
+        "fr": "En cinq matchs, Ali marque 10, 11, 9, 10, 10 points et Hassan 2, 20, 4, 18, 6. L’équipe a besoin de quelqu’un de régulier. Qui est le meilleur ?"
       }
     },
     {
@@ -68,7 +76,8 @@
           "label": {
             "en": "Ali: five games",
             "ar": "علي: خمس مباريات",
-            "es": "Ali: cinco partidos"
+            "es": "Ali: cinco partidos",
+            "fr": "Ali : cinq matchs"
           },
           "value": "10, 11, 9, 10, 10"
         },
@@ -77,7 +86,8 @@
           "label": {
             "en": "Hassan: five games",
             "ar": "حسن: خمس مباريات",
-            "es": "Hassan: cinco partidos"
+            "es": "Hassan: cinco partidos",
+            "fr": "Hassan : cinq matchs"
           },
           "value": "2, 20, 4, 18, 6"
         }
@@ -85,7 +95,8 @@
       "caption": {
         "en": "Ali: five games (10, 11, 9, 10, 10), Hassan: five games (2, 20, 4, 18, 6).",
         "ar": "علي: خمس مباريات (10, 11, 9, 10, 10)، حسن: خمس مباريات (2, 20, 4, 18, 6).",
-        "es": "Ali: cinco partidos (10, 11, 9, 10, 10), Hassan: cinco partidos (2, 20, 4, 18, 6)."
+        "es": "Ali: cinco partidos (10, 11, 9, 10, 10), Hassan: cinco partidos (2, 20, 4, 18, 6).",
+        "fr": "Ali : cinq matchs (10, 11, 9, 10, 10), Hassan : cinq matchs (2, 20, 4, 18, 6)."
       }
     },
     {
@@ -97,7 +108,8 @@
           "label": {
             "en": "Ali, lowest",
             "ar": "علي، الأدنى",
-            "es": "Ali, mínimo"
+            "es": "Ali, mínimo",
+            "fr": "Ali, minimum"
           },
           "value": 9,
           "color": "#0d9488"
@@ -106,7 +118,8 @@
           "label": {
             "en": "Ali, highest",
             "ar": "علي، الأعلى",
-            "es": "Ali, máximo"
+            "es": "Ali, máximo",
+            "fr": "Ali, maximum"
           },
           "value": 11,
           "color": "#0d9488"
@@ -115,7 +128,8 @@
           "label": {
             "en": "Hassan, lowest",
             "ar": "حسن، الأدنى",
-            "es": "Hassan, mínimo"
+            "es": "Hassan, mínimo",
+            "fr": "Hassan, minimum"
           },
           "value": 2,
           "color": "#e11d48"
@@ -124,7 +138,8 @@
           "label": {
             "en": "Hassan, highest",
             "ar": "حسن، الأعلى",
-            "es": "Hassan, máximo"
+            "es": "Hassan, máximo",
+            "fr": "Hassan, maximum"
           },
           "value": 20,
           "color": "#e11d48"
@@ -133,7 +148,8 @@
       "caption": {
         "en": "Same average (10), very different spread.",
         "ar": "المتوسط نفسه (١٠)، والتشتت مختلف جداً.",
-        "es": "El mismo promedio (10), una dispersión muy distinta."
+        "es": "El mismo promedio (10), una dispersión muy distinta.",
+        "fr": "Même moyenne (10), dispersion très différente."
       }
     },
     {
@@ -142,22 +158,26 @@
         {
           "en": "Player",
           "ar": "اللاعب",
-          "es": "Jugador"
+          "es": "Jugador",
+          "fr": "Joueur"
         },
         {
           "en": "Mean",
           "ar": "المتوسط",
-          "es": "Media"
+          "es": "Media",
+          "fr": "Moyenne"
         },
         {
           "en": "Median",
           "ar": "الوسيط",
-          "es": "Mediana"
+          "es": "Mediana",
+          "fr": "Médiane"
         },
         {
           "en": "Range",
           "ar": "المدى",
-          "es": "Rango"
+          "es": "Rango",
+          "fr": "Étendue"
         }
       ],
       "rows": [
@@ -165,7 +185,8 @@
           {
             "en": "Ali",
             "ar": "علي",
-            "es": "Ali"
+            "es": "Ali",
+            "fr": "Ali"
           },
           "10",
           "10",
@@ -175,7 +196,8 @@
           {
             "en": "Hassan",
             "ar": "حسن",
-            "es": "Hassan"
+            "es": "Hassan",
+            "fr": "Hassan"
           },
           "10",
           "6",
@@ -185,7 +207,8 @@
       "caption": {
         "en": "Same mean, very different consistency.",
         "ar": "المتوسط نفسه، لكن الثبات مختلف جداً.",
-        "es": "La misma media, una constancia muy distinta."
+        "es": "La misma media, una constancia muy distinta.",
+        "fr": "Même moyenne, régularité très différente."
       }
     },
     {
@@ -193,7 +216,8 @@
       "text": {
         "en": "Both average 10 points, so the **mean** alone cannot tell them apart. The **median** shows Hassan's typical game is only 6, and the **range** shows how much his scores swing. To describe data we need a centre **and** a spread.",
         "ar": "متوسط كل منهما ١٠ نقاط، لذا لا يميّز **المتوسط** وحده بينهما. ويبيّن **الوسيط** أن مباراة حسن النموذجية ٦ نقاط فقط، ويبيّن **المدى** مقدار تذبذب نتائجه. ولوصف البيانات نحتاج إلى مقياس للمركز **و**مقياس للتشتت.",
-        "es": "Ambos promedian 10 puntos, así que la **media** por sí sola no los distingue. La **mediana** muestra que un partido típico de Hassan es de solo 6, y el **rango** muestra cuánto varían sus puntos. Para describir datos necesitamos un centro **y** una dispersión."
+        "es": "Ambos promedian 10 puntos, así que la **media** por sí sola no los distingue. La **mediana** muestra que un partido típico de Hassan es de solo 6, y el **rango** muestra cuánto varían sus puntos. Para describir datos necesitamos un centro **y** una dispersión.",
+        "fr": "Les deux ont une moyenne de 10 points : la **moyenne** seule ne permet donc pas de les distinguer. La **médiane** montre qu’un match typique de Hassan n’est que de 6, et l’**étendue** montre combien ses scores varient. Pour décrire des données, il faut un centre **et** une dispersion."
       }
     },
     {
@@ -201,7 +225,8 @@
       "text": {
         "en": "Start with the basics",
         "ar": "أساسيات الإحصاء الوصفي",
-        "es": "Empieza por lo básico"
+        "es": "Empieza por lo básico",
+        "fr": "Commencer par les bases"
       }
     },
     {
@@ -209,7 +234,8 @@
       "text": {
         "en": "Suppose six students record how many books they read last month: 6, 2, 10, 4, 2, 6. Each student's count is an **observation**. The number of books read is the **variable**. The **frequency** of a value is how many times it occurs.",
         "ar": "سجّل ستة طلاب عدد الكتب التي قرؤوها الشهر الماضي: ٦، ٢، ١٠، ٤، ٢، ٦. عدد كتب كل طالب هو **مشاهدة**. وعدد الكتب المقروءة هو **المتغير**. أما **تكرار** القيمة فهو عدد مرات ظهورها.",
-        "es": "Supón que seis estudiantes anotan cuántos libros leyeron el mes pasado: 6, 2, 10, 4, 2, 6. El recuento de cada estudiante es una **observación**. El número de libros leídos es la **variable**. La **frecuencia** de un valor es cuántas veces aparece."
+        "es": "Supón que seis estudiantes anotan cuántos libros leyeron el mes pasado: 6, 2, 10, 4, 2, 6. El recuento de cada estudiante es una **observación**. El número de libros leídos es la **variable**. La **frecuencia** de un valor es cuántas veces aparece.",
+        "fr": "Six élèves notent combien de livres ils ont lus le mois dernier : 6, 2, 10, 4, 2, 6. Le nombre de chaque élève est une **observation**. Le nombre de livres lus est la **variable**. L’**effectif** d’une valeur est le nombre de fois où elle apparaît."
       }
     },
     {
@@ -218,7 +244,8 @@
         {
           "en": "Books read",
           "ar": "عدد الكتب المقروءة",
-          "es": "Libros leídos"
+          "es": "Libros leídos",
+          "fr": "Livres lus"
         },
         "2",
         "4",
@@ -230,7 +257,8 @@
           {
             "en": "Frequency",
             "ar": "التكرار",
-            "es": "Frecuencia"
+            "es": "Frecuencia",
+            "fr": "Effectif"
           },
           "2",
           "1",
@@ -241,7 +269,8 @@
       "caption": {
         "en": "The frequencies add up to six observations.",
         "ar": "مجموع التكرارات يساوي ست مشاهدات.",
-        "es": "Las frecuencias suman seis observaciones."
+        "es": "Las frecuencias suman seis observaciones.",
+        "fr": "Les effectifs totalisent six observations."
       }
     },
     {
@@ -249,28 +278,33 @@
       "title": {
         "en": "Four ways to summarise the same data",
         "ar": "أربع طرق لتلخيص البيانات نفسها",
-        "es": "Cuatro formas de resumir los mismos datos"
+        "es": "Cuatro formas de resumir los mismos datos",
+        "fr": "Quatre façons de résumer les mêmes données"
       },
       "steps": [
         {
           "en": "**Mean:** Add all six counts and divide by six: $[[6+2+10+4+2+6|6]]=5$ books.",
           "ar": "**المتوسط الحسابي:** اجمع القيم الست واقسم على ستة: $[[6+2+10+4+2+6|6]]=5$ كتب.",
-          "es": "**Media:** suma los seis recuentos y divide entre seis: $[[6+2+10+4+2+6|6]]=5$ libros."
+          "es": "**Media:** suma los seis recuentos y divide entre seis: $[[6+2+10+4+2+6|6]]=5$ libros.",
+          "fr": "**Moyenne :** additionnez les six nombres et divisez par six : $[[6+2+10+4+2+6|6]]=5$ livres."
         },
         {
           "en": "**Median:** Sort the counts: $2, 2, 4, 6, 6, 10$. Average the middle two, 4 and 6: $[[4+6|2]]=5$ books. With an odd number of observations, use the single middle value.",
           "ar": "**الوسيط:** رتّب القيم: $2, 2, 4, 6, 6, 10$. احسب متوسط القيمتين الوسطيتين ٤ و٦: $[[4+6|2]]=5$ كتب. إذا كان عدد المشاهدات فردياً، خذ القيمة الوسطى وحدها.",
-          "es": "**Mediana:** ordena los recuentos: $2, 2, 4, 6, 6, 10$. Promedia los dos centrales, 4 y 6: $[[4+6|2]]=5$ libros. Con un número impar de observaciones, usa el único valor central."
+          "es": "**Mediana:** ordena los recuentos: $2, 2, 4, 6, 6, 10$. Promedia los dos centrales, 4 y 6: $[[4+6|2]]=5$ libros. Con un número impar de observaciones, usa el único valor central.",
+          "fr": "**Médiane :** rangez les nombres : $2, 2, 4, 6, 6, 10$. Faites la moyenne des deux du milieu, 4 et 6 : $[[4+6|2]]=5$ livres. Avec un nombre impair d’observations, prenez l’unique valeur du milieu."
         },
         {
           "en": "**Mode:** Both 2 and 6 occur twice, more often than any other count. Both are modes. If every value occurs once, there is no mode.",
           "ar": "**المنوال:** يظهر كل من ٢ و٦ مرتين، أي أكثر من بقية القيم، فكلاهما منوال. إذا ظهرت كل قيمة مرة واحدة فلا منوال.",
-          "es": "**Moda:** tanto 2 como 6 aparecen dos veces, más que cualquier otro recuento. Ambos son modas. Si cada valor aparece una sola vez, no hay moda."
+          "es": "**Moda:** tanto 2 como 6 aparecen dos veces, más que cualquier otro recuento. Ambos son modas. Si cada valor aparece una sola vez, no hay moda.",
+          "fr": "**Mode :** 2 et 6 apparaissent chacun deux fois, plus que les autres nombres. Tous deux sont des modes. Si chaque valeur n’apparaît qu’une fois, il n’y a pas de mode."
         },
         {
           "en": "**Range:** Subtract the smallest count from the largest: $10-2=8$ books.",
           "ar": "**المدى:** اطرح أصغر قيمة من أكبر قيمة: $10-2=8$ كتب.",
-          "es": "**Rango:** resta el recuento menor del mayor: $10-2=8$ libros."
+          "es": "**Rango:** resta el recuento menor del mayor: $10-2=8$ libros.",
+          "fr": "**Étendue :** soustrayez le plus petit nombre du plus grand : $10-2=8$ livres."
         }
       ]
     },
@@ -293,7 +327,8 @@
           "label": {
             "en": "Median",
             "ar": "الوسيط",
-            "es": "Mediana"
+            "es": "Mediana",
+            "fr": "Médiane"
           },
           "color": "#e11d48"
         },
@@ -308,7 +343,8 @@
       "caption": {
         "en": "The median of the six book counts lies halfway between the two middle counts, 4 and 6. The line marks each distinct count once. Use the frequency table to see repeated values.",
         "ar": "يقع وسيط الأعداد الستة في منتصف المسافة بين القيمتين الوسطيتين ٤ و٦. يمثّل الخط كل قيمة مختلفة بنقطة واحدة. راجع جدول التكرار لمعرفة القيم المكررة.",
-        "es": "La mediana de los seis recuentos está a medio camino entre los dos centrales, 4 y 6. La recta marca una sola vez cada recuento distinto. Usa la tabla de frecuencias para ver los valores repetidos."
+        "es": "La mediana de los seis recuentos está a medio camino entre los dos centrales, 4 y 6. La recta marca una sola vez cada recuento distinto. Usa la tabla de frecuencias para ver los valores repetidos.",
+        "fr": "La médiane des six nombres de livres se trouve à mi-chemin entre les deux nombres du milieu, 4 et 6. La droite marque chaque nombre distinct une seule fois. Utilisez le tableau d’effectifs pour voir les valeurs répétées."
       }
     },
     {
@@ -316,7 +352,8 @@
       "text": {
         "en": "Suppose the largest book count were 22 instead of 10. The mean would rise from 5 to 7, and the range from 8 to 20. The middle pair would still be 4 and 6, so the median would stay at 5.",
         "ar": "إذا كانت أكبر قيمة ٢٢ بدلاً من ١٠، لارتفع المتوسط من ٥ إلى ٧، وارتفع المدى من ٨ إلى ٢٠. تبقى القيمتان الوسطيتان ٤ و٦، فيظل الوسيط ٥.",
-        "es": "Supón que el recuento mayor fuera 22 en vez de 10. La media subiría de 5 a 7, y el rango, de 8 a 20. La pareja central seguiría siendo 4 y 6, así que la mediana se quedaría en 5."
+        "es": "Supón que el recuento mayor fuera 22 en vez de 10. La media subiría de 5 a 7, y el rango, de 8 a 20. La pareja central seguiría siendo 4 y 6, así que la mediana se quedaría en 5.",
+        "fr": "Supposons que le plus grand nombre de livres soit 22 au lieu de 10. La moyenne passerait de 5 à 7 et l’étendue de 8 à 20. La paire du milieu serait toujours 4 et 6, donc la médiane resterait 5."
       }
     },
     {
@@ -324,7 +361,8 @@
       "text": {
         "en": "One number for a whole group",
         "ar": "عدد واحد لمجموعة كاملة",
-        "es": "Un número para todo un grupo"
+        "es": "Un número para todo un grupo",
+        "fr": "Un seul nombre pour tout un groupe"
       }
     },
     {
@@ -332,7 +370,8 @@
       "text": {
         "en": "Nine friends earn about 3000 each. A tenth friend earns 100000. The mean salary jumps to 12700, which describes nobody in the group. The **median**, the middle value, stays at 3000. Choosing the right \"average\" matters.",
         "ar": "تسعة أصدقاء يتقاضى كل منهم نحو ٣٠٠٠، وصديق عاشر يتقاضى ١٠٠٠٠٠. يقفز متوسط الراتب إلى ١٢٧٠٠، وهو رقم لا يصف أحداً في المجموعة. أما **الوسيط**، أي القيمة الوسطى، فيبقى ٣٠٠٠. اختيار «المتوسط» المناسب أمر مهم.",
-        "es": "Nueve amigos ganan unos 3000 cada uno. Un décimo amigo gana 100 000. El salario medio salta a 12 700, que no describe a nadie del grupo. La **mediana**, el valor central, sigue en 3000. Elegir el «promedio» adecuado importa."
+        "es": "Nueve amigos ganan unos 3000 cada uno. Un décimo amigo gana 100 000. El salario medio salta a 12 700, que no describe a nadie del grupo. La **mediana**, el valor central, sigue en 3000. Elegir el «promedio» adecuado importa.",
+        "fr": "Neuf amis gagnent chacun environ 3000. Un dixième gagne 100000. Le salaire moyen bondit à 12700, ce qui ne décrit personne du groupe. La **médiane**, la valeur du milieu, reste 3000. Il est important de choisir le bon type de « moyenne »."
       }
     },
     {
@@ -340,7 +379,8 @@
       "text": {
         "en": "**Mean**: sum ÷ count. **Median**: the middle value when sorted, or the mean of the two middle values if the count is even. **Mode**: the most common value. **Range**: largest − smallest. **Standard deviation**: a typical distance of the data from the mean.",
         "ar": "**المتوسط الحسابي**: المجموع ÷ العدد. **الوسيط**: القيمة الوسطى بعد الترتيب، أو متوسط القيمتين الوسطيتين إذا كان عدد القيم زوجياً. **المنوال**: القيمة الأكثر تكراراً. **المدى**: الأكبر − الأصغر. **الانحراف المعياري**: البعد النموذجي للبيانات عن المتوسط.",
-        "es": "**Media**: suma ÷ cantidad de datos. **Mediana**: el valor central al ordenar, o la media de los dos centrales si la cantidad es par. **Moda**: el valor más frecuente. **Rango**: mayor − menor. **Desviación estándar**: una distancia típica de los datos a la media."
+        "es": "**Media**: suma ÷ cantidad de datos. **Mediana**: el valor central al ordenar, o la media de los dos centrales si la cantidad es par. **Moda**: el valor más frecuente. **Rango**: mayor − menor. **Desviación estándar**: una distancia típica de los datos a la media.",
+        "fr": "**Moyenne** : somme ÷ effectif. **Médiane** : la valeur du milieu une fois les données rangées, ou la moyenne des deux valeurs du milieu si l’effectif est pair. **Mode** : la valeur la plus fréquente. **Étendue** : la plus grande − la plus petite. **Écart-type** : un écart typique entre les données et la moyenne."
       }
     },
     {
@@ -370,7 +410,8 @@
           "label": {
             "en": "mean 5",
             "ar": "المتوسط 5",
-            "es": "media 5"
+            "es": "media 5",
+            "fr": "moyenne 5"
           },
           "color": "#e11d48"
         }
@@ -395,7 +436,8 @@
       "caption": {
         "en": "The mean is the balance point: the distances below it (−3, −1) and above it (+4) add up to 0.",
         "ar": "المتوسط نقطة التوازن: المسافات تحته (−3، −1) وفوقه (+4) مجموعها 0.",
-        "es": "La media es el punto de equilibrio: las distancias por debajo (−3, −1) y por encima (+4) suman 0."
+        "es": "La media es el punto de equilibrio: las distancias por debajo (−3, −1) y por encima (+4) suman 0.",
+        "fr": "La moyenne est le point d’équilibre : les écarts en dessous (−3, −1) et au-dessus (+4) ont pour somme 0."
       }
     },
     {
@@ -407,7 +449,8 @@
       "text": {
         "en": "The mean is the balance point: if the data were weights on a ruler, it would balance there. A single extreme value pulls the balance point a long way, but it moves the median very little. Two classes can share a mean of 70 while one has scores from 68 to 72 and the other from 40 to 100; spread tells them apart.",
         "ar": "المتوسط هو نقطة التوازن: لو كانت البيانات أثقالاً على مسطرة لتوازنت عنده. والقيمة المتطرفة الواحدة تسحب نقطة التوازن مسافة كبيرة، لكنها تحرك الوسيط قليلاً جداً. وقد يكون لصفين المتوسط نفسه ٧٠، لكن درجات أحدهما بين ٦٨ و٧٢ والآخر بين ٤٠ و١٠٠، والتشتت هو ما يميز بينهما.",
-        "es": "La media es el punto de equilibrio: si los datos fueran pesas sobre una regla, se equilibraría allí. Un solo valor extremo desplaza mucho el punto de equilibrio, pero mueve muy poco la mediana. Dos clases pueden compartir una media de 70 aunque en una las notas vayan de 68 a 72 y en la otra, de 40 a 100; la dispersión las distingue."
+        "es": "La media es el punto de equilibrio: si los datos fueran pesas sobre una regla, se equilibraría allí. Un solo valor extremo desplaza mucho el punto de equilibrio, pero mueve muy poco la mediana. Dos clases pueden compartir una media de 70 aunque en una las notas vayan de 68 a 72 y en la otra, de 40 a 100; la dispersión las distingue.",
+        "fr": "La moyenne est le point d’équilibre : si les données étaient des poids sur une règle, elle serait en équilibre à cet endroit. Une seule valeur extrême déplace beaucoup le point d’équilibre, mais très peu la médiane. Deux classes peuvent avoir la même moyenne de 70, l’une avec des notes de 68 à 72 et l’autre de 40 à 100 ; c’est la dispersion qui les distingue."
       }
     },
     {
@@ -415,18 +458,21 @@
       "title": {
         "en": "Data: 2, 4, 4, 5, 10",
         "ar": "البيانات: ٢، ٤، ٤، ٥، ١٠",
-        "es": "Datos: 2, 4, 4, 5, 10"
+        "es": "Datos: 2, 4, 4, 5, 10",
+        "fr": "Données : 2, 4, 4, 5, 10"
       },
       "steps": [
         {
           "en": "Mean $= [[25|5]] = 5$. Median = 4. Mode = 4. Range = 8.",
           "ar": "المتوسط $= [[25|5]] = 5$. الوسيط = ٤. المنوال = ٤. المدى = ٨.",
-          "es": "Media $= [[25|5]] = 5$. Mediana = 4. Moda = 4. Rango = 8."
+          "es": "Media $= [[25|5]] = 5$. Mediana = 4. Moda = 4. Rango = 8.",
+          "fr": "Moyenne $= [[25|5]] = 5$. Médiane = 4. Mode = 4. Étendue = 8."
         },
         {
           "en": "Deviations from 5: −3, −1, −1, 0, 5; squares sum to 36; $σ = √(36/5) ≈ 2.68$.",
           "ar": "الانحرافات عن ٥: −٣، −١، −١، ٠، ٥، ومجموع مربعاتها ٣٦؛ $σ = √(36/5) ≈ 2.68$.",
-          "es": "Desviaciones respecto a 5: −3, −1, −1, 0, 5; los cuadrados suman 36; $σ = √(36/5) ≈ 2.68$."
+          "es": "Desviaciones respecto a 5: −3, −1, −1, 0, 5; los cuadrados suman 36; $σ = √(36/5) ≈ 2.68$.",
+          "fr": "Écarts à 5 : −3, −1, −1, 0, 5 ; la somme des carrés est 36 ; $σ = √(36/5) ≈ 2.68$."
         }
       ],
       "stepDiagram": true
@@ -437,7 +483,8 @@
       "caption": {
         "en": "Stack the two 4s. The dashed line at 5 marks the mean.",
         "ar": "النقطتان عند ٤ فوق بعضهما. الخط المتقطّع عند ٥ يمثّل المتوسط.",
-        "es": "Apila los dos 4. La línea discontinua en 5 marca la media."
+        "es": "Apila los dos 4. La línea discontinua en 5 marca la media.",
+        "fr": "Empilez les deux 4. La ligne en pointillé à 5 marque la moyenne."
       },
       "values": [
         2,
@@ -452,17 +499,20 @@
       "wrong": {
         "en": "The median of 7, 1, 5 is 1 (the middle one written).",
         "ar": "وسيط ٧، ١، ٥ هو ١ (العدد المكتوب في الوسط).",
-        "es": "La mediana de 7, 1, 5 es 1 (el que está escrito en medio)."
+        "es": "La mediana de 7, 1, 5 es 1 (el que está escrito en medio).",
+        "fr": "La médiane de 7, 1, 5 est 1 (celui écrit au milieu)."
       },
       "right": {
         "en": "Sort first: 1, 5, 7, so the median is 5.",
         "ar": "رتّب أولاً: ١، ٥، ٧، فيكون الوسيط ٥.",
-        "es": "Primero ordena: 1, 5, 7; la mediana es 5."
+        "es": "Primero ordena: 1, 5, 7; la mediana es 5.",
+        "fr": "Rangez d’abord : 1, 5, 7, donc la médiane est 5."
       },
       "why": {
         "en": "The median is the middle of the **sorted** data.",
         "ar": "الوسيط هو منتصف البيانات **المرتبة**.",
-        "es": "La mediana es el valor central de los datos **ordenados**."
+        "es": "La mediana es el valor central de los datos **ordenados**.",
+        "fr": "La médiane est le milieu des données **rangées**."
       }
     },
     {
@@ -472,36 +522,42 @@
           "title": {
             "en": "Income and house prices",
             "ar": "الدخل وأسعار المنازل",
-            "es": "Ingresos y precios de viviendas"
+            "es": "Ingresos y precios de viviendas",
+            "fr": "Revenus et prix des logements"
           },
           "text": {
             "en": "Official statistics usually report the median because a few huge values distort the mean.",
             "ar": "تنشر الإحصاءات الرسمية عادةً الوسيط لأن قيماً ضخمة قليلة تشوّه المتوسط.",
-            "es": "Las estadísticas oficiales suelen dar la mediana porque unos pocos valores enormes distorsionan la media."
+            "es": "Las estadísticas oficiales suelen dar la mediana porque unos pocos valores enormes distorsionan la media.",
+            "fr": "Les statistiques officielles donnent souvent la médiane, car quelques valeurs énormes faussent la moyenne."
           }
         },
         {
           "title": {
             "en": "Manufacturing",
             "ar": "التصنيع",
-            "es": "Fabricación"
+            "es": "Fabricación",
+            "fr": "Fabrication"
           },
           "text": {
             "en": "A small standard deviation in product size means consistent quality.",
             "ar": "الانحراف المعياري الصغير في مقاس المنتج يعني جودة متسقة.",
-            "es": "Una desviación estándar pequeña en el tamaño del producto significa calidad uniforme."
+            "es": "Una desviación estándar pequeña en el tamaño del producto significa calidad uniforme.",
+            "fr": "Un petit écart-type sur la taille des produits signifie une qualité régulière."
           }
         },
         {
           "title": {
             "en": "Weather",
             "ar": "الطقس",
-            "es": "El tiempo"
+            "es": "El tiempo",
+            "fr": "Météo"
           },
           "text": {
             "en": "Average temperature plus spread tells you what to pack.",
             "ar": "متوسط درجة الحرارة مع تشتتها يخبرك بما يجب أن تحمله معك.",
-            "es": "La temperatura media junto con la dispersión te dice qué ropa llevar."
+            "es": "La temperatura media junto con la dispersión te dice qué ropa llevar.",
+            "fr": "La température moyenne et sa dispersion vous disent quoi mettre dans la valise."
           }
         }
       ]
@@ -511,12 +567,14 @@
       "text": {
         "en": "Weather and climate",
         "ar": "الطقس والمناخ",
-        "es": "Tiempo y clima"
+        "es": "Tiempo y clima",
+        "fr": "Météo et climat"
       },
       "searchText": {
         "en": "Forecasts are statistics: averages, ranges, graphs and probabilities.",
         "ar": "التنبؤات الجوية إحصاء: متوسطات ومديات ورسوم واحتمالات.",
-        "es": "Los pronósticos son estadística: promedios, rangos, gráficos y probabilidades."
+        "es": "Los pronósticos son estadística: promedios, rangos, gráficos y probabilidades.",
+        "fr": "Les prévisions sont des statistiques : moyennes, étendues, graphiques et probabilités."
       }
     },
     {
@@ -524,7 +582,8 @@
       "text": {
         "en": "A week of noon temperatures: 31, 33, 34, 30, 28, 29, 32 °C. A chart shows the pattern at a glance, the **mean** gives a typical day, and the **range** shows how much it varied.",
         "ar": "درجات الحرارة عند الظهر خلال أسبوع: ٣١، ٣٣، ٣٤، ٣٠، ٢٨، ٢٩، ٣٢ درجة مئوية. الرسم يُظهر النمط بنظرة، و**المتوسط** يعطي يوماً نموذجياً، و**المدى** يبيّن مقدار التفاوت.",
-        "es": "Una semana de temperaturas al mediodía: 31, 33, 34, 30, 28, 29, 32 °C. Un gráfico muestra el patrón de un vistazo, la **media** da un día típico y el **rango** muestra cuánto variaron."
+        "es": "Una semana de temperaturas al mediodía: 31, 33, 34, 30, 28, 29, 32 °C. Un gráfico muestra el patrón de un vistazo, la **media** da un día típico y el **rango** muestra cuánto variaron.",
+        "fr": "Une semaine de températures à midi : 31, 33, 34, 30, 28, 29, 32 °C. Un graphique montre la tendance d’un coup d’œil, la **moyenne** donne un jour typique et l’**étendue** montre à quel point cela a varié."
       }
     },
     {
@@ -536,7 +595,8 @@
           "label": {
             "en": "Mon",
             "ar": "الاثنين",
-            "es": "Lun"
+            "es": "Lun",
+            "fr": "lun."
           },
           "value": 31
         },
@@ -544,7 +604,8 @@
           "label": {
             "en": "Tue",
             "ar": "الثلاثاء",
-            "es": "Mar"
+            "es": "Mar",
+            "fr": "mar."
           },
           "value": 33
         },
@@ -552,7 +613,8 @@
           "label": {
             "en": "Wed",
             "ar": "الأربعاء",
-            "es": "Mié"
+            "es": "Mié",
+            "fr": "mer."
           },
           "value": 34,
           "color": "#e11d48"
@@ -561,7 +623,8 @@
           "label": {
             "en": "Thu",
             "ar": "الخميس",
-            "es": "Jue"
+            "es": "Jue",
+            "fr": "jeu."
           },
           "value": 30
         },
@@ -569,7 +632,8 @@
           "label": {
             "en": "Fri",
             "ar": "الجمعة",
-            "es": "Vie"
+            "es": "Vie",
+            "fr": "ven."
           },
           "value": 28,
           "color": "#2563eb"
@@ -578,7 +642,8 @@
           "label": {
             "en": "Sat",
             "ar": "السبت",
-            "es": "Sáb"
+            "es": "Sáb",
+            "fr": "sam."
           },
           "value": 29
         },
@@ -586,7 +651,8 @@
           "label": {
             "en": "Sun",
             "ar": "الأحد",
-            "es": "Dom"
+            "es": "Dom",
+            "fr": "dim."
           },
           "value": 32
         }
@@ -594,7 +660,8 @@
       "caption": {
         "en": "Hottest day in red, coolest in blue.",
         "ar": "أحرّ يوم بالأحمر، وأبرده بالأزرق.",
-        "es": "El día más caluroso en rojo; el más fresco, en azul."
+        "es": "El día más caluroso en rojo; el más fresco, en azul.",
+        "fr": "Jour le plus chaud en rouge, le plus frais en bleu."
       }
     },
     {
@@ -603,12 +670,14 @@
         {
           "en": "Mean, median and range summarise the data.",
           "ar": "المتوسط والوسيط والمدى تلخّص البيانات.",
-          "es": "La media, la mediana y el rango resumen los datos."
+          "es": "La media, la mediana y el rango resumen los datos.",
+          "fr": "La moyenne, la médiane et l’étendue résument les données."
         },
         {
           "en": "\"70% chance of rain\" is a probability based on many similar past days.",
           "ar": "«احتمال المطر ٧٠٪» احتمال مبني على أيام سابقة مشابهة كثيرة.",
-          "es": "«70% de probabilidad de lluvia» es una probabilidad basada en muchos días parecidos del pasado."
+          "es": "«70% de probabilidad de lluvia» es una probabilidad basada en muchos días parecidos del pasado.",
+          "fr": "« 70 % de risque de pluie » est une probabilité fondée sur de nombreux jours passés semblables."
         }
       ]
     },
@@ -617,18 +686,21 @@
       "title": {
         "en": "Mean and range of the week",
         "ar": "متوسط الأسبوع ومداه",
-        "es": "Media y rango de la semana"
+        "es": "Media y rango de la semana",
+        "fr": "Moyenne et étendue de la semaine"
       },
       "steps": [
         {
           "en": "Sum: $31 + 33 + 34 + 30 + 28 + 29 + 32 = 217$.",
           "ar": "المجموع: $31 + 33 + 34 + 30 + 28 + 29 + 32 = 217$.",
-          "es": "Suma: $31 + 33 + 34 + 30 + 28 + 29 + 32 = 217$."
+          "es": "Suma: $31 + 33 + 34 + 30 + 28 + 29 + 32 = 217$.",
+          "fr": "Somme : $31 + 33 + 34 + 30 + 28 + 29 + 32 = 217$."
         },
         {
           "en": "Mean: $217 ÷ 7 = 31$ °C. Range: $34 − 28 = 6$ °C.",
           "ar": "المتوسط: $217 ÷ 7 = 31$ °م. المدى: $34 − 28 = 6$ °م.",
-          "es": "Media: $217 ÷ 7 = 31$ °C. Rango: $34 − 28 = 6$ °C."
+          "es": "Media: $217 ÷ 7 = 31$ °C. Rango: $34 − 28 = 6$ °C.",
+          "fr": "Moyenne : $217 ÷ 7 = 31$ °C. Étendue : $34 − 28 = 6$ °C."
         }
       ],
       "stepDiagram": true
@@ -638,7 +710,8 @@
       "text": {
         "en": "Levelling the stacks: a fair share",
         "ar": "تسوية الأبراج: نصيب عادل",
-        "es": "Nivelar las pilas: un reparto justo"
+        "es": "Nivelar las pilas: un reparto justo",
+        "fr": "Niveler les piles : un partage équitable"
       }
     },
     {
@@ -646,7 +719,8 @@
       "text": {
         "en": "Five stacks are 3, 7, 8, 10, and 12 cubes high. Move cubes from the tallest stack to the shortest until the heights agree.",
         "ar": "ارتفاعات خمسة أبراج هي ٣ و٧ و٨ و١٠ و١٢ مكعّباً. انقل المكعّبات من أطول برج إلى أقصر برج حتى تتساوى الارتفاعات.",
-        "es": "Cinco pilas tienen 3, 7, 8, 10 y 12 cubos de altura. Pasa cubos de la pila más alta a la más baja hasta que las alturas coincidan."
+        "es": "Cinco pilas tienen 3, 7, 8, 10 y 12 cubos de altura. Pasa cubos de la pila más alta a la más baja hasta que las alturas coincidan.",
+        "fr": "Cinq piles ont 3, 7, 8, 10 et 12 cubes de haut. Déplacez des cubes de la plus haute vers la plus basse jusqu’à ce que les hauteurs soient égales."
       }
     },
     {
@@ -658,14 +732,16 @@
       "text": {
         "en": "The total stays 40 during every move. Dividing 40 cubes equally among five stacks gives eight per stack, the mean.",
         "ar": "يبقى المجموع ٤٠ في كل نقلة. تقسيم ٤٠ مكعّباً بالتساوي بين خمسة أبراج يعطي ثمانية لكل برج، وهو المتوسط.",
-        "es": "El total sigue siendo 40 en cada movimiento. Al repartir 40 cubos por igual entre cinco pilas tocan ocho por pila: la media."
+        "es": "El total sigue siendo 40 en cada movimiento. Al repartir 40 cubos por igual entre cinco pilas tocan ocho por pila: la media.",
+        "fr": "Le total reste 40 à chaque déplacement. Partager 40 cubes également entre cinq piles en donne huit par pile : la moyenne."
       }
     },
     {
       "q": {
         "en": "Stacks of 4, 9, and 5 cubes are levelled. How many cubes does each stack end with?",
         "ar": "تُسوّى ثلاثة أبراج فيها ٤ و٩ و٥ مكعّبات. كم مكعّباً يبقى في كل برج؟",
-        "es": "Se nivelan pilas de 4, 9 y 5 cubos. ¿Con cuántos cubos termina cada pila?"
+        "es": "Se nivelan pilas de 4, 9 y 5 cubos. ¿Con cuántos cubos termina cada pila?",
+        "fr": "On nivelle des piles de 4, 9 et 5 cubes. Combien de cubes chaque pile a-t-elle à la fin ?"
       },
       "inlinePractice": true,
       "t": "num",
@@ -674,7 +750,8 @@
       "solution": {
         "en": "$(4+9+5)/3=18/3=6$.",
         "ar": "$(4+9+5)/3=18/3=6$.",
-        "es": "$(4+9+5)/3=18/3=6$."
+        "es": "$(4+9+5)/3=18/3=6$.",
+        "fr": "$(4+9+5)/3=18/3=6$."
       }
     },
     {
@@ -682,13 +759,15 @@
       "q": {
         "en": "The median of 3, 7, 9, 13, 20, 24 averages the middle pair. What is it?",
         "ar": "وسيط الأعداد ٣، ٧، ٩، ١٣، ٢٠، ٢٤ هو متوسط القيمتين الوسطيتين. كم يساوي؟",
-        "es": "La mediana de 3, 7, 9, 13, 20, 24 promedia la pareja central. ¿Cuál es?"
+        "es": "La mediana de 3, 7, 9, 13, 20, 24 promedia la pareja central. ¿Cuál es?",
+        "fr": "La médiane de 3, 7, 9, 13, 20, 24 est la moyenne de la paire du milieu. Combien vaut-elle ?"
       },
       "answer": 11,
       "solution": {
         "en": "There are six observations. Use the third and fourth: $[[9+13|2]]=11$.",
         "ar": "هناك ست مشاهدات. استخدم الثالثة والرابعة: $[[9+13|2]]=11$.",
-        "es": "Hay seis observaciones. Usa la tercera y la cuarta: $[[9+13|2]]=11$."
+        "es": "Hay seis observaciones. Usa la tercera y la cuarta: $[[9+13|2]]=11$.",
+        "fr": "Il y a six observations. Utilisez la troisième et la quatrième : $[[9+13|2]]=11$."
       }
     },
     {
@@ -696,35 +775,41 @@
       "q": {
         "en": "House prices in a street: most around 300000, one mansion at 5 million. Which best describes a typical house?",
         "ar": "أسعار المنازل في شارع: معظمها نحو ٣٠٠٠٠٠ وقصر واحد بخمسة ملايين. أي مقياس يصف المنزل النموذجي بأفضل صورة؟",
-        "es": "Precios de las casas de una calle: la mayoría cerca de 300 000 y una mansión de 5 millones. ¿Qué medida describe mejor una casa típica?"
+        "es": "Precios de las casas de una calle: la mayoría cerca de 300 000 y una mansión de 5 millones. ¿Qué medida describe mejor una casa típica?",
+        "fr": "Prix des maisons d’une rue : la plupart autour de 300000, et une villa de luxe à 5 millions. Qu’est-ce qui décrit le mieux une maison typique ?"
       },
       "options": [
         {
           "en": "Median",
           "ar": "الوسيط",
-          "es": "Mediana"
+          "es": "Mediana",
+          "fr": "Médiane"
         },
         {
           "en": "Mean",
           "ar": "المتوسط الحسابي",
-          "es": "Media"
+          "es": "Media",
+          "fr": "Moyenne"
         },
         {
           "en": "Range",
           "ar": "المدى",
-          "es": "Rango"
+          "es": "Rango",
+          "fr": "Étendue"
         },
         {
           "en": "Maximum",
           "ar": "القيمة العظمى",
-          "es": "Máximo"
+          "es": "Máximo",
+          "fr": "Maximum"
         }
       ],
       "answer": 0,
       "explain": {
         "en": "The median ignores how extreme the mansion is; the mean is pulled up by it.",
         "ar": "الوسيط لا يتأثر بمدى تطرف سعر القصر، أما المتوسط فيرتفع بسببه.",
-        "es": "La mediana no tiene en cuenta cuán extrema es la mansión; la media sube por su culpa."
+        "es": "La mediana no tiene en cuenta cuán extrema es la mansión; la media sube por su culpa.",
+        "fr": "La médiane ne tient pas compte du prix extrême de la villa ; la moyenne, elle, est tirée vers le haut."
       }
     },
     {
@@ -732,14 +817,16 @@
       "q": {
         "en": "Find the mean of 3, 7, 8, 10, 12.",
         "ar": "أوجد المتوسط الحسابي للأعداد ٣، ٧، ٨، ١٠، ١٢.",
-        "es": "Halla la media de 3, 7, 8, 10, 12."
+        "es": "Halla la media de 3, 7, 8, 10, 12.",
+        "fr": "Trouvez la moyenne de 3, 7, 8, 10, 12."
       },
       "answer": 8,
       "tol": 0,
       "solution": {
         "en": "$[[40|5]] = 8$.",
         "ar": "$[[40|5]] = 8$.",
-        "es": "$[[40|5]] = 8$."
+        "es": "$[[40|5]] = 8$.",
+        "fr": "$[[40|5]] = 8$."
       }
     },
     {
@@ -747,14 +834,16 @@
       "q": {
         "en": "Find the median of 12, 3, 9, 4.",
         "ar": "أوجد وسيط الأعداد ١٢، ٣، ٩، ٤.",
-        "es": "Halla la mediana de 12, 3, 9, 4."
+        "es": "Halla la mediana de 12, 3, 9, 4.",
+        "fr": "Trouvez la médiane de 12, 3, 9, 4."
       },
       "answer": 6.5,
       "tol": 0,
       "solution": {
         "en": "Sort the data: 3, 4, 9, 12. The median is $[[4+9|2]]=6.5$.",
         "ar": "رتّب البيانات: $3, 4, 9, 12$. الوسيط هو $[[4+9|2]]=6.5$.",
-        "es": "Ordena los datos: 3, 4, 9, 12. La mediana es $[[4+9|2]]=6.5$."
+        "es": "Ordena los datos: 3, 4, 9, 12. La mediana es $[[4+9|2]]=6.5$.",
+        "fr": "Rangez les données : 3, 4, 9, 12. La médiane est $[[4+9|2]]=6.5$."
       }
     },
     {
@@ -762,35 +851,41 @@
       "q": {
         "en": "Which measure identifies the most popular colour in a class survey?",
         "ar": "أي مقياس يحدد اللون الأكثر شيوعاً في استطلاع للصف؟",
-        "es": "¿Qué medida identifica el color más popular en una encuesta de clase?"
+        "es": "¿Qué medida identifica el color más popular en una encuesta de clase?",
+        "fr": "Quelle mesure donne la couleur la plus populaire dans une enquête de classe ?"
       },
       "options": [
         {
           "en": "Mode",
           "ar": "المنوال",
-          "es": "Moda"
+          "es": "Moda",
+          "fr": "Mode"
         },
         {
           "en": "Median",
           "ar": "الوسيط",
-          "es": "Mediana"
+          "es": "Mediana",
+          "fr": "Médiane"
         },
         {
           "en": "Mean",
           "ar": "المتوسط الحسابي",
-          "es": "Media"
+          "es": "Media",
+          "fr": "Moyenne"
         },
         {
           "en": "Range",
           "ar": "المدى",
-          "es": "Rango"
+          "es": "Rango",
+          "fr": "Étendue"
         }
       ],
       "answer": 0,
       "explain": {
         "en": "The mode is the category chosen most frequently.",
         "ar": "المنوال هو الفئة التي تكرر اختيارها أكثر من غيرها.",
-        "es": "La moda es la categoría elegida con más frecuencia."
+        "es": "La moda es la categoría elegida con más frecuencia.",
+        "fr": "Le mode est la catégorie choisie le plus souvent."
       }
     },
     {
@@ -799,17 +894,20 @@
         {
           "en": "Mean = balance point; median = middle; mode = most common.",
           "ar": "المتوسط = نقطة التوازن؛ الوسيط = المنتصف؛ المنوال = الأكثر تكراراً.",
-          "es": "Media = punto de equilibrio; mediana = centro; moda = más frecuente."
+          "es": "Media = punto de equilibrio; mediana = centro; moda = más frecuente.",
+          "fr": "Moyenne = point d’équilibre ; médiane = milieu ; mode = le plus fréquent."
         },
         {
           "en": "Use the median when there are extreme values.",
           "ar": "استخدم الوسيط عند وجود قيم متطرفة.",
-          "es": "Usa la mediana cuando hay valores extremos."
+          "es": "Usa la mediana cuando hay valores extremos.",
+          "fr": "Utilisez la médiane quand il y a des valeurs extrêmes."
         },
         {
           "en": "Spread (range, standard deviation) is as important as the centre.",
           "ar": "التشتت (المدى، الانحراف المعياري) مهم بقدر أهمية المركز.",
-          "es": "La dispersión (rango, desviación estándar) es tan importante como el centro."
+          "es": "La dispersión (rango, desviación estándar) es tan importante como el centro.",
+          "fr": "La dispersion (étendue, écart-type) est aussi importante que le centre."
         }
       ]
     }
@@ -821,7 +919,8 @@
       "note": {
         "en": "mean, median and mode",
         "ar": "المتوسط والوسيط والمنوال",
-        "es": "media, mediana y moda"
+        "es": "media, mediana y moda",
+        "fr": "moyenne, médiane et mode"
       }
     },
     {
@@ -830,7 +929,8 @@
       "note": {
         "en": "standard deviation explained",
         "ar": "شرح الانحراف المعياري",
-        "es": "la desviación estándar explicada"
+        "es": "la desviación estándar explicada",
+        "fr": "l’écart-type expliqué"
       }
     },
     {
@@ -839,7 +939,8 @@
       "note": {
         "en": "worked examples and practice questions",
         "ar": "أمثلة محلولة وأسئلة تدريبية",
-        "es": "ejemplos resueltos y preguntas de práctica"
+        "es": "ejemplos resueltos y preguntas de práctica",
+        "fr": "exemples résolus et questions d’entraînement"
       }
     },
     {
@@ -848,7 +949,8 @@
       "note": {
         "en": "step-by-step example",
         "ar": "مثال خطوة بخطوة",
-        "es": "ejemplo paso a paso"
+        "es": "ejemplo paso a paso",
+        "fr": "exemple pas à pas"
       }
     },
     {
@@ -857,13 +959,15 @@
       "note": {
         "en": "visual probability experiments",
         "ar": "تجارب بصرية في الاحتمالات",
-        "es": "experimentos visuales de probabilidad"
+        "es": "experimentos visuales de probabilidad",
+        "fr": "expériences visuelles de probabilité"
       }
     }
   ],
   "definition": {
     "en": "The mean is the total divided by the number of values. The median is the middle value after sorting, or the average of the two middle values. Spread describes how far apart the values are.",
     "ar": "المتوسط الحسابي هو مجموع القيم مقسوماً على عددها. والوسيط هو القيمة الوسطى بعد الترتيب، أو متوسط القيمتين الوسطيتين. والتشتّت يصف مدى تباعد القيم.",
-    "es": "La media es el total dividido entre la cantidad de valores. La mediana es el valor central después de ordenar, o el promedio de los dos centrales. La dispersión describe cuán separados están los valores."
+    "es": "La media es el total dividido entre la cantidad de valores. La mediana es el valor central después de ordenar, o el promedio de los dos centrales. La dispersión describe cuán separados están los valores.",
+    "fr": "La moyenne est le total divisé par le nombre de valeurs. La médiane est la valeur du milieu après rangement, ou la moyenne des deux valeurs du milieu. La dispersion décrit à quel point les valeurs sont éloignées les unes des autres."
   }
 }

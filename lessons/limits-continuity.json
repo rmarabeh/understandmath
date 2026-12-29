@@ -13,28 +13,33 @@
   "title": {
     "en": "Limits and continuity",
     "ar": "النهايات والاتصال",
-    "es": "Límites y continuidad"
+    "es": "Límites y continuidad",
+    "fr": "Limites et continuité"
   },
   "question": {
     "en": "Can nearby outputs approach a number even if the function has a different value at the point?",
     "ar": "هل يمكن أن تقترب قيم الدالة المجاورة من عدد، بينما تختلف قيمة الدالة عند النقطة نفسها؟",
-    "es": "¿Pueden las salidas cercanas acercarse a un número aunque la función tenga otro valor en ese punto?"
+    "es": "¿Pueden las salidas cercanas acercarse a un número aunque la función tenga otro valor en ese punto?",
+    "fr": "Les sorties voisines peuvent-elles s’approcher d’un nombre même si la fonction a une autre valeur en ce point ?"
   },
   "objectives": [
     {
       "en": "Understand a limit as the value a function approaches.",
       "ar": "فهم النهاية على أنها القيمة التي تقترب منها الدالة.",
-      "es": "Entender un límite como el valor al que se acerca una función."
+      "es": "Entender un límite como el valor al que se acerca una función.",
+      "fr": "Comprendre une limite comme la valeur dont s’approche une fonction."
     },
     {
       "en": "Evaluate simple limits, including $[[0|0]]$ forms.",
       "ar": "حساب نهايات بسيطة، بما فيها صيغة $[[0|0]]$.",
-      "es": "Calcular límites sencillos, incluidas las formas $[[0|0]]$."
+      "es": "Calcular límites sencillos, incluidas las formas $[[0|0]]$.",
+      "fr": "Calculer des limites simples, y compris les formes $[[0|0]]$."
     },
     {
       "en": "Recognise continuous and discontinuous functions.",
       "ar": "تمييز الدوال المتصلة وغير المتصلة.",
-      "es": "Reconocer funciones continuas y discontinuas."
+      "es": "Reconocer funciones continuas y discontinuas.",
+      "fr": "Reconnaître les fonctions continues et discontinues."
     }
   ],
   "blocks": [
@@ -43,7 +48,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -51,12 +57,14 @@
       "title": {
         "en": "Zooming in on a speed",
         "ar": "تكبير الصورة على السرعة",
-        "es": "Acercarse a una velocidad"
+        "es": "Acercarse a una velocidad",
+        "fr": "Zoomer sur une vitesse"
       },
       "text": {
         "en": "A camera films a sprinter. Between 2.0 s and 2.1 s she covers 1.02 m; between 2.0 and 2.01 s, 0.1001 m; between 2.0 and 2.001 s, 0.010001 m. Each average speed is distance ÷ time. Where are these averages heading?",
         "ar": "تصوّر كاميرا عدّاءة. بين ٢٫٠ و٢٫١ ثانية تقطع ١٫٠٢ م، وبين ٢٫٠ و٢٫٠١ ثانية تقطع ٠٫١٠٠١ م، وبين ٢٫٠ و٢٫٠٠١ ثانية تقطع ٠٫٠١٠٠٠١ م. كل سرعة متوسطة هي المسافة ÷ الزمن. إلى أين تتجه هذه المتوسطات؟",
-        "es": "Una cámara graba a una velocista. Entre 2.0 s y 2.1 s recorre 1.02 m; entre 2.0 y 2.01 s, 0.1001 m; entre 2.0 y 2.001 s, 0.010001 m. Cada velocidad media es distancia ÷ tiempo. ¿Hacia dónde van estas medias?"
+        "es": "Una cámara graba a una velocista. Entre 2.0 s y 2.1 s recorre 1.02 m; entre 2.0 y 2.01 s, 0.1001 m; entre 2.0 y 2.001 s, 0.010001 m. Cada velocidad media es distancia ÷ tiempo. ¿Hacia dónde van estas medias?",
+        "fr": "Une caméra filme une sprinteuse. Entre 2.0 s et 2.1 s, elle parcourt 1.02 m ; entre 2.0 et 2.01 s, 0.1001 m ; entre 2.0 et 2.001 s, 0.010001 m. Chaque vitesse moyenne est distance ÷ temps. Vers quoi vont ces moyennes ?"
       }
     },
     {
@@ -68,7 +76,8 @@
           "label": {
             "en": "Sprint filmed at",
             "ar": "تصوير العدّاءة عند",
-            "es": "Carrera grabada a los"
+            "es": "Carrera grabada a los",
+            "fr": "Sprint filmé à"
           },
           "value": "2.0 s"
         },
@@ -77,7 +86,8 @@
           "label": {
             "en": "Zoom into shorter times",
             "ar": "قرّب الصورة إلى فترات أقصر",
-            "es": "Acércate a tiempos más cortos"
+            "es": "Acércate a tiempos más cortos",
+            "fr": "Zoomer sur des durées plus courtes"
           },
           "value": "0.1 s → 0.01 s"
         },
@@ -86,7 +96,8 @@
           "label": {
             "en": "Speed approaches",
             "ar": "تقترب السرعة من",
-            "es": "La velocidad se acerca a"
+            "es": "La velocidad se acerca a",
+            "fr": "La vitesse s’approche de"
           },
           "value": "10 m/s"
         }
@@ -94,7 +105,8 @@
       "caption": {
         "en": "Sprint filmed at (2.0 s), Zoom into shorter times (0.1 s → 0.01 s), Speed approaches (10 m/s).",
         "ar": "تصوير العدّاءة عند (2.0 s)، قرّب الصورة إلى فترات أقصر (0.1 s → 0.01 s)، تقترب السرعة من (10 m/s).",
-        "es": "Carrera grabada a los (2.0 s), Acércate a tiempos más cortos (0.1 s → 0.01 s), La velocidad se acerca a (10 m/s)."
+        "es": "Carrera grabada a los (2.0 s), Acércate a tiempos más cortos (0.1 s → 0.01 s), La velocidad se acerca a (10 m/s).",
+        "fr": "Sprint filmé à (2.0 s), zoomer sur des durées plus courtes (0.1 s → 0.01 s), la vitesse s’approche de (10 m/s)."
       }
     },
     {
@@ -125,7 +137,8 @@
           "label": {
             "en": "limit 10",
             "ar": "النهاية ١٠",
-            "es": "límite 10"
+            "es": "límite 10",
+            "fr": "limite 10"
           },
           "color": "#e11d48"
         }
@@ -133,7 +146,8 @@
       "caption": {
         "en": "The average speeds 10.2, 10.01, 10.001… close in on 10 m/s.",
         "ar": "السرعات المتوسطة ١٠٫٢، ١٠٫٠١، ١٠٫٠٠١… تقترب من ١٠ م/ث.",
-        "es": "Las velocidades medias 10.2, 10.01, 10.001… se acercan a 10 m/s."
+        "es": "Las velocidades medias 10.2, 10.01, 10.001… se acercan a 10 m/s.",
+        "fr": "Les vitesses moyennes 10.2, 10.01, 10.001… se resserrent autour de 10 m/s."
       }
     },
     {
@@ -142,7 +156,8 @@
         {
           "en": "Time interval (s)",
           "ar": "الفترة الزمنية (ث)",
-          "es": "Intervalo de tiempo (s)"
+          "es": "Intervalo de tiempo (s)",
+          "fr": "Intervalle de temps (s)"
         },
         "0.1",
         "0.01",
@@ -154,7 +169,8 @@
           {
             "en": "Average speed (m/s)",
             "ar": "السرعة المتوسطة (م/ث)",
-            "es": "Velocidad media (m/s)"
+            "es": "Velocidad media (m/s)",
+            "fr": "Vitesse moyenne (m/s)"
           },
           "10.2",
           "10.01",
@@ -165,7 +181,8 @@
       "caption": {
         "en": "We never use an interval of 0 (that would be 0 ÷ 0); we watch what the values approach.",
         "ar": "لا نستخدم أبداً فترة طولها صفر (فذلك يعني ٠ ÷ ٠)، بل نراقب ما تقترب منه القيم.",
-        "es": "Nunca usamos un intervalo de 0 (sería 0 ÷ 0); observamos a qué se acercan los valores."
+        "es": "Nunca usamos un intervalo de 0 (sería 0 ÷ 0); observamos a qué se acercan los valores.",
+        "fr": "On n’utilise jamais un intervalle de 0 (ce serait 0 ÷ 0) ; on observe de quoi les valeurs s’approchent."
       }
     },
     {
@@ -173,7 +190,8 @@
       "text": {
         "en": "The averages approach **10 m/s**: that is the sprinter's speed at the instant 2 s. The value a quantity approaches, even if we cannot plug in the point itself, is called a **limit**. Limits are the foundation of all of calculus.",
         "ar": "المتوسطات تقترب من **١٠ م/ث**: وهي سرعة العدّاءة في اللحظة ٢ ثانية. والقيمة التي تقترب منها كمية ما، حتى لو لم نستطع التعويض بالنقطة نفسها، تُسمى **النهاية**. والنهايات أساس حساب التفاضل والتكامل كله.",
-        "es": "Las medias se acercan a **10 m/s**: esa es la velocidad de la velocista en el instante 2 s. El valor al que se acerca una cantidad, aunque no podamos sustituir en el propio punto, se llama **límite**. Los límites son la base de todo el cálculo."
+        "es": "Las medias se acercan a **10 m/s**: esa es la velocidad de la velocista en el instante 2 s. El valor al que se acerca una cantidad, aunque no podamos sustituir en el propio punto, se llama **límite**. Los límites son la base de todo el cálculo.",
+        "fr": "Les moyennes s’approchent de **10 m/s** : c’est la vitesse de la sprinteuse à l’instant 2 s. La valeur dont s’approche une quantité, même si l’on ne peut pas remplacer directement par le point lui-même, s’appelle une **limite**. Les limites sont le fondement de toute l’analyse."
       }
     },
     {
@@ -181,7 +199,8 @@
       "text": {
         "en": "Getting closer and closer",
         "ar": "الاقتراب أكثر فأكثر",
-        "es": "Cada vez más cerca"
+        "es": "Cada vez más cerca",
+        "fr": "De plus en plus près"
       }
     },
     {
@@ -189,7 +208,8 @@
       "text": {
         "en": "Walk halfway to a wall, then half the remaining distance, then half again… You get as close as you like to the wall. The **limit** describes where you are heading. Calculus is built on this idea: derivatives and integrals are both limits.",
         "ar": "امشِ نصف المسافة إلى جدار، ثم نصف المسافة المتبقية، ثم نصفها مجدداً… ستقترب من الجدار بالقدر الذي تريده. و**النهاية** تصف الوجهة التي تتجه إليها. وعلى هذه الفكرة بُني حساب التفاضل والتكامل: فالمشتقات والتكاملات كلاهما نهايات.",
-        "es": "Camina la mitad del trayecto hasta una pared, luego la mitad de lo que falta, luego otra mitad… Te acercas a la pared tanto como quieras. El **límite** describe hacia dónde vas. El cálculo se construye sobre esta idea: tanto las derivadas como las integrales son límites."
+        "es": "Camina la mitad del trayecto hasta una pared, luego la mitad de lo que falta, luego otra mitad… Te acercas a la pared tanto como quieras. El **límite** describe hacia dónde vas. El cálculo se construye sobre esta idea: tanto las derivadas como las integrales son límites.",
+        "fr": "Avancez vers un mur de la moitié de la distance, puis de la moitié de ce qui reste, puis encore de la moitié… Vous vous approchez du mur autant que vous voulez. La **limite** décrit où vous allez. L’analyse repose sur cette idée : les dérivées et les intégrales sont toutes deux des limites."
       }
     },
     {
@@ -201,7 +221,8 @@
       "text": {
         "en": "$\\lim_{x→a} f(x) = L$ means $f(x)$ can be made as close to $L$ as we like by taking $x$ close enough to $a$ (but not equal to $a$). $f$ is **continuous** at $a$ if $\\lim_{x→a} f(x) = f(a)$: no jumps, holes or breaks.",
         "ar": "$\\lim_{x→a} f(x) = L$ تعني أنه يمكن جعل $f(x)$ قريبة من $L$ بالقدر الذي نريده بأخذ $x$ قريبة بما يكفي من $a$ (دون أن تساويها). وتكون $f$ **متصلة** عند $a$ إذا كان $\\lim_{x→a} f(x) = f(a)$: لا قفزات ولا ثقوب ولا انقطاعات.",
-        "es": "$\\lim_{x→a} f(x) = L$ significa que $f(x)$ puede estar tan cerca de $L$ como queramos si tomamos $x$ lo bastante cerca de $a$ (pero distinto de $a$). $f$ es **continua** en $a$ si $\\lim_{x→a} f(x) = f(a)$: sin saltos, huecos ni cortes."
+        "es": "$\\lim_{x→a} f(x) = L$ significa que $f(x)$ puede estar tan cerca de $L$ como queramos si tomamos $x$ lo bastante cerca de $a$ (pero distinto de $a$). $f$ es **continua** en $a$ si $\\lim_{x→a} f(x) = f(a)$: sin saltos, huecos ni cortes.",
+        "fr": "$\\lim_{x→a} f(x) = L$ signifie que l’on peut rendre $f(x)$ aussi proche de $L$ que l’on veut en prenant $x$ assez proche de $a$ (mais différent de $a$). $f$ est **continue** en $a$ si $\\lim_{x→a} f(x) = f(a)$ : ni saut, ni trou, ni coupure."
       }
     },
     {
@@ -233,7 +254,8 @@
           "label": {
             "en": "approaches 1, but undefined at 0",
             "ar": "يقترب من 1، لكنه غير معرّف عند 0",
-            "es": "se acerca a 1, pero no está definida en 0"
+            "es": "se acerca a 1, pero no está definida en 0",
+            "fr": "s’approche de 1, mais non défini en 0"
           },
           "color": "#e11d48"
         }
@@ -241,7 +263,8 @@
       "caption": {
         "en": "$[[\\sin x|x]]$ cannot be calculated at $x = 0$, yet the graph heads to height 1 from both sides: the limit is 1.",
         "ar": "لا يمكن حساب $[[\\sin x|x]]$ عند $x = 0$، لكن المنحنى يتجه إلى الارتفاع 1 من الجهتين: النهاية تساوي 1.",
-        "es": "$[[\\sin x|x]]$ no se puede calcular en $x = 0$, pero la gráfica se dirige a la altura 1 desde ambos lados: el límite es 1."
+        "es": "$[[\\sin x|x]]$ no se puede calcular en $x = 0$, pero la gráfica se dirige a la altura 1 desde ambos lados: el límite es 1.",
+        "fr": "On ne peut pas calculer $[[\\sin x|x]]$ en $x = 0$ ; pourtant, le graphique se dirige vers la hauteur 1 des deux côtés : la limite est 1."
       }
     },
     {
@@ -249,7 +272,8 @@
       "title": {
         "en": "The ε–δ definition, one distance at a time",
         "ar": "تعريف إبسيلون–دلتا خطوة بخطوة",
-        "es": "La definición ε–δ, una distancia cada vez"
+        "es": "La definición ε–δ, una distancia cada vez",
+        "fr": "La définition ε–δ, une distance à la fois"
       },
       "blocks": [
         {
@@ -257,7 +281,8 @@
           "text": {
             "en": "Suppose there are domain points arbitrarily close to $a$ other than $a$ itself. We write $\\lim_{x→a} f(x) = L$ if **for every** $ε > 0$ there is a $δ > 0$ such that **every** $x$ in the domain satisfying $0 < |x − a| < δ$ also satisfies $|f(x) − L| < ε$.",
             "ar": "لنفترض أن في مجال الدالة نقاطاً غير $a$ تقترب من $a$ بالقدر الذي نريده. نكتب $\\lim_{x→a} f(x) = L$ إذا كان **لكل** $ε > 0$ عدد $δ > 0$ بحيث إن **كل** $x$ في مجال الدالة تحقق $0 < |x − a| < δ$ تحقق أيضاً $|f(x) − L| < ε$.",
-            "es": "Supón que hay puntos del dominio arbitrariamente cerca de $a$ y distintos de $a$. Escribimos $\\lim_{x→a} f(x) = L$ si **para todo** $ε > 0$ existe un $δ > 0$ tal que **todo** $x$ del dominio que cumple $0 < |x − a| < δ$ también cumple $|f(x) − L| < ε$."
+            "es": "Supón que hay puntos del dominio arbitrariamente cerca de $a$ y distintos de $a$. Escribimos $\\lim_{x→a} f(x) = L$ si **para todo** $ε > 0$ existe un $δ > 0$ tal que **todo** $x$ del dominio que cumple $0 < |x − a| < δ$ también cumple $|f(x) − L| < ε$.",
+            "fr": "Supposons que le domaine contienne des points autres que $a$, aussi proches de $a$ que l’on veut. On écrit $\\lim_{x→a} f(x) = L$ si, **pour tout** $ε > 0$, il existe un $δ > 0$ tel que **tout** $x$ du domaine vérifiant $0 < |x − a| < δ$ vérifie aussi $|f(x) − L| < ε$."
           }
         },
         {
@@ -266,17 +291,20 @@
             {
               "en": "First choose $ε$ (epsilon). It sets how far the output may be from $L$: between $L−ε$ and $L+ε$.",
               "ar": "اختر أولاً $ε$ (إبسيلون). فهو يحدّد المسافة المسموح بها بين قيمة الدالة و$L$، أي بين $L−ε$ و$L+ε$.",
-              "es": "Primero elige $ε$ (épsilon). Fija cuánto puede alejarse la salida de $L$: entre $L−ε$ y $L+ε$."
+              "es": "Primero elige $ε$ (épsilon). Fija cuánto puede alejarse la salida de $L$: entre $L−ε$ y $L+ε$.",
+              "fr": "Choisissez d’abord $ε$ (epsilon). Il fixe l’écart permis entre la sortie et $L$ : entre $L−ε$ et $L+ε$."
             },
             {
               "en": "Then choose $δ$ (delta). It sets how close the input must be to $a$: between $a−δ$ and $a+δ$, excluding $a$ itself.",
               "ar": "ثم اختر $δ$ (دلتا). فهو يحدّد مدى اقتراب المدخل من $a$، أي بين $a−δ$ و$a+δ$ مع استبعاد $a$ نفسها.",
-              "es": "Luego elige $δ$ (delta). Fija cuán cerca de $a$ debe estar la entrada: entre $a−δ$ y $a+δ$, sin incluir $a$."
+              "es": "Luego elige $δ$ (delta). Fija cuán cerca de $a$ debe estar la entrada: entre $a−δ$ y $a+δ$, sin incluir $a$.",
+              "fr": "Choisissez ensuite $δ$ (delta). Il fixe à quel point l’entrée doit être proche de $a$ : entre $a−δ$ et $a+δ$, sans $a$ lui-même."
             },
             {
               "en": "Every point on the graph with an allowed input must lie inside the output band. Shrinking $ε$ may require shrinking $δ$.",
               "ar": "يجب أن تقع كل نقطة على الرسم لها مدخل مسموح داخل نطاق المخرجات. وقد يتطلّب تصغير $ε$ تصغير $δ$ أيضاً.",
-              "es": "Todos los puntos de la gráfica con una entrada permitida deben estar dentro de la banda de salida. Reducir $ε$ puede exigir reducir $δ$."
+              "es": "Todos los puntos de la gráfica con una entrada permitida deben estar dentro de la banda de salida. Reducir $ε$ puede exigir reducir $δ$.",
+              "fr": "Tout point du graphique dont l’entrée est permise doit être dans la bande des sorties. Réduire $ε$ peut obliger à réduire $δ$."
             }
           ]
         },
@@ -285,7 +313,8 @@
           "text": {
             "en": "For continuity at $a$, first require that $f(a)$ is defined. Then for every $ε>0$ there must be a $δ>0$ such that every domain input with $|x−a|<δ$ satisfies $|f(x)−f(a)|<ε$. The target is the actual value $f(a)$, and the input $x=a$ is included.",
             "ar": "للاتصال عند $a$ يجب أولاً أن تكون $f(a)$ معرّفة. ثم يجب أن يوجد لكل $ε>0$ عدد $δ>0$ بحيث إن كل مدخل في المجال يحقّق $|x−a|<δ$ يحقّق أيضاً $|f(x)−f(a)|<ε$. الهدف هو قيمة الدالة نفسها $f(a)$، ويشمل نطاق المدخلات النقطة $x=a$.",
-            "es": "Para la continuidad en $a$, exige primero que $f(a)$ esté definida. Después, para todo $ε>0$ debe existir un $δ>0$ tal que toda entrada del dominio con $|x−a|<δ$ cumpla $|f(x)−f(a)|<ε$. El objetivo es el valor real $f(a)$, y se incluye la entrada $x=a$."
+            "es": "Para la continuidad en $a$, exige primero que $f(a)$ esté definida. Después, para todo $ε>0$ debe existir un $δ>0$ tal que toda entrada del dominio con $|x−a|<δ$ cumpla $|f(x)−f(a)|<ε$. El objetivo es el valor real $f(a)$, y se incluye la entrada $x=a$.",
+            "fr": "Pour la continuité en $a$, il faut d’abord que $f(a)$ soit défini. Ensuite, pour tout $ε>0$, il doit exister un $δ>0$ tel que toute entrée du domaine avec $|x−a|<δ$ vérifie $|f(x)−f(a)|<ε$. La cible est la valeur réelle $f(a)$, et l’entrée $x=a$ est comprise."
           }
         },
         {
@@ -293,7 +322,8 @@
           "text": {
             "en": "The line is $y=x+2$ near $x=2$. Start with the horizontal $ε$ band. Narrow the vertical $δ$ band until the line inside it fits. Then change the value at $x=2$ and watch what happens to the limit and to continuity.",
             "ar": "المستقيم في الرسم هو $y=x+2$ قرب $x=2$. ابدأ بالنطاق الأفقي $ε$. ضيّق النطاق الرأسي $δ$ حتى يقع الجزء المحصور من المستقيم داخل النطاق الأفقي. ثم غيّر قيمة الدالة عند $x=2$ ولاحظ ما يحدث للنهاية والاتصال.",
-            "es": "La recta es $y=x+2$ cerca de $x=2$. Empieza con la banda horizontal $ε$. Estrecha la banda vertical $δ$ hasta que quepa la parte de la recta que contiene. Luego cambia el valor en $x=2$ y observa qué ocurre con el límite y con la continuidad."
+            "es": "La recta es $y=x+2$ cerca de $x=2$. Empieza con la banda horizontal $ε$. Estrecha la banda vertical $δ$ hasta que quepa la parte de la recta que contiene. Luego cambia el valor en $x=2$ y observa qué ocurre con el límite y con la continuidad.",
+            "fr": "La droite est $y=x+2$ près de $x=2$. Commencez par la bande horizontale $ε$. Rétrécissez la bande verticale $δ$ jusqu’à ce que la partie de la droite qu’elle contient tienne dans la première. Changez ensuite la valeur en $x=2$ et observez ce qui arrive à la limite et à la continuité."
           }
         },
         {
@@ -304,18 +334,21 @@
           "title": {
             "en": "Choose δ for a line",
             "ar": "اختيار دلتا لدالة خطية",
-            "es": "Elige δ para una recta"
+            "es": "Elige δ para una recta",
+            "fr": "Choisir δ pour une droite"
           },
           "steps": [
             {
               "en": "For $f(x)=3x+1$ near $a=2$, the proposed limit is $L=7$. The output error is $|f(x)−7| = |3x−6| = 3|x−2|$.",
               "ar": "للدالة $f(x)=3x+1$ قرب $a=2$، النهاية المقترحة هي $L=7$. وبُعد المخرج عن النهاية هو $|f(x)−7| = |3x−6| = 3|x−2|$.",
-              "es": "Para $f(x)=3x+1$ cerca de $a=2$, el límite propuesto es $L=7$. El error de salida es $|f(x)−7| = |3x−6| = 3|x−2|$."
+              "es": "Para $f(x)=3x+1$ cerca de $a=2$, el límite propuesto es $L=7$. El error de salida es $|f(x)−7| = |3x−6| = 3|x−2|$.",
+              "fr": "Pour $f(x)=3x+1$ près de $a=2$, la limite proposée est $L=7$. L’erreur sur la sortie est $|f(x)−7| = |3x−6| = 3|x−2|$."
             },
             {
               "en": "Given any $ε>0$, choose $δ = [[ε|3]]$. Then $0 < |x−2| < δ$ gives $|f(x)−7| < 3δ = ε$. For example, $ε=0.3$ works with $δ=0.1$.",
               "ar": "لكل $ε>0$ اختر $δ = [[ε|3]]$. عندئذٍ ينتج من $0 < |x−2| < δ$ أن $|f(x)−7| < 3δ = ε$. مثلاً إذا كان $ε=0.3$ فيكفي اختيار $δ=0.1$.",
-              "es": "Dado cualquier $ε>0$, elige $δ = [[ε|3]]$. Entonces $0 < |x−2| < δ$ da $|f(x)−7| < 3δ = ε$. Por ejemplo, $ε=0.3$ funciona con $δ=0.1$."
+              "es": "Dado cualquier $ε>0$, elige $δ = [[ε|3]]$. Entonces $0 < |x−2| < δ$ da $|f(x)−7| < 3δ = ε$. Por ejemplo, $ε=0.3$ funciona con $δ=0.1$.",
+              "fr": "Pour tout $ε>0$ donné, choisissez $δ = [[ε|3]]$. Alors $0 < |x−2| < δ$ donne $|f(x)−7| < 3δ = ε$. Par exemple, $ε=0.3$ convient avec $δ=0.1$."
             }
           ]
         },
@@ -324,7 +357,8 @@
           "text": {
             "en": "Continuity includes the point",
             "ar": "الاتصال يشمل النقطة نفسها",
-            "es": "La continuidad incluye el punto"
+            "es": "La continuidad incluye el punto",
+            "fr": "La continuité inclut le point"
           }
         },
         {
@@ -332,7 +366,8 @@
           "text": {
             "en": "For continuity at $a$, the value $f(a)$ must be defined. For every $ε>0$, there must be a $δ>0$ such that every $x$ in the domain with $|x−a|<δ$ satisfies $|f(x)−f(a)|<ε$. In other words, the nearby values approach the actual value at $a$.",
             "ar": "لكي تكون الدالة متصلة عند $a$، يجب أن تكون $f(a)$ معرّفة. ولكل $ε>0$ يجب أن يوجد $δ>0$ بحيث إن كل $x$ في المجال تحقق $|x−a|<δ$ تحقق أيضاً $|f(x)−f(a)|<ε$. أي إن القيم القريبة تقترب من قيمة الدالة الفعلية عند $a$.",
-            "es": "Para la continuidad en $a$, el valor $f(a)$ debe estar definido. Para todo $ε>0$ debe existir un $δ>0$ tal que todo $x$ del dominio con $|x−a|<δ$ cumpla $|f(x)−f(a)|<ε$. En otras palabras, los valores cercanos se acercan al valor real en $a$."
+            "es": "Para la continuidad en $a$, el valor $f(a)$ debe estar definido. Para todo $ε>0$ debe existir un $δ>0$ tal que todo $x$ del dominio con $|x−a|<δ$ cumpla $|f(x)−f(a)|<ε$. En otras palabras, los valores cercanos se acercan al valor real en $a$.",
+            "fr": "Pour la continuité en $a$, la valeur $f(a)$ doit être définie. Pour tout $ε>0$, il doit exister un $δ>0$ tel que tout $x$ du domaine avec $|x−a|<δ$ vérifie $|f(x)−f(a)|<ε$. Autrement dit, les valeurs voisines s’approchent de la valeur réelle en $a$."
           }
         }
       ]
@@ -376,7 +411,8 @@
       "caption": {
         "en": "A jump at x = 2. Points to the left stay at 3 and points to the right stay at 5. An output band with ε = 0.5 is only 1 unit tall and cannot contain both, however narrow the input band becomes. The two-sided limit does not exist.",
         "ar": "قفزة عند x = 2. تبقى القيم يسار النقطة عند ٣، ويمينها عند ٥. عرض نطاق المخرجات عند ε = 0.5 يساوي وحدة واحدة فقط، فلا يمكنه احتواء القيمتين مهما ضيّقنا نطاق المدخلات. لذا لا توجد نهاية من الجهتين.",
-        "es": "Un salto en x = 2. Los puntos de la izquierda se quedan en 3 y los de la derecha, en 5. Una banda de salida con ε = 0.5 solo mide 1 unidad de alto y no puede contener ambos, por estrecha que sea la banda de entrada. El límite bilateral no existe."
+        "es": "Un salto en x = 2. Los puntos de la izquierda se quedan en 3 y los de la derecha, en 5. Una banda de salida con ε = 0.5 solo mide 1 unidad de alto y no puede contener ambos, por estrecha que sea la banda de entrada. El límite bilateral no existe.",
+        "fr": "Un saut en x = 2. Les points à gauche restent à 3 et ceux à droite restent à 5. Une bande de sortie avec ε = 0.5 n’a qu’une unité de haut et ne peut pas contenir les deux, aussi étroite que devienne la bande d’entrée. La limite bilatérale n’existe pas."
       }
     },
     {
@@ -388,7 +424,8 @@
       "text": {
         "en": "At $x = 2$ the fraction $[[x^2 − 4|x − 2]]$ is $[[0|0]]$, which has no value. But for every other $x$ it equals $x + 2$ (cancel the factor $x − 2$). The limit only cares about values **near** 2, and near 2 the function is near 4.",
         "ar": "عند $x = 2$ يصبح الكسر $[[x^2 − 4|x − 2]]$ مساوياً لـ $[[0|0]]$، وهذا لا قيمة له. لكنه لكل $x$ أخرى يساوي $x + 2$ (بعد اختصار العامل $x − 2$). والنهاية لا تهتم إلا بالقيم **القريبة** من ٢، وقرب ٢ تقترب الدالة من ٤.",
-        "es": "En $x = 2$ la fracción $[[x^2 − 4|x − 2]]$ es $[[0|0]]$, que no tiene valor. Pero para cualquier otro $x$ es igual a $x + 2$ (cancela el factor $x − 2$). Al límite solo le importan los valores **cercanos** a 2, y cerca de 2 la función está cerca de 4."
+        "es": "En $x = 2$ la fracción $[[x^2 − 4|x − 2]]$ es $[[0|0]]$, que no tiene valor. Pero para cualquier otro $x$ es igual a $x + 2$ (cancela el factor $x − 2$). Al límite solo le importan los valores **cercanos** a 2, y cerca de 2 la función está cerca de 4.",
+        "fr": "En $x = 2$, la fraction $[[x^2 − 4|x − 2]]$ donne $[[0|0]]$, qui n’a pas de valeur. Mais pour tout autre $x$, elle est égale à $x + 2$ (on simplifie le facteur $x − 2$). La limite ne s’intéresse qu’aux valeurs **proches** de 2, et près de 2 la fonction est proche de 4."
       }
     },
     {
@@ -396,18 +433,21 @@
       "title": {
         "en": "A table of values",
         "ar": "جدول قيم",
-        "es": "Una tabla de valores"
+        "es": "Una tabla de valores",
+        "fr": "Un tableau de valeurs"
       },
       "steps": [
         {
           "en": "For $f(x) = [[\\sin x|x]]$ (radians): $x = 0.1$ gives 0.9983, $x = 0.01$ gives 0.99998.",
           "ar": "للدالة $f(x) = [[\\sin x|x]]$ (بالراديان): $x = 0.1$ تعطي 0.9983، و $x = 0.01$ تعطي 0.99998.",
-          "es": "Para $f(x) = [[\\sin x|x]]$ (radianes): $x = 0.1$ da 0.9983 y $x = 0.01$ da 0.99998."
+          "es": "Para $f(x) = [[\\sin x|x]]$ (radianes): $x = 0.1$ da 0.9983 y $x = 0.01$ da 0.99998.",
+          "fr": "Pour $f(x) = [[\\sin x|x]]$ (radians) : $x = 0.1$ donne 0.9983, $x = 0.01$ donne 0.99998."
         },
         {
           "en": "The values approach 1, so $\\lim_{x→0} [[\\sin x|x]] = 1$, though $f(0)$ is undefined.",
           "ar": "القيم تقترب من ١، إذن $\\lim_{x→0} [[\\sin x|x]] = 1$، مع أن $f(0)$ غير معرّفة.",
-          "es": "Los valores se acercan a 1, así que $\\lim_{x→0} [[\\sin x|x]] = 1$, aunque $f(0)$ no está definida."
+          "es": "Los valores se acercan a 1, así que $\\lim_{x→0} [[\\sin x|x]] = 1$, aunque $f(0)$ no está definida.",
+          "fr": "Les valeurs s’approchent de 1, donc $\\lim_{x→0} [[\\sin x|x]] = 1$, bien que $f(0)$ ne soit pas défini."
         }
       ],
       "stepDiagram": true
@@ -417,17 +457,20 @@
       "wrong": {
         "en": "If $f(a)$ is undefined, the limit at $a$ does not exist.",
         "ar": "إذا كانت $f(a)$ غير معرّفة فالنهاية عند $a$ غير موجودة.",
-        "es": "Si $f(a)$ no está definida, el límite en $a$ no existe."
+        "es": "Si $f(a)$ no está definida, el límite en $a$ no existe.",
+        "fr": "Si $f(a)$ n’est pas défini, la limite en $a$ n’existe pas."
       },
       "right": {
         "en": "The limit can exist even when $f(a)$ does not, as in the examples above.",
         "ar": "قد توجد النهاية حتى لو لم تكن $f(a)$ معرّفة، كما في الأمثلة السابقة.",
-        "es": "El límite puede existir aunque $f(a)$ no exista, como en los ejemplos anteriores."
+        "es": "El límite puede existir aunque $f(a)$ no exista, como en los ejemplos anteriores.",
+        "fr": "La limite peut exister même quand $f(a)$ n’existe pas, comme dans les exemples ci-dessus."
       },
       "why": {
         "en": "A limit is about the approach, not the arrival.",
         "ar": "النهاية تتعلق بالاقتراب لا بالوصول.",
-        "es": "Un límite trata del acercamiento, no de la llegada."
+        "es": "Un límite trata del acercamiento, no de la llegada.",
+        "fr": "Une limite concerne le chemin, pas l’arrivée."
       }
     },
     {
@@ -437,36 +480,42 @@
           "title": {
             "en": "Speedometers",
             "ar": "عدّادات السرعة",
-            "es": "Velocímetros"
+            "es": "Velocímetros",
+            "fr": "Compteurs de vitesse"
           },
           "text": {
             "en": "Instantaneous speed is a limit of average speeds over shorter and shorter times.",
             "ar": "السرعة اللحظية نهاية للسرعات المتوسطة على فترات تقصر أكثر فأكثر.",
-            "es": "La velocidad instantánea es un límite de velocidades medias en tiempos cada vez más cortos."
+            "es": "La velocidad instantánea es un límite de velocidades medias en tiempos cada vez más cortos.",
+            "fr": "La vitesse instantanée est une limite de vitesses moyennes sur des durées de plus en plus courtes."
           }
         },
         {
           "title": {
             "en": "Finance",
             "ar": "المال",
-            "es": "Finanzas"
+            "es": "Finanzas",
+            "fr": "Finance"
           },
           "text": {
             "en": "Compounding interest more and more often approaches a limit involving the number $e ≈ 2.718$.",
             "ar": "تكرار حساب الفائدة المركبة بفترات أقصر يقترب من نهاية تتضمن العدد $e ≈ 2.718$.",
-            "es": "Capitalizar intereses cada vez con más frecuencia se acerca a un límite en el que aparece el número $e ≈ 2.718$."
+            "es": "Capitalizar intereses cada vez con más frecuencia se acerca a un límite en el que aparece el número $e ≈ 2.718$.",
+            "fr": "Capitaliser des intérêts de plus en plus souvent s’approche d’une limite où intervient le nombre $e ≈ 2.718$."
           }
         },
         {
           "title": {
             "en": "Computing",
             "ar": "الحوسبة",
-            "es": "Informática"
+            "es": "Informática",
+            "fr": "Informatique"
           },
           "text": {
             "en": "Numerical methods stop when successive approximations get close enough to a limit.",
             "ar": "تتوقف الطرق العددية عندما تقترب التقريبات المتتالية بما يكفي من نهاية.",
-            "es": "Los métodos numéricos se detienen cuando las aproximaciones sucesivas están lo bastante cerca de un límite."
+            "es": "Los métodos numéricos se detienen cuando las aproximaciones sucesivas están lo bastante cerca de un límite.",
+            "fr": "Les méthodes numériques s’arrêtent quand les approximations successives sont assez proches d’une limite."
           }
         }
       ]
@@ -477,7 +526,8 @@
       "text": {
         "en": "Newton and Leibniz used \"vanishing quantities\" without a precise definition, and George Berkeley criticised this in 1734. Augustin-Louis Cauchy and later Karl Weierstrass made limits rigorous in the 19th century with the ε–δ definition used today.",
         "ar": "استخدم نيوتن ولايبنتز «كميات متلاشية» دون تعريف دقيق، وانتقد جورج بيركلي ذلك عام ١٧٣٤. ثم جعل أوغستين لوي كوشي ولاحقاً كارل فايرشتراس النهايات دقيقة في القرن التاسع عشر بتعريف إبسيلون–دلتا المستخدم اليوم.",
-        "es": "Newton y Leibniz usaron «cantidades evanescentes» sin una definición precisa, y George Berkeley lo criticó en 1734. Augustin-Louis Cauchy y después Karl Weierstrass dieron rigor a los límites en el siglo XIX con la definición ε–δ que se usa hoy."
+        "es": "Newton y Leibniz usaron «cantidades evanescentes» sin una definición precisa, y George Berkeley lo criticó en 1734. Augustin-Louis Cauchy y después Karl Weierstrass dieron rigor a los límites en el siglo XIX con la definición ε–δ que se usa hoy.",
+        "fr": "Newton et Leibniz utilisaient des « quantités évanouissantes » sans définition précise, ce que George Berkeley critiqua en 1734. Augustin-Louis Cauchy puis Karl Weierstrass rendirent les limites rigoureuses au XIXe siècle, avec la définition ε–δ utilisée aujourd’hui."
       }
     },
     {
@@ -485,13 +535,15 @@
       "q": {
         "en": "A function equals $2x+2$ near 1 but has the value 9 at exactly 1. What is its limit at 1?",
         "ar": "تساوي دالة $2x+2$ قرب ١، لكن قيمتها عند ١ بالضبط هي ٩. ما نهايتها عند ١؟",
-        "es": "Una función es igual a $2x+2$ cerca de 1, pero vale 9 exactamente en 1. ¿Cuál es su límite en 1?"
+        "es": "Una función es igual a $2x+2$ cerca de 1, pero vale 9 exactamente en 1. ¿Cuál es su límite en 1?",
+        "fr": "Une fonction est égale à $2x+2$ près de 1 mais vaut 9 exactement en 1. Quelle est sa limite en 1 ?"
       },
       "answer": 4,
       "solution": {
         "en": "Nearby outputs tend to $2×1+2=4$. Changing one point changes continuity, while the limit remains 4.",
         "ar": "تقترب المخرجات القريبة من $2×1+2=4$. يغيّر تعديل نقطة واحدة الاتصال، وتبقى النهاية ٤.",
-        "es": "Las salidas cercanas tienden a $2×1+2=4$. Cambiar un punto altera la continuidad, pero el límite sigue siendo 4."
+        "es": "Las salidas cercanas tienden a $2×1+2=4$. Cambiar un punto altera la continuidad, pero el límite sigue siendo 4.",
+        "fr": "Les sorties voisines tendent vers $2×1+2=4$. Changer un seul point modifie la continuité, mais la limite reste 4."
       }
     },
     {
@@ -499,7 +551,8 @@
       "q": {
         "en": "$\\lim_{x→3} [[x^2 − 9|x − 3]] = ?$",
         "ar": "$\\lim_{x→3} [[x^2 − 9|x − 3]] = ?$",
-        "es": "$\\lim_{x→3} [[x^2 − 9|x − 3]] = ?$"
+        "es": "$\\lim_{x→3} [[x^2 − 9|x − 3]] = ?$",
+        "fr": "$\\lim_{x→3} [[x^2 − 9|x − 3]] = ?$"
       },
       "options": [
         "6",
@@ -507,7 +560,8 @@
         {
           "en": "does not exist",
           "ar": "غير موجودة",
-          "es": "no existe"
+          "es": "no existe",
+          "fr": "n’existe pas"
         },
         "3"
       ],
@@ -515,7 +569,8 @@
       "explain": {
         "en": "Factor: $[[(x − 3)(x + 3)|x − 3]] = x + 3 → 6$.",
         "ar": "بالتحليل: $[[(x − 3)(x + 3)|x − 3]] = x + 3 → 6$.",
-        "es": "Factoriza: $[[(x − 3)(x + 3)|x − 3]] = x + 3 → 6$."
+        "es": "Factoriza: $[[(x − 3)(x + 3)|x − 3]] = x + 3 → 6$.",
+        "fr": "Factorisez : $[[(x − 3)(x + 3)|x − 3]] = x + 3 → 6$."
       }
     },
     {
@@ -523,14 +578,16 @@
       "q": {
         "en": "Find $\\lim_{x→1} (3x^2 + 2)$.",
         "ar": "أوجد $\\lim_{x→1} (3x^2 + 2)$.",
-        "es": "Halla $\\lim_{x→1} (3x^2 + 2)$."
+        "es": "Halla $\\lim_{x→1} (3x^2 + 2)$.",
+        "fr": "Trouvez $\\lim_{x→1} (3x^2 + 2)$."
       },
       "answer": 5,
       "tol": 0,
       "solution": {
         "en": "Polynomials are continuous, so substitute: $3 + 2 = 5$.",
         "ar": "كثيرات الحدود متصلة، فنعوّض مباشرة: $3 + 2 = 5$.",
-        "es": "Los polinomios son continuos, así que sustituye: $3 + 2 = 5$."
+        "es": "Los polinomios son continuos, así que sustituye: $3 + 2 = 5$.",
+        "fr": "Les polynômes sont continus, il suffit donc de remplacer : $3 + 2 = 5$."
       }
     },
     {
@@ -538,7 +595,8 @@
       "q": {
         "en": "For $f(x)=3x+1$ near $x=2$, which δ guarantees an output error below ε = 0.6?",
         "ar": "للدالة $f(x)=3x+1$ قرب $x=2$، أي قيمة لـ δ تضمن أن يكون خطأ المخرج أقل من ε = 0.6؟",
-        "es": "Para $f(x)=3x+1$ cerca de $x=2$, ¿qué δ garantiza un error de salida menor que ε = 0.6?"
+        "es": "Para $f(x)=3x+1$ cerca de $x=2$, ¿qué δ garantiza un error de salida menor que ε = 0.6?",
+        "fr": "Pour $f(x)=3x+1$ près de $x=2$, quel δ garantit une erreur de sortie inférieure à ε = 0.6 ?"
       },
       "options": [
         "0.2",
@@ -550,7 +608,8 @@
       "explain": {
         "en": "The output error is three times the input error. Choose $δ = [[0.6|3]] = 0.2$.",
         "ar": "خطأ المخرج يساوي ثلاثة أضعاف خطأ المدخل. اختر $δ = [[0.6|3]] = 0.2$.",
-        "es": "El error de salida es el triple del error de entrada. Elige $δ = [[0.6|3]] = 0.2$."
+        "es": "El error de salida es el triple del error de entrada. Elige $δ = [[0.6|3]] = 0.2$.",
+        "fr": "L’erreur de sortie est le triple de l’erreur d’entrée. Choisissez $δ = [[0.6|3]] = 0.2$."
       }
     },
     {
@@ -559,17 +618,20 @@
         {
           "en": "A limit is the value a function approaches near a point.",
           "ar": "النهاية هي القيمة التي تقترب منها الدالة قرب نقطة.",
-          "es": "Un límite es el valor al que se acerca una función cerca de un punto."
+          "es": "Un límite es el valor al que se acerca una función cerca de un punto.",
+          "fr": "Une limite est la valeur dont s’approche une fonction près d’un point."
         },
         {
           "en": "$[[0|0]]$ forms often simplify by cancelling a common factor.",
           "ar": "صيغ $[[0|0]]$ تُبسّط غالباً باختصار عامل مشترك.",
-          "es": "Las formas $[[0|0]]$ suelen simplificarse al cancelar un factor común."
+          "es": "Las formas $[[0|0]]$ suelen simplificarse al cancelar un factor común.",
+          "fr": "Les formes $[[0|0]]$ se simplifient souvent en supprimant un facteur commun."
         },
         {
           "en": "Continuous = the limit equals the actual value: no breaks.",
           "ar": "الاتصال = النهاية تساوي القيمة الفعلية: لا انقطاع.",
-          "es": "Continua = el límite es igual al valor real: sin cortes."
+          "es": "Continua = el límite es igual al valor real: sin cortes.",
+          "fr": "Continue = la limite est égale à la valeur réelle : pas de coupure."
         }
       ]
     }
@@ -581,7 +643,8 @@
       "note": {
         "en": "limits from tables and graphs",
         "ar": "النهايات من الجداول والرسوم",
-        "es": "límites a partir de tablas y gráficas"
+        "es": "límites a partir de tablas y gráficas",
+        "fr": "limites à partir de tableaux et de graphiques"
       }
     },
     {
@@ -590,7 +653,8 @@
       "note": {
         "en": "types of discontinuity",
         "ar": "أنواع عدم الاتصال",
-        "es": "tipos de discontinuidad"
+        "es": "tipos de discontinuidad",
+        "fr": "types de discontinuité"
       }
     },
     {
@@ -599,7 +663,8 @@
       "note": {
         "en": "friendly first look",
         "ar": "نظرة أولى ميسّرة",
-        "es": "una primera mirada amena"
+        "es": "una primera mirada amena",
+        "fr": "une première approche accessible"
       }
     },
     {
@@ -608,7 +673,8 @@
       "note": {
         "en": "making limits rigorous",
         "ar": "جعل النهايات دقيقة",
-        "es": "cómo se dio rigor a los límites"
+        "es": "cómo se dio rigor a los límites",
+        "fr": "rendre les limites rigoureuses"
       }
     },
     {
@@ -617,7 +683,8 @@
       "note": {
         "en": "discovery-oriented calculus activities",
         "ar": "أنشطة تفاضل وتكامل قائمة على الاكتشاف",
-        "es": "actividades de cálculo orientadas al descubrimiento"
+        "es": "actividades de cálculo orientadas al descubrimiento",
+        "fr": "activités de calcul différentiel fondées sur la découverte"
       }
     },
     {
@@ -626,13 +693,15 @@
       "note": {
         "en": "visual videos on calculus, linear algebra and probability",
         "ar": "فيديوهات بصرية في التفاضل والجبر الخطي والاحتمالات",
-        "es": "videos visuales sobre cálculo, álgebra lineal y probabilidad"
+        "es": "videos visuales sobre cálculo, álgebra lineal y probabilidad",
+        "fr": "vidéos visuelles sur l’analyse, l’algèbre linéaire et les probabilités"
       }
     }
   ],
   "definition": {
     "en": "A limit is the value a function approaches as its input gets close to a point. A function is continuous there if the limit exists and equals its value at that point.",
     "ar": "النهاية هي القيمة التي تقترب منها الدالة عندما يقترب المدخل من نقطة. وتكون الدالة متصلة عند تلك النقطة إذا كانت النهاية موجودة وتساوي قيمة الدالة عندها.",
-    "es": "Un límite es el valor al que se acerca una función cuando su entrada se aproxima a un punto. La función es continua ahí si el límite existe y es igual a su valor en ese punto."
+    "es": "Un límite es el valor al que se acerca una función cuando su entrada se aproxima a un punto. La función es continua ahí si el límite existe y es igual a su valor en ese punto.",
+    "fr": "Une limite est la valeur dont s’approche une fonction quand son entrée s’approche d’un point. Une fonction y est continue si la limite existe et est égale à sa valeur en ce point."
   }
 }

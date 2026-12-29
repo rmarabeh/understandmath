@@ -12,28 +12,33 @@
   "title": {
     "en": "Eigenvalues and eigenvectors",
     "ar": "القيم والمتجهات الذاتية",
-    "es": "Valores y vectores propios"
+    "es": "Valores y vectores propios",
+    "fr": "Valeurs propres et vecteurs propres"
   },
   "question": {
     "en": "Which directions does a transformation leave pointing the same way?",
     "ar": "ما الاتجاهات التي يتركها التحويل دون أن يغيّر وجهتها؟",
-    "es": "¿Qué direcciones deja una transformación apuntando igual que antes?"
+    "es": "¿Qué direcciones deja una transformación apuntando igual que antes?",
+    "fr": "Quelles directions une transformation laisse-t-elle inchangées ?"
   },
   "objectives": [
     {
       "en": "Understand an eigenvector as a direction that is only stretched.",
       "ar": "فهم المتجه الذاتي اتجاهاً يُمدّ فقط.",
-      "es": "Entender un vector propio como una dirección que solo se estira."
+      "es": "Entender un vector propio como una dirección que solo se estira.",
+      "fr": "Comprendre un vecteur propre comme une direction qui est seulement étirée."
     },
     {
       "en": "Find eigenvalues of a 2 × 2 matrix.",
       "ar": "إيجاد القيم الذاتية لمصفوفة ٢ × ٢.",
-      "es": "Hallar los valores propios de una matriz 2 × 2."
+      "es": "Hallar los valores propios de una matriz 2 × 2.",
+      "fr": "Trouver les valeurs propres d’une matrice 2 × 2."
     },
     {
       "en": "See why eigenvectors reveal long-term behaviour.",
       "ar": "فهم لماذا تكشف المتجهات الذاتية السلوك على المدى الطويل.",
-      "es": "Ver por qué los vectores propios revelan el comportamiento a largo plazo."
+      "es": "Ver por qué los vectores propios revelan el comportamiento a largo plazo.",
+      "fr": "Voir pourquoi les vecteurs propres révèlent le comportement à long terme."
     }
   ],
   "blocks": [
@@ -42,7 +47,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -50,12 +56,14 @@
       "title": {
         "en": "City and suburbs",
         "ar": "المدينة والضواحي",
-        "es": "Ciudad y suburbios"
+        "es": "Ciudad y suburbios",
+        "fr": "Ville et banlieue"
       },
       "text": {
         "en": "Each year 10% of city residents move to the suburbs and 5% of suburban residents move to the city. Start with 600 000 in the city and 400 000 in the suburbs and apply the same rule year after year. Does the split keep changing forever?",
         "ar": "كل عام ينتقل ١٠٪ من سكان المدينة إلى الضواحي، و٥٪ من سكان الضواحي إلى المدينة. ابدأ بـ ٦٠٠٠٠٠ في المدينة و٤٠٠٠٠٠ في الضواحي، وطبّق القاعدة نفسها عاماً بعد عام. هل يستمر التوزيع في التغير إلى الأبد؟",
-        "es": "Cada año, el 10% de los residentes de la ciudad se muda a los suburbios y el 5% de los residentes de los suburbios se muda a la ciudad. Empieza con 600 000 en la ciudad y 400 000 en los suburbios y aplica la misma regla año tras año. ¿El reparto sigue cambiando para siempre?"
+        "es": "Cada año, el 10% de los residentes de la ciudad se muda a los suburbios y el 5% de los residentes de los suburbios se muda a la ciudad. Empieza con 600 000 en la ciudad y 400 000 en los suburbios y aplica la misma regla año tras año. ¿El reparto sigue cambiando para siempre?",
+        "fr": "Chaque année, 10 % des habitants de la ville partent en banlieue et 5 % des habitants de la banlieue s’installent en ville. Partez de 600 000 habitants en ville et 400 000 en banlieue, et appliquez la même règle année après année. La répartition change-t-elle sans fin ?"
       }
     },
     {
@@ -67,7 +75,8 @@
           "label": {
             "en": "City residents",
             "ar": "سكان المدينة",
-            "es": "Residentes de la ciudad"
+            "es": "Residentes de la ciudad",
+            "fr": "Habitants de la ville"
           },
           "value": "600,000"
         },
@@ -76,7 +85,8 @@
           "label": {
             "en": "Each year",
             "ar": "كل سنة",
-            "es": "Cada año"
+            "es": "Cada año",
+            "fr": "Chaque année"
           },
           "value": "10% / 5%"
         },
@@ -85,7 +95,8 @@
           "label": {
             "en": "Suburb residents",
             "ar": "سكان الضواحي",
-            "es": "Residentes de los suburbios"
+            "es": "Residentes de los suburbios",
+            "fr": "Habitants de la banlieue"
           },
           "value": "400,000"
         }
@@ -93,7 +104,8 @@
       "caption": {
         "en": "City residents (600,000), Each year (10% / 5%), Suburb residents (400,000).",
         "ar": "سكان المدينة (600,000)، كل سنة (10% / 5%)، سكان الضواحي (400,000).",
-        "es": "Residentes de la ciudad (600 000), Cada año (10% / 5%), Residentes de los suburbios (400 000)."
+        "es": "Residentes de la ciudad (600 000), Cada año (10% / 5%), Residentes de los suburbios (400 000).",
+        "fr": "Habitants de la ville (600 000), chaque année (10% / 5%), habitants de la banlieue (400 000)."
       }
     },
     {
@@ -105,7 +117,8 @@
           "label": {
             "en": "year 0",
             "ar": "العام ٠",
-            "es": "año 0"
+            "es": "año 0",
+            "fr": "année 0"
           },
           "value": 600
         },
@@ -113,7 +126,8 @@
           "label": {
             "en": "year 1",
             "ar": "العام ١",
-            "es": "año 1"
+            "es": "año 1",
+            "fr": "année 1"
           },
           "value": 560
         },
@@ -121,7 +135,8 @@
           "label": {
             "en": "year 2",
             "ar": "العام ٢",
-            "es": "año 2"
+            "es": "año 2",
+            "fr": "année 2"
           },
           "value": 526
         },
@@ -129,7 +144,8 @@
           "label": {
             "en": "year 5",
             "ar": "العام ٥",
-            "es": "año 5"
+            "es": "año 5",
+            "fr": "année 5"
           },
           "value": 452
         },
@@ -137,7 +153,8 @@
           "label": {
             "en": "year 20",
             "ar": "العام ٢٠",
-            "es": "año 20"
+            "es": "año 20",
+            "fr": "année 20"
           },
           "value": 344
         },
@@ -145,7 +162,8 @@
           "label": {
             "en": "long run",
             "ar": "على المدى الطويل",
-            "es": "a largo plazo"
+            "es": "a largo plazo",
+            "fr": "à long terme"
           },
           "value": 333,
           "color": "#e11d48"
@@ -154,7 +172,8 @@
       "caption": {
         "en": "City population (thousands) settling down to a steady 333.",
         "ar": "سكان المدينة (بالآلاف) يستقرون عند ٣٣٣.",
-        "es": "La población de la ciudad (en miles) se estabiliza en 333."
+        "es": "La población de la ciudad (en miles) se estabiliza en 333.",
+        "fr": "La population de la ville (en milliers) se stabilise à 333."
       }
     },
     {
@@ -163,7 +182,8 @@
         {
           "en": "Year",
           "ar": "العام",
-          "es": "Año"
+          "es": "Año",
+          "fr": "Année"
         },
         "0",
         "1",
@@ -177,7 +197,8 @@
           {
             "en": "City (thousands)",
             "ar": "المدينة (بالآلاف)",
-            "es": "Ciudad (miles)"
+            "es": "Ciudad (miles)",
+            "fr": "Ville (milliers)"
           },
           "600",
           "560",
@@ -190,7 +211,8 @@
           {
             "en": "Suburbs (thousands)",
             "ar": "الضواحي (بالآلاف)",
-            "es": "Suburbios (miles)"
+            "es": "Suburbios (miles)",
+            "fr": "Banlieue (milliers)"
           },
           "400",
           "440",
@@ -203,7 +225,8 @@
       "caption": {
         "en": "The split settles at 1 : 2, a direction the rule leaves unchanged.",
         "ar": "يستقر التوزيع عند ١ : ٢، وهو اتجاه لا تغيّره القاعدة.",
-        "es": "El reparto se estabiliza en 1 : 2, una dirección que la regla deja igual."
+        "es": "El reparto se estabiliza en 1 : 2, una dirección que la regla deja igual.",
+        "fr": "La répartition se stabilise à 1 : 2, une direction que la règle ne change pas."
       }
     },
     {
@@ -211,7 +234,8 @@
       "text": {
         "en": "The yearly rule is a matrix. The final split (333 000 : 667 000) is special: applying the rule to it gives the same numbers back. A vector that a matrix only stretches (here by a factor of 1) is an **eigenvector**, and the stretch factor is its **eigenvalue**. Eigenvectors reveal where repeated processes end up.",
         "ar": "القاعدة السنوية مصفوفة. والتوزيع النهائي (٣٣٣٠٠٠ : ٦٦٧٠٠٠) مميز: تطبيق القاعدة عليه يعيد الأعداد نفسها. والمتجه الذي تمدّه المصفوفة فقط (هنا بمعامل ١) **متجه ذاتي**، ومعامل المدّ هو **قيمته الذاتية**. والمتجهات الذاتية تكشف أين تنتهي العمليات المتكررة.",
-        "es": "La regla anual es una matriz. El reparto final (333 000 : 667 000) es especial: al aplicarle la regla se obtienen los mismos números. Un vector que una matriz solo estira (aquí por un factor de 1) es un **vector propio**, y el factor de estiramiento es su **valor propio**. Los vectores propios revelan dónde terminan los procesos repetidos."
+        "es": "La regla anual es una matriz. El reparto final (333 000 : 667 000) es especial: al aplicarle la regla se obtienen los mismos números. Un vector que una matriz solo estira (aquí por un factor de 1) es un **vector propio**, y el factor de estiramiento es su **valor propio**. Los vectores propios revelan dónde terminan los procesos repetidos.",
+        "fr": "La règle annuelle est une matrice. La répartition finale (333 000 : 667 000) est spéciale : en lui appliquant la règle, on retrouve les mêmes nombres. Un vecteur qu’une matrice ne fait qu’étirer (ici d’un facteur 1) est un **vecteur propre**, et le facteur d’étirement est sa **valeur propre**. Les vecteurs propres révèlent où aboutissent les processus répétés."
       }
     },
     {
@@ -219,7 +243,8 @@
       "text": {
         "en": "The special directions",
         "ar": "الاتجاهات الخاصة",
-        "es": "Las direcciones especiales"
+        "es": "Las direcciones especiales",
+        "fr": "Les directions spéciales"
       }
     },
     {
@@ -227,7 +252,8 @@
       "text": {
         "en": "Stretch a rubber sheet sideways. Most arrows drawn on it change direction, but arrows pointing exactly sideways or exactly up stay on their own lines; they just get longer or shorter. Those special directions are **eigenvectors**, and the stretch factors are **eigenvalues** (\"eigen\" is German for \"own\").",
         "ar": "اسحب لوحاً مطاطياً جانبياً. معظم الأسهم المرسومة عليه تتغير وجهتها، لكن الأسهم المتجهة جانبياً تماماً أو إلى الأعلى تماماً تبقى على خطوطها، فقط تطول أو تقصر. هذه الاتجاهات الخاصة **متجهات ذاتية**، ومعاملات المدّ **قيم ذاتية** (كلمة eigen الألمانية تعني «خاص بذاته»).",
-        "es": "Estira una lámina de goma hacia los lados. La mayoría de las flechas dibujadas en ella cambian de dirección, pero las que apuntan exactamente hacia los lados o hacia arriba se quedan en su propia recta; solo se alargan o se acortan. Esas direcciones especiales son los **vectores propios**, y los factores de estiramiento, los **valores propios** (también llamados autovectores y autovalores; en alemán, «eigen» significa «propio»)."
+        "es": "Estira una lámina de goma hacia los lados. La mayoría de las flechas dibujadas en ella cambian de dirección, pero las que apuntan exactamente hacia los lados o hacia arriba se quedan en su propia recta; solo se alargan o se acortan. Esas direcciones especiales son los **vectores propios**, y los factores de estiramiento, los **valores propios** (también llamados autovectores y autovalores; en alemán, «eigen» significa «propio»).",
+        "fr": "Étirez une feuille de caoutchouc en largeur. La plupart des flèches dessinées dessus changent de direction, mais celles qui pointent exactement sur le côté ou exactement vers le haut restent sur leur droite ; elles deviennent seulement plus longues ou plus courtes. Ces directions spéciales sont les **vecteurs propres**, et les facteurs d’étirement sont les **valeurs propres** (« eigen », en allemand, signifie « propre »)."
       }
     },
     {
@@ -235,7 +261,8 @@
       "text": {
         "en": "A non-zero vector $\\mathbf{v}$ is an eigenvector of $A$ with eigenvalue $λ$ if $A\\mathbf{v} = λ\\mathbf{v}$. The eigenvalues solve $\\det(A − λI) = 0$.",
         "ar": "المتجه غير الصفري $\\mathbf{v}$ متجه ذاتي للمصفوفة $A$ بقيمة ذاتية $λ$ إذا كان $A\\mathbf{v} = λ\\mathbf{v}$. والقيم الذاتية حلول المعادلة $\\det(A − λI) = 0$.",
-        "es": "Un vector distinto de cero $\\mathbf{v}$ es vector propio de $A$ con valor propio $λ$ si $A\\mathbf{v} = λ\\mathbf{v}$. Los valores propios resuelven $\\det(A − λI) = 0$."
+        "es": "Un vector distinto de cero $\\mathbf{v}$ es vector propio de $A$ con valor propio $λ$ si $A\\mathbf{v} = λ\\mathbf{v}$. Los valores propios resuelven $\\det(A − λI) = 0$.",
+        "fr": "Un vecteur non nul $\\mathbf{v}$ est un vecteur propre de $A$ de valeur propre $λ$ si $A\\mathbf{v} = λ\\mathbf{v}$. Les valeurs propres sont les solutions de $\\det(A − λI) = 0$."
       }
     },
     {
@@ -265,7 +292,8 @@
           "label": {
             "en": "stays on its line, ×2",
             "ar": "يبقى على خطه، ×2",
-            "es": "sigue en su recta, ×2"
+            "es": "sigue en su recta, ×2",
+            "fr": "reste sur sa droite, ×2"
           }
         },
         {
@@ -277,7 +305,8 @@
           "label": {
             "en": "stays, ×1",
             "ar": "يبقى، ×1",
-            "es": "sigue igual, ×1"
+            "es": "sigue igual, ×1",
+            "fr": "reste, ×1"
           }
         },
         {
@@ -289,7 +318,8 @@
           "label": {
             "en": "turns",
             "ar": "يدور",
-            "es": "gira"
+            "es": "gira",
+            "fr": "tourne"
           }
         }
       ],
@@ -297,17 +327,20 @@
       "note": {
         "en": "stretch x by 2",
         "ar": "مدّ x بمعامل 2",
-        "es": "estira x por 2"
+        "es": "estira x por 2",
+        "fr": "étirer x par 2"
       },
       "note2": {
         "en": "eigenvectors keep their direction",
         "ar": "المتجهات الذاتية تحافظ على اتجاهها",
-        "es": "los vectores propios conservan su dirección"
+        "es": "los vectores propios conservan su dirección",
+        "fr": "les vecteurs propres gardent leur direction"
       },
       "caption": {
         "en": "Most vectors change direction, but eigenvectors only get longer or shorter. The stretch factor is the eigenvalue.",
         "ar": "معظم المتجهات يتغير اتجاهها، أما المتجهات الذاتية فتطول أو تقصر فقط. ومعامل المدّ هو القيمة الذاتية.",
-        "es": "La mayoría de los vectores cambia de dirección, pero los vectores propios solo se alargan o se acortan. El factor de estiramiento es el valor propio."
+        "es": "La mayoría de los vectores cambia de dirección, pero los vectores propios solo se alargan o se acortan. El factor de estiramiento es el valor propio.",
+        "fr": "La plupart des vecteurs changent de direction, mais les vecteurs propres deviennent seulement plus longs ou plus courts. Le facteur d’étirement est la valeur propre."
       }
     },
     {
@@ -319,7 +352,8 @@
       "text": {
         "en": "$A\\mathbf{v} = λ\\mathbf{v}$ means $(A − λI)\\mathbf{v} = \\mathbf{0}$ for a non-zero $\\mathbf{v}$. A matrix can only send a non-zero vector to zero if it squashes space flat, which happens exactly when its determinant is 0. Applying $A$ again and again, the direction with the largest eigenvalue grows fastest and takes over.",
         "ar": "$A\\mathbf{v} = λ\\mathbf{v}$ تعني $(A − λI)\\mathbf{v} = \\mathbf{0}$ لمتجه غير صفري $\\mathbf{v}$. ولا ترسل المصفوفة متجهاً غير صفري إلى الصفر إلا إذا سحقت الفضاء وجعلته مسطحاً، وهذا يحدث تماماً عندما يكون محددها صفراً. وعند تطبيق $A$ مرة بعد مرة ينمو الاتجاه ذو القيمة الذاتية الأكبر أسرع من غيره ويطغى.",
-        "es": "$A\\mathbf{v} = λ\\mathbf{v}$ significa $(A − λI)\\mathbf{v} = \\mathbf{0}$ para un $\\mathbf{v}$ distinto de cero. Una matriz solo puede enviar a cero un vector no nulo si aplasta el espacio, lo que ocurre exactamente cuando su determinante es 0. Al aplicar $A$ una y otra vez, la dirección con el mayor valor propio crece más rápido y acaba dominando."
+        "es": "$A\\mathbf{v} = λ\\mathbf{v}$ significa $(A − λI)\\mathbf{v} = \\mathbf{0}$ para un $\\mathbf{v}$ distinto de cero. Una matriz solo puede enviar a cero un vector no nulo si aplasta el espacio, lo que ocurre exactamente cuando su determinante es 0. Al aplicar $A$ una y otra vez, la dirección con el mayor valor propio crece más rápido y acaba dominando.",
+        "fr": "$A\\mathbf{v} = λ\\mathbf{v}$ signifie $(A − λI)\\mathbf{v} = \\mathbf{0}$ pour un $\\mathbf{v}$ non nul. Une matrice ne peut envoyer un vecteur non nul sur zéro que si elle aplatit l’espace, ce qui arrive exactement quand son déterminant est 0. En appliquant $A$ encore et encore, la direction de la plus grande valeur propre (en valeur absolue) croît le plus vite et l’emporte."
       }
     },
     {
@@ -327,23 +361,27 @@
       "title": {
         "en": "$A = \\matrix{2|1;1|2}$",
         "ar": "$A = \\matrix{2|1;1|2}$",
-        "es": "$A = \\matrix{2|1;1|2}$"
+        "es": "$A = \\matrix{2|1;1|2}$",
+        "fr": "$A = \\matrix{2|1;1|2}$"
       },
       "steps": [
         {
           "en": "$\\det(A − λI) = (2 − λ)^2 − 1 = 0$, so $λ = 3$ or $λ = 1$.",
           "ar": "$\\det(A − λI) = (2 − λ)^2 − 1 = 0$، إذن $λ = 3$ أو $λ = 1$.",
-          "es": "$\\det(A − λI) = (2 − λ)^2 − 1 = 0$, así que $λ = 3$ o $λ = 1$."
+          "es": "$\\det(A − λI) = (2 − λ)^2 − 1 = 0$, así que $λ = 3$ o $λ = 1$.",
+          "fr": "$\\det(A − λI) = (2 − λ)^2 − 1 = 0$, donc $λ = 3$ ou $λ = 1$."
         },
         {
           "en": "$λ = 3$: $\\mathbf{v} = (1, 1)$, since $A(1, 1) = (3, 3)$.",
           "ar": "$λ = 3$: $\\mathbf{v} = (1, 1)$، لأن $A(1, 1) = (3, 3)$.",
-          "es": "$λ = 3$: $\\mathbf{v} = (1, 1)$, ya que $A(1, 1) = (3, 3)$."
+          "es": "$λ = 3$: $\\mathbf{v} = (1, 1)$, ya que $A(1, 1) = (3, 3)$.",
+          "fr": "$λ = 3$ : $\\mathbf{v} = (1, 1)$, puisque $A(1, 1) = (3, 3)$."
         },
         {
           "en": "$λ = 1$: $\\mathbf{v} = (1, −1)$, which is unchanged.",
           "ar": "$λ = 1$: $\\mathbf{v} = (1, −1)$، ولا يتغير.",
-          "es": "$λ = 1$: $\\mathbf{v} = (1, −1)$, que no cambia."
+          "es": "$λ = 1$: $\\mathbf{v} = (1, −1)$, que no cambia.",
+          "fr": "$λ = 1$ : $\\mathbf{v} = (1, −1)$, qui ne change pas."
         }
       ],
       "stepDiagram": true
@@ -353,17 +391,20 @@
       "wrong": {
         "en": "The zero vector is an eigenvector of every matrix.",
         "ar": "المتجه الصفري متجه ذاتي لكل مصفوفة.",
-        "es": "El vector cero es un vector propio de toda matriz."
+        "es": "El vector cero es un vector propio de toda matriz.",
+        "fr": "Le vecteur nul est un vecteur propre de toute matrice."
       },
       "right": {
         "en": "Eigenvectors must be non-zero by definition.",
         "ar": "يجب أن تكون المتجهات الذاتية غير صفرية بحكم التعريف.",
-        "es": "Por definición, los vectores propios no pueden ser cero."
+        "es": "Por definición, los vectores propios no pueden ser cero.",
+        "fr": "Par définition, un vecteur propre est non nul."
       },
       "why": {
         "en": "$A\\mathbf{0} = λ\\mathbf{0}$ for every $λ$, so it would tell us nothing.",
         "ar": "$A\\mathbf{0} = λ\\mathbf{0}$ لكل $λ$، فلن يخبرنا بشيء.",
-        "es": "$A\\mathbf{0} = λ\\mathbf{0}$ para todo $λ$, así que no nos diría nada."
+        "es": "$A\\mathbf{0} = λ\\mathbf{0}$ para todo $λ$, así que no nos diría nada.",
+        "fr": "$A\\mathbf{0} = λ\\mathbf{0}$ pour tout $λ$ : cela ne nous apprendrait rien."
       }
     },
     {
@@ -373,36 +414,42 @@
           "title": {
             "en": "Web search",
             "ar": "البحث في الويب",
-            "es": "Búsqueda en la web"
+            "es": "Búsqueda en la web",
+            "fr": "Recherche sur le web"
           },
           "text": {
             "en": "PageRank, used to rank web pages, is the main eigenvector of the web's link matrix.",
             "ar": "خوارزمية PageRank لترتيب صفحات الويب هي المتجه الذاتي الرئيسي لمصفوفة روابط الويب.",
-            "es": "PageRank, que se usa para ordenar páginas web, es el vector propio principal de la matriz de enlaces de la web."
+            "es": "PageRank, que se usa para ordenar páginas web, es el vector propio principal de la matriz de enlaces de la web.",
+            "fr": "PageRank, qui sert à classer les pages web, est le vecteur propre principal de la matrice des liens du web."
           }
         },
         {
           "title": {
             "en": "Engineering",
             "ar": "الهندسة",
-            "es": "Ingeniería"
+            "es": "Ingeniería",
+            "fr": "Ingénierie"
           },
           "text": {
             "en": "Eigenvalues give the natural vibration frequencies of bridges and buildings.",
             "ar": "القيم الذاتية تعطي ترددات الاهتزاز الطبيعية للجسور والمباني.",
-            "es": "Los valores propios dan las frecuencias naturales de vibración de puentes y edificios."
+            "es": "Los valores propios dan las frecuencias naturales de vibración de puentes y edificios.",
+            "fr": "Les valeurs propres donnent les fréquences naturelles de vibration des ponts et des bâtiments."
           }
         },
         {
           "title": {
             "en": "Data science",
             "ar": "علم البيانات",
-            "es": "Ciencia de datos"
+            "es": "Ciencia de datos",
+            "fr": "Science des données"
           },
           "text": {
             "en": "Principal component analysis uses eigenvectors to find the most important directions in data.",
             "ar": "تحليل المكونات الرئيسية يستخدم المتجهات الذاتية لإيجاد أهم الاتجاهات في البيانات.",
-            "es": "El análisis de componentes principales usa vectores propios para hallar las direcciones más importantes de los datos."
+            "es": "El análisis de componentes principales usa vectores propios para hallar las direcciones más importantes de los datos.",
+            "fr": "L’analyse en composantes principales utilise des vecteurs propres pour trouver les directions les plus importantes des données."
           }
         }
       ]
@@ -412,13 +459,15 @@
       "title": {
         "en": "What repeated stretching does",
         "ar": "أثر التمدّد المتكرّر",
-        "es": "Lo que hace estirar repetidamente"
+        "es": "Lo que hace estirar repetidamente",
+        "fr": "L’effet d’étirements répétés"
       },
       "steps": [
         {
           "en": "If $Av=λv$, linearity gives $A(λv)=λAv=λ²v$. Repeating this argument proves $A^nv=λ^nv$ by induction. Eigenvectors reveal exactly what repeated applications do on their lines.",
           "ar": "إذا كان $Av=λv$ فالخطية تعطي $A(λv)=λAv=λ²v$. وبتكرار الحجة نثبت $A^nv=λ^nv$ بالاستقراء. وتكشف المتجهات الذاتية أثر التطبيقات المتكرّرة على مستقيماتها.",
-          "es": "Si $Av=λv$, la linealidad da $A(λv)=λAv=λ²v$. Al repetir este argumento se demuestra por inducción que $A^nv=λ^nv$. Los vectores propios revelan exactamente lo que hacen las aplicaciones repetidas en sus rectas."
+          "es": "Si $Av=λv$, la linealidad da $A(λv)=λAv=λ²v$. Al repetir este argumento se demuestra por inducción que $A^nv=λ^nv$. Los vectores propios revelan exactamente lo que hacen las aplicaciones repetidas en sus rectas.",
+          "fr": "Si $Av=λv$, la linéarité donne $A(λv)=λAv=λ²v$. En répétant ce raisonnement, on démontre par récurrence que $A^nv=λ^nv$. Les vecteurs propres révèlent exactement l’effet d’applications répétées sur leurs droites."
         }
       ]
     },
@@ -427,18 +476,21 @@
       "title": {
         "en": "Two directions, two futures",
         "ar": "اتجاهان وسلوكان مختلفان",
-        "es": "Dos direcciones, dos futuros"
+        "es": "Dos direcciones, dos futuros",
+        "fr": "Deux directions, deux avenirs"
       },
       "steps": [
         {
           "en": "The diagonal matrix with entries 2 and 1/2 sends each coordinate axis to itself.",
           "ar": "ترسل المصفوفة القطرية ذات العنصرين ٢ و١/٢ كل محور إحداثي إلى نفسه.",
-          "es": "La matriz diagonal con entradas 2 y 1/2 envía cada eje de coordenadas a sí mismo."
+          "es": "La matriz diagonal con entradas 2 y 1/2 envía cada eje de coordenadas a sí mismo.",
+          "fr": "La matrice diagonale d’éléments 2 et 1/2 envoie chaque axe de coordonnées sur lui-même."
         },
         {
           "en": "After three applications, $(1,1)$ becomes $(8,1/8)$. One component expands and the other shrinks.",
           "ar": "بعد ثلاثة تطبيقات يصبح $(1,1)$ هو $(8,1/8)$. تتمدّد مركّبة وتتقلّص الأخرى.",
-          "es": "Tras tres aplicaciones, $(1,1)$ se convierte en $(8,1/8)$. Una componente se expande y la otra se reduce."
+          "es": "Tras tres aplicaciones, $(1,1)$ se convierte en $(8,1/8)$. Una componente se expande y la otra se reduce.",
+          "fr": "Après trois applications, $(1,1)$ devient $(8,1/8)$. Une composante s’agrandit et l’autre rétrécit."
         }
       ],
       "stepDiagram": true
@@ -448,28 +500,33 @@
       "q": {
         "en": "What does a negative eigenvalue reverse?",
         "ar": "ماذا تعكس قيمة ذاتية سالبة؟",
-        "es": "¿Qué invierte un valor propio negativo?"
+        "es": "¿Qué invierte un valor propio negativo?",
+        "fr": "Que renverse une valeur propre négative ?"
       },
       "explain": {
         "en": "Multiplication by a negative scalar reverses orientation along the same line.",
         "ar": "الضرب في معامل سالب يعكس الاتجاه على المستقيم نفسه.",
-        "es": "Multiplicar por un escalar negativo invierte el sentido sobre la misma recta."
+        "es": "Multiplicar por un escalar negativo invierte el sentido sobre la misma recta.",
+        "fr": "Multiplier par un nombre négatif renverse le sens le long de la même droite."
       },
       "options": [
         {
           "en": "The direction along the original line",
           "ar": "الاتجاه على المستقيم نفسه",
-          "es": "El sentido a lo largo de la recta original"
+          "es": "El sentido a lo largo de la recta original",
+          "fr": "Le sens le long de la droite de départ"
         },
         {
           "en": "The dimension of the vector space",
           "ar": "بُعد الفضاء المتجهي",
-          "es": "La dimensión del espacio vectorial"
+          "es": "La dimensión del espacio vectorial",
+          "fr": "La dimension de l’espace vectoriel"
         },
         {
           "en": "Every other eigenvalue",
           "ar": "كل قيمة ذاتية أخرى",
-          "es": "Todos los demás valores propios"
+          "es": "Todos los demás valores propios",
+          "fr": "Toutes les autres valeurs propres"
         }
       ],
       "answer": 0
@@ -479,13 +536,15 @@
       "q": {
         "en": "With eigenvalue −2, what is the scale factor after three applications?",
         "ar": "إذا كانت القيمة الذاتية −٢، فما عامل التحجيم بعد ثلاثة تطبيقات؟",
-        "es": "Con valor propio −2, ¿cuál es el factor de escala tras tres aplicaciones?"
+        "es": "Con valor propio −2, ¿cuál es el factor de escala tras tres aplicaciones?",
+        "fr": "Avec la valeur propre −2, quel est le facteur d’échelle après trois applications ?"
       },
       "answer": -8,
       "solution": {
         "en": "Use $(−2)^3=−8$.",
         "ar": "استخدم $(−2)^3=−8$.",
-        "es": "Usa $(−2)^3=−8$."
+        "es": "Usa $(−2)^3=−8$.",
+        "fr": "Utilisez $(−2)^3=−8$."
       },
       "tol": 0
     },
@@ -494,18 +553,21 @@
       "q": {
         "en": "For $A = \\matrix{4|0;0|7}$, what are the eigenvalues?",
         "ar": "ما القيم الذاتية للمصفوفة $A = \\matrix{4|0;0|7}$؟",
-        "es": "Para $A = \\matrix{4|0;0|7}$, ¿cuáles son los valores propios?"
+        "es": "Para $A = \\matrix{4|0;0|7}$, ¿cuáles son los valores propios?",
+        "fr": "Pour $A = \\matrix{4|0;0|7}$, quelles sont les valeurs propres ?"
       },
       "options": [
         {
           "en": "4 and 7",
           "ar": "٤ و٧",
-          "es": "4 y 7"
+          "es": "4 y 7",
+          "fr": "4 et 7"
         },
         {
           "en": "0 and 11",
           "ar": "٠ و١١",
-          "es": "0 y 11"
+          "es": "0 y 11",
+          "fr": "0 et 11"
         },
         "28",
         "11"
@@ -514,7 +576,8 @@
       "explain": {
         "en": "A diagonal matrix stretches the axes by its diagonal entries.",
         "ar": "المصفوفة القطرية تمدّ المحورين بعناصر قطرها.",
-        "es": "Una matriz diagonal estira los ejes según sus entradas diagonales."
+        "es": "Una matriz diagonal estira los ejes según sus entradas diagonales.",
+        "fr": "Une matrice diagonale étire les axes selon ses éléments diagonaux."
       }
     },
     {
@@ -522,14 +585,16 @@
       "q": {
         "en": "If $A\\mathbf{v} = 5\\mathbf{v}$, what is $A^2\\mathbf{v}$ in terms of $\\mathbf{v}$? Give the factor.",
         "ar": "إذا كان $A\\mathbf{v} = 5\\mathbf{v}$، فما $A^2\\mathbf{v}$ بدلالة $\\mathbf{v}$؟ اكتب المعامل.",
-        "es": "Si $A\\mathbf{v} = 5\\mathbf{v}$, ¿cuánto es $A^2\\mathbf{v}$ en función de $\\mathbf{v}$? Da el factor."
+        "es": "Si $A\\mathbf{v} = 5\\mathbf{v}$, ¿cuánto es $A^2\\mathbf{v}$ en función de $\\mathbf{v}$? Da el factor.",
+        "fr": "Si $A\\mathbf{v} = 5\\mathbf{v}$, exprimez $A^2\\mathbf{v}$ en fonction de $\\mathbf{v}$. Donnez le facteur."
       },
       "answer": 25,
       "tol": 0,
       "solution": {
         "en": "$A^2\\mathbf{v} = A(5\\mathbf{v}) = 25\\mathbf{v}$.",
         "ar": "$A^2\\mathbf{v} = A(5\\mathbf{v}) = 25\\mathbf{v}$.",
-        "es": "$A^2\\mathbf{v} = A(5\\mathbf{v}) = 25\\mathbf{v}$."
+        "es": "$A^2\\mathbf{v} = A(5\\mathbf{v}) = 25\\mathbf{v}$.",
+        "fr": "$A^2\\mathbf{v} = A(5\\mathbf{v}) = 25\\mathbf{v}$."
       }
     },
     {
@@ -538,17 +603,20 @@
         {
           "en": "Eigenvectors keep their direction; eigenvalues are their stretch factors.",
           "ar": "المتجهات الذاتية تحافظ على اتجاهها، والقيم الذاتية معاملات مدّها.",
-          "es": "Los vectores propios conservan su dirección; los valores propios son sus factores de estiramiento."
+          "es": "Los vectores propios conservan su dirección; los valores propios son sus factores de estiramiento.",
+          "fr": "Les vecteurs propres gardent leur direction ; les valeurs propres sont leurs facteurs d’étirement."
         },
         {
           "en": "Find eigenvalues from $\\det(A − λI) = 0$.",
           "ar": "نجد القيم الذاتية من $\\det(A − λI) = 0$.",
-          "es": "Halla los valores propios con $\\det(A − λI) = 0$."
+          "es": "Halla los valores propios con $\\det(A − λI) = 0$.",
+          "fr": "Trouvez les valeurs propres avec $\\det(A − λI) = 0$."
         },
         {
           "en": "They describe long-term behaviour, vibrations and key patterns in data.",
           "ar": "تصف السلوك على المدى الطويل والاهتزازات والأنماط الأساسية في البيانات.",
-          "es": "Describen el comportamiento a largo plazo, las vibraciones y los patrones clave de los datos."
+          "es": "Describen el comportamiento a largo plazo, las vibraciones y los patrones clave de los datos.",
+          "fr": "Elles décrivent le comportement à long terme, les vibrations et les structures clés des données."
         }
       ]
     }
@@ -560,7 +628,8 @@
       "note": {
         "en": "eigenvalues lecture and problems",
         "ar": "محاضرة القيم الذاتية ومسائلها",
-        "es": "clase y problemas sobre valores propios"
+        "es": "clase y problemas sobre valores propios",
+        "fr": "cours et problèmes sur les valeurs propres"
       }
     },
     {
@@ -569,7 +638,8 @@
       "note": {
         "en": "a gentle worked example",
         "ar": "مثال محلول ميسّر",
-        "es": "un ejemplo resuelto sencillo"
+        "es": "un ejemplo resuelto sencillo",
+        "fr": "un exemple résolu en douceur"
       }
     },
     {
@@ -578,7 +648,8 @@
       "note": {
         "en": "interactive eigenvector diagrams",
         "ar": "رسوم تفاعلية للمتجهات الذاتية",
-        "es": "diagramas interactivos de vectores propios"
+        "es": "diagramas interactivos de vectores propios",
+        "fr": "schémas interactifs de vecteurs propres"
       }
     },
     {
@@ -587,13 +658,15 @@
       "note": {
         "en": "eigenvectors explained visually",
         "ar": "المتجهات الذاتية بشرح بصري",
-        "es": "los vectores propios explicados visualmente"
+        "es": "los vectores propios explicados visualmente",
+        "fr": "les vecteurs propres expliqués en images"
       }
     }
   ],
   "definition": {
     "en": "An eigenvector is a nonzero vector that a linear transformation sends to a multiple of itself. The eigenvalue is that multiplying factor.",
     "ar": "المتّجه الذاتي متّجه غير صفري يرسله التحويل الخطي إلى مضاعف عددي لنفسه. وهذا العامل العددي هو القيمة الذاتية.",
-    "es": "Un vector propio es un vector distinto de cero que una transformación lineal envía a un múltiplo de sí mismo. El valor propio es ese factor multiplicador."
+    "es": "Un vector propio es un vector distinto de cero que una transformación lineal envía a un múltiplo de sí mismo. El valor propio es ese factor multiplicador.",
+    "fr": "Un vecteur propre est un vecteur non nul qu’une transformation linéaire envoie sur un multiple de lui-même. La valeur propre est ce facteur multiplicatif."
   }
 }

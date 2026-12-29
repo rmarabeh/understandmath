@@ -12,28 +12,33 @@
   "title": {
     "en": "Real analysis",
     "ar": "التحليل الحقيقي",
-    "es": "Análisis real"
+    "es": "Análisis real",
+    "fr": "Analyse réelle"
   },
   "question": {
     "en": "Is 0.999… really equal to 1? How do we make \"infinitely close\" precise?",
     "ar": "هل يساوي العدد ٠٫٩٩٩… العدد ١ حقاً؟ وكيف نجعل عبارة «قريب لا نهائياً» دقيقة؟",
-    "es": "¿Es 0.999… realmente igual a 1? ¿Cómo precisamos lo «infinitamente cerca»?"
+    "es": "¿Es 0.999… realmente igual a 1? ¿Cómo precisamos lo «infinitamente cerca»?",
+    "fr": "0.999… est-il vraiment égal à 1 ? Comment rendre précis « infiniment proche » ?"
   },
   "objectives": [
     {
       "en": "Understand convergence of sequences and series.",
       "ar": "فهم تقارب المتتاليات والمتسلسلات.",
-      "es": "Entender la convergencia de sucesiones y series."
+      "es": "Entender la convergencia de sucesiones y series.",
+      "fr": "Comprendre la convergence des suites et des séries."
     },
     {
       "en": "Read the ε (epsilon) idea behind limits.",
       "ar": "فهم فكرة إبسيلون (ε) وراء النهايات.",
-      "es": "Leer la idea de ε (épsilon) que hay detrás de los límites."
+      "es": "Leer la idea de ε (épsilon) que hay detrás de los límites.",
+      "fr": "Lire l’idée de ε (epsilon) derrière les limites."
     },
     {
       "en": "Appreciate the completeness of the real numbers.",
       "ar": "إدراك خاصية الاكتمال في الأعداد الحقيقية.",
-      "es": "Apreciar la completitud de los números reales."
+      "es": "Apreciar la completitud de los números reales.",
+      "fr": "Apprécier la complétude des nombres réels."
     }
   ],
   "blocks": [
@@ -42,7 +47,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -50,12 +56,14 @@
       "title": {
         "en": "Walking to the wall",
         "ar": "المشي نحو الجدار",
-        "es": "Caminar hacia la pared"
+        "es": "Caminar hacia la pared",
+        "fr": "Marcher vers le mur"
       },
       "text": {
         "en": "You stand 1 m from a wall. You walk half the distance, then half of what is left, then half again, forever. You take infinitely many steps. Do you travel an infinite distance?",
         "ar": "تقف على بعد ١ م من جدار. تمشي نصف المسافة، ثم نصف ما تبقى، ثم نصفه مجدداً، إلى الأبد. تخطو عدداً لا نهائياً من الخطوات. فهل تقطع مسافة لا نهائية؟",
-        "es": "Estás a 1 m de una pared. Caminas la mitad de la distancia, luego la mitad de lo que queda, luego otra mitad, y así para siempre. Das infinitos pasos. ¿Recorres una distancia infinita?"
+        "es": "Estás a 1 m de una pared. Caminas la mitad de la distancia, luego la mitad de lo que queda, luego otra mitad, y así para siempre. Das infinitos pasos. ¿Recorres una distancia infinita?",
+        "fr": "Vous êtes à 1 m d’un mur. Vous parcourez la moitié de la distance, puis la moitié de ce qui reste, puis encore la moitié, sans fin. Vous faites une infinité de pas. Parcourez-vous une distance infinie ?"
       }
     },
     {
@@ -67,7 +75,8 @@
           "label": {
             "en": "Start 1 m from the wall",
             "ar": "ابدأ على بُعد متر من الجدار",
-            "es": "Empieza a 1 m de la pared"
+            "es": "Empieza a 1 m de la pared",
+            "fr": "Départ à 1 m du mur"
           },
           "value": ""
         },
@@ -76,7 +85,8 @@
           "label": {
             "en": "Walk half the gap",
             "ar": "اقطع نصف المسافة المتبقية",
-            "es": "Camina la mitad de lo que falta"
+            "es": "Camina la mitad de lo que falta",
+            "fr": "Parcourir la moitié de l’écart"
           },
           "value": "½ m"
         },
@@ -85,7 +95,8 @@
           "label": {
             "en": "Keep halving the gap",
             "ar": "واصل تنصيف المسافة",
-            "es": "Sigue reduciendo a la mitad"
+            "es": "Sigue reduciendo a la mitad",
+            "fr": "Continuer à diviser l’écart par deux"
           },
           "value": "¼ m, ⅛ m, …"
         }
@@ -93,7 +104,8 @@
       "caption": {
         "en": "Start 1 m from the wall, Walk half the gap (½ m), Keep halving the gap (¼ m, ⅛ m, …).",
         "ar": "ابدأ على بُعد متر من الجدار، اقطع نصف المسافة المتبقية (½ m)، واصل تنصيف المسافة (¼ m, ⅛ m, …).",
-        "es": "Empieza a 1 m de la pared, Camina la mitad de lo que falta (½ m), Sigue reduciendo a la mitad (¼ m, ⅛ m, …)."
+        "es": "Empieza a 1 m de la pared, Camina la mitad de lo que falta (½ m), Sigue reduciendo a la mitad (¼ m, ⅛ m, …).",
+        "fr": "Départ à 1 m du mur, parcourir la moitié de l’écart (½ m), continuer à diviser l’écart par deux (¼ m, ⅛ m, …)."
       }
     },
     {
@@ -124,7 +136,8 @@
       "caption": {
         "en": "Each step covers half of what is left: the total gets as close to 1 as you like.",
         "ar": "كل خطوة تغطي نصف ما تبقى: المجموع يقترب من ١ بالقدر الذي تريده.",
-        "es": "Cada paso cubre la mitad de lo que queda: el total se acerca a 1 tanto como quieras."
+        "es": "Cada paso cubre la mitad de lo que queda: el total se acerca a 1 tanto como quieras.",
+        "fr": "Chaque pas couvre la moitié de ce qui reste : le total s’approche de 1 autant que l’on veut."
       }
     },
     {
@@ -133,7 +146,8 @@
         {
           "en": "Steps",
           "ar": "الخطوات",
-          "es": "Pasos"
+          "es": "Pasos",
+          "fr": "Pas"
         },
         "1",
         "2",
@@ -146,7 +160,8 @@
           {
             "en": "Total distance (m)",
             "ar": "المسافة الكلية (م)",
-            "es": "Distancia total (m)"
+            "es": "Distancia total (m)",
+            "fr": "Distance totale (m)"
           },
           "0.5",
           "0.75",
@@ -158,7 +173,8 @@
           {
             "en": "Left to the wall",
             "ar": "المتبقي حتى الجدار",
-            "es": "Lo que falta hasta la pared"
+            "es": "Lo que falta hasta la pared",
+            "fr": "Reste jusqu’au mur"
           },
           "0.5",
           "0.25",
@@ -170,7 +186,8 @@
       "caption": {
         "en": "The total gets as close to 1 as you like, so the infinite sum equals exactly 1.",
         "ar": "المجموع يقترب من ١ بالقدر الذي تريده، لذا فالمجموع اللانهائي يساوي ١ تماماً.",
-        "es": "El total se acerca a 1 tanto como quieras, así que la suma infinita es exactamente 1."
+        "es": "El total se acerca a 1 tanto como quieras, así que la suma infinita es exactamente 1.",
+        "fr": "Le total s’approche de 1 autant que l’on veut, donc la somme infinie vaut exactement 1."
       }
     },
     {
@@ -178,7 +195,8 @@
       "text": {
         "en": "Infinitely many pieces can add up to a finite amount. Making \"gets as close as you like\" precise is the job of **real analysis**. It answers questions like whether 0.999… equals 1 (it does) and when an infinite sum has a value at all.",
         "ar": "يمكن لعدد لا نهائي من الأجزاء أن يكون مجموعها مقداراً منتهياً. وجعل عبارة «يقترب بالقدر الذي تريده» دقيقة هو مهمة **التحليل الحقيقي**. فهو يجيب عن أسئلة مثل: هل ٠٫٩٩٩… يساوي ١ (نعم)، ومتى يكون لمجموع لا نهائي قيمة أصلاً.",
-        "es": "Infinitos trozos pueden sumar una cantidad finita. Precisar «se acerca tanto como quieras» es la tarea del **análisis real**. Responde preguntas como si 0.999… es igual a 1 (lo es) y cuándo una suma infinita tiene valor."
+        "es": "Infinitos trozos pueden sumar una cantidad finita. Precisar «se acerca tanto como quieras» es la tarea del **análisis real**. Responde preguntas como si 0.999… es igual a 1 (lo es) y cuándo una suma infinita tiene valor.",
+        "fr": "Une infinité de morceaux peut donner un total fini. Rendre précis « s’approche autant que l’on veut » est le travail de l’**analyse réelle**. Elle répond à des questions comme : 0.999… est-il égal à 1 (oui), et quand une somme infinie a-t-elle une valeur ?"
       }
     },
     {
@@ -186,7 +204,8 @@
       "text": {
         "en": "Making intuition rigorous",
         "ar": "جعل الحدس دقيقاً",
-        "es": "Dar rigor a la intuición"
+        "es": "Dar rigor a la intuición",
+        "fr": "Rendre l’intuition rigoureuse"
       }
     },
     {
@@ -194,7 +213,8 @@
       "text": {
         "en": "Calculus works brilliantly, but its early versions relied on vague ideas like \"infinitely small\". Real analysis rebuilds calculus on exact definitions, so that we can answer questions like whether an infinite sum has a value and be certain of the answer.",
         "ar": "يعمل حساب التفاضل والتكامل ببراعة، لكن صوره الأولى اعتمدت على أفكار غامضة مثل «الصغير لا نهائياً». والتحليل الحقيقي يعيد بناءه على تعريفات دقيقة، لنتمكن من الإجابة عن أسئلة مثل: هل لمجموع لا نهائي قيمة؟ ونكون واثقين من الإجابة.",
-        "es": "El cálculo funciona de maravilla, pero sus primeras versiones se apoyaban en ideas vagas como «infinitamente pequeño». El análisis real reconstruye el cálculo sobre definiciones exactas, para poder responder preguntas como si una suma infinita tiene valor y estar seguros de la respuesta."
+        "es": "El cálculo funciona de maravilla, pero sus primeras versiones se apoyaban en ideas vagas como «infinitamente pequeño». El análisis real reconstruye el cálculo sobre definiciones exactas, para poder responder preguntas como si una suma infinita tiene valor y estar seguros de la respuesta.",
+        "fr": "Le calcul différentiel et intégral marche à merveille, mais ses premières versions s’appuyaient sur des idées vagues comme « infiniment petit ». L’analyse réelle le reconstruit sur des définitions exactes, pour que l’on puisse répondre avec certitude à des questions comme : cette somme infinie a-t-elle une valeur ?"
       }
     },
     {
@@ -202,7 +222,8 @@
       "text": {
         "en": "A sequence $a_n$ **converges** to $L$ if, for every tolerance $ε > 0$, all terms from some point on are within $ε$ of $L$. An infinite series converges if its partial sums converge.",
         "ar": "**تتقارب** المتتالية $a_n$ إلى $L$ إذا كانت، لكل هامش تسامح $ε > 0$، جميع الحدود ابتداءً من موضع ما تبعد عن $L$ أقل من $ε$. وتتقارب المتسلسلة اللانهائية إذا تقاربت مجاميعها الجزئية.",
-        "es": "Una sucesión $a_n$ **converge** a $L$ si, para toda tolerancia $ε > 0$, todos los términos a partir de cierto punto están a menos de $ε$ de $L$. Una serie infinita converge si convergen sus sumas parciales."
+        "es": "Una sucesión $a_n$ **converge** a $L$ si, para toda tolerancia $ε > 0$, todos los términos a partir de cierto punto están a menos de $ε$ de $L$. Una serie infinita converge si convergen sus sumas parciales.",
+        "fr": "Une suite $a_n$ **converge** vers $L$ si, pour toute tolérance $ε > 0$, tous les termes à partir d’un certain rang sont à moins de $ε$ de $L$. Une série infinie converge si ses sommes partielles convergent."
       }
     },
     {
@@ -357,7 +378,8 @@
       "caption": {
         "en": "The sequence $[[1|n]]$ tends to 0: however thin the band around 0 (here ε = 0.1), after some point (n > 10) every term stays inside it.",
         "ar": "المتتالية $[[1|n]]$ تؤول إلى 0: مهما كان الشريط حول 0 رفيعاً (هنا ε = 0.1)، فبعد نقطة ما (n > 10) تبقى كل الحدود داخله.",
-        "es": "La sucesión $[[1|n]]$ tiende a 0: por fina que sea la banda alrededor de 0 (aquí ε = 0.1), a partir de cierto punto (n > 10) todos los términos se quedan dentro."
+        "es": "La sucesión $[[1|n]]$ tiende a 0: por fina que sea la banda alrededor de 0 (aquí ε = 0.1), a partir de cierto punto (n > 10) todos los términos se quedan dentro.",
+        "fr": "La suite $[[1|n]]$ tend vers 0 : aussi mince que soit la bande autour de 0 (ici ε = 0.1), à partir d’un certain rang (n > 10) tous les termes restent à l’intérieur."
       }
     },
     {
@@ -369,7 +391,8 @@
       "text": {
         "en": "The ε definition turns \"gets close\" into a challenge-and-response game: you name any tolerance, however small, and I must show the sequence eventually stays within it. For 0.999…, the partial sums are $1 − 10^{−n}$, which beat any tolerance. There is no gap between 0.999… and 1, so they are the same number.",
         "ar": "تعريف إبسيلون يحوّل عبارة «يقترب» إلى لعبة تحدٍّ واستجابة: تختار أنت أي هامش تسامح مهما صغر، وعليّ أن أبيّن أن المتتالية تبقى ضمنه في النهاية. وفي ٠٫٩٩٩… تكون المجاميع الجزئية $1 − 10^{−n}$، وهي تتغلب على أي هامش. لا فجوة بين ٠٫٩٩٩… و١، فهما العدد نفسه.",
-        "es": "La definición con ε convierte «se acerca» en un juego de reto y respuesta: tú nombras cualquier tolerancia, por pequeña que sea, y yo debo mostrar que la sucesión acaba quedándose dentro de ella. Para 0.999…, las sumas parciales son $1 − 10^{−n}$, que superan cualquier tolerancia. No hay ningún hueco entre 0.999… y 1, así que son el mismo número."
+        "es": "La definición con ε convierte «se acerca» en un juego de reto y respuesta: tú nombras cualquier tolerancia, por pequeña que sea, y yo debo mostrar que la sucesión acaba quedándose dentro de ella. Para 0.999…, las sumas parciales son $1 − 10^{−n}$, que superan cualquier tolerancia. No hay ningún hueco entre 0.999… y 1, así que son el mismo número.",
+        "fr": "La définition avec ε transforme « s’approche » en un jeu de défi et de réponse : vous choisissez une tolérance, aussi petite soit-elle, et je dois montrer que la suite finit par y rester. Pour 0.999…, les sommes partielles sont $1 − 10^{−n}$, qui battent n’importe quelle tolérance. Il n’y a aucun écart entre 0.999… et 1 : c’est donc le même nombre."
       }
     },
     {
@@ -377,23 +400,27 @@
       "title": {
         "en": "A series that does not converge",
         "ar": "متسلسلة لا تتقارب",
-        "es": "Una serie que no converge"
+        "es": "Una serie que no converge",
+        "fr": "Une série qui ne converge pas"
       },
       "steps": [
         {
           "en": "The harmonic series $1 + [[1|2]] + [[1|3]] + [[1|4]] + ⋯$ has terms shrinking to 0.",
           "ar": "المتسلسلة التوافقية $1 + [[1|2]] + [[1|3]] + [[1|4]] + ⋯$ تتناقص حدودها إلى الصفر.",
-          "es": "La serie armónica $1 + [[1|2]] + [[1|3]] + [[1|4]] + ⋯$ tiene términos que tienden a 0."
+          "es": "La serie armónica $1 + [[1|2]] + [[1|3]] + [[1|4]] + ⋯$ tiene términos que tienden a 0.",
+          "fr": "La série harmonique $1 + [[1|2]] + [[1|3]] + [[1|4]] + ⋯$ a des termes qui tendent vers 0."
         },
         {
           "en": "But group them: $[[1|3]] + [[1|4]] > [[1|2]]$, $[[1|5]] + ⋯ + [[1|8]] > [[1|2]]$, and so on.",
           "ar": "لكن جمّعها: $[[1|3]] + [[1|4]] > [[1|2]]$ و $[[1|5]] + ⋯ + [[1|8]] > [[1|2]]$، وهكذا.",
-          "es": "Pero agrúpalos: $[[1|3]] + [[1|4]] > [[1|2]]$, $[[1|5]] + ⋯ + [[1|8]] > [[1|2]]$, y así sucesivamente."
+          "es": "Pero agrúpalos: $[[1|3]] + [[1|4]] > [[1|2]]$, $[[1|5]] + ⋯ + [[1|8]] > [[1|2]]$, y así sucesivamente.",
+          "fr": "Mais regroupez-les : $[[1|3]] + [[1|4]] > [[1|2]]$, $[[1|5]] + ⋯ + [[1|8]] > [[1|2]]$, et ainsi de suite."
         },
         {
           "en": "Infinitely many halves: the sum grows without bound.",
           "ar": "أنصاف لا نهائية العدد: المجموع ينمو بلا حدود.",
-          "es": "Infinitas mitades: la suma crece sin límite."
+          "es": "Infinitas mitades: la suma crece sin límite.",
+          "fr": "Une infinité de moitiés : la somme croît sans borne."
         }
       ],
       "stepDiagram": true
@@ -403,17 +430,20 @@
       "wrong": {
         "en": "If the terms go to 0, the series must converge.",
         "ar": "إذا اقتربت الحدود من الصفر فلا بد أن تتقارب المتسلسلة.",
-        "es": "Si los términos tienden a 0, la serie debe converger."
+        "es": "Si los términos tienden a 0, la serie debe converger.",
+        "fr": "Si les termes tendent vers 0, la série converge forcément."
       },
       "right": {
         "en": "Terms going to 0 is necessary but not sufficient, as the harmonic series shows.",
         "ar": "اقتراب الحدود من الصفر شرط ضروري لكنه غير كافٍ، كما تبيّن المتسلسلة التوافقية.",
-        "es": "Que los términos tiendan a 0 es necesario pero no suficiente, como muestra la serie armónica."
+        "es": "Que los términos tiendan a 0 es necesario pero no suficiente, como muestra la serie armónica.",
+        "fr": "Que les termes tendent vers 0 est nécessaire mais pas suffisant, comme le montre la série harmonique."
       },
       "why": {
         "en": "Small terms can still add up to infinity if they shrink too slowly.",
         "ar": "الحدود الصغيرة قد تجتمع إلى ما لا نهاية إذا تناقصت ببطء شديد.",
-        "es": "Los términos pequeños aún pueden sumar infinito si disminuyen demasiado despacio."
+        "es": "Los términos pequeños aún pueden sumar infinito si disminuyen demasiado despacio.",
+        "fr": "De petits termes peuvent avoir une somme infinie s’ils diminuent trop lentement."
       }
     },
     {
@@ -423,36 +453,42 @@
           "title": {
             "en": "Reliable computation",
             "ar": "حساب موثوق",
-            "es": "Cálculos fiables"
+            "es": "Cálculos fiables",
+            "fr": "Calculs fiables"
           },
           "text": {
             "en": "Analysis tells numerical methods when an approximation is guaranteed to converge.",
             "ar": "يخبر التحليل الطرق العددية متى يكون التقريب مضموناً التقارب.",
-            "es": "El análisis dice a los métodos numéricos cuándo está garantizado que una aproximación converge."
+            "es": "El análisis dice a los métodos numéricos cuándo está garantizado que una aproximación converge.",
+            "fr": "L’analyse dit quand une approximation numérique converge à coup sûr."
           }
         },
         {
           "title": {
             "en": "Physics and engineering",
             "ar": "الفيزياء والهندسة",
-            "es": "Física e ingeniería"
+            "es": "Física e ingeniería",
+            "fr": "Physique et ingénierie"
           },
           "text": {
             "en": "Series expansions used in modelling are only trustworthy where they converge.",
             "ar": "مفكوكات المتسلسلات المستخدمة في النمذجة لا يوثق بها إلا حيث تتقارب.",
-            "es": "Los desarrollos en serie que se usan en los modelos solo son fiables donde convergen."
+            "es": "Los desarrollos en serie que se usan en los modelos solo son fiables donde convergen.",
+            "fr": "Les développements en série utilisés en modélisation ne sont fiables que là où ils convergent."
           }
         },
         {
           "title": {
             "en": "Probability",
             "ar": "الاحتمالات",
-            "es": "Probabilidad"
+            "es": "Probabilidad",
+            "fr": "Probabilités"
           },
           "text": {
             "en": "Modern probability theory is built on analysis (measure theory).",
             "ar": "نظرية الاحتمالات الحديثة مبنية على التحليل (نظرية القياس).",
-            "es": "La teoría moderna de la probabilidad se construye sobre el análisis (teoría de la medida)."
+            "es": "La teoría moderna de la probabilidad se construye sobre el análisis (teoría de la medida).",
+            "fr": "La théorie moderne des probabilités est bâtie sur l’analyse (théorie de la mesure)."
           }
         }
       ]
@@ -463,7 +499,8 @@
       "text": {
         "en": "Cauchy (1820s) and Weierstrass (1860s) put limits on a rigorous footing, and Dedekind (1872) and Cantor constructed the real numbers precisely. The divergence of the harmonic series was shown by Nicole Oresme in the 14th century.",
         "ar": "وضع كوشي (عشرينيات القرن التاسع عشر) وفايرشتراس (ستينياته) النهايات على أساس دقيق، وبنى ديدكند (١٨٧٢) وكانتور الأعداد الحقيقية بدقة. أما تباعد المتسلسلة التوافقية فقد بيّنه نيكول أوريسم في القرن الرابع عشر.",
-        "es": "Cauchy (década de 1820) y Weierstrass (década de 1860) dieron una base rigurosa a los límites, y Dedekind (1872) y Cantor construyeron con precisión los números reales. Nicole Oresme demostró la divergencia de la serie armónica en el siglo XIV."
+        "es": "Cauchy (década de 1820) y Weierstrass (década de 1860) dieron una base rigurosa a los límites, y Dedekind (1872) y Cantor construyeron con precisión los números reales. Nicole Oresme demostró la divergencia de la serie armónica en el siglo XIV.",
+        "fr": "Cauchy (années 1820) et Weierstrass (années 1860) donnèrent des bases rigoureuses aux limites, et Dedekind (1872) et Cantor construisirent les nombres réels de façon précise. La divergence de la série harmonique fut démontrée par Nicole Oresme au XIVe siècle."
       }
     },
     {
@@ -471,13 +508,15 @@
       "title": {
         "en": "A bounded increasing sequence converges",
         "ar": "متتالية متزايدة ومحدودة تتقارب",
-        "es": "Una sucesión creciente y acotada converge"
+        "es": "Una sucesión creciente y acotada converge",
+        "fr": "Une suite croissante majorée converge"
       },
       "steps": [
         {
           "en": "Let L be the least upper bound of the terms. For $ε>0$, some term must exceed $L−ε$. All later terms stay above that term by monotonicity and at most L by the upper bound. This proves convergence.",
           "ar": "ليكن L أصغر حد علوي للحدود. لكل $ε>0$ يوجد حد يفوق $L−ε$. تبقى جميع الحدود اللاحقة فوقه بسبب التزايد، ولا تتجاوز L بسبب الحد العلوي. هذا يثبت التقارب.",
-          "es": "Sea L el supremo (la menor cota superior) de los términos. Para $ε>0$, algún término debe superar $L−ε$. Todos los términos posteriores quedan por encima de ese término por la monotonía y son como máximo L por la cota superior. Esto demuestra la convergencia."
+          "es": "Sea L el supremo (la menor cota superior) de los términos. Para $ε>0$, algún término debe superar $L−ε$. Todos los términos posteriores quedan por encima de ese término por la monotonía y son como máximo L por la cota superior. Esto demuestra la convergencia.",
+          "fr": "Soit L le plus petit majorant des termes. Pour $ε>0$, un terme dépasse forcément $L−ε$. Tous les termes suivants restent au-dessus de ce terme, car la suite est croissante, et ne dépassent pas L, qui est un majorant. Cela prouve la convergence."
         }
       ]
     },
@@ -486,18 +525,21 @@
       "title": {
         "en": "Show a sequence stays in the ε band",
         "ar": "أثبت بقاء المتتالية داخل نطاق ε",
-        "es": "Muestra que una sucesión se queda en la banda ε"
+        "es": "Muestra que una sucesión se queda en la banda ε",
+        "fr": "Montrer qu’une suite reste dans la bande ε"
       },
       "steps": [
         {
           "en": "For $a_n=1−1/n$, the distance from 1 is $1/n$.",
           "ar": "للمتتالية $a_n=1−1/n$، البعد عن ١ هو $1/n$.",
-          "es": "Para $a_n=1−1/n$, la distancia a 1 es $1/n$."
+          "es": "Para $a_n=1−1/n$, la distancia a 1 es $1/n$.",
+          "fr": "Pour $a_n=1−1/n$, la distance à 1 est $1/n$."
         },
         {
           "en": "Choose an integer $N>1/ε$. Every $n≥N$ then gives $1/n<ε$.",
           "ar": "اختر عدداً صحيحاً $N>1/ε$. عندها يحقق كل $n≥N$ الشرط $1/n<ε$.",
-          "es": "Elige un entero $N>1/ε$. Entonces todo $n≥N$ da $1/n<ε$."
+          "es": "Elige un entero $N>1/ε$. Entonces todo $n≥N$ da $1/n<ε$.",
+          "fr": "Choisissez un entier $N>1/ε$. Alors tout $n≥N$ donne $1/n<ε$."
         }
       ],
       "stepDiagram": true
@@ -507,7 +549,8 @@
       "text": {
         "en": "Is 0.999… really 1?",
         "ar": "هل ٠٫٩٩٩… تساوي ١ حقاً؟",
-        "es": "¿Es 0.999… realmente 1?"
+        "es": "¿Es 0.999… realmente 1?",
+        "fr": "0.999… est-il vraiment 1 ?"
       }
     },
     {
@@ -515,7 +558,8 @@
       "text": {
         "en": "Try to put a real number strictly between $0.999…$ and $1$. Before answering, inspect the gap for finite decimals 0.9, 0.99, and so on.",
         "ar": "حاول وضع عدد حقيقي بين $0.999…$ و$1$ تماماً. قبل الإجابة، افحص الفجوة للأعداد العشرية المنتهية مثل ٠٫٩ و٠٫٩٩ وهكذا.",
-        "es": "Intenta poner un número real estrictamente entre $0.999…$ y $1$. Antes de responder, examina la diferencia para los decimales finitos 0.9, 0.99, etc."
+        "es": "Intenta poner un número real estrictamente entre $0.999…$ y $1$. Antes de responder, examina la diferencia para los decimales finitos 0.9, 0.99, etc.",
+        "fr": "Essayez de placer un nombre réel strictement entre $0.999…$ et $1$. Avant de répondre, examinez l’écart pour les décimaux finis 0.9, 0.99, etc."
       }
     },
     {
@@ -527,14 +571,16 @@
       "text": {
         "en": "After $n$ digits the gap is $10^{−n}$. This tends to zero, so the infinite decimal, defined as the limit of the finite decimals, equals 1.",
         "ar": "بعد $n$ من الأرقام تكون الفجوة $10^{−n}$. تقترب من الصفر، لذا فإن العدد العشري غير المنتهي، المعرَّف بنهاية الأعداد المنتهية، يساوي ١.",
-        "es": "Con $n$ cifras, la diferencia es $10^{−n}$. Tiende a cero, así que el decimal infinito, definido como el límite de los decimales finitos, es igual a 1."
+        "es": "Con $n$ cifras, la diferencia es $10^{−n}$. Tiende a cero, así que el decimal infinito, definido como el límite de los decimales finitos, es igual a 1.",
+        "fr": "Après $n$ chiffres, l’écart est $10^{−n}$. Il tend vers zéro ; le développement décimal illimité, défini comme la limite des décimaux finis, vaut donc 1."
       }
     },
     {
       "q": {
         "en": "Since $1/3=0.333…$, multiplying both sides by 3 shows that $0.999…$ equals which number?",
         "ar": "بما أن $1/3=0.333…$، فضرب الطرفين في ٣ يبيّن أن $0.999…$ يساوي أيّ عدد؟",
-        "es": "Como $1/3=0.333…$, al multiplicar ambos lados por 3 se ve que $0.999…$ es igual ¿a qué número?"
+        "es": "Como $1/3=0.333…$, al multiplicar ambos lados por 3 se ve que $0.999…$ es igual ¿a qué número?",
+        "fr": "Puisque $1/3=0.333…$, à quel nombre $0.999…$ est-il égal si l’on multiplie les deux membres par 3 ?"
       },
       "inlinePractice": true,
       "t": "num",
@@ -543,7 +589,8 @@
       "solution": {
         "en": "$3×(1/3)=1$, and $3×0.333…=0.999…$.",
         "ar": "$3×(1/3)=1$، و$3×0.333…=0.999…$.",
-        "es": "$3×(1/3)=1$, y $3×0.333…=0.999…$."
+        "es": "$3×(1/3)=1$, y $3×0.333…=0.999…$.",
+        "fr": "$3×(1/3)=1$, et $3×0.333…=0.999…$."
       }
     },
     {
@@ -551,28 +598,33 @@
       "q": {
         "en": "What property guarantees a term above $L−ε$?",
         "ar": "ما الخاصية التي تضمن وجود حد فوق $L−ε$؟",
-        "es": "¿Qué propiedad garantiza un término por encima de $L−ε$?"
+        "es": "¿Qué propiedad garantiza un término por encima de $L−ε$?",
+        "fr": "Quelle propriété garantit un terme au-dessus de $L−ε$ ?"
       },
       "explain": {
         "en": "If all terms were at most $L−ε$, L would not be the least upper bound.",
         "ar": "لو لم يتجاوز أي حد $L−ε$، لما كان L أصغر حد علوي.",
-        "es": "Si todos los términos fueran como máximo $L−ε$, L no sería la menor cota superior."
+        "es": "Si todos los términos fueran como máximo $L−ε$, L no sería la menor cota superior.",
+        "fr": "Si aucun terme ne dépassait $L−ε$, L ne serait pas le plus petit majorant."
       },
       "options": [
         {
           "en": "L is the least upper bound",
           "ar": "L أصغر حد علوي",
-          "es": "L es la menor cota superior"
+          "es": "L es la menor cota superior",
+          "fr": "L est le plus petit majorant"
         },
         {
           "en": "L must be one of the terms",
           "ar": "L أحد الحدود حتماً",
-          "es": "L debe ser uno de los términos"
+          "es": "L debe ser uno de los términos",
+          "fr": "L est forcément l’un des termes"
         },
         {
           "en": "The sequence starts at zero",
           "ar": "المتتالية تبدأ بالصفر",
-          "es": "La sucesión empieza en cero"
+          "es": "La sucesión empieza en cero",
+          "fr": "La suite commence à zéro"
         }
       ],
       "answer": 0
@@ -582,13 +634,15 @@
       "q": {
         "en": "What is the smallest positive integer N with $1/N<0.05$?",
         "ar": "ما أصغر عدد صحيح موجب N يحقق $1/N<0.05$؟",
-        "es": "¿Cuál es el menor entero positivo N con $1/N<0.05$?"
+        "es": "¿Cuál es el menor entero positivo N con $1/N<0.05$?",
+        "fr": "Quel est le plus petit entier strictement positif N tel que $1/N<0.05$ ?"
       },
       "answer": 21,
       "solution": {
         "en": "At 20 there is equality. 21 makes the inequality strict.",
         "ar": "عند ٢٠ تتحقّق المساواة. وعند ٢١ تصبح المتباينة صارمة.",
-        "es": "En 20 hay igualdad. Con 21 la desigualdad es estricta."
+        "es": "En 20 hay igualdad. Con 21 la desigualdad es estricta.",
+        "fr": "Pour 20, il y a égalité. 21 rend l’inégalité stricte."
       },
       "tol": 0
     },
@@ -597,7 +651,8 @@
       "q": {
         "en": "What is $[[1|2]] + [[1|4]] + [[1|8]] + ⋯$?",
         "ar": "ما قيمة $[[1|2]] + [[1|4]] + [[1|8]] + ⋯$؟",
-        "es": "¿Cuánto es $[[1|2]] + [[1|4]] + [[1|8]] + ⋯$?"
+        "es": "¿Cuánto es $[[1|2]] + [[1|4]] + [[1|8]] + ⋯$?",
+        "fr": "Que vaut $[[1|2]] + [[1|4]] + [[1|8]] + ⋯$ ?"
       },
       "options": [
         "1",
@@ -609,7 +664,8 @@
       "explain": {
         "en": "Geometric series: $[[1/2|1 − 1/2]] = 1$. Each step covers half of the remaining gap to 1.",
         "ar": "متسلسلة هندسية: $[[1/2|1 − 1/2]] = 1$. كل خطوة تقطع نصف الفجوة المتبقية حتى ١.",
-        "es": "Serie geométrica: $[[1/2|1 − 1/2]] = 1$. Cada paso cubre la mitad de lo que falta para llegar a 1."
+        "es": "Serie geométrica: $[[1/2|1 − 1/2]] = 1$. Cada paso cubre la mitad de lo que falta para llegar a 1.",
+        "fr": "Série géométrique : $[[1/2|1 − 1/2]] = 1$. Chaque pas couvre la moitié de l’écart restant jusqu’à 1."
       }
     },
     {
@@ -617,14 +673,16 @@
       "q": {
         "en": "Find the sum of $3 + 1 + [[1|3]] + [[1|9]] + ⋯$.",
         "ar": "أوجد مجموع $3 + 1 + [[1|3]] + [[1|9]] + ⋯$.",
-        "es": "Halla la suma de $3 + 1 + [[1|3]] + [[1|9]] + ⋯$."
+        "es": "Halla la suma de $3 + 1 + [[1|3]] + [[1|9]] + ⋯$.",
+        "fr": "Trouvez la somme de $3 + 1 + [[1|3]] + [[1|9]] + ⋯$."
       },
       "answer": 4.5,
       "tol": 0.001,
       "solution": {
         "en": "$[[3|1 − 1/3]] = 4.5$.",
         "ar": "$[[3|1 − 1/3]] = 4.5$.",
-        "es": "$[[3|1 − 1/3]] = 4.5$."
+        "es": "$[[3|1 − 1/3]] = 4.5$.",
+        "fr": "$[[3|1 − 1/3]] = 4.5$."
       }
     },
     {
@@ -633,17 +691,20 @@
         {
           "en": "Analysis makes limits precise with ε.",
           "ar": "التحليل يجعل النهايات دقيقة باستخدام ε.",
-          "es": "El análisis precisa los límites con ε."
+          "es": "El análisis precisa los límites con ε.",
+          "fr": "L’analyse rend les limites précises grâce à ε."
         },
         {
           "en": "0.999… = 1 exactly.",
           "ar": "٠٫٩٩٩… = ١ تماماً.",
-          "es": "0.999… = 1 exactamente."
+          "es": "0.999… = 1 exactamente.",
+          "fr": "0.999… = 1 exactement."
         },
         {
           "en": "Terms → 0 does not guarantee a finite sum.",
           "ar": "اقتراب الحدود من الصفر لا يضمن مجموعاً منتهياً.",
-          "es": "Que los términos → 0 no garantiza una suma finita."
+          "es": "Que los términos → 0 no garantiza una suma finita.",
+          "fr": "Des termes qui tendent vers 0 ne garantissent pas une somme finie."
         }
       ]
     }
@@ -655,7 +716,8 @@
       "note": {
         "en": "convergence, geometric and harmonic series",
         "ar": "التقارب والمتسلسلات الهندسية والتوافقية",
-        "es": "convergencia, serie geométrica y serie armónica"
+        "es": "convergencia, serie geométrica y serie armónica",
+        "fr": "convergence, séries géométriques et harmonique"
       }
     },
     {
@@ -664,7 +726,8 @@
       "note": {
         "en": "intuitive articles on advanced mathematics",
         "ar": "مقالات حدسية في الرياضيات المتقدمة",
-        "es": "artículos intuitivos sobre matemáticas avanzadas"
+        "es": "artículos intuitivos sobre matemáticas avanzadas",
+        "fr": "articles intuitifs sur les mathématiques avancées"
       }
     },
     {
@@ -673,13 +736,15 @@
       "note": {
         "en": "rigorous limits",
         "ar": "النهايات الدقيقة",
-        "es": "límites con rigor"
+        "es": "límites con rigor",
+        "fr": "limites rigoureuses"
       }
     }
   ],
   "definition": {
     "en": "Real analysis studies real numbers and makes ideas like limits, continuity and convergence precise.",
     "ar": "التحليل الحقيقي يدرس الأعداد الحقيقية ويحدّد بدقّة مفاهيم مثل النهاية والاتصال والتقارب.",
-    "es": "El análisis real estudia los números reales y da precisión a ideas como límite, continuidad y convergencia."
+    "es": "El análisis real estudia los números reales y da precisión a ideas como límite, continuidad y convergencia.",
+    "fr": "L’analyse réelle étudie les nombres réels et rend précises des idées comme les limites, la continuité et la convergence."
   }
 }

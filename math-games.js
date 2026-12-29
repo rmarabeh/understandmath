@@ -15,24 +15,24 @@ const GAME_LABELS = {
   time: gameText('Time left', 'الوقت المتبقي', 'Tiempo restante', 'Temps restant'),
   timeUp: gameText('Time’s up!', 'انتهى الوقت!', '¡Se acabó el tiempo!', 'Temps écoulé !'),
   correct: gameText('Correct!', 'أحسنت!', '¡Correcto!', 'Bonne réponse !'),
-  retry: gameText('Try again.', 'جرّب مرة أخرى.', 'Inténtalo otra vez.', 'Réessaie.'),
+  retry: gameText('Try again.', 'جرّب مرة أخرى.', 'Inténtalo otra vez.', 'Réessayez.'),
   lesson: gameText('Related lesson', 'الدرس المرتبط', 'Lección relacionada', 'Leçon associée'),
   shaded: gameText('Shaded parts', 'الأجزاء المظللة', 'Partes sombreadas', 'Parties coloriées'),
   tilt: gameText('Changing only one side breaks the balance.', 'تغيير طرف واحد يخلّ بالتوازن.', 'Cambiar un solo miembro rompe el equilibrio.', 'Modifier un seul membre rompt l’équilibre.'),
-  subtract: gameText('Subtract from both sides', 'اطرح من الطرفين', 'Resta en ambos miembros', 'Soustrais aux deux membres'),
-  divide: gameText('Divide both sides by', 'اقسم الطرفين على', 'Divide ambos miembros por', 'Divise les deux membres par'),
-  one: gameText('Change only the left side', 'غيّر الطرف الأيسر فقط', 'Cambia solo el miembro izquierdo', 'Modifie seulement le membre de gauche'),
-  cosine: gameText('Now choose the exact cosine of this angle.', 'الآن اختر قيمة جيب التمام الدقيقة لهذه الزاوية.', 'Elige ahora el coseno exacto de este ángulo.', 'Choisis maintenant le cosinus exact de cet angle.'),
+  subtract: gameText('Subtract from both sides', 'اطرح من الطرفين', 'Resta en ambos miembros', 'Soustrayez aux deux membres'),
+  divide: gameText('Divide both sides by', 'اقسم الطرفين على', 'Divide ambos miembros por', 'Divisez les deux membres par'),
+  one: gameText('Change only the left side', 'غيّر الطرف الأيسر فقط', 'Cambia solo el miembro izquierdo', 'Modifiez seulement le membre de gauche'),
+  cosine: gameText('Now choose the exact cosine of this angle.', 'الآن اختر قيمة جيب التمام الدقيقة لهذه الزاوية.', 'Elige ahora el coseno exacto de este ángulo.', 'Choisissez maintenant le cosinus exact de cet angle.'),
   titles: {
     race: gameText('Arithmetic race', 'سباق الحساب', 'Carrera de cálculo', 'Course de calcul'),
-    fractions: gameText('Match the fractions', 'طابق الكسور', 'Empareja las fracciones', 'Associe les fractions'),
+    fractions: gameText('Match the fractions', 'طابق الكسور', 'Empareja las fracciones', 'Associez les fractions'),
     balance: gameText('Equation balance', 'ميزان المعادلات', 'Balanza de ecuaciones', 'Balance des équations'),
     angles: gameText('Angle hunter', 'صائد الزوايا', 'Cazador de ángulos', 'Chasseur d’angles')
   },
   prompts: {
-    race: gameText('Solve as many as you can in 30 seconds. Choose a level to begin.', 'حلّ أكبر عدد ممكن في ٣٠ ثانية. اختر المستوى لتبدأ.', 'Resuelve tantas operaciones como puedas en 30 segundos. Elige un nivel.', 'Résous le plus de calculs possible en 30 secondes. Choisis un niveau.'),
-    fractions: gameText('Choose the fraction shown by the shaded strip, or match the fraction to a percentage.', 'اختر الكسر الذي يمثّله الشريط المظلّل، أو طابق الكسر مع نسبته المئوية.', 'Elige la fracción de la barra sombreada o su porcentaje.', 'Identifie la fraction de la bande coloriée ou associe-la à son pourcentage.'),
-    balance: gameText('Isolate x by applying the same operation to both sides.', 'اعزل x بإجراء العملية نفسها على الطرفين.', 'Despeja x aplicando la misma operación a ambos miembros.', 'Isole x en appliquant la même opération aux deux membres.'),
+    race: gameText('Solve as many as you can in 30 seconds. Choose a level to begin.', 'حلّ أكبر عدد ممكن في ٣٠ ثانية. اختر المستوى لتبدأ.', 'Resuelve tantas operaciones como puedas en 30 segundos. Elige un nivel.', 'Résolvez le plus de calculs possible en 30 secondes. Choisissez un niveau.'),
+    fractions: gameText('Choose the fraction shown by the shaded strip, or match the fraction to a percentage.', 'اختر الكسر الذي يمثّله الشريط المظلّل، أو طابق الكسر مع نسبته المئوية.', 'Elige la fracción de la barra sombreada o su porcentaje.', 'Identifiez la fraction de la bande coloriée ou associez-la à son pourcentage.'),
+    balance: gameText('Isolate x by applying the same operation to both sides.', 'اعزل x بإجراء العملية نفسها على الطرفين.', 'Despeja x aplicando la misma operación a ambos miembros.', 'Isolez x en appliquant la même opération aux deux membres.'),
     angles: gameText('Which angle is measured from the horizontal axis to the ray?', 'ما قياس الزاوية من المحور الأفقي إلى الشعاع؟', '¿Qué ángulo se mide desde el eje horizontal hasta el rayo?', 'Quel angle mesure-t-on de l’axe horizontal jusqu’à la demi-droite ?')
   }
 };

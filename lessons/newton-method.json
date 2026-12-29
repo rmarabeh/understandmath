@@ -13,28 +13,33 @@
   "title": {
     "en": "Newton's method",
     "ar": "طريقة نيوتن",
-    "es": "Método de Newton"
+    "es": "Método de Newton",
+    "fr": "Méthode de Newton"
   },
   "question": {
     "en": "How does a calculator find √2 to many digits in just a few steps?",
     "ar": "كيف تجد الآلة الحاسبة √2 بأرقام كثيرة في خطوات قليلة فقط؟",
-    "es": "¿Cómo halla una calculadora √2 con muchas cifras en solo unos pasos?"
+    "es": "¿Cómo halla una calculadora √2 con muchas cifras en solo unos pasos?",
+    "fr": "Comment une calculatrice trouve-t-elle √2 avec beaucoup de chiffres en quelques étapes seulement ?"
   },
   "objectives": [
     {
       "en": "Use the tangent line to improve a guess for a root.",
       "ar": "استخدام المماس لتحسين تخمين الجذر.",
-      "es": "Usar la recta tangente para mejorar la aproximación de una raíz."
+      "es": "Usar la recta tangente para mejorar la aproximación de una raíz.",
+      "fr": "Utiliser la tangente pour améliorer l’estimation d’une racine."
     },
     {
       "en": "Apply the formula $x_{n+1} = x_n − [[f(x_n)|f′(x_n)]]$.",
       "ar": "تطبيق الصيغة $x_{n+1} = x_n − [[f(x_n)|f′(x_n)]]$.",
-      "es": "Aplicar la fórmula $x_{n+1} = x_n − [[f(x_n)|f′(x_n)]]$."
+      "es": "Aplicar la fórmula $x_{n+1} = x_n − [[f(x_n)|f′(x_n)]]$.",
+      "fr": "Appliquer la formule $x_{n+1} = x_n − [[f(x_n)|f′(x_n)]]$."
     },
     {
       "en": "See why it is fast, and when it can fail.",
       "ar": "فهم لماذا هي سريعة، ومتى يمكن أن تفشل.",
-      "es": "Ver por qué es rápido y cuándo puede fallar."
+      "es": "Ver por qué es rápido y cuándo puede fallar.",
+      "fr": "Voir pourquoi elle est rapide, et quand elle peut échouer."
     }
   ],
   "blocks": [
@@ -43,7 +48,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -51,12 +57,14 @@
       "title": {
         "en": "Inside the √ button",
         "ar": "داخل زر الجذر",
-        "es": "Dentro del botón √"
+        "es": "Dentro del botón √",
+        "fr": "Dans la touche √"
       },
       "text": {
         "en": "Press √2 on a calculator and 1.41421356 appears instantly. The calculator does not \"know\" the answer: it starts with a guess and improves it with a clever rule. Starting from the poor guess 2.5, four steps already give 1.4142136, correct to 7 digits.",
         "ar": "اضغط √2 على الآلة الحاسبة فيظهر 1.41421356 فوراً. الآلة لا «تعرف» الإجابة: إنها تبدأ بتخمين وتحسّنه بقاعدة ذكية. وانطلاقاً من التخمين الضعيف 2.5 تعطي أربع خطوات فقط 1.4142136، صحيحة لسبعة أرقام.",
-        "es": "Pulsa √2 en una calculadora y aparece al instante 1.41421356. La calculadora no «sabe» la respuesta: empieza con una aproximación y la mejora con una regla ingeniosa. Desde la mala aproximación 2.5, cuatro pasos ya dan 1.4142136, correcto con 7 cifras."
+        "es": "Pulsa √2 en una calculadora y aparece al instante 1.41421356. La calculadora no «sabe» la respuesta: empieza con una aproximación y la mejora con una regla ingeniosa. Desde la mala aproximación 2.5, cuatro pasos ya dan 1.4142136, correcto con 7 cifras.",
+        "fr": "Demandez √2 à une calculatrice et 1.41421356 apparaît aussitôt. La calculatrice ne « connaît » pas la réponse : elle part d’une estimation et l’améliore avec une règle astucieuse. À partir de la mauvaise estimation 2.5, quatre étapes donnent déjà 1.4142136, exact à 7 décimales."
       }
     },
     {
@@ -68,7 +76,8 @@
           "label": {
             "en": "Calculator starts here",
             "ar": "تبدأ الآلة الحاسبة هنا",
-            "es": "La calculadora empieza aquí"
+            "es": "La calculadora empieza aquí",
+            "fr": "La calculatrice part d’ici"
           },
           "value": "2.5"
         },
@@ -77,7 +86,8 @@
           "label": {
             "en": "Improve each guess",
             "ar": "حسّن كل تخمين",
-            "es": "Mejora cada aproximación"
+            "es": "Mejora cada aproximación",
+            "fr": "Améliorer chaque estimation"
           },
           "value": ""
         },
@@ -86,7 +96,8 @@
           "label": {
             "en": "Approaches the answer",
             "ar": "يقترب من الناتج",
-            "es": "Se acerca a la respuesta"
+            "es": "Se acerca a la respuesta",
+            "fr": "S’approche de la réponse"
           },
           "value": "√2"
         }
@@ -94,7 +105,8 @@
       "caption": {
         "en": "Calculator starts here (2.5), Improve each guess, Approaches the answer (√2).",
         "ar": "تبدأ الآلة الحاسبة هنا (2.5)، حسّن كل تخمين، يقترب من الناتج (√2).",
-        "es": "La calculadora empieza aquí (2.5), Mejora cada aproximación, Se acerca a la respuesta (√2)."
+        "es": "La calculadora empieza aquí (2.5), Mejora cada aproximación, Se acerca a la respuesta (√2).",
+        "fr": "La calculatrice part d’ici (2.5), améliorer chaque estimation, s’approche de la réponse (√2)."
       }
     },
     {
@@ -107,7 +119,8 @@
         {
           "en": "Step",
           "ar": "الخطوة",
-          "es": "Paso"
+          "es": "Paso",
+          "fr": "Étape"
         },
         "0",
         "1",
@@ -120,7 +133,8 @@
           {
             "en": "Guess",
             "ar": "التخمين",
-            "es": "Aproximación"
+            "es": "Aproximación",
+            "fr": "Estimation"
           },
           "2.5",
           "1.65",
@@ -132,7 +146,8 @@
           {
             "en": "Correct decimal places",
             "ar": "المنازل العشرية الصحيحة",
-            "es": "Cifras decimales correctas"
+            "es": "Cifras decimales correctas",
+            "fr": "Décimales exactes"
           },
           "0",
           "0",
@@ -144,7 +159,8 @@
       "caption": {
         "en": "Close to the root, the number of correct decimal places roughly doubles every step.",
         "ar": "قرب الجذر يتضاعف عدد المنازل العشرية الصحيحة تقريباً في كل خطوة.",
-        "es": "Cerca de la raíz, el número de cifras decimales correctas se duplica aproximadamente en cada paso."
+        "es": "Cerca de la raíz, el número de cifras decimales correctas se duplica aproximadamente en cada paso.",
+        "fr": "Près de la racine, le nombre de décimales exactes double à peu près à chaque étape."
       }
     },
     {
@@ -152,7 +168,8 @@
       "text": {
         "en": "The rule: at your current guess, draw the **tangent line** to the graph of $f(x) = x^2 − 2$ and slide down it to where it hits the x-axis. Close to the root the curve looks almost straight, so the tangent lands very close to the real crossing. Step through it below.",
         "ar": "القاعدة: عند تخمينك الحالي ارسم **المماس** لمنحنى $f(x) = x^2 − 2$، وانزلق عليه حتى يقطع محور السينات. قرب الجذر يبدو المنحنى شبه مستقيم، لذا يقع المماس قريباً جداً من نقطة القطع الحقيقية. تتبّع ذلك خطوة بخطوة أدناه.",
-        "es": "La regla: en tu aproximación actual, dibuja la **recta tangente** a la gráfica de $f(x) = x^2 − 2$ y deslízate por ella hasta donde corta el eje x. Cerca de la raíz la curva parece casi recta, así que la tangente llega muy cerca del corte verdadero. Recórrelo paso a paso abajo."
+        "es": "La regla: en tu aproximación actual, dibuja la **recta tangente** a la gráfica de $f(x) = x^2 − 2$ y deslízate por ella hasta donde corta el eje x. Cerca de la raíz la curva parece casi recta, así que la tangente llega muy cerca del corte verdadero. Recórrelo paso a paso abajo.",
+        "fr": "La règle : à votre estimation actuelle, tracez la **tangente** à la courbe de $f(x) = x^2 − 2$ et suivez-la jusqu’à l’axe des x. Près de la racine, la courbe paraît presque droite ; la tangente arrive donc très près du vrai point d’intersection. Parcourez les étapes ci-dessous."
       }
     },
     {
@@ -160,7 +177,8 @@
       "text": {
         "en": "Follow the tangent down to the axis; that is your next, better guess.",
         "ar": "اتبع المماس نزولاً إلى المحور؛ تلك نقطة تخمينك التالي الأفضل.",
-        "es": "Sigue la tangente hasta el eje; ese punto es tu siguiente aproximación, y es mejor."
+        "es": "Sigue la tangente hasta el eje; ese punto es tu siguiente aproximación, y es mejor.",
+        "fr": "Suivez la tangente jusqu’à l’axe : c’est votre estimation suivante, meilleure."
       }
     },
     {
@@ -168,7 +186,8 @@
       "text": {
         "en": "**Newton's method**: starting from $x_0$, repeat $x_{n+1} = x_n − [[f(x_n)|f′(x_n)]]$. Each new guess is where the tangent at $(x_n, f(x_n))$ crosses the x-axis.",
         "ar": "**طريقة نيوتن**: انطلاقاً من $x_0$ كرّر $x_{n+1} = x_n − [[f(x_n)|f′(x_n)]]$. كل تخمين جديد هو نقطة قطع المماس عند $(x_n, f(x_n))$ لمحور السينات.",
-        "es": "**Método de Newton**: empezando en $x_0$, repite $x_{n+1} = x_n − [[f(x_n)|f′(x_n)]]$. Cada nueva aproximación es el punto donde la tangente en $(x_n, f(x_n))$ corta el eje x."
+        "es": "**Método de Newton**: empezando en $x_0$, repite $x_{n+1} = x_n − [[f(x_n)|f′(x_n)]]$. Cada nueva aproximación es el punto donde la tangente en $(x_n, f(x_n))$ corta el eje x.",
+        "fr": "**Méthode de Newton** : à partir de $x_0$, répétez $x_{n+1} = x_n − [[f(x_n)|f′(x_n)]]$. Chaque nouvelle estimation est le point où la tangente en $(x_n, f(x_n))$ coupe l’axe des x."
       }
     },
     {
@@ -176,7 +195,8 @@
       "tex": {
         "en": "xₙ₊₁ = xₙ − [[f(xₙ)|f′(xₙ)]]        for √2:  xₙ₊₁ = [[1|2]](xₙ + [[2|xₙ]])",
         "ar": "xₙ₊₁ = xₙ − [[f(xₙ)|f′(xₙ)]]        for √2:  xₙ₊₁ = [[1|2]](xₙ + [[2|xₙ]])",
-        "es": "xₙ₊₁ = xₙ − [[f(xₙ)|f′(xₙ)]]        para √2:  xₙ₊₁ = [[1|2]](xₙ + [[2|xₙ]])"
+        "es": "xₙ₊₁ = xₙ − [[f(xₙ)|f′(xₙ)]]        para √2:  xₙ₊₁ = [[1|2]](xₙ + [[2|xₙ]])",
+        "fr": "xₙ₊₁ = xₙ − [[f(xₙ)|f′(xₙ)]]        pour √2 :  xₙ₊₁ = [[1|2]](xₙ + [[2|xₙ]])"
       }
     },
     {
@@ -184,7 +204,8 @@
       "text": {
         "en": "The tangent at $x_n$ is $y = f(x_n) + f′(x_n)(x − x_n)$. Setting $y = 0$ and solving for $x$ gives exactly the formula. Near the root the error is roughly squared at each step (an error of 0.01 becomes about 0.0001), which is why the correct digits double. For $x^2 − 2$ the formula simplifies to \"average $x$ and $2/x$\", the ancient Babylonian method.",
         "ar": "المماس عند $x_n$ هو $y = f(x_n) + f′(x_n)(x − x_n)$. وبوضع $y = 0$ وحل المعادلة لإيجاد $x$ نحصل على الصيغة تماماً. وقرب الجذر يُربَّع الخطأ تقريباً في كل خطوة (خطأ 0.01 يصبح نحو 0.0001)، ولهذا تتضاعف الأرقام الصحيحة. وللدالة $x^2 − 2$ تُبسَّط الصيغة إلى «متوسط $x$ و $2/x$»، وهي الطريقة البابلية القديمة.",
-        "es": "La tangente en $x_n$ es $y = f(x_n) + f′(x_n)(x − x_n)$. Al poner $y = 0$ y despejar $x$ se obtiene exactamente la fórmula. Cerca de la raíz, el error se eleva aproximadamente al cuadrado en cada paso (un error de 0.01 pasa a ser de unos 0.0001), y por eso se duplican las cifras correctas. Para $x^2 − 2$ la fórmula se simplifica a «promedia $x$ y $2/x$», el antiguo método babilónico."
+        "es": "La tangente en $x_n$ es $y = f(x_n) + f′(x_n)(x − x_n)$. Al poner $y = 0$ y despejar $x$ se obtiene exactamente la fórmula. Cerca de la raíz, el error se eleva aproximadamente al cuadrado en cada paso (un error de 0.01 pasa a ser de unos 0.0001), y por eso se duplican las cifras correctas. Para $x^2 − 2$ la fórmula se simplifica a «promedia $x$ y $2/x$», el antiguo método babilónico.",
+        "fr": "La tangente en $x_n$ est $y = f(x_n) + f′(x_n)(x − x_n)$. En posant $y = 0$ et en isolant $x$, on obtient exactement la formule. Près de la racine, l’erreur est à peu près élevée au carré à chaque étape (une erreur de 0.01 devient environ 0.0001) : c’est pourquoi le nombre de chiffres exacts double. Pour $x^2 − 2$, la formule se simplifie en « moyenne de $x$ et de $2/x$ », l’ancienne méthode babylonienne."
       }
     },
     {
@@ -196,7 +217,8 @@
           "label": {
             "en": "step 1",
             "ar": "الخطوة ١",
-            "es": "paso 1"
+            "es": "paso 1",
+            "fr": "étape 1"
           },
           "value": 0
         },
@@ -204,7 +226,8 @@
           "label": {
             "en": "step 2",
             "ar": "الخطوة ٢",
-            "es": "paso 2"
+            "es": "paso 2",
+            "fr": "étape 2"
           },
           "value": 1
         },
@@ -212,7 +235,8 @@
           "label": {
             "en": "step 3",
             "ar": "الخطوة ٣",
-            "es": "paso 3"
+            "es": "paso 3",
+            "fr": "étape 3"
           },
           "value": 3
         },
@@ -220,7 +244,8 @@
           "label": {
             "en": "step 4",
             "ar": "الخطوة ٤",
-            "es": "paso 4"
+            "es": "paso 4",
+            "fr": "étape 4"
           },
           "value": 7,
           "color": "#059669"
@@ -229,7 +254,8 @@
       "caption": {
         "en": "Correct decimal places after each Newton step for √2 (starting at 2.5).",
         "ar": "المنازل العشرية الصحيحة بعد كل خطوة من خطوات نيوتن لـ √2 (بدءاً من 2.5).",
-        "es": "Cifras decimales correctas después de cada paso de Newton para √2 (empezando en 2.5)."
+        "es": "Cifras decimales correctas después de cada paso de Newton para √2 (empezando en 2.5).",
+        "fr": "Décimales exactes après chaque étape de Newton pour √2 (départ à 2.5)."
       }
     },
     {
@@ -237,18 +263,21 @@
       "title": {
         "en": "One step for $x^3 − 5 = 0$ from $x_0 = 2$",
         "ar": "خطوة واحدة للمعادلة $x^3 − 5 = 0$ من $x_0 = 2$",
-        "es": "Un paso para $x^3 − 5 = 0$ desde $x_0 = 2$"
+        "es": "Un paso para $x^3 − 5 = 0$ desde $x_0 = 2$",
+        "fr": "Une étape pour $x^3 − 5 = 0$ à partir de $x_0 = 2$"
       },
       "steps": [
         {
           "en": "$f(2) = 3$, $f′(x) = 3x^2$ so $f′(2) = 12$.",
           "ar": "$f(2) = 3$، و $f′(x) = 3x^2$ إذن $f′(2) = 12$.",
-          "es": "$f(2) = 3$, $f′(x) = 3x^2$, así que $f′(2) = 12$."
+          "es": "$f(2) = 3$, $f′(x) = 3x^2$, así que $f′(2) = 12$.",
+          "fr": "$f(2) = 3$, $f′(x) = 3x^2$ donc $f′(2) = 12$."
         },
         {
           "en": "$x_1 = 2 − [[3|12]] = 1.75$ (true value $∛5 ≈ 1.70998$).",
           "ar": "$x_1 = 2 − [[3|12]] = 1.75$ (القيمة الحقيقية $∛5 ≈ 1.70998$).",
-          "es": "$x_1 = 2 − [[3|12]] = 1.75$ (valor verdadero $∛5 ≈ 1.70998$)."
+          "es": "$x_1 = 2 − [[3|12]] = 1.75$ (valor verdadero $∛5 ≈ 1.70998$).",
+          "fr": "$x_1 = 2 − [[3|12]] = 1.75$ (valeur réelle $∛5 ≈ 1.70998$)."
         }
       ],
       "stepDiagram": true
@@ -258,17 +287,20 @@
       "wrong": {
         "en": "Newton's method always works.",
         "ar": "طريقة نيوتن تنجح دائماً.",
-        "es": "El método de Newton siempre funciona."
+        "es": "El método de Newton siempre funciona.",
+        "fr": "La méthode de Newton marche toujours."
       },
       "right": {
         "en": "It can fail if $f′(x_n) = 0$ (a flat tangent never meets the axis) or if the start is far from the root.",
         "ar": "قد تفشل إذا كان $f′(x_n) = 0$ (المماس الأفقي لا يقطع المحور أبداً) أو إذا كانت البداية بعيدة عن الجذر.",
-        "es": "Puede fallar si $f′(x_n) = 0$ (una tangente horizontal nunca corta el eje) o si el inicio está lejos de la raíz."
+        "es": "Puede fallar si $f′(x_n) = 0$ (una tangente horizontal nunca corta el eje) o si el inicio está lejos de la raíz.",
+        "fr": "Elle peut échouer si $f′(x_n) = 0$ (une tangente horizontale ne rencontre jamais l’axe) ou si le départ est loin de la racine."
       },
       "why": {
         "en": "That is why software often starts with a few safe bisection steps, then switches to Newton.",
         "ar": "لهذا تبدأ البرامج غالباً بخطوات تنصيف آمنة قليلة، ثم تنتقل إلى طريقة نيوتن.",
-        "es": "Por eso los programas suelen empezar con unos pasos seguros de bisección y luego pasan a Newton."
+        "es": "Por eso los programas suelen empezar con unos pasos seguros de bisección y luego pasan a Newton.",
+        "fr": "C’est pourquoi les logiciels commencent souvent par quelques étapes sûres de dichotomie, puis passent à Newton."
       }
     },
     {
@@ -278,36 +310,42 @@
           "title": {
             "en": "Calculators and computers",
             "ar": "الآلات الحاسبة والحواسيب",
-            "es": "Calculadoras y computadoras"
+            "es": "Calculadoras y computadoras",
+            "fr": "Calculatrices et ordinateurs"
           },
           "text": {
             "en": "Square roots, divisions and many functions are computed with Newton-type steps.",
             "ar": "تُحسب الجذور والقسمة ودوال كثيرة بخطوات من نوع نيوتن.",
-            "es": "Las raíces cuadradas, las divisiones y muchas funciones se calculan con pasos de tipo Newton."
+            "es": "Las raíces cuadradas, las divisiones y muchas funciones se calculan con pasos de tipo Newton.",
+            "fr": "Les racines carrées, les divisions et beaucoup de fonctions se calculent par des étapes de type Newton."
           }
         },
         {
           "title": {
             "en": "GPS",
             "ar": "نظام GPS",
-            "es": "GPS"
+            "es": "GPS",
+            "fr": "GPS"
           },
           "text": {
             "en": "Receivers solve their position equations iteratively with Newton's method.",
             "ar": "تحل أجهزة الاستقبال معادلات موقعها تكرارياً بطريقة نيوتن.",
-            "es": "Los receptores resuelven sus ecuaciones de posición de forma iterativa con el método de Newton."
+            "es": "Los receptores resuelven sus ecuaciones de posición de forma iterativa con el método de Newton.",
+            "fr": "Les récepteurs résolvent leurs équations de position par itération, avec la méthode de Newton."
           }
         },
         {
           "title": {
             "en": "Machine learning",
             "ar": "تعلّم الآلة",
-            "es": "Aprendizaje automático"
+            "es": "Aprendizaje automático",
+            "fr": "Apprentissage automatique"
           },
           "text": {
             "en": "Newton-like methods find the best parameters of some models.",
             "ar": "طرق شبيهة بطريقة نيوتن تجد أفضل معاملات لبعض النماذج.",
-            "es": "Los métodos de tipo Newton hallan los mejores parámetros de algunos modelos."
+            "es": "Los métodos de tipo Newton hallan los mejores parámetros de algunos modelos.",
+            "fr": "Des méthodes de type Newton trouvent les meilleurs paramètres de certains modèles."
           }
         }
       ]
@@ -318,7 +356,8 @@
       "text": {
         "en": "Isaac Newton described a version of the method around 1669 for polynomials, and Joseph Raphson published a simpler, iterative form in 1690, which is why it is often called the Newton–Raphson method. The square-root case was known to Babylonian mathematicians.",
         "ar": "وصف إسحاق نيوتن صيغة من الطريقة نحو عام ١٦٦٩ لكثيرات الحدود، ونشر جوزيف رافسون صيغة تكرارية أبسط عام ١٦٩٠، ولهذا تُسمى غالباً طريقة نيوتن–رافسون. وكانت حالة الجذر التربيعي معروفة لدى الرياضيين البابليين.",
-        "es": "Isaac Newton describió una versión del método hacia 1669 para polinomios, y Joseph Raphson publicó en 1690 una forma iterativa más sencilla; por eso suele llamarse método de Newton-Raphson. Los matemáticos babilonios ya conocían el caso de la raíz cuadrada."
+        "es": "Isaac Newton describió una versión del método hacia 1669 para polinomios, y Joseph Raphson publicó en 1690 una forma iterativa más sencilla; por eso suele llamarse método de Newton-Raphson. Los matemáticos babilonios ya conocían el caso de la raíz cuadrada.",
+        "fr": "Isaac Newton décrivit une version de la méthode vers 1669 pour les polynômes, et Joseph Raphson en publia une forme itérative plus simple en 1690 ; c’est pourquoi on l’appelle souvent méthode de Newton-Raphson. Le cas de la racine carrée était connu des mathématiciens babyloniens."
       }
     },
     {
@@ -326,7 +365,8 @@
       "q": {
         "en": "Using $x_{n+1} = [[1|2]](x_n + [[2|x_n]])$ from $x_0 = 2$, what is $x_1$?",
         "ar": "باستخدام $x_{n+1} = [[1|2]](x_n + [[2|x_n]])$ من $x_0 = 2$، ما قيمة $x_1$؟",
-        "es": "Con $x_{n+1} = [[1|2]](x_n + [[2|x_n]])$ desde $x_0 = 2$, ¿cuánto vale $x_1$?"
+        "es": "Con $x_{n+1} = [[1|2]](x_n + [[2|x_n]])$ desde $x_0 = 2$, ¿cuánto vale $x_1$?",
+        "fr": "Avec $x_{n+1} = [[1|2]](x_n + [[2|x_n]])$ et $x_0 = 2$, que vaut $x_1$ ?"
       },
       "options": [
         "1.5",
@@ -338,7 +378,8 @@
       "explain": {
         "en": "$[[1|2]](2 + 1) = 1.5$.",
         "ar": "$[[1|2]](2 + 1) = 1.5$.",
-        "es": "$[[1|2]](2 + 1) = 1.5$."
+        "es": "$[[1|2]](2 + 1) = 1.5$.",
+        "fr": "$[[1|2]](2 + 1) = 1.5$."
       }
     },
     {
@@ -346,14 +387,16 @@
       "q": {
         "en": "For $f(x) = x^2 − 9$ and $x_0 = 4$, find $x_1$ (3 decimals).",
         "ar": "للدالة $f(x) = x^2 − 9$ و $x_0 = 4$، أوجد $x_1$ (ثلاث منازل عشرية).",
-        "es": "Para $f(x) = x^2 − 9$ y $x_0 = 4$, halla $x_1$ (3 decimales)."
+        "es": "Para $f(x) = x^2 − 9$ y $x_0 = 4$, halla $x_1$ (3 decimales).",
+        "fr": "Pour $f(x) = x^2 − 9$ et $x_0 = 4$, trouvez $x_1$ (3 décimales)."
       },
       "answer": 3.125,
       "tol": 0.0005,
       "solution": {
         "en": "$4 − [[16 − 9|8]] = 4 − 0.875 = 3.125$.",
         "ar": "$4 − [[16 − 9|8]] = 4 − 0.875 = 3.125$.",
-        "es": "$4 − [[16 − 9|8]] = 4 − 0.875 = 3.125$."
+        "es": "$4 − [[16 − 9|8]] = 4 − 0.875 = 3.125$.",
+        "fr": "$4 − [[16 − 9|8]] = 4 − 0.875 = 3.125$."
       }
     },
     {
@@ -361,14 +404,16 @@
       "q": {
         "en": "For $f(x)=x²−4$, use $x=2$. By how much does the next Newton step change x?",
         "ar": "للدالة $f(x)=x²−4$، استخدم $x=2$. بمقدار كم تتغيّر x في خطوة نيوتن التالية؟",
-        "es": "Para $f(x)=x²−4$, usa $x=2$. ¿Cuánto cambia x en el siguiente paso de Newton?"
+        "es": "Para $f(x)=x²−4$, usa $x=2$. ¿Cuánto cambia x en el siguiente paso de Newton?",
+        "fr": "Pour $f(x)=x²−4$, prenez $x=2$. De combien l’étape de Newton suivante change-t-elle x ?"
       },
       "answer": 0,
       "tol": 0,
       "solution": {
         "en": "The function is already zero and the derivative is nonzero, so the correction is zero.",
         "ar": "الدالة تساوي صفراً فعلاً والمشتقة غير صفرية، لذلك التصحيح صفر.",
-        "es": "La función ya vale cero y la derivada no es cero, así que la corrección es cero."
+        "es": "La función ya vale cero y la derivada no es cero, así que la corrección es cero.",
+        "fr": "La fonction est déjà nulle et la dérivée ne l’est pas : la correction est donc nulle."
       }
     },
     {
@@ -377,17 +422,20 @@
         {
           "en": "Slide down the tangent to the axis to get the next guess.",
           "ar": "انزلق على المماس حتى المحور لتحصل على التخمين التالي.",
-          "es": "Deslízate por la tangente hasta el eje para obtener la siguiente aproximación."
+          "es": "Deslízate por la tangente hasta el eje para obtener la siguiente aproximación.",
+          "fr": "Suivez la tangente jusqu’à l’axe pour obtenir l’estimation suivante."
         },
         {
           "en": "$x_{n+1} = x_n − f(x_n)/f′(x_n)$: digits roughly double each step.",
           "ar": "$x_{n+1} = x_n − f(x_n)/f′(x_n)$: الأرقام تتضاعف تقريباً في كل خطوة.",
-          "es": "$x_{n+1} = x_n − f(x_n)/f′(x_n)$: las cifras se duplican aproximadamente en cada paso."
+          "es": "$x_{n+1} = x_n − f(x_n)/f′(x_n)$: las cifras se duplican aproximadamente en cada paso.",
+          "fr": "$x_{n+1} = x_n − f(x_n)/f′(x_n)$ : le nombre de chiffres exacts double à peu près à chaque étape."
         },
         {
           "en": "Fast but needs a good start and a non-zero derivative.",
           "ar": "سريعة لكنها تحتاج إلى بداية جيدة ومشتقة غير صفرية.",
-          "es": "Rápido, pero necesita un buen inicio y una derivada distinta de cero."
+          "es": "Rápido, pero necesita un buen inicio y una derivada distinta de cero.",
+          "fr": "Rapide, mais demande un bon départ et une dérivée non nulle."
         }
       ]
     }
@@ -399,7 +447,8 @@
       "note": {
         "en": "drag the starting point and watch the tangents",
         "ar": "اسحب نقطة البداية وراقب المماسات",
-        "es": "arrastra el punto inicial y observa las tangentes"
+        "es": "arrastra el punto inicial y observa las tangentes",
+        "fr": "faites glisser le point de départ et observez les tangentes"
       }
     },
     {
@@ -408,7 +457,8 @@
       "note": {
         "en": "the method, examples and failures",
         "ar": "الطريقة وأمثلتها وحالات فشلها",
-        "es": "el método, ejemplos y fallos"
+        "es": "el método, ejemplos y fallos",
+        "fr": "la méthode, des exemples et des échecs"
       }
     },
     {
@@ -417,7 +467,8 @@
       "note": {
         "en": "discovery activities on linear approximation",
         "ar": "أنشطة استكشافية في التقريب الخطي",
-        "es": "actividades de descubrimiento sobre aproximación lineal"
+        "es": "actividades de descubrimiento sobre aproximación lineal",
+        "fr": "activités de découverte sur l’approximation linéaire"
       }
     },
     {
@@ -426,13 +477,15 @@
       "note": {
         "en": "life and work",
         "ar": "السيرة والأعمال",
-        "es": "vida y obra"
+        "es": "vida y obra",
+        "fr": "vie et œuvre"
       }
     }
   ],
   "definition": {
     "en": "Newton’s method estimates a root by drawing a tangent at the current guess and using where it crosses the horizontal axis as the next guess.",
     "ar": "طريقة نيوتن تقرّب الجذر برسم المماس عند التخمين الحالي واستخدام نقطة قطعه للمحور الأفقي لتحديد التخمين التالي.",
-    "es": "El método de Newton estima una raíz trazando una tangente en la aproximación actual y usando el punto donde corta el eje horizontal como siguiente aproximación."
+    "es": "El método de Newton estima una raíz trazando una tangente en la aproximación actual y usando el punto donde corta el eje horizontal como siguiente aproximación.",
+    "fr": "La méthode de Newton estime une racine en traçant la tangente à l’estimation actuelle et en prenant comme estimation suivante le point où elle coupe l’axe horizontal."
   }
 }

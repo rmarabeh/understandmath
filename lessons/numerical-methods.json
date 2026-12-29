@@ -13,28 +13,33 @@
   "title": {
     "en": "Numerical methods",
     "ar": "الطرق العددية",
-    "es": "Métodos numéricos"
+    "es": "Métodos numéricos",
+    "fr": "Méthodes numériques"
   },
   "question": {
     "en": "How do computers solve equations that have no neat formula?",
     "ar": "كيف تحل الحواسيب معادلات ليس لها صيغة جاهزة؟",
-    "es": "¿Cómo resuelven las computadoras ecuaciones que no tienen una fórmula sencilla?"
+    "es": "¿Cómo resuelven las computadoras ecuaciones que no tienen una fórmula sencilla?",
+    "fr": "Comment les ordinateurs résolvent-ils des équations qui n’ont pas de formule simple ?"
   },
   "objectives": [
     {
       "en": "Understand iteration: improving a guess step by step.",
       "ar": "فهم التكرار: تحسين التخمين خطوة بعد خطوة.",
-      "es": "Entender la iteración: mejorar una aproximación paso a paso."
+      "es": "Entender la iteración: mejorar una aproximación paso a paso.",
+      "fr": "Comprendre l’itération : améliorer une estimation pas à pas."
     },
     {
       "en": "Use bisection and Newton's method to find roots.",
       "ar": "استخدام طريقة التنصيف وطريقة نيوتن لإيجاد الجذور.",
-      "es": "Usar la bisección y el método de Newton para hallar raíces."
+      "es": "Usar la bisección y el método de Newton para hallar raíces.",
+      "fr": "Utiliser la dichotomie et la méthode de Newton pour trouver des racines."
     },
     {
       "en": "Think about accuracy and error.",
       "ar": "التفكير في الدقة والخطأ.",
-      "es": "Pensar en la precisión y el error."
+      "es": "Pensar en la precisión y el error.",
+      "fr": "Réfléchir à la précision et à l’erreur."
     }
   ],
   "blocks": [
@@ -43,7 +48,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -51,12 +57,14 @@
       "title": {
         "en": "A square room of area 2",
         "ar": "غرفة مربعة مساحتها ٢",
-        "es": "Una habitación cuadrada de área 2"
+        "es": "Una habitación cuadrada de área 2",
+        "fr": "Une pièce carrée de 2 m²"
       },
       "text": {
         "en": "An architect needs a square room of area exactly 2 m². The side must be $√2$, but that number has infinitely many decimals and no simple formula gives them. How does a calculator find it?",
         "ar": "يحتاج مهندس معماري إلى غرفة مربعة مساحتها ٢ م² تماماً. يجب أن يكون الضلع $√2$، لكن لهذا العدد عدداً لا نهائياً من المنازل العشرية، ولا توجد صيغة بسيطة تعطيها. كيف تجده الآلة الحاسبة؟",
-        "es": "Una arquitecta necesita una habitación cuadrada de exactamente 2 m² de área. El lado debe medir $√2$, pero ese número tiene infinitos decimales y ninguna fórmula sencilla los da. ¿Cómo lo halla una calculadora?"
+        "es": "Una arquitecta necesita una habitación cuadrada de exactamente 2 m² de área. El lado debe medir $√2$, pero ese número tiene infinitos decimales y ninguna fórmula sencilla los da. ¿Cómo lo halla una calculadora?",
+        "fr": "Un projet d’architecture demande une pièce carrée d’aire exactement 2 m². Le côté doit mesurer $√2$, mais ce nombre a une infinité de décimales et aucune formule simple ne les donne. Comment une calculatrice le trouve-t-elle ?"
       }
     },
     {
@@ -68,7 +76,8 @@
           "label": {
             "en": "Square room area",
             "ar": "مساحة غرفة مربعة",
-            "es": "Área de la habitación cuadrada"
+            "es": "Área de la habitación cuadrada",
+            "fr": "Aire de la pièce carrée"
           },
           "value": "2 m²"
         },
@@ -77,7 +86,8 @@
           "label": {
             "en": "Trial side length",
             "ar": "طول ضلع تجريبي",
-            "es": "Longitud de prueba del lado"
+            "es": "Longitud de prueba del lado",
+            "fr": "Longueur d’essai du côté"
           },
           "value": "1.4 m"
         },
@@ -86,7 +96,8 @@
           "label": {
             "en": "Refine the estimate",
             "ar": "حسّن التقدير",
-            "es": "Afina la estimación"
+            "es": "Afina la estimación",
+            "fr": "Affiner l’estimation"
           },
           "value": "√2"
         }
@@ -94,7 +105,8 @@
       "caption": {
         "en": "Square room area (2 m²), Trial side length (1.4 m), Refine the estimate (√2).",
         "ar": "مساحة غرفة مربعة (2 m²)، طول ضلع تجريبي (1.4 m)، حسّن التقدير (√2).",
-        "es": "Área de la habitación cuadrada (2 m²), Longitud de prueba del lado (1.4 m), Afina la estimación (√2)."
+        "es": "Área de la habitación cuadrada (2 m²), Longitud de prueba del lado (1.4 m), Afina la estimación (√2).",
+        "fr": "Aire de la pièce carrée (2 m²), longueur d’essai du côté (1.4 m), affiner l’estimation (√2)."
       }
     },
     {
@@ -134,7 +146,8 @@
       "caption": {
         "en": "Each guess hops closer to √2 ≈ 1.4142.",
         "ar": "كل تخمين يقفز أقرب إلى √2 ≈ 1.4142.",
-        "es": "Cada intento se acerca más a √2 ≈ 1.4142."
+        "es": "Cada intento se acerca más a √2 ≈ 1.4142.",
+        "fr": "Chaque estimation saute plus près de √2 ≈ 1.4142."
       }
     },
     {
@@ -143,17 +156,20 @@
         {
           "en": "Guess $x$",
           "ar": "التخمين $x$",
-          "es": "Intento $x$"
+          "es": "Intento $x$",
+          "fr": "Estimation $x$"
         },
         {
           "en": "$x^2$",
           "ar": "$x^2$",
-          "es": "$x^2$"
+          "es": "$x^2$",
+          "fr": "$x^2$"
         },
         {
           "en": "Too big or too small?",
           "ar": "كبير أم صغير؟",
-          "es": "¿Grande o pequeño?"
+          "es": "¿Grande o pequeño?",
+          "fr": "Trop grand ou trop petit ?"
         }
       ],
       "rows": [
@@ -163,7 +179,8 @@
           {
             "en": "too big",
             "ar": "كبير",
-            "es": "demasiado grande"
+            "es": "demasiado grande",
+            "fr": "trop grand"
           }
         ],
         [
@@ -172,7 +189,8 @@
           {
             "en": "too small",
             "ar": "صغير",
-            "es": "demasiado pequeño"
+            "es": "demasiado pequeño",
+            "fr": "trop petit"
           }
         ],
         [
@@ -181,7 +199,8 @@
           {
             "en": "too small",
             "ar": "صغير",
-            "es": "demasiado pequeño"
+            "es": "demasiado pequeño",
+            "fr": "trop petit"
           }
         ],
         [
@@ -190,7 +209,8 @@
           {
             "en": "too big",
             "ar": "كبير",
-            "es": "demasiado grande"
+            "es": "demasiado grande",
+            "fr": "trop grand"
           }
         ],
         [
@@ -199,14 +219,16 @@
           {
             "en": "very close",
             "ar": "قريب جداً",
-            "es": "muy cerca"
+            "es": "muy cerca",
+            "fr": "très proche"
           }
         ]
       ],
       "caption": {
         "en": "Each guess narrows the gap; repeating the step gives as many digits as we want.",
         "ar": "كل تخمين يضيّق الفجوة، وتكرار الخطوة يعطي أي عدد نريده من المنازل.",
-        "es": "Cada intento reduce la distancia; repetir el paso da tantas cifras como queramos."
+        "es": "Cada intento reduce la distancia; repetir el paso da tantas cifras como queramos.",
+        "fr": "Chaque estimation réduit l’écart ; en répétant l’étape, on obtient autant de chiffres que l’on veut."
       }
     },
     {
@@ -214,7 +236,8 @@
       "text": {
         "en": "This \"guess, check, improve\" loop is a **numerical method**. Smarter versions, like Newton's method, improve the guess so fast that a few steps give a dozen correct digits. Computers use such methods to solve equations that have no neat formula.",
         "ar": "هذه الحلقة «خمّن، تحقّق، حسّن» **طريقة عددية**. والإصدارات الأذكى، مثل طريقة نيوتن، تحسّن التخمين بسرعة كبيرة حتى إن خطوات قليلة تعطي اثني عشر رقماً صحيحاً. وتستخدم الحواسيب هذه الطرق لحل معادلات ليس لها صيغة جاهزة.",
-        "es": "Este ciclo de «probar, comprobar, mejorar» es un **método numérico**. Versiones más ingeniosas, como el método de Newton, mejoran la aproximación tan rápido que unos pocos pasos dan una docena de cifras correctas. Las computadoras usan estos métodos para resolver ecuaciones que no tienen una fórmula sencilla."
+        "es": "Este ciclo de «probar, comprobar, mejorar» es un **método numérico**. Versiones más ingeniosas, como el método de Newton, mejoran la aproximación tan rápido que unos pocos pasos dan una docena de cifras correctas. Las computadoras usan estos métodos para resolver ecuaciones que no tienen una fórmula sencilla.",
+        "fr": "Cette boucle « estimer, vérifier, améliorer » est une **méthode numérique**. Des versions plus astucieuses, comme la méthode de Newton, améliorent l’estimation si vite que quelques étapes donnent une douzaine de chiffres exacts. Les ordinateurs utilisent ces méthodes pour résoudre des équations sans formule simple."
       }
     },
     {
@@ -222,7 +245,8 @@
       "text": {
         "en": "Guess, check, improve",
         "ar": "خمّن، تحقّق، حسّن",
-        "es": "Probar, comprobar, mejorar"
+        "es": "Probar, comprobar, mejorar",
+        "fr": "Estimer, vérifier, améliorer"
       }
     },
     {
@@ -230,7 +254,8 @@
       "text": {
         "en": "Think of a number whose square is 2. Try 1.5: too big ($2.25$). Try 1.4: too small ($1.96$). The answer is between them. Keep halving the gap and you get as many correct digits as you want. That patient strategy is how calculators and computers solve most real problems.",
         "ar": "فكّر في عدد مربعه ٢. جرّب ١٫٥: كبير جداً ($2.25$). جرّب ١٫٤: صغير جداً ($1.96$). الإجابة بينهما. استمر في تنصيف الفجوة فتحصل على أي عدد تريده من الأرقام الصحيحة. وهذه الاستراتيجية الصبورة هي الطريقة التي تحل بها الآلات الحاسبة والحواسيب معظم المسائل الحقيقية.",
-        "es": "Piensa en un número cuyo cuadrado sea 2. Prueba 1.5: demasiado grande ($2.25$). Prueba 1.4: demasiado pequeño ($1.96$). La respuesta está entre ambos. Sigue partiendo el intervalo por la mitad y obtendrás tantas cifras correctas como quieras. Con esa estrategia paciente, las calculadoras y las computadoras resuelven la mayoría de los problemas reales."
+        "es": "Piensa en un número cuyo cuadrado sea 2. Prueba 1.5: demasiado grande ($2.25$). Prueba 1.4: demasiado pequeño ($1.96$). La respuesta está entre ambos. Sigue partiendo el intervalo por la mitad y obtendrás tantas cifras correctas como quieras. Con esa estrategia paciente, las calculadoras y las computadoras resuelven la mayoría de los problemas reales.",
+        "fr": "Pensez à un nombre dont le carré est 2. Essayez 1.5 : trop grand ($2.25$). Essayez 1.4 : trop petit ($1.96$). La réponse est entre les deux. Continuez à réduire l’écart de moitié et vous obtiendrez autant de chiffres exacts que vous voulez. C’est avec ce genre de stratégie patiente que les calculatrices et les ordinateurs résolvent la plupart des problèmes réels."
       }
     },
     {
@@ -238,7 +263,8 @@
       "text": {
         "en": "**Bisection**: if $f$ changes sign on $[a, b]$, a root lies inside; test the midpoint and keep the half where the sign changes. **Newton's method**: from a guess $x_n$, follow the tangent line to the x-axis.",
         "ar": "**التنصيف**: إذا غيّرت $f$ إشارتها على $[a, b]$ فهناك جذر بينهما؛ نختبر نقطة المنتصف ونُبقي النصف الذي تتغير فيه الإشارة. **طريقة نيوتن**: من تخمين $x_n$ نتبع المماس حتى المحور السيني.",
-        "es": "**Bisección**: si $f$ cambia de signo en $[a, b]$, dentro hay una raíz; prueba el punto medio y quédate con la mitad donde cambia el signo. **Método de Newton**: desde una aproximación $x_n$, sigue la recta tangente hasta el eje x."
+        "es": "**Bisección**: si $f$ cambia de signo en $[a, b]$, dentro hay una raíz; prueba el punto medio y quédate con la mitad donde cambia el signo. **Método de Newton**: desde una aproximación $x_n$, sigue la recta tangente hasta el eje x.",
+        "fr": "**Dichotomie** : si $f$ est continue et change de signe sur $[a, b]$, une racine s’y trouve ; testez le milieu et gardez la moitié où le signe change. **Méthode de Newton** : à partir d’une estimation $x_n$, suivez la tangente jusqu’à l’axe des x."
       }
     },
     {
@@ -285,7 +311,8 @@
       "caption": {
         "en": "Guess, check, improve: each new guess for √2 lands closer to where the curve crosses zero.",
         "ar": "خمّن، تحقّق، حسّن: كل تخمين جديد لـ √2 يقترب أكثر من النقطة التي يقطع فيها المنحنى الصفر.",
-        "es": "Probar, comprobar, mejorar: cada nueva aproximación de √2 cae más cerca de donde la curva cruza el cero."
+        "es": "Probar, comprobar, mejorar: cada nueva aproximación de √2 cae más cerca de donde la curva cruza el cero.",
+        "fr": "Estimer, vérifier, améliorer : chaque nouvelle estimation de √2 arrive plus près de l’endroit où la courbe coupe zéro."
       }
     },
     {
@@ -297,7 +324,8 @@
       "text": {
         "en": "Close to a root, a smooth curve looks almost like its tangent line, and the tangent's root is easy to find. Each Newton step roughly doubles the number of correct digits when you are near the answer. Bisection is slower but never fails if the sign really changes.",
         "ar": "قرب الجذر يبدو المنحنى الأملس شبيهاً جداً بمماسه، وجذر المماس سهل الإيجاد. وكل خطوة من خطوات نيوتن تضاعف تقريباً عدد الأرقام الصحيحة عندما نكون قريبين من الإجابة. أما التنصيف فأبطأ لكنه لا يفشل أبداً إذا تغيّرت الإشارة فعلاً.",
-        "es": "Cerca de una raíz, una curva suave se parece casi a su recta tangente, y la raíz de la tangente es fácil de hallar. Cada paso de Newton duplica aproximadamente el número de cifras correctas cuando estás cerca de la respuesta. La bisección es más lenta, pero nunca falla si el signo cambia de verdad."
+        "es": "Cerca de una raíz, una curva suave se parece casi a su recta tangente, y la raíz de la tangente es fácil de hallar. Cada paso de Newton duplica aproximadamente el número de cifras correctas cuando estás cerca de la respuesta. La bisección es más lenta, pero nunca falla si el signo cambia de verdad.",
+        "fr": "Près d’une racine, une courbe lisse ressemble presque à sa tangente, et la racine de la tangente est facile à trouver. Près de la réponse, chaque étape de Newton double à peu près le nombre de chiffres exacts. La dichotomie est plus lente, mais n’échoue jamais si la fonction est continue et change vraiment de signe."
       }
     },
     {
@@ -305,23 +333,27 @@
       "title": {
         "en": "$√2$ by Newton's method",
         "ar": "$√2$ بطريقة نيوتن",
-        "es": "$√2$ con el método de Newton"
+        "es": "$√2$ con el método de Newton",
+        "fr": "$√2$ par la méthode de Newton"
       },
       "steps": [
         {
           "en": "Solve $f(x) = x^2 − 2 = 0$: $x_{n+1} = x_n − [[x_n^2 − 2|2x_n]]$.",
           "ar": "نحل $f(x) = x^2 − 2 = 0$: $x_{n+1} = x_n − [[x_n^2 − 2|2x_n]]$.",
-          "es": "Resuelve $f(x) = x^2 − 2 = 0$: $x_{n+1} = x_n − [[x_n^2 − 2|2x_n]]$."
+          "es": "Resuelve $f(x) = x^2 − 2 = 0$: $x_{n+1} = x_n − [[x_n^2 − 2|2x_n]]$.",
+          "fr": "Résolvez $f(x) = x^2 − 2 = 0$ : $x_{n+1} = x_n − [[x_n^2 − 2|2x_n]]$."
         },
         {
           "en": "$x_0 = 1$ → $x_1 = 1.5$ → $x_2 ≈ 1.41667$ → $x_3 ≈ 1.4142157$.",
           "ar": "$x_0 = 1$ ← $x_1 = 1.5$ ← $x_2 ≈ 1.41667$ ← $x_3 ≈ 1.4142157$.",
-          "es": "$x_0 = 1$ → $x_1 = 1.5$ → $x_2 ≈ 1.41667$ → $x_3 ≈ 1.4142157$."
+          "es": "$x_0 = 1$ → $x_1 = 1.5$ → $x_2 ≈ 1.41667$ → $x_3 ≈ 1.4142157$.",
+          "fr": "$x_0 = 1$ → $x_1 = 1.5$ → $x_2 ≈ 1.41667$ → $x_3 ≈ 1.4142157$."
         },
         {
           "en": "True value 1.4142136: six correct digits after three steps.",
           "ar": "القيمة الحقيقية 1.4142136: ستة أرقام صحيحة بعد ثلاث خطوات.",
-          "es": "Valor verdadero 1.4142136: seis cifras correctas después de tres pasos."
+          "es": "Valor verdadero 1.4142136: seis cifras correctas después de tres pasos.",
+          "fr": "Valeur réelle 1.4142136 : six chiffres exacts après trois étapes."
         }
       ],
       "stepDiagram": true
@@ -331,17 +363,20 @@
       "wrong": {
         "en": "A computer answer like 0.30000000000000004 means the computer is broken.",
         "ar": "ناتج حاسوب مثل 0.30000000000000004 يعني أن الحاسوب معطّل.",
-        "es": "Que una computadora responda 0.30000000000000004 significa que está averiada."
+        "es": "Que una computadora responda 0.30000000000000004 significa que está averiada.",
+        "fr": "Un résultat comme 0.30000000000000004 signifie que l’ordinateur est en panne."
       },
       "right": {
         "en": "Computers store most decimals approximately in binary; tiny rounding errors are normal.",
         "ar": "تخزّن الحواسيب معظم الكسور العشرية تقريبياً بالنظام الثنائي، وأخطاء التقريب الصغيرة أمر طبيعي.",
-        "es": "Las computadoras guardan la mayoría de los decimales de forma aproximada en binario; los pequeños errores de redondeo son normales."
+        "es": "Las computadoras guardan la mayoría de los decimales de forma aproximada en binario; los pequeños errores de redondeo son normales.",
+        "fr": "Les ordinateurs stockent la plupart des décimaux de façon approchée en binaire ; de minuscules erreurs d’arrondi sont normales."
       },
       "why": {
         "en": "0.1 has no exact binary form, just as 1/3 has no exact decimal form.",
         "ar": "ليس للعدد ٠٫١ صيغة ثنائية دقيقة، كما أن ١/٣ ليس له صيغة عشرية دقيقة.",
-        "es": "0.1 no tiene forma binaria exacta, igual que 1/3 no tiene forma decimal exacta."
+        "es": "0.1 no tiene forma binaria exacta, igual que 1/3 no tiene forma decimal exacta.",
+        "fr": "0.1 n’a pas de forme binaire exacte, tout comme 1/3 n’a pas de forme décimale exacte."
       }
     },
     {
@@ -351,36 +386,42 @@
           "title": {
             "en": "Engineering design",
             "ar": "التصميم الهندسي",
-            "es": "Diseño en ingeniería"
+            "es": "Diseño en ingeniería",
+            "fr": "Conception technique"
           },
           "text": {
             "en": "Car crashes and bridge loads are simulated numerically before anything is built.",
             "ar": "تُحاكى حوادث السيارات وأحمال الجسور عددياً قبل بناء أي شيء.",
-            "es": "Los choques de autos y las cargas en puentes se simulan numéricamente antes de construir nada."
+            "es": "Los choques de autos y las cargas en puentes se simulan numéricamente antes de construir nada.",
+            "fr": "On simule numériquement les accidents de voiture et les charges des ponts avant toute construction."
           }
         },
         {
           "title": {
             "en": "Calculators",
             "ar": "الآلات الحاسبة",
-            "es": "Calculadoras"
+            "es": "Calculadoras",
+            "fr": "Calculatrices"
           },
           "text": {
             "en": "Square roots, logarithms and sines are computed by iterative methods.",
             "ar": "تُحسب الجذور واللوغاريتمات والجيوب بطرق تكرارية.",
-            "es": "Las raíces cuadradas, los logaritmos y los senos se calculan con métodos iterativos."
+            "es": "Las raíces cuadradas, los logaritmos y los senos se calculan con métodos iterativos.",
+            "fr": "Les racines carrées, les logarithmes et les sinus se calculent par des méthodes itératives."
           }
         },
         {
           "title": {
             "en": "Space missions",
             "ar": "البعثات الفضائية",
-            "es": "Misiones espaciales"
+            "es": "Misiones espaciales",
+            "fr": "Missions spatiales"
           },
           "text": {
             "en": "Spacecraft trajectories are found by stepping the equations of motion forward in tiny time steps.",
             "ar": "تُحدَّد مسارات المركبات الفضائية بتقديم معادلات الحركة بخطوات زمنية صغيرة جداً.",
-            "es": "Las trayectorias de las naves se hallan haciendo avanzar las ecuaciones del movimiento en pasos de tiempo diminutos."
+            "es": "Las trayectorias de las naves se hallan haciendo avanzar las ecuaciones del movimiento en pasos de tiempo diminutos.",
+            "fr": "On calcule la trajectoire des engins spatiaux en faisant avancer les équations du mouvement par de minuscules pas de temps."
           }
         }
       ]
@@ -391,7 +432,8 @@
       "text": {
         "en": "Babylonian tablet YBC 7289 (about 1800–1600 BCE) gives √2 correct to about six decimal places. The iteration \"average $x$ and $2/x$\" is often called Heron's method after Heron of Alexandria; it is the same as Newton's method for $x^2 − 2$.",
         "ar": "يعطي اللوح البابلي YBC 7289 (نحو ١٨٠٠–١٦٠٠ ق.م.) قيمة √2 صحيحة لنحو ست منازل عشرية. والتكرار «خذ متوسط $x$ و $2/x$» يُسمى غالباً طريقة هيرون نسبةً إلى هيرون السكندري، وهو نفسه طريقة نيوتن للدالة $x^2 − 2$.",
-        "es": "La tablilla babilónica YBC 7289 (hacia 1800–1600 a. C.) da √2 con unas seis cifras decimales correctas. La iteración «promedia $x$ y $2/x$» suele llamarse método de Herón, por Herón de Alejandría; es lo mismo que el método de Newton para $x^2 − 2$."
+        "es": "La tablilla babilónica YBC 7289 (hacia 1800–1600 a. C.) da √2 con unas seis cifras decimales correctas. La iteración «promedia $x$ y $2/x$» suele llamarse método de Herón, por Herón de Alejandría; es lo mismo que el método de Newton para $x^2 − 2$.",
+        "fr": "La tablette babylonienne YBC 7289 (vers 1800–1600 av. J.-C.) donne √2 avec environ six décimales exactes. L’itération « moyenne de $x$ et $2/x$ » est souvent appelée méthode de Héron, d’après Héron d’Alexandrie ; elle est identique à la méthode de Newton pour $x^2 − 2$."
       }
     },
     {
@@ -399,7 +441,8 @@
       "q": {
         "en": "$f(1) = −3$ and $f(2) = 4$. Bisection's next test point is…",
         "ar": "$f(1) = −3$ و $f(2) = 4$. نقطة الاختبار التالية في التنصيف هي…",
-        "es": "$f(1) = −3$ y $f(2) = 4$. El siguiente punto de prueba de la bisección es…"
+        "es": "$f(1) = −3$ y $f(2) = 4$. El siguiente punto de prueba de la bisección es…",
+        "fr": "$f(1) = −3$ et $f(2) = 4$. Le prochain point testé par la dichotomie est…"
       },
       "options": [
         "1.5",
@@ -411,7 +454,8 @@
       "explain": {
         "en": "The sign changes on [1, 2], so test the midpoint 1.5.",
         "ar": "الإشارة تتغير على [1, 2]، فنختبر نقطة المنتصف ١٫٥.",
-        "es": "El signo cambia en [1, 2], así que prueba el punto medio, 1.5."
+        "es": "El signo cambia en [1, 2], así que prueba el punto medio, 1.5.",
+        "fr": "Le signe change sur [1, 2], testez donc le milieu 1.5."
       }
     },
     {
@@ -419,14 +463,16 @@
       "q": {
         "en": "One Newton step for $x^2 − 2 = 0$ from $x_0 = 2$ gives $x_1 = ?$",
         "ar": "خطوة نيوتن واحدة للمعادلة $x^2 − 2 = 0$ من $x_0 = 2$ تعطي $x_1 = ?$",
-        "es": "Un paso de Newton para $x^2 − 2 = 0$ desde $x_0 = 2$ da $x_1 = ?$"
+        "es": "Un paso de Newton para $x^2 − 2 = 0$ desde $x_0 = 2$ da $x_1 = ?$",
+        "fr": "Une étape de Newton pour $x^2 − 2 = 0$ à partir de $x_0 = 2$ donne $x_1 = ?$"
       },
       "answer": 1.5,
       "tol": 0.0001,
       "solution": {
         "en": "$2 − [[4 − 2|4]] = 1.5$.",
         "ar": "$2 − [[4 − 2|4]] = 1.5$.",
-        "es": "$2 − [[4 − 2|4]] = 1.5$."
+        "es": "$2 − [[4 − 2|4]] = 1.5$.",
+        "fr": "$2 − [[4 − 2|4]] = 1.5$."
       }
     },
     {
@@ -434,14 +480,16 @@
       "q": {
         "en": "An interval has width 8. After exactly three bisection steps, what is its width?",
         "ar": "عرض الفترة ٨. ما عرضها بعد ثلاث خطوات تنصيف بالضبط؟",
-        "es": "Un intervalo tiene longitud 8. Después de exactamente tres pasos de bisección, ¿cuál es su longitud?"
+        "es": "Un intervalo tiene longitud 8. Después de exactamente tres pasos de bisección, ¿cuál es su longitud?",
+        "fr": "Un intervalle a une largeur de 8. Après exactement trois étapes de dichotomie, quelle est sa largeur ?"
       },
       "answer": 1,
       "tol": 0,
       "solution": {
         "en": "Each step halves the width, so $8/2³=1$.",
         "ar": "تنصّف كل خطوة العرض، إذن $8/2³=1$.",
-        "es": "Cada paso divide la longitud entre 2, así que $8/2³=1$."
+        "es": "Cada paso divide la longitud entre 2, así que $8/2³=1$.",
+        "fr": "Chaque étape divise la largeur par deux, donc $8/2³=1$."
       }
     },
     {
@@ -450,17 +498,20 @@
         {
           "en": "Iteration improves an approximate answer step by step.",
           "ar": "التكرار يحسّن الإجابة التقريبية خطوة بعد خطوة.",
-          "es": "La iteración mejora paso a paso una respuesta aproximada."
+          "es": "La iteración mejora paso a paso una respuesta aproximada.",
+          "fr": "L’itération améliore pas à pas une réponse approchée."
         },
         {
           "en": "Bisection is safe; Newton is fast near the root.",
           "ar": "التنصيف آمن، ونيوتن سريع قرب الجذر.",
-          "es": "La bisección es segura; Newton es rápido cerca de la raíz."
+          "es": "La bisección es segura; Newton es rápido cerca de la raíz.",
+          "fr": "La dichotomie est sûre ; Newton est rapide près de la racine."
         },
         {
           "en": "Every numerical answer comes with an error to keep track of.",
           "ar": "كل إجابة عددية يصاحبها خطأ يجب تتبّعه.",
-          "es": "Toda respuesta numérica lleva un error que hay que controlar."
+          "es": "Toda respuesta numérica lleva un error que hay que controlar.",
+          "fr": "Toute réponse numérique s’accompagne d’une erreur à surveiller."
         }
       ]
     }
@@ -472,7 +523,8 @@
       "note": {
         "en": "the method, examples and when it fails",
         "ar": "الطريقة وأمثلتها ومتى تفشل",
-        "es": "el método, ejemplos y cuándo falla"
+        "es": "el método, ejemplos y cuándo falla",
+        "fr": "la méthode, des exemples et les cas où elle échoue"
       }
     },
     {
@@ -481,7 +533,8 @@
       "note": {
         "en": "applets for calculus-based methods",
         "ar": "تطبيقات تفاعلية للطرق المبنية على التفاضل",
-        "es": "applets de métodos basados en el cálculo"
+        "es": "applets de métodos basados en el cálculo",
+        "fr": "applets pour des méthodes fondées sur l’analyse"
       }
     },
     {
@@ -490,13 +543,15 @@
       "note": {
         "en": "discovery-oriented calculus activities",
         "ar": "أنشطة تفاضل وتكامل قائمة على الاكتشاف",
-        "es": "actividades de cálculo orientadas al descubrimiento"
+        "es": "actividades de cálculo orientadas al descubrimiento",
+        "fr": "activités de calcul différentiel fondées sur la découverte"
       }
     }
   ],
   "definition": {
     "en": "Numerical methods use step-by-step calculations to approximate answers and assess how close those answers are.",
     "ar": "الطرق العددية تستخدم حسابات متتابعة لتقريب الإجابات وتقدير مدى قربها من القيمة المطلوبة.",
-    "es": "Los métodos numéricos usan cálculos paso a paso para aproximar respuestas y evaluar cuán cerca están."
+    "es": "Los métodos numéricos usan cálculos paso a paso para aproximar respuestas y evaluar cuán cerca están.",
+    "fr": "Les méthodes numériques utilisent des calculs pas à pas pour approcher des réponses et évaluer leur précision."
   }
 }

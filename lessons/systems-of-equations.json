@@ -13,28 +13,33 @@
   "title": {
     "en": "Systems of equations",
     "ar": "أنظمة المعادلات",
-    "es": "Sistemas de ecuaciones"
+    "es": "Sistemas de ecuaciones",
+    "fr": "Systèmes d’équations"
   },
   "question": {
     "en": "Plan A costs 15 plus 0.25 per minute. Plan B costs 0.40 per minute with no fixed fee. When do the plans cost the same, and what is that cost?",
     "ar": "تكلّف الباقة أ ١٥ ثابتة و٠٫٢٥ لكل دقيقة. وتكلّف الباقة ب ٠٫٤٠ لكل دقيقة بلا رسم ثابت. عند كم دقيقة تتساوى الفاتورتان، وكم تبلغ كل منهما؟",
-    "es": "El plan A cuesta 15 más 0.25 por minuto. El plan B cuesta 0.40 por minuto, sin cuota fija. ¿Cuándo cuestan lo mismo los planes y cuánto es?"
+    "es": "El plan A cuesta 15 más 0.25 por minuto. El plan B cuesta 0.40 por minuto, sin cuota fija. ¿Cuándo cuestan lo mismo los planes y cuánto es?",
+    "fr": "Le forfait A coûte 15 plus 0.25 par minute. Le forfait B coûte 0.40 par minute sans frais fixes. Quand les deux forfaits coûtent-ils le même prix, et quel est ce prix ?"
   },
   "objectives": [
     {
       "en": "Solve two linear equations by substitution and elimination.",
       "ar": "حل معادلتين خطيتين بالتعويض والحذف.",
-      "es": "Resolver dos ecuaciones lineales por sustitución y por eliminación."
+      "es": "Resolver dos ecuaciones lineales por sustitución y por eliminación.",
+      "fr": "Résoudre deux équations linéaires par substitution et par élimination."
     },
     {
       "en": "Interpret the solution as the intersection of two lines.",
       "ar": "تفسير الحل نقطةَ تقاطع مستقيمين.",
-      "es": "Interpretar la solución como la intersección de dos rectas."
+      "es": "Interpretar la solución como la intersección de dos rectas.",
+      "fr": "Interpréter la solution comme l’intersection de deux droites."
     },
     {
       "en": "Recognise systems with no solution or infinitely many.",
       "ar": "تمييز الأنظمة التي لا حل لها أو لها عدد لا نهائي من الحلول.",
-      "es": "Reconocer sistemas sin solución o con infinitas soluciones."
+      "es": "Reconocer sistemas sin solución o con infinitas soluciones.",
+      "fr": "Reconnaître les systèmes sans solution ou avec une infinité de solutions."
     }
   ],
   "blocks": [
@@ -43,7 +48,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -51,12 +57,14 @@
       "title": {
         "en": "Two phone plans",
         "ar": "باقتا هاتف",
-        "es": "Dos planes telefónicos"
+        "es": "Dos planes telefónicos",
+        "fr": "Deux forfaits téléphoniques"
       },
       "text": {
         "en": "Plan A costs 15 per month plus 0.25 per minute. Plan B has no monthly fee but costs 0.40 per minute. For how many minutes do they cost the same? Each plan is a linear model; we need the minutes and the bill that satisfy **both** at once.",
         "ar": "الباقة (أ) تكلف ١٥ شهرياً و٠٫٢٥ للدقيقة، والباقة (ب) بلا رسم شهري لكنها تكلف ٠٫٤٠ للدقيقة. عند أي عدد من الدقائق تتساوى التكلفتان؟ كل باقة نموذج خطي، ونحتاج إلى عدد الدقائق والفاتورة اللذين يحققان النموذجين **معاً**.",
-        "es": "El plan A cuesta 15 al mes más 0.25 por minuto. El plan B no tiene cuota mensual, pero cuesta 0.40 por minuto. ¿Con cuántos minutos cuestan lo mismo? Cada plan es un modelo lineal; buscamos los minutos y la factura que cumplen **ambos** a la vez."
+        "es": "El plan A cuesta 15 al mes más 0.25 por minuto. El plan B no tiene cuota mensual, pero cuesta 0.40 por minuto. ¿Con cuántos minutos cuestan lo mismo? Cada plan es un modelo lineal; buscamos los minutos y la factura que cumplen **ambos** a la vez.",
+        "fr": "Le forfait A coûte 15 par mois plus 0.25 par minute. Le forfait B n’a pas d’abonnement mais coûte 0.40 par minute. Pour combien de minutes coûtent-ils le même prix ? Chaque forfait est un modèle linéaire ; il faut trouver les minutes et la facture qui vérifient **les deux** à la fois."
       }
     },
     {
@@ -68,7 +76,8 @@
           "label": {
             "en": "Plan A",
             "ar": "الباقة أ",
-            "es": "Plan A"
+            "es": "Plan A",
+            "fr": "Forfait A"
           },
           "value": "15 + 0.25x"
         },
@@ -77,7 +86,8 @@
           "label": {
             "en": "Plan B",
             "ar": "الباقة ب",
-            "es": "Plan B"
+            "es": "Plan B",
+            "fr": "Forfait B"
           },
           "value": "0.40x"
         },
@@ -86,7 +96,8 @@
           "label": {
             "en": "Same cost at?",
             "ar": "متى تتساوى التكلفة؟",
-            "es": "¿Mismo costo con?"
+            "es": "¿Mismo costo con?",
+            "fr": "Même prix à ?"
           },
           "value": "? min"
         }
@@ -94,7 +105,8 @@
       "caption": {
         "en": "Plan A (15 + 0.25x), Plan B (0.40x), Same cost at? (? min).",
         "ar": "الباقة أ (15 + 0.25x)، الباقة ب (0.40x)، متى تتساوى التكلفة؟ (? min).",
-        "es": "Plan A (15 + 0.25x), Plan B (0.40x), ¿Mismo costo con? (? min)."
+        "es": "Plan A (15 + 0.25x), Plan B (0.40x), ¿Mismo costo con? (? min).",
+        "fr": "Forfait A (15 + 0.25x), forfait B (0.40x), même prix à ? (? min)."
       }
     },
     {
@@ -106,7 +118,8 @@
           "label": {
             "en": "A, 50 min",
             "ar": "أ، ٥٠ دقيقة",
-            "es": "A, 50 min"
+            "es": "A, 50 min",
+            "fr": "A, 50 min"
           },
           "value": 27.5,
           "color": "#2563eb"
@@ -115,7 +128,8 @@
           "label": {
             "en": "B, 50 min",
             "ar": "ب، ٥٠ دقيقة",
-            "es": "B, 50 min"
+            "es": "B, 50 min",
+            "fr": "B, 50 min"
           },
           "value": 20,
           "color": "#f59e0b"
@@ -124,7 +138,8 @@
           "label": {
             "en": "A, 100 min",
             "ar": "أ، ١٠٠ دقيقة",
-            "es": "A, 100 min"
+            "es": "A, 100 min",
+            "fr": "A, 100 min"
           },
           "value": 40,
           "color": "#2563eb"
@@ -133,7 +148,8 @@
           "label": {
             "en": "B, 100 min",
             "ar": "ب، ١٠٠ دقيقة",
-            "es": "B, 100 min"
+            "es": "B, 100 min",
+            "fr": "B, 100 min"
           },
           "value": 40,
           "color": "#f59e0b"
@@ -142,7 +158,8 @@
           "label": {
             "en": "A, 150 min",
             "ar": "أ، ١٥٠ دقيقة",
-            "es": "A, 150 min"
+            "es": "A, 150 min",
+            "fr": "A, 150 min"
           },
           "value": 52.5,
           "color": "#2563eb"
@@ -151,7 +168,8 @@
           "label": {
             "en": "B, 150 min",
             "ar": "ب، ١٥٠ دقيقة",
-            "es": "B, 150 min"
+            "es": "B, 150 min",
+            "fr": "B, 150 min"
           },
           "value": 60,
           "color": "#f59e0b"
@@ -160,7 +178,8 @@
       "caption": {
         "en": "B is cheaper at first, they tie at 100 minutes, then A is cheaper.",
         "ar": "ب أرخص في البداية، ويتساويان عند ١٠٠ دقيقة، ثم تصبح أ أرخص.",
-        "es": "Al principio B es más barato, empatan en 100 minutos y luego A es más barato."
+        "es": "Al principio B es más barato, empatan en 100 minutos y luego A es más barato.",
+        "fr": "B est moins cher au début, ils sont à égalité à 100 minutes, puis A devient moins cher."
       }
     },
     {
@@ -169,7 +188,8 @@
         {
           "en": "Minutes",
           "ar": "الدقائق",
-          "es": "Minutos"
+          "es": "Minutos",
+          "fr": "Minutes"
         },
         "0",
         "50",
@@ -181,7 +201,8 @@
           {
             "en": "Plan A: $15 + 0.25x$",
             "ar": "الباقة أ: $15 + 0.25x$",
-            "es": "Plan A: $15 + 0.25x$"
+            "es": "Plan A: $15 + 0.25x$",
+            "fr": "Forfait A : $15 + 0.25x$"
           },
           "15",
           "27.5",
@@ -192,7 +213,8 @@
           {
             "en": "Plan B: $0.40x$",
             "ar": "الباقة ب: $0.40x$",
-            "es": "Plan B: $0.40x$"
+            "es": "Plan B: $0.40x$",
+            "fr": "Forfait B : $0.40x$"
           },
           "0",
           "20",
@@ -203,7 +225,8 @@
       "caption": {
         "en": "At 100 minutes both bills are 40: that pair (100, 40) solves the system.",
         "ar": "عند ١٠٠ دقيقة تكون الفاتورتان ٤٠: والزوج (١٠٠، ٤٠) هو حل النظام.",
-        "es": "Con 100 minutos ambas facturas son de 40: el par (100, 40) resuelve el sistema."
+        "es": "Con 100 minutos ambas facturas son de 40: el par (100, 40) resuelve el sistema.",
+        "fr": "À 100 minutes, les deux factures sont de 40 : le couple (100, 40) est solution du système."
       }
     },
     {
@@ -211,7 +234,8 @@
       "text": {
         "en": "The two equations $y = 15 + 0.25x$ and $y = 0.40x$ form a **system**. On a graph they are two lines, and the solution is the point where they cross. Before it, plan B is cheaper; after it, plan A is cheaper. Algebra finds that point exactly without drawing.",
         "ar": "المعادلتان $y = 15 + 0.25x$ و $y = 0.40x$ تكوّنان **نظاماً**. وعلى الرسم هما مستقيمان، والحل هو نقطة تقاطعهما. قبلها تكون الباقة (ب) أرخص، وبعدها تكون (أ) أرخص. والجبر يجد هذه النقطة بدقة دون رسم.",
-        "es": "Las dos ecuaciones $y = 15 + 0.25x$ e $y = 0.40x$ forman un **sistema**. En una gráfica son dos rectas, y la solución es el punto donde se cortan. Antes de él, el plan B es más barato; después, lo es el plan A. El álgebra halla ese punto con exactitud sin dibujar."
+        "es": "Las dos ecuaciones $y = 15 + 0.25x$ e $y = 0.40x$ forman un **sistema**. En una gráfica son dos rectas, y la solución es el punto donde se cortan. Antes de él, el plan B es más barato; después, lo es el plan A. El álgebra halla ese punto con exactitud sin dibujar.",
+        "fr": "Les deux équations $y = 15 + 0.25x$ et $y = 0.40x$ forment un **système**. Sur un graphique, ce sont deux droites, et la solution est leur point d’intersection. Avant ce point, le forfait B est moins cher ; après, c’est le forfait A. L’algèbre trouve ce point exactement, sans dessin."
       }
     },
     {
@@ -219,18 +243,21 @@
       "title": {
         "en": "Which plan is cheaper?",
         "ar": "أي الباقتين أرخص؟",
-        "es": "¿Qué plan es más barato?"
+        "es": "¿Qué plan es más barato?",
+        "fr": "Quel forfait est le moins cher ?"
       },
       "steps": [
         {
           "en": "Set the costs equal: $15+0.25x=0.40x$. Subtract $0.25x$ from both sides to get $15=0.15x$, so $x=100$. Both plans cost 40 at the crossing.",
           "ar": "ساوِ بين التكلفتين: $15+0.25x=0.40x$. اطرح $0.25x$ من الطرفين لتحصل على $15=0.15x$، ومنه $x=100$. عند التقاطع تبلغ تكلفة كل باقة ٤٠.",
-          "es": "Iguala los costos: $15+0.25x=0.40x$. Resta $0.25x$ en ambos lados para obtener $15=0.15x$, así que $x=100$. En el cruce ambos planes cuestan 40."
+          "es": "Iguala los costos: $15+0.25x=0.40x$. Resta $0.25x$ en ambos lados para obtener $15=0.15x$, así que $x=100$. En el cruce ambos planes cuestan 40.",
+          "fr": "Égalez les coûts : $15+0.25x=0.40x$. Soustrayez $0.25x$ des deux membres pour obtenir $15=0.15x$, donc $x=100$. Les deux forfaits coûtent 40 à l’intersection."
         },
         {
           "en": "For less than 100 minutes, B is lower on the graph. For more than 100 minutes, A is lower.",
           "ar": "قبل ١٠٠ دقيقة، يقع مستقيم الباقة ب أسفل مستقيم الباقة أ. وبعد ١٠٠ دقيقة، يقع مستقيم الباقة أ في الأسفل.",
-          "es": "Con menos de 100 minutos, B está más abajo en la gráfica. Con más de 100 minutos, lo está A."
+          "es": "Con menos de 100 minutos, B está más abajo en la gráfica. Con más de 100 minutos, lo está A.",
+          "fr": "En dessous de 100 minutes, B est plus bas sur le graphique. Au-delà de 100 minutes, c’est A."
         }
       ]
     },
@@ -254,7 +281,8 @@
           "label": {
             "en": "Plan A",
             "ar": "الباقة أ",
-            "es": "Plan A"
+            "es": "Plan A",
+            "fr": "Forfait A"
           },
           "lx": 185
         },
@@ -264,7 +292,8 @@
           "label": {
             "en": "Plan B",
             "ar": "الباقة ب",
-            "es": "Plan B"
+            "es": "Plan B",
+            "fr": "Forfait B"
           },
           "lx": 170
         }
@@ -276,7 +305,8 @@
           "label": {
             "en": "(100, 40) solves both",
             "ar": "(100, 40) تحقق الاثنتين",
-            "es": "(100, 40) resuelve ambas"
+            "es": "(100, 40) resuelve ambas",
+            "fr": "(100, 40) vérifie les deux"
           },
           "dy": 22
         }
@@ -284,7 +314,8 @@
       "caption": {
         "en": "Horizontal: minutes used. Vertical: total cost. Read the cheaper plan by looking for the lower line on either side of (100, 40).",
         "ar": "المحور الأفقي للدقائق المستخدمة، والرأسي للتكلفة الإجمالية. لمعرفة الباقة الأرخص، انظر إلى المستقيم الأدنى قبل نقطة التقاطع (١٠٠، ٤٠) وبعدها.",
-        "es": "Horizontal: minutos usados. Vertical: costo total. El plan más barato es la recta que queda más abajo a cada lado de (100, 40)."
+        "es": "Horizontal: minutos usados. Vertical: costo total. El plan más barato es la recta que queda más abajo a cada lado de (100, 40).",
+        "fr": "Horizontalement : minutes utilisées. Verticalement : coût total. Le forfait le moins cher est la droite la plus basse de chaque côté de (100, 40)."
       }
     },
     {
@@ -292,7 +323,8 @@
       "text": {
         "en": "Two clues",
         "ar": "معلومتان",
-        "es": "Dos pistas"
+        "es": "Dos pistas",
+        "fr": "Deux indices"
       }
     },
     {
@@ -300,7 +332,8 @@
       "text": {
         "en": "Two pens and one notebook cost 7; one pen and one notebook cost 5. Taking away the second purchase from the first leaves exactly one pen, so a pen costs 2 and a notebook 3. That subtraction is the heart of the **elimination** method.",
         "ar": "قلمان ودفتر ثمنها ٧، وقلم ودفتر ثمنهما ٥. إذا طرحنا المشتريات الثانية من الأولى يبقى قلم واحد بالضبط، فثمن القلم ٢ وثمن الدفتر ٣. وهذا الطرح هو جوهر طريقة **الحذف**.",
-        "es": "Dos bolígrafos y un cuaderno cuestan 7; un bolígrafo y un cuaderno cuestan 5. Si a la primera compra le quitas la segunda, queda exactamente un bolígrafo, así que un bolígrafo cuesta 2 y un cuaderno, 3. Esa resta es la esencia del método de **eliminación**."
+        "es": "Dos bolígrafos y un cuaderno cuestan 7; un bolígrafo y un cuaderno cuestan 5. Si a la primera compra le quitas la segunda, queda exactamente un bolígrafo, así que un bolígrafo cuesta 2 y un cuaderno, 3. Esa resta es la esencia del método de **eliminación**.",
+        "fr": "Deux stylos et un cahier coûtent 7 ; un stylo et un cahier coûtent 5. En retirant le second achat du premier, il reste exactement un stylo : un stylo coûte donc 2 et un cahier 3. Cette soustraction est le cœur de la méthode par **élimination**."
       }
     },
     {
@@ -308,7 +341,8 @@
       "text": {
         "en": "A **system of linear equations** is a set of equations that must all be true at once. A solution is a set of values satisfying every equation. For two unknowns, each equation is a line, and solutions are points on both lines.",
         "ar": "**نظام المعادلات الخطية** مجموعة معادلات يجب أن تتحقق جميعها في آن واحد. والحل مجموعة قيم تحقق كل المعادلات. وفي حالة مجهولين تمثّل كل معادلة مستقيماً، والحلول نقاط تقع على المستقيمين معاً.",
-        "es": "Un **sistema de ecuaciones lineales** es un conjunto de ecuaciones que deben cumplirse todas a la vez. Una solución es un conjunto de valores que cumple todas las ecuaciones. Con dos incógnitas, cada ecuación es una recta, y las soluciones son los puntos que están en ambas."
+        "es": "Un **sistema de ecuaciones lineales** es un conjunto de ecuaciones que deben cumplirse todas a la vez. Una solución es un conjunto de valores que cumple todas las ecuaciones. Con dos incógnitas, cada ecuación es una recta, y las soluciones son los puntos que están en ambas.",
+        "fr": "Un **système d’équations linéaires** est un ensemble d’équations qui doivent toutes être vraies en même temps. Une solution est un ensemble de valeurs qui vérifie chaque équation. Pour deux inconnues, chaque équation est une droite, et les solutions sont les points situés sur les deux droites."
       }
     },
     {
@@ -320,7 +354,8 @@
       "text": {
         "en": "If two equations are true, then their sum or difference is also true, and multiplying an equation by a non-zero number keeps it true. Elimination uses these facts to cancel one unknown. Geometrically, two different non-parallel lines cross at exactly one point; parallel lines never meet (no solution); identical lines meet everywhere (infinitely many).",
         "ar": "إذا صحت معادلتان فإن مجموعهما أو الفرق بينهما صحيح أيضاً، وضرب معادلة في عدد غير صفري يُبقيها صحيحة. وطريقة الحذف تستخدم ذلك لإلغاء أحد المجهولين. وهندسياً يتقاطع مستقيمان مختلفان غير متوازيين في نقطة واحدة تماماً، والمستقيمان المتوازيان لا يلتقيان (لا حل)، والمستقيمان المتطابقان يلتقيان في كل نقاطهما (عدد لا نهائي من الحلول).",
-        "es": "Si dos ecuaciones son ciertas, también lo es su suma o su diferencia, y multiplicar una ecuación por un número distinto de cero la mantiene cierta. La eliminación usa estos hechos para cancelar una incógnita. Geométricamente, dos rectas distintas no paralelas se cortan en exactamente un punto; las paralelas nunca se cortan (sin solución); las rectas idénticas coinciden en todos sus puntos (infinitas soluciones)."
+        "es": "Si dos ecuaciones son ciertas, también lo es su suma o su diferencia, y multiplicar una ecuación por un número distinto de cero la mantiene cierta. La eliminación usa estos hechos para cancelar una incógnita. Geométricamente, dos rectas distintas no paralelas se cortan en exactamente un punto; las paralelas nunca se cortan (sin solución); las rectas idénticas coinciden en todos sus puntos (infinitas soluciones).",
+        "fr": "Si deux égalités sont vraies, leur somme et leur différence le sont aussi, et multiplier une égalité par un nombre non nul la garde vraie. L’élimination utilise ces faits pour supprimer une inconnue. Géométriquement, deux droites différentes non parallèles se coupent en exactement un point ; deux droites parallèles distinctes ne se rencontrent jamais (aucune solution) ; deux droites confondues se rencontrent partout (une infinité)."
       }
     },
     {
@@ -344,20 +379,23 @@
       "l1": {
         "en": "2 pens + 1 notebook",
         "ar": "قلمان + دفتر",
-        "es": "2 bolígrafos + 1 cuaderno"
+        "es": "2 bolígrafos + 1 cuaderno",
+        "fr": "2 stylos + 1 cahier"
       },
       "r1": "7",
       "l2": {
         "en": "1 pen",
         "ar": "قلم واحد",
-        "es": "1 bolígrafo"
+        "es": "1 bolígrafo",
+        "fr": "1 stylo"
       },
       "r2": "2",
       "result": "(2p + n) − (p + n) = 7 − 5  →  p = 2",
       "caption": {
         "en": "Elimination: take away the second purchase (1 pen + 1 notebook = 5) from both sides. One pen balances 2.",
         "ar": "الحذف: أزل الشراء الثاني (قلم + دفتر = 5) من الطرفين. فيوازن القلم الواحد 2.",
-        "es": "Eliminación: quita la segunda compra (1 bolígrafo + 1 cuaderno = 5) de ambos lados. Un bolígrafo equilibra 2."
+        "es": "Eliminación: quita la segunda compra (1 bolígrafo + 1 cuaderno = 5) de ambos lados. Un bolígrafo equilibra 2.",
+        "fr": "Élimination : retirez le second achat (1 stylo + 1 cahier = 5) des deux côtés. Un stylo équilibre 2."
       }
     },
     {
@@ -365,23 +403,27 @@
       "title": {
         "en": "Solve $x + 2y = 8$ and $3x − y = 3$",
         "ar": "حل النظام $x + 2y = 8$ و $3x − y = 3$",
-        "es": "Resuelve $x + 2y = 8$ y $3x − y = 3$"
+        "es": "Resuelve $x + 2y = 8$ y $3x − y = 3$",
+        "fr": "Résoudre $x + 2y = 8$ et $3x − y = 3$"
       },
       "steps": [
         {
           "en": "Multiply the second equation by 2: $6x − 2y = 6$.",
           "ar": "اضرب المعادلة الثانية في ٢: $6x − 2y = 6$.",
-          "es": "Multiplica la segunda ecuación por 2: $6x − 2y = 6$."
+          "es": "Multiplica la segunda ecuación por 2: $6x − 2y = 6$.",
+          "fr": "Multipliez la seconde équation par 2 : $6x − 2y = 6$."
         },
         {
           "en": "Add to the first: $7x = 14$, so $x = 2$.",
           "ar": "اجمعها مع الأولى: $7x = 14$، إذن $x = 2$.",
-          "es": "Súmala a la primera: $7x = 14$, así que $x = 2$."
+          "es": "Súmala a la primera: $7x = 14$, así que $x = 2$.",
+          "fr": "Ajoutez-la à la première : $7x = 14$, donc $x = 2$."
         },
         {
           "en": "Substitute: $2 + 2y = 8$, so $y = 3$. Check: $3(2) − 3 = 3$ ✓.",
           "ar": "عوّض: $2 + 2y = 8$، إذن $y = 3$. تحقّق: $3(2) − 3 = 3$ ✓.",
-          "es": "Sustituye: $2 + 2y = 8$, así que $y = 3$. Comprueba: $3(2) − 3 = 3$ ✓."
+          "es": "Sustituye: $2 + 2y = 8$, así que $y = 3$. Comprueba: $3(2) − 3 = 3$ ✓.",
+          "fr": "Remplacez : $2 + 2y = 8$, donc $y = 3$. Vérification : $3(2) − 3 = 3$ ✓."
         }
       ],
       "stepDiagram": true
@@ -391,17 +433,20 @@
       "wrong": {
         "en": "Stopping after finding $x$.",
         "ar": "التوقف بعد إيجاد $x$.",
-        "es": "Detenerse después de hallar $x$."
+        "es": "Detenerse después de hallar $x$.",
+        "fr": "S’arrêter après avoir trouvé $x$."
       },
       "right": {
         "en": "A solution needs a value for every unknown, checked in **both** equations.",
         "ar": "الحل يحتاج إلى قيمة لكل مجهول، مع التحقق في **المعادلتين** معاً.",
-        "es": "Una solución necesita un valor para cada incógnita, comprobado en **ambas** ecuaciones."
+        "es": "Una solución necesita un valor para cada incógnita, comprobado en **ambas** ecuaciones.",
+        "fr": "Une solution demande une valeur pour chaque inconnue, vérifiée dans **les deux** équations."
       },
       "why": {
         "en": "A pair that satisfies one equation may fail the other.",
         "ar": "قد يحقق زوج من القيم معادلة ويفشل في الأخرى.",
-        "es": "Un par que cumple una ecuación puede no cumplir la otra."
+        "es": "Un par que cumple una ecuación puede no cumplir la otra.",
+        "fr": "Un couple qui vérifie une équation peut ne pas vérifier l’autre."
       }
     },
     {
@@ -411,24 +456,28 @@
           "title": {
             "en": "Business",
             "ar": "الأعمال",
-            "es": "Negocios"
+            "es": "Negocios",
+            "fr": "Commerce"
           },
           "text": {
             "en": "The break-even point is where the cost line meets the revenue line.",
             "ar": "نقطة التعادل هي تقاطع مستقيم التكلفة مع مستقيم الإيراد.",
-            "es": "El punto de equilibrio está donde la recta de costos corta la recta de ingresos."
+            "es": "El punto de equilibrio está donde la recta de costos corta la recta de ingresos.",
+            "fr": "Le seuil de rentabilité est le point où la droite des coûts rencontre celle des recettes."
           }
         },
         {
           "title": {
             "en": "Chemistry",
             "ar": "الكيمياء",
-            "es": "Química"
+            "es": "Química",
+            "fr": "Chimie"
           },
           "text": {
             "en": "Balancing chemical equations leads to systems of linear equations.",
             "ar": "موازنة المعادلات الكيميائية تقود إلى أنظمة معادلات خطية.",
-            "es": "Ajustar ecuaciones químicas conduce a sistemas de ecuaciones lineales."
+            "es": "Ajustar ecuaciones químicas conduce a sistemas de ecuaciones lineales.",
+            "fr": "Équilibrer des équations chimiques conduit à des systèmes d’équations linéaires."
           }
         }
       ]
@@ -439,7 +488,8 @@
       "text": {
         "en": "Chapter 8 of the Chinese Nine Chapters on the Mathematical Art solves systems of linear equations with a method on a counting board that is essentially what we now call Gaussian elimination.",
         "ar": "يحل الفصل الثامن من الكتاب الصيني «الفصول التسعة في فن الرياضيات» أنظمة معادلات خطية بطريقة على لوح العدّ هي في جوهرها ما نسميه اليوم حذف غاوس.",
-        "es": "El capítulo 8 del texto chino Los nueve capítulos sobre el arte matemático resuelve sistemas de ecuaciones lineales con un método en un tablero de cálculo que es, en esencia, lo que hoy llamamos eliminación gaussiana."
+        "es": "El capítulo 8 del texto chino Los nueve capítulos sobre el arte matemático resuelve sistemas de ecuaciones lineales con un método en un tablero de cálculo que es, en esencia, lo que hoy llamamos eliminación gaussiana.",
+        "fr": "Le chapitre 8 des Neuf Chapitres sur l’art mathématique, un texte chinois, résout des systèmes d’équations linéaires sur une surface à calculer, par une méthode qui est pour l’essentiel ce que nous appelons l’élimination de Gauss."
       }
     },
     {
@@ -447,13 +497,15 @@
       "q": {
         "en": "A stall sells 8 tickets for 34 riyals. Adult tickets cost 5 and child tickets cost 3. How many child tickets were sold?",
         "ar": "باع كشك ٨ تذاكر مقابل ٣٤ ريالاً. سعر تذكرة البالغ ٥ وسعر تذكرة الطفل ٣. كم تذكرة طفل بيعت؟",
-        "es": "Un puesto vende 8 entradas por 34 riyales. Las de adulto cuestan 5 y las infantiles, 3. ¿Cuántas entradas infantiles se vendieron?"
+        "es": "Un puesto vende 8 entradas por 34 riyales. Las de adulto cuestan 5 y las infantiles, 3. ¿Cuántas entradas infantiles se vendieron?",
+        "fr": "Un guichet vend 8 billets pour 34 riyals. Un billet adulte coûte 5 et un billet enfant 3. Combien de billets enfant ont été vendus ?"
       },
       "answer": 3,
       "solution": {
         "en": "Eight adult tickets would cost 40. Each child ticket lowers that total by 2, so $6÷2=3$ child tickets.",
         "ar": "ثماني تذاكر للبالغين تكلف ٤٠. تخفض كل تذكرة طفل المجموع بمقدار ٢، لذا بيع $6÷2=3$ تذاكر أطفال.",
-        "es": "Ocho entradas de adulto costarían 40. Cada entrada infantil baja ese total en 2, así que hay $6÷2=3$ entradas infantiles."
+        "es": "Ocho entradas de adulto costarían 40. Cada entrada infantil baja ese total en 2, así que hay $6÷2=3$ entradas infantiles.",
+        "fr": "Huit billets adultes coûteraient 40. Chaque billet enfant fait baisser ce total de 2, donc $6÷2=3$ billets enfant."
       }
     },
     {
@@ -461,35 +513,41 @@
       "q": {
         "en": "How many solutions does $y = 2x + 1$, $y = 2x − 3$ have?",
         "ar": "كم حلاً للنظام $y = 2x + 1$ و $y = 2x − 3$؟",
-        "es": "¿Cuántas soluciones tiene $y = 2x + 1$, $y = 2x − 3$?"
+        "es": "¿Cuántas soluciones tiene $y = 2x + 1$, $y = 2x − 3$?",
+        "fr": "Combien de solutions a le système $y = 2x + 1$, $y = 2x − 3$ ?"
       },
       "options": [
         {
           "en": "None",
           "ar": "لا حل",
-          "es": "Ninguna"
+          "es": "Ninguna",
+          "fr": "Aucune"
         },
         {
           "en": "Exactly one",
           "ar": "حل واحد",
-          "es": "Exactamente una"
+          "es": "Exactamente una",
+          "fr": "Exactement une"
         },
         {
           "en": "Two",
           "ar": "حلان",
-          "es": "Dos"
+          "es": "Dos",
+          "fr": "Deux"
         },
         {
           "en": "Infinitely many",
           "ar": "عدد لا نهائي",
-          "es": "Infinitas"
+          "es": "Infinitas",
+          "fr": "Une infinité"
         }
       ],
       "answer": 0,
       "explain": {
         "en": "Both lines have slope 2 but different intercepts: they are parallel and never meet.",
         "ar": "للمستقيمين الميل نفسه ٢ ومقطعان مختلفان، فهما متوازيان لا يلتقيان.",
-        "es": "Ambas rectas tienen pendiente 2, pero distinta ordenada al origen: son paralelas y nunca se cortan."
+        "es": "Ambas rectas tienen pendiente 2, pero distinta ordenada al origen: son paralelas y nunca se cortan.",
+        "fr": "Les deux droites ont pour pente 2 mais des ordonnées à l’origine différentes : elles sont parallèles et ne se rencontrent jamais."
       }
     },
     {
@@ -497,14 +555,16 @@
       "q": {
         "en": "Solve $x + y = 10$, $x − y = 4$. What is $x$?",
         "ar": "حل النظام $x + y = 10$ و $x − y = 4$. ما قيمة $x$؟",
-        "es": "Resuelve $x + y = 10$, $x − y = 4$. ¿Cuánto vale $x$?"
+        "es": "Resuelve $x + y = 10$, $x − y = 4$. ¿Cuánto vale $x$?",
+        "fr": "Résolvez $x + y = 10$, $x − y = 4$. Combien vaut $x$ ?"
       },
       "answer": 7,
       "tol": 0,
       "solution": {
         "en": "Adding gives $2x = 14$, so $x = 7$ (and $y = 3$).",
         "ar": "بالجمع: $2x = 14$، إذن $x = 7$ (و $y = 3$).",
-        "es": "Al sumar se obtiene $2x = 14$, así que $x = 7$ (e $y = 3$)."
+        "es": "Al sumar se obtiene $2x = 14$, así que $x = 7$ (e $y = 3$).",
+        "fr": "L’addition donne $2x = 14$, donc $x = 7$ (et $y = 3$)."
       }
     },
     {
@@ -513,17 +573,20 @@
         {
           "en": "A solution satisfies every equation at once.",
           "ar": "الحل يحقق كل المعادلات في آن واحد.",
-          "es": "Una solución cumple todas las ecuaciones a la vez."
+          "es": "Una solución cumple todas las ecuaciones a la vez.",
+          "fr": "Une solution vérifie toutes les équations à la fois."
         },
         {
           "en": "Elimination adds or subtracts equations to cancel an unknown.",
           "ar": "الحذف يجمع المعادلات أو يطرحها لإلغاء مجهول.",
-          "es": "La eliminación suma o resta ecuaciones para cancelar una incógnita."
+          "es": "La eliminación suma o resta ecuaciones para cancelar una incógnita.",
+          "fr": "L’élimination additionne ou soustrait des équations pour supprimer une inconnue."
         },
         {
           "en": "Two lines: one, none or infinitely many intersection points.",
           "ar": "مستقيمان: نقطة تقاطع واحدة، أو لا شيء، أو عدد لا نهائي.",
-          "es": "Dos rectas: uno, ninguno o infinitos puntos de intersección."
+          "es": "Dos rectas: uno, ninguno o infinitos puntos de intersección.",
+          "fr": "Deux droites : un, aucun ou une infinité de points d’intersection."
         }
       ]
     }
@@ -535,7 +598,8 @@
       "note": {
         "en": "intersection of two lines",
         "ar": "تقاطع مستقيمين",
-        "es": "intersección de dos rectas"
+        "es": "intersección de dos rectas",
+        "fr": "intersection de deux droites"
       }
     },
     {
@@ -544,7 +608,8 @@
       "note": {
         "en": "the elimination method step by step",
         "ar": "طريقة الحذف خطوة بخطوة",
-        "es": "el método de eliminación paso a paso"
+        "es": "el método de eliminación paso a paso",
+        "fr": "la méthode par élimination pas à pas"
       }
     },
     {
@@ -553,7 +618,8 @@
       "note": {
         "en": "graphs and simple examples",
         "ar": "رسوم وأمثلة بسيطة",
-        "es": "gráficas y ejemplos sencillos"
+        "es": "gráficas y ejemplos sencillos",
+        "fr": "graphiques et exemples simples"
       }
     },
     {
@@ -562,13 +628,15 @@
       "note": {
         "en": "graph the functions yourself and move the sliders",
         "ar": "ارسم الدوال بنفسك وحرّك المؤشرات",
-        "es": "representa tú mismo las funciones y mueve los controles"
+        "es": "representa tú mismo las funciones y mueve los controles",
+        "fr": "tracez vous-même les fonctions et déplacez les curseurs"
       }
     }
   ],
   "definition": {
     "en": "A system asks us to satisfy several equations at once. With two variables, a solution is a pair $(x,y)$ that lies on every equation’s graph.",
     "ar": "نظام المعادلات يطلب قيماً تحقّق عدّة معادلات في الوقت نفسه. عند وجود متغيّرين، الحل زوج $(x,y)$ يقع على رسوم جميع المعادلات.",
-    "es": "Un sistema nos pide cumplir varias ecuaciones a la vez. Con dos variables, una solución es un par $(x,y)$ que está en la gráfica de todas las ecuaciones."
+    "es": "Un sistema nos pide cumplir varias ecuaciones a la vez. Con dos variables, una solución es un par $(x,y)$ que está en la gráfica de todas las ecuaciones.",
+    "fr": "Un système demande de vérifier plusieurs équations à la fois. Avec deux variables, une solution est un couple $(x,y)$ situé sur le graphique de chaque équation."
   }
 }

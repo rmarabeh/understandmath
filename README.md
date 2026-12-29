@@ -1,16 +1,20 @@
-# Understand Math · افهم الرياضيات · Entiende las Matemáticas
+# Understand Math · افهم الرياضيات · Entiende las Matemáticas · Comprendre les Mathématiques
 
-An interactive mathematics site with 104 lessons in English, Arabic and Spanish. Open `Understand_Math.html` with its sibling JavaScript and CSS files to use the site locally. The interactive site works without a server. Browser storage keeps quiz results, completed lessons, and written responses on the current device.
+An interactive mathematics site with 104 lessons in English, Arabic, Spanish and French. Open `Understand_Math.html` with its sibling JavaScript and CSS files to use the site locally. The interactive site works without a server. Browser storage keeps quiz results, completed lessons, and written responses on the current device.
 
 ## Edit a lesson
 
-Each file in `lessons/` holds one lesson. Edit the `en`, `ar` and `es` versions together. The build stops if one is missing. The `blocks` list controls what students see and in what order. In text, use dollar signs around mathematics, `[[a|b]]` for a fraction within mathematics, and paired asterisks for bold. Keep source references in the lesson file. The site collects them in one references catalogue.
+Each file in `lessons/` holds one lesson. Edit the `en`, `ar`, `es` and `fr` versions together. The build stops if one is missing. The `blocks` list controls what students see and in what order. In text, use dollar signs around mathematics, `[[a|b]]` for a fraction within mathematics, and paired asterisks for bold. Keep source references in the lesson file. The site collects them in one references catalogue.
 
 For a new lesson, add its slug to `lessons/order.json`. Give it a level and topic and list any prerequisites by their lesson slugs. Run `npm run build` and commit the updated `lesson-data.js` bundle with the edited lesson files. The bundle lets the interactive site open from disk.
 
 ### Spanish text
 
 The Spanish version uses neutral international Spanish and addresses the student as *tú*. Write decimals with a point and group five or more digits with a space (`10 000`). Keep `\sin` and `\gcd` in the source: the site shows them as sen and mcd.
+
+### French text
+
+The French version uses neutral standard French and addresses the student as *vous*. Write decimals with a point, as in the other languages, and use typographic apostrophes (’) and « guillemets ». Put a non-breaking space inside guillemets, before `:`, `;`, `?`, `!` and `%`, and between groups of three digits (`10 000`). Keep `\gcd` in the source: the site shows it as pgcd.
 
 ### Publication checklist
 
@@ -19,17 +23,17 @@ The Spanish version uses neutral international Spanish and addresses the student
 - Explain why the method works and include at least two worked examples.
 - Include a common mistake, an application, and a concise summary.
 - Provide at least three graded checks with explanations, plus an opportunity for written reasoning.
-- Verify the English, Arabic and Spanish wording, arithmetic, links and phone layout.
+- Verify the English, Arabic, Spanish and French wording, arithmetic, links and phone layout.
 
 The catalogue labels lessons with a short structure so a teacher can identify them. The pathways show prerequisites and recommended sequences across topics.
 
 ## Web build
 
-Run `npm run build` and publish the contents of `dist/` on a static host. The build includes the original entry point plus `index.html`, a lesson index, and full lesson pages at `en/lessons/<slug>.html`, `ar/lessons/<slug>.html` and `es/lessons/<slug>.html`. Each page has its own title and an introduction readable without JavaScript. Set `SITE_URL` to the public base URL when building the sitemap and absolute sharing image URLs.
+Run `npm run build` and publish the contents of `dist/` on a static host. The build includes the original entry point plus `index.html`, a lesson index, and full lesson pages at `en/lessons/<slug>.html`, `ar/lessons/<slug>.html`, `es/lessons/<slug>.html` and `fr/lessons/<slug>.html`. Each page has its own title and an introduction readable without JavaScript. Set `SITE_URL` to the public base URL when building the sitemap and absolute sharing image URLs.
 
 ## Checks
 
-Run `npm ci`, then `npx playwright install chromium` and `npm test`. The suite checks the generated lesson bundle, renders every lesson at desktop and phone widths in all three languages, validates answer records and internal lesson links, and exercises progress, quiz feedback and direct pages in Chromium.
+Run `npm ci`, then `npx playwright install chromium` and `npm test`. The suite checks the generated lesson bundle, renders every lesson at desktop and phone widths in all four languages, validates answer records and internal lesson links, and exercises progress, quiz feedback and direct pages in Chromium.
 
 Run `npm run check:links` with curl installed to check external URLs. A timeout, login challenge or rate-limit response needs a follow-up check.
 

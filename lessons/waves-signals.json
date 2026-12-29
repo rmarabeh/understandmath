@@ -14,28 +14,33 @@
   "title": {
     "en": "Waves and signals",
     "ar": "الموجات والإشارات",
-    "es": "Ondas y señales"
+    "es": "Ondas y señales",
+    "fr": "Ondes et signaux"
   },
   "question": {
     "en": "How can every sound, from a violin note to your voice, be built from simple sine waves?",
     "ar": "كيف يمكن بناء كل صوت، من نغمة الكمان إلى صوتك، من موجات جيبية بسيطة؟",
-    "es": "¿Cómo se puede construir cualquier sonido, desde la nota de un violín hasta tu voz, con simples ondas senoidales?"
+    "es": "¿Cómo se puede construir cualquier sonido, desde la nota de un violín hasta tu voz, con simples ondas senoidales?",
+    "fr": "Comment tout son, d’une note de violon à votre voix, peut-il être construit à partir de simples sinusoïdes ?"
   },
   "objectives": [
     {
       "en": "Describe a sine wave by its amplitude and frequency.",
       "ar": "وصف الموجة الجيبية بسعتها وترددها.",
-      "es": "Describir una onda senoidal por su amplitud y su frecuencia."
+      "es": "Describir una onda senoidal por su amplitud y su frecuencia.",
+      "fr": "Décrire une sinusoïde par son amplitude et sa fréquence."
     },
     {
       "en": "See how adding sine waves builds complex shapes.",
       "ar": "رؤية كيف يبني جمع الموجات الجيبية أشكالاً معقدة.",
-      "es": "Ver cómo sumar ondas senoidales construye formas complejas."
+      "es": "Ver cómo sumar ondas senoidales construye formas complejas.",
+      "fr": "Voir comment additionner des sinusoïdes construit des formes complexes."
     },
     {
       "en": "Understand the idea behind Fourier analysis and its uses.",
       "ar": "فهم الفكرة وراء تحليل فورييه واستخداماته.",
-      "es": "Entender la idea del análisis de Fourier y sus usos."
+      "es": "Entender la idea del análisis de Fourier y sus usos.",
+      "fr": "Comprendre l’idée de l’analyse de Fourier et ses usages."
     }
   ],
   "blocks": [
@@ -44,7 +49,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -52,12 +58,14 @@
       "title": {
         "en": "A note on a guitar",
         "ar": "نغمة على الغيتار",
-        "es": "Una nota en una guitarra"
+        "es": "Una nota en una guitarra",
+        "fr": "Une note de guitare"
       },
       "text": {
         "en": "Pluck a guitar string tuned to A. It vibrates 110 times a second, but it also vibrates in halves (220 times a second), in thirds (330) and so on, more quietly. Your ear hears all these pure tones together as one rich note. A tuning fork, by contrast, produces almost one pure tone.",
         "ar": "انقر وتر غيتار مضبوطاً على نغمة «لا». يهتز ١١٠ مرات في الثانية، لكنه يهتز أيضاً على شكل أنصاف (٢٢٠ مرة في الثانية) وأثلاث (٣٣٠) وهكذا، بشدة أقل. وتسمع أذنك كل هذه النغمات النقية معاً نغمةً واحدة غنية. أما الشوكة الرنانة فتنتج نغمة نقية واحدة تقريباً.",
-        "es": "Pulsa una cuerda de guitarra afinada en la. Vibra 110 veces por segundo, pero también vibra en mitades (220 veces por segundo), en tercios (330), etc., con menos volumen. El oído percibe todos estos tonos puros juntos como una sola nota rica. En cambio, un diapasón produce casi un único tono puro."
+        "es": "Pulsa una cuerda de guitarra afinada en la. Vibra 110 veces por segundo, pero también vibra en mitades (220 veces por segundo), en tercios (330), etc., con menos volumen. El oído percibe todos estos tonos puros juntos como una sola nota rica. En cambio, un diapasón produce casi un único tono puro.",
+        "fr": "Pincez une corde de guitare accordée en la. Elle vibre 110 fois par seconde, mais elle vibre aussi, moins fort, par moitiés (220 fois par seconde), par tiers (330), etc. Votre oreille entend tous ces sons purs ensemble comme une seule note riche. Un diapason, lui, produit un son presque pur."
       }
     },
     {
@@ -69,7 +77,8 @@
           "label": {
             "en": "Whole string",
             "ar": "الوتر كاملاً",
-            "es": "Cuerda entera"
+            "es": "Cuerda entera",
+            "fr": "Corde entière"
           },
           "value": "110 Hz"
         },
@@ -78,7 +87,8 @@
           "label": {
             "en": "String halves",
             "ar": "نصفا الوتر",
-            "es": "Mitades de la cuerda"
+            "es": "Mitades de la cuerda",
+            "fr": "Moitiés de corde"
           },
           "value": "220 Hz"
         },
@@ -87,7 +97,8 @@
           "label": {
             "en": "String thirds",
             "ar": "أثلاث الوتر",
-            "es": "Tercios de la cuerda"
+            "es": "Tercios de la cuerda",
+            "fr": "Tiers de corde"
           },
           "value": "330 Hz"
         }
@@ -95,7 +106,8 @@
       "caption": {
         "en": "Whole string (110 Hz), String halves (220 Hz), String thirds (330 Hz).",
         "ar": "الوتر كاملاً (110 Hz)، نصفا الوتر (220 Hz)، أثلاث الوتر (330 Hz).",
-        "es": "Cuerda entera (110 Hz), Mitades de la cuerda (220 Hz), Tercios de la cuerda (330 Hz)."
+        "es": "Cuerda entera (110 Hz), Mitades de la cuerda (220 Hz), Tercios de la cuerda (330 Hz).",
+        "fr": "Corde entière (110 Hz), moitiés de corde (220 Hz), tiers de corde (330 Hz)."
       }
     },
     {
@@ -123,7 +135,8 @@
       "caption": {
         "en": "The guitar note's ingredients: one loud fundamental and quieter harmonics.",
         "ar": "مكوّنات نغمة الغيتار: نغمة أساسية عالية وتوافقيات أهدأ.",
-        "es": "Los ingredientes de la nota de guitarra: una fundamental fuerte y armónicos más suaves."
+        "es": "Los ingredientes de la nota de guitarra: una fundamental fuerte y armónicos más suaves.",
+        "fr": "Les ingrédients de la note de guitare : une fondamentale forte et des harmoniques plus faibles."
       }
     },
     {
@@ -132,17 +145,20 @@
         {
           "en": "Component",
           "ar": "المكوّن",
-          "es": "Componente"
+          "es": "Componente",
+          "fr": "Composante"
         },
         {
           "en": "Frequency (Hz)",
           "ar": "التردد (هرتز)",
-          "es": "Frecuencia (Hz)"
+          "es": "Frecuencia (Hz)",
+          "fr": "Fréquence (Hz)"
         },
         {
           "en": "Relative loudness",
           "ar": "الشدة النسبية",
-          "es": "Volumen relativo"
+          "es": "Volumen relativo",
+          "fr": "Intensité relative"
         }
       ],
       "rows": [
@@ -150,7 +166,8 @@
           {
             "en": "fundamental",
             "ar": "النغمة الأساسية",
-            "es": "fundamental"
+            "es": "fundamental",
+            "fr": "fondamental"
           },
           "110",
           "1"
@@ -159,7 +176,8 @@
           {
             "en": "2nd harmonic",
             "ar": "التوافقية الثانية",
-            "es": "2.º armónico"
+            "es": "2.º armónico",
+            "fr": "2e harmonique"
           },
           "220",
           "0.5"
@@ -168,7 +186,8 @@
           {
             "en": "3rd harmonic",
             "ar": "التوافقية الثالثة",
-            "es": "3.er armónico"
+            "es": "3.er armónico",
+            "fr": "3e harmonique"
           },
           "330",
           "0.33"
@@ -177,7 +196,8 @@
           {
             "en": "4th harmonic",
             "ar": "التوافقية الرابعة",
-            "es": "4.º armónico"
+            "es": "4.º armónico",
+            "fr": "4e harmonique"
           },
           "440",
           "0.25"
@@ -186,7 +206,8 @@
       "caption": {
         "en": "The mix of harmonics is why a guitar and a piano playing the same note sound different.",
         "ar": "مزيج التوافقيات هو سبب اختلاف صوت الغيتار والبيانو عند عزف النغمة نفسها.",
-        "es": "Por la mezcla de armónicos suenan distinto una guitarra y un piano que tocan la misma nota."
+        "es": "Por la mezcla de armónicos suenan distinto una guitarra y un piano que tocan la misma nota.",
+        "fr": "C’est le mélange d’harmoniques qui fait qu’une guitare et un piano jouant la même note sonnent différemment."
       }
     },
     {
@@ -194,7 +215,8 @@
       "text": {
         "en": "Each component is a sine wave $A\\sin(2πft)$ with an **amplitude** $A$ (loudness) and a **frequency** $f$ (pitch). Adding them gives the actual shape of the sound wave. The surprising fact, discovered by Joseph Fourier, is that **any** repeating signal can be built this way.",
         "ar": "كل مكوّن موجة جيبية $A\\sin(2πft)$ لها **سعة** $A$ (الشدة) و**تردد** $f$ (حدة الصوت). وجمعها يعطي الشكل الفعلي لموجة الصوت. والحقيقة المدهشة التي اكتشفها جوزيف فورييه هي أن **أي** إشارة دورية يمكن بناؤها بهذه الطريقة.",
-        "es": "Cada componente es una onda senoidal $A\\sin(2πft)$ con una **amplitud** $A$ (volumen) y una **frecuencia** $f$ (altura del sonido). Al sumarlas se obtiene la forma real de la onda sonora. El hecho sorprendente, descubierto por Joseph Fourier, es que **cualquier** señal que se repite puede construirse así."
+        "es": "Cada componente es una onda senoidal $A\\sin(2πft)$ con una **amplitud** $A$ (volumen) y una **frecuencia** $f$ (altura del sonido). Al sumarlas se obtiene la forma real de la onda sonora. El hecho sorprendente, descubierto por Joseph Fourier, es que **cualquier** señal que se repite puede construirse así.",
+        "fr": "Chaque composante est une sinusoïde $A\\sin(2πft)$ d’**amplitude** $A$ (l’intensité) et de **fréquence** $f$ (la hauteur). Leur somme donne la forme réelle de l’onde sonore. Le fait surprenant, découvert par Joseph Fourier, est que **tout** signal périodique peut être construit ainsi."
       }
     },
     {
@@ -206,7 +228,8 @@
       "text": {
         "en": "A **sine wave** is $y = A\\sin(2πft)$. Its **period** is $T = [[1|f]]$. **Fourier's idea**: a periodic signal equals a sum of sine and cosine waves whose frequencies are whole-number multiples of the basic frequency.",
         "ar": "**الموجة الجيبية** هي $y = A\\sin(2πft)$، و**دورها** $T = [[1|f]]$. و**فكرة فورييه**: الإشارة الدورية تساوي مجموع موجات جيب وجيب تمام تردداتها مضاعفات صحيحة للتردد الأساسي.",
-        "es": "Una **onda senoidal** es $y = A\\sin(2πft)$. Su **periodo** es $T = [[1|f]]$. **La idea de Fourier**: una señal periódica es igual a una suma de ondas de seno y coseno cuyas frecuencias son múltiplos enteros de la frecuencia básica."
+        "es": "Una **onda senoidal** es $y = A\\sin(2πft)$. Su **periodo** es $T = [[1|f]]$. **La idea de Fourier**: una señal periódica es igual a una suma de ondas de seno y coseno cuyas frecuencias son múltiplos enteros de la frecuencia básica.",
+        "fr": "Une **sinusoïde** a pour équation $y = A\\sin(2πft)$. Sa **période** est $T = [[1|f]]$. **L’idée de Fourier** : un signal périodique est une somme de sinus et de cosinus dont les fréquences sont des multiples entiers de la fréquence de base."
       }
     },
     {
@@ -240,7 +263,8 @@
           "label": {
             "en": "sum",
             "ar": "المجموع",
-            "es": "suma"
+            "es": "suma",
+            "fr": "somme"
           },
           "lx": 7.4
         }
@@ -248,7 +272,8 @@
       "caption": {
         "en": "Complicated signals are sums of simple waves: a slow wave plus a faster, smaller one gives the blue shape.",
         "ar": "الإشارات المعقدة مجاميع لموجات بسيطة: موجة بطيئة مع أخرى أسرع وأصغر تعطي الشكل الأزرق.",
-        "es": "Las señales complicadas son sumas de ondas simples: una onda lenta más otra menor y más rápida da la forma azul."
+        "es": "Las señales complicadas son sumas de ondas simples: una onda lenta más otra menor y más rápida da la forma azul.",
+        "fr": "Les signaux compliqués sont des sommes d’ondes simples : une onde lente plus une onde plus rapide et plus petite donnent la forme bleue."
       }
     },
     {
@@ -256,7 +281,8 @@
       "tex": {
         "en": "square wave = [[4|π]] (sin x + [[1|3]] sin 3x + [[1|5]] sin 5x + [[1|7]] sin 7x + ⋯)",
         "ar": "square wave = [[4|π]] (sin x + [[1|3]] sin 3x + [[1|5]] sin 5x + [[1|7]] sin 7x + ⋯)",
-        "es": "onda cuadrada = [[4|π]] (sen x + [[1|3]] sen 3x + [[1|5]] sen 5x + [[1|7]] sen 7x + ⋯)"
+        "es": "onda cuadrada = [[4|π]] (sen x + [[1|3]] sen 3x + [[1|5]] sen 5x + [[1|7]] sen 7x + ⋯)",
+        "fr": "onde carrée = [[4|π]] (sin x + [[1|3]] sin 3x + [[1|5]] sin 5x + [[1|7]] sin 7x + ⋯)"
       }
     },
     {
@@ -264,7 +290,8 @@
       "text": {
         "en": "Each sine wave is like the shadow of a point going round a circle. Adding waves is like stacking circles, each turning faster than the last. With enough circles of the right sizes, the tip can trace any repeating shape, even a square wave with sharp corners.",
         "ar": "كل موجة جيبية تشبه ظل نقطة تدور على دائرة. وجمع الموجات يشبه تكديس دوائر، كل منها تدور أسرع من التي قبلها. ومع عدد كافٍ من الدوائر بالأحجام المناسبة يستطيع الطرف أن يرسم أي شكل دوري، حتى موجة مربعة ذات زوايا حادة.",
-        "es": "Cada onda senoidal es como la sombra de un punto que da vueltas en una circunferencia. Sumar ondas es como apilar circunferencias, cada una girando más rápido que la anterior. Con suficientes circunferencias de los tamaños adecuados, la punta puede trazar cualquier forma que se repita, incluso una onda cuadrada con esquinas marcadas."
+        "es": "Cada onda senoidal es como la sombra de un punto que da vueltas en una circunferencia. Sumar ondas es como apilar circunferencias, cada una girando más rápido que la anterior. Con suficientes circunferencias de los tamaños adecuados, la punta puede trazar cualquier forma que se repita, incluso una onda cuadrada con esquinas marcadas.",
+        "fr": "Chaque sinusoïde est comme l’ombre d’un point qui parcourt un cercle. Additionner des ondes revient à empiler des cercles, chacun tournant plus vite que le précédent. Avec assez de cercles de la bonne taille, la pointe peut tracer n’importe quelle forme périodique, même une onde carrée aux angles vifs."
       }
     },
     {
@@ -272,23 +299,27 @@
       "title": {
         "en": "Pitch and period",
         "ar": "حدة الصوت والدور",
-        "es": "Altura del sonido y periodo"
+        "es": "Altura del sonido y periodo",
+        "fr": "Hauteur et période"
       },
       "steps": [
         {
           "en": "The note A above middle C has frequency 440 Hz.",
           "ar": "النغمة «لا» فوق «دو» الوسطى ترددها ٤٤٠ هرتز.",
-          "es": "La nota la que está por encima del do central tiene una frecuencia de 440 Hz."
+          "es": "La nota la que está por encima del do central tiene una frecuencia de 440 Hz.",
+          "fr": "Le la au-dessus du do central a une fréquence de 440 Hz."
         },
         {
           "en": "Its period is $[[1|440]] ≈ 0.00227$ s: the wave repeats every 2.27 milliseconds.",
           "ar": "دورها $[[1|440]] ≈ 0.00227$ ثانية: تتكرر الموجة كل ٢٫٢٧ ملّي ثانية.",
-          "es": "Su periodo es $[[1|440]] ≈ 0.00227$ s: la onda se repite cada 2.27 milisegundos."
+          "es": "Su periodo es $[[1|440]] ≈ 0.00227$ s: la onda se repite cada 2.27 milisegundos.",
+          "fr": "Sa période est $[[1|440]] ≈ 0.00227$ s : l’onde se répète toutes les 2.27 millisecondes."
         },
         {
           "en": "One octave higher doubles the frequency to 880 Hz and halves the period.",
           "ar": "الأوكتاف الأعلى يضاعف التردد إلى ٨٨٠ هرتز وينصّف الدور.",
-          "es": "Una octava más arriba duplica la frecuencia a 880 Hz y reduce el periodo a la mitad."
+          "es": "Una octava más arriba duplica la frecuencia a 880 Hz y reduce el periodo a la mitad.",
+          "fr": "Une octave plus haut, la fréquence double (880 Hz) et la période est divisée par deux."
         }
       ],
       "stepDiagram": true
@@ -298,17 +329,20 @@
       "wrong": {
         "en": "A bigger amplitude means a higher note.",
         "ar": "السعة الأكبر تعني نغمة أعلى.",
-        "es": "Una amplitud mayor significa una nota más aguda."
+        "es": "Una amplitud mayor significa una nota más aguda.",
+        "fr": "Une plus grande amplitude donne une note plus aiguë."
       },
       "right": {
         "en": "Amplitude is loudness; frequency is pitch.",
         "ar": "السعة هي الشدة، والتردد هو حدة الصوت.",
-        "es": "La amplitud es el volumen; la frecuencia es la altura del sonido."
+        "es": "La amplitud es el volumen; la frecuencia es la altura del sonido.",
+        "fr": "L’amplitude, c’est l’intensité ; la fréquence, c’est la hauteur."
       },
       "why": {
         "en": "Playing the same note louder makes the wave taller, not more frequent.",
         "ar": "عزف النغمة نفسها بصوت أعلى يجعل الموجة أطول ارتفاعاً لا أكثر تكراراً.",
-        "es": "Tocar la misma nota más fuerte hace la onda más alta, no más frecuente."
+        "es": "Tocar la misma nota más fuerte hace la onda más alta, no más frecuente.",
+        "fr": "Jouer la même note plus fort rend l’onde plus haute, pas plus fréquente."
       }
     },
     {
@@ -318,36 +352,42 @@
           "title": {
             "en": "Music and audio",
             "ar": "الموسيقى والصوت",
-            "es": "Música y audio"
+            "es": "Música y audio",
+            "fr": "Musique et audio"
           },
           "text": {
             "en": "MP3 and similar formats split sound into frequencies and drop the ones we cannot hear.",
             "ar": "صيغ مثل MP3 تقسم الصوت إلى ترددات وتحذف التي لا نسمعها.",
-            "es": "El MP3 y otros formatos parecidos dividen el sonido en frecuencias y descartan las que no podemos oír."
+            "es": "El MP3 y otros formatos parecidos dividen el sonido en frecuencias y descartan las que no podemos oír.",
+            "fr": "Le MP3 et les formats semblables décomposent le son en fréquences et suppriment celles que l’on n’entend pas."
           }
         },
         {
           "title": {
             "en": "Medical imaging",
             "ar": "التصوير الطبي",
-            "es": "Imágenes médicas"
+            "es": "Imágenes médicas",
+            "fr": "Imagerie médicale"
           },
           "text": {
             "en": "MRI scanners rebuild images from frequency data using Fourier transforms.",
             "ar": "أجهزة الرنين المغناطيسي تعيد بناء الصور من بيانات التردد باستخدام تحويلات فورييه.",
-            "es": "Los equipos de resonancia magnética reconstruyen imágenes a partir de datos de frecuencia con transformadas de Fourier."
+            "es": "Los equipos de resonancia magnética reconstruyen imágenes a partir de datos de frecuencia con transformadas de Fourier.",
+            "fr": "Les appareils d’IRM reconstruisent des images à partir de fréquences à l’aide de transformées de Fourier."
           }
         },
         {
           "title": {
             "en": "Communications",
             "ar": "الاتصالات",
-            "es": "Comunicaciones"
+            "es": "Comunicaciones",
+            "fr": "Communications"
           },
           "text": {
             "en": "Radio, Wi-Fi and phone networks send information on carefully separated frequencies.",
             "ar": "الراديو والواي فاي وشبكات الهاتف ترسل المعلومات على ترددات مفصولة بعناية.",
-            "es": "La radio, el wifi y las redes telefónicas envían información en frecuencias cuidadosamente separadas."
+            "es": "La radio, el wifi y las redes telefónicas envían información en frecuencias cuidadosamente separadas.",
+            "fr": "La radio, le Wi-Fi et les réseaux téléphoniques envoient l’information sur des fréquences soigneusement séparées."
           }
         }
       ]
@@ -358,7 +398,8 @@
       "text": {
         "en": "Joseph Fourier introduced these series in his work on heat flow, published in 1822 as The Analytical Theory of Heat. His claim that any function could be written as such a series was controversial and took decades of work by mathematicians such as Dirichlet and Riemann to make precise.",
         "ar": "قدّم جوزيف فورييه هذه المتسلسلات في عمله عن انتقال الحرارة، الذي نُشر عام ١٨٢٢ بعنوان «النظرية التحليلية للحرارة». وكان ادعاؤه بأن أي دالة يمكن كتابتها على صورة هذه المتسلسلة مثيراً للجدل، واحتاج إلى عقود من عمل رياضيين مثل ديريكليه وريمان لجعله دقيقاً.",
-        "es": "Joseph Fourier presentó estas series en su trabajo sobre el flujo de calor, publicado en 1822 como Teoría analítica del calor. Su afirmación de que cualquier función podía escribirse como una de esas series fue polémica, y precisarla exigió décadas de trabajo a matemáticos como Dirichlet y Riemann."
+        "es": "Joseph Fourier presentó estas series en su trabajo sobre el flujo de calor, publicado en 1822 como Teoría analítica del calor. Su afirmación de que cualquier función podía escribirse como una de esas series fue polémica, y precisarla exigió décadas de trabajo a matemáticos como Dirichlet y Riemann.",
+        "fr": "Joseph Fourier introduisit ces séries dans ses travaux sur la propagation de la chaleur, publiés en 1822 sous le titre Théorie analytique de la chaleur. Son affirmation que toute fonction peut s’écrire comme une telle série fut controversée ; il fallut des décennies de travail à des mathématiciens comme Dirichlet et Riemann pour la rendre précise."
       }
     },
     {
@@ -366,12 +407,14 @@
       "text": {
         "en": "Music and sound",
         "ar": "الموسيقى والصوت",
-        "es": "Música y sonido"
+        "es": "Música y sonido",
+        "fr": "Musique et son"
       },
       "searchText": {
         "en": "Notes are waves; octaves are doublings; chords are simple ratios.",
         "ar": "النغمات موجات، والأوكتافات مضاعفات، والتآلفات نسب بسيطة.",
-        "es": "Las notas son ondas; las octavas son duplicaciones; los acordes son razones sencillas."
+        "es": "Las notas son ondas; las octavas son duplicaciones; los acordes son razones sencillas.",
+        "fr": "Les notes sont des ondes ; les octaves, des doublements ; les accords, des rapports simples."
       }
     },
     {
@@ -379,7 +422,8 @@
       "text": {
         "en": "Press a guitar string halfway along its length and the note jumps up exactly one **octave**: half the length vibrates **twice as fast**. Musicians have used these simple ratios for thousands of years.",
         "ar": "اضغط وتر الغيتار عند منتصف طوله فترتفع النغمة **أوكتافاً** واحداً تماماً: نصف الطول يهتز **بضعف السرعة**. وقد استخدم الموسيقيون هذه النسب البسيطة منذ آلاف السنين.",
-        "es": "Pisa una cuerda de guitarra justo en la mitad de su longitud y la nota sube exactamente una **octava**: la mitad de la longitud vibra **el doble de rápido**. En la música se usan estas razones sencillas desde hace miles de años."
+        "es": "Pisa una cuerda de guitarra justo en la mitad de su longitud y la nota sube exactamente una **octava**: la mitad de la longitud vibra **el doble de rápido**. En la música se usan estas razones sencillas desde hace miles de años.",
+        "fr": "Appuyez sur une corde de guitare au milieu de sa longueur et la note monte d’exactement une **octave** : la moitié de la longueur vibre **deux fois plus vite**. Les musiciens utilisent ces rapports simples depuis des millénaires."
       }
     },
     {
@@ -392,7 +436,8 @@
           "label": {
             "en": "110 Hz",
             "ar": "110 Hz",
-            "es": "110 Hz"
+            "es": "110 Hz",
+            "fr": "110 Hz"
           }
         },
         {
@@ -401,7 +446,8 @@
           "label": {
             "en": "220 Hz",
             "ar": "220 Hz",
-            "es": "220 Hz"
+            "es": "220 Hz",
+            "fr": "220 Hz"
           }
         },
         {
@@ -410,14 +456,16 @@
           "label": {
             "en": "440 Hz",
             "ar": "440 Hz",
-            "es": "440 Hz"
+            "es": "440 Hz",
+            "fr": "440 Hz"
           }
         }
       ],
       "caption": {
         "en": "Halve the vibrating length, double the frequency: each row is one octave higher.",
         "ar": "نصّف الطول المهتز فيتضاعف التردد: كل صف أعلى بأوكتاف واحد.",
-        "es": "Reduce a la mitad la longitud que vibra y duplica la frecuencia: cada fila está una octava más arriba."
+        "es": "Reduce a la mitad la longitud que vibra y duplica la frecuencia: cada fila está una octava más arriba.",
+        "fr": "Divisez par deux la longueur vibrante, la fréquence double : chaque ligne est une octave plus haut."
       }
     },
     {
@@ -426,12 +474,14 @@
         {
           "en": "A pure tone is a sine wave; pitch is its frequency.",
           "ar": "النغمة النقية موجة جيبية، وحدّتها ترددها.",
-          "es": "Un tono puro es una onda senoidal; su altura es su frecuencia."
+          "es": "Un tono puro es una onda senoidal; su altura es su frecuencia.",
+          "fr": "Un son pur est une sinusoïde ; sa hauteur est sa fréquence."
         },
         {
           "en": "Octave = frequency × 2; a perfect fifth ≈ frequency × $[[3|2]]$.",
           "ar": "الأوكتاف = التردد × ٢، والخامسة التامة ≈ التردد × $[[3|2]]$.",
-          "es": "Octava = frecuencia × 2; una quinta justa ≈ frecuencia × $[[3|2]]$."
+          "es": "Octava = frecuencia × 2; una quinta justa ≈ frecuencia × $[[3|2]]$.",
+          "fr": "Octave = fréquence × 2 ; quinte juste ≈ fréquence × $[[3|2]]$."
         }
       ]
     },
@@ -440,18 +490,21 @@
       "title": {
         "en": "From A to the A above",
         "ar": "من «لا» إلى «لا» الأعلى",
-        "es": "Del la al la siguiente"
+        "es": "Del la al la siguiente",
+        "fr": "D’un la au la supérieur"
       },
       "steps": [
         {
           "en": "A = 440 Hz, so the next A is $2 × 440 = 880$ Hz.",
           "ar": "«لا» = ٤٤٠ هرتز، إذن «لا» التالية $2 × 440 = 880$ هرتز.",
-          "es": "La = 440 Hz, así que el siguiente la es $2 × 440 = 880$ Hz."
+          "es": "La = 440 Hz, así que el siguiente la es $2 × 440 = 880$ Hz.",
+          "fr": "La = 440 Hz, donc le la suivant est à $2 × 440 = 880$ Hz."
         },
         {
           "en": "A fifth above 440 Hz is about $440 × 1.5 = 660$ Hz (the note E).",
           "ar": "الخامسة فوق ٤٤٠ هرتز نحو $440 × 1.5 = 660$ هرتز (نغمة «مي»).",
-          "es": "Una quinta por encima de 440 Hz está a unos $440 × 1.5 = 660$ Hz (la nota mi)."
+          "es": "Una quinta por encima de 440 Hz está a unos $440 × 1.5 = 660$ Hz (la nota mi).",
+          "fr": "Une quinte au-dessus de 440 Hz est à environ $440 × 1.5 = 660$ Hz (la note mi)."
         }
       ],
       "stepDiagram": true
@@ -461,35 +514,41 @@
       "q": {
         "en": "A sound wave repeats 200 times per second. What is its period?",
         "ar": "موجة صوتية تتكرر ٢٠٠ مرة في الثانية. ما دورها؟",
-        "es": "Una onda sonora se repite 200 veces por segundo. ¿Cuál es su periodo?"
+        "es": "Una onda sonora se repite 200 veces por segundo. ¿Cuál es su periodo?",
+        "fr": "Une onde sonore se répète 200 fois par seconde. Quelle est sa période ?"
       },
       "options": [
         {
           "en": "0.005 s",
           "ar": "٠٫٠٠٥ ثانية",
-          "es": "0.005 s"
+          "es": "0.005 s",
+          "fr": "0.005 s"
         },
         {
           "en": "200 s",
           "ar": "٢٠٠ ثانية",
-          "es": "200 s"
+          "es": "200 s",
+          "fr": "200 s"
         },
         {
           "en": "0.05 s",
           "ar": "٠٫٠٥ ثانية",
-          "es": "0.05 s"
+          "es": "0.05 s",
+          "fr": "0.05 s"
         },
         {
           "en": "2 s",
           "ar": "٢ ثانية",
-          "es": "2 s"
+          "es": "2 s",
+          "fr": "2 s"
         }
       ],
       "answer": 0,
       "explain": {
         "en": "$T = [[1|f]] = [[1|200]] = 0.005$ s.",
         "ar": "$T = [[1|f]] = [[1|200]] = 0.005$ ثانية.",
-        "es": "$T = [[1|f]] = [[1|200]] = 0.005$ s."
+        "es": "$T = [[1|f]] = [[1|200]] = 0.005$ s.",
+        "fr": "$T = [[1|f]] = [[1|200]] = 0.005$ s."
       }
     },
     {
@@ -497,14 +556,16 @@
       "q": {
         "en": "A note has frequency 330 Hz. What is the frequency one octave higher?",
         "ar": "نغمة ترددها ٣٣٠ هرتز. ما التردد بعد أوكتاف واحد إلى الأعلى؟",
-        "es": "Una nota tiene una frecuencia de 330 Hz. ¿Cuál es la frecuencia una octava más arriba?"
+        "es": "Una nota tiene una frecuencia de 330 Hz. ¿Cuál es la frecuencia una octava más arriba?",
+        "fr": "Une note a une fréquence de 330 Hz. Quelle est la fréquence une octave plus haut ?"
       },
       "answer": 660,
       "tol": 0,
       "solution": {
         "en": "An octave doubles the frequency: $2 × 330 = 660$ Hz.",
         "ar": "الأوكتاف يضاعف التردد: $2 × 330 = 660$ هرتز.",
-        "es": "Una octava duplica la frecuencia: $2 × 330 = 660$ Hz."
+        "es": "Una octava duplica la frecuencia: $2 × 330 = 660$ Hz.",
+        "fr": "Une octave double la fréquence : $2 × 330 = 660$ Hz."
       }
     },
     {
@@ -512,14 +573,16 @@
       "q": {
         "en": "A signal repeats every quarter of a second. What is its frequency in Hz?",
         "ar": "تتكرر إشارة كل ربع ثانية. ما ترددها بالهرتز؟",
-        "es": "Una señal se repite cada cuarto de segundo. ¿Cuál es su frecuencia en Hz?"
+        "es": "Una señal se repite cada cuarto de segundo. ¿Cuál es su frecuencia en Hz?",
+        "fr": "Un signal se répète tous les quarts de seconde. Quelle est sa fréquence en Hz ?"
       },
       "answer": 4,
       "tol": 0,
       "solution": {
         "en": "Frequency is the reciprocal of the period, $1/0.25=4$.",
         "ar": "التردّد مقلوب الدور، $1/0.25=4$.",
-        "es": "La frecuencia es el recíproco del periodo, $1/0.25=4$."
+        "es": "La frecuencia es el recíproco del periodo, $1/0.25=4$.",
+        "fr": "La fréquence est l’inverse de la période, $1/0.25=4$."
       }
     },
     {
@@ -528,17 +591,20 @@
         {
           "en": "A sine wave has amplitude (loudness) and frequency (pitch).",
           "ar": "للموجة الجيبية سعة (شدة) وتردد (حدة).",
-          "es": "Una onda senoidal tiene amplitud (volumen) y frecuencia (altura)."
+          "es": "Una onda senoidal tiene amplitud (volumen) y frecuencia (altura).",
+          "fr": "Une sinusoïde a une amplitude (intensité) et une fréquence (hauteur)."
         },
         {
           "en": "Adding sine waves builds complex signals.",
           "ar": "جمع الموجات الجيبية يبني إشارات معقدة.",
-          "es": "Sumar ondas senoidales construye señales complejas."
+          "es": "Sumar ondas senoidales construye señales complejas.",
+          "fr": "Additionner des sinusoïdes construit des signaux complexes."
         },
         {
           "en": "Fourier analysis splits any repeating signal into sine waves; it powers audio, imaging and communications.",
           "ar": "تحليل فورييه يقسم أي إشارة دورية إلى موجات جيبية، وهو أساس الصوتيات والتصوير والاتصالات.",
-          "es": "El análisis de Fourier divide cualquier señal que se repite en ondas senoidales; es la base del audio, las imágenes y las comunicaciones."
+          "es": "El análisis de Fourier divide cualquier señal que se repite en ondas senoidales; es la base del audio, las imágenes y las comunicaciones.",
+          "fr": "L’analyse de Fourier décompose tout signal périodique en sinusoïdes ; elle est au cœur de l’audio, de l’imagerie et des communications."
         }
       ]
     }
@@ -550,7 +616,8 @@
       "note": {
         "en": "an interactive introduction to signals and Fourier analysis",
         "ar": "مدخل تفاعلي إلى الإشارات وتحليل فورييه",
-        "es": "una introducción interactiva a las señales y al análisis de Fourier"
+        "es": "una introducción interactiva a las señales y al análisis de Fourier",
+        "fr": "une introduction interactive aux signaux et à l’analyse de Fourier"
       }
     },
     {
@@ -559,7 +626,8 @@
       "note": {
         "en": "sine and cosine from the circle",
         "ar": "الجيب وجيب التمام من الدائرة",
-        "es": "seno y coseno a partir de la circunferencia"
+        "es": "seno y coseno a partir de la circunferencia",
+        "fr": "sinus et cosinus à partir du cercle"
       }
     },
     {
@@ -568,7 +636,8 @@
       "note": {
         "en": "build waves by adding harmonics (search \"Fourier\")",
         "ar": "ابنِ الموجات بجمع التوافقيات (ابحث عن \"Fourier\")",
-        "es": "construye ondas sumando armónicos (busca «Fourier»)"
+        "es": "construye ondas sumando armónicos (busca «Fourier»)",
+        "fr": "construire des ondes en ajoutant des harmoniques (chercher « Fourier »)"
       }
     },
     {
@@ -577,7 +646,8 @@
       "note": {
         "en": "visual videos on Fourier series",
         "ar": "فيديوهات بصرية عن متسلسلات فورييه",
-        "es": "videos visuales sobre series de Fourier"
+        "es": "videos visuales sobre series de Fourier",
+        "fr": "vidéos visuelles sur les séries de Fourier"
       }
     },
     {
@@ -586,13 +656,15 @@
       "note": {
         "en": "biography and the theory of heat",
         "ar": "السيرة ونظرية الحرارة",
-        "es": "biografía y la teoría del calor"
+        "es": "biografía y la teoría del calor",
+        "fr": "biographie et théorie de la chaleur"
       }
     }
   ],
   "definition": {
     "en": "A signal carries information through a quantity that changes. A wave is a disturbance that varies across space or time, often repeating in a pattern.",
     "ar": "الإشارة تحمل معلومات من خلال مقدار متغيّر. والموجة اضطراب يتغيّر في المكان أو الزمن، وغالباً يتكرّر بنمط منتظم.",
-    "es": "Una señal transporta información mediante una cantidad que cambia. Una onda es una perturbación que varía en el espacio o en el tiempo, a menudo con un patrón que se repite."
+    "es": "Una señal transporta información mediante una cantidad que cambia. Una onda es una perturbación que varía en el espacio o en el tiempo, a menudo con un patrón que se repite.",
+    "fr": "Un signal transporte de l’information par une grandeur qui varie. Une onde est une perturbation qui varie dans l’espace ou le temps, souvent selon un motif répété."
   }
 }

@@ -66,7 +66,7 @@ try {
 
   for (const width of [320, 390, 1280]) {
     await page.setViewportSize({width, height: 850});
-    for (const lang of ['en','ar','es']) {
+    for (const lang of ['en','ar','es','fr']) {
       await page.goto(`${origin}/Understand_Math.html?lang=${lang}#lesson/fractions`);
       await page.locator('article.lesson').waitFor();
       const summary = await page.evaluate(() => {
@@ -93,9 +93,9 @@ try {
           const questions = lesson.blocks.filter(block => block.t === 'num' || block.t === 'mcq');
           if (questions.length < 3) errors.push(`${lesson.slug}: fewer than three graded checks`);
           for (const question of questions) {
-            if (['en','ar','es'].some(code => !question.q[code]?.trim()) ||
-              (question.t === 'num' && (!Number.isFinite(question.answer) || !question.solution?.ar || !question.solution?.es)) ||
-              (question.t === 'mcq' && (!Number.isInteger(question.answer) || !question.options[question.answer] || !question.explain?.ar || !question.explain?.es))) {
+            if (['en','ar','es','fr'].some(code => !question.q[code]?.trim()) ||
+              (question.t === 'num' && (!Number.isFinite(question.answer) || !question.solution?.ar || !question.solution?.es || !question.solution?.fr)) ||
+              (question.t === 'mcq' && (!Number.isInteger(question.answer) || !question.options[question.answer] || !question.explain?.ar || !question.explain?.es || !question.explain?.fr))) {
               errors.push(`${lesson.slug}: invalid answer or translation`);
             }
             checked++;
@@ -110,15 +110,15 @@ try {
     }
   }
 
-  // Every translated string needs all three languages, and the interface keys must match.
+  // Every translated string needs all four languages, and the interface keys must match.
   await page.goto(`${origin}/Understand_Math.html?lang=es#home`);
   assert.deepEqual(await page.evaluate(() => {
-    const missing = Object.keys(I18N.en).filter(key => !I18N.es[key]), seen = new Set();
+    const missing = Object.keys(I18N.en).filter(key => !I18N.es[key] || !I18N.fr[key]), seen = new Set();
     const visit = (value, path) => {
       if (!value || typeof value !== 'object' || seen.has(value)) return;
       seen.add(value);
       if (typeof value.en === 'string' && typeof value.ar === 'string') {
-        if (!value.es?.trim()) missing.push(`${path}: ${value.en}`);
+        if (!value.es?.trim() || !value.fr?.trim()) missing.push(`${path}: ${value.en}`);
         return;
       }
       for (const key in value) visit(value[key], `${path}.${key}`);
@@ -132,7 +132,7 @@ try {
   for (const width of [320, 390, 1280]) {
     await page.setViewportSize({ width, height: 850 });
     await page.goto(`${origin}/Understand_Math.html?lang=en#lesson/trigonometric-functions`);
-    for (const [lang, dir, brand] of [['es', 'ltr', 'Entiende las Matemáticas'], ['ar', 'rtl', 'افهم الرياضيات'], ['en', 'ltr', 'Understand Math']]) {
+    for (const [lang, dir, brand] of [['es', 'ltr', 'Entiende las Matemáticas'], ['fr', 'ltr', 'Comprendre les Mathématiques'], ['ar', 'rtl', 'افهم الرياضيات'], ['en', 'ltr', 'Understand Math']]) {
       await page.locator('#lang').selectOption(lang);
       assert.equal(await page.locator('html').getAttribute('lang'), lang);
       assert.equal(await page.locator('html').getAttribute('dir'), dir);
@@ -144,7 +144,7 @@ try {
     }
   }
 
-  // Answers saved before Spanish was added must still match their questions.
+  // Answers saved before Spanish and French were added must still match their questions.
   assert.ok(await page.evaluate(() => {
     const block = LESSONS.flatMap(lesson => lesson.blocks).find(item => item.t === 'mcq' && item.options.some(option => option.es));
     const strip = ({ en, ar }) => ({ en, ar });
@@ -153,7 +153,8 @@ try {
   }));
 
   for (const [lang, bio] of [
-    ['ar', /جامعة شريف.*هارفارد/], ['en', /Sharif University.*Harvard/], ['es', /Universidad.*Sharif.*Harvard/]
+    ['ar', /جامعة شريف.*هارفارد/], ['en', /Sharif University.*Harvard/], ['es', /Universidad.*Sharif.*Harvard/],
+    ['fr', /université.*Sharif.*Harvard/i]
   ]) {
     await page.goto(`${origin}/Understand_Math.html?lang=${lang}#history`);
     const stories = page.locator('#history-stories .history-story');
@@ -161,7 +162,7 @@ try {
     assert.equal(await stories.locator('.evidence.documented').count(), 9);
     assert.equal(await stories.locator('.evidence.disputed').count(), 3);
     assert.equal(await stories.locator('.evidence.legend').count(), 3);
-    assert.ok(await page.evaluate(() => TIMELINE.every(entry => ['ar', 'en', 'es'].every(lang => entry.t[lang].length > 100))));
+    assert.ok(await page.evaluate(() => TIMELINE.every(entry => ['ar', 'en', 'es', 'fr'].every(lang => entry.t[lang].length > 100))));
     assert.ok((await page.locator('#historygrid .story p').allTextContents()).every(text => text.length > 100));
     const timelineEntry = page.locator('.tl-item').first();
     await timelineEntry.click();
@@ -200,7 +201,8 @@ try {
   for (const [lang, queries, resultName, heading] of [
     ['ar', ['اكتشف العدد', 'الدائرة'], 'اكتشف العدد π', 'الدائرة'],
     ['en', ['Discover π', 'Circles'], 'Discover π', 'Circles'],
-    ['es', ['Descubre π', 'Círculos', 'circulos'], 'Descubre π', 'Circunferencias y círculos']
+    ['es', ['Descubre π', 'Círculos', 'circulos'], 'Descubre π', 'Circunferencias y círculos'],
+    ['fr', ['Découvrez π', 'Cercles', 'decouvrez'], 'Découvrez π', 'Cercles et disques']
   ]) {
     await page.goto(`${origin}/Understand_Math.html?lang=${lang}#home`);
     for (const query of queries) {
@@ -237,7 +239,7 @@ try {
   await page.waitForURL(url => url.hash === '#lesson/probability');
   await page.locator('.lesson .labhost #probability').waitFor();
 
-  for (const lang of ['ar', 'en', 'es']) {
+  for (const lang of ['ar', 'en', 'es', 'fr']) {
     await page.goto(`${origin}/${lang}/lessons/dynamical-systems.html`);
     const history = page.locator('.box.hist').filter({ has: page.locator('.history-milestones') });
     assert.equal(await history.locator('.history-diagram').count(), 2);
@@ -246,7 +248,7 @@ try {
     assert.match(await history.locator('figcaption').last().innerText(), /1\.0001/);
   }
 
-  for (const lang of ['ar', 'en', 'es']) {
+  for (const lang of ['ar', 'en', 'es', 'fr']) {
     await page.goto(`${origin}/${lang}/lessons/linear-equations.html`);
     assert.equal(await page.locator('.lesson-definition').count(), 1);
     assert.match(await page.locator('.lesson svg[aria-label]').allTextContents().then(parts => parts.join(' ')), /2x/);
@@ -291,7 +293,8 @@ try {
   for (const [lang, width, title] of [
     ['ar', 390, 'العد والقيمة المنزلية'],
     ['en', 1280, 'Counting and place value'],
-    ['es', 390, 'Conteo y valor posicional']
+    ['es', 390, 'Conteo y valor posicional'],
+    ['fr', 390, 'Numération et valeur de position']
   ]) {
     await page.setViewportSize({width, height: 850});
     await page.goto(`${origin}/Understand_Math.html?lang=${lang}#topics`);
@@ -334,7 +337,7 @@ try {
     await page.waitForFunction(y => Math.abs(scrollY - y) <= 2, catalogueScroll);
   }
 
-  for (const lang of ['ar', 'en', 'es']) {
+  for (const lang of ['ar', 'en', 'es', 'fr']) {
     await page.setViewportSize({width: 320, height: 850});
     for (const [slug, type, values] of [
       ['unit-conversion', 'cat', ['length', 'mass', 'volume', 'time', 'data', 'currency', 'temp']],
@@ -386,7 +389,7 @@ try {
     assert.equal(await examples.locator('figure svg[role="img"]').count(), figures);
   }
 
-  for (const lang of ['ar', 'en', 'es']) {
+  for (const lang of ['ar', 'en', 'es', 'fr']) {
     await page.goto(`${origin}/${lang}/lessons/matrices.html`);
     const matrix = page.locator('.eqblock .math-matrix').first();
     const rows = await matrix.locator('.matrix-row').evaluateAll(rows =>
@@ -472,7 +475,9 @@ try {
   await staticPage.locator('[data-static-lesson] h1').waitFor();
   await staticPage.goto(`${origin}/es/lessons/chain-rule.html`);
   assert.match(await staticPage.title(), /La regla de la cadena \| Entiende las Matemáticas/);
-  assert.deepEqual(await staticPage.locator('link[hreflang]').evaluateAll(links => links.map(link => link.hreflang)), ['en', 'ar']);
+  assert.deepEqual(await staticPage.locator('link[hreflang]').evaluateAll(links => links.map(link => link.hreflang)), ['en', 'ar', 'fr']);
+  await staticPage.goto(`${origin}/fr/lessons/chain-rule.html`);
+  assert.match(await staticPage.title(), /La règle de la chaîne \| Comprendre les Mathématiques/);
   assert.deepEqual(errors, []);
 } finally {
   await browser.close();

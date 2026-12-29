@@ -12,28 +12,33 @@
   "title": {
     "en": "Counting and combinatorics",
     "ar": "العد والتوافيق",
-    "es": "Conteo y combinatoria"
+    "es": "Conteo y combinatoria",
+    "fr": "Dénombrement et combinatoire"
   },
   "question": {
     "en": "How many four-digit PINs can you make if each position allows every digit from 0 to 9?",
     "ar": "كم رمزًا من أربع خانات يمكن تكوينه إذا كانت كل خانة تقبل أي رقم من ٠ إلى ٩؟",
-    "es": "¿Cuántos PIN de cuatro cifras puedes formar si cada posición admite cualquier cifra del 0 al 9?"
+    "es": "¿Cuántos PIN de cuatro cifras puedes formar si cada posición admite cualquier cifra del 0 al 9?",
+    "fr": "Combien de codes PIN à quatre chiffres peut-on former si chaque position accepte tous les chiffres de 0 à 9 ?"
   },
   "objectives": [
     {
       "en": "Use the multiplication principle.",
       "ar": "استخدام مبدأ الضرب.",
-      "es": "Usar el principio de multiplicación."
+      "es": "Usar el principio de multiplicación.",
+      "fr": "Utiliser le principe multiplicatif."
     },
     {
       "en": "Count arrangements (permutations) and selections (combinations).",
       "ar": "عدّ الترتيبات (التباديل) والاختيارات (التوافيق).",
-      "es": "Contar ordenaciones (permutaciones) y selecciones (combinaciones)."
+      "es": "Contar ordenaciones (permutaciones) y selecciones (combinaciones).",
+      "fr": "Compter des arrangements ordonnés (permutations) et des choix (combinaisons)."
     },
     {
       "en": "Decide whether order matters.",
       "ar": "تحديد ما إذا كان الترتيب مهماً.",
-      "es": "Decidir si el orden importa."
+      "es": "Decidir si el orden importa.",
+      "fr": "Décider si l’ordre compte."
     }
   ],
   "blocks": [
@@ -42,7 +47,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -50,12 +56,14 @@
       "title": {
         "en": "How safe is your PIN?",
         "ar": "ما مدى أمان رمزك السري؟",
-        "es": "¿Es seguro tu PIN?"
+        "es": "¿Es seguro tu PIN?",
+        "fr": "Votre code PIN est-il sûr ?"
       },
       "text": {
         "en": "A phone lock uses a code of digits 0–9. A thief tries one code per second. How long could it take to try every possible code?",
         "ar": "يستخدم قفل الهاتف رمزاً من الأرقام ٠–٩. يجرّب لص رمزاً واحداً كل ثانية. كم قد يستغرق تجريب كل الرموز الممكنة؟",
-        "es": "El bloqueo de un teléfono usa un código con cifras del 0 al 9. Un ladrón prueba un código por segundo. ¿Cuánto podría tardar en probar todos los códigos posibles?"
+        "es": "El bloqueo de un teléfono usa un código con cifras del 0 al 9. Un ladrón prueba un código por segundo. ¿Cuánto podría tardar en probar todos los códigos posibles?",
+        "fr": "Le verrou d’un téléphone utilise un code de chiffres de 0 à 9. Un voleur essaie un code par seconde. Combien de temps lui faudrait-il pour essayer tous les codes possibles ?"
       }
     },
     {
@@ -67,7 +75,8 @@
           "label": {
             "en": "Choices per position",
             "ar": "خيارات في كل خانة",
-            "es": "Opciones por posición"
+            "es": "Opciones por posición",
+            "fr": "Choix par position"
           },
           "value": "0–9"
         },
@@ -76,7 +85,8 @@
           "label": {
             "en": "Positions in the PIN",
             "ar": "خانات الرمز",
-            "es": "Posiciones del PIN"
+            "es": "Posiciones del PIN",
+            "fr": "Positions du code PIN"
           },
           "value": "4"
         },
@@ -85,7 +95,8 @@
           "label": {
             "en": "One try per second",
             "ar": "محاولة كل ثانية",
-            "es": "Un intento por segundo"
+            "es": "Un intento por segundo",
+            "fr": "Un essai par seconde"
           },
           "value": ""
         }
@@ -93,7 +104,8 @@
       "caption": {
         "en": "Choices per position (0–9), Positions in the PIN (4), One try per second.",
         "ar": "خيارات في كل خانة (0–9)، خانات الرمز (4)، محاولة كل ثانية.",
-        "es": "Opciones por posición (0–9), Posiciones del PIN (4), Un intento por segundo."
+        "es": "Opciones por posición (0–9), Posiciones del PIN (4), Un intento por segundo.",
+        "fr": "Choix par position (0–9), positions du code PIN (4), un essai par seconde."
       }
     },
     {
@@ -105,7 +117,8 @@
           "label": {
             "en": "shirts",
             "ar": "القمصان",
-            "es": "camisas"
+            "es": "camisas",
+            "fr": "chemises"
           },
           "value": 3
         },
@@ -113,7 +126,8 @@
           "label": {
             "en": "trousers",
             "ar": "السراويل",
-            "es": "pantalones"
+            "es": "pantalones",
+            "fr": "pantalons"
           },
           "value": 4
         },
@@ -121,7 +135,8 @@
           "label": {
             "en": "outfits = 3 × 4",
             "ar": "الأطقم = ٣ × ٤",
-            "es": "conjuntos = 3 × 4"
+            "es": "conjuntos = 3 × 4",
+            "fr": "tenues = 3 × 4"
           },
           "value": 12,
           "color": "#e11d48"
@@ -130,7 +145,8 @@
       "caption": {
         "en": "Independent choices multiply.",
         "ar": "الاختيارات المستقلة تُضرب.",
-        "es": "Las opciones independientes se multiplican."
+        "es": "Las opciones independientes se multiplican.",
+        "fr": "Les choix indépendants se multiplient."
       }
     },
     {
@@ -139,17 +155,20 @@
         {
           "en": "Code length",
           "ar": "طول الرمز",
-          "es": "Longitud del código"
+          "es": "Longitud del código",
+          "fr": "Longueur du code"
         },
         {
           "en": "Possible codes",
           "ar": "الرموز الممكنة",
-          "es": "Códigos posibles"
+          "es": "Códigos posibles",
+          "fr": "Codes possibles"
         },
         {
           "en": "Time at 1 per second",
           "ar": "الزمن بمعدل رمز في الثانية",
-          "es": "Tiempo a 1 por segundo"
+          "es": "Tiempo a 1 por segundo",
+          "fr": "Durée à 1 par seconde"
         }
       ],
       "rows": [
@@ -159,7 +178,8 @@
           {
             "en": "about 2.8 hours",
             "ar": "نحو ٢٫٨ ساعة",
-            "es": "unas 2.8 horas"
+            "es": "unas 2.8 horas",
+            "fr": "environ 2.8 heures"
           }
         ],
         [
@@ -168,7 +188,8 @@
           {
             "en": "about 11.6 days",
             "ar": "نحو ١١٫٦ يوماً",
-            "es": "unos 11.6 días"
+            "es": "unos 11.6 días",
+            "fr": "environ 11.6 jours"
           }
         ],
         [
@@ -177,14 +198,16 @@
           {
             "en": "about 3.2 years",
             "ar": "نحو ٣٫٢ سنوات",
-            "es": "unos 3.2 años"
+            "es": "unos 3.2 años",
+            "fr": "environ 3.2 ans"
           }
         ]
       ],
       "caption": {
         "en": "Each extra digit multiplies the possibilities by 10.",
         "ar": "كل رقم إضافي يضرب عدد الاحتمالات في ١٠.",
-        "es": "Cada cifra adicional multiplica por 10 las posibilidades."
+        "es": "Cada cifra adicional multiplica por 10 las posibilidades.",
+        "fr": "Chaque chiffre de plus multiplie les possibilités par 10."
       }
     },
     {
@@ -192,7 +215,8 @@
       "text": {
         "en": "Each position has 10 independent choices, so the counts **multiply**: $10 × 10 × 10 × 10$. This multiplication principle is the heart of counting. It explains why longer passwords are so much safer and lets us count outfits, teams and lottery tickets without listing them.",
         "ar": "لكل خانة ١٠ اختيارات مستقلة، لذا تُ**ضرب** الأعداد: $10 × 10 × 10 × 10$. ومبدأ الضرب هذا هو قلب علم العدّ. وهو يفسّر لماذا تكون كلمات المرور الأطول أكثر أماناً بكثير، ويمكّننا من عدّ الأطقم والفرق وتذاكر اليانصيب دون سردها.",
-        "es": "Cada posición tiene 10 opciones independientes, así que las cantidades se **multiplican**: $10 × 10 × 10 × 10$. Este principio de multiplicación es el corazón del conteo. Explica por qué las contraseñas largas son mucho más seguras y nos permite contar conjuntos de ropa, equipos y boletos de lotería sin enumerarlos."
+        "es": "Cada posición tiene 10 opciones independientes, así que las cantidades se **multiplican**: $10 × 10 × 10 × 10$. Este principio de multiplicación es el corazón del conteo. Explica por qué las contraseñas largas son mucho más seguras y nos permite contar conjuntos de ropa, equipos y boletos de lotería sin enumerarlos.",
+        "fr": "Chaque position a 10 choix indépendants, donc les nombres se **multiplient** : $10 × 10 × 10 × 10$. Ce principe multiplicatif est au cœur du dénombrement. Il explique pourquoi les mots de passe longs sont bien plus sûrs, et permet de compter des tenues, des équipes et des billets de loterie sans en dresser la liste."
       }
     },
     {
@@ -200,7 +224,8 @@
       "text": {
         "en": "Choices multiply",
         "ar": "الاختيارات تتضاعف",
-        "es": "Las opciones se multiplican"
+        "es": "Las opciones se multiplican",
+        "fr": "Les choix se multiplient"
       }
     },
     {
@@ -208,7 +233,8 @@
       "text": {
         "en": "With 3 shirts and 4 trousers you have $3 × 4 = 12$ outfits: each shirt pairs with each pair of trousers. A 4-digit PIN has $10 × 10 × 10 × 10 = 10\\,000$ possibilities. Counting by multiplying is far faster than listing.",
         "ar": "إذا كان لديك ٣ قمصان و٤ سراويل فلديك $3 × 4 = 12$ طقماً: كل قميص يتوافق مع كل سروال. ورمز PIN من ٤ أرقام له $10 × 10 × 10 × 10 = 10\\,000$ احتمال. العدّ بالضرب أسرع بكثير من السرد.",
-        "es": "Con 3 camisas y 4 pantalones tienes $3 × 4 = 12$ conjuntos: cada camisa combina con cada pantalón. Un PIN de 4 cifras tiene $10 × 10 × 10 × 10 = 10\\,000$ posibilidades. Contar multiplicando es mucho más rápido que hacer una lista."
+        "es": "Con 3 camisas y 4 pantalones tienes $3 × 4 = 12$ conjuntos: cada camisa combina con cada pantalón. Un PIN de 4 cifras tiene $10 × 10 × 10 × 10 = 10\\,000$ posibilidades. Contar multiplicando es mucho más rápido que hacer una lista.",
+        "fr": "Avec 3 chemises et 4 pantalons, vous avez $3 × 4 = 12$ tenues : chaque chemise va avec chaque pantalon. Un code PIN à 4 chiffres a $10 × 10 × 10 × 10 = 10\\,000$ possibilités. Multiplier est bien plus rapide que dresser une liste."
       }
     },
     {
@@ -216,7 +242,8 @@
       "text": {
         "en": "**Multiplication principle**: if a task has stages with $m$ and $n$ choices, there are $m × n$ ways. **Permutations** (order matters): $n!$ ways to arrange $n$ items. **Combinations** (order does not matter): $C(n, k) = [[n!|k!(n − k)!]]$ ways to choose $k$ from $n$.",
         "ar": "**مبدأ الضرب**: إذا كانت للمهمة مراحل فيها $m$ و $n$ من الاختيارات، فهناك $m × n$ طريقة. **التباديل** (الترتيب مهم): $n!$ طريقة لترتيب $n$ من العناصر. **التوافيق** (الترتيب غير مهم): $C(n, k) = [[n!|k!(n − k)!]]$ طريقة لاختيار $k$ من $n$.",
-        "es": "**Principio de multiplicación**: si una tarea tiene etapas con $m$ y $n$ opciones, hay $m × n$ formas. **Permutaciones** (el orden importa): $n!$ formas de ordenar $n$ elementos. **Combinaciones** (el orden no importa): $C(n, k) = [[n!|k!(n − k)!]]$ formas de elegir $k$ entre $n$."
+        "es": "**Principio de multiplicación**: si una tarea tiene etapas con $m$ y $n$ opciones, hay $m × n$ formas. **Permutaciones** (el orden importa): $n!$ formas de ordenar $n$ elementos. **Combinaciones** (el orden no importa): $C(n, k) = [[n!|k!(n − k)!]]$ formas de elegir $k$ entre $n$.",
+        "fr": "**Principe multiplicatif** : si une tâche a des étapes à $m$ et $n$ choix, il y a $m × n$ façons de faire. **Permutations** (l’ordre compte) : $n!$ façons de ranger $n$ objets. **Combinaisons** (l’ordre ne compte pas) : $C(n, k) = [[n!|k!(n − k)!]]$ façons de choisir $k$ objets parmi $n$."
       }
     },
     {
@@ -228,13 +255,15 @@
       "label": {
         "en": "3 shirts × 4 trousers = 12 outfits",
         "ar": "3 قمصان × 4 سراويل = 12 طقماً",
-        "es": "3 camisas × 4 pantalones = 12 conjuntos"
+        "es": "3 camisas × 4 pantalones = 12 conjuntos",
+        "fr": "3 chemises × 4 pantalons = 12 tenues"
       },
       "dur": 1800,
       "caption": {
         "en": "Each row is one shirt, each column one pair of trousers: every dot is a different outfit. Choices multiply.",
         "ar": "كل صف قميص، وكل عمود سروال: وكل نقطة طقم مختلف. الخيارات تتضاعف بالضرب.",
-        "es": "Cada fila es una camisa y cada columna, un pantalón: cada punto es un conjunto distinto. Las opciones se multiplican."
+        "es": "Cada fila es una camisa y cada columna, un pantalón: cada punto es un conjunto distinto. Las opciones se multiplican.",
+        "fr": "Chaque ligne est une chemise, chaque colonne un pantalon : chaque point est une tenue différente. Les choix se multiplient."
       }
     },
     {
@@ -246,7 +275,8 @@
       "text": {
         "en": "Choosing a president and vice-president from 10 people: 10 choices then 9, so 90 ordered pairs. If we just want a 2-person committee, each pair was counted twice (AB and BA), so there are $90 ÷ 2 = 45$. In general, divide by the $k!$ orders of each group.",
         "ar": "اختيار رئيس ونائب له من ١٠ أشخاص: ١٠ اختيارات ثم ٩، أي ٩٠ زوجاً مرتباً. وإذا أردنا لجنة من شخصين فقط، فكل زوج عُدّ مرتين (أ ب و ب أ)، لذا يوجد $90 ÷ 2 = 45$. وعموماً نقسم على $k!$ وهي عدد ترتيبات كل مجموعة.",
-        "es": "Elegir presidencia y vicepresidencia entre 10 personas: 10 opciones y luego 9, así que hay 90 pares ordenados. Si solo queremos un comité de 2 personas, cada pareja se contó dos veces (AB y BA), así que hay $90 ÷ 2 = 45$. En general, divide entre las $k!$ ordenaciones de cada grupo."
+        "es": "Elegir presidencia y vicepresidencia entre 10 personas: 10 opciones y luego 9, así que hay 90 pares ordenados. Si solo queremos un comité de 2 personas, cada pareja se contó dos veces (AB y BA), así que hay $90 ÷ 2 = 45$. En general, divide entre las $k!$ ordenaciones de cada grupo.",
+        "fr": "Choisir une présidence et une vice-présidence parmi 10 personnes : 10 choix puis 9, donc 90 couples ordonnés. Si l’on veut seulement un comité de 2 personnes, chaque paire a été comptée deux fois (AB et BA), donc il y en a $90 ÷ 2 = 45$. En général, on divise par les $k!$ ordres de chaque groupe."
       }
     },
     {
@@ -254,18 +284,21 @@
       "title": {
         "en": "A lottery",
         "ar": "اليانصيب",
-        "es": "Una lotería"
+        "es": "Una lotería",
+        "fr": "Une loterie"
       },
       "steps": [
         {
           "en": "Choose 6 numbers from 49; order does not matter.",
           "ar": "اختر ٦ أعداد من ٤٩، والترتيب غير مهم.",
-          "es": "Elige 6 números entre 49; el orden no importa."
+          "es": "Elige 6 números entre 49; el orden no importa.",
+          "fr": "On choisit 6 numéros parmi 49 ; l’ordre ne compte pas."
         },
         {
           "en": "$C(49, 6) = 13\\,983\\,816$, so one ticket has about a 1 in 14 million chance.",
           "ar": "$C(49, 6) = 13\\,983\\,816$، فاحتمال فوز تذكرة واحدة نحو ١ من ١٤ مليوناً.",
-          "es": "$C(49, 6) = 13\\,983\\,816$, así que un boleto tiene una probabilidad de aproximadamente 1 en 14 millones."
+          "es": "$C(49, 6) = 13\\,983\\,816$, así que un boleto tiene una probabilidad de aproximadamente 1 en 14 millones.",
+          "fr": "$C(49, 6) = 13\\,983\\,816$, donc un billet a environ 1 chance sur 14 millions."
         }
       ],
       "stepDiagram": true
@@ -275,17 +308,20 @@
       "wrong": {
         "en": "Choosing 3 team members from 10 gives $10 × 9 × 8 = 720$ teams.",
         "ar": "اختيار ٣ أعضاء لفريق من ١٠ يعطي $10 × 9 × 8 = 720$ فريقاً.",
-        "es": "Elegir 3 miembros de un equipo entre 10 da $10 × 9 × 8 = 720$ equipos."
+        "es": "Elegir 3 miembros de un equipo entre 10 da $10 × 9 × 8 = 720$ equipos.",
+        "fr": "Choisir 3 membres d’une équipe parmi 10 donne $10 × 9 × 8 = 720$ équipes."
       },
       "right": {
         "en": "$[[720|3!]] = 120$ teams.",
         "ar": "$[[720|3!]] = 120$ فريقاً.",
-        "es": "$[[720|3!]] = 120$ equipos."
+        "es": "$[[720|3!]] = 120$ equipos.",
+        "fr": "$[[720|3!]] = 120$ équipes."
       },
       "why": {
         "en": "A team is the same whatever order its members were picked in.",
         "ar": "الفريق هو نفسه مهما كان ترتيب اختيار أعضائه.",
-        "es": "Un equipo es el mismo sea cual sea el orden en que se eligieron sus miembros."
+        "es": "Un equipo es el mismo sea cual sea el orden en que se eligieron sus miembros.",
+        "fr": "Une équipe est la même quel que soit l’ordre dans lequel on a choisi ses membres."
       }
     },
     {
@@ -295,36 +331,42 @@
           "title": {
             "en": "Passwords",
             "ar": "كلمات المرور",
-            "es": "Contraseñas"
+            "es": "Contraseñas",
+            "fr": "Mots de passe"
           },
           "text": {
             "en": "Adding characters multiplies the possibilities, making passwords much harder to guess.",
             "ar": "إضافة حروف تضاعف الاحتمالات، فتصعب كلمات المرور على التخمين.",
-            "es": "Añadir caracteres multiplica las posibilidades y hace que las contraseñas sean mucho más difíciles de adivinar."
+            "es": "Añadir caracteres multiplica las posibilidades y hace que las contraseñas sean mucho más difíciles de adivinar.",
+            "fr": "Ajouter des caractères multiplie les possibilités et rend les mots de passe bien plus difficiles à deviner."
           }
         },
         {
           "title": {
             "en": "Genetics",
             "ar": "الوراثة",
-            "es": "Genética"
+            "es": "Genética",
+            "fr": "Génétique"
           },
           "text": {
             "en": "Counting combinations of genes explains the variety of offspring.",
             "ar": "عدّ توافيق الجينات يفسّر تنوع الأبناء.",
-            "es": "Contar combinaciones de genes explica la variedad de la descendencia."
+            "es": "Contar combinaciones de genes explica la variedad de la descendencia.",
+            "fr": "Compter les combinaisons de gènes explique la diversité des descendants."
           }
         },
         {
           "title": {
             "en": "Scheduling",
             "ar": "الجدولة",
-            "es": "Planificación de horarios"
+            "es": "Planificación de horarios",
+            "fr": "Planification"
           },
           "text": {
             "en": "Counting possible schedules shows why computers are needed to find the best one.",
             "ar": "عدّ الجداول الممكنة يبيّن لماذا نحتاج إلى الحواسيب لإيجاد أفضلها.",
-            "es": "Contar los horarios posibles muestra por qué se necesitan computadoras para encontrar el mejor."
+            "es": "Contar los horarios posibles muestra por qué se necesitan computadoras para encontrar el mejor.",
+            "fr": "Compter les plannings possibles montre pourquoi il faut des ordinateurs pour trouver le meilleur."
           }
         }
       ]
@@ -335,7 +377,8 @@
       "text": {
         "en": "Al-Khalil ibn Ahmad (8th century) counted the possible Arabic words of a given length when compiling an early dictionary. Ibn Mun'im (13th century, Marrakesh) studied combinations systematically, and the number triangle of combinations was known in India, Persia and China long before Blaise Pascal wrote about it in 1654.",
         "ar": "عدّ الخليل بن أحمد الفراهيدي (القرن الثامن) الكلمات العربية الممكنة ذات الطول المحدد عند تأليفه معجماً مبكراً. ودرس ابن منعم (القرن الثالث عشر، مراكش) التوافيق بصورة منهجية، وكان مثلث أعداد التوافيق معروفاً في الهند وفارس والصين قبل أن يكتب عنه بليز باسكال عام ١٦٥٤ بزمن طويل.",
-        "es": "Al-Jalil ibn Ahmad (siglo VIII) contó las palabras árabes posibles de una longitud dada al elaborar uno de los primeros diccionarios. Ibn Mun'im (siglo XIII, Marrakech) estudió las combinaciones de forma sistemática, y el triángulo numérico de las combinaciones se conocía en la India, Persia y China mucho antes de que Blaise Pascal escribiera sobre él en 1654."
+        "es": "Al-Jalil ibn Ahmad (siglo VIII) contó las palabras árabes posibles de una longitud dada al elaborar uno de los primeros diccionarios. Ibn Mun'im (siglo XIII, Marrakech) estudió las combinaciones de forma sistemática, y el triángulo numérico de las combinaciones se conocía en la India, Persia y China mucho antes de que Blaise Pascal escribiera sobre él en 1654.",
+        "fr": "Al-Khalil ibn Ahmad (VIIIe siècle) compta les mots arabes possibles d’une longueur donnée en rédigeant l’un des premiers dictionnaires. Ibn Mun’im (XIIIe siècle, Marrakech) étudia systématiquement les combinaisons, et le triangle de nombres des combinaisons était connu en Inde, en Perse et en Chine bien avant que Blaise Pascal n’écrive à son sujet en 1654."
       }
     },
     {
@@ -343,7 +386,8 @@
       "q": {
         "en": "In how many ways can 4 runners finish in 1st, 2nd, 3rd and 4th place?",
         "ar": "بكم طريقة يمكن أن ينهي ٤ عدّائين السباق في المراكز الأول والثاني والثالث والرابع؟",
-        "es": "¿De cuántas formas pueden 4 corredores llegar en 1.º, 2.º, 3.º y 4.º lugar?"
+        "es": "¿De cuántas formas pueden 4 corredores llegar en 1.º, 2.º, 3.º y 4.º lugar?",
+        "fr": "De combien de façons 4 coureurs peuvent-ils finir 1er, 2e, 3e et 4e ?"
       },
       "options": [
         "24",
@@ -355,7 +399,8 @@
       "explain": {
         "en": "Order matters: $4! = 24$.",
         "ar": "الترتيب مهم: $4! = 24$.",
-        "es": "El orden importa: $4! = 24$."
+        "es": "El orden importa: $4! = 24$.",
+        "fr": "L’ordre compte : $4! = 24$."
       }
     },
     {
@@ -363,14 +408,16 @@
       "q": {
         "en": "How many ways can you choose 2 toppings from 6?",
         "ar": "بكم طريقة يمكنك اختيار إضافتين من ٦ إضافات؟",
-        "es": "¿De cuántas formas puedes elegir 2 ingredientes entre 6?"
+        "es": "¿De cuántas formas puedes elegir 2 ingredientes entre 6?",
+        "fr": "De combien de façons peut-on choisir 2 garnitures parmi 6 ?"
       },
       "answer": 15,
       "tol": 0,
       "solution": {
         "en": "$C(6, 2) = [[6 × 5|2]] = 15$.",
         "ar": "$C(6, 2) = [[6 × 5|2]] = 15$.",
-        "es": "$C(6, 2) = [[6 × 5|2]] = 15$."
+        "es": "$C(6, 2) = [[6 × 5|2]] = 15$.",
+        "fr": "$C(6, 2) = [[6 × 5|2]] = 15$."
       }
     },
     {
@@ -378,14 +425,16 @@
       "q": {
         "en": "From four candidates, select a chair and a different secretary. How many assignments are possible?",
         "ar": "من أربعة مرشّحين، اختر رئيساً وأميناً مختلفاً عنه. كم تعييناً ممكناً؟",
-        "es": "Entre cuatro candidatos, elige a quien preside y a otra persona como secretaria. ¿Cuántas asignaciones son posibles?"
+        "es": "Entre cuatro candidatos, elige a quien preside y a otra persona como secretaria. ¿Cuántas asignaciones son posibles?",
+        "fr": "Parmi quatre candidats, choisissez une personne pour la présidence et une autre pour le secrétariat. Combien d’attributions sont possibles ?"
       },
       "answer": 12,
       "tol": 0,
       "solution": {
         "en": "The jobs are different. There are $4×3=12$ assignments.",
         "ar": "الوظيفتان مختلفتان. عدد التعيينات $4×3=12$.",
-        "es": "Los cargos son distintos. Hay $4×3=12$ asignaciones."
+        "es": "Los cargos son distintos. Hay $4×3=12$ asignaciones.",
+        "fr": "Les postes sont différents. Il y a $4×3=12$ attributions."
       }
     },
     {
@@ -394,17 +443,20 @@
         {
           "en": "Independent choices multiply.",
           "ar": "الاختيارات المستقلة تُضرب.",
-          "es": "Las opciones independientes se multiplican."
+          "es": "Las opciones independientes se multiplican.",
+          "fr": "Les choix indépendants se multiplient."
         },
         {
           "en": "Order matters → permutations; it does not → combinations.",
           "ar": "الترتيب مهم ← تباديل؛ غير مهم ← توافيق.",
-          "es": "El orden importa → permutaciones; no importa → combinaciones."
+          "es": "El orden importa → permutaciones; no importa → combinaciones.",
+          "fr": "L’ordre compte → permutations ; il ne compte pas → combinaisons."
         },
         {
           "en": "$C(n, k) = [[n!|k!(n − k)!]]$.",
           "ar": "$C(n, k) = [[n!|k!(n − k)!]]$.",
-          "es": "$C(n, k) = [[n!|k!(n − k)!]]$."
+          "es": "$C(n, k) = [[n!|k!(n − k)!]]$.",
+          "fr": "$C(n, k) = [[n!|k!(n − k)!]]$."
         }
       ]
     }
@@ -416,7 +468,8 @@
       "note": {
         "en": "counting with trees and the multiplication rule",
         "ar": "العدّ بالأشجار ومبدأ الضرب",
-        "es": "contar con árboles y con la regla de multiplicación"
+        "es": "contar con árboles y con la regla de multiplicación",
+        "fr": "dénombrer avec des arbres et la règle de multiplication"
       }
     },
     {
@@ -425,7 +478,8 @@
       "note": {
         "en": "when order matters and when it does not",
         "ar": "متى يكون الترتيب مهماً ومتى لا يكون",
-        "es": "cuándo importa el orden y cuándo no"
+        "es": "cuándo importa el orden y cuándo no",
+        "fr": "quand l’ordre compte et quand il ne compte pas"
       }
     },
     {
@@ -434,13 +488,15 @@
       "note": {
         "en": "intuitive explanations and analogies",
         "ar": "شروح حدسية وتشبيهات",
-        "es": "explicaciones intuitivas y analogías"
+        "es": "explicaciones intuitivas y analogías",
+        "fr": "explications intuitives et analogies"
       }
     }
   ],
   "definition": {
     "en": "Combinatorics studies how to count selections, arrangements and other possibilities systematically.",
     "ar": "علم التوافقيات يدرس طرق عدّ الاختيارات والترتيبات وسائر الاحتمالات بصورة منظّمة.",
-    "es": "La combinatoria estudia cómo contar de forma sistemática selecciones, ordenaciones y otras posibilidades."
+    "es": "La combinatoria estudia cómo contar de forma sistemática selecciones, ordenaciones y otras posibilidades.",
+    "fr": "La combinatoire étudie comment dénombrer systématiquement des choix, des arrangements et d’autres possibilités."
   }
 }

@@ -14,28 +14,33 @@
   "title": {
     "en": "Absolute value inequalities",
     "ar": "متباينات القيمة المطلقة",
-    "es": "Desigualdades con valor absoluto"
+    "es": "Desigualdades con valor absoluto",
+    "fr": "Inéquations avec valeur absolue"
   },
   "question": {
     "en": "Which numbers are less than 3 units from 2, and which are more than 3 units away? When is the answer \"nothing at all\" or \"every number\"?",
     "ar": "ما الأعداد التي تبعد أقل من 3 وحدات عن 2، وما التي تبعد أكثر من 3؟ ومتى يكون الجواب «لا شيء» أو «كل الأعداد»؟",
-    "es": "¿Qué números están a menos de 3 unidades de 2 y cuáles a más de 3? ¿Cuándo es la respuesta «ninguno» o «todos los números»?"
+    "es": "¿Qué números están a menos de 3 unidades de 2 y cuáles a más de 3? ¿Cuándo es la respuesta «ninguno» o «todos los números»?",
+    "fr": "Quels nombres sont à moins de 3 unités de 2, et lesquels à plus de 3 unités ? Quand la réponse est-elle « rien du tout » ou « tous les nombres » ?"
   },
   "objectives": [
     {
       "en": "Read |x − h| < r as \"within r of h\" and |x − h| > r as \"further than r from h\".",
       "ar": "قراءة |x − h| < r على أنها «ضمن r من h»، و |x − h| > r على أنها «أبعد من r عن h».",
-      "es": "Leer |x − h| < r como «a menos de r de h» y |x − h| > r como «a más de r de h»."
+      "es": "Leer |x − h| < r como «a menos de r de h» y |x − h| > r como «a más de r de h».",
+      "fr": "Lire |x − h| < r comme « à moins de r de h » et |x − h| > r comme « à plus de r de h »."
     },
     {
       "en": "Write the solution as one interval (between) or two rays (outside).",
       "ar": "كتابة الحل فترةً واحدة (بين) أو شعاعين (خارج).",
-      "es": "Escribir la solución como un intervalo (entre) o dos semirrectas (fuera)."
+      "es": "Escribir la solución como un intervalo (entre) o dos semirrectas (fuera).",
+      "fr": "Écrire la solution comme un intervalle (entre) ou deux demi-droites (à l’extérieur)."
     },
     {
       "en": "Explain the special cases: no solution and all real numbers.",
       "ar": "تفسير الحالات الخاصة: لا حل، وجميع الأعداد الحقيقية.",
-      "es": "Explicar los casos especiales: sin solución y todos los números reales."
+      "es": "Explicar los casos especiales: sin solución y todos los números reales.",
+      "fr": "Expliquer les cas particuliers : aucune solution et tous les nombres réels."
     }
   ],
   "blocks": [
@@ -44,7 +49,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -52,12 +58,14 @@
       "title": {
         "en": "Making bolts that fit",
         "ar": "صناعة براغٍ مناسبة",
-        "es": "Fabricar tornillos que encajen"
+        "es": "Fabricar tornillos que encajen",
+        "fr": "Fabriquer des boulons qui conviennent"
       },
       "text": {
         "en": "A factory makes bolts that should be **50 mm** long. A bolt is accepted if it is within **0.2 mm** of 50 mm: $|L − 50| ≤ 0.2$. That means every length from 49.8 mm to 50.2 mm passes. A bolt is rejected if $|L − 50| > 0.2$: shorter than 49.8 or longer than 50.2. \"Within\" gives one block in the middle; \"further than\" gives two pieces at the ends.",
         "ar": "يصنع مصنع براغي يجب أن يكون طولها **50 مم**. يُقبل البرغي إذا كان ضمن **0.2 مم** من 50 مم: $|L − 50| ≤ 0.2$. أي أن كل طول من 49.8 مم إلى 50.2 مم مقبول. ويُرفض البرغي إذا كان $|L − 50| > 0.2$: أقصر من 49.8 أو أطول من 50.2. «ضمن» تعطي قطعة واحدة في الوسط، و«أبعد من» تعطي قطعتين عند الطرفين.",
-        "es": "Una fábrica hace tornillos que deben medir **50 mm**. Un tornillo se acepta si se aparta como máximo **0.2 mm** de 50 mm: $|L − 50| ≤ 0.2$. Eso significa que pasan todas las longitudes de 49.8 mm a 50.2 mm. Un tornillo se rechaza si $|L − 50| > 0.2$: más corto que 49.8 o más largo que 50.2. «A menos de» da un bloque en el centro; «a más de» da dos partes en los extremos."
+        "es": "Una fábrica hace tornillos que deben medir **50 mm**. Un tornillo se acepta si se aparta como máximo **0.2 mm** de 50 mm: $|L − 50| ≤ 0.2$. Eso significa que pasan todas las longitudes de 49.8 mm a 50.2 mm. Un tornillo se rechaza si $|L − 50| > 0.2$: más corto que 49.8 o más largo que 50.2. «A menos de» da un bloque en el centro; «a más de» da dos partes en los extremos.",
+        "fr": "Une usine fabrique des boulons qui doivent mesurer **50 mm** de long. Un boulon est accepté s’il est à **0.2 mm** au plus de 50 mm : $|L − 50| ≤ 0.2$. Toutes les longueurs de 49.8 mm à 50.2 mm sont donc acceptées. Un boulon est refusé si $|L − 50| > 0.2$ : plus court que 49.8 ou plus long que 50.2. « À moins de » donne un bloc au milieu ; « à plus de » donne deux morceaux aux extrémités."
       }
     },
     {
@@ -69,7 +77,8 @@
           "label": {
             "en": "Shortest accepted",
             "ar": "أقصر طول مقبول",
-            "es": "El más corto aceptado"
+            "es": "El más corto aceptado",
+            "fr": "Le plus court accepté"
           },
           "value": "49.8 mm"
         },
@@ -78,7 +87,8 @@
           "label": {
             "en": "Target length",
             "ar": "الطول المستهدف",
-            "es": "Longitud objetivo"
+            "es": "Longitud objetivo",
+            "fr": "Longueur cible"
           },
           "value": "50 mm"
         },
@@ -87,7 +97,8 @@
           "label": {
             "en": "Longest accepted",
             "ar": "أطول طول مقبول",
-            "es": "El más largo aceptado"
+            "es": "El más largo aceptado",
+            "fr": "Le plus long accepté"
           },
           "value": "50.2 mm"
         }
@@ -95,7 +106,8 @@
       "caption": {
         "en": "Shortest accepted (49.8 mm), Target length (50 mm), Longest accepted (50.2 mm).",
         "ar": "أقصر طول مقبول (49.8 mm)، الطول المستهدف (50 mm)، أطول طول مقبول (50.2 mm).",
-        "es": "El más corto aceptado (49.8 mm), Longitud objetivo (50 mm), El más largo aceptado (50.2 mm)."
+        "es": "El más corto aceptado (49.8 mm), Longitud objetivo (50 mm), El más largo aceptado (50.2 mm).",
+        "fr": "Le plus court accepté (49.8 mm), longueur cible (50 mm), le plus long accepté (50.2 mm)."
       }
     },
     {
@@ -111,7 +123,8 @@
           "label": {
             "en": "within 3",
             "ar": "ضمن 3",
-            "es": "a menos de 3"
+            "es": "a menos de 3",
+            "fr": "à moins de 3"
           },
           "color": "#16a34a"
         },
@@ -121,7 +134,8 @@
           "label": {
             "en": "within 3",
             "ar": "ضمن 3",
-            "es": "a menos de 3"
+            "es": "a menos de 3",
+            "fr": "à moins de 3"
           },
           "color": "#16a34a"
         }
@@ -136,7 +150,8 @@
       "caption": {
         "en": "$|x − 2| < 3$: everything strictly between −1 and 5. $|x − 2| > 3$: everything beyond them.",
         "ar": "$|x − 2| < 3$: كل ما يقع بين −1 و5 تماماً. $|x − 2| > 3$: كل ما يقع خارجهما.",
-        "es": "$|x − 2| < 3$: todo lo que está estrictamente entre −1 y 5. $|x − 2| > 3$: todo lo que está más allá."
+        "es": "$|x − 2| < 3$: todo lo que está estrictamente entre −1 y 5. $|x − 2| > 3$: todo lo que está más allá.",
+        "fr": "$|x − 2| < 3$ : tout ce qui est strictement entre −1 et 5. $|x − 2| > 3$ : tout ce qui est au-delà."
       }
     },
     {
@@ -145,7 +160,8 @@
         {
           "en": "Length L (mm)",
           "ar": "الطول L (مم)",
-          "es": "Longitud L (mm)"
+          "es": "Longitud L (mm)",
+          "fr": "Longueur L (mm)"
         },
         "49.7",
         "49.8",
@@ -159,7 +175,8 @@
           {
             "en": "Distance from 50",
             "ar": "البعد عن 50",
-            "es": "Distancia a 50"
+            "es": "Distancia a 50",
+            "fr": "Distance à 50"
           },
           "0.3",
           "0.2",
@@ -172,7 +189,8 @@
           {
             "en": "Accepted?",
             "ar": "مقبول؟",
-            "es": "¿Se acepta?"
+            "es": "¿Se acepta?",
+            "fr": "Accepté ?"
           },
           "✗",
           "✓",
@@ -185,7 +203,8 @@
       "caption": {
         "en": "Accepted bolts form one interval around the target.",
         "ar": "البراغي المقبولة تكوّن فترة واحدة حول القيمة المستهدفة.",
-        "es": "Los tornillos aceptados forman un intervalo alrededor del objetivo."
+        "es": "Los tornillos aceptados forman un intervalo alrededor del objetivo.",
+        "fr": "Les boulons acceptés forment un intervalle autour de la cible."
       }
     },
     {
@@ -197,7 +216,8 @@
       "text": {
         "en": "Less than → **between** (one interval). Greater than → **outside** (two rays joined by \"or\").",
         "ar": "أقل من ← **بين** (فترة واحدة). أكبر من ← **خارج** (شعاعان يربطهما «أو»).",
-        "es": "Menor que → **entre** (un intervalo). Mayor que → **fuera** (dos semirrectas unidas por «o»)."
+        "es": "Menor que → **entre** (un intervalo). Mayor que → **fuera** (dos semirrectas unidas por «o»).",
+        "fr": "Inférieur à → **entre** (un intervalle). Supérieur à → **à l’extérieur** (deux demi-droites reliées par « ou »)."
       }
     },
     {
@@ -205,7 +225,8 @@
       "text": {
         "en": "For $r > 0$: $|A| < r$ means $−r < A < r$, and $|A| > r$ means $A < −r$ **or** $A > r$. The same holds with ≤ and ≥, including the endpoints. If $r ≤ 0$, look at the meaning first: some inequalities then have **no solution** and some are true for **all real numbers**.",
         "ar": "عندما $r > 0$: $|A| < r$ تعني $−r < A < r$، و $|A| > r$ تعني $A < −r$ **أو** $A > r$. والأمر نفسه مع ≤ و ≥ مع شمول الطرفين. وإذا كان $r ≤ 0$ فانظر إلى المعنى أولاً: بعض المتباينات عندئذ **ليس لها حل**، وبعضها صحيح لـ**جميع الأعداد الحقيقية**.",
-        "es": "Para $r > 0$: $|A| < r$ significa $−r < A < r$, y $|A| > r$ significa $A < −r$ **o** $A > r$. Lo mismo vale con ≤ y ≥, incluidos los extremos. Si $r ≤ 0$, mira primero el significado: algunas desigualdades **no tienen solución** y otras se cumplen para **todos los números reales**."
+        "es": "Para $r > 0$: $|A| < r$ significa $−r < A < r$, y $|A| > r$ significa $A < −r$ **o** $A > r$. Lo mismo vale con ≤ y ≥, incluidos los extremos. Si $r ≤ 0$, mira primero el significado: algunas desigualdades **no tienen solución** y otras se cumplen para **todos los números reales**.",
+        "fr": "Pour $r > 0$ : $|A| < r$ signifie $−r < A < r$, et $|A| > r$ signifie $A < −r$ **ou** $A > r$. Il en va de même avec ≤ et ≥, extrémités comprises. Si $r ≤ 0$, réfléchissez d’abord au sens : certaines inéquations n’ont alors **aucune solution** et d’autres sont vraies pour **tous les nombres réels**."
       }
     },
     {
@@ -213,7 +234,8 @@
       "tex": {
         "en": "|x − 2| < 3  ⟺  −1 < x < 5          |x − 2| ≥ 3  ⟺  x ≤ −1  or  x ≥ 5",
         "ar": "|x − 2| < 3  ⟺  −1 < x < 5          |x − 2| ≥ 3  ⟺  x ≤ −1  or  x ≥ 5",
-        "es": "|x − 2| < 3  ⟺  −1 < x < 5          |x − 2| ≥ 3  ⟺  x ≤ −1  o  x ≥ 5"
+        "es": "|x − 2| < 3  ⟺  −1 < x < 5          |x − 2| ≥ 3  ⟺  x ≤ −1  o  x ≥ 5",
+        "fr": "|x − 2| < 3  ⟺  −1 < x < 5          |x − 2| ≥ 3  ⟺  x ≤ −1  ou  x ≥ 5"
       }
     },
     {
@@ -221,7 +243,8 @@
       "text": {
         "en": "\"Less than 3 units from 2\" is a walk of up to 3 steps in either direction from 2, which fills the gap between −1 and 5: one connected piece. \"More than 3 units\" means you walked past −1 on the left or past 5 on the right; you cannot do both at once, so the two pieces are joined by **or**, never \"and\". On the graph, $|x − 2| < 3$ is where the V lies **below** the line $y = 3$, and $|x − 2| > 3$ is where it lies **above**.",
         "ar": "«أقل من 3 وحدات عن 2» تعني السير حتى 3 خطوات في أي اتجاه من 2، وهذا يملأ الفجوة بين −1 و5: قطعة واحدة متصلة. و«أكثر من 3 وحدات» تعني أنك تجاوزت −1 يساراً أو تجاوزت 5 يميناً، ولا يمكن الأمران معاً، لذا تُربط القطعتان بـ**أو** لا بـ«و». وعلى المنحنى، $|x − 2| < 3$ حيث يقع V **تحت** الخط $y = 3$، و $|x − 2| > 3$ حيث يقع **فوقه**.",
-        "es": "«A menos de 3 unidades de 2» es caminar hasta 3 pasos en cualquier sentido desde 2, lo que llena el espacio entre −1 y 5: una sola parte conectada. «A más de 3 unidades» significa que pasaste de −1 por la izquierda o de 5 por la derecha; no puedes hacer ambas cosas a la vez, así que las dos partes se unen con **o**, nunca con «y». En la gráfica, $|x − 2| < 3$ es donde la V está **por debajo** de la recta $y = 3$, y $|x − 2| > 3$, donde está **por encima**."
+        "es": "«A menos de 3 unidades de 2» es caminar hasta 3 pasos en cualquier sentido desde 2, lo que llena el espacio entre −1 y 5: una sola parte conectada. «A más de 3 unidades» significa que pasaste de −1 por la izquierda o de 5 por la derecha; no puedes hacer ambas cosas a la vez, así que las dos partes se unen con **o**, nunca con «y». En la gráfica, $|x − 2| < 3$ es donde la V está **por debajo** de la recta $y = 3$, y $|x − 2| > 3$, donde está **por encima**.",
+        "fr": "« À moins de 3 unités de 2 », c’est marcher moins de 3 pas dans un sens ou dans l’autre à partir de 2, ce qui remplit l’espace entre −1 et 5 : un seul morceau. « À plus de 3 unités » signifie que l’on a dépassé −1 à gauche ou 5 à droite ; on ne peut pas faire les deux à la fois, donc les deux morceaux sont reliés par **ou**, jamais par « et ». Sur le graphique, $|x − 2| < 3$ correspond à l’endroit où le V est **sous** la droite $y = 3$, et $|x − 2| > 3$ à celui où il est **au-dessus**."
       }
     },
     {
@@ -229,7 +252,8 @@
       "text": {
         "en": "When the answer is \"nothing\" or \"everything\"",
         "ar": "عندما يكون الجواب «لا شيء» أو «كل شيء»",
-        "es": "Cuando la respuesta es «nada» o «todo»"
+        "es": "Cuando la respuesta es «nada» o «todo»",
+        "fr": "Quand la réponse est « rien » ou « tout »"
       }
     },
     {
@@ -238,17 +262,20 @@
         {
           "en": "Inequality",
           "ar": "المتباينة",
-          "es": "Desigualdad"
+          "es": "Desigualdad",
+          "fr": "Inéquation"
         },
         {
           "en": "Meaning",
           "ar": "المعنى",
-          "es": "Significado"
+          "es": "Significado",
+          "fr": "Signification"
         },
         {
           "en": "Solution",
           "ar": "الحل",
-          "es": "Solución"
+          "es": "Solución",
+          "fr": "Solution"
         }
       ],
       "rows": [
@@ -257,12 +284,14 @@
           {
             "en": "distance less than −2",
             "ar": "مسافة أقل من −2",
-            "es": "distancia menor que −2"
+            "es": "distancia menor que −2",
+            "fr": "distance inférieure à −2"
           },
           {
             "en": "no solution (∅)",
             "ar": "لا حل (∅)",
-            "es": "sin solución (∅)"
+            "es": "sin solución (∅)",
+            "fr": "aucune solution (∅)"
           }
         ],
         [
@@ -270,12 +299,14 @@
           {
             "en": "distance less than 0",
             "ar": "مسافة أقل من 0",
-            "es": "distancia menor que 0"
+            "es": "distancia menor que 0",
+            "fr": "distance inférieure à 0"
           },
           {
             "en": "no solution (∅)",
             "ar": "لا حل (∅)",
-            "es": "sin solución (∅)"
+            "es": "sin solución (∅)",
+            "fr": "aucune solution (∅)"
           }
         ],
         [
@@ -283,12 +314,14 @@
           {
             "en": "distance at most 0",
             "ar": "مسافة لا تزيد على 0",
-            "es": "distancia como máximo 0"
+            "es": "distancia como máximo 0",
+            "fr": "distance d’au plus 0"
           },
           {
             "en": "only x = 0",
             "ar": "x = 0 فقط",
-            "es": "solo x = 0"
+            "es": "solo x = 0",
+            "fr": "seulement x = 0"
           }
         ],
         [
@@ -296,12 +329,14 @@
           {
             "en": "distance more than −1",
             "ar": "مسافة أكبر من −1",
-            "es": "distancia mayor que −1"
+            "es": "distancia mayor que −1",
+            "fr": "distance supérieure à −1"
           },
           {
             "en": "all real numbers",
             "ar": "جميع الأعداد الحقيقية",
-            "es": "todos los números reales"
+            "es": "todos los números reales",
+            "fr": "tous les nombres réels"
           }
         ],
         [
@@ -309,12 +344,14 @@
           {
             "en": "distance at least 0",
             "ar": "مسافة لا تقل عن 0",
-            "es": "distancia al menos 0"
+            "es": "distancia al menos 0",
+            "fr": "distance d’au moins 0"
           },
           {
             "en": "all real numbers",
             "ar": "جميع الأعداد الحقيقية",
-            "es": "todos los números reales"
+            "es": "todos los números reales",
+            "fr": "tous les nombres réels"
           }
         ],
         [
@@ -322,19 +359,22 @@
           {
             "en": "distance more than 0",
             "ar": "مسافة أكبر من 0",
-            "es": "distancia mayor que 0"
+            "es": "distancia mayor que 0",
+            "fr": "distance supérieure à 0"
           },
           {
             "en": "every x except 0",
             "ar": "كل x ما عدا 0",
-            "es": "todo x salvo 0"
+            "es": "todo x salvo 0",
+            "fr": "tout x sauf 0"
           }
         ]
       ],
       "caption": {
         "en": "Every case follows from one fact: a distance is always 0 or more.",
         "ar": "كل حالة تنتج من حقيقة واحدة: المسافة دائماً 0 أو أكثر.",
-        "es": "Todos los casos salen de un solo hecho: una distancia siempre es 0 o más."
+        "es": "Todos los casos salen de un solo hecho: una distancia siempre es 0 o más.",
+        "fr": "Tous les cas découlent d’un seul fait : une distance vaut toujours 0 ou plus."
       }
     },
     {
@@ -342,7 +382,8 @@
       "text": {
         "en": "Why? A distance can never be below 0, so asking for a distance **less than** a negative number (or less than 0) asks for the impossible: **no solution**. On the other hand, every distance is already 0 or more, so it is automatically **greater than** any negative number: the inequality is true for **all real numbers**. On the graph, the V never goes below the x-axis: a horizontal line $y = −2$ lies completely under it, so the V is never below the line (no solution) and always above it (all real numbers).",
         "ar": "لماذا؟ المسافة لا تكون أقل من 0 أبداً، لذا فطلب مسافة **أقل من** عدد سالب (أو أقل من 0) طلب للمستحيل: **لا حل**. ومن جهة أخرى، كل مسافة هي أصلاً 0 أو أكثر، فهي تلقائياً **أكبر من** أي عدد سالب: المتباينة صحيحة لـ**جميع الأعداد الحقيقية**. وعلى المنحنى، لا ينزل V تحت محور x أبداً: الخط الأفقي $y = −2$ يقع كله تحته، فلا يكون V تحت الخط أبداً (لا حل) ويكون فوقه دائماً (جميع الأعداد الحقيقية).",
-        "es": "¿Por qué? Una distancia nunca puede ser menor que 0, así que pedir una distancia **menor que** un número negativo (o menor que 0) es pedir lo imposible: **sin solución**. En cambio, toda distancia ya es 0 o más, así que automáticamente es **mayor que** cualquier número negativo: la desigualdad se cumple para **todos los números reales**. En la gráfica, la V nunca baja del eje x: una recta horizontal $y = −2$ queda por completo debajo, así que la V nunca está por debajo de la recta (sin solución) y siempre está por encima (todos los números reales)."
+        "es": "¿Por qué? Una distancia nunca puede ser menor que 0, así que pedir una distancia **menor que** un número negativo (o menor que 0) es pedir lo imposible: **sin solución**. En cambio, toda distancia ya es 0 o más, así que automáticamente es **mayor que** cualquier número negativo: la desigualdad se cumple para **todos los números reales**. En la gráfica, la V nunca baja del eje x: una recta horizontal $y = −2$ queda por completo debajo, así que la V nunca está por debajo de la recta (sin solución) y siempre está por encima (todos los números reales).",
+        "fr": "Pourquoi ? Une distance ne peut jamais être inférieure à 0 : demander une distance **inférieure à** un nombre négatif (ou inférieure à 0), c’est demander l’impossible : **aucune solution**. À l’inverse, toute distance vaut déjà 0 ou plus ; elle est donc automatiquement **supérieure à** n’importe quel nombre négatif : l’inéquation est vraie pour **tous les nombres réels**. Sur le graphique, le V ne passe jamais sous l’axe des x : une droite horizontale $y = −2$ est entièrement au-dessous de lui ; le V n’est donc jamais sous la droite (aucune solution) et toujours au-dessus (tous les nombres réels)."
       }
     },
     {
@@ -368,7 +409,8 @@
           "text": {
             "en": "all but 0",
             "ar": "الكل ما عدا 0",
-            "es": "todos menos 0"
+            "es": "todos menos 0",
+            "fr": "tous sauf 0"
           },
           "color": "#0d9488"
         },
@@ -382,7 +424,8 @@
       "caption": {
         "en": "From nothing to everything: compare the right side with 0.",
         "ar": "من لا شيء إلى كل شيء: قارن الطرف الأيمن بالصفر.",
-        "es": "De nada a todo: compara el lado derecho con 0."
+        "es": "De nada a todo: compara el lado derecho con 0.",
+        "fr": "De rien à tout : comparez le membre de droite à 0."
       }
     },
     {
@@ -390,18 +433,21 @@
       "title": {
         "en": "Between: $|2x − 1| ≤ 5$",
         "ar": "بين: $|2x − 1| ≤ 5$",
-        "es": "Entre: $|2x − 1| ≤ 5$"
+        "es": "Entre: $|2x − 1| ≤ 5$",
+        "fr": "Entre : $|2x − 1| ≤ 5$"
       },
       "steps": [
         {
           "en": "Write as a double inequality: $−5 ≤ 2x − 1 ≤ 5$.",
           "ar": "اكتبها متباينة مزدوجة: $−5 ≤ 2x − 1 ≤ 5$.",
-          "es": "Escríbela como desigualdad doble: $−5 ≤ 2x − 1 ≤ 5$."
+          "es": "Escríbela como desigualdad doble: $−5 ≤ 2x − 1 ≤ 5$.",
+          "fr": "Écrivez une double inégalité : $−5 ≤ 2x − 1 ≤ 5$."
         },
         {
           "en": "Add 1 to all three parts: $−4 ≤ 2x ≤ 6$. Divide by 2: $−2 ≤ x ≤ 3$, the interval $[−2, 3]$.",
           "ar": "أضف 1 إلى الأجزاء الثلاثة: $−4 ≤ 2x ≤ 6$. اقسم على 2: $−2 ≤ x ≤ 3$، أي الفترة $[−2, 3]$.",
-          "es": "Suma 1 a las tres partes: $−4 ≤ 2x ≤ 6$. Divide entre 2: $−2 ≤ x ≤ 3$, el intervalo $[−2, 3]$."
+          "es": "Suma 1 a las tres partes: $−4 ≤ 2x ≤ 6$. Divide entre 2: $−2 ≤ x ≤ 3$, el intervalo $[−2, 3]$.",
+          "fr": "Ajoutez 1 aux trois parties : $−4 ≤ 2x ≤ 6$. Divisez par 2 : $−2 ≤ x ≤ 3$, l’intervalle $[−2, 3]$."
         }
       ],
       "stepDiagram": true
@@ -411,18 +457,21 @@
       "title": {
         "en": "Outside: $|x + 4| > 2$",
         "ar": "خارج: $|x + 4| > 2$",
-        "es": "Fuera: $|x + 4| > 2$"
+        "es": "Fuera: $|x + 4| > 2$",
+        "fr": "À l’extérieur : $|x + 4| > 2$"
       },
       "steps": [
         {
           "en": "The distance from $x$ to −4 is more than 2: $x + 4 < −2$ or $x + 4 > 2$.",
           "ar": "البعد بين $x$ و −4 أكبر من 2: $x + 4 < −2$ أو $x + 4 > 2$.",
-          "es": "La distancia de $x$ a −4 es mayor que 2: $x + 4 < −2$ o $x + 4 > 2$."
+          "es": "La distancia de $x$ a −4 es mayor que 2: $x + 4 < −2$ o $x + 4 > 2$.",
+          "fr": "La distance de $x$ à −4 est supérieure à 2 : $x + 4 < −2$ ou $x + 4 > 2$."
         },
         {
           "en": "$x < −6$ or $x > −2$, that is $(−∞, −6) ∪ (−2, ∞)$.",
           "ar": "$x < −6$ أو $x > −2$، أي $(−∞, −6) ∪ (−2, ∞)$.",
-          "es": "$x < −6$ o $x > −2$, es decir, $(−∞, −6) ∪ (−2, ∞)$."
+          "es": "$x < −6$ o $x > −2$, es decir, $(−∞, −6) ∪ (−2, ∞)$.",
+          "fr": "$x < −6$ ou $x > −2$, c’est-à-dire $(−∞, −6) ∪ (−2, ∞)$."
         }
       ],
       "stepDiagram": true
@@ -432,18 +481,21 @@
       "title": {
         "en": "Isolate first: $|x − 1| + 7 < 4$",
         "ar": "اعزل أولاً: $|x − 1| + 7 < 4$",
-        "es": "Primero aísla: $|x − 1| + 7 < 4$"
+        "es": "Primero aísla: $|x − 1| + 7 < 4$",
+        "fr": "Isoler d’abord : $|x − 1| + 7 < 4$"
       },
       "steps": [
         {
           "en": "Subtract 7: $|x − 1| < −3$.",
           "ar": "اطرح 7: $|x − 1| < −3$.",
-          "es": "Resta 7: $|x − 1| < −3$."
+          "es": "Resta 7: $|x − 1| < −3$.",
+          "fr": "Soustrayez 7 : $|x − 1| < −3$."
         },
         {
           "en": "A distance cannot be less than −3: **no solution**. (If it were $|x − 1| + 7 > 4$, it would become $|x − 1| > −3$: **all real numbers**.)",
           "ar": "المسافة لا يمكن أن تكون أقل من −3: **لا حل**. (ولو كانت $|x − 1| + 7 > 4$ لأصبحت $|x − 1| > −3$: **جميع الأعداد الحقيقية**.)",
-          "es": "Una distancia no puede ser menor que −3: **sin solución**. (Si fuera $|x − 1| + 7 > 4$, quedaría $|x − 1| > −3$: **todos los números reales**)."
+          "es": "Una distancia no puede ser menor que −3: **sin solución**. (Si fuera $|x − 1| + 7 > 4$, quedaría $|x − 1| > −3$: **todos los números reales**).",
+          "fr": "Une distance ne peut pas être inférieure à −3 : **aucune solution**. (Si c’était $|x − 1| + 7 > 4$, on aurait $|x − 1| > −3$ : **tous les nombres réels**.)"
         }
       ],
       "stepDiagram": true
@@ -453,17 +505,20 @@
       "wrong": {
         "en": "$|x| > 3$ means $−3 > x > 3$.",
         "ar": "$|x| > 3$ تعني $−3 > x > 3$.",
-        "es": "$|x| > 3$ significa $−3 > x > 3$."
+        "es": "$|x| > 3$ significa $−3 > x > 3$.",
+        "fr": "$|x| > 3$ signifie $−3 > x > 3$."
       },
       "right": {
         "en": "$x < −3$ **or** $x > 3$.",
         "ar": "$x < −3$ **أو** $x > 3$.",
-        "es": "$x < −3$ **o** $x > 3$."
+        "es": "$x < −3$ **o** $x > 3$.",
+        "fr": "$x < −3$ **ou** $x > 3$."
       },
       "why": {
         "en": "No number is both less than −3 and greater than 3. \"Outside\" answers are two separate pieces joined by \"or\".",
         "ar": "لا يوجد عدد أصغر من −3 وأكبر من 3 معاً. وحلول «الخارج» قطعتان منفصلتان يربطهما «أو».",
-        "es": "Ningún número es a la vez menor que −3 y mayor que 3. Las respuestas de «fuera» son dos partes separadas unidas por «o»."
+        "es": "Ningún número es a la vez menor que −3 y mayor que 3. Las respuestas de «fuera» son dos partes separadas unidas por «o».",
+        "fr": "Aucun nombre n’est à la fois inférieur à −3 et supérieur à 3. Les réponses « à l’extérieur » sont deux morceaux séparés reliés par « ou »."
       }
     },
     {
@@ -471,17 +526,20 @@
       "wrong": {
         "en": "$|x| > −1$, so $x < 1$ or $x > −1$... then solve as usual.",
         "ar": "$|x| > −1$، إذن $x < 1$ أو $x > −1$... ثم الحل كالمعتاد.",
-        "es": "$|x| > −1$, así que $x < 1$ o $x > −1$... y luego se resuelve como siempre."
+        "es": "$|x| > −1$, así que $x < 1$ o $x > −1$... y luego se resuelve como siempre.",
+        "fr": "$|x| > −1$, donc $x < 1$ ou $x > −1$... puis on résout comme d’habitude."
       },
       "right": {
         "en": "Stop and think: any distance is more than −1, so the answer is all real numbers.",
         "ar": "توقف وفكّر: كل مسافة أكبر من −1، إذن الحل جميع الأعداد الحقيقية.",
-        "es": "Detente y piensa: toda distancia es mayor que −1, así que la respuesta son todos los números reales."
+        "es": "Detente y piensa: toda distancia es mayor que −1, así que la respuesta son todos los números reales.",
+        "fr": "Arrêtez-vous et réfléchissez : toute distance est supérieure à −1, donc la réponse est tous les nombres réels."
       },
       "why": {
         "en": "The splitting rules are for $r > 0$. When the right side is 0 or negative, use the meaning (distance ≥ 0) instead.",
         "ar": "قواعد التقسيم مخصصة لحالة $r > 0$. وعندما يكون الطرف الأيمن صفراً أو سالباً، استخدم المعنى (المسافة ≥ 0) بدلاً منها.",
-        "es": "Las reglas para separar son para $r > 0$. Cuando el lado derecho es 0 o negativo, usa el significado (distancia ≥ 0)."
+        "es": "Las reglas para separar son para $r > 0$. Cuando el lado derecho es 0 o negativo, usa el significado (distancia ≥ 0).",
+        "fr": "Les règles de séparation sont faites pour $r > 0$. Quand le membre de droite est nul ou négatif, utilisez le sens (distance ≥ 0)."
       }
     },
     {
@@ -491,36 +549,42 @@
           "title": {
             "en": "Manufacturing tolerance",
             "ar": "السماحية في التصنيع",
-            "es": "Tolerancia de fabricación"
+            "es": "Tolerancia de fabricación",
+            "fr": "Tolérance de fabrication"
           },
           "text": {
             "en": "$|L − 50| ≤ 0.2$ describes every acceptable part in one line.",
             "ar": "$|L − 50| ≤ 0.2$ تصف كل قطعة مقبولة في سطر واحد.",
-            "es": "$|L − 50| ≤ 0.2$ describe todas las piezas aceptables en una sola línea."
+            "es": "$|L − 50| ≤ 0.2$ describe todas las piezas aceptables en una sola línea.",
+            "fr": "$|L − 50| ≤ 0.2$ décrit en une ligne toutes les pièces acceptables."
           }
         },
         {
           "title": {
             "en": "Health",
             "ar": "الصحة",
-            "es": "Salud"
+            "es": "Salud",
+            "fr": "Santé"
           },
           "text": {
             "en": "Normal body temperature is roughly $|T − 37| ≤ 0.5$ °C; outside that range may be a sign of fever or cold.",
             "ar": "درجة حرارة الجسم الطبيعية تقريباً $|T − 37| ≤ 0.5$ مئوية، وما خارج هذا النطاق قد يدل على حمّى أو برد.",
-            "es": "La temperatura corporal normal es aproximadamente $|T − 37| ≤ 0.5$ °C; fuera de ese rango puede ser señal de fiebre o de enfriamiento."
+            "es": "La temperatura corporal normal es aproximadamente $|T − 37| ≤ 0.5$ °C; fuera de ese rango puede ser señal de fiebre o de enfriamiento.",
+            "fr": "La température normale du corps vérifie à peu près $|T − 37| ≤ 0.5$ °C ; en dehors, cela peut être un signe de fièvre ou d’hypothermie."
           }
         },
         {
           "title": {
             "en": "Polls and statistics",
             "ar": "استطلاعات الرأي والإحصاء",
-            "es": "Encuestas y estadística"
+            "es": "Encuestas y estadística",
+            "fr": "Sondages et statistiques"
           },
           "text": {
             "en": "\"52% with a margin of error of 3%\" means the true value p satisfies $|p − 52| ≤ 3$.",
             "ar": "«52% بهامش خطأ 3%» تعني أن القيمة الحقيقية p تحقق $|p − 52| ≤ 3$.",
-            "es": "«52% con un margen de error del 3%» significa que el valor verdadero p cumple $|p − 52| ≤ 3$."
+            "es": "«52% con un margen de error del 3%» significa que el valor verdadero p cumple $|p − 52| ≤ 3$.",
+            "fr": "« 52 % avec une marge d’erreur de 3 points » donne pour la vraie valeur p un intervalle plausible $|p − 52| ≤ 3$."
           }
         }
       ]
@@ -530,35 +594,41 @@
       "q": {
         "en": "What is the solution of $|x − 4| < 0$?",
         "ar": "ما حل $|x − 4| < 0$؟",
-        "es": "¿Cuál es la solución de $|x − 4| < 0$?"
+        "es": "¿Cuál es la solución de $|x − 4| < 0$?",
+        "fr": "Quelle est la solution de $|x − 4| < 0$ ?"
       },
       "options": [
         {
           "en": "no solution",
           "ar": "لا حل",
-          "es": "sin solución"
+          "es": "sin solución",
+          "fr": "aucune solution"
         },
         {
           "en": "x = 4",
           "ar": "x = 4",
-          "es": "x = 4"
+          "es": "x = 4",
+          "fr": "x = 4"
         },
         {
           "en": "all real numbers",
           "ar": "جميع الأعداد الحقيقية",
-          "es": "todos los números reales"
+          "es": "todos los números reales",
+          "fr": "tous les nombres réels"
         },
         {
           "en": "x < 4",
           "ar": "x < 4",
-          "es": "x < 4"
+          "es": "x < 4",
+          "fr": "x < 4"
         }
       ],
       "answer": 0,
       "explain": {
         "en": "A distance can never be less than 0. (With ≤ the answer would be x = 4.)",
         "ar": "المسافة لا يمكن أن تكون أقل من 0. (ومع ≤ يكون الحل x = 4.)",
-        "es": "Una distancia nunca puede ser menor que 0. (Con ≤, la respuesta sería x = 4)."
+        "es": "Una distancia nunca puede ser menor que 0. (Con ≤, la respuesta sería x = 4).",
+        "fr": "Une distance ne peut jamais être inférieure à 0. (Avec ≤, la réponse serait x = 4.)"
       }
     },
     {
@@ -566,7 +636,8 @@
       "q": {
         "en": "Which inequality is true for all real numbers?",
         "ar": "أي متباينة صحيحة لجميع الأعداد الحقيقية؟",
-        "es": "¿Qué desigualdad se cumple para todos los números reales?"
+        "es": "¿Qué desigualdad se cumple para todos los números reales?",
+        "fr": "Quelle inéquation est vraie pour tous les nombres réels ?"
       },
       "options": [
         "$|x + 2| ≥ −5$",
@@ -578,7 +649,8 @@
       "explain": {
         "en": "Every distance is at least 0, so it is certainly at least −5. ($|x + 2| > 0$ fails at $x = −2$.)",
         "ar": "كل مسافة لا تقل عن 0، فهي بالتأكيد لا تقل عن −5. ($|x + 2| > 0$ لا تتحقق عند $x = −2$.)",
-        "es": "Toda distancia es al menos 0, así que con seguridad es al menos −5. ($|x + 2| > 0$ falla en $x = −2$)."
+        "es": "Toda distancia es al menos 0, así que con seguridad es al menos −5. ($|x + 2| > 0$ falla en $x = −2$).",
+        "fr": "Toute distance vaut au moins 0, donc certainement au moins −5. ($|x + 2| > 0$ est fausse en $x = −2$.)"
       }
     },
     {
@@ -586,14 +658,16 @@
       "q": {
         "en": "How many integers satisfy $|x − 1| ≤ 3$?",
         "ar": "كم عدداً صحيحاً يحقق $|x − 1| ≤ 3$؟",
-        "es": "¿Cuántos enteros cumplen $|x − 1| ≤ 3$?"
+        "es": "¿Cuántos enteros cumplen $|x − 1| ≤ 3$?",
+        "fr": "Combien d’entiers vérifient $|x − 1| ≤ 3$ ?"
       },
       "answer": 7,
       "tol": 0,
       "solution": {
         "en": "$−3 ≤ x − 1 ≤ 3$ gives $−2 ≤ x ≤ 4$: the integers −2, −1, 0, 1, 2, 3, 4.",
         "ar": "$−3 ≤ x − 1 ≤ 3$ تعطي $−2 ≤ x ≤ 4$: الأعداد الصحيحة −2، −1، 0، 1، 2، 3، 4.",
-        "es": "$−3 ≤ x − 1 ≤ 3$ da $−2 ≤ x ≤ 4$: los enteros −2, −1, 0, 1, 2, 3, 4."
+        "es": "$−3 ≤ x − 1 ≤ 3$ da $−2 ≤ x ≤ 4$: los enteros −2, −1, 0, 1, 2, 3, 4.",
+        "fr": "$−3 ≤ x − 1 ≤ 3$ donne $−2 ≤ x ≤ 4$ : les entiers −2, −1, 0, 1, 2, 3, 4."
       }
     },
     {
@@ -602,17 +676,20 @@
         {
           "en": "$|x − h| < r$: within $r$ of $h$, one interval $(h − r, h + r)$.",
           "ar": "$|x − h| < r$: ضمن $r$ من $h$، فترة واحدة $(h − r, h + r)$.",
-          "es": "$|x − h| < r$: a menos de $r$ de $h$, un intervalo $(h − r, h + r)$."
+          "es": "$|x − h| < r$: a menos de $r$ de $h$, un intervalo $(h − r, h + r)$.",
+          "fr": "$|x − h| < r$ : à moins de $r$ de $h$, un seul intervalle $(h − r, h + r)$."
         },
         {
           "en": "$|x − h| > r$: further than $r$, two rays joined by \"or\".",
           "ar": "$|x − h| > r$: أبعد من $r$، شعاعان يربطهما «أو».",
-          "es": "$|x − h| > r$: a más de $r$, dos semirrectas unidas por «o»."
+          "es": "$|x − h| > r$: a más de $r$, dos semirrectas unidas por «o».",
+          "fr": "$|x − h| > r$ : à plus de $r$, deux demi-droites reliées par « ou »."
         },
         {
           "en": "Negative right side: \"less than\" → no solution; \"greater than\" → all real numbers.",
           "ar": "طرف أيمن سالب: «أقل من» ← لا حل؛ «أكبر من» ← جميع الأعداد الحقيقية.",
-          "es": "Lado derecho negativo: «menor que» → sin solución; «mayor que» → todos los números reales."
+          "es": "Lado derecho negativo: «menor que» → sin solución; «mayor que» → todos los números reales.",
+          "fr": "Membre de droite négatif : « inférieur à » → aucune solution ; « supérieur à » → tous les nombres réels."
         }
       ]
     }
@@ -624,7 +701,8 @@
       "note": {
         "en": "\"less than\" and \"greater than\" cases, with number lines",
         "ar": "حالتا «أقل من» و«أكبر من» مع خطوط الأعداد",
-        "es": "casos «menor que» y «mayor que», con rectas numéricas"
+        "es": "casos «menor que» y «mayor que», con rectas numéricas",
+        "fr": "cas « inférieur à » et « supérieur à », avec des droites numériques"
       }
     },
     {
@@ -633,7 +711,8 @@
       "note": {
         "en": "interval notation and graphical solutions",
         "ar": "رموز الفترات والحلول البيانية",
-        "es": "notación de intervalos y soluciones gráficas"
+        "es": "notación de intervalos y soluciones gráficas",
+        "fr": "notation des intervalles et solutions graphiques"
       }
     },
     {
@@ -642,7 +721,8 @@
       "note": {
         "en": "solving with the distance idea",
         "ar": "الحل باستخدام فكرة المسافة",
-        "es": "resolver con la idea de distancia"
+        "es": "resolver con la idea de distancia",
+        "fr": "résoudre avec l’idée de distance"
       }
     },
     {
@@ -651,13 +731,15 @@
       "note": {
         "en": "plot y = abs(x − 2) and y = 3; the V below the line is the solution of |x − 2| < 3",
         "ar": "ارسم y = abs(x − 2) و y = 3؛ الجزء من V تحت الخط هو حل |x − 2| < 3",
-        "es": "representa y = abs(x − 2) e y = 3; la parte de la V bajo la recta es la solución de |x − 2| < 3"
+        "es": "representa y = abs(x − 2) e y = 3; la parte de la V bajo la recta es la solución de |x − 2| < 3",
+        "fr": "tracez y = abs(x − 2) et y = 3 ; le V sous la droite est la solution de |x − 2| < 3"
       }
     }
   ],
   "definition": {
     "en": "An absolute-value inequality compares a distance with a bound. For example, $|x-a|<r$ asks which numbers are less than distance $r$ from $a$.",
     "ar": "متباينة القيمة المطلقة تقارن مسافة بحدّ معيّن. فمثلاً، $|x-a|<r$ تسأل عن الأعداد التي تبعد عن $a$ مسافة أقل من $r$.",
-    "es": "Una desigualdad con valor absoluto compara una distancia con una cota. Por ejemplo, $|x-a|<r$ pregunta qué números están a menos de la distancia $r$ de $a$."
+    "es": "Una desigualdad con valor absoluto compara una distancia con una cota. Por ejemplo, $|x-a|<r$ pregunta qué números están a menos de la distancia $r$ de $a$.",
+    "fr": "Une inéquation avec valeur absolue compare une distance à une borne. Par exemple, $|x-a|<r$ demande quels nombres sont à une distance de $a$ inférieure à $r$."
   }
 }

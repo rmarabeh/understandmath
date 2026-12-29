@@ -13,28 +13,33 @@
   "title": {
     "en": "Understanding probability",
     "ar": "فهم الاحتمالات",
-    "es": "Entender la probabilidad"
+    "es": "Entender la probabilidad",
+    "fr": "Comprendre les probabilités"
   },
   "question": {
     "en": "If a coin is fair, why don't we get exactly half heads?",
     "ar": "إذا كانت القطعة النقدية منتظمة، فلماذا لا نحصل على الصورة في نصف الرميات بالضبط؟",
-    "es": "Si una moneda es justa, ¿por qué no sale cara exactamente la mitad de las veces?"
+    "es": "Si una moneda es justa, ¿por qué no sale cara exactamente la mitad de las veces?",
+    "fr": "Si une pièce est équilibrée, pourquoi n’obtient-on pas exactement la moitié de faces ?"
   },
   "objectives": [
     {
       "en": "Calculate probabilities of equally likely outcomes.",
       "ar": "حساب احتمالات النواتج المتساوية الفرص.",
-      "es": "Calcular probabilidades de resultados igualmente probables."
+      "es": "Calcular probabilidades de resultados igualmente probables.",
+      "fr": "Calculer des probabilités d’issues équiprobables."
     },
     {
       "en": "Distinguish probability from observed frequency.",
       "ar": "التمييز بين الاحتمال والتكرار النسبي المشاهد.",
-      "es": "Distinguir la probabilidad de la frecuencia observada."
+      "es": "Distinguir la probabilidad de la frecuencia observada.",
+      "fr": "Distinguer la probabilité de la fréquence observée."
     },
     {
       "en": "Use the complement rule and avoid the gambler's fallacy.",
       "ar": "استخدام قاعدة الحدث المتمم وتجنّب «مغالطة المقامر».",
-      "es": "Usar la regla del complemento y evitar la falacia del jugador."
+      "es": "Usar la regla del complemento y evitar la falacia del jugador.",
+      "fr": "Utiliser la règle du complémentaire et éviter l’erreur du parieur."
     }
   ],
   "blocks": [
@@ -43,7 +48,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -51,12 +57,14 @@
       "title": {
         "en": "Is this coin fair?",
         "ar": "هل هذه القطعة النقدية منتظمة؟",
-        "es": "¿Es justa esta moneda?"
+        "es": "¿Es justa esta moneda?",
+        "fr": "Cette pièce est-elle équilibrée ?"
       },
       "text": {
         "en": "A football referee tosses a coin to decide who kicks off. A player complains that the coin \"always\" lands heads. How can we test that? We cannot predict one toss, but we can count what happens over many tosses and compare it with what a fair coin should do.",
         "ar": "يرمي حكم كرة القدم قطعة نقدية ليقرر من يبدأ اللعب. يشتكي لاعب من أنها «دائماً» تستقر على الصورة. كيف نختبر ذلك؟ لا نستطيع التنبؤ برمية واحدة، لكن يمكننا أن نعد ما يحدث في رميات كثيرة ونقارنه بما يجب أن تفعله قطعة منتظمة.",
-        "es": "Un árbitro de fútbol lanza una moneda para decidir quién saca. Un jugador se queja de que «siempre» sale cara. ¿Cómo podemos comprobarlo? No podemos predecir un lanzamiento, pero sí contar qué ocurre en muchos y compararlo con lo que debería hacer una moneda justa."
+        "es": "Un árbitro de fútbol lanza una moneda para decidir quién saca. Un jugador se queja de que «siempre» sale cara. ¿Cómo podemos comprobarlo? No podemos predecir un lanzamiento, pero sí contar qué ocurre en muchos y compararlo con lo que debería hacer una moneda justa.",
+        "fr": "L’arbitre d’un match de football lance une pièce pour décider qui donne le coup d’envoi. Un joueur se plaint que la pièce tombe « toujours » sur face. Comment le vérifier ? On ne peut pas prédire un lancer, mais on peut compter ce qui se passe sur de nombreux lancers et le comparer à ce que donnerait une pièce équilibrée."
       }
     },
     {
@@ -68,7 +76,8 @@
           "label": {
             "en": "Who kicks off?",
             "ar": "من يبدأ اللعب؟",
-            "es": "¿Quién saca?"
+            "es": "¿Quién saca?",
+            "fr": "Qui donne le coup d’envoi ?"
           },
           "value": ""
         },
@@ -77,7 +86,8 @@
           "label": {
             "en": "Toss the coin",
             "ar": "ارمِ العملة",
-            "es": "Lanza la moneda"
+            "es": "Lanza la moneda",
+            "fr": "Lancer la pièce"
           },
           "value": ""
         },
@@ -86,7 +96,8 @@
           "label": {
             "en": "Count heads and tails",
             "ar": "عدّ نتائج كل وجه",
-            "es": "Cuenta caras y cruces"
+            "es": "Cuenta caras y cruces",
+            "fr": "Compter les faces et les piles"
           },
           "value": ""
         }
@@ -94,7 +105,8 @@
       "caption": {
         "en": "Who kicks off?, Toss the coin, Count heads and tails.",
         "ar": "من يبدأ اللعب؟، ارمِ العملة، عدّ نتائج كل وجه.",
-        "es": "¿Quién saca?, Lanza la moneda, Cuenta caras y cruces."
+        "es": "¿Quién saca?, Lanza la moneda, Cuenta caras y cruces.",
+        "fr": "Qui donne le coup d’envoi ?, Lancer la pièce, Compter les faces et les piles."
       }
     },
     {
@@ -106,7 +118,8 @@
           "label": {
             "en": "10 tosses",
             "ar": "١٠ رميات",
-            "es": "10 lanzamientos"
+            "es": "10 lanzamientos",
+            "fr": "10 lancers"
           },
           "value": 70,
           "text": "70%"
@@ -115,7 +128,8 @@
           "label": {
             "en": "100 tosses",
             "ar": "١٠٠ رمية",
-            "es": "100 lanzamientos"
+            "es": "100 lanzamientos",
+            "fr": "100 lancers"
           },
           "value": 54,
           "text": "54%"
@@ -124,7 +138,8 @@
           "label": {
             "en": "1000 tosses",
             "ar": "١٠٠٠ رمية",
-            "es": "1000 lanzamientos"
+            "es": "1000 lanzamientos",
+            "fr": "1000 lancers"
           },
           "value": 49.7,
           "text": "49.7%"
@@ -133,7 +148,8 @@
           "label": {
             "en": "10000 tosses",
             "ar": "١٠٠٠٠ رمية",
-            "es": "10 000 lanzamientos"
+            "es": "10 000 lanzamientos",
+            "fr": "10000 lancers"
           },
           "value": 50.2,
           "text": "50.2%"
@@ -142,7 +158,8 @@
       "caption": {
         "en": "Percentage of heads: the more tosses, the closer to 50%.",
         "ar": "نسبة الصور: كلما زادت الرميات اقتربت النسبة من ٥٠٪.",
-        "es": "Porcentaje de caras: cuantos más lanzamientos, más cerca del 50%."
+        "es": "Porcentaje de caras: cuantos más lanzamientos, más cerca del 50%.",
+        "fr": "Pourcentage de faces : plus il y a de lancers, plus on est proche de 50 %."
       }
     },
     {
@@ -151,17 +168,20 @@
         {
           "en": "Tosses",
           "ar": "الرميات",
-          "es": "Lanzamientos"
+          "es": "Lanzamientos",
+          "fr": "Lancers"
         },
         {
           "en": "Heads (example run)",
           "ar": "الصور (تجربة نموذجية)",
-          "es": "Caras (ejemplo)"
+          "es": "Caras (ejemplo)",
+          "fr": "Faces (exemple de série)"
         },
         {
           "en": "Fraction of heads",
           "ar": "نسبة الصور",
-          "es": "Fracción de caras"
+          "es": "Fracción de caras",
+          "fr": "Proportion de faces"
         }
       ],
       "rows": [
@@ -189,7 +209,8 @@
       "caption": {
         "en": "With more tosses the fraction settles near 0.5, but the count is rarely exactly half.",
         "ar": "كلما زادت الرميات استقرت النسبة قرب ٠٫٥، لكن العدد نادراً ما يكون النصف تماماً.",
-        "es": "Con más lanzamientos la fracción se estabiliza cerca de 0.5, pero el recuento rara vez es exactamente la mitad."
+        "es": "Con más lanzamientos la fracción se estabiliza cerca de 0.5, pero el recuento rara vez es exactamente la mitad.",
+        "fr": "Avec plus de lancers, la proportion se stabilise près de 0.5, mais le compte est rarement exactement la moitié."
       }
     },
     {
@@ -197,7 +218,8 @@
       "text": {
         "en": "Seven heads in ten tosses is not suspicious; small samples wander a lot. Over thousands of tosses a fair coin settles close to one half. The **probability** of heads, $[[1|2]]$, is that long-run fraction. Below you can run the experiment yourself, then we will see how to calculate probabilities without tossing at all.",
         "ar": "سبع صور في عشر رميات ليست أمراً مريباً، فالعينات الصغيرة تتأرجح كثيراً. أما على مدى آلاف الرميات فتستقر القطعة المنتظمة قرب النصف. و**احتمال** ظهور الصورة، $[[1|2]]$، هو هذه النسبة على المدى الطويل. يمكنك أدناه إجراء التجربة بنفسك، ثم سنرى كيف نحسب الاحتمالات دون أي رمي.",
-        "es": "Siete caras en diez lanzamientos no es sospechoso; las muestras pequeñas varían mucho. Con miles de lanzamientos, una moneda justa se estabiliza cerca de un medio. La **probabilidad** de cara, $[[1|2]]$, es esa fracción a largo plazo. Abajo puedes hacer tú el experimento; luego veremos cómo calcular probabilidades sin lanzar nada."
+        "es": "Siete caras en diez lanzamientos no es sospechoso; las muestras pequeñas varían mucho. Con miles de lanzamientos, una moneda justa se estabiliza cerca de un medio. La **probabilidad** de cara, $[[1|2]]$, es esa fracción a largo plazo. Abajo puedes hacer tú el experimento; luego veremos cómo calcular probabilidades sin lanzar nada.",
+        "fr": "Sept faces en dix lancers n’ont rien de suspect ; les petits échantillons fluctuent beaucoup. Sur des milliers de lancers, une pièce équilibrée se stabilise près d’un demi. La **probabilité** de face, $[[1|2]]$, est cette proportion à long terme. Vous pouvez faire l’expérience ci-dessous, puis nous verrons comment calculer des probabilités sans rien lancer."
       }
     },
     {
@@ -205,7 +227,8 @@
       "text": {
         "en": "Experiment first",
         "ar": "ابدأ بالتجربة",
-        "es": "Primero, experimenta"
+        "es": "Primero, experimenta",
+        "fr": "L’expérience d’abord"
       }
     },
     {
@@ -213,7 +236,8 @@
       "text": {
         "en": "Toss the virtual coin 10 times, then 100, then 1000. Watch the percentage of heads. It wanders at first and then settles near 50%, but it is rarely exactly 50%.",
         "ar": "ارمِ القطعة النقدية الافتراضية ١٠ مرات، ثم ١٠٠، ثم ١٠٠٠، وراقب نسبة الصورة. تتأرجح في البداية ثم تستقر قرب ٥٠٪، لكنها نادراً ما تساوي ٥٠٪ تماماً.",
-        "es": "Lanza la moneda virtual 10 veces, luego 100 y luego 1000. Observa el porcentaje de caras. Al principio varía y luego se estabiliza cerca del 50%, pero rara vez es exactamente 50%."
+        "es": "Lanza la moneda virtual 10 veces, luego 100 y luego 1000. Observa el porcentaje de caras. Al principio varía y luego se estabiliza cerca del 50%, pero rara vez es exactamente 50%.",
+        "fr": "Lancez la pièce virtuelle 10 fois, puis 100, puis 1000. Observez le pourcentage de faces. Il fluctue au début, puis se stabilise près de 50 %, mais il vaut rarement exactement 50 %."
       }
     },
     {
@@ -225,7 +249,8 @@
       "text": {
         "en": "If all outcomes of an experiment are equally likely, the probability of an event $A$ is $P(A) = [[number of outcomes in A|total number of outcomes]]$. Every probability lies between 0 (impossible) and 1 (certain).",
         "ar": "إذا كانت جميع نواتج تجربة متساوية الفرص، فإن احتمال الحدث $A$ هو $P(A) = [[عدد النواتج في A|العدد الكلي للنواتج]]$. وكل احتمال يقع بين ٠ (مستحيل) و١ (مؤكد).",
-        "es": "Si todos los resultados de un experimento son igualmente probables, la probabilidad de un suceso $A$ es $P(A) = [[número de resultados en A|número total de resultados]]$. Toda probabilidad está entre 0 (imposible) y 1 (seguro)."
+        "es": "Si todos los resultados de un experimento son igualmente probables, la probabilidad de un suceso $A$ es $P(A) = [[número de resultados en A|número total de resultados]]$. Toda probabilidad está entre 0 (imposible) y 1 (seguro).",
+        "fr": "Si toutes les issues d’une expérience sont équiprobables, la probabilité d’un événement $A$ est $P(A) = [[nombre d’issues dans A|nombre total d’issues]]$. Toute probabilité est comprise entre 0 (impossible) et 1 (certain)."
       }
     },
     {
@@ -239,13 +264,15 @@
       "label": {
         "en": "2 dice: 36 equally likely outcomes",
         "ar": "حجرا نرد: 36 نتيجة متساوية الاحتمال",
-        "es": "2 dados: 36 resultados igualmente probables"
+        "es": "2 dados: 36 resultados igualmente probables",
+        "fr": "2 dés : 36 issues équiprobables"
       },
       "dur": 2200,
       "caption": {
         "en": "Each die has 6 faces, so two dice give 6 × 6 = 36 outcomes. Any 6 of them (like the red row) make a probability of $[[6|36]] = [[1|6]]$.",
         "ar": "لكل حجر 6 أوجه، لذا يعطي حجران 6 × 6 = 36 نتيجة. وأي 6 منها (مثل الصف الأحمر) تعطي احتمالاً قدره $[[6|36]] = [[1|6]]$.",
-        "es": "Cada dado tiene 6 caras, así que dos dados dan 6 × 6 = 36 resultados. Seis de ellos cualesquiera (como la fila roja) tienen probabilidad $[[6|36]] = [[1|6]]$."
+        "es": "Cada dado tiene 6 caras, así que dos dados dan 6 × 6 = 36 resultados. Seis de ellos cualesquiera (como la fila roja) tienen probabilidad $[[6|36]] = [[1|6]]$.",
+        "fr": "Chaque dé a 6 faces, donc deux dés donnent 6 × 6 = 36 issues. Six d’entre elles (comme la ligne rouge) forment une probabilité de $[[6|36]] = [[1|6]]$."
       }
     },
     {
@@ -253,7 +280,8 @@
       "tex": {
         "en": "0 ≤ P(A) ≤ 1        P(not A) = 1 − P(A)",
         "ar": "0 ≤ P(A) ≤ 1        P(not A) = 1 − P(A)",
-        "es": "0 ≤ P(A) ≤ 1        P(no A) = 1 − P(A)"
+        "es": "0 ≤ P(A) ≤ 1        P(no A) = 1 − P(A)",
+        "fr": "0 ≤ P(A) ≤ 1        P(non A) = 1 − P(A)"
       }
     },
     {
@@ -261,7 +289,8 @@
       "text": {
         "en": "Probability describes what happens **in the long run**, not in a few trials. Jacob Bernoulli proved the law of large numbers: as the number of independent trials grows, the relative frequency gets closer and closer to the probability. Closer, though, does not mean equal; the count of heads still varies by chance.",
         "ar": "الاحتمال يصف ما يحدث **على المدى الطويل** لا في عدد قليل من المحاولات. وقد برهن ياكوب برنولي قانون الأعداد الكبيرة: كلما زاد عدد المحاولات المستقلة اقترب التكرار النسبي من الاحتمال أكثر فأكثر. لكن الاقتراب لا يعني التساوي، فعدد مرات ظهور الصورة يبقى متغيراً بالصدفة.",
-        "es": "La probabilidad describe lo que ocurre **a largo plazo**, no en unos pocos intentos. Jacob Bernoulli demostró la ley de los grandes números: a medida que crece el número de ensayos independientes, la frecuencia relativa se acerca cada vez más a la probabilidad. Pero acercarse no es ser igual; el recuento de caras sigue variando por azar."
+        "es": "La probabilidad describe lo que ocurre **a largo plazo**, no en unos pocos intentos. Jacob Bernoulli demostró la ley de los grandes números: a medida que crece el número de ensayos independientes, la frecuencia relativa se acerca cada vez más a la probabilidad. Pero acercarse no es ser igual; el recuento de caras sigue variando por azar.",
+        "fr": "La probabilité décrit ce qui se passe **à long terme**, et non sur quelques essais. Jacques Bernoulli a démontré la loi des grands nombres : quand le nombre d’essais indépendants augmente, la fréquence relative se rapproche de plus en plus de la probabilité. Se rapprocher ne veut pourtant pas dire être égal ; le nombre de faces varie toujours au hasard."
       }
     },
     {
@@ -269,23 +298,27 @@
       "title": {
         "en": "Two dice: the sum is 7",
         "ar": "حجرا نرد: المجموع ٧",
-        "es": "Dos dados: la suma es 7"
+        "es": "Dos dados: la suma es 7",
+        "fr": "Deux dés : la somme est 7"
       },
       "steps": [
         {
           "en": "Two dice give $6 × 6 = 36$ equally likely ordered outcomes.",
           "ar": "حجرا النرد يعطيان $6 × 6 = 36$ ناتجاً مرتباً متساوي الفرص.",
-          "es": "Dos dados dan $6 × 6 = 36$ resultados ordenados igualmente probables."
+          "es": "Dos dados dan $6 × 6 = 36$ resultados ordenados igualmente probables.",
+          "fr": "Deux dés donnent $6 × 6 = 36$ issues ordonnées équiprobables."
         },
         {
           "en": "Sum 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1), which is 6 outcomes.",
           "ar": "المجموع ٧: (١،٦) و(٢،٥) و(٣،٤) و(٤،٣) و(٥،٢) و(٦،١)، أي ٦ نواتج.",
-          "es": "Suma 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1), es decir, 6 resultados."
+          "es": "Suma 7: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1), es decir, 6 resultados.",
+          "fr": "Somme 7 : (1,6), (2,5), (3,4), (4,3), (5,2), (6,1), soit 6 issues."
         },
         {
           "en": "$P(\\text{sum } 7) = [[6|36]] = [[1|6]]$.",
           "ar": "$P(7) = [[6|36]] = [[1|6]]$.",
-          "es": "$P(\\text{suma } 7) = [[6|36]] = [[1|6]]$."
+          "es": "$P(\\text{suma } 7) = [[6|36]] = [[1|6]]$.",
+          "fr": "$P(\\text{somme } 7) = [[6|36]] = [[1|6]]$."
         }
       ]
     },
@@ -295,7 +328,8 @@
       "caption": {
         "en": "Rows show the first die and columns the second. Six of the 36 cells sum to seven.",
         "ar": "تمثّل الصفوف حجر النرد الأول، وتمثّل الأعمدة الثاني. مجموع ستٍّ من الخلايا الـ٣٦ يساوي سبعة.",
-        "es": "Las filas muestran el primer dado y las columnas, el segundo. Seis de las 36 casillas suman siete."
+        "es": "Las filas muestran el primer dado y las columnas, el segundo. Seis de las 36 casillas suman siete.",
+        "fr": "Les lignes montrent le premier dé et les colonnes le second. Six des 36 cases ont pour somme sept."
       }
     },
     {
@@ -303,7 +337,8 @@
       "text": {
         "en": "When does the first draw change the second?",
         "ar": "متى يغيّر السحب الأول احتمال السحب الثاني؟",
-        "es": "¿Cuándo cambia la primera extracción a la segunda?"
+        "es": "¿Cuándo cambia la primera extracción a la segunda?",
+        "fr": "Quand le premier tirage modifie-t-il le second ?"
       }
     },
     {
@@ -311,7 +346,8 @@
       "text": {
         "en": "Two events are **independent** if knowing that one occurred leaves the probability of the other unchanged. A **conditional probability** is the chance of an event after we learn that a given condition holds.",
         "ar": "حدثان **مستقلان** إذا بقي احتمال أحدهما كما هو عند معرفة أن الآخر وقع. و**الاحتمال الشرطي** هو احتمال وقوع حدث بعد أن نعرف أن شرطاً معيّناً تحقّق.",
-        "es": "Dos sucesos son **independientes** si saber que uno ocurrió no cambia la probabilidad del otro. Una **probabilidad condicional** es la probabilidad de un suceso cuando ya sabemos que se cumple cierta condición."
+        "es": "Dos sucesos son **independientes** si saber que uno ocurrió no cambia la probabilidad del otro. Una **probabilidad condicional** es la probabilidad de un suceso cuando ya sabemos que se cumple cierta condición.",
+        "fr": "Deux événements sont **indépendants** si savoir que l’un s’est produit ne change pas la probabilité de l’autre. Une **probabilité conditionnelle** est la probabilité d’un événement une fois que l’on sait qu’une condition donnée est vérifiée."
       }
     },
     {
@@ -319,7 +355,8 @@
       "text": {
         "en": "A bag contains 2 red and 2 blue counters. Draw one at random. Suppose it is red. Compare the chance of red on the next draw when you put the first counter back and when you keep it out.",
         "ar": "في كيس قطعتان حمراوان وقطعتان زرقاوان. اسحب قطعة عشوائياً، وافترض أنها حمراء. قارن احتمال ظهور الأحمر في السحب التالي إذا أعدت القطعة إلى الكيس وإذا أبقيتها خارجه.",
-        "es": "Una bolsa contiene 2 fichas rojas y 2 azules. Extrae una al azar. Supón que es roja. Compara la probabilidad de roja en la siguiente extracción si devuelves la primera ficha y si la dejas fuera."
+        "es": "Una bolsa contiene 2 fichas rojas y 2 azules. Extrae una al azar. Supón que es roja. Compara la probabilidad de roja en la siguiente extracción si devuelves la primera ficha y si la dejas fuera.",
+        "fr": "Un sac contient 2 jetons rouges et 2 bleus. Tirez-en un au hasard. Supposez qu’il soit rouge. Comparez la probabilité de tirer un rouge ensuite quand vous remettez le premier jeton et quand vous le gardez dehors."
       }
     },
     {
@@ -331,7 +368,8 @@
       "text": {
         "en": "To find the chance of **two reds**, follow one path. Multiply the chance of the first red by the updated chance of the second red. With replacement this is $[[2|4]] × [[2|4]] = [[1|4]]$. Without replacement it is $[[2|4]] × [[1|3]] = [[1|6]]$.",
         "ar": "لإيجاد احتمال **قطعتين حمراوين**، تتبّع مساراً واحداً. اضرب احتمال الأحمر في السحب الأول في احتمال الأحمر في السحب الثاني بعد معرفة نتيجة الأول. مع الإرجاع نحصل على $[[2|4]] × [[2|4]] = [[1|4]]$، وبدون الإرجاع نحصل على $[[2|4]] × [[1|3]] = [[1|6]]$.",
-        "es": "Para hallar la probabilidad de **dos rojas**, sigue un camino. Multiplica la probabilidad de la primera roja por la probabilidad actualizada de la segunda. Con reemplazo es $[[2|4]] × [[2|4]] = [[1|4]]$. Sin reemplazo es $[[2|4]] × [[1|3]] = [[1|6]]$."
+        "es": "Para hallar la probabilidad de **dos rojas**, sigue un camino. Multiplica la probabilidad de la primera roja por la probabilidad actualizada de la segunda. Con reemplazo es $[[2|4]] × [[2|4]] = [[1|4]]$. Sin reemplazo es $[[2|4]] × [[1|3]] = [[1|6]]$.",
+        "fr": "Pour trouver la probabilité d’obtenir **deux rouges**, suivez un seul chemin. Multipliez la probabilité du premier rouge par la probabilité mise à jour du second. Avec remise, on obtient $[[2|4]] × [[2|4]] = [[1|4]]$. Sans remise, $[[2|4]] × [[1|3]] = [[1|6]]$."
       }
     },
     {
@@ -339,30 +377,35 @@
       "title": {
         "en": "At least one head in two tosses",
         "ar": "صورة واحدة على الأقل في رميتين",
-        "es": "Al menos una cara en dos lanzamientos"
+        "es": "Al menos una cara en dos lanzamientos",
+        "fr": "Au moins une face en deux lancers"
       },
       "intro": {
         "en": "Toss a fair coin twice. What is the chance of seeing a head at least once?",
         "ar": "ارمِ قطعة نقدية منتظمة مرتين. ما احتمال ظهور الصورة مرة واحدة على الأقل؟",
-        "es": "Lanza una moneda justa dos veces. ¿Cuál es la probabilidad de ver cara al menos una vez?"
+        "es": "Lanza una moneda justa dos veces. ¿Cuál es la probabilidad de ver cara al menos una vez?",
+        "fr": "Lancez deux fois une pièce équilibrée. Quelle est la probabilité de voir face au moins une fois ?"
       },
       "figure": {
         "kind": "probability-tree",
         "start": {
           "en": "Start",
           "ar": "البداية",
-          "es": "Inicio"
+          "es": "Inicio",
+          "fr": "Départ"
         },
         "stages": [
           {
             "en": "First toss",
             "ar": "الرمية الأولى",
-            "es": "Primer lanzamiento"
+            "es": "Primer lanzamiento",
+            "fr": "Premier lancer"
           },
           {
             "en": "Second toss",
             "ar": "الرمية الثانية",
-            "es": "2.º lanzamiento"
+            "es": "2.º lanzamiento",
+            "fr": "Deuxième lancer"
           }
         ],
         "children": [
@@ -370,7 +413,8 @@
             "label": {
               "en": "Heads",
               "ar": "صورة",
-              "es": "Caras"
+              "es": "Caras",
+              "fr": "Face"
             },
             "chance": [
               1,
@@ -381,7 +425,8 @@
                 "label": {
                   "en": "Heads",
                   "ar": "صورة",
-                  "es": "Caras"
+                  "es": "Caras",
+                  "fr": "Face"
                 },
                 "chance": [
                   1,
@@ -392,7 +437,8 @@
                 "label": {
                   "en": "Tails",
                   "ar": "كتابة",
-                  "es": "Cruces"
+                  "es": "Cruces",
+                  "fr": "Pile"
                 },
                 "chance": [
                   1,
@@ -405,7 +451,8 @@
             "label": {
               "en": "Tails",
               "ar": "كتابة",
-              "es": "Cruces"
+              "es": "Cruces",
+              "fr": "Pile"
             },
             "chance": [
               1,
@@ -416,7 +463,8 @@
                 "label": {
                   "en": "Heads",
                   "ar": "صورة",
-                  "es": "Caras"
+                  "es": "Caras",
+                  "fr": "Face"
                 },
                 "chance": [
                   1,
@@ -427,7 +475,8 @@
                 "label": {
                   "en": "Tails",
                   "ar": "كتابة",
-                  "es": "Cruces"
+                  "es": "Cruces",
+                  "fr": "Pile"
                 },
                 "chance": [
                   1,
@@ -441,19 +490,22 @@
         "caption": {
           "en": "Multiply along one path to find its probability. The highlighted path is tails on both tosses, with probability $[[1|2]] × [[1|2]] = [[1|4]]$.",
           "ar": "اضرب الاحتمالات على طول المسار الواحد. المسار الملوّن يمثّل ظهور الكتابة في الرميتين، واحتماله $[[1|2]] × [[1|2]] = [[1|4]]$.",
-          "es": "Multiplica a lo largo de un camino para hallar su probabilidad. El camino resaltado es cruz en ambos lanzamientos, con probabilidad $[[1|2]] × [[1|2]] = [[1|4]]$."
+          "es": "Multiplica a lo largo de un camino para hallar su probabilidad. El camino resaltado es cruz en ambos lanzamientos, con probabilidad $[[1|2]] × [[1|2]] = [[1|4]]$.",
+          "fr": "Multipliez le long d’un chemin pour trouver sa probabilité. Le chemin surligné donne pile aux deux lancers, avec une probabilité de $[[1|2]] × [[1|2]] = [[1|4]]$."
         }
       },
       "steps": [
         {
           "en": "The opposite event is \"no heads\", i.e. tails both times: $P = [[1|2]] × [[1|2]] = [[1|4]]$.",
           "ar": "الحدث المتمم هو «لا صورة»، أي كتابة في المرتين: $P = [[1|2]] × [[1|2]] = [[1|4]]$.",
-          "es": "El suceso contrario es «ninguna cara», es decir, cruz las dos veces: $P = [[1|2]] × [[1|2]] = [[1|4]]$."
+          "es": "El suceso contrario es «ninguna cara», es decir, cruz las dos veces: $P = [[1|2]] × [[1|2]] = [[1|4]]$.",
+          "fr": "L’événement contraire est « aucune face », c’est-à-dire pile les deux fois : $P = [[1|2]] × [[1|2]] = [[1|4]]$."
         },
         {
           "en": "So $P(\\text{at least one head}) = 1 − [[1|4]] = [[3|4]]$.",
           "ar": "إذن احتمال صورة واحدة على الأقل $= 1 − [[1|4]] = [[3|4]]$.",
-          "es": "Por tanto, $P(\\text{al menos una cara}) = 1 − [[1|4]] = [[3|4]]$."
+          "es": "Por tanto, $P(\\text{al menos una cara}) = 1 − [[1|4]] = [[3|4]]$.",
+          "fr": "Donc $P(\\text{au moins une face}) = 1 − [[1|4]] = [[3|4]]$."
         }
       ]
     },
@@ -462,17 +514,20 @@
       "wrong": {
         "en": "After five heads in a row, tails is \"due\".",
         "ar": "بعد خمس صور متتالية «حان دور» الكتابة.",
-        "es": "Tras cinco caras seguidas, «toca» cruz."
+        "es": "Tras cinco caras seguidas, «toca» cruz.",
+        "fr": "Après cinq faces d’affilée, c’est « au tour » de pile."
       },
       "right": {
         "en": "The next toss is still $[[1|2]]$ heads, $[[1|2]]$ tails.",
         "ar": "الرمية التالية احتمالها ما زال $[[1|2]]$ للصورة و $[[1|2]]$ للكتابة.",
-        "es": "El siguiente lanzamiento sigue siendo $[[1|2]]$ cara, $[[1|2]]$ cruz."
+        "es": "El siguiente lanzamiento sigue siendo $[[1|2]]$ cara, $[[1|2]]$ cruz.",
+        "fr": "Le prochain lancer reste à $[[1|2]]$ pour face et $[[1|2]]$ pour pile."
       },
       "why": {
         "en": "The coin has no memory: tosses are independent. This error is called the gambler's fallacy.",
         "ar": "القطعة النقدية لا ذاكرة لها، فالرميات مستقلة. ويُسمى هذا الخطأ مغالطة المقامر.",
-        "es": "La moneda no tiene memoria: los lanzamientos son independientes. Este error se llama falacia del jugador."
+        "es": "La moneda no tiene memoria: los lanzamientos son independientes. Este error se llama falacia del jugador.",
+        "fr": "La pièce n’a pas de mémoire : les lancers sont indépendants. Cette erreur s’appelle l’erreur du parieur."
       }
     },
     {
@@ -480,17 +535,20 @@
       "wrong": {
         "en": "The sums 2 to 12 of two dice are equally likely, so $P(\\text{sum } 7) = [[1|11]]$.",
         "ar": "مجاميع حجري النرد من ٢ إلى ١٢ متساوية الفرص، إذن $P(7) = [[1|11]]$.",
-        "es": "Las sumas de 2 a 12 con dos dados son igualmente probables, así que $P(\\text{suma } 7) = [[1|11]]$."
+        "es": "Las sumas de 2 a 12 con dos dados son igualmente probables, así que $P(\\text{suma } 7) = [[1|11]]$.",
+        "fr": "Les sommes de 2 à 12 de deux dés sont équiprobables, donc $P(\\text{somme } 7) = [[1|11]]$."
       },
       "right": {
         "en": "$P(\\text{sum } 7) = [[1|6]]$, while $P(\\text{sum } 2) = [[1|36]]$.",
         "ar": "$P(7) = [[1|6]]$، بينما $P(2) = [[1|36]]$.",
-        "es": "$P(\\text{suma } 7) = [[1|6]]$, mientras que $P(\\text{suma } 2) = [[1|36]]$."
+        "es": "$P(\\text{suma } 7) = [[1|6]]$, mientras que $P(\\text{suma } 2) = [[1|36]]$.",
+        "fr": "$P(\\text{somme } 7) = [[1|6]]$, alors que $P(\\text{somme } 2) = [[1|36]]$."
       },
       "why": {
         "en": "Count the underlying equally likely outcomes, not the possible totals.",
         "ar": "اعدد النواتج الأساسية المتساوية الفرص، لا المجاميع الممكنة.",
-        "es": "Cuenta los resultados básicos igualmente probables, no los totales posibles."
+        "es": "Cuenta los resultados básicos igualmente probables, no los totales posibles.",
+        "fr": "Comptez les issues équiprobables de base, et non les totaux possibles."
       }
     },
     {
@@ -500,36 +558,42 @@
           "title": {
             "en": "Weather",
             "ar": "الطقس",
-            "es": "El tiempo"
+            "es": "El tiempo",
+            "fr": "Météo"
           },
           "text": {
             "en": "\"70% chance of rain\" summarises many similar past situations.",
             "ar": "«احتمال هطول المطر ٧٠٪» يلخّص حالات سابقة كثيرة مشابهة.",
-            "es": "«70% de probabilidad de lluvia» resume muchas situaciones pasadas similares."
+            "es": "«70% de probabilidad de lluvia» resume muchas situaciones pasadas similares.",
+            "fr": "« 70 % de risque de pluie » résume de nombreuses situations passées semblables."
           }
         },
         {
           "title": {
             "en": "Medicine",
             "ar": "الطب",
-            "es": "Medicina"
+            "es": "Medicina",
+            "fr": "Médecine"
           },
           "text": {
             "en": "Clinical trials compare how often outcomes occur with and without a treatment.",
             "ar": "تقارن التجارب السريرية تكرار النتائج مع العلاج ومن دونه.",
-            "es": "Los ensayos clínicos comparan con qué frecuencia ocurren los resultados con y sin un tratamiento."
+            "es": "Los ensayos clínicos comparan con qué frecuencia ocurren los resultados con y sin un tratamiento.",
+            "fr": "Les essais cliniques comparent la fréquence des résultats avec et sans traitement."
           }
         },
         {
           "title": {
             "en": "Insurance",
             "ar": "التأمين",
-            "es": "Seguros"
+            "es": "Seguros",
+            "fr": "Assurance"
           },
           "text": {
             "en": "Premiums are set from the probabilities of claims across many people.",
             "ar": "تُحدَّد أقساط التأمين من احتمالات المطالبات بين أعداد كبيرة من الناس.",
-            "es": "Las primas se fijan a partir de las probabilidades de siniestro entre muchas personas."
+            "es": "Las primas se fijan a partir de las probabilidades de siniestro entre muchas personas.",
+            "fr": "Les primes sont fixées à partir des probabilités de sinistres sur un grand nombre de personnes."
           }
         }
       ]
@@ -540,7 +604,8 @@
       "text": {
         "en": "In the 9th century al-Kindi used the frequencies of letters to break codes, an early use of statistics. Gerolamo Cardano wrote on games of chance in the 16th century. Probability as a mathematical theory is usually dated to the 1654 letters between Blaise Pascal and Pierre de Fermat on how to divide the stakes of an unfinished game, and Jacob Bernoulli's Ars Conjectandi (1713) proved the law of large numbers.",
         "ar": "في القرن التاسع استخدم الكندي تكرار الحروف لكسر الشيفرات، وهو استخدام مبكر للإحصاء. وكتب جيرولامو كاردانو عن ألعاب الحظ في القرن السادس عشر. ويُؤرَّخ عادةً لنشأة نظرية الاحتمالات علماً رياضياً بالرسائل المتبادلة عام ١٦٥٤ بين بليز باسكال وبيير دي فيرما حول تقسيم الرهان في لعبة لم تكتمل، وقد برهن ياكوب برنولي قانون الأعداد الكبيرة في كتابه «فن التخمين» (١٧١٣).",
-        "es": "En el siglo IX, al-Kindi usó las frecuencias de las letras para descifrar códigos, un uso temprano de la estadística. Gerolamo Cardano escribió sobre juegos de azar en el siglo XVI. El nacimiento de la probabilidad como teoría matemática suele fecharse en las cartas de 1654 entre Blaise Pascal y Pierre de Fermat sobre cómo repartir las apuestas de un juego inconcluso, y el Ars Conjectandi de Jacob Bernoulli (1713) demostró la ley de los grandes números."
+        "es": "En el siglo IX, al-Kindi usó las frecuencias de las letras para descifrar códigos, un uso temprano de la estadística. Gerolamo Cardano escribió sobre juegos de azar en el siglo XVI. El nacimiento de la probabilidad como teoría matemática suele fecharse en las cartas de 1654 entre Blaise Pascal y Pierre de Fermat sobre cómo repartir las apuestas de un juego inconcluso, y el Ars Conjectandi de Jacob Bernoulli (1713) demostró la ley de los grandes números.",
+        "fr": "Au IXe siècle, al-Kindi utilisa la fréquence des lettres pour casser des codes, un usage précoce des statistiques. Gerolamo Cardano écrivit sur les jeux de hasard au XVIe siècle. On fait généralement remonter la théorie mathématique des probabilités aux lettres échangées en 1654 par Blaise Pascal et Pierre de Fermat sur le partage des mises d’une partie inachevée, et l’Ars Conjectandi de Jacques Bernoulli (1713) démontra la loi des grands nombres."
       }
     },
     {
@@ -548,13 +613,15 @@
       "q": {
         "en": "A bag has 3 blue and 2 green counters. What is the probability of drawing two blues in a row if you do not replace the first counter?",
         "ar": "في كيس ٣ قطع زرقاء وقطعتان خضراوان. ما احتمال سحب قطعتين زرقاوين متتاليتين من الكيس الممتلئ إذا لم تُعد القطعة الأولى؟",
-        "es": "Una bolsa tiene 3 fichas azules y 2 verdes. ¿Cuál es la probabilidad de extraer dos azules seguidas si no devuelves la primera?"
+        "es": "Una bolsa tiene 3 fichas azules y 2 verdes. ¿Cuál es la probabilidad de extraer dos azules seguidas si no devuelves la primera?",
+        "fr": "Un sac contient 3 jetons bleus et 2 verts. Quelle est la probabilité de tirer deux bleus de suite si l’on ne remet pas le premier jeton ?"
       },
       "answer": 0.3,
       "solution": {
         "en": "The first blue has probability $[[3|5]]$. If it is drawn, two blues remain among four counters, so multiply by $[[2|4]]$ to get $[[3|10]]$.",
         "ar": "احتمال سحب الزرقاء الأولى $[[3|5]]$. إذا سُحبت، تبقى زرقاوان من أربع قطع، فنضرب في $[[2|4]]$ لنحصل على $[[3|10]]$.",
-        "es": "La primera azul tiene probabilidad $[[3|5]]$. Si sale, quedan dos azules entre cuatro fichas, así que multiplica por $[[2|4]]$ para obtener $[[3|10]]$."
+        "es": "La primera azul tiene probabilidad $[[3|5]]$. Si sale, quedan dos azules entre cuatro fichas, así que multiplica por $[[2|4]]$ para obtener $[[3|10]]$.",
+        "fr": "Le premier bleu a une probabilité de $[[3|5]]$. S’il est tiré, il reste deux bleus parmi quatre jetons : multipliez par $[[2|4]]$ pour obtenir $[[3|10]]$."
       }
     },
     {
@@ -562,7 +629,8 @@
       "q": {
         "en": "What is the probability of rolling a number greater than 4 on a fair die?",
         "ar": "ما احتمال ظهور عدد أكبر من ٤ عند رمي حجر نرد منتظم؟",
-        "es": "¿Cuál es la probabilidad de sacar un número mayor que 4 con un dado justo?"
+        "es": "¿Cuál es la probabilidad de sacar un número mayor que 4 con un dado justo?",
+        "fr": "Quelle est la probabilité d’obtenir un nombre supérieur à 4 avec un dé équilibré ?"
       },
       "options": [
         "$[[1|3]]$",
@@ -574,7 +642,8 @@
       "explain": {
         "en": "Greater than 4 means 5 or 6: two of six outcomes, $[[2|6]] = [[1|3]]$.",
         "ar": "أكبر من ٤ يعني ٥ أو ٦، أي ناتجان من ستة: $[[2|6]] = [[1|3]]$.",
-        "es": "Mayor que 4 significa 5 o 6: dos de seis resultados, $[[2|6]] = [[1|3]]$."
+        "es": "Mayor que 4 significa 5 o 6: dos de seis resultados, $[[2|6]] = [[1|3]]$.",
+        "fr": "Supérieur à 4 signifie 5 ou 6 : deux issues sur six, $[[2|6]] = [[1|3]]$."
       }
     },
     {
@@ -582,30 +651,35 @@
       "q": {
         "en": "The first counter was red and you kept it out. Why did the chance of red on the second draw fall?",
         "ar": "كانت القطعة الأولى حمراء وأبقيتها خارج الكيس. لماذا انخفض احتمال الأحمر في السحب الثاني؟",
-        "es": "La primera ficha fue roja y la dejaste fuera. ¿Por qué bajó la probabilidad de roja en la segunda extracción?"
+        "es": "La primera ficha fue roja y la dejaste fuera. ¿Por qué bajó la probabilidad de roja en la segunda extracción?",
+        "fr": "Le premier jeton était rouge et vous l’avez gardé dehors. Pourquoi la probabilité de tirer un rouge au second tirage a-t-elle baissé ?"
       },
       "options": [
         {
           "en": "One of the remaining three counters is red.",
           "ar": "واحدة فقط من القطع الثلاث الباقية حمراء.",
-          "es": "Una de las tres fichas restantes es roja."
+          "es": "Una de las tres fichas restantes es roja.",
+          "fr": "Un seul des trois jetons restants est rouge."
         },
         {
           "en": "The number of red counters stayed the same.",
           "ar": "بقي عدد القطع الحمراء كما هو.",
-          "es": "El número de fichas rojas no cambió."
+          "es": "El número de fichas rojas no cambió.",
+          "fr": "Le nombre de jetons rouges n’a pas changé."
         },
         {
           "en": "Drawing twice always halves the chance.",
           "ar": "السحب مرتين ينصّف الاحتمال دائماً.",
-          "es": "Extraer dos veces siempre reduce la probabilidad a la mitad."
+          "es": "Extraer dos veces siempre reduce la probabilidad a la mitad.",
+          "fr": "Tirer deux fois divise toujours la probabilité par deux."
         }
       ],
       "answer": 0,
       "explain": {
         "en": "The fraction goes from 2 out of 4 to 1 out of 3 because the removed counter was red.",
         "ar": "تنخفض النسبة من ٢ من أصل ٤ إلى ١ من أصل ٣ لأن القطعة التي أُخرجت كانت حمراء.",
-        "es": "La fracción pasa de 2 de 4 a 1 de 3 porque la ficha retirada era roja."
+        "es": "La fracción pasa de 2 de 4 a 1 de 3 porque la ficha retirada era roja.",
+        "fr": "La fraction passe de 2 sur 4 à 1 sur 3 parce que le jeton retiré était rouge."
       }
     },
     {
@@ -613,14 +687,16 @@
       "q": {
         "en": "A bag holds 3 red and 5 blue balls. What is P(red) as a decimal?",
         "ar": "في كيس ٣ كرات حمراء و٥ زرقاء. ما احتمال سحب كرة حمراء على صورة عدد عشري؟",
-        "es": "Una bolsa contiene 3 bolas rojas y 5 azules. ¿Cuánto es P(roja) como decimal?"
+        "es": "Una bolsa contiene 3 bolas rojas y 5 azules. ¿Cuánto es P(roja) como decimal?",
+        "fr": "Un sac contient 3 boules rouges et 5 bleues. Combien vaut P(rouge) sous forme décimale ?"
       },
       "answer": 0.375,
       "tol": 0.0005,
       "solution": {
         "en": "$[[3|8]] = 0.375$.",
         "ar": "$[[3|8]] = 0.375$.",
-        "es": "$[[3|8]] = 0.375$."
+        "es": "$[[3|8]] = 0.375$.",
+        "fr": "$[[3|8]] = 0.375$."
       }
     },
     {
@@ -628,14 +704,16 @@
       "q": {
         "en": "What is the probability of two heads in two tosses of a fair coin (as a decimal)?",
         "ar": "ما احتمال ظهور الصورة في رميتين متتاليتين لقطعة نقدية منتظمة (على صورة عدد عشري)؟",
-        "es": "¿Cuál es la probabilidad de dos caras en dos lanzamientos de una moneda justa (como decimal)?"
+        "es": "¿Cuál es la probabilidad de dos caras en dos lanzamientos de una moneda justa (como decimal)?",
+        "fr": "Quelle est la probabilité d’obtenir deux faces en deux lancers d’une pièce équilibrée (sous forme décimale) ?"
       },
       "answer": 0.25,
       "tol": 0.0005,
       "solution": {
         "en": "$[[1|2]] × [[1|2]] = [[1|4]] = 0.25$.",
         "ar": "$[[1|2]] × [[1|2]] = [[1|4]] = 0.25$.",
-        "es": "$[[1|2]] × [[1|2]] = [[1|4]] = 0.25$."
+        "es": "$[[1|2]] × [[1|2]] = [[1|4]] = 0.25$.",
+        "fr": "$[[1|2]] × [[1|2]] = [[1|4]] = 0.25$."
       }
     },
     {
@@ -644,17 +722,20 @@
         {
           "en": "For equally likely outcomes: favourable ÷ total.",
           "ar": "للنواتج المتساوية الفرص: عدد النواتج المرغوبة ÷ العدد الكلي.",
-          "es": "Con resultados igualmente probables: favorables ÷ total."
+          "es": "Con resultados igualmente probables: favorables ÷ total.",
+          "fr": "Pour des issues équiprobables : cas favorables ÷ total."
         },
         {
           "en": "Relative frequency approaches probability in the long run, but rarely equals it exactly.",
           "ar": "يقترب التكرار النسبي من الاحتمال على المدى الطويل، لكنه نادراً ما يساويه تماماً.",
-          "es": "La frecuencia relativa se acerca a la probabilidad a largo plazo, pero rara vez es exactamente igual."
+          "es": "La frecuencia relativa se acerca a la probabilidad a largo plazo, pero rara vez es exactamente igual.",
+          "fr": "La fréquence relative se rapproche de la probabilité à long terme, mais lui est rarement exactement égale."
         },
         {
           "en": "$P(\\text{not } A) = 1 − P(A)$; independent events have no memory.",
           "ar": "احتمال الحدث المتمم $= 1 − P(A)$، والأحداث المستقلة لا ذاكرة لها.",
-          "es": "$P(\\text{no } A) = 1 − P(A)$; los sucesos independientes no tienen memoria."
+          "es": "$P(\\text{no } A) = 1 − P(A)$; los sucesos independientes no tienen memoria.",
+          "fr": "$P(\\text{non } A) = 1 − P(A)$ ; les événements indépendants n’ont pas de mémoire."
         }
       ]
     }
@@ -666,7 +747,8 @@
       "note": {
         "en": "sample space, events, probability and the law of large numbers",
         "ar": "فضاء العينة والأحداث والاحتمال وقانون الأعداد الكبيرة",
-        "es": "espacio muestral, sucesos, probabilidad y la ley de los grandes números"
+        "es": "espacio muestral, sucesos, probabilidad y la ley de los grandes números",
+        "fr": "univers, événements, probabilité et loi des grands nombres"
       }
     },
     {
@@ -675,7 +757,8 @@
       "note": {
         "en": "simple examples with coins, dice and cards",
         "ar": "أمثلة بسيطة بالعملات والنرد والورق",
-        "es": "ejemplos sencillos con monedas, dados y cartas"
+        "es": "ejemplos sencillos con monedas, dados y cartas",
+        "fr": "exemples simples avec des pièces, des dés et des cartes"
       }
     },
     {
@@ -684,7 +767,8 @@
       "note": {
         "en": "videos and practice",
         "ar": "فيديوهات وتمارين",
-        "es": "videos y práctica"
+        "es": "videos y práctica",
+        "fr": "vidéos et exercices"
       }
     },
     {
@@ -693,7 +777,8 @@
       "note": {
         "en": "the 1654 letters with Fermat",
         "ar": "رسائل عام ١٦٥٤ مع فيرما",
-        "es": "las cartas de 1654 con Fermat"
+        "es": "las cartas de 1654 con Fermat",
+        "fr": "les lettres de 1654 avec Fermat"
       }
     },
     {
@@ -702,7 +787,8 @@
       "note": {
         "en": "the law of large numbers",
         "ar": "قانون الأعداد الكبيرة",
-        "es": "la ley de los grandes números"
+        "es": "la ley de los grandes números",
+        "fr": "la loi des grands nombres"
       }
     },
     {
@@ -711,7 +797,8 @@
       "note": {
         "en": "visual probability experiments",
         "ar": "تجارب بصرية في الاحتمالات",
-        "es": "experimentos visuales de probabilidad"
+        "es": "experimentos visuales de probabilidad",
+        "fr": "expériences visuelles de probabilité"
       }
     },
     {
@@ -720,13 +807,15 @@
       "note": {
         "en": "Arabic explanations and practice",
         "ar": "شروح وتمارين بالعربية",
-        "es": "explicaciones y práctica en árabe"
+        "es": "explicaciones y práctica en árabe",
+        "fr": "explications et exercices en arabe"
       }
     }
   ],
   "definition": {
     "en": "Probability measures how likely an event is on a scale from 0 to 1. An impossible event has probability 0, and a certain event has probability 1.",
     "ar": "الاحتمال يقيس مدى إمكانية حدوث شيء ما بقيمة من ٠ إلى ١. احتمال الحدث المستحيل ٠، واحتمال الحدث المؤكّد ١.",
-    "es": "La probabilidad mide lo probable que es un suceso en una escala de 0 a 1. Un suceso imposible tiene probabilidad 0 y un suceso seguro, probabilidad 1."
+    "es": "La probabilidad mide lo probable que es un suceso en una escala de 0 a 1. Un suceso imposible tiene probabilidad 0 y un suceso seguro, probabilidad 1.",
+    "fr": "Une probabilité mesure les chances qu’un événement se produise sur une échelle de 0 à 1. Un événement impossible a pour probabilité 0, et un événement certain a pour probabilité 1."
   }
 }

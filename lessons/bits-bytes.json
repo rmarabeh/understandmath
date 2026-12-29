@@ -14,28 +14,33 @@
   "title": {
     "en": "Bits and bytes",
     "ar": "البتات والبايتات",
-    "es": "Bits y bytes"
+    "es": "Bits y bytes",
+    "fr": "Bits et octets"
   },
   "question": {
     "en": "How big is a photo, a song or a film in computer terms, and why does a \"100 Mbps\" connection not download 100 MB per second?",
     "ar": "ما حجم الصورة أو الأغنية أو الفيلم بلغة الحاسوب؟ ولماذا لا يحمّل اتصال «١٠٠ ميغابت في الثانية» ١٠٠ ميغابايت في الثانية؟",
-    "es": "¿Cuánto ocupa una foto, una canción o una película en términos informáticos y por qué una conexión de «100 Mbps» no descarga 100 MB por segundo?"
+    "es": "¿Cuánto ocupa una foto, una canción o una película en términos informáticos y por qué una conexión de «100 Mbps» no descarga 100 MB por segundo?",
+    "fr": "Quelle est la taille informatique d’une photo, d’une chanson ou d’un film, et pourquoi une connexion à « 100 Mbit/s » ne télécharge-t-elle pas 100 Mo par seconde ?"
   },
   "objectives": [
     {
       "en": "Know that 1 byte = 8 bits, and the prefixes kilo, mega, giga, tera.",
       "ar": "معرفة أن البايت = ٨ بتات، والبادئات كيلو وميغا وغيغا وتيرا.",
-      "es": "Saber que 1 byte = 8 bits y conocer los prefijos kilo, mega, giga y tera."
+      "es": "Saber que 1 byte = 8 bits y conocer los prefijos kilo, mega, giga y tera.",
+      "fr": "Savoir que 1 octet = 8 bits, et connaître les préfixes kilo, méga, giga, téra."
     },
     {
       "en": "Tell bits (b) from bytes (B) and KB (1000) from KiB (1024).",
       "ar": "التمييز بين البت (b) والبايت (B)، وبين KB (١٠٠٠) و KiB (١٠٢٤).",
-      "es": "Distinguir bits (b) de bytes (B) y KB (1000) de KiB (1024)."
+      "es": "Distinguir bits (b) de bytes (B) y KB (1000) de KiB (1024).",
+      "fr": "Distinguer les bits (b) des octets (o, en anglais B) et le ko (1000) du Kio (1024)."
     },
     {
       "en": "Estimate storage needs and download times.",
       "ar": "تقدير الحاجة إلى التخزين وأوقات التحميل.",
-      "es": "Estimar necesidades de almacenamiento y tiempos de descarga."
+      "es": "Estimar necesidades de almacenamiento y tiempos de descarga.",
+      "fr": "Estimer des besoins de stockage et des temps de téléchargement."
     }
   ],
   "blocks": [
@@ -44,7 +49,8 @@
       "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real"
+        "es": "Empieza con una situación real",
+        "fr": "Partir d’une situation réelle"
       }
     },
     {
@@ -52,12 +58,14 @@
       "title": {
         "en": "Filling up a phone",
         "ar": "امتلاء الهاتف",
-        "es": "Llenar un teléfono"
+        "es": "Llenar un teléfono",
+        "fr": "Remplir un téléphone"
       },
       "text": {
         "en": "A phone has 128 GB of storage. A photo is about 3 MB, a song about 5 MB and an HD film about 4 GB. How many of each could it hold? And at an internet speed of 100 megabits per second, how long does the film take to download?",
         "ar": "هاتف سعة تخزينه ١٢٨ غيغابايت. الصورة نحو ٣ ميغابايت، والأغنية نحو ٥ ميغابايت، والفيلم عالي الدقة نحو ٤ غيغابايت. كم يتسع الهاتف من كل منها؟ وبسرعة إنترنت ١٠٠ ميغابت في الثانية، كم يستغرق تحميل الفيلم؟",
-        "es": "Un teléfono tiene 128 GB de almacenamiento. Una foto ocupa unos 3 MB, una canción unos 5 MB y una película HD unos 4 GB. ¿Cuántas de cada caben? Y con una velocidad de internet de 100 megabits por segundo, ¿cuánto tarda en descargarse la película?"
+        "es": "Un teléfono tiene 128 GB de almacenamiento. Una foto ocupa unos 3 MB, una canción unos 5 MB y una película HD unos 4 GB. ¿Cuántas de cada caben? Y con una velocidad de internet de 100 megabits por segundo, ¿cuánto tarda en descargarse la película?",
+        "fr": "Un téléphone a 128 Go de stockage. Une photo fait environ 3 Mo, une chanson environ 5 Mo et un film HD environ 4 Go. Combien de chacun peut-il en contenir ? Et avec une connexion à 100 mégabits par seconde, combien de temps faut-il pour télécharger le film ?"
       }
     },
     {
@@ -69,7 +77,8 @@
           "label": {
             "en": "Phone capacity",
             "ar": "سعة الهاتف",
-            "es": "Capacidad del teléfono"
+            "es": "Capacidad del teléfono",
+            "fr": "Capacité du téléphone"
           },
           "value": "128 GB"
         },
@@ -78,7 +87,8 @@
           "label": {
             "en": "One photo",
             "ar": "صورة واحدة",
-            "es": "Una foto"
+            "es": "Una foto",
+            "fr": "Une photo"
           },
           "value": "3 MB"
         },
@@ -87,7 +97,8 @@
           "label": {
             "en": "One film",
             "ar": "فيلم واحد",
-            "es": "Una película"
+            "es": "Una película",
+            "fr": "Un film"
           },
           "value": "4 GB"
         }
@@ -95,7 +106,8 @@
       "caption": {
         "en": "Phone capacity (128 GB), One photo (3 MB), One film (4 GB).",
         "ar": "سعة الهاتف (128 GB)، صورة واحدة (3 MB)، فيلم واحد (4 GB).",
-        "es": "Capacidad del teléfono (128 GB), Una foto (3 MB), Una película (4 GB)."
+        "es": "Capacidad del teléfono (128 GB), Una foto (3 MB), Una película (4 GB).",
+        "fr": "Capacité du téléphone (128 Go), une photo (3 Mo), un film (4 Go)."
       }
     },
     {
@@ -108,7 +120,8 @@
           "label": {
             "en": "1 bit",
             "ar": "1 بت",
-            "es": "1 bit"
+            "es": "1 bit",
+            "fr": "1 bit"
           },
           "color": "#9333ea"
         },
@@ -118,7 +131,8 @@
           "label": {
             "en": "1 byte",
             "ar": "1 بايت",
-            "es": "1 byte"
+            "es": "1 byte",
+            "fr": "1 octet"
           },
           "color": "#9333ea"
         }
@@ -126,7 +140,8 @@
       "caption": {
         "en": "One byte is a row of 8 bits, each 0 or 1: that gives $2^8 = 256$ possible patterns.",
         "ar": "البايت صف من ٨ بتات، كل منها ٠ أو ١: وهذا يعطي $2^8 = 256$ نمطاً ممكناً.",
-        "es": "Un byte es una fila de 8 bits, cada uno 0 o 1: eso da $2^8 = 256$ patrones posibles."
+        "es": "Un byte es una fila de 8 bits, cada uno 0 o 1: eso da $2^8 = 256$ patrones posibles.",
+        "fr": "Un octet est une rangée de 8 bits, valant chacun 0 ou 1 : cela donne $2^8 = 256$ motifs possibles."
       }
     },
     {
@@ -135,17 +150,20 @@
         {
           "en": "Item",
           "ar": "العنصر",
-          "es": "Elemento"
+          "es": "Elemento",
+          "fr": "Élément"
         },
         {
           "en": "Typical size",
           "ar": "الحجم المعتاد",
-          "es": "Tamaño típico"
+          "es": "Tamaño típico",
+          "fr": "Taille typique"
         },
         {
           "en": "How many fit in 128 GB",
           "ar": "كم يتسع منها في ١٢٨ غيغابايت",
-          "es": "Cuántos caben en 128 GB"
+          "es": "Cuántos caben en 128 GB",
+          "fr": "Combien tiennent dans 128 Go"
         }
       ],
       "rows": [
@@ -153,7 +171,8 @@
           {
             "en": "photo",
             "ar": "صورة",
-            "es": "foto"
+            "es": "foto",
+            "fr": "photo"
           },
           "3 MB",
           "≈ 42 000"
@@ -162,7 +181,8 @@
           {
             "en": "song",
             "ar": "أغنية",
-            "es": "canción"
+            "es": "canción",
+            "fr": "chanson"
           },
           "5 MB",
           "≈ 25 000"
@@ -171,7 +191,8 @@
           {
             "en": "HD film",
             "ar": "فيلم عالي الدقة",
-            "es": "película HD"
+            "es": "película HD",
+            "fr": "film HD"
           },
           "4 GB",
           "32"
@@ -180,7 +201,8 @@
       "caption": {
         "en": "1 GB = 1000 MB, so 128 GB = 128 000 MB.",
         "ar": "١ غيغابايت = ١٠٠٠ ميغابايت، إذن ١٢٨ غيغابايت = ١٢٨٠٠٠ ميغابايت.",
-        "es": "1 GB = 1000 MB, así que 128 GB = 128 000 MB."
+        "es": "1 GB = 1000 MB, así que 128 GB = 128 000 MB.",
+        "fr": "1 Go = 1000 Mo, donc 128 Go = 128 000 Mo."
       }
     },
     {
@@ -188,7 +210,8 @@
       "text": {
         "en": "Every piece of digital data is stored as **bits**: 0s and 1s. Eight bits make a **byte**, enough for one simple character like \"A\". Then the metric prefixes take over: kilo (thousand), mega (million), giga (billion), tera (trillion) bytes. But internet speeds are measured in **bits** per second, and that small b-versus-B difference is a factor of 8.",
         "ar": "كل جزء من البيانات الرقمية يُخزَّن على صورة **بتات**: أصفار وآحاد. وثمانية بتات تكوّن **بايتاً**، يكفي لحرف بسيط مثل «A». ثم تتولى البادئات المترية الأمر: كيلو (ألف) وميغا (مليون) وغيغا (مليار) وتيرا (تريليون) بايت. لكن سرعات الإنترنت تُقاس بـ**البتات** في الثانية، وهذا الفرق الصغير بين b و B معامله ٨.",
-        "es": "Todos los datos digitales se guardan como **bits**: ceros y unos. Ocho bits forman un **byte**, suficiente para un carácter sencillo como «A». Después entran en juego los prefijos métricos: kilo (mil), mega (millón), giga (mil millones) y tera (billón, un millón de millones) de bytes. Pero la velocidad de internet se mide en **bits** por segundo, y esa pequeña diferencia entre b y B es un factor de 8."
+        "es": "Todos los datos digitales se guardan como **bits**: ceros y unos. Ocho bits forman un **byte**, suficiente para un carácter sencillo como «A». Después entran en juego los prefijos métricos: kilo (mil), mega (millón), giga (mil millones) y tera (billón, un millón de millones) de bytes. Pero la velocidad de internet se mide en **bits** por segundo, y esa pequeña diferencia entre b y B es un factor de 8.",
+        "fr": "Toute donnée numérique est stockée sous forme de **bits** : des 0 et des 1. Huit bits forment un **octet**, assez pour un caractère simple comme « A ». Viennent ensuite les préfixes métriques : kilo (mille), méga (million), giga (milliard), téra (mille milliards) d’octets. Mais les vitesses d’Internet se mesurent en **bits** par seconde, et cette différence entre bit et octet est un facteur 8."
       }
     },
     {
@@ -200,7 +223,8 @@
       "text": {
         "en": "1 byte (B) = 8 bits (b). Storage uses bytes; internet speed uses bits.",
         "ar": "البايت (B) = ٨ بتات (b). التخزين يُقاس بالبايت، وسرعة الإنترنت بالبت.",
-        "es": "1 byte (B) = 8 bits (b). El almacenamiento usa bytes; la velocidad de internet, bits."
+        "es": "1 byte (B) = 8 bits (b). El almacenamiento usa bytes; la velocidad de internet, bits.",
+        "fr": "1 octet (o, ou B en anglais) = 8 bits (b). Le stockage se compte en octets ; la vitesse d’Internet, en bits."
       }
     },
     {
@@ -208,7 +232,8 @@
       "text": {
         "en": "A **bit** is one binary digit (0 or 1). A **byte** is 8 bits. In the SI (decimal) system 1 KB = 1000 B, 1 MB = $10^6$ B, 1 GB = $10^9$ B, 1 TB = $10^{12}$ B. Computers also use binary units: 1 KiB = 1024 B, 1 MiB = $1024^2$ B, 1 GiB = $1024^3$ B.",
         "ar": "**البت** رقم ثنائي واحد (٠ أو ١). و**البايت** ٨ بتات. وفي النظام الدولي (العشري) يكون KB = ١٠٠٠ بايت، و MB = $10^6$ بايت، و GB = $10^9$ بايت، و TB = $10^{12}$ بايت. وتستخدم الحواسيب أيضاً وحدات ثنائية: KiB = ١٠٢٤ بايت، و MiB = $1024^2$ بايت، و GiB = $1024^3$ بايت.",
-        "es": "Un **bit** es una cifra binaria (0 o 1). Un **byte** son 8 bits. En el sistema SI (decimal), 1 KB = 1000 B, 1 MB = $10^6$ B, 1 GB = $10^9$ B, 1 TB = $10^{12}$ B. Las computadoras también usan unidades binarias: 1 KiB = 1024 B, 1 MiB = $1024^2$ B, 1 GiB = $1024^3$ B."
+        "es": "Un **bit** es una cifra binaria (0 o 1). Un **byte** son 8 bits. En el sistema SI (decimal), 1 KB = 1000 B, 1 MB = $10^6$ B, 1 GB = $10^9$ B, 1 TB = $10^{12}$ B. Las computadoras también usan unidades binarias: 1 KiB = 1024 B, 1 MiB = $1024^2$ B, 1 GiB = $1024^3$ B.",
+        "fr": "Un **bit** est un chiffre binaire (0 ou 1). Un **octet** (byte, en anglais) fait 8 bits. Dans le système SI (décimal), 1 ko = 1000 o, 1 Mo = $10^6$ o, 1 Go = $10^9$ o, 1 To = $10^{12}$ o. Les ordinateurs utilisent aussi des unités binaires : 1 Kio = 1024 o, 1 Mio = $1024^2$ o, 1 Gio = $1024^3$ o."
       }
     },
     {
@@ -216,7 +241,8 @@
       "tex": {
         "en": "download time = [[file size (in bits)|speed (bits per second)]]        4 GB = 32 000 Mb",
         "ar": "download time = [[file size (in bits)|speed (bits per second)]]        4 GB = 32 000 Mb",
-        "es": "tiempo de descarga = [[tamaño del archivo (en bits)|velocidad (bits por segundo)]]        4 GB = 32 000 Mb"
+        "es": "tiempo de descarga = [[tamaño del archivo (en bits)|velocidad (bits por segundo)]]        4 GB = 32 000 Mb",
+        "fr": "temps de téléchargement = [[taille du fichier (en bits)|vitesse (bits par seconde)]]        4 Go = 32 000 Mbit"
       }
     },
     {
@@ -224,7 +250,8 @@
       "text": {
         "en": "Computers count in powers of 2 because each bit doubles the number of patterns: 1 bit gives 2, 8 bits give $2^8 = 256$, 10 bits give $2^{10} = 1024$. Since 1024 is close to 1000, engineers borrowed \"kilo\" for 1024, which caused confusion; the separate names KiB, MiB and GiB were introduced to keep the two apart.",
         "ar": "تعدّ الحواسيب بقوى العدد ٢ لأن كل بت يضاعف عدد الأنماط: بت واحد يعطي ٢، و٨ بتات تعطي $2^8 = 256$، و١٠ بتات تعطي $2^{10} = 1024$. ولأن ١٠٢٤ قريب من ١٠٠٠ استعار المهندسون «كيلو» للدلالة على ١٠٢٤، مما سبّب لبساً، فأُدخلت الأسماء المنفصلة KiB و MiB و GiB للتمييز بينهما.",
-        "es": "Las computadoras cuentan en potencias de 2 porque cada bit duplica el número de patrones: 1 bit da 2, 8 bits dan $2^8 = 256$, 10 bits dan $2^{10} = 1024$. Como 1024 está cerca de 1000, se tomó prestado «kilo» para 1024, lo que causó confusión; los nombres KiB, MiB y GiB se introdujeron para distinguirlos."
+        "es": "Las computadoras cuentan en potencias de 2 porque cada bit duplica el número de patrones: 1 bit da 2, 8 bits dan $2^8 = 256$, 10 bits dan $2^{10} = 1024$. Como 1024 está cerca de 1000, se tomó prestado «kilo» para 1024, lo que causó confusión; los nombres KiB, MiB y GiB se introdujeron para distinguirlos.",
+        "fr": "Les ordinateurs comptent en puissances de 2, car chaque bit double le nombre de motifs : 1 bit en donne 2, 8 bits en donnent $2^8 = 256$, 10 bits en donnent $2^{10} = 1024$. Comme 1024 est proche de 1000, les ingénieurs ont emprunté « kilo » pour 1024, ce qui a créé une confusion ; les noms distincts Kio, Mio et Gio ont été introduits pour séparer les deux."
       }
     },
     {
@@ -232,18 +259,21 @@
       "title": {
         "en": "Downloading the 4 GB film at 100 Mbps",
         "ar": "تحميل فيلم حجمه ٤ غيغابايت بسرعة ١٠٠ ميغابت/ثانية",
-        "es": "Descargar la película de 4 GB a 100 Mbps"
+        "es": "Descargar la película de 4 GB a 100 Mbps",
+        "fr": "Télécharger le film de 4 Go à 100 Mbit/s"
       },
       "steps": [
         {
           "en": "Convert to bits: $4 \\text{ GB} = 4000 \\text{ MB} = 4000 × 8 = 32\\,000$ Mb.",
           "ar": "حوّل إلى بتات: $4 \\text{ GB} = 4000 \\text{ MB} = 4000 × 8 = 32\\,000$ ميغابت.",
-          "es": "Convierte a bits: $4 \\text{ GB} = 4000 \\text{ MB} = 4000 × 8 = 32\\,000$ Mb."
+          "es": "Convierte a bits: $4 \\text{ GB} = 4000 \\text{ MB} = 4000 × 8 = 32\\,000$ Mb.",
+          "fr": "Convertissez en bits : $4 \\text{ Go} = 4000 \\text{ Mo} = 4000 × 8 = 32\\,000$ Mbit."
         },
         {
           "en": "Time $= 32\\,000 ÷ 100 = 320$ s, about 5⅓ minutes (in practice a bit longer).",
           "ar": "الزمن $= 32\\,000 ÷ 100 = 320$ ثانية، أي نحو ٥ دقائق وثلث (وعملياً أطول قليلاً).",
-          "es": "Tiempo $= 32\\,000 ÷ 100 = 320$ s, unos 5⅓ minutos (en la práctica, un poco más)."
+          "es": "Tiempo $= 32\\,000 ÷ 100 = 320$ s, unos 5⅓ minutos (en la práctica, un poco más).",
+          "fr": "Temps $= 32\\,000 ÷ 100 = 320$ s, environ 5⅓ minutes (un peu plus en pratique)."
         }
       ]
     },
@@ -256,7 +286,8 @@
           "label": {
             "en": "photo 3 MB",
             "ar": "صورة 3 MB",
-            "es": "foto 3 MB"
+            "es": "foto 3 MB",
+            "fr": "photo 3 Mo"
           },
           "value": 0.24,
           "text": "0.24 s"
@@ -265,7 +296,8 @@
           "label": {
             "en": "song 5 MB",
             "ar": "أغنية 5 MB",
-            "es": "canción 5 MB"
+            "es": "canción 5 MB",
+            "fr": "chanson 5 Mo"
           },
           "value": 0.4,
           "text": "0.4 s"
@@ -274,7 +306,8 @@
           "label": {
             "en": "app 200 MB",
             "ar": "تطبيق 200 MB",
-            "es": "app 200 MB"
+            "es": "app 200 MB",
+            "fr": "appli 200 Mo"
           },
           "value": 16,
           "text": "16 s"
@@ -283,7 +316,8 @@
           "label": {
             "en": "film 4 GB",
             "ar": "فيلم 4 GB",
-            "es": "película 4 GB"
+            "es": "película 4 GB",
+            "fr": "film 4 Go"
           },
           "value": 320,
           "text": "320 s",
@@ -293,7 +327,8 @@
       "caption": {
         "en": "Download times at 100 Mbps (ideal): size in bits ÷ speed.",
         "ar": "أوقات التحميل بسرعة ١٠٠ ميغابت/ثانية (مثالياً): الحجم بالبت ÷ السرعة.",
-        "es": "Tiempos de descarga a 100 Mbps (ideales): tamaño en bits ÷ velocidad."
+        "es": "Tiempos de descarga a 100 Mbps (ideales): tamaño en bits ÷ velocidad.",
+        "fr": "Temps de téléchargement à 100 Mbit/s (idéal) : taille en bits ÷ vitesse."
       }
     },
     {
@@ -301,17 +336,20 @@
       "wrong": {
         "en": "A 100 Mbps connection downloads 100 MB every second.",
         "ar": "اتصال ١٠٠ ميغابت/ثانية يحمّل ١٠٠ ميغابايت كل ثانية.",
-        "es": "Una conexión de 100 Mbps descarga 100 MB cada segundo."
+        "es": "Una conexión de 100 Mbps descarga 100 MB cada segundo.",
+        "fr": "Une connexion à 100 Mbit/s télécharge 100 Mo par seconde."
       },
       "right": {
         "en": "100 Mbps = 12.5 MB per second (divide by 8).",
         "ar": "١٠٠ ميغابت/ثانية = ١٢٫٥ ميغابايت في الثانية (اقسم على ٨).",
-        "es": "100 Mbps = 12.5 MB por segundo (divide entre 8)."
+        "es": "100 Mbps = 12.5 MB por segundo (divide entre 8).",
+        "fr": "100 Mbit/s = 12.5 Mo par seconde (divisez par 8)."
       },
       "why": {
         "en": "Lowercase b = bits, uppercase B = bytes, and a byte is 8 bits.",
         "ar": "الحرف الصغير b يعني البتات، والكبير B يعني البايتات، والبايت ٨ بتات.",
-        "es": "b minúscula = bits, B mayúscula = bytes, y un byte son 8 bits."
+        "es": "b minúscula = bits, B mayúscula = bytes, y un byte son 8 bits.",
+        "fr": "« Mbit » compte des bits, « Mo » compte des octets, et un octet fait 8 bits."
       }
     },
     {
@@ -319,17 +357,20 @@
       "wrong": {
         "en": "My new 1 TB drive shows only 931 GB, so I was cheated.",
         "ar": "قرصي الجديد ١ تيرابايت يُظهر ٩٣١ غيغابايت فقط، إذن خُدعت.",
-        "es": "Mi nuevo disco de 1 TB solo muestra 931 GB, así que me engañaron."
+        "es": "Mi nuevo disco de 1 TB solo muestra 931 GB, así que me engañaron.",
+        "fr": "Mon nouveau disque de 1 To n’affiche que 931 Go : on m’a trompé."
       },
       "right": {
         "en": "$10^{12}$ bytes ÷ $1024^3$ ≈ 931 GiB: the same bytes, counted in binary units.",
         "ar": "$10^{12}$ بايت ÷ $1024^3$ ≈ ٩٣١ GiB: البايتات نفسها، معدودة بالوحدات الثنائية.",
-        "es": "$10^{12}$ bytes ÷ $1024^3$ ≈ 931 GiB: los mismos bytes, contados en unidades binarias."
+        "es": "$10^{12}$ bytes ÷ $1024^3$ ≈ 931 GiB: los mismos bytes, contados en unidades binarias.",
+        "fr": "$10^{12}$ octets ÷ $1024^3$ ≈ 931 Gio : les mêmes octets, comptés en unités binaires."
       },
       "why": {
         "en": "Manufacturers use decimal units; some operating systems display binary units.",
         "ar": "يستخدم المصنّعون الوحدات العشرية، وتعرض بعض أنظمة التشغيل الوحدات الثنائية.",
-        "es": "Los fabricantes usan unidades decimales; algunos sistemas operativos muestran unidades binarias."
+        "es": "Los fabricantes usan unidades decimales; algunos sistemas operativos muestran unidades binarias.",
+        "fr": "Les fabricants utilisent des unités décimales ; certains systèmes d’exploitation affichent des unités binaires."
       }
     },
     {
@@ -339,36 +380,42 @@
           "title": {
             "en": "Choosing a phone or plan",
             "ar": "اختيار هاتف أو باقة",
-            "es": "Elegir un teléfono o un plan"
+            "es": "Elegir un teléfono o un plan",
+            "fr": "Choisir un téléphone ou un forfait"
           },
           "text": {
             "en": "Estimate how many photos, apps and videos you need to store, or how much data you use per month.",
             "ar": "قدّر عدد الصور والتطبيقات ومقاطع الفيديو التي تحتاج إلى تخزينها، أو كمية البيانات التي تستهلكها شهرياً.",
-            "es": "Estima cuántas fotos, aplicaciones y videos necesitas guardar, o cuántos datos usas al mes."
+            "es": "Estima cuántas fotos, aplicaciones y videos necesitas guardar, o cuántos datos usas al mes.",
+            "fr": "Estimez combien de photos, d’applis et de vidéos vous devez stocker, ou combien de données vous utilisez par mois."
           }
         },
         {
           "title": {
             "en": "Streaming",
             "ar": "البث",
-            "es": "Ver videos en línea"
+            "es": "Ver videos en línea",
+            "fr": "Streaming"
           },
           "text": {
             "en": "An HD stream uses about 5 Mbps: one hour is $5 × 3600 ÷ 8 = 2250$ MB ≈ 2.25 GB.",
             "ar": "البث عالي الدقة يستهلك نحو ٥ ميغابت/ثانية: الساعة الواحدة $5 × 3600 ÷ 8 = 2250$ ميغابايت ≈ ٢٫٢٥ غيغابايت.",
-            "es": "Un video HD en línea usa unos 5 Mbps: una hora son $5 × 3600 ÷ 8 = 2250$ MB ≈ 2.25 GB."
+            "es": "Un video HD en línea usa unos 5 Mbps: una hora son $5 × 3600 ÷ 8 = 2250$ MB ≈ 2.25 GB.",
+            "fr": "Un flux HD utilise environ 5 Mbit/s : une heure fait $5 × 3600 ÷ 8 = 2250$ Mo ≈ 2.25 Go."
           }
         },
         {
           "title": {
             "en": "Science",
             "ar": "العلوم",
-            "es": "Ciencia"
+            "es": "Ciencia",
+            "fr": "Sciences"
           },
           "text": {
             "en": "Telescopes and genome projects produce petabytes ($10^{15}$ bytes) of data.",
             "ar": "التلسكوبات ومشاريع الجينوم تنتج بيتابايتات ($10^{15}$ بايت) من البيانات.",
-            "es": "Los telescopios y los proyectos de genomas producen petabytes ($10^{15}$ bytes) de datos."
+            "es": "Los telescopios y los proyectos de genomas producen petabytes ($10^{15}$ bytes) de datos.",
+            "fr": "Les télescopes et les projets de génomique produisent des pétaoctets ($10^{15}$ octets) de données."
           }
         }
       ]
@@ -379,7 +426,8 @@
       "text": {
         "en": "Claude Shannon used the word \"bit\" (binary digit) in his 1948 paper on information theory, crediting John Tukey for it. The word \"byte\" was coined by Werner Buchholz at IBM in 1956. The binary prefixes kibi, mebi and gibi were introduced by the International Electrotechnical Commission in 1998.",
         "ar": "استخدم كلود شانون كلمة «بت» (رقم ثنائي) في بحثه عن نظرية المعلومات عام ١٩٤٨، ونسبها إلى جون توكي. وصاغ فيرنر بوخهولز كلمة «بايت» في شركة IBM عام ١٩٥٦. وأدخلت اللجنة الكهروتقنية الدولية البادئات الثنائية كيبي وميبي وغيبي عام ١٩٩٨.",
-        "es": "Claude Shannon usó la palabra «bit» (binary digit, cifra binaria) en su artículo de 1948 sobre teoría de la información y la atribuyó a John Tukey. Werner Buchholz acuñó la palabra «byte» en IBM en 1956. La Comisión Electrotécnica Internacional introdujo en 1998 los prefijos binarios kibi, mebi y gibi."
+        "es": "Claude Shannon usó la palabra «bit» (binary digit, cifra binaria) en su artículo de 1948 sobre teoría de la información y la atribuyó a John Tukey. Werner Buchholz acuñó la palabra «byte» en IBM en 1956. La Comisión Electrotécnica Internacional introdujo en 1998 los prefijos binarios kibi, mebi y gibi.",
+        "fr": "Claude Shannon utilisa le mot « bit » (binary digit, chiffre binaire) dans son article de 1948 sur la théorie de l’information, en l’attribuant à John Tukey. Le mot anglais « byte » fut créé par Werner Buchholz chez IBM en 1956. Les préfixes binaires kibi, mébi et gibi furent introduits par la Commission électrotechnique internationale en 1998."
       }
     },
     {
@@ -387,7 +435,8 @@
       "q": {
         "en": "How many bits are in 3 bytes?",
         "ar": "كم بتاً في ٣ بايتات؟",
-        "es": "¿Cuántos bits hay en 3 bytes?"
+        "es": "¿Cuántos bits hay en 3 bytes?",
+        "fr": "Combien y a-t-il de bits dans 3 octets ?"
       },
       "options": [
         "24",
@@ -399,7 +448,8 @@
       "explain": {
         "en": "$3 × 8 = 24$ bits.",
         "ar": "$3 × 8 = 24$ بتاً.",
-        "es": "$3 × 8 = 24$ bits."
+        "es": "$3 × 8 = 24$ bits.",
+        "fr": "$3 × 8 = 24$ bits."
       }
     },
     {
@@ -407,14 +457,16 @@
       "q": {
         "en": "At 50 Mbps, how many seconds to download a 500 MB file (ideal)?",
         "ar": "بسرعة ٥٠ ميغابت/ثانية، كم ثانية لتحميل ملف حجمه ٥٠٠ ميغابايت (مثالياً)؟",
-        "es": "A 50 Mbps, ¿cuántos segundos se tarda en descargar un archivo de 500 MB (en condiciones ideales)?"
+        "es": "A 50 Mbps, ¿cuántos segundos se tarda en descargar un archivo de 500 MB (en condiciones ideales)?",
+        "fr": "À 50 Mbit/s, combien de secondes faut-il pour télécharger un fichier de 500 Mo (cas idéal) ?"
       },
       "answer": 80,
       "tol": 0,
       "solution": {
         "en": "$500 × 8 = 4000$ Mb; $4000 ÷ 50 = 80$ s.",
         "ar": "$500 × 8 = 4000$ ميغابت؛ $4000 ÷ 50 = 80$ ثانية.",
-        "es": "$500 × 8 = 4000$ Mb; $4000 ÷ 50 = 80$ s."
+        "es": "$500 × 8 = 4000$ Mb; $4000 ÷ 50 = 80$ s.",
+        "fr": "$500 × 8 = 4000$ Mbit ; $4000 ÷ 50 = 80$ s."
       }
     },
     {
@@ -422,14 +474,16 @@
       "q": {
         "en": "What is the maximum number of different patterns made with four bits?",
         "ar": "ما أكبر عدد من الأنماط المختلفة التي يمكن تكوينها بأربع بتات؟",
-        "es": "¿Cuál es el número máximo de patrones distintos que se pueden formar con cuatro bits?"
+        "es": "¿Cuál es el número máximo de patrones distintos que se pueden formar con cuatro bits?",
+        "fr": "Combien de motifs différents peut-on former au maximum avec quatre bits ?"
       },
       "answer": 16,
       "tol": 0,
       "solution": {
         "en": "Each bit has two choices. Multiply four factors of 2.",
         "ar": "لكل بت خياران. اضرب أربعة عوامل يساوي كلّ منها ٢.",
-        "es": "Cada bit tiene dos opciones. Multiplica cuatro factores de 2."
+        "es": "Cada bit tiene dos opciones. Multiplica cuatro factores de 2.",
+        "fr": "Chaque bit a deux choix. Multipliez quatre facteurs 2."
       }
     },
     {
@@ -438,17 +492,20 @@
         {
           "en": "1 byte = 8 bits; storage in bytes, speed in bits per second.",
           "ar": "البايت = ٨ بتات؛ التخزين بالبايت والسرعة بالبت في الثانية.",
-          "es": "1 byte = 8 bits; almacenamiento en bytes, velocidad en bits por segundo."
+          "es": "1 byte = 8 bits; almacenamiento en bytes, velocidad en bits por segundo.",
+          "fr": "1 octet = 8 bits ; stockage en octets, vitesse en bits par seconde."
         },
         {
           "en": "KB, MB, GB, TB go up by 1000; KiB, MiB, GiB by 1024.",
           "ar": "KB و MB و GB و TB تزداد بمعامل ١٠٠٠؛ و KiB و MiB و GiB بمعامل ١٠٢٤.",
-          "es": "KB, MB, GB, TB aumentan de 1000 en 1000; KiB, MiB, GiB, de 1024 en 1024."
+          "es": "KB, MB, GB, TB aumentan de 1000 en 1000; KiB, MiB, GiB, de 1024 en 1024.",
+          "fr": "ko, Mo, Go, To vont de 1000 en 1000 ; Kio, Mio, Gio de 1024 en 1024."
         },
         {
           "en": "Download time = size in bits ÷ speed.",
           "ar": "زمن التحميل = الحجم بالبت ÷ السرعة.",
-          "es": "Tiempo de descarga = tamaño en bits ÷ velocidad."
+          "es": "Tiempo de descarga = tamaño en bits ÷ velocidad.",
+          "fr": "Temps de téléchargement = taille en bits ÷ vitesse."
         }
       ]
     }
@@ -460,7 +517,8 @@
       "note": {
         "en": "binary digits explained simply",
         "ar": "الأرقام الثنائية بشرح مبسّط",
-        "es": "las cifras binarias explicadas con sencillez"
+        "es": "las cifras binarias explicadas con sencillez",
+        "fr": "les chiffres binaires expliqués simplement"
       }
     },
     {
@@ -469,7 +527,8 @@
       "note": {
         "en": "the official decimal prefixes",
         "ar": "البادئات العشرية الرسمية",
-        "es": "los prefijos decimales oficiales"
+        "es": "los prefijos decimales oficiales",
+        "fr": "les préfixes décimaux officiels"
       }
     },
     {
@@ -478,7 +537,8 @@
       "note": {
         "en": "how computers store information",
         "ar": "كيف تخزّن الحواسيب المعلومات",
-        "es": "cómo guardan la información las computadoras"
+        "es": "cómo guardan la información las computadoras",
+        "fr": "comment les ordinateurs stockent l’information"
       }
     },
     {
@@ -487,13 +547,15 @@
       "note": {
         "en": "powers of 2 and 10",
         "ar": "قوى العددين ٢ و١٠",
-        "es": "potencias de 2 y de 10"
+        "es": "potencias de 2 y de 10",
+        "fr": "puissances de 2 et de 10"
       }
     }
   ],
   "definition": {
     "en": "A bit can hold one of two values, 0 or 1. A byte is a group of 8 bits.",
     "ar": "البِتّ يحمل إحدى قيمتين، ٠ أو ١. والبايت مجموعة من ٨ بِتّات.",
-    "es": "Un bit puede tener uno de dos valores, 0 o 1. Un byte es un grupo de 8 bits."
+    "es": "Un bit puede tener uno de dos valores, 0 o 1. Un byte es un grupo de 8 bits.",
+    "fr": "Un bit peut prendre deux valeurs, 0 ou 1. Un octet est un groupe de 8 bits."
   }
 }
