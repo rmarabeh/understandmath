@@ -54,7 +54,7 @@ if (process.argv.includes('--pages')) {
   }
   const source = (await read('Understand_Math.html'))
     .replace('content="share-card.png"', `content="${escape(siteBase ? new URL('share-card.png', siteBase).href : 'share-card.png')}"`)
-    .replace('id="site-services" data-endpoint=""', `id="site-services" data-endpoint="${escape(feedback || '')}"`);
+    .replace(/id="site-services" data-endpoint="([^"]*)"/, (_, saved) => `id="site-services" data-endpoint="${feedback ? escape(feedback) : saved}"`);
   const meta = '<meta name="um-site-root" content="">';
   const home = source.replace('</head>', meta + '\n</head>').replace(
     '<div id="learning-paths"></div>',
