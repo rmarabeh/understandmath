@@ -51,16 +51,16 @@
     {
       "t": "model",
       "text": {
-        "en": "Stretch two identical strips of soft material to the same length, one quickly and the other slowly. Then hold them there. The resistance can differ even while both lengths are held still, because the earlier stretching was different. This is the kind of memory a fractional derivative can help model. Order 0 leaves a function as it is. Order 1 gives the ordinary derivative. Order ½ is a different operation from halving the slope. For $f(t)=t$, the ordinary derivative is always 1, while the half-order derivative grows like $\\sqrt{t}$.",
-        "ar": "شدّ شريطين متماثلين من مادة لينة إلى الطول نفسه، أحدهما بسرعة والآخر ببطء. ثبّت الطول بعد ذلك. قد تختلف مقاومتهما للشدّ رغم ثبات الطول، لأن طريقة الشدّ السابقة كانت مختلفة. تساعد المشتقة الكسرية في نمذجة هذا الأثر. الرتبة ٠ تُبقي الدالة كما هي. والرتبة ١ تعطي المشتقة العادية. أما الرتبة ½ فهي عملية تختلف عن قسمة الميل على اثنين. في الدالة $f(t)=t$، المشتقة العادية تساوي ١ دائمًا، بينما تنمو مشتقة الرتبة ½ مثل $\\sqrt{t}$.",
-        "es": "Estira dos tiras iguales de un material blando hasta la misma longitud, una rápido y otra despacio. Mantén esa longitud. La resistencia puede ser diferente porque las tiras se estiraron de distinta manera. Una derivada fraccionaria ayuda a modelar esa memoria. El orden 0 deja la función intacta. El orden 1 da la derivada ordinaria. El orden ½ es una operación distinta de dividir la pendiente entre dos. Para $f(t)=t$, la derivada ordinaria vale siempre 1, mientras que la de orden ½ crece como $\\sqrt{t}$.",
-        "fr": "Étirez deux bandes identiques d’un matériau souple jusqu’à la même longueur, l’une vite et l’autre lentement. Maintenez ensuite cette longueur. La résistance peut différer à cause de l’étirement passé. Une dérivée fractionnaire aide à modéliser cette mémoire. L’ordre 0 laisse la fonction telle quelle. L’ordre 1 donne la dérivée ordinaire. L’ordre ½ est une opération différente de la division de la pente par deux. Pour $f(t)=t$, la dérivée ordinaire vaut toujours 1, tandis que celle d’ordre ½ croît comme $\\sqrt{t}$."
+        "en": "Press a memory-foam cushion and hold your hand still. You can feel the push against your hand slowly change, even at the same depth. An ideal spring responds to how far you press, and an ideal shock absorber responds to how fast you press. With foam, how you pressed earlier can also matter. Fractional derivatives can model that memory. The half-order is one example of an order you could try.",
+        "ar": "اضغط على وسادة من الإسفنج المرن وثبّت يدك. قد تلاحظ أن ضغط الوسادة على يدك يتغيّر تدريجيًا حتى عند العمق نفسه. يعتمد ردّ النابض المثالي على مقدار انضغاطه، ويعتمد ردّ ممتص الصدمات المثالي على سرعة انضغاطه. أما الإسفنج فقد يتأثّر أيضًا بطريقة ضغطك عليه قبل لحظات. تساعد المشتقات الكسرية في نمذجة هذا الأثر، والرتبة ½ مثال على رتبة يمكن تجربتها.",
+        "es": "Presiona un cojín viscoelástico y mantén la mano quieta. Puedes sentir que el empuje cambia poco a poco aun sin cambiar la profundidad. Un resorte ideal responde a cuánto lo comprimes y un amortiguador ideal, a la velocidad de compresión. En la espuma también puede importar cómo la presionaste antes. Una derivada fraccionaria ayuda a modelar esa memoria. El orden ½ es un ejemplo de orden que podrías probar.",
+        "fr": "Appuyez sur un coussin en mousse à mémoire de forme et gardez la main immobile. La force exercée sur votre main peut varier, même à profondeur constante. Un ressort idéal réagit à l’enfoncement et un amortisseur idéal, à sa vitesse. La mousse peut aussi réagir à la façon dont vous avez appuyé auparavant. Une dérivée fractionnaire aide à modéliser cette mémoire. L’ordre ½ est un exemple d’ordre à essayer."
       },
       "title": {
-        "en": "A material with a memory",
-        "ar": "مادة تتأثّر بما حدث لها من قبل",
-        "es": "Un material con memoria",
-        "fr": "Un matériau qui garde une mémoire"
+        "en": "Press a memory-foam cushion",
+        "ar": "اضغط على وسادة من الإسفنج المرن",
+        "es": "Presiona un cojín viscoelástico",
+        "fr": "Appuyez sur un coussin en mousse à mémoire de forme"
       }
     },
     {
@@ -79,10 +79,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Think of a soft material that slowly relaxes after you stretch it. Its response can depend on how you stretched it earlier. The Caputo derivative captures this kind of memory: it combines rates of change from time 0 to time $t$, giving more weight to recent rates.",
-        "ar": "تخيّل مادةً لينة تسترخي تدريجيًا بعد شدّها. قد تعتمد استجابتها على طريقة شدّها في السابق. تمثّل مشتقة كابوتو هذا النوع من الذاكرة: تجمع معدلات التغيّر من الزمن ٠ إلى الزمن $t$، وتعطي المعدلات الأحدث وزنًا أكبر.",
-        "es": "Imagina un material blando que se relaja poco a poco después de estirarlo. Su respuesta puede depender de cómo lo estiraste antes. La derivada de Caputo representa esa memoria: combina las tasas de cambio desde el instante 0 hasta $t$ y da más peso a las recientes.",
-        "fr": "Imaginez un matériau souple qui se détend progressivement après avoir été étiré. Sa réponse peut dépendre de la façon dont il a été étiré auparavant. La dérivée de Caputo traduit cette mémoire : elle combine les taux de variation entre 0 et $t$ et donne plus de poids aux plus récents."
+        "en": "Each earlier rate contributes to the Caputo derivative, and the most recent rates have more weight. In the graph, the ordinary derivative of $f(t)=t$ is always 1. Its half-order derivative grows with the length of the time interval.",
+        "ar": "يساهم كل معدل تغيّر سابق في مشتقة كابوتو، والمعدلات الأحدث لها وزن أكبر. في الرسم، المشتقة العادية للدالة $f(t)=t$ تساوي ١ دائمًا. أما مشتقة الرتبة ½ فتزداد كلما طالت الفترة الزمنية.",
+        "es": "Cada tasa anterior contribuye a la derivada de Caputo y las más recientes tienen más peso. En la gráfica, la derivada ordinaria de $f(t)=t$ siempre vale 1. La derivada de orden ½ crece con la longitud del intervalo de tiempo.",
+        "fr": "Chaque taux de variation passé contribue à la dérivée de Caputo et les plus récents ont un poids plus grand. Sur le graphique, la dérivée ordinaire de $f(t)=t$ vaut toujours 1. La dérivée d’ordre ½ croît avec la durée de l’intervalle."
       }
     },
     {

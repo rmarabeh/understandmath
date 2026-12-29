@@ -946,3 +946,66 @@ registerOptimisationChoice('optimisationDelivery',
       exampleLabel(x, 156, exampleCopy(minutes + ' min', minutes + ' دقيقة', minutes + ' min', minutes + ' min'), 23) +
       exampleLabel(x, 190, '★ ' + rating.toLocaleString(language), 23);
   }).join(''));
+
+registerExample('squareSymmetryMoves',
+  T('Turn or flip a square', 'أدِر المربع أو اقلبه', 'Gira o refleja un cuadrado', 'Tourner ou retourner un carré'),
+  T('Try a few moves. Watch the corner labels while the square still fits its frame.',
+    'جرّب بضع حركات. راقب كيف تتبدّل علامات الزوايا ويبقى المربع منطبقًا على إطاره.',
+    'Prueba varios movimientos. Mira las etiquetas de los vértices mientras el cuadrado sigue encajando.',
+    'Essayez plusieurs mouvements. Observez les repères aux sommets : le carré tient toujours dans son cadre.'), {
+  defaults: { corners: ['A', 'B', 'C', 'D'] }, height: 239,
+  controls: () => exampleControls(
+    exampleButton('turn', exampleCopy('Turn 90°', 'أدِر ٩٠°', 'Gira 90°', 'Tourner de 90°')),
+    exampleButton('flip', exampleCopy('Flip left–right', 'اقلب يمينًا ويسارًا', 'Refleja de izquierda a derecha', 'Retourner de gauche à droite')),
+    exampleButton('reset', exampleCopy('Start over', 'ابدأ من جديد', 'Vuelve al inicio', 'Recommencer'))),
+  act(action, value, st) {
+    const [a, b, c, d] = st.corners;
+    if (action === 'turn') st.corners = [d, a, b, c];
+    if (action === 'flip') st.corners = [b, a, d, c];
+    if (action === 'reset') st.corners = ['A', 'B', 'C', 'D'];
+  },
+  draw(el, st) {
+    const positions = [[260, 58], [380, 58], [380, 178], [260, 178]];
+    const inks = { A: '#4338ca', B: '#047857', C: '#be123c', D: '#a35308' };
+    const picture = exampleBox(219, 17, 202, 202, 'var(--card)', 'rx="10" stroke="var(--muted)" stroke-width="2"') +
+      exampleBox(232, 30, 176, 176, 'var(--soft)', 'stroke="var(--primary-text)" stroke-width="3"') +
+      positions.map(([x, y], i) => exampleDot(x, y, inks[st.corners[i]], 16) +
+        exampleLabel(x, y + 6, st.corners[i], 19, '#fff')).join('');
+    return { picture, explanation: exampleCopy(
+      'Read the corners clockwise from the top left: ' + st.corners.join(' → ') + '.',
+      'اقرأ الزوايا مع عقارب الساعة بدءًا من أعلى اليسار: $' + st.corners.join(' \\to ') + '$.',
+      'Lee los vértices en sentido horario desde arriba a la izquierda: ' + st.corners.join(' → ') + '.',
+      'Lisez les sommets dans le sens horaire depuis le coin supérieur gauche : ' + st.corners.join(' → ') + '.') };
+  }
+});
+
+registerExample('downhillSteps',
+  T('Take a downhill step', 'خذ خطوة نزولًا', 'Da un paso cuesta abajo', 'Faire un pas en descente'),
+  T('Take one step at a time. Compare the height and the slope after each step.',
+    'تحرّك خطوةً واحدة كل مرة. قارن الارتفاع والميل بعد كل خطوة.',
+    'Da un paso cada vez. Compara la altura y la pendiente después de cada paso.',
+    'Avancez d’un pas à la fois. Comparez la hauteur et la pente après chaque pas.'), {
+  defaults: { step: 0 }, height: 310,
+  controls: () => exampleControls(
+    exampleButton('step', exampleCopy('One step downhill', 'خطوة نزولًا', 'Un paso cuesta abajo', 'Un pas en descente')),
+    exampleButton('reset', exampleCopy('Start over', 'ابدأ من جديد', 'Vuelve al inicio', 'Recommencer'))),
+  act(action, value, st) {
+    if (action === 'step') st.step = Math.min(st.step + 1, 6);
+    if (action === 'reset') st.step = 0;
+  },
+  draw(el, st) {
+    const { X, Y, s, curve } = plotFrame([-4, 4], [0, 17], { xstep: 1, ystep: 4 });
+    const x = -3.5 * .65 ** st.step;
+    const trail = Array.from({ length: st.step }, (_, i) => -3.5 * .65 ** i);
+    const tangentY = q => x * x + 2 * x * (q - x);
+    const a = x - .42, b = x + .42;
+    const picture = s + examplePath(curve(q => q * q, 80), exampleBlue) +
+      trail.map(q => exampleDot(X(q), Y(q * q), 'var(--muted)', 4)).join('') +
+      examplePath(`M${X(a)} ${Y(tangentY(a))} L${X(b)} ${Y(tangentY(b))}`, exampleGreen, 'stroke-dasharray="5 4"') +
+      exampleDot(X(x), Y(x * x), exampleGreen, 7);
+    const readout = `$f(x)≈${Number((x * x).toFixed(2))}$ · $f′(x)≈${Number((2 * x).toFixed(2))}$`;
+    return { picture, explanation: st.step < 6 ? readout : readout + ' · ' + exampleCopy(
+      'The slope is closer to zero near the valley.', 'يقترب الميل من الصفر قرب قاع الوادي.',
+      'La pendiente se acerca a cero cerca del fondo del valle.', 'La pente se rapproche de zéro près du fond de la vallée.') };
+  }
+});
