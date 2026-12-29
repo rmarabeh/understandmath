@@ -300,30 +300,16 @@
       "items": [
         {
           "title": {
-            "en": "Weather and climate",
-            "ar": "الطقس والمناخ",
-            "es": "Tiempo y clima",
-            "fr": "Météo et climat"
-          },
-          "text": {
-            "en": "Forecast models step the atmosphere forward in time, much more cleverly but on the same idea.",
-            "ar": "نماذج التنبؤ تقدّم الغلاف الجوي في الزمن خطوة خطوة، بطرق أذكى بكثير لكن على الفكرة نفسها.",
-            "es": "Los modelos de pronóstico hacen avanzar la atmósfera en el tiempo, de forma mucho más ingeniosa pero con la misma idea.",
-            "fr": "Les modèles de prévision font avancer l’atmosphère pas à pas dans le temps, de façon bien plus élaborée mais selon la même idée."
-          }
-        },
-        {
-          "title": {
             "en": "Games and animation",
             "ar": "الألعاب والرسوم المتحركة",
             "es": "Juegos y animación",
             "fr": "Jeux et animation"
           },
           "text": {
-            "en": "Physics engines update positions and velocities every frame with Euler-type steps.",
-            "ar": "محركات الفيزياء تحدّث المواقع والسرعات في كل إطار بخطوات من نوع أويلر.",
-            "es": "Los motores de física actualizan posiciones y velocidades en cada fotograma con pasos de tipo Euler.",
-            "fr": "Les moteurs physiques actualisent positions et vitesses à chaque image par des pas de type Euler."
+            "en": "In a game, the ball's next place is its place now plus its speed times a tiny moment. Repeat, and it flies.",
+            "ar": "في اللعبة، موضع الكرة التالي هو موضعها الآن زائد سرعتها في لحظة صغيرة. كرّر ذلك فتطير الكرة.",
+            "es": "En un juego, la siguiente posición de la pelota es la actual más su velocidad por un instante. Repite y la pelota vuela.",
+            "fr": "Dans un jeu, la position suivante de la balle est sa position actuelle plus sa vitesse multipliée par un court instant. Répétez, et elle vole."
           }
         },
         {
@@ -334,10 +320,24 @@
             "fr": "Épidémiologie"
           },
           "text": {
-            "en": "Infection models are simulated day by day.",
-            "ar": "تُحاكى نماذج العدوى يوماً بعد يوم.",
-            "es": "Los modelos de contagio se simulan día a día.",
-            "fr": "On simule les modèles d’infection jour après jour."
+            "en": "Tomorrow's cases are today's cases plus today's new infections. Repeat this day after day.",
+            "ar": "إصابات الغد هي إصابات اليوم زائد الإصابات الجديدة. كرّر ذلك يوماً بعد يوم.",
+            "es": "Los casos de mañana son los de hoy más los contagios nuevos. Repítelo día tras día.",
+            "fr": "Les cas de demain sont ceux d’aujourd’hui plus les nouvelles infections. Répétez jour après jour."
+          }
+        },
+        {
+          "title": {
+            "en": "Weather and climate",
+            "ar": "الطقس والمناخ",
+            "es": "Tiempo y clima",
+            "fr": "Météo et climat"
+          },
+          "text": {
+            "en": "A forecast uses the weather now to find the weather a few minutes later, then repeats.",
+            "ar": "يستخدم التوقّع طقس الآن ليحسب الطقس بعد بضع دقائق، ثم يكرر.",
+            "es": "Un pronóstico usa el tiempo de ahora para hallar el de unos minutos después, y repite.",
+            "fr": "Une prévision part du temps actuel pour calculer celui de quelques minutes plus tard, puis recommence."
           }
         }
       ]

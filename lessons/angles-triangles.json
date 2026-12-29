@@ -389,10 +389,10 @@
             "fr": "Construction"
           },
           "text": {
-            "en": "Roof trusses use triangles because a triangle cannot change shape without changing a side length.",
-            "ar": "تستخدم جمالونات الأسقف المثلثات لأن المثلث لا يتغير شكله دون تغيير طول أحد أضلاعه.",
-            "es": "Las armaduras de los techos usan triángulos porque un triángulo no puede cambiar de forma sin cambiar la longitud de algún lado.",
-            "fr": "Les fermes de toit utilisent des triangles car un triangle ne peut pas changer de forme sans qu’un côté change de longueur."
+            "en": "Push on a frame made of four sticks and it leans. Push on a triangle and it keeps its shape, so roofs are built from triangles.",
+            "ar": "ادفع إطاراً من أربع عصي فيميل، وادفع مثلثاً فيحافظ على شكله، ولهذا تُبنى الأسقف من مثلثات.",
+            "es": "Empuja un marco de cuatro varillas y se inclina. Empuja un triángulo y conserva su forma; por eso los techos se hacen con triángulos.",
+            "fr": "Poussez un cadre de quatre tiges : il penche. Poussez un triangle : il garde sa forme. C’est pourquoi les toits sont faits de triangles."
           }
         },
         {
@@ -403,10 +403,10 @@
             "fr": "Navigation"
           },
           "text": {
-            "en": "Triangulation finds positions from angles measured at two known points.",
-            "ar": "التثليث يحدد المواقع من زوايا تُقاس عند نقطتين معلومتين.",
-            "es": "La triangulación halla posiciones a partir de ángulos medidos en dos puntos conocidos.",
-            "fr": "La triangulation détermine des positions à partir d’angles mesurés en deux points connus."
+            "en": "Look at a boat from two points on the shore and measure the two angles. The triangle they form fixes the boat's position.",
+            "ar": "انظر إلى قارب من نقطتين على الشاطئ وقِس الزاويتين. المثلث الناتج يحدد موقع القارب.",
+            "es": "Mira un barco desde dos puntos de la orilla y mide los dos ángulos. El triángulo que forman fija la posición del barco.",
+            "fr": "Observez un bateau depuis deux points du rivage et mesurez les deux angles. Le triangle obtenu fixe la position du bateau."
           }
         }
       ]
@@ -462,18 +462,13 @@
       },
       "steps": [
         {
-          "en": "Compare sides 3, 4, 5 with 6, 8, 10. Match shortest with shortest, longest with longest, and the remaining sides together. Each length doubles, so the triangles are similar by SSS similarity.",
-          "ar": "قارن الأضلاع ٣، ٤، ٥ بالأضلاع ٦، ٨، ١٠. طابق الأقصر بالأقصر والأطول بالأطول والضلعين الباقيين. كل طول يتضاعف، فالمثلثان متشابهان بتناسب الأضلاع الثلاثة.",
-          "es": "Compara los lados 3, 4, 5 con 6, 8, 10. Empareja el más corto con el más corto, el más largo con el más largo y los restantes entre sí. Cada longitud se duplica, así que los triángulos son semejantes por el criterio LLL.",
-          "fr": "Comparez les côtés 3, 4, 5 à 6, 8, 10. Associez le plus court au plus court, le plus long au plus long, et les côtés restants entre eux. Chaque longueur double, donc les triangles sont semblables par le critère CCC."
-        },
-        {
-          "en": "The perimeter doubles from 12 to 24. The area goes from 6 to 24 square units because both the base and the height double.",
-          "ar": "يتضاعف المحيط من ١٢ إلى ٢٤. وتزداد المساحة من ٦ إلى ٢٤ وحدة مربعة لأن القاعدة والارتفاع يتضاعفان.",
-          "es": "El perímetro se duplica de 12 a 24. El área pasa de 6 a 24 unidades cuadradas porque se duplican tanto la base como la altura.",
-          "fr": "Le périmètre double, de 12 à 24. L’aire passe de 6 à 24 unités carrées, car la base et la hauteur doublent toutes les deux."
+          "en": "Enlarge a 3, 4, 5 triangle to twice its size. The sides become 6, 8, 10 and the angles stay the same. The two triangles are similar.",
+          "ar": "كبّر مثلثاً أضلاعه ٣ و٤ و٥ إلى الضعف. تصبح الأضلاع ٦ و٨ و١٠ وتبقى الزوايا كما هي. المثلثان متشابهان.",
+          "es": "Amplía al doble un triángulo de lados 3, 4 y 5. Los lados pasan a 6, 8 y 10 y los ángulos no cambian. Los dos triángulos son semejantes.",
+          "fr": "Agrandissez deux fois un triangle de côtés 3, 4 et 5. Les côtés deviennent 6, 8 et 10 et les angles ne changent pas. Les deux triangles sont semblables."
         }
-      ]
+      ],
+      "explains": true
     },
     {
       "t": "visual",
@@ -593,12 +588,13 @@
       },
       "steps": [
         {
-          "en": "Both triangles have sides 3, 4 and 5. Reflecting a triangle changes which way it faces and preserves the side lengths and angles. The triangles are congruent by SSS.",
-          "ar": "أضلاع كل من المثلثين ٣ و٤ و٥. يغيّر الانعكاس اتجاه المثلث مع الحفاظ على أطوال أضلاعه وزواياه، لذا فالمثلثان متطابقان بتساوي الأضلاع الثلاثة.",
-          "es": "Ambos triángulos tienen lados 3, 4 y 5. Reflejar un triángulo cambia hacia dónde mira y conserva las longitudes de los lados y los ángulos. Los triángulos son congruentes por LLL.",
-          "fr": "Les deux triangles ont des côtés de 3, 4 et 5. Une symétrie axiale change l’orientation du triangle mais conserve les longueurs et les angles. Les triangles sont égaux par le critère CCC."
+          "en": "Flip a triangle like a page. It faces the other way, but every side and angle stays the same. The two triangles are congruent.",
+          "ar": "اقلب المثلث كما تقلب صفحة. يتغيّر اتجاهه، لكن تبقى أضلاعه وزواياه كلها كما هي. المثلثان متطابقان.",
+          "es": "Dale la vuelta a un triángulo como a una página. Mira hacia el otro lado, pero todos sus lados y ángulos siguen igual. Los dos triángulos son congruentes.",
+          "fr": "Retournez un triangle comme une page. Il est orienté dans l’autre sens, mais ses côtés et ses angles restent les mêmes. Les deux triangles sont superposables."
         }
-      ]
+      ],
+      "explains": true
     },
     {
       "t": "visual",

@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Explore mathematics in English, Arabic, Spanish and French with interactive diagrams, worked examples, and practice with feedback.">
+<meta name="description" content="Explore mathematics in English, Arabic, Spanish and French with interactive diagrams and examples from real life.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Understand Math | افهم الرياضيات">
-<meta property="og:description" content="Explore mathematics in English, Arabic, Spanish and French with interactive diagrams, worked examples, and practice with feedback.">
+<meta property="og:description" content="Explore mathematics in English, Arabic, Spanish and French with interactive diagrams and examples from real life.">
 <meta property="og:image" content="share-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -203,8 +203,8 @@ footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-s
 .catalog-controls{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin:12px 0}
 .catalog-controls [hidden]{display:none}
 .catalog-controls select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px}
-.learning-path,.topic-check,.deeper-lesson{padding:12px 16px;border:1px solid var(--line);border-radius:12px;margin:10px 0;background:var(--card)}
-.learning-path summary,.topic-check summary,.deeper-lesson summary{cursor:pointer;font-weight:700}
+.learning-path,.topic-check{padding:12px 16px;border:1px solid var(--line);border-radius:12px;margin:10px 0;background:var(--card)}
+.learning-path summary,.topic-check summary{cursor:pointer;font-weight:700}
 .learning-path h4{margin:14px 0 4px}
 .learning-path ol{margin:0 0 10px;padding-inline-start:24px}
 .learning-path a{text-decoration:underline}
@@ -296,14 +296,20 @@ svg text{unicode-bidi:plaintext}
 .wrongright .right{background:color-mix(in srgb,#059669 12%,transparent)}
 .evidence{display:inline-block;font-size:11px;font-weight:700;border-radius:20px;padding:1px 9px;margin-inline-start:8px;vertical-align:middle;letter-spacing:0;text-transform:none}
 .evidence.documented{background:#d1fae5;color:#065f46}.evidence.disputed{background:#fef3c7;color:#92400e}.evidence.legend{background:#fce7f3;color:#9d174d}
-details.proof{border:1px dashed var(--line);border-radius:14px;padding:12px 18px;margin:16px 0}
-details.proof summary{cursor:pointer;font-weight:700;color:var(--purple)}
-details.proof ol{margin:10px 0 0}
-.example{border-radius:16px;padding:16px 20px;margin:18px 0;background:var(--soft)}
-.example h3{margin:0 0 6px;font-size:17px}
-.example ol{margin:6px 0 0}
-.applist{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0}
-.applist .panel{padding:16px}.applist h3{font-size:16px;margin:0 0 4px}.applist p{font-size:15px;margin:0}
+.lesson-row{border:1px solid var(--line);border-radius:14px;margin:10px 0;background:var(--card)}
+.lesson-row>summary{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:56px;padding:10px 18px;border-radius:14px;cursor:pointer;list-style:none}
+.lesson-row>summary::-webkit-details-marker{display:none}
+.lesson-row>summary::after{content:"";flex:none;width:9px;height:9px;margin-inline-end:4px;border:solid var(--muted);border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+.lesson-row[open]>summary::after{transform:translateY(3px) rotate(225deg)}
+.lesson-row>summary:hover{background:var(--soft)}
+.lesson-row>summary h3{margin:0;font-size:17px}
+.lesson-row>summary .tag{display:block}
+.row-body{padding:0 18px 14px}
+.row-body>:first-child{margin-top:4px}
+.lesson-rows>h2{margin-bottom:4px}
+/* An experiment beside its controls needs a wider row */
+.lesson-row[open]:has(.widget:is(.side,.pair)){--row:min(1138px,calc(100vw/var(--ui) - 26px));width:var(--row);margin-inline:calc((100% - var(--row))/2)}
+.lesson-rows>h2+.tag{margin:0}
 .quiz{border:1px solid var(--line);border-radius:16px;padding:16px 20px;margin:16px 0;background:var(--card)}
 .quiz .q{font-weight:700;margin-bottom:10px}
 .opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
@@ -348,7 +354,7 @@ html[lang=ar] :is(.seg button,.concept-experiment output){unicode-bidi:plaintext
 .pair>svg,.pair>p:has(+svg){grid-column:auto;margin-block:2px}
 .pair>p:has(+svg){order:1}.pair>svg{order:2}.pair>svg~:not(svg,p:has(+svg)){order:3}
 .lesson-opening:has(>.widget:is(.side,.pair)){grid-template-columns:minmax(0,1fr)}
-@media(max-width:700px){.applist,.opts,.wrongright{grid-template-columns:1fr}.lesson p,.lesson li{font-size:16px}}
+@media(max-width:700px){.opts,.wrongright{grid-template-columns:1fr}.lesson p,.lesson li{font-size:16px}}
 
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media(max-width:900px){
@@ -445,7 +451,7 @@ html[lang=ar] :is(.seg button,.concept-experiment output){unicode-bidi:plaintext
       <div class="eyebrow" data-i18n="hero.eyebrow">An interactive learning site</div>
       <h1 data-i18n="hero.title">Understand mathematics, don’t memorise it.</h1>
       <p class="motto"><span data-i18n="hero.why">Know the “why” before the “how”.</span> <span data-i18n="hero.steps">See the idea, try it, then solve it.</span></p>
-      <p data-i18n="hero.text">More than 100 lessons, from fractions to calculus and beyond, with clear explanations, diagrams, interactive experiments, worked examples and questions to check your understanding.</p>
+      <p data-i18n="hero.text">More than 100 lessons, from fractions to calculus and beyond, with clear explanations, diagrams, interactive experiments and examples from real life.</p>
       <p class="byline"><span data-i18n="about.by">Supervised by</span> <strong data-i18n="about.name">Dr. Raed Marabeh</strong></p>
       <div class="actions">
         <a class="btn" href="#lessons" data-i18n="hero.cta">Start learning</a>
@@ -486,8 +492,8 @@ html[lang=ar] :is(.seg button,.concept-experiment output){unicode-bidi:plaintext
         <h3 data-i18n="about.what">What is in a lesson?</h3>
         <ul>
           <li data-i18n="about.what1">A clear definition and a diagram of the idea</li>
-          <li data-i18n="about.what2">An explanation of why it works, and worked examples</li>
-          <li data-i18n="about.what3">Common mistakes, and practice with feedback</li>
+          <li data-i18n="about.what2">An explanation of why it works, and experiments to try</li>
+          <li data-i18n="about.what3">Examples of the idea in real life</li>
         </ul>
       </div>
       <div class="panel">
@@ -495,7 +501,7 @@ html[lang=ar] :is(.seg button,.concept-experiment output){unicode-bidi:plaintext
         <ol>
           <li data-i18n="about.how1">Choose a topic, or search for a lesson by name</li>
           <li data-i18n="about.how2">Pick your level, from Foundation to University</li>
-          <li data-i18n="about.how3">Read, experiment, then answer the questions. No account is needed</li>
+          <li data-i18n="about.how3">Read, then experiment. No account is needed</li>
         </ol>
       </div>
     </div>
@@ -738,7 +744,7 @@ const I18N = {
     'hero.title': 'Understand mathematics, don’t memorise it.',
     'hero.why': 'Know the “why” before the “how”.',
     'hero.steps': 'See the idea, try it, then solve it.',
-    'hero.text': 'More than 100 lessons, from fractions to calculus and beyond, with clear explanations, diagrams, interactive experiments, worked examples and questions to check your understanding.',
+    'hero.text': 'More than 100 lessons, from fractions to calculus and beyond, with clear explanations, diagrams, interactive experiments and examples from real life.',
     'about.by': 'Supervised by',
     'about.name': 'Dr. Raed Marabeh',
     'about.eyebrow': 'About the site',
@@ -750,12 +756,12 @@ const I18N = {
     'about.who3': 'Parents, and anyone returning to mathematics',
     'about.what': 'What is in a lesson?',
     'about.what1': 'A clear definition and a diagram of the idea',
-    'about.what2': 'An explanation of why it works, and worked examples',
-    'about.what3': 'Common mistakes, and practice with feedback',
+    'about.what2': 'An explanation of why it works, and experiments to try',
+    'about.what3': 'Examples of the idea in real life',
     'about.how': 'How do I start?',
     'about.how1': 'Choose a topic, or search for a lesson by name',
     'about.how2': 'Pick your level, from Foundation to University',
-    'about.how3': 'Read, experiment, then answer the questions. No account is needed',
+    'about.how3': 'Read, then experiment. No account is needed',
     'hero.cta': 'Start learning', 'hero.aria': 'Animated mathematical geometry',
     'topics.eyebrow': 'Your learning journey', 'topics.title': 'Explore mathematics by topic',
     'topics.text': 'Choose any subject. Start with intuition and go as deep as you like.',
@@ -806,22 +812,22 @@ const I18N = {
     'dlg.interactive': 'Interactive demo', 'dlg.planned': 'Planned lesson',
     'dlg.notice': 'This lesson is planned, not yet written.',
     'dlg.structure': 'Planned lesson structure',
-    'dlg.structureText': 'Definition · Intuition · Visual explanation · Experiment · Why it works · Worked examples · Applications · History · Common mistakes · Practice',
+    'dlg.structureText': 'Definition · Intuition · Visual explanation · Experiment · Why it works · Applications · History',
     'dlg.ready': 'Full lesson', 'nav.lessons': 'Lessons', 'nav.resources': 'Resources',
     'res.filter': 'Filter references', 'res.empty': 'No matching references.',
     'res.credit': 'OpenStax open textbooks (CC BY 4.0) were used as main references.',
     'res.eyebrow': 'Keep learning', 'res.title': 'References and resources', 'res.text': 'A curated library of trusted sites, open textbooks and books for going deeper, in English and Arabic.',
     'lessons.eyebrow': 'Start here', 'lessons.title': 'Lessons', 'lessons.paths': 'Learning paths',
     'lessons.grouped': 'Open a topic to see its lessons in order from easiest to hardest.', 'lessons.levelFilter': 'Filter by level', 'lessons.direct': 'Direct lesson addresses',
-    'lessons.text': 'Each lesson starts from intuition, lets you experiment, then builds up to the formal idea, with worked examples, common mistakes and practice.',
+    'lessons.text': 'Each lesson starts from intuition, lets you experiment, then builds up to the formal idea, with examples from real life.',
     'lvl.foundation': 'Foundation', 'lvl.beginner': 'Beginner', 'lvl.intermediate': 'Intermediate', 'lvl.advanced': 'Advanced', 'lvl.university': 'University', 'lvl.expert': 'Expert',
     'ls.home': 'Home', 'ls.all': 'Lessons', 'ls.objectives': 'In this lesson you will', 'ls.prereq': 'Helpful to know first',
-    'ls.def': 'Definition', 'ls.thm': 'Theorem', 'ls.why': 'Why does it work?', 'ls.proof': 'Proof', 'ls.example': 'Worked example',
+    'ls.def': 'Definition', 'ls.thm': 'Theorem', 'ls.why': 'Why does it work?', 'ls.proof': 'Proof', 'ls.example': 'Example',
     'ls.apply': 'Mathematics in real life', 'ls.history': 'History', 'ls.mistake': 'Common mistake', 'ls.wrong': '✗ Mistake', 'ls.right': '✓ Correct',
     'ls.practice': 'Practice', 'ls.check': 'Check', 'ls.solution': 'Show solution', 'ls.correct': 'Correct.', 'ls.incorrect': 'Not quite.',
     'ls.answerIs': 'The answer is {a}.', 'ls.enter': 'Your answer', 'ls.summary': 'Summary', 'ls.related': 'Related lessons',
     'ls.prev': '← Previous lesson', 'ls.next': 'Next lesson →', 'ls.notfound': 'Lesson not found.',
-    'ls.minutes': 'Interactive · exercises with feedback', 'ls.model': 'Real-world model', 'tl.all': 'All', 'tl.portrait': 'Portrait', 'tl.noportrait': 'No portrait made in their lifetime survives, so we show an emblem of their work instead of an invented face.', 'tl.bce': 'BCE', 'tl.play': '▶ Play the timeline', 'tl.pause': '❚❚ Pause', 'tl.map': 'World map of where mathematical ideas appeared', 'an.speed': 'Animation speed', 'wav.d.title': 'Distance from zero', 'wav.d.predict': 'Which is bigger, |−6| or |4|? Think about how far each number is from 0.', 'wav.d.zero': 'Distance from 0', 'wav.d.between': 'Distance between a and b', 'wav.d.play': '▶ Walk a along the line', 'wav.d.aria': 'Number line with a = {a} at distance {d}, and the graph of the absolute value below it', 'wav.d.zeroTxt': '{a} is {d} units from 0. A distance is never negative.', 'wav.d.betweenTxt': '{a} and {b} are {d} units apart.', 'wav.d.same': 'same distance in either direction', 'wav.e.title': 'Solve |x − h| compared with r', 'wav.e.predict': 'What happens when r becomes negative? Can a distance be −2?', 'wav.e.play': '▶ Slide r from −4 to 5', 'wav.e.h': 'centre h', 'wav.e.r': 'distance r', 'wav.e.aria': 'Number line and graph showing the solutions of {e}', 'wav.or': 'or', 'wav.e.mean': 'Meaning: the distance from x to {h} is {w} {r}.', 'wav.w.eq': 'exactly', 'wav.w.lt': 'less than', 'wav.w.le': 'at most', 'wav.w.gt': 'more than', 'wav.w.ge': 'at least', 'wav.e.set': 'Solution set:', 'wav.k.none': 'No solution: a distance is never negative, and nothing is less than 0 units away, so no point on the line works.', 'wav.k.all': 'All real numbers: every distance is 0 or more, so every x works.', 'wav.k.point': 'Exactly one solution: the only point at distance 0 from {h} is {h} itself.', 'wav.k.allbut': 'Every x except {h}: all points are a positive distance from {h}, except {h} itself.', 'wc.title': 'Unit converter', 'wc.predict': 'Before you convert: will the number get bigger or smaller? (Hint: smaller units mean more of them.)', 'wc.length': 'Length', 'wc.mass': 'Mass', 'wc.volume': 'Volume', 'wc.time': 'Time', 'wc.data': 'Data', 'wc.currency': 'Currency', 'wc.temp': 'Temperature', 'wc.value': 'Value', 'wc.from': 'From unit', 'wc.to': 'To unit', 'wc.cancel': 'The {a} on top and bottom cancel, leaving the new unit.', 'wc.size': '1 {a} = {n} {b}', 'wc.tempNote': '°F = 1.8 × °C + 32,   K = °C + 273.15', 'wc.rates': 'Currency rates are examples for learning: the Gulf currencies and the Jordanian dinar are pegged to the US dollar, but euro and pound rates change every day. Check a bank for today\'s rate.', 'wn2.next': 'Next step ›', 'wn2.play': '▶ Play all steps', 'wn2.reset': '↺ Reset', 'wn2.b.title': 'Trap the root of x² − 2 by halving', 'wn2.b.predict': 'How many halvings until the interval is narrower than 0.01?', 'wn2.b.alt': 'Graph of y = x² − 2 with the bisection interval shrinking around √2', 'wn2.b.neg': 'f(m) is negative, so the root is in the right half. New width: {w}', 'wn2.b.pos': 'f(m) is positive, so the root is in the left half. New width: {w}', 'wn2.n.title': 'Slide down the tangents to √2', 'wn2.n.predict': 'Starting at 2.5, how many steps until 4 decimal places are correct?', 'wn2.n.alt': 'Graph of y = x² − 2 with Newton tangent lines converging to √2', 'wn2.n.err': 'Distance from √2: {e}', 'wn2.n.errh': 'error', 'wn2.i.title': 'Estimate the area under sin x from 0 to π', 'wn2.i.predict': 'With the same number of strips, which method do you think is closest to 2?', 'wn2.i.mid': 'Midpoint', 'wn2.i.trap': 'Trapezoid', 'wn2.i.play': '▶ More and more strips', 'wn2.i.n': 'Number of strips n', 'wn2.i.est': 'Estimate', 'wn2.i.exact': 'exact', 'wn2.i.err': 'error', 'wn2.i.alt': 'Area under y = sin x from 0 to pi approximated by strips', 'wn2.e.title': 'Step along the slopes of y′ = y', 'wn2.e.predict': 'Will Euler steps land above or below the true curve? Why?', 'wn2.e.play': '▶ Take the steps', 'wn2.e.res': 'Euler estimate y = {y} (exact at x = 2: e² ≈ {e})', 'wn2.e.alt': 'Euler method steps compared with the exact curve y = e to the x', 'wr2.title': 'Wrap the radius around the circle', 'wr2.predict': 'How many radius-lengths fit around the whole circle? Guess, then press play.', 'wr2.play': '▶ Wrap the radius', 'wr2.angle': 'Angle (degrees)', 'wr2.ruler': 'Arc length measured in radii:', 'wr2.arc': 'The arc is {n} radii long, so the angle is {n} rad.', 'wr2.aria': '{d} degrees equals {r} radians', 'wg.title': 'Draw sin, cos and tan from the circle', 'wg.predict': 'What happens to the wave if you double B? And if you change D?', 'wg.play': '▶ Trace the graph', 'wg.A': 'Amplitude A', 'wg.B': 'Frequency B (period = 360° ÷ B)', 'wg.C': 'Phase shift C', 'wg.D': 'Vertical shift D', 'wg.feats': 'Amplitude {a} · period {p}° · max {max} · min {min}', 'wg.featsTan': 'Period {p}° · no maximum or minimum · vertical asymptotes (red dashes)', 'wg.aria': 'Graph of y = {f} with a unit circle tracing it', 'wa.sweep': '▶ Sweep the angle', 'wa.c.title': 'Angles that add up', 'wa.c.predict': 'If one angle grows, what happens to its partner? Does the total ever change?', 'wa.c.comp': 'Complementary (90°)', 'wa.c.supp': 'Supplementary (180°)', 'wa.c.angle': 'Angle', 'wa.t.title': 'Spin the terminal side', 'wa.t.predict': 'Turn 60°, then one more full turn. Where does the red side end up?', 'wa.t.play': '▶ Spin two extra turns', 'wa.t.angle': 'Angle θ (degrees)', 'wa.t.same': 'Same terminal side:', 'wa.t.turns': '{n} full turn(s) added or removed: the red side ends in the same place.', 'wa.t.aria': 'Angle {d} degrees has the same terminal side as {s} degrees', 'wa.r.title': 'Find the reference angle', 'wa.r.predict': 'As the red side sweeps round, which quadrants give the same reference angle as 30°?', 'wa.r.angle': 'Angle θ (degrees)', 'wa.r.quad': 'Quadrant {q}', 'wa.r.ref': 'Reference angle', 'wa.r.aria': 'Angle {d} degrees has reference angle {r} degrees', 'ls.tip': 'Remember', 'an.play': '▶ Play', 'an.replay': '↺ Replay',
+    'ls.model': 'Real-world model', 'tl.all': 'All', 'tl.portrait': 'Portrait', 'tl.noportrait': 'No portrait made in their lifetime survives, so we show an emblem of their work instead of an invented face.', 'tl.bce': 'BCE', 'tl.play': '▶ Play the timeline', 'tl.pause': '❚❚ Pause', 'tl.map': 'World map of where mathematical ideas appeared', 'an.speed': 'Animation speed', 'wav.d.title': 'Distance from zero', 'wav.d.predict': 'Which is bigger, |−6| or |4|? Think about how far each number is from 0.', 'wav.d.zero': 'Distance from 0', 'wav.d.between': 'Distance between a and b', 'wav.d.play': '▶ Walk a along the line', 'wav.d.aria': 'Number line with a = {a} at distance {d}, and the graph of the absolute value below it', 'wav.d.zeroTxt': '{a} is {d} units from 0. A distance is never negative.', 'wav.d.betweenTxt': '{a} and {b} are {d} units apart.', 'wav.d.same': 'same distance in either direction', 'wav.e.title': 'Solve |x − h| compared with r', 'wav.e.predict': 'What happens when r becomes negative? Can a distance be −2?', 'wav.e.play': '▶ Slide r from −4 to 5', 'wav.e.h': 'centre h', 'wav.e.r': 'distance r', 'wav.e.aria': 'Number line and graph showing the solutions of {e}', 'wav.or': 'or', 'wav.e.mean': 'Meaning: the distance from x to {h} is {w} {r}.', 'wav.w.eq': 'exactly', 'wav.w.lt': 'less than', 'wav.w.le': 'at most', 'wav.w.gt': 'more than', 'wav.w.ge': 'at least', 'wav.e.set': 'Solution set:', 'wav.k.none': 'No solution: a distance is never negative, and nothing is less than 0 units away, so no point on the line works.', 'wav.k.all': 'All real numbers: every distance is 0 or more, so every x works.', 'wav.k.point': 'Exactly one solution: the only point at distance 0 from {h} is {h} itself.', 'wav.k.allbut': 'Every x except {h}: all points are a positive distance from {h}, except {h} itself.', 'wc.title': 'Unit converter', 'wc.predict': 'Before you convert: will the number get bigger or smaller? (Hint: smaller units mean more of them.)', 'wc.length': 'Length', 'wc.mass': 'Mass', 'wc.volume': 'Volume', 'wc.time': 'Time', 'wc.data': 'Data', 'wc.currency': 'Currency', 'wc.temp': 'Temperature', 'wc.value': 'Value', 'wc.from': 'From unit', 'wc.to': 'To unit', 'wc.cancel': 'The {a} on top and bottom cancel, leaving the new unit.', 'wc.size': '1 {a} = {n} {b}', 'wc.tempNote': '°F = 1.8 × °C + 32,   K = °C + 273.15', 'wc.rates': 'Currency rates are examples for learning: the Gulf currencies and the Jordanian dinar are pegged to the US dollar, but euro and pound rates change every day. Check a bank for today\'s rate.', 'wn2.next': 'Next step ›', 'wn2.play': '▶ Play all steps', 'wn2.reset': '↺ Reset', 'wn2.b.title': 'Trap the root of x² − 2 by halving', 'wn2.b.predict': 'How many halvings until the interval is narrower than 0.01?', 'wn2.b.alt': 'Graph of y = x² − 2 with the bisection interval shrinking around √2', 'wn2.b.neg': 'f(m) is negative, so the root is in the right half. New width: {w}', 'wn2.b.pos': 'f(m) is positive, so the root is in the left half. New width: {w}', 'wn2.n.title': 'Slide down the tangents to √2', 'wn2.n.predict': 'Starting at 2.5, how many steps until 4 decimal places are correct?', 'wn2.n.alt': 'Graph of y = x² − 2 with Newton tangent lines converging to √2', 'wn2.n.err': 'Distance from √2: {e}', 'wn2.n.errh': 'error', 'wn2.i.title': 'Estimate the area under sin x from 0 to π', 'wn2.i.predict': 'With the same number of strips, which method do you think is closest to 2?', 'wn2.i.mid': 'Midpoint', 'wn2.i.trap': 'Trapezoid', 'wn2.i.play': '▶ More and more strips', 'wn2.i.n': 'Number of strips n', 'wn2.i.est': 'Estimate', 'wn2.i.exact': 'exact', 'wn2.i.err': 'error', 'wn2.i.alt': 'Area under y = sin x from 0 to pi approximated by strips', 'wn2.e.title': 'Step along the slopes of y′ = y', 'wn2.e.predict': 'Will Euler steps land above or below the true curve? Why?', 'wn2.e.play': '▶ Take the steps', 'wn2.e.res': 'Euler estimate y = {y} (exact at x = 2: e² ≈ {e})', 'wn2.e.alt': 'Euler method steps compared with the exact curve y = e to the x', 'wr2.title': 'Wrap the radius around the circle', 'wr2.predict': 'How many radius-lengths fit around the whole circle? Guess, then press play.', 'wr2.play': '▶ Wrap the radius', 'wr2.angle': 'Angle (degrees)', 'wr2.ruler': 'Arc length measured in radii:', 'wr2.arc': 'The arc is {n} radii long, so the angle is {n} rad.', 'wr2.aria': '{d} degrees equals {r} radians', 'wg.title': 'Draw sin, cos and tan from the circle', 'wg.predict': 'What happens to the wave if you double B? And if you change D?', 'wg.play': '▶ Trace the graph', 'wg.A': 'Amplitude A', 'wg.B': 'Frequency B (period = 360° ÷ B)', 'wg.C': 'Phase shift C', 'wg.D': 'Vertical shift D', 'wg.feats': 'Amplitude {a} · period {p}° · max {max} · min {min}', 'wg.featsTan': 'Period {p}° · no maximum or minimum · vertical asymptotes (red dashes)', 'wg.aria': 'Graph of y = {f} with a unit circle tracing it', 'wa.sweep': '▶ Sweep the angle', 'wa.c.title': 'Angles that add up', 'wa.c.predict': 'If one angle grows, what happens to its partner? Does the total ever change?', 'wa.c.comp': 'Complementary (90°)', 'wa.c.supp': 'Supplementary (180°)', 'wa.c.angle': 'Angle', 'wa.t.title': 'Spin the terminal side', 'wa.t.predict': 'Turn 60°, then one more full turn. Where does the red side end up?', 'wa.t.play': '▶ Spin two extra turns', 'wa.t.angle': 'Angle θ (degrees)', 'wa.t.same': 'Same terminal side:', 'wa.t.turns': '{n} full turn(s) added or removed: the red side ends in the same place.', 'wa.t.aria': 'Angle {d} degrees has the same terminal side as {s} degrees', 'wa.r.title': 'Find the reference angle', 'wa.r.predict': 'As the red side sweeps round, which quadrants give the same reference angle as 30°?', 'wa.r.angle': 'Angle θ (degrees)', 'wa.r.quad': 'Quadrant {q}', 'wa.r.ref': 'Reference angle', 'wa.r.aria': 'Angle {d} degrees has reference angle {r} degrees', 'ls.tip': 'Remember', 'an.play': '▶ Play', 'an.replay': '↺ Replay',
     'st.roll.title': 'Watch the wheel roll one full turn', 'st.roll.predict': 'How many diameters long will the red line be after one turn? Guess, then play.',
     'st.roll.alt': 'A bicycle wheel rolls one full turn; the tyre unrolls into a red line about 3.14 diameters long.',
     'st.roll.cap0': 'The red mark starts at the bottom. As the wheel turns, the tyre lays its length down on the road.',
@@ -871,7 +877,7 @@ const I18N = {
     'hero.title': 'افهم الرياضيات، لا تحفظها.',
     'hero.why': 'اعرف «لماذا» قبل «كيف».',
     'hero.steps': 'شاهد الفكرة، جرّبها، ثم حلّها.',
-    'hero.text': 'أكثر من 100 درس، من الكسور إلى التفاضل والتكامل وما بعدهما، فيها شرح مبسّط ورسوم وتجارب تفاعلية وأمثلة محلولة وأسئلة تختبر بها فهمك.',
+    'hero.text': 'أكثر من 100 درس، من الكسور إلى التفاضل والتكامل وما بعدهما، فيها شرح مبسّط ورسوم وتجارب تفاعلية وأمثلة من حياتنا.',
     'about.by': 'بإشراف',
     'about.name': 'د. رائد مراعبه',
     'about.eyebrow': 'عن الموقع',
@@ -883,12 +889,12 @@ const I18N = {
     'about.who3': 'للأهل، ولكل من يريد العودة إلى الرياضيات',
     'about.what': 'ماذا تجد في الدرس؟',
     'about.what1': 'تعريفاً واضحاً ورسماً يوضّح الفكرة',
-    'about.what2': 'شرحاً لسبب صحّتها، وأمثلة محلولة خطوة بخطوة',
-    'about.what3': 'أخطاء شائعة، وتمارين تعرف نتيجتها فوراً',
+    'about.what2': 'شرحاً لسبب صحّتها، وتجارب تفاعلية',
+    'about.what3': 'أمثلة على الفكرة من حياتنا',
     'about.how': 'كيف تبدأ؟',
     'about.how1': 'اختر موضوعاً، أو ابحث عن درس باسمه',
     'about.how2': 'حدّد مستواك، من التأسيسي إلى الجامعي',
-    'about.how3': 'اقرأ وجرّب، ثم أجب عن الأسئلة، دون الحاجة إلى تسجيل',
+    'about.how3': 'اقرأ وجرّب، دون الحاجة إلى تسجيل',
     'hero.cta': 'ابدأ التعلّم', 'hero.aria': 'رسم هندسي رياضي متحرك',
     'topics.eyebrow': 'رحلتك التعليمية', 'topics.title': 'استكشف الرياضيات حسب الموضوع',
     'topics.text': 'اختر أي موضوع. ابدأ بالفهم البديهي وتعمّق كما تشاء.',
@@ -939,7 +945,7 @@ const I18N = {
     'dlg.interactive': 'تجربة تفاعلية', 'dlg.planned': 'درس مخطط',
     'dlg.notice': 'هذا الدرس مخطط ولم يُكتب بعد.',
     'dlg.structure': 'هيكل الدرس المخطط',
-    'dlg.structureText': 'التعريف · الفهم البديهي · الشرح البصري · التجربة · لماذا تصح القاعدة · أمثلة محلولة · التطبيقات · التاريخ · الأخطاء الشائعة · التدريب',
+    'dlg.structureText': 'التعريف · الفهم البديهي · الشرح البصري · التجربة · لماذا تصح القاعدة · التطبيقات · التاريخ',
     'dlg.ready': 'درس كامل', 'nav.lessons': 'الدروس', 'nav.resources': 'المصادر',
     'res.filter': 'ابحث في المراجع', 'res.empty': 'لا توجد مراجع مطابقة.',
     'res.credit': 'استُخدمت كتب OpenStax المفتوحة (بترخيص CC BY 4.0) مراجعَ رئيسية.',
@@ -947,15 +953,15 @@ const I18N = {
     'lessons.levelFilter': 'اعرض حسب المستوى', 'lessons.direct': 'روابط مباشرة للدروس',
     'lessons.eyebrow': 'ابدأ من هنا', 'lessons.title': 'الدروس', 'lessons.paths': 'مسارات التعلّم',
     'lessons.grouped': 'افتح موضوعًا لتظهر دروسه مرتّبة من الأسهل إلى الأصعب.',
-    'lessons.text': 'يبدأ كل درس من الفهم البديهي، ويتيح لك التجربة، ثم يتدرج حتى الفكرة الرسمية، مع أمثلة محلولة وأخطاء شائعة وتمارين.',
+    'lessons.text': 'يبدأ كل درس من الفهم البديهي، ويتيح لك التجربة، ثم يتدرج حتى الفكرة الرسمية، مع أمثلة من حياتنا.',
     'lvl.foundation': 'تأسيسي', 'lvl.beginner': 'مبتدئ', 'lvl.intermediate': 'متوسط', 'lvl.advanced': 'متقدم', 'lvl.university': 'جامعي', 'lvl.expert': 'خبير',
     'ls.home': 'الرئيسية', 'ls.all': 'الدروس', 'ls.objectives': 'ستتعلم في هذا الدرس', 'ls.prereq': 'يُستحسن أن تعرف أولاً',
-    'ls.def': 'تعريف', 'ls.thm': 'مبرهنة', 'ls.why': 'لماذا تصح؟', 'ls.proof': 'برهان', 'ls.example': 'مثال محلول',
+    'ls.def': 'تعريف', 'ls.thm': 'مبرهنة', 'ls.why': 'لماذا تصح؟', 'ls.proof': 'برهان', 'ls.example': 'مثال',
     'ls.apply': 'الرياضيات في حياتنا', 'ls.history': 'من التاريخ', 'ls.mistake': 'خطأ شائع', 'ls.wrong': '✗ خطأ', 'ls.right': '✓ صواب',
     'ls.practice': 'تدرّب', 'ls.check': 'تحقّق', 'ls.solution': 'اعرض الحل', 'ls.correct': 'إجابة صحيحة.', 'ls.incorrect': 'ليس تماماً.',
     'ls.answerIs': 'الإجابة هي {a}.', 'ls.enter': 'إجابتك', 'ls.summary': 'الخلاصة', 'ls.related': 'دروس ذات صلة',
     'ls.prev': '→ الدرس السابق', 'ls.next': 'الدرس التالي ←', 'ls.notfound': 'الدرس غير موجود.',
-    'ls.minutes': 'تفاعلي · تمارين مع تغذية راجعة', 'ls.model': 'نموذج من الواقع', 'tl.all': 'الكل', 'tl.portrait': 'الصورة', 'tl.noportrait': 'لم تصلنا صورة من ذلك العصر، لذا نعرض رمزاً لهذا العمل بدلاً من وجه متخيَّل.', 'tl.bce': 'ق.م.', 'tl.play': '▶ شغّل الخط الزمني', 'tl.pause': '❚❚ إيقاف مؤقت', 'tl.map': 'خريطة العالم لأماكن ظهور الأفكار الرياضية', 'an.speed': 'سرعة الحركة', 'wav.d.title': 'البعد عن الصفر', 'wav.d.predict': 'أيهما أكبر: |−6| أم |4|؟ فكّر في بعد كل عدد عن الصفر.', 'wav.d.zero': 'البعد عن 0', 'wav.d.between': 'المسافة بين a و b', 'wav.d.play': '▶ حرّك a على الخط', 'wav.d.aria': 'خط أعداد عليه a = {a} على بعد {d}، وتحته منحنى القيمة المطلقة', 'wav.d.zeroTxt': 'العدد {a} يبعد {d} وحدة عن الصفر. والمسافة لا تكون سالبة أبداً.', 'wav.d.betweenTxt': 'المسافة بين {a} و {b} تساوي {d} وحدة.', 'wav.d.same': 'المسافة نفسها في الاتجاهين', 'wav.e.title': 'حل |x − h| مقارنةً بـ r', 'wav.e.predict': 'ماذا يحدث عندما تصبح r سالبة؟ هل يمكن أن تكون المسافة −2؟', 'wav.e.play': '▶ حرّك r من −4 إلى 5', 'wav.e.h': 'المركز h', 'wav.e.r': 'المسافة r', 'wav.e.aria': 'خط أعداد ومنحنى يبيّنان حلول {e}', 'wav.or': 'أو', 'wav.e.mean': 'المعنى: المسافة بين x و {h} {w} {r}.', 'wav.w.eq': 'تساوي تماماً', 'wav.w.lt': 'أقل من', 'wav.w.le': 'لا تزيد على', 'wav.w.gt': 'أكبر من', 'wav.w.ge': 'لا تقل عن', 'wav.e.set': 'مجموعة الحل:', 'wav.k.none': 'لا يوجد حل: المسافة لا تكون سالبة أبداً، ولا شيء يبعد أقل من 0 وحدة، فلا تصلح أي نقطة على الخط.', 'wav.k.all': 'جميع الأعداد الحقيقية: كل مسافة تساوي 0 أو أكثر، فكل قيمة لـ x تصلح.', 'wav.k.point': 'حل واحد فقط: النقطة الوحيدة التي تبعد 0 عن {h} هي {h} نفسها.', 'wav.k.allbut': 'كل قيم x ما عدا {h}: كل النقاط تبعد مسافة موجبة عن {h}، إلا {h} نفسها.', 'wc.title': 'محوّل الوحدات', 'wc.predict': 'قبل التحويل: هل سيكبر العدد أم يصغر؟ (تلميح: الوحدات الأصغر تعني عدداً أكبر منها.)', 'wc.length': 'الطول', 'wc.mass': 'الكتلة', 'wc.volume': 'الحجم', 'wc.time': 'الزمن', 'wc.data': 'البيانات', 'wc.currency': 'العملات', 'wc.temp': 'درجة الحرارة', 'wc.value': 'القيمة', 'wc.from': 'من الوحدة', 'wc.to': 'إلى الوحدة', 'wc.cancel': 'الوحدة {a} في البسط والمقام تُختصر، فتبقى الوحدة الجديدة.', 'wc.size': '1 {a} = {n} {b}', 'wc.tempNote': '°F = 1.8 × °C + 32,   K = °C + 273.15', 'wc.rates': 'أسعار العملات أمثلة للتعلّم: عملات الخليج والدينار الأردني مربوطة بالدولار الأمريكي، أما سعرا اليورو والجنيه فيتغيران يومياً. راجع مصرفاً لمعرفة سعر اليوم.', 'wn2.next': 'الخطوة التالية ›', 'wn2.play': '▶ شغّل كل الخطوات', 'wn2.reset': '↺ من البداية', 'wn2.b.title': 'حاصر جذر x² − 2 بالتنصيف', 'wn2.b.predict': 'كم مرة تنصيف حتى يصبح عرض الفترة أقل من 0.01؟', 'wn2.b.alt': 'منحنى y = x² − 2 مع فترة التنصيف تضيق حول √2', 'wn2.b.neg': 'f(m) سالبة، إذن الجذر في النصف الأيمن. العرض الجديد: {w}', 'wn2.b.pos': 'f(m) موجبة، إذن الجذر في النصف الأيسر. العرض الجديد: {w}', 'wn2.n.title': 'انزلق على المماسات نحو √2', 'wn2.n.predict': 'بدءاً من 2.5، كم خطوة حتى تصح أربع منازل عشرية؟', 'wn2.n.alt': 'منحنى y = x² − 2 مع مماسات نيوتن تقترب من √2', 'wn2.n.err': 'البعد عن √2: {e}', 'wn2.n.errh': 'الخطأ', 'wn2.i.title': 'قدّر المساحة تحت sin x من 0 إلى π', 'wn2.i.predict': 'بالعدد نفسه من الشرائح، أي طريقة تظنها الأقرب إلى ٢؟', 'wn2.i.mid': 'النقطة الوسطى', 'wn2.i.trap': 'شبه المنحرف', 'wn2.i.play': '▶ شرائح أكثر فأكثر', 'wn2.i.n': 'عدد الشرائح n', 'wn2.i.est': 'التقدير', 'wn2.i.exact': 'الدقيقة', 'wn2.i.err': 'الخطأ', 'wn2.i.alt': 'المساحة تحت y = sin x من 0 إلى π مقرّبة بشرائح', 'wn2.e.title': 'تقدّم على ميول y′ = y', 'wn2.e.predict': 'هل تقع خطوات أويلر فوق المنحنى الحقيقي أم تحته؟ ولماذا؟', 'wn2.e.play': '▶ خذ الخطوات', 'wn2.e.res': 'تقدير أويلر y = {y} (القيمة الدقيقة عند x = 2: e² ≈ {e})', 'wn2.e.alt': 'خطوات طريقة أويلر مقارنة بالمنحنى الدقيق y = e^x', 'wr2.title': 'لُفّ نصف القطر حول الدائرة', 'wr2.predict': 'كم نصف قطر يتسع حول الدائرة كلها؟ خمّن، ثم اضغط تشغيل.', 'wr2.play': '▶ لُفّ نصف القطر', 'wr2.angle': 'الزاوية (بالدرجات)', 'wr2.ruler': 'طول القوس مقيساً بأنصاف الأقطار:', 'wr2.arc': 'طول القوس {n} نصف قطر، إذن الزاوية {n} راديان.', 'wr2.aria': '{d} درجة تساوي {r} راديان', 'wg.title': 'ارسم الجيب وجيب التمام والظل من الدائرة', 'wg.predict': 'ماذا يحدث للموجة إذا ضاعفت B؟ وإذا غيّرت D؟', 'wg.play': '▶ ارسم المنحنى', 'wg.A': 'السعة A', 'wg.B': 'التردد B (الدور = 360° ÷ B)', 'wg.C': 'الإزاحة الأفقية C', 'wg.D': 'الإزاحة الرأسية D', 'wg.feats': 'السعة {a} · الدور {p}° · العظمى {max} · الصغرى {min}', 'wg.featsTan': 'الدور {p}° · لا قيمة عظمى ولا صغرى · خطوط تقارب رأسية (خطوط حمراء متقطعة)', 'wg.aria': 'منحنى y = {f} مع دائرة وحدة ترسمه', 'wa.sweep': '▶ حرّك الزاوية', 'wa.c.title': 'زوايا مجموعها ثابت', 'wa.c.predict': 'إذا كبرت إحدى الزاويتين، ماذا يحدث لشريكتها؟ وهل يتغير المجموع أبداً؟', 'wa.c.comp': 'متتامتان (90°)', 'wa.c.supp': 'متكاملتان (180°)', 'wa.c.angle': 'الزاوية', 'wa.t.title': 'أدِر الضلع النهائي', 'wa.t.predict': 'أدِر 60° ثم دورة كاملة أخرى. أين ينتهي الضلع الأحمر؟', 'wa.t.play': '▶ أدِر دورتين إضافيتين', 'wa.t.angle': 'الزاوية θ (بالدرجات)', 'wa.t.same': 'الضلع النهائي نفسه:', 'wa.t.turns': 'أضيفت أو حُذفت {n} دورة كاملة: الضلع الأحمر ينتهي في المكان نفسه.', 'wa.t.aria': 'الزاوية {d} درجة لها الضلع النهائي نفسه للزاوية {s} درجة', 'wa.r.title': 'أوجد الزاوية المرجعية', 'wa.r.predict': 'مع دوران الضلع الأحمر، أي الأرباع تعطي الزاوية المرجعية نفسها للزاوية 30°؟', 'wa.r.angle': 'الزاوية θ (بالدرجات)', 'wa.r.quad': 'الربع {q}', 'wa.r.ref': 'الزاوية المرجعية', 'wa.r.aria': 'الزاوية {d} درجة زاويتها المرجعية {r} درجة', 'ls.tip': 'تذكّر', 'an.play': '▶ شغّل', 'an.replay': '↺ أعد التشغيل',
+    'ls.model': 'نموذج من الواقع', 'tl.all': 'الكل', 'tl.portrait': 'الصورة', 'tl.noportrait': 'لم تصلنا صورة من ذلك العصر، لذا نعرض رمزاً لهذا العمل بدلاً من وجه متخيَّل.', 'tl.bce': 'ق.م.', 'tl.play': '▶ شغّل الخط الزمني', 'tl.pause': '❚❚ إيقاف مؤقت', 'tl.map': 'خريطة العالم لأماكن ظهور الأفكار الرياضية', 'an.speed': 'سرعة الحركة', 'wav.d.title': 'البعد عن الصفر', 'wav.d.predict': 'أيهما أكبر: |−6| أم |4|؟ فكّر في بعد كل عدد عن الصفر.', 'wav.d.zero': 'البعد عن 0', 'wav.d.between': 'المسافة بين a و b', 'wav.d.play': '▶ حرّك a على الخط', 'wav.d.aria': 'خط أعداد عليه a = {a} على بعد {d}، وتحته منحنى القيمة المطلقة', 'wav.d.zeroTxt': 'العدد {a} يبعد {d} وحدة عن الصفر. والمسافة لا تكون سالبة أبداً.', 'wav.d.betweenTxt': 'المسافة بين {a} و {b} تساوي {d} وحدة.', 'wav.d.same': 'المسافة نفسها في الاتجاهين', 'wav.e.title': 'حل |x − h| مقارنةً بـ r', 'wav.e.predict': 'ماذا يحدث عندما تصبح r سالبة؟ هل يمكن أن تكون المسافة −2؟', 'wav.e.play': '▶ حرّك r من −4 إلى 5', 'wav.e.h': 'المركز h', 'wav.e.r': 'المسافة r', 'wav.e.aria': 'خط أعداد ومنحنى يبيّنان حلول {e}', 'wav.or': 'أو', 'wav.e.mean': 'المعنى: المسافة بين x و {h} {w} {r}.', 'wav.w.eq': 'تساوي تماماً', 'wav.w.lt': 'أقل من', 'wav.w.le': 'لا تزيد على', 'wav.w.gt': 'أكبر من', 'wav.w.ge': 'لا تقل عن', 'wav.e.set': 'مجموعة الحل:', 'wav.k.none': 'لا يوجد حل: المسافة لا تكون سالبة أبداً، ولا شيء يبعد أقل من 0 وحدة، فلا تصلح أي نقطة على الخط.', 'wav.k.all': 'جميع الأعداد الحقيقية: كل مسافة تساوي 0 أو أكثر، فكل قيمة لـ x تصلح.', 'wav.k.point': 'حل واحد فقط: النقطة الوحيدة التي تبعد 0 عن {h} هي {h} نفسها.', 'wav.k.allbut': 'كل قيم x ما عدا {h}: كل النقاط تبعد مسافة موجبة عن {h}، إلا {h} نفسها.', 'wc.title': 'محوّل الوحدات', 'wc.predict': 'قبل التحويل: هل سيكبر العدد أم يصغر؟ (تلميح: الوحدات الأصغر تعني عدداً أكبر منها.)', 'wc.length': 'الطول', 'wc.mass': 'الكتلة', 'wc.volume': 'الحجم', 'wc.time': 'الزمن', 'wc.data': 'البيانات', 'wc.currency': 'العملات', 'wc.temp': 'درجة الحرارة', 'wc.value': 'القيمة', 'wc.from': 'من الوحدة', 'wc.to': 'إلى الوحدة', 'wc.cancel': 'الوحدة {a} في البسط والمقام تُختصر، فتبقى الوحدة الجديدة.', 'wc.size': '1 {a} = {n} {b}', 'wc.tempNote': '°F = 1.8 × °C + 32,   K = °C + 273.15', 'wc.rates': 'أسعار العملات أمثلة للتعلّم: عملات الخليج والدينار الأردني مربوطة بالدولار الأمريكي، أما سعرا اليورو والجنيه فيتغيران يومياً. راجع مصرفاً لمعرفة سعر اليوم.', 'wn2.next': 'الخطوة التالية ›', 'wn2.play': '▶ شغّل كل الخطوات', 'wn2.reset': '↺ من البداية', 'wn2.b.title': 'حاصر جذر x² − 2 بالتنصيف', 'wn2.b.predict': 'كم مرة تنصيف حتى يصبح عرض الفترة أقل من 0.01؟', 'wn2.b.alt': 'منحنى y = x² − 2 مع فترة التنصيف تضيق حول √2', 'wn2.b.neg': 'f(m) سالبة، إذن الجذر في النصف الأيمن. العرض الجديد: {w}', 'wn2.b.pos': 'f(m) موجبة، إذن الجذر في النصف الأيسر. العرض الجديد: {w}', 'wn2.n.title': 'انزلق على المماسات نحو √2', 'wn2.n.predict': 'بدءاً من 2.5، كم خطوة حتى تصح أربع منازل عشرية؟', 'wn2.n.alt': 'منحنى y = x² − 2 مع مماسات نيوتن تقترب من √2', 'wn2.n.err': 'البعد عن √2: {e}', 'wn2.n.errh': 'الخطأ', 'wn2.i.title': 'قدّر المساحة تحت sin x من 0 إلى π', 'wn2.i.predict': 'بالعدد نفسه من الشرائح، أي طريقة تظنها الأقرب إلى ٢؟', 'wn2.i.mid': 'النقطة الوسطى', 'wn2.i.trap': 'شبه المنحرف', 'wn2.i.play': '▶ شرائح أكثر فأكثر', 'wn2.i.n': 'عدد الشرائح n', 'wn2.i.est': 'التقدير', 'wn2.i.exact': 'الدقيقة', 'wn2.i.err': 'الخطأ', 'wn2.i.alt': 'المساحة تحت y = sin x من 0 إلى π مقرّبة بشرائح', 'wn2.e.title': 'تقدّم على ميول y′ = y', 'wn2.e.predict': 'هل تقع خطوات أويلر فوق المنحنى الحقيقي أم تحته؟ ولماذا؟', 'wn2.e.play': '▶ خذ الخطوات', 'wn2.e.res': 'تقدير أويلر y = {y} (القيمة الدقيقة عند x = 2: e² ≈ {e})', 'wn2.e.alt': 'خطوات طريقة أويلر مقارنة بالمنحنى الدقيق y = e^x', 'wr2.title': 'لُفّ نصف القطر حول الدائرة', 'wr2.predict': 'كم نصف قطر يتسع حول الدائرة كلها؟ خمّن، ثم اضغط تشغيل.', 'wr2.play': '▶ لُفّ نصف القطر', 'wr2.angle': 'الزاوية (بالدرجات)', 'wr2.ruler': 'طول القوس مقيساً بأنصاف الأقطار:', 'wr2.arc': 'طول القوس {n} نصف قطر، إذن الزاوية {n} راديان.', 'wr2.aria': '{d} درجة تساوي {r} راديان', 'wg.title': 'ارسم الجيب وجيب التمام والظل من الدائرة', 'wg.predict': 'ماذا يحدث للموجة إذا ضاعفت B؟ وإذا غيّرت D؟', 'wg.play': '▶ ارسم المنحنى', 'wg.A': 'السعة A', 'wg.B': 'التردد B (الدور = 360° ÷ B)', 'wg.C': 'الإزاحة الأفقية C', 'wg.D': 'الإزاحة الرأسية D', 'wg.feats': 'السعة {a} · الدور {p}° · العظمى {max} · الصغرى {min}', 'wg.featsTan': 'الدور {p}° · لا قيمة عظمى ولا صغرى · خطوط تقارب رأسية (خطوط حمراء متقطعة)', 'wg.aria': 'منحنى y = {f} مع دائرة وحدة ترسمه', 'wa.sweep': '▶ حرّك الزاوية', 'wa.c.title': 'زوايا مجموعها ثابت', 'wa.c.predict': 'إذا كبرت إحدى الزاويتين، ماذا يحدث لشريكتها؟ وهل يتغير المجموع أبداً؟', 'wa.c.comp': 'متتامتان (90°)', 'wa.c.supp': 'متكاملتان (180°)', 'wa.c.angle': 'الزاوية', 'wa.t.title': 'أدِر الضلع النهائي', 'wa.t.predict': 'أدِر 60° ثم دورة كاملة أخرى. أين ينتهي الضلع الأحمر؟', 'wa.t.play': '▶ أدِر دورتين إضافيتين', 'wa.t.angle': 'الزاوية θ (بالدرجات)', 'wa.t.same': 'الضلع النهائي نفسه:', 'wa.t.turns': 'أضيفت أو حُذفت {n} دورة كاملة: الضلع الأحمر ينتهي في المكان نفسه.', 'wa.t.aria': 'الزاوية {d} درجة لها الضلع النهائي نفسه للزاوية {s} درجة', 'wa.r.title': 'أوجد الزاوية المرجعية', 'wa.r.predict': 'مع دوران الضلع الأحمر، أي الأرباع تعطي الزاوية المرجعية نفسها للزاوية 30°؟', 'wa.r.angle': 'الزاوية θ (بالدرجات)', 'wa.r.quad': 'الربع {q}', 'wa.r.ref': 'الزاوية المرجعية', 'wa.r.aria': 'الزاوية {d} درجة زاويتها المرجعية {r} درجة', 'ls.tip': 'تذكّر', 'an.play': '▶ شغّل', 'an.replay': '↺ أعد التشغيل',
     'st.roll.title': 'شاهد العجلة تدور دورة كاملة', 'st.roll.predict': 'كم قطراً سيكون طول الخط الأحمر بعد دورة واحدة؟ خمّن، ثم شغّل.',
     'st.roll.alt': 'عجلة دراجة تدور دورة كاملة، فيتمدد إطارها خطاً أحمر طوله نحو 3.14 أقطار.',
     'st.roll.cap0': 'العلامة الحمراء تبدأ في الأسفل. ومع دوران العجلة يمدّ الإطار طوله على الطريق.',
@@ -1011,7 +1017,7 @@ const I18N = {
     'hero.title': 'Entiende las matemáticas, no las memorices.',
     'hero.why': 'Descubre el «porqué» antes que el «cómo».',
     'hero.steps': 'Observa la idea, pruébala y luego resuélvela.',
-    'hero.text': 'Más de 100 lecciones, desde las fracciones hasta el cálculo y más allá, con explicaciones claras, diagramas, experimentos interactivos, ejemplos resueltos y preguntas para comprobar lo que has entendido.',
+    'hero.text': 'Más de 100 lecciones, desde las fracciones hasta el cálculo y más allá, con explicaciones claras, diagramas, experimentos interactivos y ejemplos de la vida real.',
     'about.by': 'Supervisado por',
     'about.name': 'Dr. Raed Marabeh',
     'about.eyebrow': 'Acerca del sitio',
@@ -1023,12 +1029,12 @@ const I18N = {
     'about.who3': 'Familias y cualquier persona que retome las matemáticas',
     'about.what': '¿Qué contiene una lección?',
     'about.what1': 'Una definición clara y un diagrama de la idea',
-    'about.what2': 'Una explicación de por qué funciona y ejemplos resueltos',
-    'about.what3': 'Errores comunes y práctica con comentarios',
+    'about.what2': 'Una explicación de por qué funciona y experimentos para probar',
+    'about.what3': 'Ejemplos de la idea en la vida real',
     'about.how': '¿Cómo empiezo?',
     'about.how1': 'Elige un tema o busca una lección por su nombre',
     'about.how2': 'Elige tu nivel, desde Fundamentos hasta Universidad',
-    'about.how3': 'Lee, experimenta y luego responde las preguntas. No necesitas una cuenta',
+    'about.how3': 'Lee y experimenta. No necesitas una cuenta',
     'hero.cta': 'Empezar a aprender',
     'hero.aria': 'Geometría matemática animada',
     'topics.eyebrow': 'Tu recorrido de aprendizaje',
@@ -1109,7 +1115,7 @@ const I18N = {
     'dlg.planned': 'Lección prevista',
     'dlg.notice': 'Esta lección está prevista, pero aún no se ha escrito.',
     'dlg.structure': 'Estructura prevista de la lección',
-    'dlg.structureText': 'Definición · Intuición · Explicación visual · Experimento · Por qué funciona · Ejemplos resueltos · Aplicaciones · Historia · Errores comunes · Práctica',
+    'dlg.structureText': 'Definición · Intuición · Explicación visual · Experimento · Por qué funciona · Aplicaciones · Historia',
     'dlg.ready': 'Lección completa',
     'nav.lessons': 'Lecciones',
     'nav.resources': 'Recursos',
@@ -1125,7 +1131,7 @@ const I18N = {
     'lessons.grouped': 'Abre un tema para ver sus lecciones ordenadas de la más fácil a la más difícil.',
     'lessons.levelFilter': 'Filtrar por nivel',
     'lessons.direct': 'Direcciones directas de las lecciones',
-    'lessons.text': 'Cada lección parte de la intuición, te deja experimentar y luego llega a la idea formal, con ejemplos resueltos, errores comunes y práctica.',
+    'lessons.text': 'Cada lección parte de la intuición, te deja experimentar y luego llega a la idea formal, con ejemplos de la vida real.',
     'lvl.foundation': 'Fundamentos',
     'lvl.beginner': 'Principiante',
     'lvl.intermediate': 'Intermedio',
@@ -1140,7 +1146,7 @@ const I18N = {
     'ls.thm': 'Teorema',
     'ls.why': '¿Por qué funciona?',
     'ls.proof': 'Demostración',
-    'ls.example': 'Ejemplo resuelto',
+    'ls.example': 'Ejemplo',
     'ls.apply': 'Las matemáticas en la vida real',
     'ls.history': 'Historia',
     'ls.mistake': 'Error común',
@@ -1158,7 +1164,6 @@ const I18N = {
     'ls.prev': '← Lección anterior',
     'ls.next': 'Lección siguiente →',
     'ls.notfound': 'No se encontró la lección.',
-    'ls.minutes': 'Interactivo · ejercicios con comentarios',
     'ls.model': 'Modelo del mundo real',
     'tl.all': 'Todos',
     'tl.portrait': 'Retrato',
@@ -1379,7 +1384,7 @@ const I18N = {
     'hero.title': 'Comprenez les mathématiques, ne les apprenez pas par cœur.',
     'hero.why': 'Sachez « pourquoi » avant « comment ».',
     'hero.steps': 'Voyez l’idée, essayez-la, puis résolvez.',
-    'hero.text': 'Plus de 100 leçons, des fractions à l’analyse et au-delà, avec des explications claires, des schémas, des expériences interactives, des exemples résolus et des questions pour vérifier votre compréhension.',
+    'hero.text': 'Plus de 100 leçons, des fractions à l’analyse et au-delà, avec des explications claires, des schémas, des expériences interactives et des exemples de la vie réelle.',
     'about.by': 'Sous la direction de',
     'about.name': 'Dr. Raed Marabeh',
     'about.eyebrow': 'À propos du site',
@@ -1391,12 +1396,12 @@ const I18N = {
     'about.who3': 'Aux parents, et à toute personne qui revient aux mathématiques',
     'about.what': 'Que contient une leçon ?',
     'about.what1': 'Une définition claire et un schéma de l’idée',
-    'about.what2': 'Une explication de pourquoi cela marche, et des exemples résolus',
-    'about.what3': 'Des erreurs fréquentes, et des exercices avec correction',
+    'about.what2': 'Une explication de pourquoi cela marche, et des expériences à essayer',
+    'about.what3': 'Des exemples de l’idée dans la vie réelle',
     'about.how': 'Par où commencer ?',
     'about.how1': 'Choisissez un thème, ou cherchez une leçon par son nom',
     'about.how2': 'Choisissez votre niveau, des Bases à l’Université',
-    'about.how3': 'Lisez, expérimentez, puis répondez aux questions. Aucun compte n’est nécessaire',
+    'about.how3': 'Lisez, puis expérimentez. Aucun compte n’est nécessaire',
     'hero.cta': 'Commencer à apprendre',
     'hero.aria': 'Géométrie mathématique animée',
     'topics.eyebrow': 'Votre parcours d’apprentissage',
@@ -1477,7 +1482,7 @@ const I18N = {
     'dlg.planned': 'Leçon prévue',
     'dlg.notice': 'Cette leçon est prévue, mais pas encore écrite.',
     'dlg.structure': 'Structure prévue de la leçon',
-    'dlg.structureText': 'Définition · Intuition · Explication visuelle · Expérience · Pourquoi ça marche · Exemples résolus · Applications · Histoire · Erreurs fréquentes · Exercices',
+    'dlg.structureText': 'Définition · Intuition · Explication visuelle · Expérience · Pourquoi ça marche · Applications · Histoire',
     'dlg.ready': 'Leçon complète',
     'nav.lessons': 'Leçons',
     'nav.resources': 'Ressources',
@@ -1493,7 +1498,7 @@ const I18N = {
     'lessons.grouped': 'Ouvrez un thème pour voir ses leçons dans l’ordre, de la plus facile à la plus difficile.',
     'lessons.levelFilter': 'Filtrer par niveau',
     'lessons.direct': 'Adresses directes des leçons',
-    'lessons.text': 'Chaque leçon part de l’intuition, vous laisse expérimenter, puis construit l’idée formelle, avec des exemples résolus, des erreurs fréquentes et des exercices.',
+    'lessons.text': 'Chaque leçon part de l’intuition, vous laisse expérimenter, puis construit l’idée formelle, avec des exemples de la vie réelle.',
     'lvl.foundation': 'Bases',
     'lvl.beginner': 'Débutant',
     'lvl.intermediate': 'Intermédiaire',
@@ -1508,7 +1513,7 @@ const I18N = {
     'ls.thm': 'Théorème',
     'ls.why': 'Pourquoi ça marche ?',
     'ls.proof': 'Preuve',
-    'ls.example': 'Exemple résolu',
+    'ls.example': 'Exemple',
     'ls.apply': 'Les mathématiques dans la vie réelle',
     'ls.history': 'Histoire',
     'ls.mistake': 'Erreur fréquente',
@@ -1526,7 +1531,6 @@ const I18N = {
     'ls.prev': '← Leçon précédente',
     'ls.next': 'Leçon suivante →',
     'ls.notfound': 'Leçon introuvable.',
-    'ls.minutes': 'Interactif · exercices corrigés',
     'ls.model': 'Modèle du monde réel',
     'tl.all': 'Tout',
     'tl.portrait': 'Portrait',
@@ -1955,14 +1959,14 @@ function buildIndex() {
   LESSONS.forEach(ls => ls.blocks.filter(b => b.searchText).forEach(b => items.push({
     type: 'lesson', label: () => L(b.text), sub: () => L(ls.title),
     hay: normalize(allLangs(b.text) + ' ' + allLangs(b.searchText)),
-    go: () => goLesson(ls.slug)
+    go: () => goLesson(ls.slug, undefined, `[data-row="${ls.slug}:${ls.blocks.indexOf(b)}"]`)
   })));
   // Planned topic entries that do not have a complete lesson yet.
   TOPICS.forEach((tp, i) => tp.lessons.forEach((ls, j) => !(ls.slug && lessonBySlug(ls.slug)) && items.push({ type: 'lesson', label: () => L(ls), sub: () => L(tp.name), hay: normalize(allLangs(ls)), go: () => goTopic(i, j) })));
   PEOPLE.forEach((p, k) => items.push({ type: 'person', label: () => L(p.name), sub: () => L(p.dates), hay: normalize(allLangs(p.name) + ' ' + allLangs(p.text)), go: () => focusCard('person-' + k) }));
-  EXPERIMENTS.forEach(({ slug, key }) => items.push({
+  EXPERIMENTS.forEach(({ id, slug, key }) => items.push({
     type: 'experiment', label: () => t(key), sub: () => L(lessonBySlug(slug).title),
-    hay: normalize(Object.keys(LANGS).map(lang => I18N[lang][key]).join(' ')), go: () => goLesson(slug)
+    hay: normalize(Object.keys(LANGS).map(lang => I18N[lang][key]).join(' ')), go: () => goLesson(slug, undefined, '#' + id)
   }));
   return items;
 }
@@ -2059,7 +2063,7 @@ function renderTopicPage(i) {
     <div class="lessonlist">${filteredTopicEntries(tp).map(({ entry, index, lesson }) =>
       `<a href="${lesson ? lessonHref(lesson.slug, i) : topicHref(i, index)}" data-lesson="${i},${index}">${esc(L(entry))} <span class="tag"> · ${esc(lesson
         ? t('lvl.' + lesson.difficulty) + (lessonIsShort(lesson) ? ' · ' + studyText('Short lesson', 'درس قصير', 'Lección corta', 'Leçon courte') : '')
-        : t('dlg.planned'))}${lesson?.blocks.some(block => block.t === 'lab') ? ` · ${esc(t('dlg.interactive'))}` : ''}${lesson && studyProgress.completed[lesson.slug] ? ` · ${esc(completionLabel(lesson.slug))}` : ''}</span></a>`).join('')}</div>${topicCheckHTML(tp)}`;
+        : t('dlg.planned'))}${lesson?.blocks.some(block => block.t === 'lab') ? ` · ${esc(t('dlg.interactive'))}` : ''}${lesson && studyProgress.completed[lesson.slug] ? ` · ${esc(completionLabel(lesson.slug))}` : ''}</span></a>`).join('')}</div>${SHOW_QUESTIONS ? topicCheckHTML(tp) : ''}`;
 }
 
 function renderPlannedLesson(i, j) {
@@ -2474,7 +2478,11 @@ let ANIMS = [];      // running animation frames, cancelled when leaving a lesso
 function lessonHref(slug, topic) {
   return '#lesson/' + slug + (topic === undefined ? '' : '?topic=' + topic);
 }
-function goLesson(slug, topic) { location.hash = lessonHref(slug, topic); }
+function goLesson(slug, topic, part = '') {
+  const target = lessonHref(slug, topic);
+  if (location.hash === target) revealPart(part)?.scrollIntoView({ block: 'center' });
+  else { partToReveal = part; location.hash = target; }
+}
 
 /** Draw a maths string as LaTeX. Formulas separated by wide gaps in one line can wrap onto separate lines. */
 function renderMath(src, display) {
@@ -2628,13 +2636,109 @@ function quizHTML(b, key) {
     <button type="button" class="btn outline" data-sol="${key}">${esc(t('ls.solution'))}</button></div>${fb}${sol}</div>`;
 }
 
-function blockHTML(b, key) {
+/** These parts stay in the lesson files. Set one to true to show it on lesson and topic pages again. */
+const SHOW_QUESTIONS = false;
+const SHOW_WORKED_EXAMPLES = false;
+const SHOW_MISTAKES = false;
+/** An example marked "explains" in its lesson file carries part of the explanation, so it is always shown.
+ *  "section" keeps it inside the section it belongs to. */
+const isHidden = b => b.t === 'example' && !b.explains && !SHOW_WORKED_EXAMPLES || b.t === 'mistake' && !SHOW_MISTAKES || isQuestion(b) && !SHOW_QUESTIONS;
+const isQuestion = b => b.t === 'mcq' || b.t === 'num' || b.prompt;
+
+/** Titled rows the reader has opened. They stay open after a language change or when coming back to the lesson. */
+const OPEN_ROWS = new Set();
+/** Part of a lesson to open when the lesson is shown, set by a search result. */
+let partToReveal = '';
+
+/** A title that shows its content when pressed. */
+function lessonRow(id, cls, tag, title, inner) {
+  return `<details class="lesson-row ${cls}" data-row="${id}"${OPEN_ROWS.has(id) ? ' open' : ''}><summary>
+    <span>${tag ? `<b class="tag">${esc(tag)}</b>` : ''}<h3>${rich(title)}</h3></span></summary><div class="row-body">${inner}</div></details>`;
+}
+function onRowToggle(e) {
+  const id = e.target.dataset?.row;
+  if (!id) return;
+  if (e.target.open) { OPEN_ROWS.add(id); fitExperiments(); }
+  else OPEN_ROWS.delete(id);
+}
+function revealPart(selector) {
+  const part = selector ? $('lessonview').querySelector(selector) : null;
+  for (let row = part?.closest('details'); row; row = row.parentElement.closest('details')) row.open = true;
+  return part;
+}
+
+/**
+ * Sort a lesson into what the reader sees first and the titled rows below it.
+ * `intro` is the first section. Later sections, examples and notes become rows.
+ * A picture that follows an example or a note belongs to it unless marked "explains", and so does text marked "ofExample".
+ */
+function lessonLayout(ls, skip) {
+  const parts = ls.blocks.flatMap((b, k) => k === skip ? [] :
+    b.t === 'group' ? b.blocks.map((part, i) => ({ b: part, key: `${ls.slug}:${k}.${i}` })) : [{ b, key: `${ls.slug}:${k}` }]);
+  const sections = [{ body: [] }], ideas = [], examples = [], notes = [], questions = [], summary = [];
+  let host = null;   // the row that a following picture belongs to
+  for (const part of parts) {
+    const { b } = part, section = sections[sections.length - 1], first = !section.body.length;
+    const addRow = list => { host = { ...part, after: [] }; list.push(host); };
+    if (isQuestion(b)) questions.push(part);
+    else if (b.t === 'def' && b.text.en === ls.definition.en) continue;   // already at the top of the page
+    else if (b.t === 'summary') summary.push(part);
+    else if (b.t === 'h') { sections.push({ heading: b, key: part.key, body: [] }); host = null; }
+    else if (b.t === 'example' && first && !b.explains && isHidden(b)) host = null;   // its picture opens the section
+    else if (b.t === 'example' && b.explains !== 'section' || b.t === 'practical' && practicalTitle(b.id)) addRow(examples);
+    else if (b.t === 'proof' || b.t === 'deeper') addRow(ideas);
+    else if (b.t === 'mistake' || b.t === 'apply' || b.t === 'history' && !(section.heading && first)) addRow(notes);
+    else if (host && !b.explains && (b.t === 'visual' || b.ofExample)) host.after.push(part);
+    else {
+      if (first) ideas.push(section);
+      section.body.push(part);
+      host = null;
+    }
+  }
+  const intro = ideas.find(item => item.body);
+  // A long first section would fill several screens, so its formal part gets a row of its own.
+  const formal = intro?.body.length > 8 ? intro.body.findIndex(({ b }, i) => i && b.t === 'def') : -1;
+  if (formal > 0) ideas.splice(ideas.indexOf(intro) + 1, 0, {
+    heading: { text: T('The rule and why it works', 'القاعدة ولماذا تصح', 'La regla y por qué funciona', 'La règle et pourquoi elle marche') },
+    key: ls.slug + ':rule', body: intro.body.splice(formal)
+  });
+  return { intro, ideas: ideas.filter(item => item !== intro), examples: examples.filter(({ b }) => !isHidden(b)), notes, questions, summary };
+}
+
+function lessonBodyHTML(ls, skip) {
+  const { intro, ideas, examples, notes, questions, summary } = lessonLayout(ls, skip);
+  const html = parts => (parts || []).map(({ b, key }) => blockHTML(b, key)).join('');
+  const rowHTML = ({ b, key, after }) => blockHTML(b, key, html(after));
+  const noteRow = (type, title) => {
+    const found = notes.filter(({ b }) => b.t === type);
+    return found.length ? lessonRow(`${ls.slug}:${type}`, '', '', title, found.map(item => rowHTML(item) + html(item.after)).join('')) : '';
+  };
+  const uses = notes.filter(({ b }) => b.t === 'apply').flatMap(({ b, key, after }) => b.items.map((item, i) =>
+    lessonRow(`${key}.${i}`, '', '', L(item.title), `<p>${rich(L(item.text))}</p>${i === b.items.length - 1 ? html(after) : ''}`))).join('');
+  const placed = ls.blocks.some(b => b.t === 'concept' || b.t === 'deeper' && b.blocks.some(part => part.t === 'concept'));
+  const activity = placed ? '' : conceptActivityHTML(ls.slug);
+  const groups = [
+    [studyText('Examples', 'أمثلة', 'Ejemplos', 'Exemples'), examples.map(rowHTML).join('')],
+    [t('ls.apply'), uses],
+    [studyText('More about the idea', 'المزيد عن الفكرة', 'Más sobre la idea', 'Pour aller plus loin'),
+      (activity && lessonRow(ls.slug + ':concept', '', '', studyText('Try it yourself', 'جرّب بنفسك', 'Pruébalo', 'À vous d’essayer'), activity)) +
+      ideas.map(item => item.body ? lessonRow(item.key, '', '', L(item.heading.text), html(item.body)) : rowHTML(item)).join('') +
+      (SHOW_MISTAKES ? noteRow('mistake', t('ls.mistake')) : '') + noteRow('history', t('ls.history'))]
+  ].filter(([, rows]) => rows);
+  const hint = `<p class="tag">${esc(studyText('Press a title to open it.', 'اضغط على أي عنوان لعرض محتواه.', 'Pulsa un título para abrirlo.', 'Appuyez sur un titre pour l’ouvrir.'))}</p>`;
+  return (intro?.heading ? blockHTML(intro.heading) : '') + html(intro?.body) +
+    groups.map(([title, rows], i) => `<section class="lesson-rows"><h2>${esc(title)}</h2>${i ? '' : hint}${rows}</section>`).join('') +
+    (SHOW_QUESTIONS && questions.length ? `<h2>${esc(t('ls.practice'))}</h2>${html(questions)}` : '') + html(summary);
+}
+
+/** `after` holds the pictures and remarks that go inside a row, below its own content. */
+function blockHTML(b, key, after = '') {
   const box = (cls, label, inner) => `<div class="box ${cls}"><b class="label">${label}</b>${inner}</div>`;
   switch (b.t) {
-    case 'practical': return practicalHTML(b.id);
+    case 'practical': return practicalTitle(b.id) ? lessonRow(key, 'example', t('ls.example'), L(practicalTitle(b.id)), practicalHTML(b.id) + after) : practicalHTML(b.id);
     case 'concept': return conceptActivityHTML(key.split(':')[0]);
-    case 'group': return b.blocks.map(part => blockHTML(part, key)).join('');
-    case 'deeper': return `<details class="deeper-lesson"><summary>${esc(studyText('Go deeper', 'تعمّق أكثر', 'Profundiza', 'Aller plus loin'))} · ${esc(L(b.title))}</summary>${b.blocks.map(part => blockHTML(part, key)).join('')}</details>`;
+    case 'deeper': return lessonRow(key, 'deeper-lesson', studyText('Go deeper', 'تعمّق أكثر', 'Profundiza', 'Aller plus loin'), L(b.title),
+      b.blocks.map((part, i) => isHidden(part) ? '' : blockHTML(part, key + '.' + i)).join('') + after);
     case 'h': return `<h2>${rich(L(b.text))}</h2>`;
     case 'p': return `<p>${rich(L(b.text))}</p>`;
     case 'list': return `<ul>${b.items.map(item => `<li>${rich(L(item))}</li>`).join('')}</ul>`;
@@ -2649,13 +2753,11 @@ function blockHTML(b, key) {
     case 'def': return box('def', esc(t('ls.def')), `<p>${rich(L(b.text))}</p>`);
     case 'thm': return box('thm', esc(t('ls.thm')) + (b.title ? ' · ' + rich(L(b.title)) : ''), `<p>${rich(L(b.text))}</p>`);
     case 'why': return box('why', esc(t('ls.why')), `<p>${rich(L(b.text))}</p>`);
-    case 'proof': return `<details class="proof"><summary>${esc(t('ls.proof'))}${colon()} ${rich(L(b.title))}</summary><ol>${b.steps.map(s => `<li>${rich(L(s))}</li>`).join('')}</ol></details>`;
-    case 'example': return `<div class="example"><b class="tag">${esc(t('ls.example'))}</b><h3>${rich(L(b.title))}</h3>
-      ${b.intro ? `<p>${rich(L(b.intro))}</p>` : ''}${b.table ? blockHTML({ ...b.table, t: 'table' }, key) : ''}${b.figure ? visualHTML(b.figure, b.figure.dur ? key : undefined) : ''}
-      <ol${b.stepDiagram ? ' class="worked-step-diagram" role="list"' : ''}>${b.steps.map(s => `<li>${rich(L(s))}</li>`).join('')}</ol></div>`;
+    case 'proof': return lessonRow(key, 'proof', t('ls.proof'), L(b.title), `<ol>${b.steps.map(s => `<li>${rich(L(s))}</li>`).join('')}</ol>${after}`);
+    case 'example': return lessonRow(key, 'example', t('ls.example'), L(b.title), `${b.intro ? `<p>${rich(L(b.intro))}</p>` : ''}${b.table ? blockHTML({ ...b.table, t: 'table' }, key) : ''}${b.figure ? visualHTML(b.figure, b.figure.dur ? key : undefined) : ''}
+      <ol${b.stepDiagram ? ' class="worked-step-diagram" role="list"' : ''}>${b.steps.map(s => `<li>${rich(L(s))}</li>`).join('')}</ol>${after}`);
     case 'lab': return `<div class="labhost" data-lab="${b.id}"></div>`;
     case 'widget': return `<div class="widget panel" data-widget="${b.w}" data-key="${key}"></div>`;
-    case 'apply': return `<h2>${esc(t('ls.apply'))}</h2><div class="applist">${b.items.map(it => `<div class="panel"><h3>${rich(L(it.title))}</h3><p>${rich(L(it.text))}</p></div>`).join('')}</div>`;
     case 'history': {
       const visual = b.evidence === 'documented' ? historyVisualHTML(key.split(':')[0]) : '';
       return box('hist', `${esc(t('ls.history'))}<span class="evidence ${b.evidence}">${esc(t('ev.' + b.evidence))}</span>`, `<p>${rich(L(b.text))}</p>${visual}`);
@@ -2686,13 +2788,6 @@ function renderLesson(slug, topic) {
   const openingIndex = opening ? ls.blocks.findIndex(b => b.w === opening.widget && b.t === 'widget' ||
     b.kind === opening.visual && b.t === 'visual') : -1;
   const openingDiagram = openingIndex < 0 ? '' : blockHTML(ls.blocks[openingIndex], slug + ':' + openingIndex);
-  let practiceShown = false;
-  const blocks = ls.blocks.map((b, k) => {
-    if (k === openingIndex) return '';
-    let pre = '';
-    if ((b.t === 'mcq' || b.t === 'num') && !b.inlinePractice && !practiceShown) { practiceShown = true; pre = `<h2>${esc(t('ls.practice'))}</h2>`; }
-    return pre + blockHTML(b, slug + ':' + k);
-  }).join('');
   const prev = roadmap[i - 1], next = i >= 0 ? roadmap[i + 1] : undefined;
   const definition = ls.definition;
   studyProgress.last = { slug, topic: activeTopic };
@@ -2701,17 +2796,17 @@ function renderLesson(slug, topic) {
   view.innerHTML = `<article class="lesson" style="--accent:${tp.color}" aria-labelledby="lessontitle">
     ${topicCrumbs(activeTopic, L(ls.title))}
     <h1 id="lessontitle" tabindex="-1">${esc(L(ls.title))}</h1>
-    <div class="meta"><span class="pill level">${esc(t('lvl.' + ls.difficulty))}</span><span class="pill">${esc(L(tp.name))}</span><span class="pill">${esc(t('ls.minutes'))}</span></div>
+    <div class="meta"><span class="pill level">${esc(t('lvl.' + ls.difficulty))}</span><span class="pill">${esc(L(tp.name))}</span></div>
     ${openingDiagram ? '<div class="lesson-opening"><div>' : ''}
     ${definition ? `<section class="box def lesson-definition" aria-labelledby="definition-title"><h2 id="definition-title" class="label">${esc(t('ls.def'))}</h2><p>${rich(L(definition))}</p></section>` : ''}
     ${openingDiagram ? `</div>${openingDiagram}</div>` : ''}
-    <div class="box"><b class="label">${esc(t('ls.objectives'))}</b><ul>${ls.objectives.map(o => `<li>${rich(L(o))}</li>`).join('')}</ul></div>
-    ${ls.prereq.length ? `<p class="tag">${esc(t('ls.prereq'))}${colon()}</p><div class="chiplinks">${ls.prereq.map(link).join('')}</div>` : ''}
-    ${ls.blocks.some(b => b.t === 'concept' || b.t === 'deeper' && b.blocks.some(part => part.t === 'concept')) ? '' : conceptActivityHTML(slug)}
-    ${blocks}
-    <div class="lesson-progress"><p id="lesson-progress" data-slug="${esc(slug)}" role="status"></p>
+    ${lessonRow(slug + ':goals', '', '', studyText('Goals and what to know first', 'أهداف الدرس وما يلزم معرفته قبله', 'Objetivos y conocimientos previos', 'Objectifs et prérequis'),
+      `<b>${esc(t('ls.objectives'))}</b><ul>${ls.objectives.map(o => `<li>${rich(L(o))}</li>`).join('')}</ul>
+      ${ls.prereq.length ? `<p class="tag">${esc(t('ls.prereq'))}${colon()}</p><div class="chiplinks">${ls.prereq.map(link).join('')}</div>` : ''}`)}
+    ${lessonBodyHTML(ls, openingIndex)}
+    <div class="lesson-progress">${SHOW_QUESTIONS ? `<p id="lesson-progress" data-slug="${esc(slug)}" role="status"></p>` : ''}
       <button class="btn outline" type="button" data-complete-lesson="${esc(slug)}" aria-pressed="${!!studyProgress.completed[slug]}">${completionLabel(slug)}</button></div>
-    ${extraPracticeHTML(slug)}
+    ${SHOW_QUESTIONS ? extraPracticeHTML(slug) : ''}
     ${ls.related.length ? `<h2>${esc(t('ls.related'))}</h2><div class="chiplinks">${ls.related.map(link).join('')}</div>` : ''}
     ${lessonPermalink(slug)}
     <p><a class="chip" href="#resources">${esc(t('res.title'))}</a></p>
@@ -2723,6 +2818,7 @@ function renderLesson(slug, topic) {
   mountConcepts(view);
   mountPractical(view);
   renderLessonProgress();
+  revealPart(partToReveal);
   fitExperiments();
 }
 
@@ -2770,7 +2866,11 @@ function setupVisuals(root) {
   figs.forEach(f => visualObserver.observe(f));
 }
 
-function lessonForKey(key) { const [slug, k] = key.split(':'); return lessonBySlug(slug).blocks[+k]; }
+/** Find a block by its key: "slug:4" is a top-level block and "slug:4.1" is a block inside it. */
+function lessonForKey(key) {
+  const [slug, path] = key.split(':');
+  return path.split('.').reduce((parent, i) => parent.blocks[+i], lessonBySlug(slug));
+}
 function refreshQuiz(key) { document.querySelectorAll(`[data-quiz="${CSS.escape(key)}"]`).forEach(host => { host.innerHTML = quizHTML(lessonForKey(key), key); }); }
 
 function onLessonClick(e) {
@@ -2814,7 +2914,8 @@ function checkNumericQuiz(host, key) {
 
 /** Put the drawing beside the controls in experiments that would not fit in the window. */
 function fitExperiments() {
-  const experiments = [...document.querySelectorAll('#lessonview :is(.widget, .labhost > .panel)')];
+  const experiments = [...document.querySelectorAll('#lessonview :is(.widget, .labhost > .panel)')]
+    .filter(el => !el.closest('details:not([open])'));
   experiments.forEach(el => el.classList.remove('side', 'pair'));
   if (window.innerWidth < 1000) return;
   const room = window.innerHeight - document.querySelector('header').offsetHeight;
@@ -2848,7 +2949,7 @@ function currentRoute() {
     return { section: 'lessons', selectedTopic, selectedEntry };
   }
   const experiment = EXPERIMENTS.find(({ id }) => id === h);
-  if (experiment) return { lesson: experiment.slug };
+  if (experiment) return { lesson: experiment.slug, part: '#' + experiment.id };
   if (!h.startsWith('lesson/')) return { section: h };
   const [lesson, query] = h.slice(7).split('?', 2);
   const topic = new URLSearchParams(query).get('topic');
@@ -2868,6 +2969,7 @@ function renderRoute() {
   else if (r.selectedEntry === undefined) renderTopicPage(r.selectedTopic);
   else renderPlannedLesson(r.selectedTopic, r.selectedEntry);
   $('lessonview').hidden = !inLesson;
+  if (r.part) partToReveal = r.part;
   if (inLesson) renderLesson(r.lesson, r.topic); else $('lessonview').innerHTML = '';
   const title = inLesson && lessonBySlug(r.lesson) ? L(lessonBySlug(r.lesson).title) :
     inTopic ? L(TOPICS[r.selectedTopic].name) :
@@ -2882,12 +2984,14 @@ function onHashChange() {
   if (r.lesson || r.selectedTopic !== undefined) {
     window.scrollTo(0, 0);
     $(r.lesson ? 'lessontitle' : 'detailtitle')?.focus({ preventScroll: true });
+    if (r.lesson) revealPart(partToReveal)?.scrollIntoView({ block: 'center' });
   }
   else if (r.section && $(r.section)) {
     $(r.section).querySelector('h2[tabindex]')?.focus({ preventScroll: true });
     $(r.section).scrollIntoView({ behavior: 'auto' });
   }
   else window.scrollTo(0, 0);
+  partToReveal = '';
   if (savedScroll !== undefined) window.scrollTo({ top: savedScroll, behavior: 'instant' });
 }
 
@@ -4518,6 +4622,7 @@ function init() {
   $('lessonview').addEventListener('click', onLessonClick);
   $('lessonview').addEventListener('input', onLessonInput);
   $('lessonview').addEventListener('keydown', onLessonKey);
+  $('lessonview').addEventListener('toggle', onRowToggle, true);
   window.addEventListener('hashchange', onHashChange);
   window.addEventListener('resize', fitExperiments);
 

@@ -16,6 +16,14 @@ const browser = await chromium.launch({
 const errors = [];
 try {
   const page = await browser.newPage({ reducedMotion: 'reduce' });
+  // Most of a lesson sits in closed rows. Checks that measure or press something inside need them open.
+  await page.addInitScript(() => {
+    window.openRows = () => {
+      document.querySelectorAll('#lessonview details.lesson-row').forEach(row => { row.open = true; });
+      fitExperiments();
+    };
+  });
+  const openRows = () => page.locator('article.lesson').waitFor().then(() => page.evaluate(() => openRows()));
   page.on('pageerror', error => errors.push(error.message));
   await page.route('**/*', async route => {
     const url = new URL(route.request().url());
@@ -73,6 +81,7 @@ try {
       stopAnimations();
       restoreLabs();
       renderLesson(lesson.slug);
+      openRows();
       if (document.querySelector('.katex-error')) reversed.push(`${lesson.slug}: LaTeX error`);
       const nodes = document.createTreeWalker(document.querySelector('article.lesson'), NodeFilter.SHOW_TEXT);
       for (let node; (node = nodes.nextNode());) {
@@ -113,6 +122,15 @@ try {
           restoreLabs();
           renderLesson(lesson.slug);
           const article = document.querySelector('article.lesson');
+          if ([...article.querySelectorAll('.lesson-row')].some(row => row.open)) errors.push(`${lesson.slug}: rows should start closed`);
+          if (article.querySelector('.quiz, .box.mistake, .extra-practice, #lesson-progress')) errors.push(`${lesson.slug}: a question or mistake is shown`);
+          const shown = article.querySelectorAll('.lesson-row.example').length;
+          const kept = lesson.blocks.flatMap(block => block.blocks || block).filter(block => block.t === 'example' && block.explains || block.id?.startsWith('map')).length;
+          if (shown !== kept) errors.push(`${lesson.slug}: ${shown} examples shown, expected ${kept}`);
+          if (article.querySelectorAll('h3, h2').length !== [...article.querySelectorAll('h3, h2')].filter(title => title.textContent.trim()).length)
+            errors.push(`${lesson.slug}: empty title`);
+          if (document.documentElement.scrollWidth > innerWidth + 1) errors.push(`${lesson.slug}: overflow with closed rows`);
+          openRows();
           const firstSection = article.querySelector('h2');
           if (!firstSection?.closest('.lesson-definition') || article.querySelector('.bigq, .concept-prediction, .concept-reflection, [data-prediction]'))
             errors.push(`${lesson.slug}: expected the definition first, without a prediction form`);
@@ -156,6 +174,7 @@ try {
       stopAnimations();
       restoreLabs();
       renderLesson(lesson.slug);
+      openRows();
       for (const el of document.querySelectorAll('#lessonview :is(.widget, .labhost > .panel)'))
         if (el.getBoundingClientRect().height > innerHeight - bar) tall.push(`${lesson.slug}: ${el.dataset.widget || el.id}`);
       if (document.documentElement.scrollWidth > innerWidth + 1) tall.push(`${lesson.slug}: overflow`);
@@ -231,6 +250,7 @@ try {
   }
 
   await page.goto(`${origin}/Understand_Math.html?lang=ar#lesson/trigonometric-functions`);
+  await openRows();
   const wave = page.locator('[data-widget=unitcircle]');
   await wave.waitFor();
   assert.deepEqual(await wave.locator('[data-graph=wave] text').evaluateAll(labels =>
@@ -282,6 +302,7 @@ try {
   assert.match(await probabilityEntry.innerText(), /Interactive demo/);
   await probabilityEntry.click();
   await page.waitForURL(url => url.hash === '#lesson/probability?topic=6');
+  await openRows();
   const coinActivity = page.locator('#lessonview .labhost #probability');
   await coinActivity.locator('#coinreset').click();
   const initialCount = await coinActivity.locator('#coinout').innerText();
@@ -298,6 +319,7 @@ try {
 
   for (const lang of ['ar', 'en', 'es', 'fr']) {
     await page.goto(`${origin}/${lang}/lessons/dynamical-systems.html`);
+    await openRows();
     const history = page.locator('.box.hist').filter({ has: page.locator('.history-milestones') });
     assert.equal(await history.locator('.history-diagram').count(), 2);
     assert.equal(await history.locator('.history-trajectory').count(), 2);
@@ -315,12 +337,17 @@ try {
   await page.locator('#lessontitle').waitFor();
   assert.equal(await page.locator('html').getAttribute('lang'), 'ar');
   await page.locator('[data-complete-lesson]').click();
-  const quiz = page.locator('[data-quiz]').filter({ has: page.locator('[data-o]') }).first();
-  await quiz.locator('[data-o="0"]').click();
   await page.reload();
   assert.equal(await page.locator('[data-complete-lesson]').getAttribute('aria-pressed'), 'true');
-  assert.equal(await quiz.locator('[data-o="0"]').getAttribute('aria-pressed'), 'true');
-  assert.match(await page.locator('#lesson-progress').innerText(), /1 من/);
+
+  // A row opens when its title is pressed and stays open after a language change.
+  const row = page.locator('.lesson-row').filter({ has: page.locator('[data-widget=paperFolds]') });
+  assert.equal(await row.locator('[data-widget=paperFolds]').isVisible(), false);
+  await row.locator(':scope > summary').click();
+  await row.locator('[data-widget=paperFolds]').waitFor();
+  await page.locator('#lang').selectOption('en');
+  await row.locator('[data-widget=paperFolds]').waitFor();
+  assert.equal(await page.locator('.lesson-row[open]').count(), 1);
 
   await page.goto(`${origin}/Understand_Math.html?lang=en#lessons`);
   await page.locator('#resume-lesson').waitFor();
@@ -340,10 +367,8 @@ try {
   assert.equal(await page.locator('#lesson-level').inputValue(), '');
   await page.locator('#topicgrid [data-topic="0"]').click();
   const topicContent = page.locator('#main > #detail:not([hidden])');
-  await topicContent.locator('.topic-check summary').click();
-  assert.equal(await topicContent.locator('.topic-check [data-quiz]').count(), 5);
-  await topicContent.locator('.topic-check [data-o]').first().click();
-  await topicContent.locator('.topic-check [data-quiz]').filter({ has: page.locator('[data-o]') }).first().locator('.feedback').waitFor();
+  await topicContent.locator('.lessonlist a').first().waitFor();
+  assert.equal(await topicContent.locator('.topic-check, .quiz').count(), 0);
   await page.goBack();
   await topicContent.waitFor({state:'hidden'});
 
@@ -401,6 +426,7 @@ try {
       ['inequalities', 'type', ['linear', 'and', 'or', 'absolute', 'quadratic', 'rational']]
     ]) {
       await page.goto(`${origin}/${lang}/lessons/${slug}.html`);
+      await openRows();
       for (const value of values) {
         const tab = page.locator(`[data-act="${type}"][data-v="${value}"]`);
         const group = tab.locator('..');
@@ -410,41 +436,28 @@ try {
         assert.equal(await tab.getAttribute('aria-pressed'), 'true');
       }
     }
-    await page.goto(`${origin}/${lang}/lessons/sequences-recursion.html`);
-    const grouped = page.locator('[data-quiz="sequences-recursion:36"]');
-    await grouped.locator('input').fill(lang === 'ar' ? '١٬٠٢٣' : '1,023');
-    await grouped.locator('[data-check]').click();
-    await grouped.locator('.feedback.ok').waitFor();
-    await page.goto(`${origin}/${lang}/lessons/percentages.html`);
-    const percent = page.locator('[data-quiz="percentages:37"]');
-    await percent.locator('input').fill(lang === 'ar' ? '٢٥٪' : '25%');
-    await percent.locator('[data-check]').click();
-    await percent.locator('.feedback.ok').waitFor();
-    await page.reload();
-    await percent.locator('.feedback.ok').waitFor();
-    await page.locator('[data-quiz="percentages:36"] input').fill('75%');
-    await page.locator('[data-quiz="percentages:36"] [data-check]').click();
-    await page.locator('[data-quiz="percentages:36"] .feedback.no').waitFor();
   }
+  // The questions are hidden, but their answers must still be checked correctly if they are shown again.
+  assert.deepEqual(await page.evaluate(() => {
+    const graded = (key, value) => numericQuizCorrect(lessonForKey(key), value);
+    return [graded('sequences-recursion:36', '1,023'), graded('sequences-recursion:36', '١٬٠٢٣'),
+      graded('percentages:37', '25%'), graded('percentages:37', '٢٥٪'), graded('percentages:36', '75%')];
+  }), [true, true, true, true, false]);
   assert.equal(await page.evaluate(() => parseNumber('1,25')), 1.25);
   assert.equal(await page.evaluate(() => parseNumber('3/8')), 0.375);
 
   await page.goto(`${origin}/en/lessons/derivatives.html`);
   const formal = page.locator('.deeper-lesson');
   assert.equal(await formal.getAttribute('open'), null);
-  await formal.locator('summary').click();
+  await formal.locator(':scope > summary').click();
   await formal.locator('[data-widget="derivativeBands"]').waitFor();
 
-  for (const [slug, title, figures] of [
-    ['quadratic-functions', /Complete the square by filling/, 1],
-    ['fractions', /quarter-cups fit|half-metre pieces/, 2],
-    ['circles', /doubling the radius quadruple/, 1],
-    ['symmetry', /An equilateral triangle/, 1]
-  ]) {
-    await page.goto(`${origin}/en/lessons/${slug}.html`);
-    const examples = page.locator('.example').filter({ has: page.getByRole('heading', { name: title }) });
-    assert.equal(await examples.locator('figure svg[role="img"]').count(), figures);
-  }
+  await page.goto(`${origin}/en/lessons/angles-triangles.html`);
+  const similar = page.locator('.lesson-row.example').filter({ has: page.getByRole('heading', { name: /enlarge a triangle/ }) });
+  assert.equal(await similar.locator('figure').isVisible(), false);
+  await similar.locator(':scope > summary').click();
+  assert.equal(await similar.locator('figure svg[role="img"]').count(), 1);
+  assert.equal(await similar.locator('figure').isVisible(), true);
 
   for (const lang of ['ar', 'en', 'es', 'fr']) {
     await page.goto(`${origin}/${lang}/lessons/matrices.html`);
@@ -454,6 +467,7 @@ try {
     assert.deepEqual(rows, [['a', 'b'], ['c', 'd']]);
   }
   await page.goto(`${origin}/ar/lessons/cryptography.html`);
+  await openRows();
   const shift = page.locator('figcaption .m[dir="ltr"]').filter({ hasText: 'A→D' }).first();
   assert.equal(await shift.evaluate(el => getComputedStyle(el).direction), 'ltr');
 

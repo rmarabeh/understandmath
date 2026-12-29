@@ -423,10 +423,10 @@
             "fr": "Calendriers"
           },
           "text": {
-            "en": "Day-of-the-week calculations use arithmetic mod 7.",
-            "ar": "حسابات أيام الأسبوع تستخدم الحساب بمقياس ٧.",
-            "es": "Los cálculos del día de la semana usan aritmética módulo 7.",
-            "fr": "Les calculs de jours de la semaine utilisent l’arithmétique modulo 7."
+            "en": "If today is Monday, then in 7 days it is Monday again. After 9 days it is Wednesday, because 9 leaves a remainder of 2.",
+            "ar": "إذا كان اليوم الاثنين فبعد ٧ أيام يكون الاثنين أيضاً، وبعد ٩ أيام يكون الأربعاء لأن باقي قسمة ٩ على ٧ هو ٢.",
+            "es": "Si hoy es lunes, dentro de 7 días es lunes otra vez. Dentro de 9 días es miércoles, porque 9 deja resto 2.",
+            "fr": "Si nous sommes lundi, dans 7 jours ce sera encore lundi. Dans 9 jours, ce sera mercredi, car il reste 2."
           }
         },
         {
@@ -437,10 +437,10 @@
             "fr": "ISBN et IBAN"
           },
           "text": {
-            "en": "Check digits are computed mod 11 or mod 97 to detect typing mistakes.",
-            "ar": "تُحسب أرقام التحقق بمقياس ١١ أو ٩٧ لاكتشاف أخطاء الإدخال.",
-            "es": "Los dígitos de control se calculan módulo 11 o módulo 97 para detectar errores al teclear.",
-            "fr": "Les chiffres de contrôle se calculent modulo 11 ou modulo 97 pour détecter les fautes de frappe."
+            "en": "Turn a valid bank account number (IBAN) into digits and divide it by 97: the remainder is always 1. A typing mistake almost always changes it.",
+            "ar": "اقسم رقم حساب مصرفي صحيحاً (IBAN)، بعد تحويله إلى أرقام، على ٩٧ فيكون الباقي ١ دائماً. خطأ الكتابة يغيّره غالباً.",
+            "es": "Divide entre 97 un número de cuenta válido (IBAN), ya convertido en cifras: el resto siempre es 1. Un error al teclear casi siempre lo cambia.",
+            "fr": "Divisez par 97 un numéro de compte valide (IBAN), converti en chiffres : le reste est toujours 1. Une faute de frappe le change presque toujours."
           }
         },
         {
@@ -451,10 +451,10 @@
             "fr": "Sécurité"
           },
           "text": {
-            "en": "Internet encryption performs huge modular calculations.",
-            "ar": "تشفير الإنترنت يجري حسابات معيارية ضخمة.",
-            "es": "El cifrado de internet realiza cálculos modulares enormes.",
-            "fr": "Le chiffrement sur Internet effectue d’énormes calculs modulaires."
+            "en": "Internet encryption works with remainders of huge numbers. They are easy to compute and very hard to reverse.",
+            "ar": "يعمل تشفير الإنترنت ببواقي قسمة أعداد ضخمة. حسابها سهل، والرجوع منها صعب جداً.",
+            "es": "El cifrado de internet usa restos de números enormes. Son fáciles de calcular y muy difíciles de invertir.",
+            "fr": "Le chiffrement sur internet utilise les restes de nombres énormes. Ils sont faciles à calculer et très difficiles à inverser."
           }
         }
       ]
