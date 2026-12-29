@@ -72,8 +72,11 @@ try {
       stopAnimations();
       restoreLabs();
       renderLesson(lesson.slug);
+      if (document.querySelector('.katex-error')) reversed.push(`${lesson.slug}: LaTeX error`);
       const nodes = document.createTreeWalker(document.querySelector('article.lesson'), NodeFilter.SHOW_TEXT);
       for (let node; (node = nodes.nextNode());) {
+        if (node.parentElement.closest('.katex')) continue;
+        if (/[√∛]/.test(node.data) && !node.parentElement.closest('svg, button')) reversed.push(`${lesson.slug}: plain root ${node.data}`);
         for (const match of node.data.matchAll(token)) {
           const [first, last] = [match.index, match.index + match[0].length - 1].map(i => {
             const range = document.createRange();
@@ -89,7 +92,7 @@ try {
     }
     return { checked, reversed };
   });
-  assert.ok(arabicMaths.checked > 1000);
+  assert.ok(arabicMaths.checked > 100);
   assert.deepEqual(arabicMaths.reversed, [], 'Maths in Arabic text should not be mirrored');
   await page.goto(`${origin}/Understand_Math.html?lang=ar#home`);
 
@@ -171,8 +174,8 @@ try {
       assert.equal(await page.locator('header [data-i18n=brand]').textContent(), brand);
       assert.equal(new URL(page.url()).hash, '#lesson/trigonometric-functions');
       assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), `${lang} header at ${width}px`);
-      const formulas = (await page.locator('.eqblock').allTextContents()).join(' ');
-      assert.match(formulas, lang === 'es' ? /sen θ/ : /sin θ/);
+      const formulas = (await page.locator('.eqblock annotation').allTextContents()).join(' ');
+      assert.match(formulas, lang === 'es' ? /operatorname\{sen\} *θ/ : /\\sin *θ/);
     }
   }
 
@@ -222,7 +225,7 @@ try {
   })));
   const coordinates = page.locator('[data-widget=unitCoordinates]');
   await coordinates.locator('[data-act=angle][data-v="210"]').click();
-  assert.match(await coordinates.locator('svg').innerHTML(), /\(−√3\/2, −1\/2\)/);
+  assert.match(await coordinates.locator('svg[data-svg]').innerHTML(), /\(−√3\/2, −1\/2\)/);
   const ratios = page.locator('[data-widget=radiusRatios]');
   for (const [r, y] of [[2, '1'], [4, '2']]) {
     await ratios.locator('[data-k=r]').fill(String(r));
@@ -423,13 +426,13 @@ try {
 
   for (const lang of ['ar', 'en', 'es', 'fr']) {
     await page.goto(`${origin}/${lang}/lessons/matrices.html`);
-    const matrix = page.locator('.eqblock .math-matrix').first();
-    const rows = await matrix.locator('.matrix-row').evaluateAll(rows =>
-      rows.map(row => Array.from(row.querySelectorAll('.matrix-cell'), cell => cell.textContent)));
+    const matrix = page.locator('.eqblock mtable').first();
+    const rows = await matrix.locator('mtr').evaluateAll(rows =>
+      rows.map(row => Array.from(row.querySelectorAll('mtd'), cell => cell.textContent)));
     assert.deepEqual(rows, [['a', 'b'], ['c', 'd']]);
   }
   await page.goto(`${origin}/ar/lessons/cryptography.html`);
-  const shift = page.locator('figcaption .m[dir="ltr"]').filter({ hasText: 'A → D' }).first();
+  const shift = page.locator('figcaption .m[dir="ltr"]').filter({ hasText: 'A→D' }).first();
   assert.equal(await shift.evaluate(el => getComputedStyle(el).direction), 'ltr');
 
   const feedbackPage = await browser.newPage();

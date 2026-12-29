@@ -205,14 +205,14 @@ svg{direction:ltr}
 /* Inline mathematics: always left-to-right, even inside Arabic text */
 .m{direction:ltr;unicode-bidi:isolate;font-family:"Cambria Math","STIX Two Math","Latin Modern Math",Georgia,serif;white-space:normal;overflow-wrap:anywhere;font-size:1.05em}
 html[lang=ar] .m.short-math{display:inline-block;max-width:100%;vertical-align:baseline}
-.math-matrix{display:inline-table;border-inline:1.5px solid currentColor;border-radius:4px;border-spacing:.4em .09em;vertical-align:middle;margin-inline:.12em;text-align:center;white-space:nowrap}
-.matrix-row{display:table-row}.matrix-cell{display:table-cell}
-.m .fn{font-style:normal}
-.frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;margin:0 .12em;line-height:1.15;font-size:.92em}
-.frac>span:first-child{border-bottom:1.5px solid currentColor;padding:0 .2em .05em}
-.frac>span:last-child{padding:.05em .2em 0}
+.m .katex{font-size:1.1em;white-space:normal}.m .katex .base{margin-block:.12em}.eqblock .katex .base{margin-block:.3em}
+.m .katex .text{font-family:KaTeX_Main,var(--font-en)}html[lang=ar] .m .katex .text{font-family:KaTeX_Main,var(--font-ar)}
+/* KaTeX draws the root bar as an SVG, so the diagram rules above must not resize it */
+.m .katex svg{width:100%!important;max-width:none!important;height:inherit!important;max-height:none!important;margin:0!important}
+.nb{white-space:nowrap}
+.mgap{display:inline-block;width:1.6em}
 .eqblock{direction:ltr;text-align:center;font-size:1.3em;margin:14px 0 20px;padding:14px;overflow-x:auto;color:var(--primary-text)}
-.eqblock .m{font-size:1em;white-space:pre-wrap}
+.eqblock .m{font-size:1em;display:inline-block;max-width:100%;margin-block:.25em}
 
 /* Lesson page */
 .lesson{max-width:860px;margin:28px auto 64px}
@@ -359,6 +359,7 @@ html[lang=ar] :is(.seg button,.concept-experiment output){unicode-bidi:plaintext
   .iconbtn{width:33px;height:33px}
 }
 </style>
+<link rel="stylesheet" href="katex.css">
 <link rel="stylesheet" href="conceptual.css">
 <link rel="stylesheet" href="history.css">
 <link rel="stylesheet" href="practical.css">
@@ -592,6 +593,8 @@ html[lang=ar] :is(.seg button,.concept-experiment output){unicode-bidi:plaintext
 
 
 
+<script src="katex.js"></script>
+<script src="math-tex.js"></script>
 <script src="lesson-data.js"></script>
 <script>/* ===== resources.js ===== */
 /* Understand Math — curated resource library (from the project's reference document).
@@ -2263,7 +2266,7 @@ function pyth() {
   const c2 = a * a + b * b, c = Math.sqrt(c2), exact = Number.isInteger(c);
   $('aval').value = a; $('bval').value = b;
   $('pyout').textContent = `${a}² + ${b}² = ${a * a} + ${b * b} = ${c2} = c²`;
-  $('pysub').textContent = `c = √${c2} ${exact ? '=' : '≈'} ${exact ? c : fmt(c)}`;
+  $('pysub').innerHTML = renderMath(`c = √${c2} ${exact ? '=' : '≈'} ${exact ? c : fmt(c)}`);
   $('triangle').innerHTML = `<polygon points="0,0 ${A},0 0,${-B}" class="g-shape"/>
     <rect x="0" y="0" width="${A}" height="${A}" fill="#3b82f6"/>
     <rect x="${-B}" y="${-B}" width="${B}" height="${B}" fill="#0d9488"/>
@@ -2380,33 +2383,35 @@ function lessonHref(slug, topic) {
 }
 function goLesson(slug, topic) { location.hash = lessonHref(slug, topic); }
 
-/** Render a maths string: [[a|b]] fractions, _{..} ^{..} scripts, \sin \cos \tan \lim, \, \% \text{}. */
-function renderMath(src) {
-  let s = esc(mathNames(src));
-  s = s.replace(/\\matrix\{([^{}]+)\}/g, (_, cells) => {
-    const rows = cells.split(';').map(row =>
-      '<span class="matrix-row">' + row.split('|').map(cell => '<span class="matrix-cell">' + cell.trim() + '</span>').join('') + '</span>');
-    return '<span class="math-matrix">' + rows.join('') + '</span>';
-  });
-  s = s.replace(/\\text\{([^}]*)\}/g, '$1');
-  s = s.replace(/\[\[(.+?)\|(.+?)\]\]/g, '<span class="frac"><span>$1</span><span>$2</span></span>');
-  s = s.replace(/\\lim_\{([^}]*)\}/g, '<span class="fn">lim</span><sub>$1</sub> ');
-  s = s.replace(/\\mathbf\{([^}]*)\}/g, '<b>$1</b>');
-  s = s.replace(/\\pmod\{([^}]*)\}/g, ' (mod $1)').replace(/\\bmod/g, 'mod');
-  s = s.replace(/\\(sin|sen|cos|tan|sec|log|ln|det|gcd|mcd|pgcd)/g, '<span class="fn">$1</span>');
-  s = s.replace(/\\,/g, ' ').replace(/\\%/g, '%');
-  s = s.replace(/_\{([^}]*)\}/g, '<sub>$1</sub>').replace(/\^\{([^}]*)\}/g, '<sup>$1</sup>');
-  s = s.replace(/_([A-Za-z0-9])/g, '<sub>$1</sub>').replace(/\^([A-Za-z0-9])/g, '<sup>$1</sup>');
-  s = s.replace(/\\\{/g, '{').replace(/\\\}/g, '}').replace(/\\ /g, ' ');
-  return `<span class="m${src.length <= 24 ? ' short-math' : ''}" dir="ltr">${s}</span>`;
+/** Draw a maths string as LaTeX. Formulas separated by wide gaps in one line can wrap onto separate lines. */
+function renderMath(src, display) {
+  return String(mathNames(src)).split(/ {4,}/).map(part => {
+    const maths = katex.renderToString((display ? '\\displaystyle ' : '') + mathToTeX(part), { throwOnError: false, strict: false });
+    return `<span class="m${part.length <= 24 ? ' short-math' : ''}" dir="ltr">${maths}</span>`;
+  }).join('<span class="mgap"> </span>');
 }
+/** Plain-text roots and Arabic-isolated expressions are drawn as maths too, unless they hold words or spreadsheet code. */
+const PLAIN_MATHS = /\u2066([^\u2069]*)\u2069|[√∛](?:\([^()]*\)|[\da-z]+)/g;
+const plainMaths = str => esc(str).replace(PLAIN_MATHS, (all, isolated) => {
+  const src = (isolated ?? all).replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+  if (isolated !== undefined && (/[*#:&]|[A-Za-z]{2}/.test(src.replace(/\b(?:sin|cos|tan|log|ln|xy|rx)\b/g, '')) || !/[√∛|=<>≤≥≈≠×÷+±−^]/.test(src))) return all;
+  return renderMath(src);
+});
 /** Render lesson text: $maths$, **bold**, *italic*. */
 function rich(str) {
   // bold may wrap maths ("**the intercept $b$**"), so mark it before splitting into text and maths
-  const src = String(str).replace(/\*\*(.+?)\*\*/g, '\u0001$1\u0002');
-  return src.split(/(\$[^$]+\$)/).map(part => {
-    if (part.length > 1 && part[0] === '$' && part[part.length - 1] === '$') return renderMath(part.slice(1, -1));
-    return esc(part).replace(/\*(.+?)\*/g, '<em>$1</em>');
+  let src = String(str).replace(/\*\*(.+?)\*\*/g, '\u0001$1\u0002');
+  // "الناتج $= 5$": the sign belongs between the Arabic word and the number, not after the number
+  src = src.replace(/([\u0600-\u06ff»]\s+)\$([=≈])\s*(?=[^$]+\$)/g, '$1$2 $');
+  return src.split(/(\$[^$]+\$)/).map((part, i, parts) => {
+    if (part.length > 1 && part[0] === '$' && part[part.length - 1] === '$') {
+      // keep a short formula on the same line as the full stop or comma after it
+      const mark = part.length <= 26 && parts[i + 1]?.match(/^[.,،؛:؟»)]+/);
+      if (!mark) return renderMath(part.slice(1, -1));
+      parts[i + 1] = parts[i + 1].slice(mark[0].length);
+      return `<span class="nb">${renderMath(part.slice(1, -1))}${mark[0]}</span>`;
+    }
+    return plainMaths(part).replace(/\*(.+?)\*/g, '<em>$1</em>');
   }).join('').replace(/\u0001/g, '<strong>').replace(/\u0002/g, '</strong>');
 }
 const txt = v => (typeof v === 'string' ? isolateMath(mathNames(v)) : L(v));
@@ -2547,7 +2552,7 @@ function blockHTML(b, key) {
     case 'table': return `<div class="tablewrap"><table class="datatable">${b.caption ? `<caption>${rich(L(b.caption))}</caption>` : ''}
       <thead><tr>${b.head.map(h => `<th scope="col">${rich(txt(h))}</th>`).join('')}</tr></thead>
       <tbody>${b.rows.map(r => `<tr>${r.map(c => `<td>${rich(txt(c))}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
-    case 'eq': return `<div class="eqblock" role="math">${renderMath(txt(b.tex))}</div>`;
+    case 'eq': return `<div class="eqblock" role="math">${renderMath(txt(b.tex), true)}</div>`;
     case 'def': return box('def', esc(t('ls.def')), `<p>${rich(L(b.text))}</p>`);
     case 'thm': return box('thm', esc(t('ls.thm')) + (b.title ? ' · ' + rich(L(b.title)) : ''), `<p>${rich(L(b.text))}</p>`);
     case 'why': return box('why', esc(t('ls.why')), `<p>${rich(L(b.text))}</p>`);
@@ -2646,7 +2651,7 @@ document.addEventListener('click', e => {
   setSpeed(+b.dataset.speed);
   const fig = b.closest('figure.visual'); if (fig) animateVisual(fig);
 });
-function animateVisual(fig) {  const key = fig.dataset.vkey, b = lessonForKey(key), svg = fig.querySelector('svg');
+function animateVisual(fig) {  const key = fig.dataset.vkey, b = lessonForKey(key), svg = fig.querySelector('svg:not(.katex svg)');
   if (!b || !svg) return;
   if (reduceMotion()) { svg.innerHTML = visualSVG(b, 1).svg; return; }
   const start = aNow(), dur = b.dur || 1400;
@@ -3294,7 +3299,7 @@ function mountWidget(el) {
   const uid = key.replace(/[^a-z0-9]/gi, '_');
   const block = lessonForKey(key);
   const guide = w.predict ? `<p class="experiment-guide">${rich(t(w.predict))}</p>` : '';
-  el.innerHTML = (w.ownSpeed ? '' : `<div class="wspeed">${speedCtl()}</div>`) + `<h3>${esc(t(w.title))}</h3>${guide}` + w.build(st, uid, block);
+  el.innerHTML = (w.ownSpeed ? '' : `<div class="wspeed">${speedCtl()}</div>`) + `<h3>${rich(t(w.title))}</h3>${guide}` + w.build(st, uid, block);
   const redraw = () => w.draw(el, st, uid, block);
   el.addEventListener('input', e => { const n = e.target.dataset.k; if (n) { st[n] = +e.target.value; redraw(); } });
   el.addEventListener('click', e => { const b = e.target.closest('[data-act]'); if (b) { w.act && w.act(b.dataset.act, b.dataset.v, st, el, redraw); redraw(); } });
@@ -3376,7 +3381,7 @@ WIDGETS.linear = {
         `${linExpr(a, b)} = ${fmt(c)}`,
         b === 0 ? null : `${linExpr(a, 0)} = ${fmt(c)} ${b < 0 ? '+' : '−'} ${fmt(Math.abs(b))} = ${fmt(rhs)}`,
         a === 1 ? null : `x = ${a < 0 && rhs !== 0 ? `[[${fmt(rhs)}|${fmt(a)}]] = ` : ''}[[${fmt(a < 0 ? -rhs : rhs)}|${fmt(Math.abs(a))}]] ${exact ? '=' : '≈'} ${fmt(x)}`
-      ].filter(Boolean).map(renderMath).join('<br>');
+      ].filter(Boolean).map(line => renderMath(line)).join('<br>');
     } else {
       lines = renderMath(`${fmt(b)} = ${fmt(c)}`) + `<div class="info warn">${esc(t(b === c ? 'wl.all' : 'wl.none', { b: fmt(b), c: fmt(c) }))}</div>`;
     }
@@ -3866,7 +3871,7 @@ WIDGETS.newtonwidget = stepWidget({
     });
     return s + `</g>`;
   },
-  caption: k => { const it = NEWT[k]; return renderMath(`x_{${k + 1}} = ${fmt(it.x, 6)} − [[${fmt(it.fx, 6)}|${fmt(NUM_DF(it.x), 6)}]] = ${fmt(it.nx, 7)}`) + `<br><span class="tag">${esc(t('wn2.n.err', { e: Math.abs(it.nx - Math.SQRT2).toExponential(1) }))}</span>`; },
+  caption: k => { const it = NEWT[k]; return renderMath(`x_{${k + 1}} = ${fmt(it.x, 6)} − [[${fmt(it.fx, 6)}|${fmt(NUM_DF(it.x), 6)}]] = ${fmt(it.nx, 7)}`) + `<br><span class="tag">${rich(t('wn2.n.err', { e: Math.abs(it.nx - Math.SQRT2).toExponential(1) }))}</span>`; },
   table: k => `<thead><tr><th>n</th><th>xₙ</th><th>f(xₙ)</th><th>xₙ₊₁</th><th>${esc(t('wn2.n.errh'))}</th></tr></thead><tbody>${NEWT.slice(0, k + 1).map((r, i) => `<tr><td>${i}</td><td>${fmt(r.x, 7)}</td><td>${fmt(r.fx, 6)}</td><td>${fmt(r.nx, 7)}</td><td>${Math.abs(r.nx - Math.SQRT2).toExponential(1)}</td></tr>`).join('')}</tbody>`
 });
 // Numerical integration of sin x on [0, π] (exact value 2)
@@ -4242,7 +4247,7 @@ WIDGETS.unitcircle = {
     const tangent = Math.abs(cs) < 1e-9 ? `: ${t('wu.undef')}` : trigValue(sn / cs, known ? exactTangent(d) : undefined);
     el.querySelector('[data-res]').innerHTML = renderMath(`θ = ${fmt(d, 1)}° = ${fmt(th, 3)} rad`) +
       `<div class="trig-values">${[`\\sin θ ${trigValue(sn, known ? exactSine(d) : undefined)}`,
-        `\\cos θ ${trigValue(cs, known ? exactCosine(d) : undefined)}`, `\\tan θ ${tangent}`].map(renderMath).join('')}</div>`;
+        `\\cos θ ${trigValue(cs, known ? exactCosine(d) : undefined)}`, `\\tan θ ${tangent}`].map(line => renderMath(line)).join('')}</div>`;
   }
 };
 
