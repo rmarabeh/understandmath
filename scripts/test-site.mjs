@@ -145,6 +145,27 @@ try {
     }
   }
 
+  // On a laptop, an experiment's drawing and controls should be visible together, below the fixed bar.
+  await page.setViewportSize({ width: 1366, height: 650 });
+  await page.goto(`${origin}/Understand_Math.html?lang=ar#lesson/derivatives`);
+  await page.locator('article.lesson').waitFor();
+  const laptop = await page.evaluate(() => {
+    const bar = document.querySelector('header').offsetHeight, tall = [];
+    for (const lesson of LESSONS) {
+      stopAnimations();
+      restoreLabs();
+      renderLesson(lesson.slug);
+      for (const el of document.querySelectorAll('#lessonview :is(.widget, .labhost > .panel)'))
+        if (el.getBoundingClientRect().height > innerHeight - bar) tall.push(`${lesson.slug}: ${el.dataset.widget || el.id}`);
+      if (document.documentElement.scrollWidth > innerWidth + 1) tall.push(`${lesson.slug}: overflow`);
+    }
+    return { bar, tall };
+  });
+  assert.ok(laptop.bar <= 80, `The fixed bar is ${laptop.bar}px tall`);
+  // These have more controls or notes than one laptop screen can hold, even with the drawing beside them.
+  const allowedTall = ['unitcircle', 'convergencePlot', 'refwidget', 'inequalityTypes'];
+  assert.deepEqual(laptop.tall.filter(item => !allowedTall.includes(item.split(': ')[1])), []);
+
   // Every translated string needs all four languages, and the interface keys must match.
   await page.goto(`${origin}/Understand_Math.html?lang=es#home`);
   assert.deepEqual(await page.evaluate(() => {

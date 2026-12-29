@@ -62,6 +62,11 @@ a{color:inherit;text-decoration:none}
 .skip:focus{top:12px}
 .visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
+:root{--ui:1}
+/* Large monitors: enlarge the whole page instead of leaving small text between wide margins */
+@media(min-width:1800px) and (min-height:850px){:root{--ui:1.15}body{zoom:1.15}}
+@media(min-width:2400px) and (min-height:1100px){:root{--ui:1.4}body{zoom:1.4}}
+
 /* Header */
 header{position:sticky;top:0;background:var(--header);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:10}
 .nav{max-width:1200px;margin:auto;padding:12px 24px;display:flex;align-items:center;gap:20px;justify-content:space-between}
@@ -71,6 +76,16 @@ header{position:sticky;top:0;background:var(--header);backdrop-filter:blur(12px)
 .links a{padding:6px 2px;border-bottom:2px solid transparent}
 .links a:hover{border-color:var(--primary)}
 .tools{display:flex;gap:8px;align-items:center}
+/* From tablets up, the brand, links, search and tools share one row, so the fixed bar leaves more room for the page */
+@media(min-width:601px){
+  header{display:flex;align-items:center;gap:20px;padding:10px max(24px,calc((100% - 1200px)/2 + 24px))}
+  header .nav{display:contents}
+  header .brand{order:1}
+  header .links{order:2}
+  header .searchbar{order:3;flex:1 1 200px;max-width:340px;margin:0;margin-inline-start:auto;padding:0}
+  header .tools{order:4}
+  header .search{padding-block:8px}
+}
 .iconbtn{width:42px;height:42px;border-radius:10px;border:1px solid var(--line);background:var(--card);display:grid;place-items:center;font-size:18px}
 #lang{font:inherit;font-weight:700;padding-inline:10px;cursor:pointer}
 .menubtn{display:none}
@@ -104,7 +119,7 @@ p{margin:8px 0 18px;color:var(--muted)}
 .hero svg{width:100%;max-height:340px}
 .orbit{transform-origin:200px 170px;animation:spin 24s linear infinite}
 @keyframes spin{to{transform:rotate(360deg)}}
-html{scroll-padding-top:130px}
+html{scroll-padding-top:90px}
 section{margin:56px 0}
 .sectionhead{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:20px}
 
@@ -128,6 +143,7 @@ a.tag:hover{text-decoration:underline}
 .searchbox{position:relative;width:min(100%, 440px)}
 .search{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px 14px;background:var(--card)}
 .results{position:absolute;z-index:1;inset-inline:0;top:calc(100% + 4px);max-height:min(55vh, 420px);overflow:auto;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--card);box-shadow:var(--shadow)}
+@media(min-width:601px) and (max-width:900px){.results{inset-inline-start:auto;min-width:320px}}
 .results h3{font-size:14px;margin:0 0 10px;color:var(--muted)}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
 .chip{border:1px solid var(--line);background:var(--card);border-radius:30px;padding:6px 14px;font-size:14px;text-align:start}
@@ -308,6 +324,23 @@ details.proof ol{margin:10px 0 0}
 html[lang=ar] :is(.seg button,.concept-experiment output){unicode-bidi:plaintext}
 .seg button[aria-pressed=true]{background:var(--btn);color:#fff}
 .steps{font-family:"Cambria Math",Georgia,serif;text-align:center;font-size:18px;line-height:2}
+/* fitExperiments() adds .side to an experiment taller than the window: the drawing sits beside its controls */
+:is(.widget,.labhost>.panel).side{--w:min(1100px,calc(100vw/var(--ui) - 64px));display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);grid-template-rows:repeat(18,auto) 1fr;column-gap:24px;align-items:start;padding:14px 20px}
+.lesson>.widget:is(.side,.pair),.lesson-opening>.widget:is(.side,.pair){width:var(--w);margin-inline:calc((100% - var(--w))/2)}
+.side>*{grid-column:2;min-width:0}
+.side>.wspeed{justify-self:end}
+.side>:is(svg,.angle-circles){grid-column:1;grid-row:1/-1;align-self:center;max-width:none;max-height:calc(100vh/var(--ui) - 130px)}
+.side>.circle-wave{grid-row:1/8}.side>.circle-wave~.tag{grid-column:1;grid-row:8/-1}
+.side:has(>.circle-wave){grid-template-columns:1.1fr 1fr}
+.side .control{margin:6px 0}
+/* Two drawings that belong together sit side by side, with the controls above them */
+.widget.pair{--w:min(1100px,calc(100vw/var(--ui) - 64px));display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:24px;padding:14px 20px}
+.pair>*{grid-column:1/-1}
+.pair>svg text:is([font-size="9"],[font-size="10"],[font-size="11"]){font-size:14px}
+.pair>.wspeed{grid-area:1/2;justify-self:end}.pair>h3{grid-area:1/1}
+.pair>svg,.pair>p:has(+svg){grid-column:auto;margin-block:2px}
+.pair>p:has(+svg){order:1}.pair>svg{order:2}.pair>svg~:not(svg,p:has(+svg)){order:3}
+.lesson-opening:has(>.widget:is(.side,.pair)){grid-template-columns:minmax(0,1fr)}
 @media(max-width:700px){.applist,.opts,.wrongright{grid-template-columns:1fr}.lesson p,.lesson li{font-size:16px}}
 
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -325,7 +358,18 @@ html[lang=ar] :is(.seg button,.concept-experiment output){unicode-bidi:plaintext
 }
 @media(max-width:600px){
   .lesson svg text.g-text[font-size="9"],.lesson svg text.g-text[font-size="10"],.lesson svg text.g-text[font-size="11"]{font-size:13px}
+  /* Diagrams 640 units wide shrink to about half size on a phone, so their labels start larger */
+  .lesson svg[viewBox^="0 0 640"]{overflow:visible}
+  .lesson svg[viewBox^="0 0 640"] text:is([font-size="8"],[font-size="9"],[font-size="10"],[font-size="11"],[font-size="12"],[font-size="13"]){font-size:18px}
+  .lesson svg[viewBox^="0 0 640"] text:is([font-size="14"],[font-size="15"]){font-size:19px}
+  .lesson svg[viewBox^="0 0 640"] text:is([font-size="16"],[font-size="17"],[font-size="18"]){font-size:20px}
+  .visual{padding-inline:4px}
   .lesson .m{word-break:normal}
+  /* Only the brand row stays fixed; the search box scrolls away with the page */
+  html{scroll-padding-top:150px}
+  header{display:contents}
+  .nav{position:sticky;top:0;z-index:10;background:var(--header);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .searchbar{position:relative;z-index:9;padding-block:10px 0}
   .wrap{padding:0 16px}
   .nav{padding:10px 16px;gap:8px}
   .hero{grid-template-columns:1fr;padding:25px;margin-top:18px}
@@ -343,6 +387,7 @@ html[lang=ar] :is(.seg button,.concept-experiment output){unicode-bidi:plaintext
   .btn{padding:10px 14px}
   .iconbtn{width:38px;height:38px}
 }
+@media(max-height:480px){header,.nav{position:static}header{position:relative}}
 @media(max-width:360px){
   .nav{padding-inline:10px;gap:6px}
   .brand{gap:6px}
@@ -412,10 +457,8 @@ html[lang=ar] :is(.seg button,.concept-experiment output){unicode-bidi:plaintext
       <circle cx="200" cy="170" r="64" fill="none" stroke="#0d9488" stroke-dasharray="5 7"/>
       <text x="200" y="191" text-anchor="middle" font-size="58" fill="#4338ca" font-family="Georgia">π</text>
       <text x="35" y="290" fill="#0d9488" font-size="24">∞</text>
-      <g fill="#7c3aed">
-        <path d="M333 56 L337 54 L342 65 L350 42 H371" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        <text x="360" y="65" text-anchor="middle" font-size="22" font-family="Georgia" font-style="italic">x</text>
-      </g>
+      <!-- √x as LaTeX draws it: KaTeX's own root sign and italic x, as outlines so no font has to load -->
+      <path fill="#7c3aed" transform="translate(335 32) scale(.033)" d="M95 702c-2.7 0-7.17-2.7-13.5-8c-5.8-5.3-9.5-10-9.5-14c0-2 .3-3.3 1-4c1.3-2.7 23.83-20.7 67.5-54c44.2-33.3 65.8-50.3 66.5-51c1.3-1.3 3-2 5-2c4.7 0 8.7 3.3 12 10s173 378 173 378c.7 0 35.3-71 104-213c68.7-142 137.5-285 206.5-429c69-144 104.5-217.7 106.5-221c5.3-9.3 12-14 20-14H1405v40H845.2724s-225.272 467-225.272 467s-235 486-235 486c-2.7 4.7-9 7-19 7c-6 0-10-1-12-3s-194-422-194-422s-65 47-65 47zM891 562Q885 556 885 551Q889 524 916 482Q963 411 1034 400Q1048 398 1055 398Q1090 398 1120 416Q1149 434 1162 461Q1175 444 1178 440Q1215 398 1263 398Q1304 398 1330 422Q1355 445 1355 479Q1355 510 1338 531Q1320 552 1291 552Q1272 552 1260 541Q1248 530 1248 512Q1248 466 1298 449Q1298 448 1287 442Q1277 436 1258 436Q1245 436 1239 438Q1201 454 1183 504Q1180 512 1154 616Q1128 719 1126 732Q1123 747 1123 762Q1123 786 1137 800Q1151 814 1174 814Q1216 814 1250 778Q1284 743 1296 700Q1299 690 1302 688Q1305 687 1318 687Q1337 687 1337 695Q1337 696 1335 706Q1318 768 1265 814Q1218 851 1166 851Q1096 851 1060 788Q1031 833 986 848Q977 850 960 850Q902 850 878 809Q868 792 868 769Q868 739 886 718Q904 697 932 697Q975 697 975 739Q975 776 940 793Q938 794 935 796Q932 797 930 798Q928 799 927 799L924 800Q924 803 939 809Q951 814 965 814Q1001 814 1027 769Q1038 751 1066 639Q1072 616 1079 588Q1086 560 1090 545Q1093 530 1094 527Q1099 500 1099 488Q1099 464 1086 450Q1073 436 1050 436Q1005 436 972 470Q939 505 926 550Q924 559 922 560Q919 562 905 562Z"/>
     </svg>
   </div>
 
@@ -2620,6 +2663,7 @@ function renderLesson(slug, topic) {
   mountConcepts(view);
   mountPractical(view);
   renderLessonProgress();
+  fitExperiments();
 }
 
 /* Figure animations share a virtual clock so the speed control applies across lessons. */
@@ -2707,6 +2751,20 @@ function checkNumericQuiz(host, key) {
   host.querySelector('[data-num]')?.focus({ preventScroll: true });
 }
 
+/** Put the drawing beside the controls in experiments that would not fit in the window. */
+function fitExperiments() {
+  const experiments = [...document.querySelectorAll('#lessonview :is(.widget, .labhost > .panel)')];
+  experiments.forEach(el => el.classList.remove('side', 'pair'));
+  if (window.innerWidth < 1000) return;
+  const room = window.innerHeight - document.querySelector('header').offsetHeight;
+  const height = el => el.getBoundingClientRect().height;
+  const tall = experiments.map(el => {
+    const drawings = el.querySelectorAll(':scope > :is(svg, .angle-circles)').length;
+    return { el, before: height(el), layout: drawings === 1 ? 'side' : drawings === 2 && el.matches('.widget') ? 'pair' : '' };
+  }).filter(({ before, layout }) => layout && before > room);
+  tall.forEach(({ el, layout }) => el.classList.add(layout));
+  tall.filter(({ el, before }) => height(el) >= before).forEach(({ el }) => el.classList.remove('side', 'pair'));
+}
 function restoreLabs() {
   const storage = $('lesson-activities');
   document.querySelectorAll('.labhost > article').forEach(activity => storage.appendChild(activity));
@@ -2834,7 +2892,10 @@ function visualSVG(b, prog = 1) {
     case 'numberline': {           // min, max, step, labels: {v: label}, points: [{v, label, color}], jumps: [{from, to, label}]
       const x0 = 30, x1 = W - 30, X = v => x0 + (v - b.min) / (b.max - b.min) * (x1 - x0), y = 70;
       let s = `<line x1="${x0 - 10}" y1="${y}" x2="${x1 + 10}" y2="${y}" stroke="var(--muted)" stroke-width="2"/>`;
-      for (let v = b.min; v <= b.max + 1e-9; v += (b.step || 1)) { const lab = b.labels && b.labels[v] !== undefined ? b.labels[v] : fmt(v); s += `<line x1="${X(v)}" y1="${y - 7}" x2="${X(v)}" y2="${y + 7}" stroke="var(--muted)"/>` + svgLabel(X(v), y + 30, lab, 'var(--muted)', 13); }
+      const longest = Math.max(...[...Object.values(b.labels || {}).map(vlabel), fmt(b.min), fmt(b.max)].map(l => l.replace(/[\u2066-\u2069]/g, '').length));
+      // Phones enlarge size-13 labels; 12.5 opts out where larger ones would run into each other
+      const tickSize = longest * 12 > (x1 - x0) * (b.step || 1) / (b.max - b.min) ? 12.5 : 13;
+      for (let v = b.min; v <= b.max + 1e-9; v += (b.step || 1)) { const lab = b.labels && b.labels[v] !== undefined ? b.labels[v] : fmt(v); s += `<line x1="${X(v)}" y1="${y - 7}" x2="${X(v)}" y2="${y + 7}" stroke="var(--muted)"/>` + svgLabel(X(v), y + 30, lab, 'var(--muted)', tickSize); }
       const NJ = (b.jumps || []).length;
       (b.jumps || []).forEach((j, i) => { const col = j.color || VCOL[i % VCOL.length], m = (X(j.from) + X(j.to)) / 2, pj = Math.max(0, Math.min(1, P * NJ - i)); if (pj <= 0) return;
         s += `<path d="M${X(j.from)} ${y - 8} Q${m} ${y - 50} ${X(j.to)} ${y - 8}" fill="none" stroke="${col}" stroke-width="3" pathLength="1" stroke-dasharray="1" stroke-dashoffset="${1 - pj}"/>` + (pj === 1 ? `<circle cx="${X(j.to)}" cy="${y - 8}" r="4" fill="${col}"/>` + svgLabel(m, y - 40, j.label, col, 13) : ''); });
@@ -4391,6 +4452,7 @@ function init() {
   $('lessonview').addEventListener('input', onLessonInput);
   $('lessonview').addEventListener('keydown', onLessonKey);
   window.addEventListener('hashchange', onHashChange);
+  window.addEventListener('resize', fitExperiments);
 
   setLanguage(initial);
   if (currentRoute().lesson || currentRoute().selectedTopic !== undefined) window.scrollTo(0, 0);
