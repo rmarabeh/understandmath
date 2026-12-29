@@ -179,7 +179,11 @@ html[lang=ar] .predict b{letter-spacing:0}
 .callout .btn{display:grid;place-items:center;text-align:center;min-height:72px;font-size:clamp(19px,2.4vw,26px);padding:14px 12px;overflow-wrap:anywhere}
 @media(max-width:460px){.callout{grid-template-columns:1fr}.callout .btn{min-height:60px}}
 #newsletter h2{font-size:24px;margin-top:0}
-#newsletter-form iframe{display:block;width:100%;height:420px;border:0;border-radius:12px;background:#fff}
+#newsletter-form label{display:block;font-weight:600;margin-bottom:.25rem}
+.newsletter-row{display:flex;flex-wrap:wrap;gap:10px;max-width:36rem}
+.newsletter-row input{flex:1 1 220px;min-width:0;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem}
+html[dir=rtl] #newsletter-email{text-align:right}
+#newsletter-act[hidden],#newsletter-status:empty{display:none}
 footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
 #site-services{margin-top:1rem}
 #site-services p:empty{margin:0}
@@ -506,8 +510,17 @@ html[lang=ar] :is(.seg button,.concept-experiment output){unicode-bidi:plaintext
 
   <section id="newsletter" class="panel" aria-labelledby="newsletter-title" hidden>
     <h2 id="newsletter-title" data-i18n="newsletter.title">Get news by email</h2>
-    <p data-i18n="newsletter.text">Leave your email and we’ll write to you when something new is added to the site. Every message has an unsubscribe link.</p>
-    <div id="newsletter-form"></div>
+    <p id="newsletter-text" data-i18n="newsletter.text">Leave your email and we’ll write to you when something new is added to the site. Every message has an unsubscribe link.</p>
+    <form id="newsletter-form" novalidate>
+      <label for="newsletter-email" data-i18n="newsletter.email">Your email</label>
+      <div class="newsletter-row">
+        <input id="newsletter-email" name="email" type="email" required maxlength="254" autocomplete="email" dir="ltr">
+        <button type="submit" class="btn" id="newsletter-send" data-i18n="newsletter.send">Subscribe</button>
+      </div>
+      <div hidden><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+    </form>
+    <button type="button" class="btn" id="newsletter-act" hidden></button>
+    <p id="newsletter-status" role="status"></p>
   </section>
  </div>
   <section id="lessons" hidden>
@@ -607,6 +620,7 @@ html[lang=ar] :is(.seg button,.concept-experiment output){unicode-bidi:plaintext
       <p data-i18n="privacy.local">On this device: your browser keeps your language, appearance settings, progress and practice answers so you can pick up where you left off. Clearing the site’s browser data removes them.</p>
       <p data-i18n="privacy.visits">Visit counter: when the service is available, it uses a temporary random code to count visits by browsing session. The total counts visits, including repeat visits.</p>
       <p data-i18n="privacy.feedback">Suggestion box: when you press Send, your message and any email address you enter go to the site owner through Google Apps Script.</p>
+      <p data-i18n="privacy.news">News by email: if you subscribe, your address and language are kept in the site owner’s Google account until you unsubscribe.</p>
     </details>
     <section id="site-services" data-endpoint="https://script.google.com/macros/s/AKfycbyGL4t2q_uSneJiEgk-c-J-iPFw7FgM6by3wLvemoJwp2sE6TPoa7tYj--NDDsmtsho/exec" aria-labelledby="site-feedback-title">
       <p id="site-visits" hidden><span data-i18n="site.visits">Site visits</span> <strong id="site-visit-count"></strong></p>
@@ -771,10 +785,13 @@ const I18N = {
     'footer.text': 'An independent mathematics learning site.',
     'newsletter.title': 'Get news by email',
     'newsletter.text': 'Leave your email and we’ll write to you when something new is added to the site. Every message has an unsubscribe link.',
+    'newsletter.email': 'Your email',
+    'newsletter.send': 'Subscribe',
     'privacy.title': 'Privacy',
     'privacy.local': 'On this device: your browser keeps your language, appearance settings, progress and practice answers so you can pick up where you left off. Clearing the site’s browser data removes them.',
     'privacy.visits': 'Visit counter: when the service is available, it uses a temporary random code to count visits by browsing session. The total counts visits, including repeat visits.',
     'privacy.feedback': 'Suggestion box: when you press Send, your message and any email address you enter go to the site owner through Google Apps Script.',
+    'privacy.news': 'News by email: if you subscribe, your address and language are kept in the site owner’s Google account until you unsubscribe.',
     'footer.copyright': '© Dr. Raed Marabeh. All rights reserved for the site’s original content.',
     'footer.cite': 'How to cite a lesson',
     'footer.citation': 'Marabeh, Raed. “[Lesson title].” Understand Math. [Direct lesson URL].',
@@ -901,10 +918,13 @@ const I18N = {
     'footer.text': 'موقع مستقل لتعلّم الرياضيات.',
     'newsletter.title': 'أخبار الموقع عبر البريد الإلكتروني',
     'newsletter.text': 'سجّل بريدك الإلكتروني لنكتب إليك عند إضافة أي جديد إلى الموقع. تحتوي كل رسالة على رابط لإلغاء الاشتراك.',
+    'newsletter.email': 'بريدك الإلكتروني',
+    'newsletter.send': 'اشترك',
     'privacy.title': 'الخصوصية',
     'privacy.local': 'على جهازك: يحفظ المتصفّح لغتك وإعدادات المظهر وتقدّمك وإجاباتك لتتمكّن من المتابعة لاحقًا. يمكنك حذفها بمسح بيانات هذا الموقع من المتصفّح.',
     'privacy.visits': 'عدّاد الزيارات: عند توفّر الخدمة، يستخدم العدّاد رمزًا عشوائيًا مؤقتًا لحساب الزيارات حسب جلسة التصفّح. وقد يزور الشخص نفسه الموقع أكثر من مرة.',
     'privacy.feedback': 'صندوق الاقتراحات: عند الضغط على «إرسال»، تصل رسالتك إلى صاحب الموقع عبر خدمة Google Apps Script، ومعها بريدك الإلكتروني إذا أدخلته.',
+    'privacy.news': 'أخبار الموقع: إذا اشتركت في الأخبار عبر البريد الإلكتروني، يُحفظ عنوانك ولغتك في حساب Google الخاص بصاحب الموقع حتى تلغي اشتراكك.',
     'footer.copyright': '© د. رائد مراعبه. جميع الحقوق محفوظة للمحتوى الأصلي للموقع.',
     'footer.cite': 'طريقة الاستشهاد بدرس',
     'footer.citation': 'مراعبه، رائد. «[عنوان الدرس]». افهم الرياضيات. [رابط الدرس المباشر].',
@@ -1063,10 +1083,13 @@ const I18N = {
     'footer.text': 'Un sitio independiente para aprender matemáticas.',
     'newsletter.title': 'Recibe las noticias por correo',
     'newsletter.text': 'Deja tu correo y te escribiremos cuando haya algo nuevo en el sitio. Cada mensaje incluye un enlace para darte de baja.',
+    'newsletter.email': 'Tu correo electrónico',
+    'newsletter.send': 'Suscribirme',
     'privacy.title': 'Privacidad',
     'privacy.local': 'En este dispositivo: el navegador guarda tu idioma, las preferencias de apariencia, el progreso y las respuestas para que puedas continuar después. Puedes borrarlos eliminando los datos de este sitio en el navegador.',
     'privacy.visits': 'Contador de visitas: cuando el servicio está disponible, usa un código aleatorio temporal para contar las visitas por sesión de navegación. Una misma persona puede visitar el sitio varias veces.',
     'privacy.feedback': 'Buzón de sugerencias: al pulsar Enviar, tu mensaje y el correo que indiques se envían al responsable del sitio mediante Google Apps Script.',
+    'privacy.news': 'Noticias por correo: si te suscribes, tu dirección y tu idioma se guardan en la cuenta de Google del responsable del sitio hasta que te des de baja.',
     'footer.copyright': '© Dr. Raed Marabeh. Todos los derechos reservados sobre el contenido original del sitio.',
     'footer.cite': 'Cómo citar una lección',
     'footer.citation': 'Marabeh, Raed. «[Título de la lección]». Entiende las Matemáticas. [Enlace directo a la lección].',
@@ -1428,10 +1451,13 @@ const I18N = {
     'footer.text': 'Un site indépendant pour apprendre les mathématiques.',
     'newsletter.title': 'Recevez les nouvelles par e-mail',
     'newsletter.text': 'Laissez votre adresse e-mail et nous vous écrirons dès qu’il y a du nouveau sur le site. Chaque message contient un lien de désinscription.',
+    'newsletter.email': 'Votre adresse e-mail',
+    'newsletter.send': 'S’abonner',
     'privacy.title': 'Confidentialité',
-    'privacy.local': 'Sur cet appareil : le navigateur garde ta langue, tes réglages d’affichage, ta progression et tes réponses pour te permettre de reprendre plus tard. Tu peux les effacer en supprimant les données du site dans le navigateur.',
+    'privacy.local': 'Sur cet appareil : le navigateur garde votre langue, vos réglages d’affichage, votre progression et vos réponses pour vous permettre de reprendre plus tard. Vous pouvez les effacer en supprimant les données du site dans le navigateur.',
     'privacy.visits': 'Compteur de visites : quand le service est disponible, il utilise un code aléatoire temporaire pour compter les visites par session de navigation. Une même personne peut visiter le site plusieurs fois.',
-    'privacy.feedback': 'Boîte à suggestions : lorsque tu appuies sur Envoyer, ton message et l’adresse e-mail que tu as indiquée sont transmis au responsable du site via Google Apps Script.',
+    'privacy.feedback': 'Boîte à suggestions : lorsque vous appuyez sur Envoyer, votre message et l’adresse e-mail que vous avez indiquée sont transmis au responsable du site via Google Apps Script.',
+    'privacy.news': 'Nouvelles par e-mail : si vous vous abonnez, votre adresse et votre langue sont conservées dans le compte Google du responsable du site jusqu’à votre désabonnement.',
     'footer.copyright': '© Dr Raed Marabeh. Tous droits réservés sur le contenu original du site.',
     'footer.cite': 'Comment citer une leçon',
     'footer.citation': 'Marabeh, Raed. « [Titre de la leçon] ». Comprendre les mathématiques. [Lien direct vers la leçon].',
@@ -4402,7 +4428,7 @@ function renderAll() {
   INDEX = buildIndex();
   TOPIC_HAY = topicSearchText();
   if (!$('results').classList.contains('hidden')) renderSearch();
-  renderStories(); renderLessonGrid(); renderResources(); renderNewsletter();
+  renderStories(); renderLessonGrid(); renderResources();
   fraction(); pyth(); labelQuadControls(); quadratic(); coin();
   renderRoute();
 }

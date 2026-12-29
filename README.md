@@ -49,10 +49,12 @@ The suggestion box sends feedback directly to the configured inbox through Googl
 
 The shared count measures visits, typically one per tab session. Feedback is sent as plain text with an optional reply-to address. The script caps submissions at 30 emails per UTC day.
 
-## Newsletter
+## News by email
 
-The home page can show a sign-up box for news about the site. An email service such as [Brevo](https://www.brevo.com/) hosts the form, stores the addresses and sends the messages. The box stays hidden until a form is connected:
+The home page has a sign-up box that uses the same Google Apps Script service. The site shows the box only when the deployed service supports it, so deploy the current `apps-script/Code.gs` first: paste it over the old code, save, then choose **Deploy → Manage deployments → Edit → New version → Deploy**. This keeps the same address. Creating a new deployment instead would change it. Set `SITE_URL` in the script if the site moves, because links in messages open the site.
 
-1. In the email service, create a sign-up form for a language and turn on double confirmation.
-2. Paste the form's address into that language's entry in `newsletter.js`.
-3. Publish the site, subscribe with your own address, and send yourself a test message.
+Each person gets a message with a confirmation link, and their address is stored only after they confirm. It is stored in the script's properties and deleted when they unsubscribe.
+
+To send news, write it in `NEWS` at the top of the script, run `testNews` to see it yourself, then run `sendNews`. `listSubscribers` shows the list. These run from the script editor and need no new deployment.
+
+A personal Google account can write to [100 people a day](https://developers.google.com/apps-script/guides/services/quotas). `sendNews` stops before that and continues when it is run the next day. Move to an email service such as Brevo when the list grows past a few hundred people.

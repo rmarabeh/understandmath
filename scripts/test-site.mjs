@@ -3,6 +3,7 @@ import { createRequire } from 'node:module';
 import { resolve, sep } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { readFile } from 'node:fs/promises';
+import { createService } from './service-double.mjs';
 
 const { chromium } = createRequire(import.meta.url)('playwright');
 const origin = 'https://understandmath.test';
@@ -179,7 +180,7 @@ try {
       }
       for (const key in value) visit(value[key], `${path}.${key}`);
     };
-    Object.entries({ LESSONS, TOPICS, PEOPLE, TIMELINE, RESOURCES, WIDGETS, CONCEPTS, CEX, LEARNING_PATHS, TRANSFER_SOLUTIONS })
+    Object.entries({ LESSONS, TOPICS, PEOPLE, TIMELINE, RESOURCES, WIDGETS, CONCEPTS, CEX, LEARNING_PATHS, TRANSFER_SOLUTIONS, NEWSLETTER_TEXT })
       .forEach(([name, value]) => visit(value, name));
     return missing;
   }), []);
@@ -485,25 +486,57 @@ try {
   assert.equal(await feedbackPage.locator('#site-feedback-message').inputValue(), '');
   await feedbackPage.close();
 
-  // The newsletter box shows only in languages that have a sign-up form.
+  // The sign-up box shows only when the service supports it. The real service code answers here.
+  const service = createService();
   const newsletterPage = await browser.newPage({ viewport: { width: 390, height: 850 } });
-  const signup = 'https://newsletter.test/form';
-  await newsletterPage.route('**/*', route => {
-    const url = new URL(route.request().url());
-    if (url.href === signup) return route.fulfill({ contentType: 'text/html', body: '<input type="email">' });
-    return url.origin === origin ? route.fulfill({ path: resolve(root, '.' + url.pathname) }) : route.abort();
+  newsletterPage.on('pageerror', error => errors.push(error.message));
+  let supported = false;
+  await newsletterPage.route('**/*', async route => {
+    const request = route.request(), url = new URL(request.url());
+    if (request.url().startsWith(endpoint)) {
+      const result = request.method() === 'POST' ? service.post(request.postData()) : service.get('visits');
+      if (!supported) delete result.newsletter;
+      return route.fulfill({ json: result, headers: { 'access-control-allow-origin': '*' } });
+    }
+    if (url.origin !== origin) return route.abort();
+    if (url.pathname !== '/Understand_Math.html') return route.fulfill({ path: resolve(root, '.' + url.pathname) });
+    const markup = await readFile(resolve(root, '.' + url.pathname), 'utf8');
+    await route.fulfill({ contentType: 'text/html', body: markup.replace(/data-endpoint="[^"]*"/, `data-endpoint="${endpoint}"`) });
   });
+  const news = newsletterPage.locator('#newsletter');
   await newsletterPage.goto(`${origin}/Understand_Math.html?lang=ar#home`);
-  assert.equal(await newsletterPage.locator('#newsletter').isVisible(), false);
-  assert.deepEqual(await newsletterPage.evaluate(() => Object.keys(NEWSLETTER_FORMS).sort()),
-    await newsletterPage.evaluate(() => Object.keys(LANGS).sort()));
-  await newsletterPage.evaluate(url => { NEWSLETTER_FORMS.ar = url; renderNewsletter(); }, signup);
-  await newsletterPage.locator('#newsletter').scrollIntoViewIfNeeded();
-  await newsletterPage.frameLocator('#newsletter-form iframe').locator('input').fill('student@example.com');
+  await newsletterPage.locator('#site-visits').waitFor();
+  assert.equal(await news.isVisible(), false);
+  supported = true;
+  await newsletterPage.reload();
+  await news.waitFor();
+  assert.equal(await newsletterPage.locator('#newsletter-act').isVisible(), false);
+  await newsletterPage.locator('#newsletter-email').fill('not-an-address');
+  await newsletterPage.locator('#newsletter-send').click();
+  await news.getByText('تحقّق من عنوان البريد الإلكتروني.').waitFor();
+  assert.equal(service.mail.length, 0);
+  await newsletterPage.locator('#newsletter-email').fill('student@example.com');
+  await newsletterPage.locator('#newsletter-send').click();
+  await news.getByText('بقيت خطوة واحدة').waitFor();
   assert.ok(await newsletterPage.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1));
-  await newsletterPage.locator('#lang').selectOption('en');
-  assert.equal(await newsletterPage.locator('#newsletter').isVisible(), false);
-  assert.equal(await newsletterPage.locator('#newsletter-form iframe').count(), 0);
+  const open = async message => {
+    const link = new URL(message.body.match(/https:\S+/)[0]);
+    await newsletterPage.goto(`${origin}/Understand_Math.html${link.search}${link.hash}`);
+    await news.waitFor();
+    assert.equal(await newsletterPage.locator('#newsletter-form').isVisible(), false);
+  };
+  await open(service.mail[0]);
+  assert.deepEqual(service.subscribers(), []);
+  await news.getByRole('button', { name: 'تأكيد الاشتراك' }).click();
+  await news.getByText('تم اشتراكك.').waitFor();
+  assert.deepEqual(service.subscribers(), ['student@example.com']);
+  assert.equal(new URL(newsletterPage.url()).searchParams.has('token'), false);
+  service.setNews({ ar: { subject: 'جديد', text: 'درس جديد' } });
+  service.run('sendNews');
+  await open(service.mail[1]);
+  await news.getByRole('button', { name: 'إلغاء الاشتراك' }).click();
+  await news.getByText('أُلغي اشتراكك').waitFor();
+  assert.deepEqual(service.subscribers(), []);
   await newsletterPage.close();
 
   const staticPage = await browser.newPage({javaScriptEnabled:false});
