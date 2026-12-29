@@ -25,7 +25,9 @@ The French version uses neutral standard French and addresses the student as *vo
 - Provide at least three graded checks with explanations, plus an opportunity for written reasoning.
 - Verify the English, Arabic, Spanish and French wording, arithmetic, links and phone layout.
 
-The catalogue labels lessons with a short structure so a teacher can identify them. The pathways show prerequisites and recommended sequences across topics.
+The build checks for a model, mistake, application and summary, at least three graded checks, and decimal points in Spanish and French lesson translations. Leave a space after commas used as list separators.
+
+The catalogue labels lessons with a short structure so a teacher can identify them. The direct lesson index groups lessons by level, and the pathways show prerequisites and recommended sequences across topics.
 
 ## Web build
 
