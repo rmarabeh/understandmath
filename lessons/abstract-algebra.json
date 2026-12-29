@@ -67,46 +67,8 @@
       }
     },
     {
-      "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "▣",
-          "label": {
-            "en": "Square tile in its frame",
-            "ar": "بلاطة مربعة في إطارها",
-            "es": "Baldosa cuadrada en su marco",
-            "fr": "Carreau carré dans son cadre"
-          },
-          "value": ""
-        },
-        {
-          "icon": "↻",
-          "label": {
-            "en": "Quarter turns still fit",
-            "ar": "ربع الدورة يبقيها منطبقة",
-            "es": "Los cuartos de vuelta encajan",
-            "fr": "Les quarts de tour conviennent"
-          },
-          "value": "90°, 180°, 270°"
-        },
-        {
-          "icon": "▣",
-          "label": {
-            "en": "Full turn returns it",
-            "ar": "دورة كاملة تعيدها",
-            "es": "Una vuelta completa la devuelve",
-            "fr": "Un tour complet le ramène"
-          },
-          "value": "360°"
-        }
-      ],
-      "caption": {
-        "en": "Square tile in its frame, Quarter turns still fit (90°, 180°, 270°), Full turn returns it (360°).",
-        "ar": "بلاطة مربعة في إطارها، ربع الدورة يبقيها منطبقة (90°, 180°, 270°)، دورة كاملة تعيدها (360°).",
-        "es": "Baldosa cuadrada en su marco, Los cuartos de vuelta encajan (90°, 180°, 270°), Una vuelta completa la devuelve (360°).",
-        "fr": "Carreau carré dans son cadre, les quarts de tour conviennent (90°, 180°, 270°), un tour complet le ramène (360°)."
-      }
+      "t": "widget",
+      "w": "squareSymmetryMoves"
     },
     {
       "t": "visual",
@@ -447,10 +409,10 @@
       },
       "steps": [
         {
-          "en": "Consider the set $\\{1,2,3,4\\}$ under multiplication modulo 5. The identity is 1 because $a×1=a$.",
-          "ar": "ننظر إلى المجموعة $\\{1,2,3,4\\}$ مع الضرب بمقياس ٥. العنصر المحايد هو ١ لأن $a×1=a$.",
-          "es": "Considera el conjunto $\\{1,2,3,4\\}$ con la multiplicación módulo 5. El neutro es 1 porque $a×1=a$.",
-          "fr": "Considérez l’ensemble $\\{1,2,3,4\\}$ avec la multiplication modulo 5. L’élément neutre est 1, car $a×1=a$."
+          "en": "Consider the set $\\{1, 2, 3, 4\\}$ under multiplication modulo 5. The identity is 1 because $a×1=a$.",
+          "ar": "ننظر إلى المجموعة $\\{1, 2, 3, 4\\}$ مع الضرب بمقياس ٥. العنصر المحايد هو ١ لأن $a×1=a$.",
+          "es": "Considera el conjunto $\\{1, 2, 3, 4\\}$ con la multiplicación módulo 5. El neutro es 1 porque $a×1=a$.",
+          "fr": "Considérez l’ensemble $\\{1, 2, 3, 4\\}$ avec la multiplication modulo 5. L’élément neutre est 1, car $a×1=a$."
         },
         {
           "en": "The inverse of 2 is 3 because $2×3=6≡1 \\pmod{5}$. The inverse of 4 is 4 because $4×4=16≡1 \\pmod{5}$.",

@@ -221,6 +221,46 @@
       }
     },
     {
+      "t": "mistake",
+      "wrong": {
+        "en": "Read binary 10 as ten.",
+        "ar": "اقرأ 10 في النظام الثنائي على أنه عشرة.",
+        "es": "Lee 10 en binario como diez.",
+        "fr": "Lisez 10 en binaire comme dix."
+      },
+      "right": {
+        "en": "In binary, 10 means two.",
+        "ar": "في النظام الثنائي، 10 تعني اثنين.",
+        "es": "En binario, 10 significa dos.",
+        "fr": "En binaire, 10 vaut deux."
+      },
+      "why": {
+        "en": "The places are worth 2 and 1 in base two, so the value is $1×2+0×1=2$.",
+        "ar": "القيمتان المنزلّيتان في النظام الثنائي هما ٢ و١، لذا القيمة $1×2+0×1=2$.",
+        "es": "Las posiciones valen 2 y 1 en base dos, así que el valor es $1×2+0×1=2$.",
+        "fr": "Les positions valent 2 et 1 en base deux, donc la valeur est $1×2+0×1=2$."
+      }
+    },
+    {
+      "t": "apply",
+      "items": [
+        {
+          "title": {
+            "en": "Store on/off states",
+            "ar": "خزّن حالات التشغيل والإيقاف",
+            "es": "Guarda estados de encendido y apagado",
+            "fr": "Enregistrez les états allumé et éteint"
+          },
+          "text": {
+            "en": "Three switches can be recorded as 101 when the first and third are on. The middle 0 preserves the position of the off switch.",
+            "ar": "يمكن تسجيل ثلاثة مفاتيح بالرمز 101 عندما يكون الأول والثالث في وضع التشغيل. يحفظ الصفر مكان المفتاح المطفأ.",
+            "es": "Puedes guardar tres interruptores como 101 cuando el primero y el tercero están encendidos. El 0 conserva la posición del interruptor apagado.",
+            "fr": "Vous pouvez noter trois interrupteurs par 101 lorsque le premier et le troisième sont allumés. Le 0 garde la place de l’interrupteur éteint."
+          }
+        }
+      ]
+    },
+    {
       "t": "summary",
       "items": [
         {
