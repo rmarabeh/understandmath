@@ -597,12 +597,19 @@ html[lang=ar] :is(.seg button,.concept-experiment output){unicode-bidi:plaintext
   <div class="wrap"><b data-i18n="brand">Understand Math</b> · <span data-i18n="footer.text">An independent mathematics learning site.</span>
     <p><span data-i18n="footer.created">Concept and content by</span> <strong lang="ar" dir="rtl">د. رائد مراعبه</strong> · <strong lang="en" dir="ltr">Dr. Raed Marabeh</strong></p>
     <p><span data-i18n="footer.contact">Contact and feedback</span> · <a class="contact-email" href="mailto:raedmaraabeh@gmail.com" dir="ltr">raedmaraabeh@gmail.com</a></p>
+    <p data-i18n="footer.copyright">© Dr. Raed Marabeh. All rights reserved for the site’s original content.</p>
+    <details>
+      <summary data-i18n="footer.cite">How to cite a lesson</summary>
+      <p data-i18n="footer.citation">Marabeh, Raed. “[Lesson title].” Understand Math. [Direct lesson URL].</p>
+    </details>
     <details>
       <summary data-i18n="privacy.title">Privacy</summary>
-      <p data-i18n="privacy.note">This browser stores your language, theme, lesson progress and practice answers. Where the feedback service is enabled, it counts visits and sends the message and optional reply address you enter to the site owner.</p>
+      <p data-i18n="privacy.local">On this device: your browser keeps your language, appearance settings, progress and practice answers so you can pick up where you left off. Clearing the site’s browser data removes them.</p>
+      <p data-i18n="privacy.visits">Visit counter: when the service is available, it uses a temporary random code to count visits by browsing session. The total counts visits, including repeat visits.</p>
+      <p data-i18n="privacy.feedback">Suggestion box: when you press Send, your message and any email address you enter go to the site owner through Google Apps Script.</p>
     </details>
     <section id="site-services" data-endpoint="https://script.google.com/macros/s/AKfycbyGL4t2q_uSneJiEgk-c-J-iPFw7FgM6by3wLvemoJwp2sE6TPoa7tYj--NDDsmtsho/exec" aria-labelledby="site-feedback-title">
-      <p id="site-visits" hidden><span data-i18n="site.visits">Number of visitors</span> <strong id="site-visit-count"></strong></p>
+      <p id="site-visits" hidden><span data-i18n="site.visits">Site visits</span> <strong id="site-visit-count"></strong></p>
       <p id="site-visits-error" role="status"></p>
       <details>
         <summary id="site-feedback-title" data-i18n="site.feedback">Feedback and suggestions</summary>
@@ -765,9 +772,14 @@ const I18N = {
     'newsletter.title': 'Get news by email',
     'newsletter.text': 'Leave your email and we’ll write to you when something new is added to the site. Every message has an unsubscribe link.',
     'privacy.title': 'Privacy',
-    'privacy.note': 'This browser stores your language, theme, lesson progress and practice answers. Where the feedback service is enabled, it counts visits and sends the message and optional reply address you enter to the site owner.',
+    'privacy.local': 'On this device: your browser keeps your language, appearance settings, progress and practice answers so you can pick up where you left off. Clearing the site’s browser data removes them.',
+    'privacy.visits': 'Visit counter: when the service is available, it uses a temporary random code to count visits by browsing session. The total counts visits, including repeat visits.',
+    'privacy.feedback': 'Suggestion box: when you press Send, your message and any email address you enter go to the site owner through Google Apps Script.',
+    'footer.copyright': '© Dr. Raed Marabeh. All rights reserved for the site’s original content.',
+    'footer.cite': 'How to cite a lesson',
+    'footer.citation': 'Marabeh, Raed. “[Lesson title].” Understand Math. [Direct lesson URL].',
     'footer.created': 'Concept and content by', 'footer.contact': 'Contact and feedback',
-    'site.visits': 'Number of visitors', 'site.feedback': 'Feedback and suggestions',
+    'site.visits': 'Site visits', 'site.feedback': 'Feedback and suggestions',
     'site.message': 'Your message', 'site.reply': 'Your email, if you’d like a reply', 'site.send': 'Send feedback',
     'dlg.interactive': 'Interactive demo', 'dlg.planned': 'Planned lesson',
     'dlg.notice': 'This lesson is planned, not yet written.',
@@ -890,9 +902,14 @@ const I18N = {
     'newsletter.title': 'أخبار الموقع عبر البريد الإلكتروني',
     'newsletter.text': 'سجّل بريدك الإلكتروني لنكتب إليك عند إضافة أي جديد إلى الموقع. تحتوي كل رسالة على رابط لإلغاء الاشتراك.',
     'privacy.title': 'الخصوصية',
-    'privacy.note': 'يحفظ هذا المتصفّح اللغة والمظهر وتقدّمك وإجابات التمارين. عند تفعيل خدمة الملاحظات، تسجّل الخدمة عدد الزيارات وترسل رسالتك وعنوان الرد الاختياري الذي تدخله إلى صاحب الموقع.',
+    'privacy.local': 'على جهازك: يحفظ المتصفّح لغتك وإعدادات المظهر وتقدّمك وإجاباتك لتتمكّن من المتابعة لاحقًا. يمكنك حذفها بمسح بيانات هذا الموقع من المتصفّح.',
+    'privacy.visits': 'عدّاد الزيارات: عند توفّر الخدمة، يستخدم العدّاد رمزًا عشوائيًا مؤقتًا لحساب الزيارات حسب جلسة التصفّح. وقد يزور الشخص نفسه الموقع أكثر من مرة.',
+    'privacy.feedback': 'صندوق الاقتراحات: عند الضغط على «إرسال»، تصل رسالتك إلى صاحب الموقع عبر خدمة Google Apps Script، ومعها بريدك الإلكتروني إذا أدخلته.',
+    'footer.copyright': '© د. رائد مراعبه. جميع الحقوق محفوظة للمحتوى الأصلي للموقع.',
+    'footer.cite': 'طريقة الاستشهاد بدرس',
+    'footer.citation': 'مراعبه، رائد. «[عنوان الدرس]». افهم الرياضيات. [رابط الدرس المباشر].',
     'footer.created': 'فكرة وإعداد', 'footer.contact': 'للتواصل والملاحظات',
-    'site.visits': 'عدد زوّار الموقع', 'site.feedback': 'الملاحظات والاقتراحات',
+    'site.visits': 'زيارات الموقع', 'site.feedback': 'الملاحظات والاقتراحات',
     'site.message': 'رسالتك', 'site.reply': 'بريدك الإلكتروني إذا كنت ترغب في تلقي رد', 'site.send': 'إرسال الملاحظات',
     'dlg.interactive': 'تجربة تفاعلية', 'dlg.planned': 'درس مخطط',
     'dlg.notice': 'هذا الدرس مخطط ولم يُكتب بعد.',
@@ -1047,10 +1064,15 @@ const I18N = {
     'newsletter.title': 'Recibe las noticias por correo',
     'newsletter.text': 'Deja tu correo y te escribiremos cuando haya algo nuevo en el sitio. Cada mensaje incluye un enlace para darte de baja.',
     'privacy.title': 'Privacidad',
-    'privacy.note': 'Este navegador guarda tu idioma, el tema visual, tu progreso en las lecciones y tus respuestas. Cuando el servicio de comentarios está activado, cuenta las visitas y envía al responsable del sitio el mensaje y la dirección de respuesta opcional que escribas.',
+    'privacy.local': 'En este dispositivo: el navegador guarda tu idioma, las preferencias de apariencia, el progreso y las respuestas para que puedas continuar después. Puedes borrarlos eliminando los datos de este sitio en el navegador.',
+    'privacy.visits': 'Contador de visitas: cuando el servicio está disponible, usa un código aleatorio temporal para contar las visitas por sesión de navegación. Una misma persona puede visitar el sitio varias veces.',
+    'privacy.feedback': 'Buzón de sugerencias: al pulsar Enviar, tu mensaje y el correo que indiques se envían al responsable del sitio mediante Google Apps Script.',
+    'footer.copyright': '© Dr. Raed Marabeh. Todos los derechos reservados sobre el contenido original del sitio.',
+    'footer.cite': 'Cómo citar una lección',
+    'footer.citation': 'Marabeh, Raed. «[Título de la lección]». Entiende las Matemáticas. [Enlace directo a la lección].',
     'footer.created': 'Idea y contenidos de',
     'footer.contact': 'Contacto y comentarios',
-    'site.visits': 'Número de visitantes',
+    'site.visits': 'Visitas al sitio',
     'site.feedback': 'Comentarios y sugerencias',
     'site.message': 'Tu mensaje',
     'site.reply': 'Tu correo electrónico, si deseas una respuesta',
@@ -1407,10 +1429,15 @@ const I18N = {
     'newsletter.title': 'Recevez les nouvelles par e-mail',
     'newsletter.text': 'Laissez votre adresse e-mail et nous vous écrirons dès qu’il y a du nouveau sur le site. Chaque message contient un lien de désinscription.',
     'privacy.title': 'Confidentialité',
-    'privacy.note': 'Ce navigateur enregistre votre langue, votre thème, votre progression et vos réponses aux exercices. Quand le service de messages est activé, il compte les visites et envoie au propriétaire du site le message et l’adresse de réponse facultative que vous saisissez.',
+    'privacy.local': 'Sur cet appareil : le navigateur garde ta langue, tes réglages d’affichage, ta progression et tes réponses pour te permettre de reprendre plus tard. Tu peux les effacer en supprimant les données du site dans le navigateur.',
+    'privacy.visits': 'Compteur de visites : quand le service est disponible, il utilise un code aléatoire temporaire pour compter les visites par session de navigation. Une même personne peut visiter le site plusieurs fois.',
+    'privacy.feedback': 'Boîte à suggestions : lorsque tu appuies sur Envoyer, ton message et l’adresse e-mail que tu as indiquée sont transmis au responsable du site via Google Apps Script.',
+    'footer.copyright': '© Dr Raed Marabeh. Tous droits réservés sur le contenu original du site.',
+    'footer.cite': 'Comment citer une leçon',
+    'footer.citation': 'Marabeh, Raed. « [Titre de la leçon] ». Comprendre les mathématiques. [Lien direct vers la leçon].',
     'footer.created': 'Conception et contenu par',
     'footer.contact': 'Contact et commentaires',
-    'site.visits': 'Nombre de visiteurs',
+    'site.visits': 'Visites du site',
     'site.feedback': 'Commentaires et suggestions',
     'site.message': 'Votre message',
     'site.reply': 'Votre e-mail, si vous souhaitez une réponse',
