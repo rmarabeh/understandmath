@@ -841,6 +841,9 @@ registerExample('fractionalDerivativeOrders',
     ['half', exampleCopy('Order ½', 'الرتبة ½', 'Orden ½', 'Ordre ½')],
     ['one', exampleCopy('Order 1', 'الرتبة ١', 'Orden 1', 'Ordre 1')]
   ], st.order) + exampleSlider(st, 'time', exampleCopy('Time', 'الزمن', 'Tiempo', 'Temps'), 0.25, 4, 0.25),
+  act(action, value, st) {
+    if (action === "order") st.order = value;
+  },
   draw(el, { order, time }) {
     setSeg(el, 'order', order);
     setOut(el, 'time', fmt(time));
