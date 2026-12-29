@@ -44,7 +44,7 @@ The suggestion box sends feedback directly to the configured inbox through Googl
 1. Create a [Google Apps Script project](https://script.google.com/) and copy in `apps-script/Code.gs`.
 2. In **Project Settings → Script properties**, set `FEEDBACK_RECIPIENT` to the receiving inbox.
 3. Choose **Deploy → New deployment → Web app**. Select **Execute as → Me** and **Who has access → Anyone**. Approve the permission to send mail from the deployment account.
-4. Set `FEEDBACK_ENDPOINT` to the deployment URL ending in `/exec` when running the build. For a standalone HTML copy, set the same URL as `data-endpoint` on `#site-services`.
+4. Set `data-endpoint` on `#site-services` in `Understand_Math.html` to the deployment URL ending in `/exec`. To use a different service for one build, set `FEEDBACK_ENDPOINT` when running it.
 5. On the live HTTPS site, visit from a new tab to verify the count and send a test message to confirm receipt.
 
 The shared count measures visits, typically one per tab session. Feedback is sent as plain text with an optional reply-to address. The script caps submissions at 30 emails per UTC day.
