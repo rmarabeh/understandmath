@@ -391,7 +391,7 @@ html[lang=ar] :is(.seg button,.concept-experiment output){unicode-bidi:plaintext
       <div class="eyebrow" data-i18n="hero.eyebrow">An interactive learning site</div>
       <h1 data-i18n="hero.title">Understand mathematics, don’t memorise it.</h1>
       <p class="motto"><span data-i18n="hero.why">Know the “why” before the “how”.</span> <span data-i18n="hero.steps">See the idea, try it, then solve it.</span></p>
-      <p data-i18n="hero.text">More than 100 lessons in English, Arabic, Spanish and French, from fractions to calculus and beyond, with clear explanations, diagrams, interactive experiments, worked examples and questions to check your understanding.</p>
+      <p data-i18n="hero.text">More than 100 lessons, from fractions to calculus and beyond, with clear explanations, diagrams, interactive experiments, worked examples and questions to check your understanding.</p>
       <p class="byline"><span data-i18n="about.by">Supervised by</span> <strong data-i18n="about.name">Dr. Raed Marabeh</strong></p>
       <div class="actions">
         <a class="btn" href="#lessons" data-i18n="hero.cta">Start learning</a>
@@ -410,7 +410,10 @@ html[lang=ar] :is(.seg button,.concept-experiment output){unicode-bidi:plaintext
       <circle cx="200" cy="170" r="64" fill="none" stroke="#0d9488" stroke-dasharray="5 7"/>
       <text x="200" y="191" text-anchor="middle" font-size="58" fill="#4338ca" font-family="Georgia">π</text>
       <text x="35" y="290" fill="#0d9488" font-size="24">∞</text>
-      <text x="333" y="65" fill="#7c3aed" font-size="24">√x</text>
+      <g fill="#7c3aed">
+        <path d="M333 56 L337 54 L342 65 L350 42 H371" fill="none" stroke="#7c3aed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="360" y="65" text-anchor="middle" font-size="22" font-family="Georgia" font-style="italic">x</text>
+      </g>
     </svg>
   </div>
 
@@ -545,7 +548,7 @@ html[lang=ar] :is(.seg button,.concept-experiment output){unicode-bidi:plaintext
 
 <footer id="contact">
   <div class="wrap"><b data-i18n="brand">Understand Math</b> · <span data-i18n="footer.text">An independent mathematics learning site in English, Arabic, Spanish and French.</span>
-    <p><span data-i18n="footer.created">Created by</span> <strong lang="en">Dr. Raed Marabeh</strong> · <strong lang="ar">رائد مراعبه</strong></p>
+    <p><span data-i18n="footer.created">Concept and content by</span> <strong lang="ar" dir="rtl">د. رائد مراعبه</strong> · <strong lang="en" dir="ltr">Dr. Raed Marabeh</strong></p>
     <p><span data-i18n="footer.contact">Contact and feedback</span> · <a class="contact-email" href="mailto:raedmaraabeh@gmail.com" dir="ltr">raedmaraabeh@gmail.com</a></p>
     <details>
       <summary data-i18n="privacy.title">Privacy</summary>
@@ -662,7 +665,7 @@ const I18N = {
     'hero.title': 'Understand mathematics, don’t memorise it.',
     'hero.why': 'Know the “why” before the “how”.',
     'hero.steps': 'See the idea, try it, then solve it.',
-    'hero.text': 'More than 100 lessons in English, Arabic, Spanish and French, from fractions to calculus and beyond, with clear explanations, diagrams, interactive experiments, worked examples and questions to check your understanding.',
+    'hero.text': 'More than 100 lessons, from fractions to calculus and beyond, with clear explanations, diagrams, interactive experiments, worked examples and questions to check your understanding.',
     'about.by': 'Supervised by',
     'about.name': 'Dr. Raed Marabeh',
     'about.eyebrow': 'About the site',
@@ -716,7 +719,7 @@ const I18N = {
     'newsletter.text': 'Leave your email and we’ll write to you when something new is added to the site. Every message has an unsubscribe link.',
     'privacy.title': 'Privacy',
     'privacy.note': 'This browser stores your language, theme, lesson progress and practice answers. Where the feedback service is enabled, it counts visits and sends the message and optional reply address you enter to the site owner.',
-    'footer.created': 'Created by', 'footer.contact': 'Contact and feedback',
+    'footer.created': 'Concept and content by', 'footer.contact': 'Contact and feedback',
     'site.visits': 'Website visits', 'site.feedback': 'Feedback and suggestions',
     'site.message': 'Your message', 'site.reply': 'Your email, if you’d like a reply', 'site.send': 'Send feedback',
     'dlg.interactive': 'Interactive demo', 'dlg.planned': 'Planned lesson',
@@ -787,7 +790,7 @@ const I18N = {
     'hero.title': 'افهم الرياضيات، لا تحفظها.',
     'hero.why': 'اعرف «لماذا» قبل «كيف».',
     'hero.steps': 'شاهد الفكرة، جرّبها، ثم حلّها.',
-    'hero.text': 'أكثر من 100 درس بالعربية والإنجليزية والإسبانية والفرنسية، من الكسور إلى التفاضل والتكامل وما بعدهما، فيها شرح مبسّط ورسوم وتجارب تفاعلية وأمثلة محلولة وأسئلة تختبر بها فهمك.',
+    'hero.text': 'أكثر من 100 درس، من الكسور إلى التفاضل والتكامل وما بعدهما، فيها شرح مبسّط ورسوم وتجارب تفاعلية وأمثلة محلولة وأسئلة تختبر بها فهمك.',
     'about.by': 'بإشراف',
     'about.name': 'د. رائد مراعبه',
     'about.eyebrow': 'عن الموقع',
@@ -841,7 +844,7 @@ const I18N = {
     'newsletter.text': 'سجّل بريدك الإلكتروني لنكتب إليك عند إضافة أي جديد إلى الموقع. تحتوي كل رسالة على رابط لإلغاء الاشتراك.',
     'privacy.title': 'الخصوصية',
     'privacy.note': 'يحفظ هذا المتصفّح اللغة والمظهر وتقدّمك وإجابات التمارين. عند تفعيل خدمة الملاحظات، تسجّل الخدمة عدد الزيارات وترسل رسالتك وعنوان الرد الاختياري الذي تدخله إلى صاحب الموقع.',
-    'footer.created': 'أنشأ الموقع', 'footer.contact': 'للتواصل والملاحظات',
+    'footer.created': 'فكرة وإعداد', 'footer.contact': 'للتواصل والملاحظات',
     'site.visits': 'زيارات الموقع', 'site.feedback': 'الملاحظات والاقتراحات',
     'site.message': 'رسالتك', 'site.reply': 'بريدك الإلكتروني إذا كنت ترغب في تلقي رد', 'site.send': 'إرسال الملاحظات',
     'dlg.interactive': 'تجربة تفاعلية', 'dlg.planned': 'درس مخطط',
@@ -919,7 +922,7 @@ const I18N = {
     'hero.title': 'Entiende las matemáticas, no las memorices.',
     'hero.why': 'Descubre el «porqué» antes que el «cómo».',
     'hero.steps': 'Observa la idea, pruébala y luego resuélvela.',
-    'hero.text': 'Más de 100 lecciones en español, inglés, árabe y francés, desde las fracciones hasta el cálculo y más allá, con explicaciones claras, diagramas, experimentos interactivos, ejemplos resueltos y preguntas para comprobar lo que has entendido.',
+    'hero.text': 'Más de 100 lecciones, desde las fracciones hasta el cálculo y más allá, con explicaciones claras, diagramas, experimentos interactivos, ejemplos resueltos y preguntas para comprobar lo que has entendido.',
     'about.by': 'Supervisado por',
     'about.name': 'Dr. Raed Marabeh',
     'about.eyebrow': 'Acerca del sitio',
@@ -998,7 +1001,7 @@ const I18N = {
     'newsletter.text': 'Deja tu correo y te escribiremos cuando haya algo nuevo en el sitio. Cada mensaje incluye un enlace para darte de baja.',
     'privacy.title': 'Privacidad',
     'privacy.note': 'Este navegador guarda tu idioma, el tema visual, tu progreso en las lecciones y tus respuestas. Cuando el servicio de comentarios está activado, cuenta las visitas y envía al responsable del sitio el mensaje y la dirección de respuesta opcional que escribas.',
-    'footer.created': 'Creado por',
+    'footer.created': 'Idea y contenidos de',
     'footer.contact': 'Contacto y comentarios',
     'site.visits': 'Visitas al sitio',
     'site.feedback': 'Comentarios y sugerencias',
@@ -1279,7 +1282,7 @@ const I18N = {
     'hero.title': 'Comprenez les mathématiques, ne les apprenez pas par cœur.',
     'hero.why': 'Sachez « pourquoi » avant « comment ».',
     'hero.steps': 'Voyez l’idée, essayez-la, puis résolvez.',
-    'hero.text': 'Plus de 100 leçons en français, anglais, arabe et espagnol, des fractions à l’analyse et au-delà, avec des explications claires, des schémas, des expériences interactives, des exemples résolus et des questions pour vérifier votre compréhension.',
+    'hero.text': 'Plus de 100 leçons, des fractions à l’analyse et au-delà, avec des explications claires, des schémas, des expériences interactives, des exemples résolus et des questions pour vérifier votre compréhension.',
     'about.by': 'Sous la direction de',
     'about.name': 'Dr. Raed Marabeh',
     'about.eyebrow': 'À propos du site',
@@ -1358,7 +1361,7 @@ const I18N = {
     'newsletter.text': 'Laissez votre adresse e-mail et nous vous écrirons dès qu’il y a du nouveau sur le site. Chaque message contient un lien de désinscription.',
     'privacy.title': 'Confidentialité',
     'privacy.note': 'Ce navigateur enregistre votre langue, votre thème, votre progression et vos réponses aux exercices. Quand le service de messages est activé, il compte les visites et envoie au propriétaire du site le message et l’adresse de réponse facultative que vous saisissez.',
-    'footer.created': 'Créé par',
+    'footer.created': 'Conception et contenu par',
     'footer.contact': 'Contact et commentaires',
     'site.visits': 'Visites du site',
     'site.feedback': 'Commentaires et suggestions',
