@@ -475,6 +475,8 @@ try {
     await route.fulfill({ contentType: 'text/html', body: markup.replace(/data-endpoint="[^"]*"/, `data-endpoint="${endpoint}"`) });
   });
   await feedbackPage.goto(`${origin}/Understand_Math.html?lang=en`);
+  await feedbackPage.locator('#site-visits').waitFor();
+  assert.equal(await feedbackPage.locator('#site-visit-count').textContent(), '1');
   await feedbackPage.locator('#site-feedback-title').click();
   await feedbackPage.locator('#site-feedback-message').fill('Please add another example of symmetry.');
   await feedbackPage.locator('#site-feedback-send').click();
