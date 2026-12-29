@@ -166,13 +166,67 @@
       }
     },
     {
-      "t": "why",
-      "text": {
-        "en": "For any triangle, measure the height **perpendicular** to the chosen base. Rotate a copy by 180° around the midpoint of a sloping side to make a parallelogram with the same base and height. A parallelogram can be rearranged into a rectangle by moving one end triangle to the other end. One original triangle therefore has area $[[1|2]] × \\text{base} × \\text{height}$.",
-        "ar": "في أي مثلث، قِس الارتفاع **عمودياً** على القاعدة المختارة. أدِر نسخة منه ١٨٠° حول منتصف ضلع جانبي لتشكيل متوازي أضلاع له القاعدة والارتفاع نفسيهما. ويمكن تحويل متوازي الأضلاع إلى مستطيل بنقل مثلث من طرف إلى الطرف الآخر. إذن مساحة المثلث الأصلي $[[1|2]] ×$ القاعدة $×$ الارتفاع.",
-        "es": "En cualquier triángulo, mide la altura **perpendicular** a la base elegida. Gira una copia 180° alrededor del punto medio de un lado inclinado para formar un paralelogramo con la misma base y altura. Un paralelogramo se convierte en un rectángulo al mover un triángulo de un extremo al otro. Por tanto, un triángulo original tiene área $[[1|2]] × \\text{base} × \\text{altura}$.",
-        "fr": "Pour tout triangle, mesurez la hauteur **perpendiculairement** à la base choisie. Faites tourner une copie de 180° autour du milieu d’un côté oblique pour former un parallélogramme de même base et de même hauteur. On transforme un parallélogramme en rectangle en déplaçant un triangle d’une extrémité à l’autre. Un triangle a donc pour aire $[[1|2]] × \\text{base} × \\text{hauteur}$."
-      }
+      "t": "group",
+      "blocks": [
+        {
+          "t": "why",
+          "text": {
+            "en": "For any triangle, measure the height **perpendicular** to the chosen base. Rotate a copy by 180° around the midpoint of a sloping side to make a parallelogram with the same base and height. A parallelogram can be rearranged into a rectangle by moving one end triangle to the other end. One original triangle therefore has area $[[1|2]] × \\text{base} × \\text{height}$.",
+            "ar": "في أي مثلث، قِس الارتفاع **عمودياً** على القاعدة المختارة. أدِر نسخة منه ١٨٠° حول منتصف ضلع جانبي لتشكيل متوازي أضلاع له القاعدة والارتفاع نفسيهما. ويمكن تحويل متوازي الأضلاع إلى مستطيل بنقل مثلث من طرف إلى الطرف الآخر. إذن مساحة المثلث الأصلي $[[1|2]] ×$ القاعدة $×$ الارتفاع.",
+            "es": "En cualquier triángulo, mide la altura **perpendicular** a la base elegida. Gira una copia 180° alrededor del punto medio de un lado inclinado para formar un paralelogramo con la misma base y altura. Un paralelogramo se convierte en un rectángulo al mover un triángulo de un extremo al otro. Por tanto, un triángulo original tiene área $[[1|2]] × \\text{base} × \\text{altura}$.",
+            "fr": "Pour tout triangle, mesurez la hauteur **perpendiculairement** à la base choisie. Faites tourner une copie de 180° autour du milieu d’un côté oblique pour former un parallélogramme de même base et de même hauteur. On transforme un parallélogramme en rectangle en déplaçant un triangle d’une extrémité à l’autre. Un triangle a donc pour aire $[[1|2]] × \\text{base} × \\text{hauteur}$."
+          }
+        },
+        {
+          "t": "h",
+          "text": {
+            "en": "Why is a trapezoid’s area half the sum of the bases times the height?",
+            "ar": "لماذا تساوي مساحة شبه المنحرف نصف مجموع القاعدتين في الارتفاع؟",
+            "es": "¿Por qué el área del trapecio es la mitad de la suma de las bases por la altura?",
+            "fr": "Pourquoi l’aire du trapèze vaut-elle la moitié de la somme des bases multipliée par la hauteur ?"
+          }
+        },
+        {
+          "t": "p",
+          "text": {
+            "en": "A trapezoid has two parallel sides called bases. The height is the perpendicular distance between them. Turn an identical copy by 180° and join it to the first shape along the same slanted side.",
+            "ar": "لشبه المنحرف ضلعان متوازيان نسمّيهما القاعدتين. الارتفاع هو المسافة العمودية بينهما. أدر نسخة مطابقة ١٨٠° وصِلها بالشكل الأول على امتداد الضلع المائل نفسه.",
+            "es": "Un trapecio tiene dos lados paralelos llamados bases. La altura es la distancia perpendicular entre ellos. Gira una copia idéntica 180° y únela al original por el mismo lado inclinado.",
+            "fr": "Un trapèze a deux côtés parallèles appelés bases. La hauteur est la distance perpendiculaire qui les sépare. Faites pivoter une copie identique de 180° et assemblez-la avec l’original par le même côté incliné."
+          }
+        },
+        {
+          "t": "widget",
+          "w": "trapezoidAreaPair"
+        },
+        {
+          "t": "eq",
+          "tex": "A=\\frac{(a+b)h}{2}"
+        },
+        {
+          "t": "example",
+          "title": {
+            "en": "A trapezoid with bases 4 cm and 8 cm",
+            "ar": "شبه منحرف قاعدتاه ٤ سم و٨ سم",
+            "es": "Un trapecio de bases 4 cm y 8 cm",
+            "fr": "Un trapèze de bases 4 cm et 8 cm"
+          },
+          "steps": [
+            {
+              "en": "The height is 3 cm. The joined pieces make a parallelogram with base $4+8=12$ cm and the same height.",
+              "ar": "الارتفاع ٣ سم. بعد ضم القطعتين يتكوّن متوازي أضلاع قاعدته $4+8=12$ سم وارتفاعه ٣ سم.",
+              "es": "La altura es de 3 cm. Las dos piezas juntas forman un paralelogramo de base $4+8=12$ cm y la misma altura.",
+              "fr": "La hauteur est de 3 cm. Les deux pièces assemblées forment un parallélogramme de base $4+8=12$ cm et de même hauteur."
+            },
+            {
+              "en": "That area is $12×3=36$ cm². One trapezoid has half, so its area is 18 cm².",
+              "ar": "مساحة متوازي الأضلاع $12×3=36$ سم². مساحة شبه منحرف واحد هي النصف، أي ١٨ سم².",
+              "es": "Su área es $12×3=36$ cm². Un trapecio ocupa la mitad, es decir, 18 cm².",
+              "fr": "Son aire vaut $12×3=36$ cm². Un seul trapèze en occupe la moitié, soit 18 cm²."
+            }
+          ]
+        }
+      ]
     },
     {
       "t": "key",
@@ -545,6 +599,12 @@
           "ar": "تكبير الأطوال بمعامل $k$ يكبّر المساحة بـ $k^2$ والحجم بـ $k^3$.",
           "es": "Al multiplicar las longitudes por $k$: el área cambia por $k^2$ y el volumen por $k^3$.",
           "fr": "Longueurs multipliées par $k$ : aire par $k^2$, volume par $k^3$."
+        },
+        {
+          "en": "Trapezoid area is the average of the two parallel bases times the perpendicular height.",
+          "ar": "مساحة شبه المنحرف تساوي متوسّط طولي القاعدتين مضروبًا في الارتفاع العمودي.",
+          "es": "El área del trapecio es la media de las dos bases paralelas por la altura perpendicular.",
+          "fr": "L’aire du trapèze est la moyenne des deux bases parallèles multipliée par la hauteur perpendiculaire."
         }
       ]
     }
