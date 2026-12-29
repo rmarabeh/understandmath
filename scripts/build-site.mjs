@@ -60,7 +60,10 @@ if (process.argv.includes('--pages')) {
     '<div id="learning-paths"></div>',
     '<div id="learning-paths"></div><p><a class="chip" href="catalogue.html" data-i18n="lessons.direct">Direct lesson addresses</a></p>');
   await Promise.all([writeFile(join(out, 'index.html'), home), writeFile(join(out, 'Understand_Math.html'), home)]);
-  await Promise.all(['noto-sans-arabic.woff2', 'noto-sans-arabic-license.txt', 'favicon.png', 'share-card.png'].map(file => copyFile(join(root, file), join(out, file))));
+  await Promise.all(['noto-sans-arabic.woff2', 'noto-sans-arabic-license.txt', 'favicon.png', 'share-card.png', 'katex-license.txt'].map(file => copyFile(join(root, file), join(out, file))));
+  await mkdir(join(out, 'katex-fonts'), { recursive: true });
+  await Promise.all((await readdir(join(root, 'katex-fonts'))).map(file =>
+    copyFile(join(root, 'katex-fonts', file), join(out, 'katex-fonts', file))));
   const assets = [...new Set([...source.matchAll(/(?:src|href)="([a-z][a-z0-9-]*\.(?:js|css))"/g)].map(match => match[1]))];
   await Promise.all(assets.map(file => copyFile(join(root, file), join(out, file))));
 
