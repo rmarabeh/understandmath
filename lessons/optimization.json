@@ -52,6 +52,220 @@
       }
     },
     {
+      "t": "h",
+      "text": {
+        "en": "Which route should you take?",
+        "ar": "أيّ طريق تختار؟",
+        "es": "¿Qué ruta conviene tomar?",
+        "fr": "Quel itinéraire choisir ?"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Three roads lead to the same place. The shortest road takes 22 minutes because of traffic. Try changing what matters most.",
+        "ar": "ثلاثة طرق تؤدّي إلى المكان نفسه. أقصر طريق يستغرق ٢٢ دقيقة بسبب الازدحام. جرّب تغيير ما يهمّك.",
+        "es": "Tres rutas llevan al mismo lugar. La más corta tarda 22 minutos por el tráfico. Cambia la prioridad para comparar.",
+        "fr": "Trois routes mènent au même endroit. La plus courte prend 22 minutes à cause des bouchons. Change de priorité pour comparer."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "optimisationRoutes"
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Route",
+          "ar": "المسار",
+          "es": "Ruta",
+          "fr": "Itinéraire"
+        },
+        {
+          "en": "Distance",
+          "ar": "المسافة",
+          "es": "Distancia",
+          "fr": "Distance"
+        },
+        {
+          "en": "Time with traffic",
+          "ar": "الوقت مع الازدحام",
+          "es": "Tiempo con tráfico",
+          "fr": "Temps avec circulation"
+        },
+        {
+          "en": "Speed bumps",
+          "ar": "المطبّات",
+          "es": "Resaltos",
+          "fr": "Dos-d’âne"
+        },
+        {
+          "en": "Roundabouts",
+          "ar": "الدوّارات",
+          "es": "Rotondas",
+          "fr": "Ronds-points"
+        }
+      ],
+      "rows": [
+        [
+          {
+            "en": "A",
+            "ar": "أ",
+            "es": "A",
+            "fr": "A"
+          },
+          "5 km",
+          {
+            "en": "22 min",
+            "ar": "٢٢ د",
+            "es": "22 min",
+            "fr": "22 min"
+          },
+          "6",
+          "3"
+        ],
+        [
+          {
+            "en": "B",
+            "ar": "ب",
+            "es": "B",
+            "fr": "B"
+          },
+          "7 km",
+          {
+            "en": "14 min",
+            "ar": "١٤ د",
+            "es": "14 min",
+            "fr": "14 min"
+          },
+          "3",
+          "2"
+        ],
+        [
+          {
+            "en": "C",
+            "ar": "ج",
+            "es": "C",
+            "fr": "C"
+          },
+          "8 km",
+          {
+            "en": "17 min",
+            "ar": "١٧ د",
+            "es": "17 min",
+            "fr": "17 min"
+          },
+          "0",
+          "1"
+        ]
+      ]
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "A is shortest. B is fastest. C has the fewest bumps and roundabouts. If you must arrive within 15 minutes, only B fits. That time limit is a constraint.",
+        "ar": "أ أقصر طريق. ب أسرع طريق. ج فيه أقل عدد من المطبات والدوّارات. إذا كان عليك الوصول خلال ١٥ دقيقة، فالمسار ب وحده يحقّق الشرط.",
+        "es": "A es la más corta. B es la más rápida. C tiene menos resaltos y rotondas. Si debes llegar en 15 minutos, solo B cumple ese requisito.",
+        "fr": "A est le plus court. B est le plus rapide. C a le moins de dos-d’âne et de ronds-points. Si tu dois arriver en 15 minutes, seul B respecte cette condition."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Which restaurant should you choose?",
+        "ar": "أيّ مطعم تختار؟",
+        "es": "¿Qué restaurante conviene elegir?",
+        "fr": "Quel restaurant choisir ?"
+      }
+    },
+    {
+      "t": "widget",
+      "w": "optimisationDelivery"
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Restaurant",
+          "ar": "المطعم",
+          "es": "Restaurante",
+          "fr": "Restaurant"
+        },
+        {
+          "en": "Cuisine",
+          "ar": "نوع الطعام",
+          "es": "Cocina",
+          "fr": "Cuisine"
+        },
+        {
+          "en": "Rating / 5",
+          "ar": "التقييم من ٥",
+          "es": "Valoración / 5",
+          "fr": "Note sur 5"
+        },
+        {
+          "en": "Delivery time",
+          "ar": "وقت التوصيل",
+          "es": "Tiempo de entrega",
+          "fr": "Temps de livraison"
+        }
+      ],
+      "rows": [
+        [
+          "A",
+          {
+            "en": "Pizza",
+            "ar": "بيتزا",
+            "es": "Pizza",
+            "fr": "Pizza"
+          },
+          "4.8",
+          "40 min"
+        ],
+        [
+          "B",
+          {
+            "en": "Sandwiches",
+            "ar": "شطائر",
+            "es": "Bocadillos",
+            "fr": "Sandwichs"
+          },
+          "4.5",
+          "20 min"
+        ],
+        [
+          "C",
+          {
+            "en": "Pizza",
+            "ar": "بيتزا",
+            "es": "Pizza",
+            "fr": "Pizza"
+          },
+          "4.6",
+          "28 min"
+        ]
+      ]
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "B delivers fastest. A has the highest rating. For pizza within 30 minutes, skip A because it takes 40 minutes and B because it serves sandwiches. Only C fits both requirements.",
+        "ar": "ب يوصل أسرع. أ تقييمه أعلى. إذا أردت بيتزا خلال ٣٠ دقيقة، استبعد أ لأنه يستغرق ٤٠ دقيقة، وب لأنه يقدّم شطائر. ج وحده يحقّق الشرطين.",
+        "es": "B entrega más rápido. A tiene la mejor nota. Para pedir pizza en 30 minutos, descarta A porque tarda 40 y B porque ofrece bocadillos. Solo C cumple los dos requisitos.",
+        "fr": "B livre le plus vite. A a la meilleure note. Pour une pizza en 30 minutes, écarte A, qui prend 40 minutes, et B, qui propose des sandwichs. Seul C remplit les deux conditions."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Now find the largest garden",
+        "ar": "الآن لنبحث عن أكبر مساحة للحديقة",
+        "es": "Ahora busca el jardín más grande",
+        "fr": "Cherchons maintenant le plus grand jardin"
+      }
+    },
+    {
       "t": "model",
       "title": {
         "en": "The biggest garden",
@@ -373,203 +587,6 @@
     {
       "t": "group",
       "blocks": [
-        {
-          "t": "h",
-          "text": {
-            "en": "Navigation: the best route depends on the goal",
-            "ar": "خرائط الطريق: أفضل مسار يعتمد على هدفك",
-            "es": "Navegación: la mejor ruta depende del objetivo",
-            "fr": "Navigation : le meilleur itinéraire dépend de l’objectif"
-          }
-        },
-        {
-          "t": "p",
-          "text": {
-            "en": "Imagine three routes suggested by a navigation app such as Google Maps. These example numbers show how the choice changes with your goal.",
-            "ar": "تخيّل ثلاثة مسارات تظهر في تطبيق ملاحة مثل خرائط Google. الأرقام هنا توضيحية، وتبيّن كيف يتغيّر اختيارك عندما يتغيّر الهدف.",
-            "es": "Imagina tres rutas sugeridas por una aplicación como Google Maps. Los datos son ilustrativos y muestran cómo cambia la elección con el objetivo.",
-            "fr": "Imaginez trois itinéraires proposés par une application comme Google Maps. Ces données illustrent comment le choix change selon l’objectif."
-          }
-        },
-        {
-          "t": "table",
-          "head": [
-            {
-              "en": "Route",
-              "ar": "المسار",
-              "es": "Ruta",
-              "fr": "Itinéraire"
-            },
-            {
-              "en": "Distance",
-              "ar": "المسافة",
-              "es": "Distancia",
-              "fr": "Distance"
-            },
-            {
-              "en": "Time with traffic",
-              "ar": "الوقت مع الازدحام",
-              "es": "Tiempo con tráfico",
-              "fr": "Temps avec circulation"
-            },
-            {
-              "en": "Speed bumps",
-              "ar": "المطبّات",
-              "es": "Resaltos",
-              "fr": "Dos-d’âne"
-            },
-            {
-              "en": "Roundabouts",
-              "ar": "الدوّارات",
-              "es": "Rotondas",
-              "fr": "Ronds-points"
-            }
-          ],
-          "rows": [
-            [
-              {
-                "en": "A",
-                "ar": "أ",
-                "es": "A",
-                "fr": "A"
-              },
-              "5 km",
-              {
-                "en": "22 min",
-                "ar": "٢٢ د",
-                "es": "22 min",
-                "fr": "22 min"
-              },
-              "6",
-              "3"
-            ],
-            [
-              {
-                "en": "B",
-                "ar": "ب",
-                "es": "B",
-                "fr": "B"
-              },
-              "7 km",
-              {
-                "en": "14 min",
-                "ar": "١٤ د",
-                "es": "14 min",
-                "fr": "14 min"
-              },
-              "3",
-              "2"
-            ],
-            [
-              {
-                "en": "C",
-                "ar": "ج",
-                "es": "C",
-                "fr": "C"
-              },
-              "8 km",
-              {
-                "en": "17 min",
-                "ar": "١٧ د",
-                "es": "17 min",
-                "fr": "17 min"
-              },
-              "0",
-              "1"
-            ]
-          ]
-        },
-        {
-          "t": "p",
-          "text": {
-            "en": "Choose A to minimise distance. Choose B to minimise time: it is longer but less congested in this example. Choose C for fewer speed bumps and roundabouts. If you must arrive in at most 15 minutes, that becomes a constraint: only B qualifies.",
-            "ar": "اختر أ إذا كان هدفك أقصر مسافة. اختر ب إذا كان هدفك الوصول بأسرع وقت؛ فهو أطول، لكن ازدحامه أقل في هذا المثال. واختر ج إذا أردت مطبّات ودوّارات أقل. وإذا كان وصولك خلال ١٥ دقيقة شرطًا، يصبح الوقت قيدًا ولا يبقى سوى ب.",
-            "es": "Elige A para minimizar la distancia, B para minimizar el tiempo porque tiene menos tráfico, o C para encontrar menos resaltos y rotondas. Con un límite de 15 minutos, solo B cumple la restricción.",
-            "fr": "Choisissez A pour parcourir la plus petite distance, B pour arriver au plus vite grâce à une circulation plus fluide, ou C pour éviter le plus de dos-d’âne et de ronds-points. Avec une limite de 15 minutes, seul B respecte la contrainte."
-          }
-        },
-        {
-          "t": "h",
-          "text": {
-            "en": "Food delivery: filter first, then compare",
-            "ar": "توصيل الطعام: حدّد الشروط ثم قارن",
-            "es": "Entrega de comida: filtra y luego compara",
-            "fr": "Livraison de repas : filtrer, puis comparer"
-          }
-        },
-        {
-          "t": "table",
-          "head": [
-            {
-              "en": "Restaurant",
-              "ar": "المطعم",
-              "es": "Restaurante",
-              "fr": "Restaurant"
-            },
-            {
-              "en": "Cuisine",
-              "ar": "نوع الطعام",
-              "es": "Cocina",
-              "fr": "Cuisine"
-            },
-            {
-              "en": "Rating / 5",
-              "ar": "التقييم من ٥",
-              "es": "Valoración / 5",
-              "fr": "Note sur 5"
-            },
-            {
-              "en": "Delivery time",
-              "ar": "وقت التوصيل",
-              "es": "Tiempo de entrega",
-              "fr": "Temps de livraison"
-            }
-          ],
-          "rows": [
-            [
-              "A",
-              {
-                "en": "Pizza",
-                "ar": "بيتزا",
-                "es": "Pizza",
-                "fr": "Pizza"
-              },
-              "4.8",
-              "40 min"
-            ],
-            [
-              "B",
-              {
-                "en": "Sandwiches",
-                "ar": "شطائر",
-                "es": "Bocadillos",
-                "fr": "Sandwichs"
-              },
-              "4.5",
-              "20 min"
-            ],
-            [
-              "C",
-              {
-                "en": "Pizza",
-                "ar": "بيتزا",
-                "es": "Pizza",
-                "fr": "Pizza"
-              },
-              "4.6",
-              "28 min"
-            ]
-          ]
-        },
-        {
-          "t": "p",
-          "text": {
-            "en": "If speed matters most, B wins. If rating matters most, A wins. Ordering pizza within 30 minutes sets two constraints. A is too slow and B serves the wrong cuisine, so C is the feasible option. You can use the same procedure with a budget including delivery fees.",
-            "ar": "إذا كانت الأولوية للسرعة، فالمطعم ب هو الأسرع. وإذا كانت الأولوية للتقييم، فالمطعم أ هو الأعلى تقييمًا. أمّا إذا أردت بيتزا خلال ٣٠ دقيقة، فقد وضعت شرطين: أ يتأخر، وب يقدّم نوعًا آخر، لذا يبقى ج. ويمكنك تطبيق الفكرة نفسها مع ميزانية تشمل رسوم التوصيل.",
-            "es": "Si prima la rapidez, gana B. Si prima la valoración, gana A. Pedir pizza en menos de 30 minutos impone dos restricciones: A tarda demasiado y B sirve otro tipo de comida, así que queda C. También puedes aplicar un presupuesto que incluya la entrega.",
-            "fr": "Si la rapidité compte le plus, B l’emporte. Si la note prime, c’est A. Commander une pizza en 30 minutes impose deux contraintes : A est trop lent et B propose un autre type de repas. Il reste C. La même méthode s’applique à un budget avec frais de livraison."
-          }
-        },
         {
           "t": "h",
           "text": {

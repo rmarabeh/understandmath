@@ -28,7 +28,7 @@ function registerExample(name, title, prompt, config) {
   const result = '<div class="steps" aria-live="polite" data-example-result></div>';
   WIDGETS[name] = {
     title: name + '.title', predict: name + '.predict', defaults: config.defaults,
-    build: st => `${diagram}${config.controls(st)}${result}`,
+    build: st => `${config.intro?.() ?? ""}${diagram}${config.controls(st)}${result}`,
     act: config.act,
     draw(el, st) {
       const { picture, explanation } = config.draw(el, st);
@@ -860,3 +860,89 @@ registerExample('fractionalDerivativeOrders',
     };
   }
 });
+
+function registerOptimisationChoice(name, title, prompt, photo, choices, drawPicture) {
+  registerExample(name, title, prompt, {
+    defaults: { goal: 0 }, height: 246,
+    intro() {
+      const root = document.querySelector('meta[name="um-site-root"]')?.content ?? '';
+      return '<img class="optimisation-photo" src="' + esc(root + photo.file) + '" alt="' + esc(L(photo.alt)) +
+        '" width="960" height="300" loading="lazy">';
+    },
+    controls: st => exampleChoices('goal', choices.map(({ label }, i) => [i, L(label)]), st.goal),
+    act(action, value, st) {
+      if (action === 'goal') st.goal = Number(value);
+    },
+    draw(el, st) {
+      setSeg(el, 'goal', st.goal);
+      const { winner, reason } = choices[st.goal];
+      return { picture: drawPicture(winner), explanation: L(reason) };
+    }
+  });
+}
+
+const optimisationLetters = [T('A', 'أ', 'A', 'A'), T('B', 'ب', 'B', 'B'), T('C', 'ج', 'C', 'C')];
+const optimisationChoice = (label, winner, reason) => ({ label, winner, reason });
+registerOptimisationChoice('optimisationRoutes',
+  T('Compare three routes', 'قارن ثلاثة طرق', 'Compara tres rutas', 'Comparer trois itinéraires'),
+  T('Choose a goal and watch the map highlight a route.', 'اختر هدفًا وشاهد المسار المناسب على الخريطة.',
+    'Elige un objetivo y observa qué ruta se destaca.', 'Choisis un objectif et observe l’itinéraire mis en évidence.'),
+  { file: 'optimisation-roads.webp', alt: T('Aerial view of roads through a town', 'صورة جوية لطرق تمرّ عبر بلدة', 'Vista aérea de las calles de un pueblo', 'Vue aérienne des routes d’une ville') }, [
+    optimisationChoice(T('Shortest', 'أقصر مسافة', 'Menor distancia', 'Le plus court'), 0,
+      T('A is shortest at 5 km. Traffic makes it take 22 minutes.', 'أ أقصر طريق، ٥ كم. بسبب الازدحام يستغرق ٢٢ دقيقة.',
+        'A es la más corta, con 5 km. Por el tráfico tarda 22 minutos.', 'A est le plus court, avec 5 km. Les bouchons portent le trajet à 22 minutes.')),
+    optimisationChoice(T('Fastest', 'أسرع وصول', 'Menor tiempo', 'Le plus rapide'), 1,
+      T('B is fastest at 14 minutes, even though it is 7 km long.', 'ب أسرع طريق، ١٤ دقيقة، رغم أن طوله ٧ كم.',
+        'B es la más rápida, con 14 minutos, aunque mide 7 km.', 'B est le plus rapide, avec 14 minutes, même s’il fait 7 km.')),
+    optimisationChoice(T('Fewer obstacles', 'مطبات ودوّارات أقل', 'Menos obstáculos', 'Moins d’obstacles'), 2,
+      T('C has no speed bumps and only one roundabout.', 'ج بلا مطبات وفيه دوّار واحد فقط.',
+        'C no tiene resaltos y solo tiene una rotonda.', 'C n’a aucun dos-d’âne et un seul rond-point.')),
+    optimisationChoice(T('Within 15 min', 'خلال ١٥ دقيقة', 'En 15 min', 'En 15 min'), 1,
+      T('Only B takes 15 minutes or less.', 'المسار ب وحده يستغرق ١٥ دقيقة أو أقل.',
+        'Solo B tarda 15 minutos o menos.', 'Seul B prend 15 minutes ou moins.'))
+  ], winner => {
+    const routes = [
+      ['M78 125 H562', 320, 125],
+      ['M78 125 L151 56 H487 L562 125', 320, 56],
+      ['M78 125 L141 198 H498 L562 125', 320, 198]
+    ];
+    const streetMap = `<rect x="16" y="16" width="608" height="218" rx="16" fill="var(--soft)" stroke="var(--line)"/>
+      <path d="M194 17 C128 74 240 104 194 155 S145 206 164 233" fill="none" stroke="#38bdf8" stroke-width="18" opacity=".32"/>
+      <path d="M225 27 H303 V48 H225 Z M428 146 H485 V188 H428 Z M65 155 H116 V187 H65 Z" fill="#10b981" opacity=".22"/>
+      <path d="M26 89 H612 M26 161 H611 M124 24 V223 M256 59 V224 M340 24 V224 M442 23 V220 M536 24 V222
+        M290 22 L360 91 L416 130 L507 219 M28 206 L86 168 L151 112 L220 65" fill="none" stroke="var(--muted)" stroke-width="3" opacity=".23"/>
+      <path d="M263 94 H332 V119 H263 Z M350 94 H435 V119 H350 Z M351 132 H408 V156 H351 Z M450 27 H517 V50 H450 Z M547 166 H608 V214 H547 Z" fill="var(--muted)" opacity=".12"/>`;
+    return streetMap + routes.map(([path], i) => examplePath(path, i === winner ? exampleBlue : 'var(--muted)',
+      i === winner ? 'style="stroke-width:9"' : 'stroke-dasharray="8 7"')).join('') +
+      routes.map(([, x, y], i) => exampleDot(x, y, i === winner ? exampleBlue : 'var(--muted)', 19) +
+        exampleLabel(x, y + 7, L(optimisationLetters[i]), 21, 'var(--card)')).join('') +
+      exampleDot(78, 125, exampleInk) + exampleDot(562, 125, exampleInk) +
+      exampleLabel(78, 104, exampleCopy('Start', 'البداية', 'Salida', 'Départ'), 19) +
+      exampleLabel(562, 104, exampleCopy('Arrival', 'الوصول', 'Llegada', 'Arrivée'), 19);
+  });
+
+registerOptimisationChoice('optimisationDelivery',
+  T('Compare three restaurants', 'قارن ثلاثة مطاعم', 'Compara tres restaurantes', 'Comparer trois restaurants'),
+  T('Choose what matters and see which restaurant fits.', 'اختر ما يهمّك وشاهد أي مطعم يناسبك.',
+    'Elige qué importa y observa qué restaurante encaja.', 'Choisis ta priorité et vois quel restaurant convient.'),
+  { file: 'optimisation-food.webp', alt: T('Takeaway pizza and a sandwich', 'بيتزا وشطيرة في عبوات التوصيل', 'Pizza y sándwich para llevar', 'Pizza et sandwich à emporter') }, [
+    optimisationChoice(T('Fastest', 'أسرع توصيل', 'Más rápido', 'Le plus rapide'), 1,
+      T('B delivers in 20 minutes.', 'ب يوصل خلال ٢٠ دقيقة.', 'B entrega en 20 minutos.', 'B livre en 20 minutes.')),
+    optimisationChoice(T('Highest rating', 'أعلى تقييم', 'Mejor nota', 'Meilleure note'), 0,
+      T('A has the highest rating, 4.8 out of 5.', 'أ تقييمه الأعلى، ٤٫٨ من ٥.', 'A tiene la mejor nota, 4,8 sobre 5.', 'A a la meilleure note, 4,8 sur 5.')),
+    optimisationChoice(T('Pizza within 30 min', 'بيتزا خلال ٣٠ دقيقة', 'Pizza en 30 min', 'Pizza en 30 min'), 2,
+      T('C delivers pizza in 28 minutes. A takes too long and B serves sandwiches.',
+        'ج يوصل البيتزا خلال ٢٨ دقيقة. أ يحتاج وقتًا أطول، وب يقدّم شطائر.',
+        'C entrega pizza en 28 minutos. A tarda demasiado y B sirve bocadillos.',
+        'C livre une pizza en 28 minutes. A prend trop de temps et B propose des sandwichs.'))
+  ], winner => [
+    ['🍕', 40, 4.8], ['🥪', 20, 4.5], ['🍕', 28, 4.6]
+  ].map(([food, minutes, rating], i) => {
+    const x = 112 + i * 208;
+    return exampleBox(x - 91, 22, 182, 194, i === winner ? 'var(--soft)' : 'var(--card)',
+      i === winner ? 'rx="14" stroke="var(--primary-text)" stroke-width="4"' : 'rx="14" stroke="var(--line)"') +
+      exampleLabel(x, 55, L(optimisationLetters[i]), 24) +
+      exampleLabel(x, 115, food, 49) +
+      exampleLabel(x, 156, exampleCopy(minutes + ' min', minutes + ' دقيقة', minutes + ' min', minutes + ' min'), 23) +
+      exampleLabel(x, 190, '★ ' + rating.toLocaleString(language), 23);
+  }).join(''));
