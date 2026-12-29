@@ -1,10 +1,12 @@
 # Understand Math · افهم الرياضيات · Entiende las Matemáticas · Comprendre les Mathématiques
 
-An interactive mathematics site with 104 lessons in English, Arabic, Spanish and French. Open `Understand_Math.html` with its sibling JavaScript and CSS files to use the site locally. The interactive site works without a server. Browser storage keeps quiz results, completed lessons, and written responses on the current device.
+An interactive mathematics site with 104 lessons in English, Arabic, Spanish and French. Open `Understand_Math.html` with its sibling JavaScript and CSS files to use the site locally. The interactive site works without a server. Browser storage keeps completed lessons and settings on the current device.
 
 ## Edit a lesson
 
 Each file in `lessons/` holds one lesson. Edit the `en`, `ar`, `es` and `fr` versions together. The build stops if one is missing. The `blocks` list controls what students see and in what order. In text, use dollar signs around mathematics, `[[a|b]]` for a fraction within mathematics, and paired asterisks for bold. Keep source references in the lesson file. The site collects them in one references catalogue.
+
+Lesson and topic pages explain the concept and leave out questions, worked examples and common mistakes. Those blocks stay in the lesson files. To show them again, set `SHOW_QUESTIONS`, `SHOW_WORKED_EXAMPLES` or `SHOW_MISTAKES` to `true` in `Understand_Math.html`. The first section of a lesson is open. Each later heading, example and application is a title that opens when pressed. Add `"explains": true` to an example that the explanation needs, and it is always listed. Add `"ofExample": true` to a paragraph or table that only makes sense with the example above it.
 
 For a new lesson, add its slug to `lessons/order.json`. Give it a level and topic and list any prerequisites by their lesson slugs. Run `npm run build` and commit the updated `lesson-data.js` bundle with the edited lesson files. The bundle lets the interactive site open from disk.
 
@@ -33,7 +35,7 @@ Run `npm run build` and publish the contents of `dist/` on a static host. The bu
 
 ## Checks
 
-Run `npm ci`, then `npx playwright install chromium` and `npm test`. The suite checks the generated lesson bundle, renders every lesson at desktop and phone widths in all four languages, validates answer records and internal lesson links, and exercises progress, quiz feedback and direct pages in Chromium.
+Run `npm ci`, then `npx playwright install chromium` and `npm test`. The suite checks the generated lesson bundle, renders every lesson at desktop and phone widths in all four languages, validates answer records and internal lesson links, and exercises progress, opening titles and direct pages in Chromium.
 
 Run `npm run check:links` with curl installed to check external URLs. A timeout, login challenge or rate-limit response needs a follow-up check.
 
