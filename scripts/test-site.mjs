@@ -129,6 +129,12 @@ try {
           if (shown !== kept) errors.push(`${lesson.slug}: ${shown} examples shown, expected ${kept}`);
           if (article.querySelectorAll('h3, h2').length !== [...article.querySelectorAll('h3, h2')].filter(title => title.textContent.trim()).length)
             errors.push(`${lesson.slug}: empty title`);
+          // The words come first: a drawing often gives away the answer to the situation it illustrates.
+          const { intro, ideas } = lessonLayout(lesson);
+          for (const { body } of [intro, ...ideas].filter(item => item?.body)) {
+            const pictureFirst = ['visual', 'widget', 'practical', 'lab'].includes(body[0].b.t);
+            if (pictureFirst && (body[0].b.t === 'visual' || body.some(({ b }) => b.t === 'model'))) errors.push(`${lesson.slug}: a drawing comes before its text`);
+          }
           if (document.documentElement.scrollWidth > innerWidth + 1) errors.push(`${lesson.slug}: overflow with closed rows`);
           openRows();
           const firstSection = article.querySelector('h2');
@@ -287,7 +293,7 @@ try {
       await page.locator('#results [data-hit]').filter({ hasText: resultName }).click();
       await page.waitForURL(url => url.hash === '#lesson/circles');
       assert.equal(await page.locator('#lessontitle').innerText(), heading);
-      assert.equal(await page.locator('.lesson-opening > [data-widget=discoverPi]').count(), 1);
+      assert.equal(await page.locator('article.lesson > [data-widget=discoverPi]').count(), 1);
       assert.equal(await page.locator('article.lesson-featured').count(), 0);
       await page.locator('[data-widget=discoverPi] [data-act=reveal]').click();
       assert.match(await page.locator('[data-widget=discoverPi]').innerText(), /3\.14159265/);
