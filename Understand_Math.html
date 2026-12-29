@@ -2640,7 +2640,8 @@ function quizHTML(b, key) {
 const SHOW_QUESTIONS = false;
 const SHOW_WORKED_EXAMPLES = false;
 const SHOW_MISTAKES = false;
-/** An example marked "explains" in its lesson file carries part of the explanation, so it is always shown. */
+/** An example marked "explains" in its lesson file carries part of the explanation, so it is always shown.
+ *  "section" keeps it inside the section it belongs to. */
 const isHidden = b => b.t === 'example' && !b.explains && !SHOW_WORKED_EXAMPLES || b.t === 'mistake' && !SHOW_MISTAKES || isQuestion(b) && !SHOW_QUESTIONS;
 const isQuestion = b => b.t === 'mcq' || b.t === 'num';
 
@@ -2684,7 +2685,7 @@ function lessonLayout(ls, skip) {
     else if (b.t === 'summary') summary.push(part);
     else if (b.t === 'h') { sections.push({ heading: b, key: part.key, body: [] }); host = null; }
     else if (b.t === 'example' && first && !b.explains && isHidden(b)) host = null;   // its picture opens the section
-    else if (b.t === 'example' || b.t === 'practical' && practicalTitle(b.id)) addRow(examples);
+    else if (b.t === 'example' && b.explains !== 'section' || b.t === 'practical' && practicalTitle(b.id)) addRow(examples);
     else if (b.t === 'proof' || b.t === 'deeper') addRow(ideas);
     else if (b.t === 'mistake' || b.t === 'apply' || b.t === 'history' && !(section.heading && first)) addRow(notes);
     else if (host && (b.t === 'visual' || b.ofExample)) host.after.push(part);
@@ -2717,12 +2718,12 @@ function lessonBodyHTML(ls, skip) {
   const placed = ls.blocks.some(b => b.t === 'concept' || b.t === 'deeper' && b.blocks.some(part => part.t === 'concept'));
   const activity = placed ? '' : conceptActivityHTML(ls.slug);
   const groups = [
+    [studyText('Examples', 'أمثلة', 'Ejemplos', 'Exemples'), examples.map(rowHTML).join('')],
+    [t('ls.apply'), uses],
     [studyText('More about the idea', 'المزيد عن الفكرة', 'Más sobre la idea', 'Pour aller plus loin'),
       (activity && lessonRow(ls.slug + ':concept', '', '', studyText('Try it yourself', 'جرّب بنفسك', 'Pruébalo', 'À vous d’essayer'), activity)) +
       ideas.map(item => item.body ? lessonRow(item.key, '', '', L(item.heading.text), html(item.body)) : rowHTML(item)).join('') +
-      (SHOW_MISTAKES ? noteRow('mistake', t('ls.mistake')) : '') + noteRow('history', t('ls.history'))],
-    [studyText('Examples', 'أمثلة', 'Ejemplos', 'Exemples'), examples.map(rowHTML).join('')],
-    [t('ls.apply'), uses]
+      (SHOW_MISTAKES ? noteRow('mistake', t('ls.mistake')) : '') + noteRow('history', t('ls.history'))]
   ].filter(([, rows]) => rows);
   const hint = `<p class="tag">${esc(studyText('Press a title to open it.', 'اضغط على أي عنوان لعرض محتواه.', 'Pulsa un título para abrirlo.', 'Appuyez sur un titre pour l’ouvrir.'))}</p>`;
   return (intro?.heading ? blockHTML(intro.heading) : '') + html(intro?.body) +
