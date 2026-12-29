@@ -49,14 +49,10 @@ The suggestion box sends feedback directly to the configured inbox through Googl
 
 The shared count measures visits, typically one per tab session. Feedback is sent as plain text with an optional reply-to address. The script caps submissions at 30 emails per UTC day.
 
-## Latest updates and newsletter
+## Newsletter
 
-The home page lists the five newest entries in `site-updates.js`. Add an entry at the top, in every language, when something new is published.
+The home page can show a sign-up box for news about the site. An email service such as [Brevo](https://www.brevo.com/) hosts the form, stores the addresses and sends the messages. The box stays hidden until a form is connected:
 
-Visitors can leave an email address in the box beside the list. [Netlify Forms](https://docs.netlify.com/manage/forms/setup/) collects the addresses. The box stays hidden until this is switched on:
-
-1. In the Netlify project, open **Forms** and select **Enable form detection**.
-2. Deploy the site again.
-3. Subscribe with your own address and confirm that it appears under **Forms → newsletter**.
-
-The site only collects addresses. To send a newsletter, select **Download as CSV** and import the list into an email service. Delete an address from the list when its owner asks.
+1. In the email service, create a sign-up form for a language and turn on double confirmation.
+2. Paste the form's address into that language's entry in `newsletter.js`.
+3. Publish the site, subscribe with your own address, and send yourself a test message.
