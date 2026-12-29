@@ -31,6 +31,8 @@ The catalogue labels lessons with a short structure so a teacher can identify th
 
 Run `npm run build` and publish the contents of `dist/` on a static host. The build includes the original entry point plus `index.html`, a lesson index, and full lesson pages at `en/lessons/<slug>.html`, `ar/lessons/<slug>.html`, `es/lessons/<slug>.html` and `fr/lessons/<slug>.html`. Each page has its own title and an introduction readable without JavaScript. Set `SITE_URL` to the public base URL when building the sitemap and absolute sharing image URLs.
 
+Cloudflare Workers publishes the site with `npm run build` followed by `npx wrangler deploy`. `wrangler.jsonc` tells it to serve `dist/`. The `name` in that file must match the Worker's name in the Cloudflare dashboard.
+
 ## Checks
 
 Run `npm ci`, then `npx playwright install chromium` and `npm test`. The suite checks the generated lesson bundle, renders every lesson at desktop and phone widths in all four languages, validates answer records and internal lesson links, and exercises progress, quiz feedback and direct pages in Chromium.
