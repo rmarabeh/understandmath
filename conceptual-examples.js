@@ -823,3 +823,40 @@ registerExample('rectangleProportion',
     return { picture, explanation: `${dimensions} · ${measures} · ${rule}` };
   }
 });
+
+const fractionalOrderCurves = {
+  zero: { value: t => t, formula: 'y=t' },
+  half: { value: t => 2 * Math.sqrt(t / Math.PI), formula: String.raw`y=\frac{2\sqrt{t}}{\sqrt{\pi}}` },
+  one: { value: () => 1, formula: 'y=1' }
+};
+registerExample('fractionalDerivativeOrders',
+  T('Compare three orders of differentiation', 'قارن ثلاث رتب للاشتقاق', 'Compara tres órdenes de derivación', 'Comparer trois ordres de dérivation'),
+  T('Select an order, then move the time slider to follow its curve.',
+    'اختر رتبةً، ثم حرّك شريط الزمن لتتتبّع منحناها.',
+    'Elige un orden y mueve el control de tiempo para recorrer su curva.',
+    'Choisissez un ordre, puis déplacez le curseur de temps pour suivre sa courbe.'), {
+  defaults: { order: 'half', time: 1 }, height: 312,
+  controls: st => exampleChoices('order', [
+    ['zero', exampleCopy('Order 0', 'الرتبة ٠', 'Orden 0', 'Ordre 0')],
+    ['half', exampleCopy('Order ½', 'الرتبة ½', 'Orden ½', 'Ordre ½')],
+    ['one', exampleCopy('Order 1', 'الرتبة ١', 'Orden 1', 'Ordre 1')]
+  ], st.order) + exampleSlider(st, 'time', exampleCopy('Time', 'الزمن', 'Tiempo', 'Temps'), 0.25, 4, 0.25),
+  act(action, value, st) {
+    if (action === "order") st.order = value;
+  },
+  draw(el, { order, time }) {
+    setSeg(el, 'order', order);
+    setOut(el, 'time', fmt(time));
+    const { X, Y, s, curve } = plotFrame([0, 4], [0, 4]);
+    const active = fractionalOrderCurves[order];
+    const result = active.value(time);
+    const background = Object.values(fractionalOrderCurves).filter(item => item !== active)
+      .map(item => examplePath(curve(item.value, 80), exampleInk, 'stroke-dasharray="6 6" opacity=".35"')).join('');
+    return {
+      picture: s + background + examplePath(curve(active.value, 80), exampleBlue) +
+        examplePath(`M${X(time)} ${Y(0)} V${Y(result)} H${X(0)}`, exampleGreen, 'stroke-dasharray="4 4"') +
+        exampleDot(X(time), Y(result), exampleBlue) + exampleLabel(328, 306, 't') + exampleLabel(26, 22, 'y'),
+      explanation: `$${active.formula}$ · $t=${time}$ · $y${result === Number(result.toFixed(3)) ? "=" : "≈"}${Number(result.toFixed(3))}$`
+    };
+  }
+});
