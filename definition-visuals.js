@@ -39,7 +39,7 @@ const DEFINITION_VISUALS = (() => {
       arrow(322, 60, 240, 60) + arrow(198, 60, 128, 60) + tx(281, 48, '× 10') + tx(163, 48, '× 10') +
       tx(69, 132, w('hundreds', 'مئات', 'centenas', 'centaines')) + tx(218, 132, w('tens', 'عشرات', 'decenas', 'dizaines')) + tx(341, 132, w('ones', 'آحاد', 'unidades', 'unités')) +
       tx(69, 156, '100') + tx(218, 156, '10') + tx(341, 156, '1')],
-    'estimation': () => { const [X, s] = nl(40, 50, 66, 5); return [106, s + hop(X(48), X(50), 60, 16, G) + dot(X(48), 66, I) + dot(X(50), 66, G) + tx(X(48) - 8, 50, '48', 17, ink, 'end') + tx(200, 24, '48 ≈ 50', 20)]; },
+    'estimation': () => { const [X, s] = nl(990, 1000, 66, 5); return [106, s + hop(X(997), X(1000), 60, 16, G) + dot(X(997), 66, I) + dot(X(1000), 66, G) + tx(X(997) - 8, 50, '997', 17, ink, 'end') + tx(200, 24, '997 ≈ 1000', 20)]; },
     'odd-even': () => [126, dots(60, 26, 2, 3, 32) + dots(250, 26, 2, 3, 32) + dot(346, 42, R) + tx(92, 94, '6 = 3 + 3') + tx(298, 94, '7 = 3 + 3 + 1') +
       tx(92, 118, w('even', 'زوجي', 'par', 'pair')) + tx(298, 118, w('odd', 'فردي', 'impar', 'impair'))],
     'multiplication-division': () => [140, range(3, i => box(26 + i * 122, 12, 104, 64, soft, G, 14) + dots(63 + i * 122, 29, 2, 2, 30, I, 8)) +
