@@ -3133,6 +3133,8 @@ function visualSVG(b, prog = 1) {
     case 'metro-stations': return vMetroStations(P);
     case 'sequence': return vSequence(b, P);
     case 'slope': return vSlope(b, P);
+    case 'pool-steps': return vPoolSteps(P);
+    case 'pool-intercepts': return vPoolIntercepts();
     case 'array': return vArray(b, P);
     case 'pythag': return vPythag(b, P);
     case 'anglesum': return vAngleSum(b, P);
@@ -3328,37 +3330,6 @@ function vGrowingRectangle({ labels: q }) {
     `<rect x="${x + w}" y="${y - dw}" width="${dl}" height="${dw}" fill="none" stroke="var(--muted)" stroke-dasharray="4 4"/>` +
     svgLabel(x + w / 2, y + h + 26, q.l, VCOL[0], 17) + svgLabel(x - 36, y + h / 2 + 6, q.w, VCOL[0], 17) +
     svgLabel(x + w + dl + 62, y + h / 2 + 6, q.a, VCOL[1], 17) + svgLabel(x + w / 2, y - dw - 9, q.b, VCOL[2], 17) };
-}
-
-/* Plot a line and two repeated steps from three points on it. */
-function vSlope(b, P) {
-  const { X, Y, s } = plotFrame([-1, 7], [0, 10], { xstep: 1, ystep: 1 });
-  const [first, , last] = b.points;
-  const dx = last[0] - first[0], dy = last[1] - first[1];
-  const color = 'var(--primary-text)';
-  const steps = vPhase(P, .3, .85);
-  const signed = n => n > 0 ? '+' + n : n < 0 ? '−' + Math.abs(n) : '0';
-  const stepStroke = 'fill="none" stroke="var(--predict-ink)" stroke-width="3" stroke-dasharray="8 5"';
-  let svg = s + vText(625, 274, 'x') + vText(36, 18, 'y');
-  svg += `<path d="M${X(first[0] - dx * .08)} ${Y(first[1] - dy * .08)} L${X(last[0] + dx * .08)} ${Y(last[1] + dy * .08)}"
-    fill="none" stroke="${color}" stroke-width="3"/>`;
-  b.points.slice(1).forEach(([x2, y2], i) => {
-    const [x1, y1] = b.points[i];
-    const X1 = X(x1), X2 = X(x2), Y1 = Y(y1), Y2 = Y(y2);
-    const opacity = `opacity="${steps}"`;
-    svg += `<g ${opacity}><path d="M${X1} ${Y1} H${X2} V${Y2}" ${stepStroke}/>` +
-      vText(X1 === X2 ? X1 - 12 : (X1 + X2) / 2, Y1 + 22, `Δx = ${signed(x2 - x1)}`,
-        'var(--ink)', 17, X1 === X2 ? 'end' : 'middle') +
-      vText(X2 + 12, Y1 === Y2 ? Y2 + 22 : (Y1 + Y2) / 2, `Δy = ${signed(y2 - y1)}`, 'var(--ink)', 17, 'start') +
-      '</g>';
-  });
-  b.points.forEach(([x, y], i) => {
-    const labelBelow = dx > 0 && dy < 0;
-    svg += `<circle cx="${X(x)}" cy="${Y(y)}" r="5" fill="${color}"/>` +
-      vText(X(x) - (dx === 0 ? 12 : 0), Y(y) + (labelBelow && i === 0 ? 18 : -11),
-        `(${x}, ${y})`, color, 16, dx === 0 ? 'end' : 'middle');
-  });
-  return { h: 292, svg };
 }
 
 /* Show the values at integer term indices, revealing one term at a time. */
@@ -4651,6 +4622,7 @@ function init() {
 <script src="worked-example-visuals.js"></script>
 <script src="conceptual-examples.js"></script>
 <script src="number-activities.js"></script>
+<script src="linear-functions.js"></script>
 <script src="math-shorts.js"></script>
 <script>init(); initSiteServices();</script>
 </body>

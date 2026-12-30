@@ -252,6 +252,24 @@ try {
   for (let i = 0; i < 4; i++) await walk.locator('[data-v="1"]').click();
   assert.deepEqual(await walk.locator('[data-res] > div').allTextContents(), ['3 + 4 = 7', '3 − (−4) = 7']);
 
+  // A pool guess is checked after 3 hours, the stairs follow the slope, and a line's steps are counted one by one.
+  await page.goto(`${origin}/Understand_Math.html?lang=ar#lesson/linear-functions`);
+  await openRows();
+  const pool = page.locator('[data-widget=poolGuess]'), stairs = page.locator('[data-widget=slopeStairs]');
+  assert.equal(await pool.locator('[data-act=hour]').isDisabled(), true);
+  await pool.locator('[data-act=guess][data-v="1500"]').click();
+  for (let hour = 0; hour < 3; hour++) await pool.locator('[data-act=hour]').click();
+  assert.equal(await pool.locator('[data-example-result] annotation').first().textContent(), '2000 + 500 + 500 + 500 = 3500');
+  assert.match(await pool.locator('[data-example-result]').textContent(), /١٥٠٠ هي الزيادة فقط/);
+  await pool.locator('[data-act=guess][data-v="3500"]').click();
+  assert.match(await pool.locator('[data-example-result]').textContent(), /توقّعك صحيح/);
+  for (const [rise, word] of [[3, 'متزايد'], [0, 'مستوية'], [-2, 'متناقص']]) {
+    await stairs.locator('input').fill(String(rise));
+    assert.ok((await stairs.locator('[data-example-result]').textContent()).includes(word), `Slope ${rise}`);
+  }
+  assert.deepEqual(await page.evaluate(() => [[[0, 1], [3, 5], [6, 9]], [[0, 9], [3, 5], [6, 1]], [[0, 4], [3, 4], [6, 4]], [[2, 1], [2, 5], [2, 9]]].map(points =>
+    vSlope({ points }, 1).svg.split('rotate(').length - 1)), [14, 14, 6, 8]);
+
   // Every translated string needs all four languages, and the interface keys must match.
   await page.goto(`${origin}/Understand_Math.html?lang=es#home`);
   assert.deepEqual(await page.evaluate(() => {
