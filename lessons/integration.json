@@ -44,67 +44,128 @@
     {
       "t": "h",
       "text": {
-        "en": "Start with a real situation",
-        "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real",
-        "fr": "Partir d’une situation réelle"
+        "en": "Slice it into rectangles",
+        "ar": "قسّمها إلى مستطيلات",
+        "es": "Divídela en rectángulos",
+        "fr": "Découpez-la en rectangles"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "A flower bed is 2 m wide. Its top edge is a curve: 1 m high after 1 metre, and 4 m high after 2 metres. What is its area? We have no simple formula for a curved shape, but we do know the area of a rectangle: **width × height**.",
+        "ar": "حوض زهور عرضه ٢ م، وحافته العليا منحنية: ارتفاعها ١ م بعد متر واحد، و٤ م بعد مترين. ما مساحته؟ ليس لدينا قانون بسيط لشكل حافته منحنية، لكننا نعرف مساحة المستطيل: **العرض × الارتفاع**.",
+        "es": "Un jardín de flores mide 2 m de ancho. Su borde superior es una curva: tiene 1 m de altura al cabo de 1 metro y 4 m al cabo de 2 metros. ¿Cuál es su área? No hay una fórmula sencilla para una figura curva, pero sí conocemos el área de un rectángulo: **ancho × altura**.",
+        "fr": "Un parterre de fleurs mesure 2 m de large. Son bord supérieur est une courbe : 1 m de haut après 1 mètre, et 4 m après 2 mètres. Quelle est son aire ? Il n’y a pas de formule simple pour une forme courbe, mais on connaît l’aire d’un rectangle : **largeur × hauteur**."
+      }
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "**2 rectangles**, each 1 m wide, with heights 1 m and 4 m: $1×1+1×4=5$ m². This is too much, because the rectangles stick out above the curve.",
+          "ar": "**مستطيلان** عرض كل منهما ١ م، وارتفاعهما ١ م و٤ م: $1×1+1×4=5$ م². هذا أكبر من المساحة، لأن المستطيلين يخرجان فوق المنحنى.",
+          "es": "**2 rectángulos** de 1 m de ancho, con alturas de 1 m y 4 m: $1×1+1×4=5$ m². Es demasiado, porque los rectángulos sobresalen por encima de la curva.",
+          "fr": "**2 rectangles** de 1 m de large, hauts de 1 m et 4 m : $1×1+1×4=5$ m². C’est trop, car les rectangles dépassent au-dessus de la courbe."
+        },
+        {
+          "en": "**4 rectangles**, each half a metre wide: the total is 3.75 m². Less sticks out.",
+          "ar": "**٤ مستطيلات** عرض كل منها نصف متر: المجموع ٣٫٧٥ م². الجزء الزائد أصغر.",
+          "es": "**4 rectángulos** de medio metro de ancho: el total es 3.75 m². Sobresale menos.",
+          "fr": "**4 rectangles** d’un demi-mètre de large : le total est 3.75 m². Il dépasse moins."
+        },
+        {
+          "en": "**16 rectangles**: the total is about 2.84 m². Almost nothing sticks out.",
+          "ar": "**١٦ مستطيلاً**: المجموع نحو ٢٫٨٤ م². لا يكاد يزيد شيء.",
+          "es": "**16 rectángulos**: el total es unos 2.84 m². Casi no sobresale nada.",
+          "fr": "**16 rectangles** : le total est d’environ 2.84 m². Presque rien ne dépasse."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "area-rectangles",
+      "still": true,
+      "items": [
+        {
+          "n": 2,
+          "label": {
+            "en": "2 rectangles: 5 m²",
+            "ar": "مستطيلان: ٥ م²",
+            "es": "2 rectángulos: 5 m²",
+            "fr": "2 rectangles : 5 m²"
+          }
+        },
+        {
+          "n": 4,
+          "label": {
+            "en": "4 rectangles: 3.75 m²",
+            "ar": "٤ مستطيلات: ٣٫٧٥ م²",
+            "es": "4 rectángulos: 3.75 m²",
+            "fr": "4 rectangles : 3.75 m²"
+          }
+        },
+        {
+          "n": 16,
+          "label": {
+            "en": "16 rectangles: 2.84 m²",
+            "ar": "١٦ مستطيلاً: ٢٫٨٤ م²",
+            "es": "16 rectángulos: 2.84 m²",
+            "fr": "16 rectangles : 2.84 m²"
+          }
+        }
+      ],
+      "caption": {
+        "en": "The same flower bed three times. The thinner the rectangles, the closer their total is to the real area.",
+        "ar": "حوض الزهور نفسه ثلاث مرات. كلما صارت المستطيلات أرفع اقترب مجموعها من المساحة الحقيقية.",
+        "es": "El mismo jardín tres veces. Cuanto más finos son los rectángulos, más se acerca su total al área real.",
+        "fr": "Le même parterre trois fois. Plus les rectangles sont fins, plus leur total est proche de l’aire réelle."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Now try it yourself. Move the slider to use more rectangles, and watch the total get closer to one value: about 2.67 m². That value is the area, and we call it the **integral**.",
+        "ar": "جرّب بنفسك. حرّك المؤشر لتزيد عدد المستطيلات، وراقب المجموع وهو يقترب من قيمة واحدة: نحو ٢٫٦٧ م². هذه القيمة هي المساحة، ونسمّيها **التكامل**.",
+        "es": "Ahora pruébalo tú. Mueve el control para usar más rectángulos y mira cómo el total se acerca a un solo valor: unos 2.67 m². Ese valor es el área, y lo llamamos **integral**.",
+        "fr": "À vous d’essayer. Déplacez le curseur pour utiliser plus de rectangles et regardez le total s’approcher d’une seule valeur : environ 2.67 m². Cette valeur est l’aire, et on l’appelle l’**intégrale**."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "riemann"
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "How far did the car travel?",
+        "ar": "كم قطعت السيارة؟",
+        "es": "¿Qué distancia recorrió el coche?",
+        "fr": "Quelle distance la voiture a-t-elle parcourue ?"
       }
     },
     {
       "t": "model",
       "title": {
-        "en": "How far did the car travel?",
-        "ar": "كم المسافة التي قطعتها السيارة؟",
-        "es": "¿Qué distancia recorrió el automóvil?",
-        "fr": "Quelle distance la voiture a-t-elle parcourue ?"
+        "en": "Area can also mean distance",
+        "ar": "المساحة قد تعني المسافة أيضاً",
+        "es": "El área también puede ser una distancia",
+        "fr": "L’aire peut aussi être une distance"
       },
       "text": {
-        "en": "If a car drives at a constant 20 m/s for 3 seconds, it covers $20 × 3 = 60$ m. On a speed–time graph that is the **area of a rectangle** of height 20 and width 3. But real cars speed up. If the speed is $v = 3t²$ m/s, how far does the car go in the first 2 seconds?",
-        "ar": "إذا سارت سيارة بسرعة ثابتة ٢٠ م/ث لمدة ٣ ثوانٍ فإنها تقطع $20 × 3 = 60$ متراً. وعلى رسم السرعة مقابل الزمن هذه هي **مساحة مستطيل** ارتفاعه ٢٠ وعرضه ٣. لكن السيارات الحقيقية تتسارع. فإذا كانت السرعة $v = 3t²$ م/ث، فكم تقطع السيارة في أول ثانيتين؟",
-        "es": "Si un automóvil va a 20 m/s constantes durante 3 segundos, recorre $20 × 3 = 60$ m. En una gráfica de velocidad y tiempo, eso es el **área de un rectángulo** de altura 20 y ancho 3. Pero los automóviles reales aceleran. Si la velocidad es $v = 3t²$ m/s, ¿qué distancia recorre en los primeros 2 segundos?",
-        "fr": "Si une voiture roule à 20 m/s constants pendant 3 secondes, elle parcourt $20 × 3 = 60$ m. Sur un graphique vitesse–temps, c’est l’**aire d’un rectangle** de hauteur 20 et de largeur 3. Mais les vraies voitures accélèrent. Si la vitesse est $v = 3t²$ m/s, quelle distance la voiture parcourt-elle pendant les 2 premières secondes ?"
+        "en": "A car drives at a steady 20 m/s for 3 seconds. It covers $20×3=60$ m. On a speed–time graph, this is the area of a rectangle: height 20, width 3. But real cars speed up. If the speed is $v=3t²$ m/s, how far does the car go in the first 2 seconds?",
+        "ar": "تسير سيارة بسرعة ثابتة ٢٠ م/ث مدة ٣ ثوانٍ، فتقطع $20×3=60$ م. وعلى رسم السرعة والزمن هذه مساحة مستطيل ارتفاعه ٢٠ وعرضه ٣. لكن السيارات في الواقع تتسارع. إذا كانت السرعة $v=3t²$ م/ث، فكم تقطع السيارة في أول ثانيتين؟",
+        "es": "Un coche va a 20 m/s constantes durante 3 segundos. Recorre $20×3=60$ m. En una gráfica de velocidad y tiempo, esto es el área de un rectángulo de altura 20 y ancho 3. Pero los coches reales aceleran. Si la velocidad es $v=3t²$ m/s, ¿cuánto avanza el coche en los primeros 2 segundos?",
+        "fr": "Une voiture roule à 20 m/s constants pendant 3 secondes. Elle parcourt $20×3=60$ m. Sur un graphique vitesse–temps, c’est l’aire d’un rectangle de hauteur 20 et de largeur 3. Mais les vraies voitures accélèrent. Si la vitesse est $v=3t²$ m/s, quelle distance parcourt-elle pendant les 2 premières secondes ?"
       }
     },
     {
-      "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🚗",
-          "label": {
-            "en": "Constant speed",
-            "ar": "سرعة ثابتة",
-            "es": "Velocidad constante",
-            "fr": "Vitesse constante"
-          },
-          "value": "20 m/s"
-        },
-        {
-          "icon": "⏱️",
-          "label": {
-            "en": "Time on the road",
-            "ar": "الزمن على الطريق",
-            "es": "Tiempo en camino",
-            "fr": "Temps de trajet"
-          },
-          "value": "3 s"
-        },
-        {
-          "icon": "📏",
-          "label": {
-            "en": "Distance travelled",
-            "ar": "المسافة المقطوعة",
-            "es": "Distancia recorrida",
-            "fr": "Distance parcourue"
-          },
-          "value": "60 m"
-        }
-      ],
-      "caption": {
-        "en": "Constant speed (20 m/s), Time on the road (3 s), Distance travelled (60 m).",
-        "ar": "سرعة ثابتة (20 m/s)، الزمن على الطريق (3 s)، المسافة المقطوعة (60 m).",
-        "es": "Velocidad constante (20 m/s), Tiempo en camino (3 s), Distancia recorrida (60 m).",
-        "fr": "Vitesse constante (20 m/s), temps de trajet (3 s), distance parcourue (60 m)."
+      "t": "p",
+      "text": {
+        "en": "Cut the time into short strips. During a short strip the speed hardly changes, so “speed × time” is almost right. Add the strips to get the distance. With thinner strips the total gets closer to 8 m, the exact **area under the speed curve**.",
+        "ar": "نقسم الزمن إلى شرائح قصيرة. خلال الشريحة القصيرة لا تكاد السرعة تتغيّر، فيكون «السرعة × الزمن» صحيحاً تقريباً. نجمع الشرائح فنحصل على المسافة. وكلما صارت الشرائح أرفع اقترب المجموع من ٨ م، وهي **المساحة تحت منحنى السرعة** بالضبط.",
+        "es": "Cortamos el tiempo en tramos cortos. En un tramo corto la velocidad casi no cambia, así que «velocidad × tiempo» es casi correcto. Sumamos los tramos y obtenemos la distancia. Con tramos más finos el total se acerca a 8 m, el **área bajo la curva de velocidad**.",
+        "fr": "On découpe le temps en tranches courtes. Pendant une tranche courte, la vitesse change à peine, donc « vitesse × temps » est presque juste. On additionne les tranches pour obtenir la distance. Avec des tranches plus fines, le total s’approche de 8 m, l’**aire sous la courbe de vitesse**."
       }
     },
     {
@@ -228,35 +289,13 @@
       }
     },
     {
-      "t": "p",
-      "text": {
-        "en": "Within a thin strip the speed hardly changes, so \"speed × time\" is almost right for that strip. Adding up all the strips gives the distance, and making the strips thinner removes the error. The exact answer, 8 m, is the **area under the speed curve**, and finding such areas is called **integration**.",
-        "ar": "داخل الشريحة الرفيعة لا تكاد السرعة تتغير، لذا يكون «السرعة × الزمن» صحيحاً تقريباً لتلك الشريحة. وجمع كل الشرائح يعطي المسافة، وتنحيف الشرائح يزيل الخطأ. والإجابة الدقيقة، ٨ أمتار، هي **المساحة تحت منحنى السرعة**، وإيجاد مثل هذه المساحات يُسمى **التكامل**.",
-        "es": "Dentro de una franja fina la velocidad apenas cambia, así que «velocidad × tiempo» es casi correcto en esa franja. Sumar todas las franjas da la distancia, y hacerlas más finas elimina el error. La respuesta exacta, 8 m, es el **área bajo la curva de velocidad**, y hallar esas áreas se llama **integración**.",
-        "fr": "Dans une bande étroite, la vitesse change à peine : « vitesse × temps » est donc presque exact pour cette bande. En additionnant toutes les bandes, on obtient la distance, et en les amincissant on élimine l’erreur. La réponse exacte, 8 m, est l’**aire sous la courbe de vitesse**, et trouver de telles aires s’appelle l’**intégration**."
-      }
-    },
-    {
       "t": "h",
       "text": {
-        "en": "Slice it into rectangles",
-        "ar": "قسّمها إلى مستطيلات",
-        "es": "Divídela en rectángulos",
-        "fr": "Découper en rectangles"
+        "en": "Write the idea in symbols",
+        "ar": "نكتب الفكرة بالرموز",
+        "es": "La idea en símbolos",
+        "fr": "L’idée en symboles"
       }
-    },
-    {
-      "t": "p",
-      "text": {
-        "en": "We know how to find the area of a rectangle, but not of a region with a curved edge. So we fill the region with thin rectangles and add their areas. Increase the number of rectangles and watch the total approach one exact value.",
-        "ar": "نعرف كيف نحسب مساحة المستطيل، لكن ليس مساحة منطقة حافتها منحنية. لذا نملأ المنطقة بمستطيلات رفيعة ونجمع مساحاتها. زِد عدد المستطيلات وراقب كيف يقترب المجموع من قيمة واحدة محددة.",
-        "es": "Sabemos hallar el área de un rectángulo, pero no la de una región con borde curvo. Así que llenamos la región con rectángulos finos y sumamos sus áreas. Aumenta el número de rectángulos y observa cómo el total se acerca a un valor exacto.",
-        "fr": "On sait calculer l’aire d’un rectangle, mais pas celle d’une région au bord courbe. On remplit donc la région de rectangles étroits et on additionne leurs aires. Augmentez le nombre de rectangles et regardez le total s’approcher d’une valeur exacte."
-      }
-    },
-    {
-      "t": "widget",
-      "w": "riemann"
     },
     {
       "t": "def",
@@ -301,10 +340,10 @@
         }
       ],
       "caption": {
-        "en": "The integral $∫₀² x^2 dx = [[8|3]]$ is the shaded area under the curve: the total of infinitely many thin rectangles.",
-        "ar": "التكامل من 0 إلى 2 لـ $x^2$ يساوي $[[8|3]]$، وهو المساحة المظللة تحت المنحنى: مجموع عدد لا نهائي من المستطيلات الرفيعة.",
-        "es": "La integral $∫₀² x^2 dx = [[8|3]]$ es el área sombreada bajo la curva: el total de infinitos rectángulos finos.",
-        "fr": "L’intégrale $∫₀² x^2 dx = [[8|3]]$ est l’aire coloriée sous la courbe : le total d’une infinité de rectangles étroits."
+        "en": "The shaded area is the flower bed from the start of the lesson. Its exact area is $∫₀² x^2 dx = [[8|3]]$, about 2.67.",
+        "ar": "المساحة المظللة هي حوض الزهور من بداية الدرس. ومساحته بالضبط $∫₀² x^2 dx = [[8|3]]$، أي نحو ٢٫٦٧.",
+        "es": "El área sombreada es el jardín del comienzo de la lección. Su área exacta es $∫₀² x^2 dx = [[8|3]]$, unos 2.67.",
+        "fr": "L’aire colorée est le parterre du début de la leçon. Son aire exacte est $∫₀² x^2 dx = [[8|3]]$, environ 2.67."
       }
     },
     {
@@ -358,10 +397,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Let $A(x)$ be the area from $a$ up to $x$. Widening by a tiny $h$ adds a thin strip of area about $f(x) · h$, so $[[A(x + h) − A(x)|h]] ≈ f(x)$ and, in the limit, $A′(x) = f(x)$. The area function is an antiderivative: integration undoes differentiation.",
-        "ar": "لتكن $A(x)$ المساحة من $a$ حتى $x$. زيادة العرض بمقدار صغير $h$ تضيف شريحة رفيعة مساحتها نحو $f(x) · h$، لذا $[[A(x + h) − A(x)|h]] ≈ f(x)$، وفي النهاية $A′(x) = f(x)$. فدالة المساحة دالة أصلية، والتكامل عملية عكسية للاشتقاق.",
-        "es": "Sea $A(x)$ el área desde $a$ hasta $x$. Ampliar un $h$ muy pequeño añade una franja fina de área aproximada $f(x) · h$, así que $[[A(x + h) − A(x)|h]] ≈ f(x)$ y, en el límite, $A′(x) = f(x)$. La función área es una antiderivada: la integración deshace la derivación.",
-        "fr": "Soit $A(x)$ l’aire de $a$ jusqu’à $x$. Élargir d’un tout petit $h$ ajoute une bande étroite d’aire environ $f(x) · h$, donc $[[A(x + h) − A(x)|h]] ≈ f(x)$ et, à la limite, $A′(x) = f(x)$. La fonction d’aire est une primitive : l’intégration défait la dérivation."
+        "en": "Let $A(x)$ be the area from $a$ up to $x$. Move a tiny bit $h$ to the right: we gain a thin strip of height about $f(x)$ and width $h$. So the area grows at the rate $f(x)$, which means $A′(x)=f(x)$. That is why integration undoes differentiation.",
+        "ar": "لتكن $A(x)$ المساحة من $a$ إلى $x$. نتحرك مقداراً صغيراً جداً $h$ إلى اليمين، فنكسب شريطاً رفيعاً ارتفاعه نحو $f(x)$ وعرضه $h$. إذن تزيد المساحة بمعدل $f(x)$، أي $A′(x)=f(x)$. لهذا التكامل يعكس الاشتقاق.",
+        "es": "Sea $A(x)$ el área desde $a$ hasta $x$. Al avanzar un poquito $h$ hacia la derecha ganamos una tira fina de altura aproximada $f(x)$ y ancho $h$. Entonces el área crece a la tasa $f(x)$, es decir, $A′(x)=f(x)$. Por eso integrar deshace la derivación.",
+        "fr": "Soit $A(x)$ l’aire de $a$ à $x$. En avançant d’un tout petit $h$ vers la droite, on gagne une bande fine de hauteur environ $f(x)$ et de largeur $h$. L’aire augmente donc au taux $f(x)$, c’est-à-dire $A′(x)=f(x)$. Voilà pourquoi intégrer défait la dérivation."
       }
     },
     {
@@ -729,9 +768,15 @@
     }
   ],
   "definition": {
-    "en": "A definite integral adds up tiny contributions across an interval. On a graph it gives signed area, with areas above the axis counted positively and areas below counted negatively.",
-    "ar": "التكامل المحدّد يجمع مساهمات صغيرة جداً على فترة. وعلى الرسم يعطي المساحة بإشارتها، فنحسب ما فوق المحور بالموجب وما تحته بالسالب.",
-    "es": "Una integral definida suma aportes diminutos a lo largo de un intervalo. En una gráfica da el área con signo: las áreas por encima del eje cuentan como positivas y las de debajo, como negativas.",
-    "fr": "Une intégrale définie additionne de minuscules contributions sur un intervalle. Sur un graphique, elle donne une aire algébrique : les aires au-dessus de l’axe comptent positivement et celles au-dessous négativement."
+    "en": "The definite integral adds up very many thin slices to give a total. On a graph, it is the area between the curve and the horizontal axis. Area above the axis counts as positive and area below it as negative.",
+    "ar": "التكامل المحدّد يجمع شرائح رفيعة كثيرة جداً ليعطي المجموع الكلي. وعلى الرسم هو المساحة بين المنحنى والمحور الأفقي. ما فوق المحور نحسبه موجباً وما تحته سالباً.",
+    "es": "La integral definida suma muchísimas rebanadas finas para dar un total. En una gráfica es el área entre la curva y el eje horizontal. El área por encima del eje cuenta como positiva y la de abajo, como negativa.",
+    "fr": "L’intégrale définie additionne un très grand nombre de tranches fines pour donner un total. Sur un graphique, c’est l’aire entre la courbe et l’axe horizontal. Au-dessus de l’axe, l’aire compte positivement ; en dessous, négativement."
+  },
+  "definitionNote": {
+    "en": "The green area is added and the red area is subtracted. Here they are equal, so the integral over the whole width is 0.",
+    "ar": "نجمع المساحة الخضراء ونطرح الحمراء. وهما هنا متساويتان، لذلك التكامل على العرض كله صفر.",
+    "es": "El área verde se suma y la roja se resta. Aquí son iguales, así que la integral en todo el ancho es 0.",
+    "fr": "L’aire verte s’ajoute et l’aire rouge se soustrait. Ici elles sont égales : l’intégrale sur toute la largeur vaut 0."
   }
 }

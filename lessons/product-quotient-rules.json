@@ -44,55 +44,88 @@
         "fr": "Un rectangle qui change"
       },
       "text": {
-        "en": "A rectangle has length 4 and width 3. Both grow. Imagine a thin strip added along each side.",
-        "ar": "طول مستطيل ٤ وعرضه ٣، وكلاهما يزداد. تخيّل شريطاً رفيعاً يُضاف إلى كل جانب.",
-        "es": "Un rectángulo tiene largo 4 y ancho 3. Ambos crecen. Imagina que se añade una franja fina a lo largo de cada lado.",
-        "fr": "Un rectangle a une longueur de 4 et une largeur de 3. Les deux augmentent. Imaginez une bande mince ajoutée le long de chaque côté."
+        "en": "A rectangle is 4 cm long and 3 cm wide. Its length grows 2 cm each second and its width grows 1 cm each second. How fast is its area growing right now?",
+        "ar": "مستطيل طوله ٤ سم وعرضه ٣ سم. يزيد طوله ٢ سم كل ثانية ويزيد عرضه ١ سم كل ثانية. ما سرعة زيادة مساحته الآن؟",
+        "es": "Un rectángulo mide 4 cm de largo y 3 cm de ancho. El largo crece 2 cm cada segundo y el ancho, 1 cm cada segundo. ¿Qué tan rápido crece su área ahora?",
+        "fr": "Un rectangle mesure 4 cm de long et 3 cm de large. Sa longueur augmente de 2 cm par seconde et sa largeur de 1 cm par seconde. À quelle vitesse son aire augmente-t-elle maintenant ?"
       }
     },
     {
-      "t": "visual",
-      "kind": "fn",
-      "xr": [
-        0,
-        5
-      ],
-      "yr": [
-        0,
-        40
-      ],
-      "xstep": 1,
-      "ystep": 10,
-      "curves": [
+      "t": "list",
+      "items": [
         {
-          "f": "x*(x+3)",
-          "label": "x(x+3)",
-          "lx": 4
+          "en": "The growing length adds a strip at the end. It is 3 cm wide, so it adds area at $2×3=6$ cm² per second.",
+          "ar": "زيادة الطول تضيف شريطاً في الطرف عرضه ٣ سم، فتزيد المساحة بمعدل $2×3=6$ سم² في الثانية.",
+          "es": "Al crecer el largo se añade una tira al final. Mide 3 cm de ancho, así que suma área a $2×3=6$ cm² por segundo.",
+          "fr": "La longueur qui augmente ajoute une bande au bout. Elle mesure 3 cm de large et ajoute de l’aire à $2×3=6$ cm² par seconde."
+        },
+        {
+          "en": "The growing width adds a strip along the top. It is 4 cm long, so it adds area at $4×1=4$ cm² per second.",
+          "ar": "زيادة العرض تضيف شريطاً في الأعلى طوله ٤ سم، فتزيد المساحة بمعدل $4×1=4$ سم² في الثانية.",
+          "es": "Al crecer el ancho se añade una tira arriba. Mide 4 cm de largo, así que suma área a $4×1=4$ cm² por segundo.",
+          "fr": "La largeur qui augmente ajoute une bande en haut. Elle mesure 4 cm de long et ajoute de l’aire à $4×1=4$ cm² par seconde."
+        },
+        {
+          "en": "Add the two: the area is growing at $6+4=10$ cm² per second.",
+          "ar": "نجمع الاثنين: تزيد المساحة بمعدل $6+4=10$ سم² في الثانية.",
+          "es": "Sumamos las dos: el área crece a $6+4=10$ cm² por segundo.",
+          "fr": "On additionne : l’aire augmente à $6+4=10$ cm² par seconde."
         }
-      ],
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "growing-rectangle",
+      "still": true,
+      "labels": {
+        "l": {
+          "en": "4 cm",
+          "ar": "٤ سم",
+          "es": "4 cm",
+          "fr": "4 cm"
+        },
+        "w": {
+          "en": "3 cm",
+          "ar": "٣ سم",
+          "es": "3 cm",
+          "fr": "3 cm"
+        },
+        "a": {
+          "en": "2 × 3 = 6",
+          "ar": "٢ × ٣ = ٦",
+          "es": "2 × 3 = 6",
+          "fr": "2 × 3 = 6"
+        },
+        "b": {
+          "en": "4 × 1 = 4",
+          "ar": "٤ × ١ = ٤",
+          "es": "4 × 1 = 4",
+          "fr": "4 × 1 = 4"
+        }
+      },
       "caption": {
-        "en": "For a rectangle with sides x and x + 3, both side lengths change with x.",
-        "ar": "في مستطيل ضلعاه x وx + 3 يتغيّر الطولان مع x.",
-        "es": "En un rectángulo de lados x y x + 3, ambas longitudes cambian con x.",
-        "fr": "Dans un rectangle de côtés x et x + 3, les deux longueurs changent avec x."
+        "en": "Each side that grows adds one strip. The product rule adds the two strips.",
+        "ar": "كل ضلع يزيد يضيف شريطاً. وقاعدة الضرب تجمع الشريطين.",
+        "es": "Cada lado que crece añade una tira. La regla del producto suma las dos tiras.",
+        "fr": "Chaque côté qui augmente ajoute une bande. La règle du produit additionne les deux bandes."
       }
     },
     {
       "t": "def",
       "text": {
-        "en": "The product rule adds the contribution of each changing factor. The quotient rule combines a changing numerator and denominator and requires a nonzero denominator.",
-        "ar": "تجمع قاعدة الضرب مساهمة كل عامل متغيّر. تجمع قاعدة القسمة أثر تغيّر البسط والمقام وتتطلّب مقاماً غير صفري.",
-        "es": "La regla del producto suma la aportación de cada factor que cambia. La regla del cociente combina un numerador y un denominador que cambian y exige un denominador distinto de cero.",
-        "fr": "La règle du produit additionne la contribution de chaque facteur qui change. La règle du quotient combine un numérateur et un dénominateur qui changent et exige un dénominateur non nul."
+        "en": "The product rule finds the derivative of two changing quantities multiplied together: let one change at a time, then add the two effects. The quotient rule does the same job for a division, when the denominator is not zero.",
+        "ar": "قاعدة الضرب تجد مشتقة مقدارين متغيّرين مضروبين معاً: نترك كل مقدار يتغيّر وحده، ثم نجمع الأثرين. وقاعدة القسمة تفعل ذلك مع القسمة، بشرط ألا يكون المقام صفراً.",
+        "es": "La regla del producto da la derivada de dos cantidades variables multiplicadas: se deja cambiar una cada vez y se suman los dos efectos. La regla del cociente hace lo mismo con una división, si el denominador no es cero.",
+        "fr": "La règle du produit donne la dérivée de deux quantités variables multipliées : on fait varier l’une, puis l’autre, et on additionne les deux effets. La règle du quotient fait de même pour une division, si le dénominateur n’est pas nul."
       }
     },
     {
       "t": "why",
       "text": {
-        "en": "For a small step, the product gains two strips and a tiny corner. Each strip contributes a first-order term. The corner is a product of two small changes, so it vanishes after dividing by the step and taking the limit. For the quotient, write $f=(f/g)g$ and solve the product rule for $(f/g)′$.",
-        "ar": "عند خطوة صغيرة يزداد حاصل الضرب بشريطين وزاوية صغيرة. لكل شريط مساهمة من الرتبة الأولى. أما الزاوية فحاصل ضرب تغيّرين صغيرين، فتختفي عند القسمة على الخطوة ثم أخذ النهاية. وللقسمة اكتب $f=(f/g)g$، ثم اعزل $(f/g)′$ من قاعدة الضرب.",
-        "es": "Para un paso pequeño, el producto gana dos franjas y una esquina diminuta. Cada franja aporta un término de primer orden. La esquina es un producto de dos cambios pequeños, así que desaparece al dividir entre el paso y tomar el límite. Para el cociente, escribe $f=(f/g)g$ y despeja $(f/g)′$ en la regla del producto.",
-        "fr": "Pour un petit pas, le produit gagne deux bandes et un coin minuscule. Chaque bande apporte un terme du premier ordre. Le coin est le produit de deux petites variations : il disparaît quand on divise par le pas et que l’on passe à la limite. Pour le quotient, écrivez $f=(f/g)g$ et tirez $(f/g)′$ de la règle du produit."
+        "en": "Why can we ignore the small corner? After 0.1 s the strips have areas 0.6 and 0.4 cm², but the corner only $0.2×0.1=0.02$ cm². For shorter times it becomes negligible compared with the strips. For the quotient rule, write $f=(f/g)·g$ and use the product rule.",
+        "ar": "لماذا نهمل الركن الصغير؟ بعد ٠٫١ ثانية تكون مساحتا الشريطين ٠٫٦ و٠٫٤ سم²، أما الركن فمساحته $0.2×0.1=0.02$ سم² فقط. وكلما قصر الزمن صار مهملاً مقارنةً بالشريطين. أما قاعدة القسمة فنكتب لها $f=(f/g)·g$ ونستخدم قاعدة الضرب.",
+        "es": "¿Por qué ignoramos la esquina pequeña? Tras 0.1 s las tiras miden 0.6 y 0.4 cm², pero la esquina solo $0.2×0.1=0.02$ cm². Con tiempos más cortos es insignificante frente a las tiras. Para la regla del cociente, escribe $f=(f/g)·g$ y usa la regla del producto.",
+        "fr": "Pourquoi négliger le petit coin ? Après 0.1 s, les bandes mesurent 0.6 et 0.4 cm², mais le coin seulement $0.2×0.1=0.02$ cm². Pour des durées plus courtes, il devient négligeable devant les bandes. Pour la règle du quotient, écrivez $f=(f/g)·g$ et utilisez la règle du produit."
       }
     },
     {
@@ -246,10 +279,10 @@
       "t": "summary",
       "items": [
         {
-          "en": "The product rule adds the contribution of each changing factor. The quotient rule combines a changing numerator and denominator and requires a nonzero denominator.",
-          "ar": "تجمع قاعدة الضرب مساهمة كل عامل متغيّر. تجمع قاعدة القسمة أثر تغيّر البسط والمقام وتتطلّب مقاماً غير صفري.",
-          "es": "La regla del producto suma la aportación de cada factor que cambia. La regla del cociente combina un numerador y un denominador que cambian y exige un denominador distinto de cero.",
-          "fr": "La règle du produit additionne la contribution de chaque facteur qui change. La règle du quotient combine un numérateur et un dénominateur qui changent et exige un dénominateur non nul."
+          "en": "A product changes in two ways, one for each factor. Add the two changes.",
+          "ar": "يتغيّر حاصل الضرب بطريقتين، واحدة لكل عامل. نجمع التغيّرين.",
+          "es": "Un producto cambia de dos maneras, una por cada factor. Se suman los dos cambios.",
+          "fr": "Un produit change de deux façons, une pour chaque facteur. On additionne les deux changements."
         },
         {
           "en": "Differentiate one factor at a time and add both contributions.",
@@ -267,9 +300,15 @@
     }
   ],
   "definition": {
-    "en": "The product rule adds the contribution of each changing factor. The quotient rule combines a changing numerator and denominator and requires a nonzero denominator.",
-    "ar": "تجمع قاعدة الضرب مساهمة كل عامل متغيّر. تجمع قاعدة القسمة أثر تغيّر البسط والمقام وتتطلّب مقاماً غير صفري.",
-    "es": "La regla del producto suma la aportación de cada factor que cambia. La regla del cociente combina un numerador y un denominador que cambian y exige un denominador distinto de cero.",
-    "fr": "La règle du produit additionne la contribution de chaque facteur qui change. La règle du quotient combine un numérateur et un dénominateur qui changent et exige un dénominateur non nul."
+    "en": "The product rule finds the derivative of two changing quantities multiplied together: let one change at a time, then add the two effects. The quotient rule does the same job for a division, when the denominator is not zero.",
+    "ar": "قاعدة الضرب تجد مشتقة مقدارين متغيّرين مضروبين معاً: نترك كل مقدار يتغيّر وحده، ثم نجمع الأثرين. وقاعدة القسمة تفعل ذلك مع القسمة، بشرط ألا يكون المقام صفراً.",
+    "es": "La regla del producto da la derivada de dos cantidades variables multiplicadas: se deja cambiar una cada vez y se suman los dos efectos. La regla del cociente hace lo mismo con una división, si el denominador no es cero.",
+    "fr": "La règle du produit donne la dérivée de deux quantités variables multipliées : on fait varier l’une, puis l’autre, et on additionne les deux effets. La règle du quotient fait de même pour une division, si le dénominateur n’est pas nul."
+  },
+  "definitionNote": {
+    "en": "The rectangle has area $u×v$. When $u$ grows we gain the green strip. When $v$ grows we gain the orange strip.",
+    "ar": "مساحة المستطيل $u×v$. عندما يزيد $u$ نكسب الشريط الأخضر، وعندما يزيد $v$ نكسب الشريط البرتقالي.",
+    "es": "El rectángulo tiene área $u×v$. Al crecer $u$ ganamos la tira verde. Al crecer $v$ ganamos la naranja.",
+    "fr": "Le rectangle a pour aire $u×v$. Quand $u$ augmente, on gagne la bande verte. Quand $v$ augmente, on gagne la bande orange."
   }
 }

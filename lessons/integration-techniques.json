@@ -42,17 +42,40 @@
     {
       "t": "model",
       "title": {
-        "en": "A rate with an inner expression",
-        "ar": "معدّل يحتوي عبارة داخلية",
-        "es": "Una tasa con una expresión interior",
-        "fr": "Un débit avec une expression intérieure"
+        "en": "How much water in one minute?",
+        "ar": "كم من الماء في دقيقة؟",
+        "es": "¿Cuánta agua en un minuto?",
+        "fr": "Combien d’eau en une minute ?"
       },
       "text": {
-        "en": "A flow meter follows the rate $2t(t²+1)^2$. Notice that $2t$ is the derivative of the inner expression $t²+1$.",
-        "ar": "يعطي عدّاد تدفّق المعدّل $2t(t²+1)^2$. لاحظ أن $2t$ مشتقة العبارة الداخلية $t²+1$.",
-        "es": "Un caudalímetro sigue la tasa $2t(t²+1)^2$. Observa que $2t$ es la derivada de la expresión interior $t²+1$.",
-        "fr": "Un débitmètre suit le débit $2t(t²+1)^2$. Remarquez que $2t$ est la dérivée de l’expression intérieure $t²+1$."
+        "en": "Water flows into a tank at the rate $2t(t²+1)^2$ litres per minute. How many litres come in during the first minute? The rate looks hard to integrate. But look inside the bracket: the derivative of $t²+1$ is $2t$, and $2t$ is already there in front.",
+        "ar": "يدخل الماء إلى خزان بمعدل $2t(t²+1)^2$ لتر في الدقيقة. كم لتراً يدخل في الدقيقة الأولى؟ يبدو تكامل هذا المعدل صعباً. لكن انظر داخل القوس: مشتقة $t²+1$ هي $2t$، و$2t$ موجود أمام القوس.",
+        "es": "Entra agua en un depósito a razón de $2t(t²+1)^2$ litros por minuto. ¿Cuántos litros entran en el primer minuto? Parece difícil de integrar. Pero mira dentro del paréntesis: la derivada de $t²+1$ es $2t$, y $2t$ ya está delante.",
+        "fr": "De l’eau entre dans une cuve au débit de $2t(t²+1)^2$ litres par minute. Combien de litres entrent pendant la première minute ? Cela semble difficile à intégrer. Mais regardez dans la parenthèse : la dérivée de $t²+1$ est $2t$, et $2t$ est déjà devant."
       }
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "Give the inside a new name: $u=t²+1$. Then $2t\\,dt$ becomes $du$.",
+          "ar": "نسمّي ما بداخل القوس باسم جديد: $u=t²+1$. عندها يصبح $2t\\,dt$ هو $du$.",
+          "es": "Ponle un nombre nuevo a lo de dentro: $u=t²+1$. Entonces $2t\\,dt$ pasa a ser $du$.",
+          "fr": "Donnez un nouveau nom à l’intérieur : $u=t²+1$. Alors $2t\\,dt$ devient $du$."
+        },
+        {
+          "en": "When $t$ goes from 0 to 1, $u$ goes from 1 to 2.",
+          "ar": "عندما ينتقل $t$ من ٠ إلى ١ ينتقل $u$ من ١ إلى ٢.",
+          "es": "Cuando $t$ va de 0 a 1, $u$ va de 1 a 2.",
+          "fr": "Quand $t$ va de 0 à 1, $u$ va de 1 à 2."
+        },
+        {
+          "en": "The integral is now easy: $∫_1^2 u²\\,du=[[8|3]]−[[1|3]]=[[7|3]]≈2.33$ litres.",
+          "ar": "أصبح التكامل سهلاً: $∫_1^2 u²\\,du=[[8|3]]−[[1|3]]=[[7|3]]≈2.33$ لتر.",
+          "es": "Ahora la integral es fácil: $∫_1^2 u²\\,du=[[8|3]]−[[1|3]]=[[7|3]]≈2.33$ litros.",
+          "fr": "L’intégrale est maintenant facile : $∫_1^2 u²\\,du=[[8|3]]−[[1|3]]=[[7|3]]≈2.33$ litres."
+        }
+      ]
     },
     {
       "t": "visual",
@@ -75,28 +98,44 @@
         }
       ],
       "caption": {
-        "en": "Substitution changes the input from t to u. Change the limits too if you integrate in u.",
-        "ar": "يغيّر التعويض المدخل من t إلى u. غيّر حدود التكامل أيضاً إذا حسبته بالنسبة إلى u.",
-        "es": "La sustitución cambia la entrada de t a u. Cambia también los límites si integras en u.",
-        "fr": "Le changement de variable fait passer de t à u. Changez aussi les bornes si vous intégrez en u."
-      }
+        "en": "As $t$ goes from 0 to 1, $u$ goes from 1 to 2. These are the new limits.",
+        "ar": "عندما ينتقل $t$ من ٠ إلى ١ ينتقل $u$ من ١ إلى ٢. وهذه هي الحدود الجديدة.",
+        "es": "Cuando $t$ va de 0 a 1, $u$ va de 1 a 2. Esos son los nuevos límites.",
+        "fr": "Quand $t$ va de 0 à 1, $u$ va de 1 à 2. Ce sont les nouvelles bornes."
+      },
+      "points": [
+        {
+          "x": 0,
+          "y": 1,
+          "label": "u = 1",
+          "dx": 10,
+          "dy": -12
+        },
+        {
+          "x": 1,
+          "y": 2,
+          "label": "u = 2",
+          "dx": 12,
+          "dy": 14
+        }
+      ]
     },
     {
       "t": "def",
       "text": {
-        "en": "Substitution reverses the chain rule. Integration by parts reverses the product rule by shifting the derivative to a different factor.",
-        "ar": "يعكس التعويض قاعدة السلسلة. ويعكس التكامل بالتجزئة قاعدة الضرب بنقل المشتقة إلى عامل آخر.",
-        "es": "La sustitución invierte la regla de la cadena. La integración por partes invierte la regla del producto al trasladar la derivada a otro factor.",
-        "fr": "Le changement de variable est l’inverse de la règle de la chaîne. L’intégration par parties est l’inverse de la règle du produit : elle déplace la dérivée sur un autre facteur."
+        "en": "Two methods turn a hard integral into an easier one. Substitution undoes the chain rule: rename the inner part as $u$. Integration by parts undoes the product rule: use it for a product such as $x·e^x$.",
+        "ar": "طريقتان تحوّلان التكامل الصعب إلى تكامل أسهل. التعويض يعكس قاعدة السلسلة: نسمّي الجزء الداخلي $u$. والتكامل بالتجزئة يعكس قاعدة الضرب: نستخدمه مع حاصل ضرب مثل $x·e^x$.",
+        "es": "Dos métodos convierten una integral difícil en otra más fácil. La sustitución deshace la regla de la cadena: se llama $u$ a la parte interior. La integración por partes deshace la regla del producto: se usa con productos como $x·e^x$.",
+        "fr": "Deux méthodes transforment une intégrale difficile en une plus simple. La substitution inverse la règle de la chaîne : on appelle $u$ la partie intérieure. L’intégration par parties inverse la règle du produit : on l’utilise pour un produit comme $x·e^x$."
       }
     },
     {
       "t": "why",
       "text": {
-        "en": "If the integrand contains an inner derivative, relabel the inside as u. For parts, integrate $(uv)′=u′v+uv′$ and isolate the term you need.",
-        "ar": "إذا احتوى المكامل على مشتقة العبارة الداخلية فسمّ العبارة $u$. وللتجزئة كامل $(uv)′=u′v+uv′$ واعزل الحدّ المطلوب.",
-        "es": "Si el integrando contiene una derivada interior, llama u a lo interior. Para integrar por partes, integra $(uv)′=u′v+uv′$ y despeja el término que necesitas.",
-        "fr": "Si l’intégrande contient la dérivée de l’intérieur, appelez u l’intérieur. Pour l’intégration par parties, intégrez $(uv)′=u′v+uv′$ et isolez le terme voulu."
+        "en": "**Substitution:** use it when one part is the derivative of the inside of another. Call the inside $u$. **By parts:** use it for a product where one part becomes simpler when you differentiate it, such as $x$ in $x·e^x$.",
+        "ar": "**التعويض:** نستخدمه عندما يكون أحد الأجزاء مشتقة ما بداخل جزء آخر. نسمّي الداخل $u$. **بالتجزئة:** نستخدمه مع حاصل ضرب يصبح أحد عامليه أبسط عند اشتقاقه، مثل $x$ في $x·e^x$.",
+        "es": "**Sustitución:** úsala cuando una parte es la derivada de lo que hay dentro de otra. Llama $u$ a lo de dentro. **Por partes:** úsala con un producto en el que un factor se simplifica al derivarlo, como $x$ en $x·e^x$.",
+        "fr": "**Substitution :** à utiliser quand une partie est la dérivée de l’intérieur d’une autre. Appelez l’intérieur $u$. **Par parties :** à utiliser pour un produit dont un facteur se simplifie quand on le dérive, comme $x$ dans $x·e^x$."
       }
     },
     {
@@ -277,10 +316,10 @@
       "t": "summary",
       "items": [
         {
-          "en": "Substitution reverses the chain rule. Integration by parts reverses the product rule by shifting the derivative to a different factor.",
-          "ar": "يعكس التعويض قاعدة السلسلة. ويعكس التكامل بالتجزئة قاعدة الضرب بنقل المشتقة إلى عامل آخر.",
-          "es": "La sustitución invierte la regla de la cadena. La integración por partes invierte la regla del producto al trasladar la derivada a otro factor.",
-          "fr": "Le changement de variable est l’inverse de la règle de la chaîne. L’intégration par parties est l’inverse de la règle du produit : elle déplace la dérivée sur un autre facteur."
+          "en": "Substitution undoes the chain rule. Integration by parts undoes the product rule.",
+          "ar": "التعويض يعكس قاعدة السلسلة. والتكامل بالتجزئة يعكس قاعدة الضرب.",
+          "es": "La sustitución deshace la regla de la cadena. La integración por partes deshace la regla del producto.",
+          "fr": "La substitution inverse la règle de la chaîne. L’intégration par parties inverse la règle du produit."
         },
         {
           "en": "Convert each endpoint to its u-value or substitute back before evaluating.",
@@ -298,9 +337,15 @@
     }
   ],
   "definition": {
-    "en": "Substitution reverses the chain rule. Integration by parts reverses the product rule by shifting the derivative to a different factor.",
-    "ar": "يعكس التعويض قاعدة السلسلة. ويعكس التكامل بالتجزئة قاعدة الضرب بنقل المشتقة إلى عامل آخر.",
-    "es": "La sustitución invierte la regla de la cadena. La integración por partes invierte la regla del producto al trasladar la derivada a otro factor.",
-    "fr": "Le changement de variable est l’inverse de la règle de la chaîne. L’intégration par parties est l’inverse de la règle du produit : elle déplace la dérivée sur un autre facteur."
+    "en": "Two methods turn a hard integral into an easier one. Substitution undoes the chain rule: rename the inner part as $u$. Integration by parts undoes the product rule: use it for a product such as $x·e^x$.",
+    "ar": "طريقتان تحوّلان التكامل الصعب إلى تكامل أسهل. التعويض يعكس قاعدة السلسلة: نسمّي الجزء الداخلي $u$. والتكامل بالتجزئة يعكس قاعدة الضرب: نستخدمه مع حاصل ضرب مثل $x·e^x$.",
+    "es": "Dos métodos convierten una integral difícil en otra más fácil. La sustitución deshace la regla de la cadena: se llama $u$ a la parte interior. La integración por partes deshace la regla del producto: se usa con productos como $x·e^x$.",
+    "fr": "Deux méthodes transforment une intégrale difficile en une plus simple. La substitution inverse la règle de la chaîne : on appelle $u$ la partie intérieure. L’intégration par parties inverse la règle du produit : on l’utilise pour un produit comme $x·e^x$."
+  },
+  "definitionNote": {
+    "en": "Go right to differentiate and left to integrate. Each method follows the green arrow back.",
+    "ar": "نتجه إلى اليمين عندما نشتق وإلى اليسار عندما نكامل. وكل طريقة تعود مع السهم الأخضر.",
+    "es": "Hacia la derecha se deriva y hacia la izquierda se integra. Cada método regresa por la flecha verde.",
+    "fr": "Vers la droite on dérive, vers la gauche on intègre. Chaque méthode revient en suivant la flèche verte."
   }
 }

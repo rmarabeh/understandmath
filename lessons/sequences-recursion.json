@@ -46,15 +46,6 @@
   ],
   "blocks": [
     {
-      "t": "p",
-      "text": {
-        "en": "A sequence asks how its individual terms behave. A series asks how their running totals behave. See the related lesson on convergence to compare both graphs.",
-        "ar": "تسأل المتتالية عن سلوك الحدود المفردة، وتسأل المتسلسلة عن سلوك المجاميع الجزئية. انظر درس التقارب المرتبط للمقارنة بين الرسمين.",
-        "es": "En una sucesión se pregunta cómo se comportan sus términos uno a uno. En una serie se pregunta cómo se comportan sus sumas acumuladas. Mira la lección relacionada sobre convergencia para comparar ambas gráficas.",
-        "fr": "Avec une suite, on se demande comment se comportent ses termes. Avec une série, on se demande comment se comportent ses sommes cumulées. Voyez la leçon associée sur la convergence pour comparer les deux graphiques."
-      }
-    },
-    {
       "t": "h",
       "text": {
         "en": "Start with a real situation",
@@ -179,10 +170,10 @@
     {
       "t": "p",
       "text": {
-        "en": "There are two ways to describe the pattern. **Recursively**: start at 4 and add 3 for each new square. **Explicitly**: the $n$th term is $3n + 1$, which jumps straight to any term. Recursive rules are natural for computers and for growth that builds on itself; explicit formulas are faster for far-away terms.",
-        "ar": "هناك طريقتان لوصف النمط. **استدعائياً**: نبدأ من ٤ ونضيف ٣ لكل مربع جديد. **صراحةً**: الحد النوني $3n + 1$، وهو يقفز مباشرة إلى أي حد. القواعد الاستدعائية طبيعية للحواسيب وللنمو الذي يبني على نفسه، والصيغ الصريحة أسرع للحدود البعيدة.",
-        "es": "Hay dos formas de describir el patrón. **Recursivamente**: empieza en 4 y suma 3 por cada cuadrado nuevo. **Explícitamente**: el término $n$-ésimo es $3n + 1$, que lleva directamente a cualquier término. Las reglas recursivas son naturales para las computadoras y para los crecimientos que se apoyan en sí mismos; las fórmulas explícitas son más rápidas para términos lejanos.",
-        "fr": "Il y a deux façons de décrire la régularité. **Par récurrence** : partir de 4 et ajouter 3 pour chaque nouveau carré. **Explicitement** : le $n$-ième terme est $3n + 1$, ce qui mène directement à n’importe quel terme. Les règles de récurrence conviennent aux ordinateurs et à une croissance qui s’appuie sur elle-même ; les formules explicites sont plus rapides pour les termes éloignés."
+        "en": "The list 4, 7, 10, 13, … is a **sequence**. We can describe it in two ways: “add 3 to the number before”, or go straight to any place with $3n+1$.",
+        "ar": "القائمة ٤، ٧، ١٠، ١٣، … **متتالية**. ويمكن وصفها بطريقتين: «أضف ٣ إلى العدد السابق»، أو الوصول مباشرة إلى أي موضع بالقاعدة $3n+1$.",
+        "es": "La lista 4, 7, 10, 13, … es una **sucesión**. Podemos describirla de dos maneras: «suma 3 al número anterior» o ir directamente a cualquier lugar con $3n+1$.",
+        "fr": "La liste 4, 7, 10, 13, … est une **suite**. On peut la décrire de deux façons : « ajouter 3 au nombre précédent », ou aller directement à n’importe quel rang avec $3n+1$."
       }
     },
     {
@@ -1023,9 +1014,15 @@
     }
   ],
   "definition": {
-    "en": "A sequence is an ordered list of terms. A recursive rule gives new terms from earlier ones. An arithmetic sequence adds a fixed amount each step, and a geometric sequence multiplies by a fixed factor.",
-    "ar": "المتتالية قائمة مرتّبة من الحدود. والقاعدة التكرارية تعطي حدوداً جديدة باستخدام حدود سابقة. في المتتالية الحسابية نضيف مقداراً ثابتاً، وفي الهندسية نضرب في عامل ثابت.",
-    "es": "Una sucesión es una lista ordenada de términos. Una regla recursiva da términos nuevos a partir de los anteriores. Una sucesión aritmética suma una cantidad fija en cada paso, y una geométrica multiplica por un factor fijo.",
-    "fr": "Une suite est une liste ordonnée de termes. Une règle de récurrence donne les nouveaux termes à partir des précédents. Une suite arithmétique ajoute une quantité fixe à chaque pas, et une suite géométrique multiplie par un facteur fixe."
+    "en": "A sequence is a list of numbers in order. A recursive rule tells how to get the next number from earlier ones. An arithmetic sequence adds the same number each time. A geometric sequence multiplies by the same number each time.",
+    "ar": "المتتالية قائمة أعداد مرتّبة. والقاعدة الاستدعائية تخبرنا كيف نحصل على العدد التالي من الأعداد التي قبله. في المتتالية الحسابية نضيف العدد نفسه كل مرة، وفي الهندسية نضرب في العدد نفسه كل مرة.",
+    "es": "Una sucesión es una lista ordenada de números. Una regla recursiva dice cómo obtener el siguiente número a partir de los anteriores. La aritmética suma siempre el mismo número. La geométrica multiplica siempre por el mismo número.",
+    "fr": "Une suite est une liste ordonnée de nombres. Une règle de récurrence dit comment obtenir le nombre suivant à partir des précédents. Une suite arithmétique ajoute toujours le même nombre. Une suite géométrique multiplie toujours par le même nombre."
+  },
+  "definitionNote": {
+    "en": "Both lists start at 2. The top one adds 3 each time. The bottom one doubles each time.",
+    "ar": "تبدأ القائمتان من ٢. في العليا نضيف ٣ كل مرة، وفي السفلى نضاعف كل مرة.",
+    "es": "Las dos listas empiezan en 2. La de arriba suma 3 cada vez. La de abajo se duplica cada vez.",
+    "fr": "Les deux listes commencent à 2. Celle du haut ajoute 3 à chaque fois. Celle du bas double à chaque fois."
   }
 }

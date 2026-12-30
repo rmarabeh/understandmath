@@ -46,11 +46,34 @@
         "fr": "Quel atelier a fabriqué l’article ?"
       },
       "text": {
-        "en": "Workshop A makes 80 of 100 items and flags 4 of its items. Workshop B makes 20 and flags 6. An item is chosen uniformly at random from the flagged items. Where did it come from?",
-        "ar": "تصنع الورشة أ ٨٠ قطعة من أصل ١٠٠ وتضع علامة على ٤ من قطعها. وتصنع الورشة ب ٢٠ وتضع علامة على ٦. اختيرت قطعة عشوائياً من القطع المعلّمة. من أيّ ورشة جاءت؟",
-        "es": "El taller A hace 80 de cada 100 artículos y 4 de los suyos quedan señalados. El taller B hace 20 y 6 quedan señalados. Se elige al azar uno de los artículos señalados. ¿De dónde vino?",
-        "fr": "L’atelier A fabrique 80 articles sur 100, dont 4 sont signalés. L’atelier B en fabrique 20, dont 6 sont signalés. On choisit au hasard, uniformément, l’un des articles signalés. D’où vient-il ?"
+        "en": "Two workshops make 100 toys in total. Some toys have a fault. We pick one of the faulty toys at random. Which workshop probably made it?",
+        "ar": "ورشتان تصنعان ١٠٠ لعبة معاً، وفي بعضها عيب. نختار لعبة معيبة عشوائياً. أي ورشة صنعتها على الأرجح؟",
+        "es": "Dos talleres fabrican 100 juguetes en total. Algunos tienen un defecto. Elegimos al azar uno de los defectuosos. ¿Qué taller lo hizo probablemente?",
+        "fr": "Deux ateliers fabriquent 100 jouets au total. Certains ont un défaut. On choisit au hasard un des jouets défectueux. Quel atelier l’a probablement fabriqué ?"
       }
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "Workshop A made 80 toys, and 4 of them are faulty.",
+          "ar": "صنعت الورشة A ٨٠ لعبة، منها ٤ معيبة.",
+          "es": "El taller A hizo 80 juguetes y 4 son defectuosos.",
+          "fr": "L’atelier A a fabriqué 80 jouets, dont 4 défectueux."
+        },
+        {
+          "en": "Workshop B made only 20 toys, but 6 of them are faulty.",
+          "ar": "صنعت الورشة B ٢٠ لعبة فقط، لكن ٦ منها معيبة.",
+          "es": "El taller B hizo solo 20, pero 6 son defectuosos.",
+          "fr": "L’atelier B n’en a fabriqué que 20, mais 6 sont défectueux."
+        },
+        {
+          "en": "Look only at the $4+6=10$ faulty toys: 6 of the 10 came from B. So the chance is 60%, even though B made fewer toys.",
+          "ar": "ننظر فقط إلى الألعاب المعيبة $4+6=10$: منها ٦ من B. إذن الاحتمال ٦٠٪، مع أن B صنعت ألعاباً أقل.",
+          "es": "Mira solo los $4+6=10$ defectuosos: 6 de los 10 vienen de B. La probabilidad es 60%, aunque B hizo menos juguetes.",
+          "fr": "Regardez seulement les $4+6=10$ jouets défectueux : 6 sur 10 viennent de B. La probabilité est de 60 %, même si B en a fabriqué moins."
+        }
+      ]
     },
     {
       "t": "visual",
@@ -69,10 +92,10 @@
           "fr": "Atelier"
         },
         {
-          "en": "Flag",
-          "ar": "العلامة",
-          "es": "Señal",
-          "fr": "Signalement"
+          "en": "Condition",
+          "ar": "الحالة",
+          "es": "Estado",
+          "fr": "État"
         }
       ],
       "children": [
@@ -85,10 +108,10 @@
           "next": [
             {
               "label": {
-                "en": "Flagged",
-                "ar": "معلّمة",
-                "es": "Señalado",
-                "fr": "Signalé"
+                "en": "Faulty",
+                "ar": "معيبة",
+                "es": "Con defecto",
+                "fr": "Défaut"
               },
               "chance": [
                 4,
@@ -97,10 +120,10 @@
             },
             {
               "label": {
-                "en": "Unflagged",
-                "ar": "بلا علامة",
-                "es": "No señalado",
-                "fr": "Non signalé"
+                "en": "Fine",
+                "ar": "سليمة",
+                "es": "Bien",
+                "fr": "Sans défaut"
               },
               "chance": [
                 76,
@@ -118,10 +141,10 @@
           "next": [
             {
               "label": {
-                "en": "Flagged",
-                "ar": "معلّمة",
-                "es": "Señalado",
-                "fr": "Signalé"
+                "en": "Faulty",
+                "ar": "معيبة",
+                "es": "Con defecto",
+                "fr": "Défaut"
               },
               "chance": [
                 6,
@@ -131,10 +154,10 @@
             },
             {
               "label": {
-                "en": "Unflagged",
-                "ar": "بلا علامة",
-                "es": "No señalado",
-                "fr": "Non signalé"
+                "en": "Fine",
+                "ar": "سليمة",
+                "es": "Bien",
+                "fr": "Sans défaut"
               },
               "chance": [
                 14,
@@ -145,28 +168,28 @@
         }
       ],
       "caption": {
-        "en": "Both workshops contribute flagged items. Restrict the final sample to those two leaves.",
-        "ar": "تساهم الورشتان بقطع معلّمة. احصر العيّنة النهائية في هذين الفرعين.",
-        "es": "Ambos talleres aportan artículos señalados. Limita la muestra final a esas dos hojas.",
-        "fr": "Les deux ateliers ont des articles signalés. Restreignez l’univers final à ces deux feuilles."
+        "en": "Follow each path from left to right. Two paths end in “Faulty”: 4 toys from A and 6 from B.",
+        "ar": "تتبّع كل مسار من اليسار إلى اليمين. ينتهي مساران بكلمة «معيبة»: ٤ ألعاب من A و٦ من B.",
+        "es": "Sigue cada camino de izquierda a derecha. Dos terminan en «Con defecto»: 4 juguetes de A y 6 de B.",
+        "fr": "Suivez chaque chemin de gauche à droite. Deux finissent par « Défaut » : 4 jouets de A et 6 de B."
       }
     },
     {
       "t": "def",
       "text": {
-        "en": "Conditional probability restricts the sample to outcomes matching the evidence. Bayes’ rule finds the probability of a cause after observing that evidence.",
-        "ar": "يحصر الاحتمال الشرطي العيّنة في النتائج التي توافق المعلومة الجديدة. وتحسب قاعدة بايز احتمال سبب بعد ملاحظة تلك المعلومة.",
-        "es": "La probabilidad condicional limita la muestra a los resultados que coinciden con la evidencia. La regla de Bayes halla la probabilidad de una causa después de observar esa evidencia.",
-        "fr": "Une probabilité conditionnelle restreint l’univers aux issues compatibles avec l’observation. La formule de Bayes donne la probabilité d’une cause après cette observation."
+        "en": "Conditional probability asks how likely something is once we know a new fact: look only at the cases that fit the fact. Bayes’ rule uses this to find how likely each possible cause is.",
+        "ar": "الاحتمال الشرطي يسأل: ما احتمال أمر ما بعد أن عرفنا معلومة جديدة؟ ننظر فقط إلى الحالات التي توافق المعلومة. وقاعدة بايز تستخدم ذلك لإيجاد احتمال كل سبب ممكن.",
+        "es": "La probabilidad condicional pregunta qué tan probable es algo cuando ya sabemos un dato nuevo: se miran solo los casos que lo cumplen. La regla de Bayes usa esto para hallar qué tan probable es cada causa posible.",
+        "fr": "La probabilité conditionnelle demande quelle est la chance d’une chose quand on connaît un fait nouveau : on ne regarde que les cas qui y correspondent. La règle de Bayes s’en sert pour trouver la probabilité de chaque cause possible."
       }
     },
     {
       "t": "why",
       "text": {
-        "en": "The numerator is one joint path. The denominator is the total probability of the evidence, obtained by adding all disjoint paths that produce it.",
-        "ar": "البسط احتمال مسار مشترك واحد. والمقام احتمال المعلومة الجديدة، ويُحسب بجمع احتمالات كل المسارات المنفصلة التي تؤدّي إليها.",
-        "es": "El numerador es un solo camino conjunto. El denominador es la probabilidad total de la evidencia, que se obtiene sumando todos los caminos disjuntos que la producen.",
-        "fr": "Le numérateur est un seul chemin conjoint. Le dénominateur est la probabilité totale de l’observation, obtenue en additionnant tous les chemins disjoints qui y mènent."
+        "en": "On top, put the case we ask about: faulty **and** from B (6). Below, put every way of being faulty: from A or from B (4 + 6 = 10). The formula does the same with probabilities.",
+        "ar": "في البسط نضع الحالة التي نسأل عنها: معيبة **و**من B، أي ٦. وفي المقام نضع كل الألعاب المعيبة: من A أو من B، أي ٤ + ٦ = ١٠. والقانون يفعل الشيء نفسه بالاحتمالات.",
+        "es": "Arriba va el caso que nos interesa: defectuoso **y** de B (6). Abajo van todas las formas de ser defectuoso: de A o de B (4 + 6 = 10). La fórmula hace lo mismo con probabilidades.",
+        "fr": "En haut, le cas recherché : défectueux **et** venant de B (6). En bas, toutes les façons d’être défectueux : de A ou de B (4 + 6 = 10). La formule fait de même avec des probabilités."
       }
     },
     {
@@ -355,10 +378,10 @@
       "t": "summary",
       "items": [
         {
-          "en": "Conditional probability restricts the sample to outcomes matching the evidence. Bayes’ rule finds the probability of a cause after observing that evidence.",
-          "ar": "يحصر الاحتمال الشرطي العيّنة في النتائج التي توافق المعلومة الجديدة. وتحسب قاعدة بايز احتمال سبب بعد ملاحظة تلك المعلومة.",
-          "es": "La probabilidad condicional limita la muestra a los resultados que coinciden con la evidencia. La regla de Bayes halla la probabilidad de una causa después de observar esa evidencia.",
-          "fr": "Une probabilité conditionnelle restreint l’univers aux issues compatibles avec l’observation. La formule de Bayes donne la probabilité d’une cause après cette observation."
+          "en": "New evidence changes the group you look at. Count only the cases that match the evidence.",
+          "ar": "المعلومة الجديدة تغيّر المجموعة التي ننظر إليها. نعدّ فقط الحالات التي توافقها.",
+          "es": "Un dato nuevo cambia el grupo que miramos. Cuenta solo los casos que lo cumplen.",
+          "fr": "Un nouvel indice change le groupe observé. Ne comptez que les cas qui y correspondent."
         },
         {
           "en": "Look at the condition first: it tells you which group to divide by.",
@@ -380,9 +403,15 @@
     }
   ],
   "definition": {
-    "en": "Conditional probability restricts the sample to outcomes matching the evidence. Bayes’ rule finds the probability of a cause after observing that evidence.",
-    "ar": "يحصر الاحتمال الشرطي العيّنة في النتائج التي توافق المعلومة الجديدة. وتحسب قاعدة بايز احتمال سبب بعد ملاحظة تلك المعلومة.",
-    "es": "La probabilidad condicional limita la muestra a los resultados que coinciden con la evidencia. La regla de Bayes halla la probabilidad de una causa después de observar esa evidencia.",
-    "fr": "Une probabilité conditionnelle restreint l’univers aux issues compatibles avec l’observation. La formule de Bayes donne la probabilité d’une cause après cette observation."
+    "en": "Conditional probability asks how likely something is once we know a new fact: look only at the cases that fit the fact. Bayes’ rule uses this to find how likely each possible cause is.",
+    "ar": "الاحتمال الشرطي يسأل: ما احتمال أمر ما بعد أن عرفنا معلومة جديدة؟ ننظر فقط إلى الحالات التي توافق المعلومة. وقاعدة بايز تستخدم ذلك لإيجاد احتمال كل سبب ممكن.",
+    "es": "La probabilidad condicional pregunta qué tan probable es algo cuando ya sabemos un dato nuevo: se miran solo los casos que lo cumplen. La regla de Bayes usa esto para hallar qué tan probable es cada causa posible.",
+    "fr": "La probabilité conditionnelle demande quelle est la chance d’une chose quand on connaît un fait nouveau : on ne regarde que les cas qui y correspondent. La règle de Bayes s’en sert pour trouver la probabilité de chaque cause possible."
+  },
+  "definitionNote": {
+    "en": "Among all 20 people, 2 are red. Once we keep only the 8 who match the evidence, the chance of red is 2 out of 8.",
+    "ar": "من بين ٢٠ شخصاً يوجد اثنان بالأحمر. وعندما نُبقي فقط الثمانية الذين يوافقون الدليل، يصبح احتمال الأحمر ٢ من ٨.",
+    "es": "De las 20 personas, 2 están en rojo. Si dejamos solo las 8 que cumplen el dato, la probabilidad de rojo es 2 de 8.",
+    "fr": "Parmi les 20 personnes, 2 sont en rouge. Si l’on garde seulement les 8 qui correspondent à l’indice, la chance de rouge est de 2 sur 8."
   }
 }

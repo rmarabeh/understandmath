@@ -42,10 +42,10 @@
     {
       "t": "p",
       "text": {
-        "en": "Represent $x²+5x+6$ with one $x×x$ square, five $x×1$ strips and six unit squares. Split the strips between two sides and see whether the small squares fill the corner.",
-        "ar": "مثّل $x²+5x+6$ بمربّع $x×x$ وخمسة أشرطة $x×1$ وستة مربّعات وحدة. وزّع الأشرطة بين الضلعين لترى هل تملأ المربّعات الصغيرة الركن.",
-        "es": "Representa $x²+5x+6$ con un cuadrado $x×x$, cinco tiras $x×1$ y seis cuadrados unitarios. Reparte las tiras entre dos lados y mira si los cuadrados pequeños llenan la esquina.",
-        "fr": "Représentez $x²+5x+6$ par un carré $x×x$, cinq bandes $x×1$ et six carrés unités. Répartissez les bandes entre deux côtés et voyez si les petits carrés remplissent le coin."
+        "en": "Take one $x×x$ square, five $x×1$ strips and six small squares. Together they have area $x²+5x+6$. Can you arrange them as one rectangle? Put some strips on one side and the rest on the other, and see whether the six small squares fill the corner.",
+        "ar": "خذ مربعاً واحداً $x×x$ وخمسة أشرطة $x×1$ وستة مربعات صغيرة. مساحتها معاً $x²+5x+6$. هل يمكنك ترتيبها في مستطيل واحد؟ ضع بعض الأشرطة على جانب والباقي على الجانب الآخر، وانظر هل تملأ المربعات الستة الركن.",
+        "es": "Toma un cuadrado $x×x$, cinco tiras $x×1$ y seis cuadrados pequeños. Juntos tienen área $x²+5x+6$. ¿Puedes formar un solo rectángulo? Pon algunas tiras en un lado y el resto en el otro, y mira si los seis cuadrados llenan la esquina.",
+        "fr": "Prenez un carré $x×x$, cinq bandes $x×1$ et six petits carrés. Ensemble, leur aire est $x²+5x+6$. Peut-on en faire un seul rectangle ? Placez quelques bandes d’un côté et le reste de l’autre, et voyez si les six petits carrés remplissent le coin."
       }
     },
     {
@@ -55,10 +55,27 @@
     {
       "t": "why",
       "text": {
-        "en": "The strips split into 2 and 3. Their sum is 5 and their corner uses $2×3=6$ squares. The sides are $x+2$ and $x+3$.",
-        "ar": "تنقسم الأشرطة إلى ٢ و٣. مجموعهما ٥ والركن يحتاج $2×3=6$ مربّعات. طولَا الضلعين $x+2$ و$x+3$.",
-        "es": "Las tiras se reparten en 2 y 3. Su suma es 5 y su esquina usa $2×3=6$ cuadrados. Los lados son $x+2$ y $x+3$.",
-        "fr": "Les bandes se répartissent en 2 et 3. Leur somme est 5 et leur coin utilise $2×3=6$ carrés. Les côtés sont $x+2$ et $x+3$."
+        "en": "It works with 2 strips on one side and 3 on the other: $2+3=5$ strips, and the corner needs $2×3=6$ small squares. So the sides of the rectangle are $x+2$ and $x+3$.",
+        "ar": "ينجح الترتيب بشريطين على جانب و٣ على الآخر: $2+3=5$ أشرطة، ويحتاج الركن إلى $2×3=6$ مربعات صغيرة. إذن ضلعا المستطيل $x+2$ و$x+3$.",
+        "es": "Funciona con 2 tiras en un lado y 3 en el otro: $2+3=5$ tiras, y la esquina necesita $2×3=6$ cuadrados. Los lados del rectángulo son $x+2$ y $x+3$.",
+        "fr": "Cela marche avec 2 bandes d’un côté et 3 de l’autre : $2+3=5$ bandes, et le coin demande $2×3=6$ petits carrés. Les côtés du rectangle sont donc $x+2$ et $x+3$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "area",
+      "mode": "prod",
+      "a": 4,
+      "b": 3,
+      "c": 2,
+      "la": "x",
+      "lb": "3",
+      "lc": "2",
+      "caption": {
+        "en": "The pieces have areas $x^2$, $3x$, $2x$ and 6. Read the side lengths to see $(x+3)(x+2)$.",
+        "ar": "مساحات القطع هي $x^2$ و$3x$ و$2x$ و٦. اقرأ طولي الضلعين لترى $(x+3)(x+2)$.",
+        "es": "Las piezas tienen áreas $x^2$, $3x$, $2x$ y 6. Lee las longitudes de los lados para ver $(x+3)(x+2)$.",
+        "fr": "Les morceaux ont pour aires $x^2$, $3x$, $2x$ et 6. Lisez les longueurs des côtés : $(x+3)(x+2)$."
       }
     },
     {
@@ -88,59 +105,54 @@
         "fr": "Un jardin d’aire connue"
       },
       "text": {
-        "en": "A rectangular garden has width $x$ and length $x+3$. Its area is 40 square metres. Which value of $x$ makes that true?",
-        "ar": "عرض حديقة مستطيلة $x$ وطولها $x+3$، ومساحتها ٤٠ متراً مربعاً. فما قيمة $x$؟",
-        "es": "Un jardín rectangular tiene ancho $x$ y largo $x+3$. Su área es de 40 metros cuadrados. ¿Qué valor de $x$ lo cumple?",
-        "fr": "Un jardin rectangulaire a pour largeur $x$ et pour longueur $x+3$. Son aire est de 40 mètres carrés. Quelle valeur de $x$ convient ?"
+        "en": "A garden is 3 m longer than it is wide, and its area is 40 square metres. How wide is it? If the width is $x$, the length is $x+3$. We look for two numbers that differ by 3 and multiply to 40.",
+        "ar": "حديقة طولها يزيد على عرضها ٣ م، ومساحتها ٤٠ متراً مربعاً. كم عرضها؟ إذا كان العرض $x$ فالطول $x+3$. نبحث عن عددين الفرق بينهما ٣ وحاصل ضربهما ٤٠.",
+        "es": "Un jardín es 3 m más largo que ancho y su área es de 40 metros cuadrados. ¿Cuánto mide de ancho? Si el ancho es $x$, el largo es $x+3$. Buscamos dos números cuya diferencia sea 3 y cuyo producto sea 40.",
+        "fr": "Un jardin est 3 m plus long que large et son aire est de 40 mètres carrés. Quelle est sa largeur ? Si la largeur est $x$, la longueur est $x+3$. On cherche deux nombres dont la différence est 3 et le produit 40."
       }
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
+      "kind": "chart",
+      "max": 40,
+      "items": [
         {
-          "icon": "▦",
           "label": {
-            "en": "Put the area pieces together",
-            "ar": "ركّب قطع المساحة",
-            "es": "Junta las piezas del área",
-            "fr": "Assembler les morceaux d’aire"
+            "en": "3 × 6",
+            "ar": "3 × 6",
+            "es": "3 × 6",
+            "fr": "3 × 6"
           },
-          "value": "x² + 5x + 6"
+          "value": 18,
+          "color": "#6366f1"
         },
         {
-          "icon": "▭",
           "label": {
-            "en": "Read both side lengths",
-            "ar": "اقرأ طولي الضلعين",
-            "es": "Lee las longitudes de ambos lados",
-            "fr": "Lire les deux côtés"
+            "en": "4 × 7",
+            "ar": "4 × 7",
+            "es": "4 × 7",
+            "fr": "4 × 7"
           },
-          "value": "(x + 2)(x + 3)"
+          "value": 28,
+          "color": "#6366f1"
+        },
+        {
+          "label": {
+            "en": "5 × 8",
+            "ar": "5 × 8",
+            "es": "5 × 8",
+            "fr": "5 × 8"
+          },
+          "value": 40,
+          "color": "#0d9488"
         }
       ],
+      "still": true,
       "caption": {
-        "en": "Put the area pieces together (x² + 5x + 6), Read both side lengths ((x + 2)(x + 3)).",
-        "ar": "ركّب قطع المساحة (x² + 5x + 6)، اقرأ طولي الضلعين ((x + 2)(x + 3)).",
-        "es": "Junta las piezas del área (x² + 5x + 6), Lee las longitudes de ambos lados ((x + 2)(x + 3)).",
-        "fr": "Assembler les morceaux d’aire (x² + 5x + 6), lire les deux côtés ((x + 2)(x + 3))."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "area",
-      "mode": "prod",
-      "a": 4,
-      "b": 3,
-      "c": 2,
-      "la": "x",
-      "lb": "3",
-      "lc": "2",
-      "caption": {
-        "en": "The pieces have areas $x^2$, $3x$, $2x$ and 6. Read the side lengths to see $(x+3)(x+2)$.",
-        "ar": "مساحات القطع هي $x^2$ و$3x$ و$2x$ و٦. اقرأ طولي الضلعين لترى $(x+3)(x+2)$.",
-        "es": "Las piezas tienen áreas $x^2$, $3x$, $2x$ y 6. Lee las longitudes de los lados para ver $(x+3)(x+2)$.",
-        "fr": "Les morceaux ont pour aires $x^2$, $3x$, $2x$ et 6. Lisez les longueurs des côtés : $(x+3)(x+2)$."
+        "en": "Try width × length: a width of 3 m gives 18, 4 m gives 28 and 5 m gives 40. The width is 5 m.",
+        "ar": "نجرّب العرض × الطول: العرض ٣ م يعطي ١٨، و٤ م يعطي ٢٨، و٥ م يعطي ٤٠. إذن العرض ٥ م.",
+        "es": "Probamos ancho × largo: con 3 m sale 18, con 4 m sale 28 y con 5 m sale 40. El ancho es 5 m.",
+        "fr": "Essayons largeur × longueur : 3 m donne 18, 4 m donne 28 et 5 m donne 40. La largeur est 5 m."
       }
     },
     {
@@ -214,10 +226,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Expanding $(x+m)(x+n)$ gives $x²+(m+n)x+mn$. The middle coefficient is the sum and the constant is the product.",
-        "ar": "بتوسيع $(x+m)(x+n)$ نحصل على $x²+(m+n)x+mn$. المعامل الأوسط هو المجموع والحد الثابت هو حاصل الضرب.",
-        "es": "Al desarrollar $(x+m)(x+n)$ se obtiene $x²+(m+n)x+mn$. El coeficiente central es la suma y la constante es el producto.",
-        "fr": "Développer $(x+m)(x+n)$ donne $x²+(m+n)x+mn$. Le coefficient du milieu est la somme et la constante est le produit."
+        "en": "Multiply back to check: $(x+m)(x+n)=x²+(m+n)x+mn$. The number in front of $x$ is the **sum** $m+n$, and the last number is the **product** $mn$.",
+        "ar": "نضرب لنتأكد: $(x+m)(x+n)=x²+(m+n)x+mn$. العدد المضروب في $x$ هو **المجموع** $m+n$، والعدد الأخير هو **حاصل الضرب** $mn$.",
+        "es": "Multiplica para comprobar: $(x+m)(x+n)=x²+(m+n)x+mn$. El número que acompaña a $x$ es la **suma** $m+n$ y el último es el **producto** $mn$.",
+        "fr": "Multipliez pour vérifier : $(x+m)(x+n)=x²+(m+n)x+mn$. Le nombre devant $x$ est la **somme** $m+n$ et le dernier est le **produit** $mn$."
       }
     },
     {
@@ -399,10 +411,10 @@
       "t": "summary",
       "items": [
         {
-          "en": "Expanding $(x+m)(x+n)$ gives $x²+(m+n)x+mn$. The middle coefficient is the sum and the constant is the product.",
-          "ar": "بتوسيع $(x+m)(x+n)$ نحصل على $x²+(m+n)x+mn$. المعامل الأوسط هو المجموع والحد الثابت هو حاصل الضرب.",
-          "es": "Al desarrollar $(x+m)(x+n)$ se obtiene $x²+(m+n)x+mn$. El coeficiente central es la suma y la constante es el producto.",
-          "fr": "Développer $(x+m)(x+n)$ donne $x²+(m+n)x+mn$. Le coefficient du milieu est la somme et la constante est le produit."
+          "en": "Multiply back to check: $(x+m)(x+n)=x²+(m+n)x+mn$. The number in front of $x$ is the **sum** $m+n$, and the last number is the **product** $mn$.",
+          "ar": "نضرب لنتأكد: $(x+m)(x+n)=x²+(m+n)x+mn$. العدد المضروب في $x$ هو **المجموع** $m+n$، والعدد الأخير هو **حاصل الضرب** $mn$.",
+          "es": "Multiplica para comprobar: $(x+m)(x+n)=x²+(m+n)x+mn$. El número que acompaña a $x$ es la **suma** $m+n$ y el último es el **producto** $mn$.",
+          "fr": "Multipliez pour vérifier : $(x+m)(x+n)=x²+(m+n)x+mn$. Le nombre devant $x$ est la **somme** $m+n$ et le dernier est le **produit** $mn$."
         },
         {
           "en": "Apply the zero-product rule once the equation is written with zero on one side.",
@@ -426,9 +438,15 @@
     }
   ],
   "definition": {
-    "en": "Factoring a quadratic means writing it as a product of simpler expressions when possible. The product is zero exactly when at least one factor is zero.",
-    "ar": "تحليل التعبير التربيعي يعني كتابته على صورة حاصل ضرب تعبيرات أبسط حين يمكن ذلك. ويساوي حاصل الضرب صفراً إذا وفقط إذا كان أحد العوامل على الأقل صفراً.",
-    "es": "Factorizar una expresión cuadrática significa escribirla, cuando es posible, como producto de expresiones más sencillas. El producto es cero exactamente cuando al menos un factor es cero.",
-    "fr": "Factoriser un trinôme du second degré, c’est l’écrire, si possible, comme un produit d’expressions plus simples. Le produit est nul exactement quand au moins un facteur est nul."
+    "en": "Factoring a quadratic expression means writing it as a multiplication of simpler expressions, when that is possible. It reverses expanding brackets.",
+    "ar": "تحليل العبارة التربيعية يعني كتابتها على صورة ضرب عبارات أبسط، عندما يمكن ذلك. وهو عكس فك الأقواس.",
+    "es": "Factorizar una expresión cuadrática es escribirla como un producto de expresiones más simples, cuando es posible. Es lo contrario de desarrollar paréntesis.",
+    "fr": "Factoriser une expression du second degré, c’est l’écrire comme un produit d’expressions plus simples, quand c’est possible. C’est l’inverse de développer des parenthèses."
+  },
+  "definitionNote": {
+    "en": "The four pieces have total area $x²+5x+6$. Together they make a rectangle with sides $x+2$ and $x+3$.",
+    "ar": "مجموع مساحات القطع الأربع $x²+5x+6$. وهي تكوّن معاً مستطيلاً ضلعاه $x+2$ و$x+3$.",
+    "es": "Las cuatro piezas suman un área de $x²+5x+6$. Juntas forman un rectángulo de lados $x+2$ y $x+3$.",
+    "fr": "Les quatre morceaux ont pour aire totale $x²+5x+6$. Ensemble, ils forment un rectangle de côtés $x+2$ et $x+3$."
   }
 }
