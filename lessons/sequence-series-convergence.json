@@ -18,10 +18,16 @@
     "fr": "Convergence des suites et des séries"
   },
   "definition": {
-    "en": "A **sequence** is an ordered list of terms. It converges if its terms eventually stay arbitrarily close to one finite number. A **series** adds the terms. It converges if the sequence of its partial sums approaches a finite number. Divergence means there is no finite limit.",
-    "ar": "**المتتالية** قائمة مرتّبة من الحدود. تتقارب إذا ظلت حدودها بعد حدّ معيّن قريبةً بقدر ما نريد من عدد منتهٍ واحد. أما **المتسلسلة** فهي جمع الحدود. تتقارب إذا اقتربت متتالية مجاميعها الجزئية من عدد منتهٍ. ويعني التباعد عدم وجود نهاية منتهية.",
-    "es": "Una **sucesión** es una lista ordenada de términos. Converge si, a partir de cierto punto, sus términos se quedan tan cerca como se quiera de un número finito. Una **serie** suma los términos. Converge si la sucesión de sus sumas parciales se acerca a un número finito. Divergencia significa que no hay límite finito.",
-    "fr": "Une **suite** est une liste ordonnée de termes. Elle converge si ses termes finissent par rester arbitrairement proches d’un même nombre fini. Une **série** additionne les termes. Elle converge si la suite de ses sommes partielles s’approche d’un nombre fini. Diverger signifie ne pas avoir de limite finie."
+    "en": "A **sequence** is an ordered list of numbers. It converges when its terms get as close as we like to one number and stay close. A **series** adds the terms. It converges when the running totals do the same. If there is no such number, it diverges.",
+    "ar": "**المتتالية** قائمة أعداد مرتّبة. تتقارب إذا اقتربت حدودها من عدد واحد بقدر ما نريد وبقيت قريبة منه. و**المتسلسلة** تجمع الحدود. وتتقارب إذا فعلت المجاميع الشيء نفسه. وإذا لم يوجد عدد كهذا نقول إنها تتباعد.",
+    "es": "Una **sucesión** es una lista ordenada de números. Converge cuando sus términos se acercan a un número tanto como queramos y se quedan cerca. Una **serie** suma los términos. Converge cuando las sumas acumuladas hacen lo mismo. Si no existe tal número, diverge.",
+    "fr": "Une **suite** est une liste ordonnée de nombres. Elle converge quand ses termes s’approchent d’un nombre autant qu’on le veut et en restent proches. Une **série** additionne les termes. Elle converge quand les sommes successives font de même. Si un tel nombre n’existe pas, elle diverge."
+  },
+  "definitionNote": {
+    "en": "Left: the terms $[[1|2]], [[1|4]], [[1|8]], …$ go towards 0. Right: the totals of the same numbers go towards 1.",
+    "ar": "في اليسار: الحدود $[[1|2]], [[1|4]], [[1|8]], …$ تتجه نحو ٠. وفي اليمين: مجاميع الأعداد نفسها تتجه نحو ١.",
+    "es": "Izquierda: los términos $[[1|2]], [[1|4]], [[1|8]], …$ van hacia 0. Derecha: las sumas de esos mismos números van hacia 1.",
+    "fr": "À gauche : les termes $[[1|2]], [[1|4]], [[1|8]], …$ vont vers 0. À droite : les sommes de ces mêmes nombres vont vers 1."
   },
   "question": {
     "en": "If each piece you add gets tiny, will your total settle down?",
@@ -53,19 +59,10 @@
     {
       "t": "h",
       "text": {
-        "en": "Two questions to ask",
-        "ar": "سؤالان مختلفان",
-        "es": "Dos preguntas que hacer",
-        "fr": "Deux questions à se poser"
-      }
-    },
-    {
-      "t": "def",
-      "text": {
-        "en": "Look at the last item to understand a **sequence**. Look at the total so far to understand a **series**. If the terms are $a_1,a_2,…$, the $n$th partial sum is $S_n=a_1+a_2+⋯+a_n$. An infinite series has a sum $S$ when $S_n$ approaches $S$.",
-        "ar": "انظر إلى الحدّ الحالي لفهم **المتتالية**، وإلى المجموع حتى الآن لفهم **المتسلسلة**. إذا كانت الحدود $a_1,a_2,…$ فإن المجموع الجزئي رقم $n$ هو $S_n=a_1+a_2+⋯+a_n$. مجموع المتسلسلة اللانهائية هو $S$ عندما تقترب $S_n$ من $S$.",
-        "es": "Mira el último elemento para entender una **sucesión**. Mira el total acumulado para entender una **serie**. Si los términos son $a_1,a_2,…$, la $n$-ésima suma parcial es $S_n=a_1+a_2+⋯+a_n$. Una serie infinita tiene suma $S$ cuando $S_n$ se acerca a $S$.",
-        "fr": "Regardez le dernier élément pour comprendre une **suite**. Regardez le total jusqu’ici pour comprendre une **série**. Si les termes sont $a_1,a_2,…$, la $n$-ième somme partielle est $S_n=a_1+a_2+⋯+a_n$. Une série infinie a une somme $S$ quand $S_n$ tend vers $S$."
+        "en": "Do the totals settle?",
+        "ar": "هل يستقر المجموع؟",
+        "es": "¿Se estabiliza el total?",
+        "fr": "Le total se stabilise-t-il ?"
       }
     },
     {
@@ -77,10 +74,10 @@
         "fr": "Deux façons de remplir un verre doseur"
       },
       "text": {
-        "en": "Imagine adding half a cup, then a quarter, then an eighth. Now compare that with adding one cup, then half a cup, then one third, and so on into a larger container. The portions in both recipes shrink towards zero. Do both totals settle?",
-        "ar": "تخيّل إضافة نصف كوب، ثم ربعه، ثم ثمنه. قارن ذلك بإضافة كوب، ثم نصف كوب، ثم ثلث كوب، وهكذا في وعاء أكبر. تصغر الإضافات في الحالتين حتى تقترب من الصفر. فهل يستقر المجموعان؟",
-        "es": "Imagina que añades media taza, luego un cuarto, luego un octavo. Compáralo ahora con añadir una taza, luego media, luego un tercio, y así sucesivamente, en un recipiente mayor. Las porciones de ambas recetas se reducen hacia cero. ¿Se estabilizan ambos totales?",
-        "fr": "Imaginez que vous ajoutez une demi-tasse, puis un quart, puis un huitième. Comparez avec une tasse, puis une demi-tasse, puis un tiers, etc., dans un récipient plus grand. Les portions des deux recettes tendent vers zéro. Les deux totaux se stabilisent-ils ?"
+        "en": "Pour half a cup, then a quarter, then an eighth, and so on. The cup never overflows: the total gets closer and closer to 1. Now pour 1 cup, then a half, then a third, then a quarter, and so on. The portions also get tiny, yet this total grows without end, however big the container. Compare the two below.",
+        "ar": "صبّ نصف كوب، ثم ربعاً، ثم ثُمناً، وهكذا. لا يفيض الكوب أبداً: يقترب المجموع أكثر فأكثر من ١. والآن صبّ كوباً، ثم نصفاً، ثم ثلثاً، ثم ربعاً، وهكذا. الكميات تصغر أيضاً، لكن هذا المجموع يزيد بلا نهاية مهما كبر الوعاء. قارن بينهما في الأسفل.",
+        "es": "Vierte media taza, luego un cuarto, luego un octavo, y así. La taza nunca se desborda: el total se acerca cada vez más a 1. Ahora vierte 1 taza, luego media, luego un tercio, luego un cuarto, y así. Las porciones también se hacen pequeñas, pero este total crece sin fin, por grande que sea el recipiente. Compara los dos abajo.",
+        "fr": "Versez une demi-tasse, puis un quart, puis un huitième, et ainsi de suite. La tasse ne déborde jamais : le total s’approche de plus en plus de 1. Versez maintenant 1 tasse, puis une demie, un tiers, un quart, etc. Les portions deviennent aussi minuscules, mais ce total augmente sans fin, quelle que soit la taille du récipient. Comparez les deux ci-dessous."
       }
     },
     {
@@ -97,12 +94,21 @@
       }
     },
     {
+      "t": "def",
+      "text": {
+        "en": "For a **sequence**, look at the terms $a_1,a_2,…$ one by one. For a **series**, look at the total so far: $S_n=a_1+a_2+⋯+a_n$. If the totals $S_n$ get closer and closer to a number $S$, then $S$ is the sum of the series.",
+        "ar": "في **المتتالية** ننظر إلى الحدود $a_1,a_2,…$ واحداً بعد الآخر. وفي **المتسلسلة** ننظر إلى المجموع حتى الآن: $S_n=a_1+a_2+⋯+a_n$. إذا اقتربت المجاميع $S_n$ أكثر فأكثر من عدد $S$ فإن $S$ هو مجموع المتسلسلة.",
+        "es": "En una **sucesión** miramos los términos $a_1,a_2,…$ uno por uno. En una **serie** miramos el total hasta ahora: $S_n=a_1+a_2+⋯+a_n$. Si los totales $S_n$ se acercan cada vez más a un número $S$, entonces $S$ es la suma de la serie.",
+        "fr": "Pour une **suite**, on regarde les termes $a_1,a_2,…$ un par un. Pour une **série**, on regarde le total obtenu jusque-là : $S_n=a_1+a_2+⋯+a_n$. Si les totaux $S_n$ s’approchent de plus en plus d’un nombre $S$, alors $S$ est la somme de la série."
+      }
+    },
+    {
       "t": "why",
       "text": {
-        "en": "If the totals approach $S$, then each new piece $a_n=S_n−S_{n−1}$ tends to $S−S=0$. This is a necessary condition. To decide whether a series with terms tending to zero actually converges, you need information about its partial sums or a convergence test.",
-        "ar": "إذا اقتربت المجاميع من $S$، فإن كل إضافة $a_n=S_n−S_{n−1}$ تقترب من $S−S=0$. هذا شرط لازم. وإذا اقتربت الحدود من الصفر، فنحتاج إلى معلومات عن المجاميع الجزئية أو إلى اختبار تقارب لحسم تقارب المتسلسلة.",
-        "es": "Si los totales se acercan a $S$, entonces cada trozo nuevo $a_n=S_n−S_{n−1}$ tiende a $S−S=0$. Es una condición necesaria. Para decidir si una serie cuyos términos tienden a cero converge de verdad, necesitas información sobre sus sumas parciales o un criterio de convergencia.",
-        "fr": "Si les totaux tendent vers $S$, alors chaque nouveau morceau $a_n=S_n−S_{n−1}$ tend vers $S−S=0$. C’est une condition nécessaire. Pour décider si une série dont les termes tendent vers zéro converge vraiment, il faut des informations sur ses sommes partielles ou un critère de convergence."
+        "en": "If the totals settle, the pieces we add must shrink to 0. But the reverse is not always true: pieces can shrink to 0 while the total keeps growing, as in $1+[[1|2]]+[[1|3]]+⋯$. So small pieces alone are not enough. We must check the totals.",
+        "ar": "إذا استقرّ المجموع فلا بد أن تصغر القطع التي نضيفها إلى الصفر. لكن العكس ليس صحيحاً دائماً: قد تصغر القطع إلى الصفر ويبقى المجموع يزيد، كما في $1+[[1|2]]+[[1|3]]+⋯$. إذن لا يكفي أن تصغر القطع، بل يجب أن نفحص المجاميع.",
+        "es": "Si el total se estabiliza, las piezas que sumamos tienen que reducirse a 0. Pero al revés no siempre es cierto: las piezas pueden ir a 0 y el total seguir creciendo, como en $1+[[1|2]]+[[1|3]]+⋯$. Que las piezas sean pequeñas no basta. Hay que mirar los totales.",
+        "fr": "Si le total se stabilise, les morceaux ajoutés doivent tendre vers 0. Mais l’inverse n’est pas toujours vrai : les morceaux peuvent tendre vers 0 et le total continuer d’augmenter, comme dans $1+[[1|2]]+[[1|3]]+⋯$. De petits morceaux ne suffisent donc pas. Il faut examiner les totaux."
       }
     },
     {

@@ -247,6 +247,7 @@ html[lang=ar] .box>b.label{letter-spacing:0;font-size:13px}
 .box p{margin:4px 0}
 .lesson .lesson-definition h2{color:var(--blue);font-size:16px;margin:0 0 4px}
 .definition-visual{display:block;width:100%;max-width:460px;height:auto;margin:14px auto 2px;direction:ltr}
+.lesson .definition-note{max-width:560px;margin:10px auto 2px;font-size:16px;color:var(--muted);text-align:center}
 .box.def{border-inline-start:5px solid var(--blue)}.box.def>b.label{color:var(--blue)}
 .box.thm{border-inline-start:5px solid var(--purple)}.box.thm>b.label{color:var(--purple)}
 .box.why{border-inline-start:5px solid var(--teal);background:var(--predict-bg)}.box.why>b.label{color:var(--teal)}
@@ -877,7 +878,7 @@ const I18N = {
     'wt.predict': 'For $f(x) = x²$ at $a = 1$, what number does the secant slope approach as h shrinks?', 'wt.aria': 'Graph of the function with a secant and a tangent at x = {a}',
     'wr.title': 'Rectangles under a curve', 'wr.n': 'Rectangles n', 'wr.left': 'Left', 'wr.mid': 'Midpoint', 'wr.right': 'Right',
     'wr.sum': 'Sum of rectangles', 'wr.exact': 'Exact area', 'wr.err': 'Error',
-    'wr.predict': '$y = x²$ is increasing on $[0, 2]$. Will left rectangles give too much or too little?', 'wr.aria': '{n} rectangles under y = x squared from 0 to 2'
+    'wr.predict': 'The rectangles stick out above the curve $y = x²$. What happens to the total when you use more of them?', 'wr.aria': '{n} rectangles under y = x squared from 0 to 2'
   },
   ar: {
     'brand': 'افهم الرياضيات', 'skip': 'تخطَّ إلى المحتوى', 'menu': 'القائمة', 'nav.label': 'التنقل الرئيسي',
@@ -1011,7 +1012,7 @@ const I18N = {
     'wt.predict': 'للدالة $f(x) = x²$ عند $a = 1$، إلى أي عدد يقترب ميل القاطع عندما تصغر h؟', 'wt.aria': 'رسم الدالة مع قاطع ومماس عند x = {a}',
     'wr.title': 'مستطيلات تحت المنحنى', 'wr.n': 'عدد المستطيلات n', 'wr.left': 'يسار', 'wr.mid': 'منتصف', 'wr.right': 'يمين',
     'wr.sum': 'مجموع المستطيلات', 'wr.exact': 'المساحة الدقيقة', 'wr.err': 'الخطأ',
-    'wr.predict': 'الدالة $y = x²$ متزايدة على $[0, 2]$. هل تعطي المستطيلات اليسرى قيمة أكبر أم أصغر من المساحة؟', 'wr.aria': '{n} مستطيلات تحت y = x² من 0 إلى 2'
+    'wr.predict': 'المستطيلات تخرج فوق المنحنى $y = x²$. ماذا يحدث للمجموع عندما تزيد عددها؟', 'wr.aria': '{n} مستطيلات تحت y = x² من 0 إلى 2'
   },
   es: {
     'brand': 'Entiende las Matemáticas',
@@ -1373,7 +1374,7 @@ const I18N = {
     'wr.sum': 'Suma de los rectángulos',
     'wr.exact': 'Área exacta',
     'wr.err': 'Error',
-    'wr.predict': '$y = x²$ es creciente en $[0, 2]$. ¿Los rectángulos por la izquierda darán de más o de menos?',
+    'wr.predict': 'Los rectángulos sobresalen por encima de la curva $y = x²$. ¿Qué le pasa al total cuando usas más?',
     'wr.aria': '{n} rectángulos bajo y = x al cuadrado de 0 a 2'
   },
   fr: {
@@ -1736,7 +1737,7 @@ const I18N = {
     'wr.sum': 'Somme des rectangles',
     'wr.exact': 'Aire exacte',
     'wr.err': 'Erreur',
-    'wr.predict': '$y = x²$ est croissante sur $[0, 2]$. Les rectangles de gauche donneront-ils trop ou pas assez ?',
+    'wr.predict': 'Les rectangles dépassent au-dessus de la courbe $y = x²$. Que devient le total quand on en utilise plus ?',
     'wr.aria': '{n} rectangles sous y = x au carré de 0 à 2'
   }
 };
@@ -2792,7 +2793,7 @@ function renderLesson(slug, topic) {
     ${topicCrumbs(activeTopic, L(ls.title))}
     <h1 id="lessontitle" tabindex="-1">${esc(L(ls.title))}</h1>
     <div class="meta"><span class="pill level">${esc(t('lvl.' + ls.difficulty))}</span><span class="pill">${esc(L(tp.name))}</span></div>
-    ${definition ? `<section class="box def lesson-definition" aria-labelledby="definition-title"><h2 id="definition-title" class="label">${esc(t('ls.def'))}</h2><p>${rich(L(definition))}</p>${definitionVisualHTML(slug)}</section>` : ''}
+    ${definition ? `<section class="box def lesson-definition" aria-labelledby="definition-title"><h2 id="definition-title" class="label">${esc(t('ls.def'))}</h2><p>${rich(L(definition))}</p>${definitionVisualHTML(slug)}${ls.definitionNote ? `<p class="definition-note">${rich(L(ls.definitionNote))}</p>` : ''}</section>` : ''}
     ${lessonRow(slug + ':goals', '', '', studyText('Goals and what to know first', 'أهداف الدرس وما يلزم معرفته قبله', 'Objetivos y conocimientos previos', 'Objectifs et prérequis'),
       `<b>${esc(t('ls.objectives'))}</b><ul>${ls.objectives.map(o => `<li>${rich(L(o))}</li>`).join('')}</ul>
       ${ls.prereq.length ? `<p class="tag">${esc(t('ls.prereq'))}${colon()}</p><div class="chiplinks">${ls.prereq.map(link).join('')}</div>` : ''}`)}
@@ -3115,6 +3116,8 @@ function visualSVG(b, prog = 1) {
     case 'cafe-tables': return vCafeTables(P);
     case 'matchstick-squares': return vMatchstickSquares(P);
     case 'even-shares': return vEvenShares(P);
+    case 'area-rectangles': return vAreaRectangles(b);
+    case 'growing-rectangle': return vGrowingRectangle(b);
     case 'pen-groups': return vPenGroups(b);
     case 'bottle-boxes': return vBottleBoxes();
     case 'ticket-total': return vTicketTotal();
@@ -3301,6 +3304,30 @@ function vFn(b, P) {
   (b.points || []).forEach((p, i) => { if (fin > 0) s += `<g opacity="${fin}"><circle cx="${pf.X(p.x)}" cy="${pf.Y(p.y)}" r="6" fill="${p.open ? 'var(--card)' : p.color || '#e11d48'}" stroke="${p.open ? p.color || '#e11d48' : '#fff'}" stroke-width="2"/>` +
     (p.label ? `<text x="${pf.X(p.x) + (p.dx ?? 10)}" y="${pf.Y(p.y) + (p.dy ?? -10)}" font-size="13" font-weight="bold" fill="${p.color || '#e11d48'}">${esc(vlabel(p.label))}</text>` : '') + '</g>'; });
   return { h: 292, svg: s };
+}
+
+/* The area under y = x² from 0 to 2, covered by more and more rectangles (right endpoints). */
+function vAreaRectangles(b) {
+  const W = 640, step = W / b.items.length, w = 160, base = 190, k = 40;
+  return { h: 226, svg: b.items.map(({ n, label }, i) => {
+    const x0 = step * (i + .5) - w / 2, X = x => x0 + x * w / 2, Y = y => base - y * k;
+    let bars = '', d = '';
+    for (let j = 1; j <= n; j++) { const x = 2 * j / n; bars += `<rect x="${X(x - 2 / n)}" y="${Y(x * x)}" width="${w / n}" height="${x * x * k}" fill="${VCOL[1]}" fill-opacity=".28" stroke="${VCOL[1]}" stroke-width="${n > 8 ? 1 : 2}"/>`; }
+    for (let j = 0; j <= 40; j++) { const x = j / 20; d += `${j ? 'L' : 'M'}${X(x)} ${Y(x * x).toFixed(1)} `; }
+    return bars + `<path d="${d}" fill="none" stroke="${VCOL[0]}" stroke-width="4"/><path d="M${x0 - 6} ${base} H${x0 + w + 6}" stroke="var(--muted)" stroke-width="2"/>` +
+      svgLabel(step * (i + .5), base + 28, label, 'var(--ink)', 15);
+  }).join('') };
+}
+
+/* A 4 × 3 rectangle whose sides grow: one strip for each side. */
+function vGrowingRectangle({ labels: q }) {
+  const u = 55, x = 170, y = 60, w = 4 * u, h = 3 * u, dl = 60, dw = 30;
+  const strip = (x, y, w, h, color) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${color}" fill-opacity=".3" stroke="${color}" stroke-width="2"/>`;
+  return { h: h + y + 40, svg: `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${VCOL[0]}" fill-opacity=".16" stroke="${VCOL[0]}" stroke-width="2.5"/>` +
+    strip(x + w, y, dl, h, VCOL[1]) + strip(x, y - dw, w, dw, VCOL[2]) +
+    `<rect x="${x + w}" y="${y - dw}" width="${dl}" height="${dw}" fill="none" stroke="var(--muted)" stroke-dasharray="4 4"/>` +
+    svgLabel(x + w / 2, y + h + 26, q.l, VCOL[0], 17) + svgLabel(x - 36, y + h / 2 + 6, q.w, VCOL[0], 17) +
+    svgLabel(x + w + dl + 62, y + h / 2 + 6, q.a, VCOL[1], 17) + svgLabel(x + w / 2, y - dw - 9, q.b, VCOL[2], 17) };
 }
 
 /* Plot a line and two repeated steps from three points on it. */
@@ -4484,7 +4511,7 @@ WIDGETS.tangent = {
 
 /* 10.6 Riemann sums for f(x) = x² on [0, 2] (exact area 8/3) */
 WIDGETS.riemann = {
-  title: 'wr.title', predict: 'wr.predict', defaults: { n: 4, m: 'left' },
+  title: 'wr.title', predict: 'wr.predict', defaults: { n: 2, m: 'right' },
   build: st => `<svg viewBox="0 0 400 300" role="img" data-svg></svg><div class="steps" data-res aria-live="polite"></div>
     <div class="wctl">${seg('m', [['left', t('wr.left')], ['mid', t('wr.mid')], ['right', t('wr.right')]], st.m)}</div>
     ${slider('n', t('wr.n'), 1, 60, 1, st.n)}`,

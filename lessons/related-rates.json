@@ -46,10 +46,10 @@
         "fr": "Une échelle qui glisse"
       },
       "text": {
-        "en": "A 5 m ladder slides against a wall. How fast is the top moving when the foot is 3 m from the wall?",
-        "ar": "ينزلق سلّم طوله ٥ أمتار بمحاذاة جدار. ما سرعة قمّته عندما تبعد القاعدة ٣ أمتار عن الجدار؟",
-        "es": "Una escalera de 5 m resbala contra una pared. ¿Con qué rapidez se mueve el extremo superior cuando el pie está a 3 m de la pared?",
-        "fr": "Une échelle de 5 m glisse le long d’un mur. À quelle vitesse son sommet se déplace-t-il quand son pied est à 3 m du mur ?"
+        "en": "A 5 m ladder leans against a wall. Its foot is 3 m from the wall, so its top is 4 m high. The foot slides away at 2 m/s. How fast does the top come down at that moment?",
+        "ar": "سلّم طوله ٥ م يستند إلى جدار. تبعد قاعدته ٣ م عن الجدار، فتكون قمته على ارتفاع ٤ م. تنزلق القاعدة مبتعدة بسرعة ٢ م/ث. ما سرعة نزول القمة في تلك اللحظة؟",
+        "es": "Una escalera de 5 m se apoya en una pared. Su pie está a 3 m de la pared y su parte alta, a 4 m de altura. El pie se aleja a 2 m/s. ¿A qué velocidad baja la parte alta en ese momento?",
+        "fr": "Une échelle de 5 m est appuyée contre un mur. Son pied est à 3 m du mur, donc son sommet est à 4 m de haut. Le pied s’éloigne à 2 m/s. À quelle vitesse le sommet descend-il à cet instant ?"
       }
     },
     {
@@ -68,21 +68,44 @@
       }
     },
     {
+      "t": "list",
+      "items": [
+        {
+          "en": "The ladder does not change length, so $x²+y²=5²$ at every moment.",
+          "ar": "طول السلّم لا يتغيّر، لذلك $x²+y²=5²$ في كل لحظة.",
+          "es": "La escalera no cambia de largo, así que $x²+y²=5²$ en todo momento.",
+          "fr": "L’échelle ne change pas de longueur, donc $x²+y²=5²$ à chaque instant."
+        },
+        {
+          "en": "After 0.1 s the foot is 3.2 m away. The top is then about 3.84 m high: it came down about 0.16 m.",
+          "ar": "بعد ٠٫١ ثانية تصبح القاعدة على بعد ٣٫٢ م، والقمة على ارتفاع نحو ٣٫٨٤ م: نزلت نحو ٠٫١٦ م.",
+          "es": "Tras 0.1 s el pie está a 3.2 m. La parte alta queda a unos 3.84 m: bajó unos 0.16 m.",
+          "fr": "Après 0.1 s, le pied est à 3.2 m. Le sommet est alors à environ 3.84 m : il est descendu d’environ 0.16 m."
+        },
+        {
+          "en": "That is about 1.6 m/s. The derivative gives the exact speed at the first moment: 1.5 m/s.",
+          "ar": "أي نحو ١٫٦ م/ث. والمشتقة تعطي السرعة بالضبط في اللحظة الأولى: ١٫٥ م/ث.",
+          "es": "Eso es cerca de 1.6 m/s. La derivada da la velocidad exacta en el primer instante: 1.5 m/s.",
+          "fr": "Cela fait environ 1.6 m/s. La dérivée donne la vitesse exacte au premier instant : 1.5 m/s."
+        }
+      ]
+    },
+    {
       "t": "def",
       "text": {
-        "en": "Related rates come from differentiating an equation that links changing quantities, treating each quantity as a function of time.",
-        "ar": "نحصل على المعدلات المرتبطة باشتقاق معادلة تربط مقادير متغيّرة، مع اعتبار كل مقدار دالة في الزمن.",
-        "es": "Las tasas relacionadas surgen al derivar una ecuación que vincula cantidades que cambian, tratando cada cantidad como función del tiempo.",
-        "fr": "On obtient des taux liés en dérivant une équation qui relie des quantités variables, chacune étant vue comme une fonction du temps."
+        "en": "Two quantities have related rates when an equation links them, so that when one changes the other must change too. We differentiate that equation with respect to time to find one rate from the other.",
+        "ar": "ترتبط سرعتا تغيّر مقدارين عندما تجمعهما معادلة، فإذا تغيّر أحدهما تغيّر الآخر معه. نشتق هذه المعادلة بالنسبة إلى الزمن لنجد إحدى السرعتين من الأخرى.",
+        "es": "Dos cantidades tienen tasas relacionadas cuando una ecuación las une: si cambia una, también cambia la otra. Derivamos esa ecuación respecto al tiempo para hallar una tasa a partir de la otra.",
+        "fr": "Deux quantités ont des taux liés quand une équation les relie : si l’une change, l’autre change aussi. On dérive cette équation par rapport au temps pour trouver un taux à partir de l’autre."
       }
     },
     {
       "t": "why",
       "text": {
-        "en": "The geometric constraint holds at every instant. Differentiate it while the lengths are still variables. Substitute the measurements for the chosen instant afterwards.",
-        "ar": "يبقى القيد الهندسي صحيحاً عند كل لحظة. اشتقه والأطوال ما زالت متغيّرات. عوّض بالقياسات عند اللحظة المطلوبة بعد الاشتقاق.",
-        "es": "La restricción geométrica se cumple en todo instante. Derívala mientras las longitudes siguen siendo variables. Sustituye después las medidas del instante elegido.",
-        "fr": "La contrainte géométrique est vraie à chaque instant. Dérivez-la tant que les longueurs sont encore des variables. Remplacez ensuite par les mesures de l’instant choisi."
+        "en": "Differentiate the equation first, while $x$ and $y$ are still letters. Put in the numbers 3 and 4 only at the end. If we put them in first, the lengths would look fixed and every rate would be 0.",
+        "ar": "اشتق المعادلة أولاً بينما $x$ و$y$ ما زالا حرفين. ولا تضع العددين ٣ و٤ إلا في النهاية. لو وضعناهما أولاً لظهر الطولان كأنهما ثابتان ولأصبح كل معدل صفراً.",
+        "es": "Primero deriva la ecuación, cuando $x$ e $y$ aún son letras. Pon los números 3 y 4 solo al final. Si los pones antes, las longitudes parecerían fijas y todas las tasas serían 0.",
+        "fr": "Dérivez d’abord l’équation, tant que $x$ et $y$ sont encore des lettres. Remplacez par 3 et 4 seulement à la fin. Si on le faisait avant, les longueurs sembleraient fixes et tous les taux seraient nuls."
       }
     },
     {
@@ -251,10 +274,10 @@
       "t": "summary",
       "items": [
         {
-          "en": "Related rates come from differentiating an equation that links changing quantities, treating each quantity as a function of time.",
-          "ar": "نحصل على المعدلات المرتبطة باشتقاق معادلة تربط مقادير متغيّرة، مع اعتبار كل مقدار دالة في الزمن.",
-          "es": "Las tasas relacionadas surgen al derivar una ecuación que vincula cantidades que cambian, tratando cada cantidad como función del tiempo.",
-          "fr": "On obtient des taux liés en dérivant une équation qui relie des quantités variables, chacune étant vue comme une fonction du temps."
+          "en": "When an equation links two changing quantities, differentiating it links their rates.",
+          "ar": "عندما تربط معادلة بين مقدارين متغيّرين، فإن اشتقاقها يربط بين معدلي تغيّرهما.",
+          "es": "Cuando una ecuación une dos cantidades que cambian, al derivarla se unen sus tasas.",
+          "fr": "Quand une équation relie deux quantités qui changent, la dériver relie leurs taux."
         },
         {
           "en": "Differentiate the time-dependent relationship first.",
@@ -272,9 +295,15 @@
     }
   ],
   "definition": {
-    "en": "Related rates come from differentiating an equation that links changing quantities, treating each quantity as a function of time.",
-    "ar": "نحصل على المعدلات المرتبطة باشتقاق معادلة تربط مقادير متغيّرة، مع اعتبار كل مقدار دالة في الزمن.",
-    "es": "Las tasas relacionadas surgen al derivar una ecuación que vincula cantidades que cambian, tratando cada cantidad como función del tiempo.",
-    "fr": "On obtient des taux liés en dérivant une équation qui relie des quantités variables, chacune étant vue comme une fonction du temps."
+    "en": "Two quantities have related rates when an equation links them, so that when one changes the other must change too. We differentiate that equation with respect to time to find one rate from the other.",
+    "ar": "ترتبط سرعتا تغيّر مقدارين عندما تجمعهما معادلة، فإذا تغيّر أحدهما تغيّر الآخر معه. نشتق هذه المعادلة بالنسبة إلى الزمن لنجد إحدى السرعتين من الأخرى.",
+    "es": "Dos cantidades tienen tasas relacionadas cuando una ecuación las une: si cambia una, también cambia la otra. Derivamos esa ecuación respecto al tiempo para hallar una tasa a partir de la otra.",
+    "fr": "Deux quantités ont des taux liés quand une équation les relie : si l’une change, l’autre change aussi. On dérive cette équation par rapport au temps pour trouver un taux à partir de l’autre."
+  },
+  "definitionNote": {
+    "en": "A ladder slides. Its length $L$ stays the same, so when the foot moves away, the top must come down.",
+    "ar": "سلّم ينزلق. طوله $L$ لا يتغيّر، لذلك عندما تبتعد قاعدته لا بد أن تنزل قمته.",
+    "es": "Una escalera se desliza. Su largo $L$ no cambia, así que cuando el pie se aleja, la parte de arriba tiene que bajar.",
+    "fr": "Une échelle glisse. Sa longueur $L$ ne change pas : quand le pied s’éloigne, le haut doit descendre."
   }
 }

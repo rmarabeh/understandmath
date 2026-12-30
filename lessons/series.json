@@ -45,15 +45,6 @@
   ],
   "blocks": [
     {
-      "t": "p",
-      "text": {
-        "en": "A sequence asks how its individual terms behave. A series asks how their running totals behave. See the related lesson on convergence to compare both graphs.",
-        "ar": "تسأل المتتالية عن سلوك الحدود المفردة، وتسأل المتسلسلة عن سلوك المجاميع الجزئية. انظر درس التقارب المرتبط للمقارنة بين الرسمين.",
-        "es": "En una sucesión se pregunta cómo se comportan sus términos uno a uno. En una serie se pregunta cómo se comportan sus sumas acumuladas. Mira la lección relacionada sobre convergencia para comparar ambas gráficas.",
-        "fr": "Avec une suite, on se demande comment se comportent ses termes. Avec une série, on se demande comment se comportent ses sommes cumulées. Voyez la leçon associée sur la convergence pour comparer les deux graphiques."
-      }
-    },
-    {
       "t": "h",
       "text": {
         "en": "Start with a real situation",
@@ -229,6 +220,15 @@
         "ar": "الصف الثاني هو المتتالية، والصف الأخير هو المتسلسلة التراكمية.",
         "es": "La segunda fila es la sucesión; la última, la serie acumulada.",
         "fr": "La deuxième ligne est la suite ; la dernière est la série des totaux."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "A **sequence** is the list itself: 10, 20, 30, … A **series** is what you get when you add the list: $10+20+30+…$",
+        "ar": "**المتتالية** هي القائمة نفسها: ١٠، ٢٠، ٣٠، … أما **المتسلسلة** فهي ما نحصل عليه عندما نجمع القائمة: $10+20+30+…$",
+        "es": "Una **sucesión** es la lista misma: 10, 20, 30, … Una **serie** es lo que sale al sumar la lista: $10+20+30+…$",
+        "fr": "Une **suite** est la liste elle-même : 10, 20, 30, … Une **série** est ce qu’on obtient en additionnant la liste : $10+20+30+…$"
       }
     },
     {
@@ -669,9 +669,15 @@
     }
   ],
   "definition": {
-    "en": "A series is a sum of terms of a sequence. An infinite series has a finite sum when the totals of its first terms approach a finite limit.",
-    "ar": "المتسلسلة مجموع حدود متتالية. ويكون للمتسلسلة اللانهائية مجموع منتهٍ إذا اقتربت مجاميع حدودها الأولى من نهاية منتهية.",
-    "es": "Una serie es una suma de términos de una sucesión. Una serie infinita tiene suma finita cuando los totales de sus primeros términos se acercan a un límite finito.",
-    "fr": "Une série est une somme de termes d’une suite. Une série infinie a une somme finie quand les totaux de ses premiers termes s’approchent d’une limite finie."
+    "en": "A series is what you get when you add the numbers of a sequence. Even an endless series can have a finite total, if the running totals settle near one number.",
+    "ar": "المتسلسلة هي ما نحصل عليه عند جمع أعداد متتالية. وحتى المتسلسلة التي لا تنتهي قد يكون لها مجموع محدود، إذا استقرّت المجاميع قرب عدد واحد.",
+    "es": "Una serie es lo que resulta al sumar los números de una sucesión. Incluso una serie infinita puede tener un total finito, si las sumas se estabilizan cerca de un número.",
+    "fr": "Une série est ce que l’on obtient en additionnant les nombres d’une suite. Même une série infinie peut avoir un total fini, si les sommes successives se stabilisent près d’un nombre."
+  },
+  "definitionNote": {
+    "en": "Fill half the bar, then half of what is left, and so on. The bar gets as full as you like, so the total is 1.",
+    "ar": "املأ نصف الشريط، ثم نصف ما بقي، وهكذا. يقترب الشريط من الامتلاء بقدر ما نريد، فالمجموع ١.",
+    "es": "Llena media barra, luego la mitad de lo que queda, y así. La barra se llena tanto como quieras: el total es 1.",
+    "fr": "Remplissez la moitié de la barre, puis la moitié du reste, et ainsi de suite. La barre se remplit autant qu’on veut : le total est 1."
   }
 }

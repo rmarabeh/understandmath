@@ -48,37 +48,6 @@
     {
       "t": "h",
       "text": {
-        "en": "Start with a rule for the slope",
-        "ar": "ابدأ بقاعدة للميل",
-        "es": "Empieza con una regla para la pendiente",
-        "fr": "Partir d’une règle pour la pente"
-      }
-    },
-    {
-      "t": "p",
-      "text": {
-        "en": "In $y′=−y$, the prime means a derivative with respect to time $t$. At every point with height $y$, the equation gives the slope of any solution through that point. An initial value $y(0)$ chooses where the solution starts.",
-        "ar": "في $y′=−y$، تعني الشرطة مشتقة بالنسبة إلى الزمن $t$. عند كل نقطة ارتفاعها $y$، تعطي المعادلة ميل أي حلّ يمرّ بها. وتحدّد القيمة الابتدائية $y(0)$ موضع بداية الحلّ.",
-        "es": "En $y′=−y$, la prima indica la derivada respecto al tiempo $t$. En cada punto de altura $y$, la ecuación da la pendiente de cualquier solución que pase por él. Un valor inicial $y(0)$ elige dónde empieza la solución.",
-        "fr": "Dans $y′=−y$, le prime désigne une dérivée par rapport au temps $t$. En tout point de hauteur $y$, l’équation donne la pente de toute solution passant par ce point. Une valeur initiale $y(0)$ choisit d’où part la solution."
-      }
-    },
-    {
-      "t": "widget",
-      "w": "initialValueField"
-    },
-    {
-      "t": "why",
-      "text": {
-        "en": "Each short line is a local slope from the same rule. Above zero the slopes point downward, below zero they point upward. The curve $y(t)=Ce^{−t}$ follows the field everywhere and starts at $C$.",
-        "ar": "يمثّل كل خط قصير ميلاً محلياً من القاعدة نفسها. فوق الصفر تنحدر الخطوط، وتحته تصعد. ويتّبع المنحنى $y(t)=Ce^{−t}$ هذا الحقل ويبدأ عند $C$.",
-        "es": "Cada línea corta es una pendiente local dada por la misma regla. Por encima de cero, las pendientes apuntan hacia abajo; por debajo, hacia arriba. La curva $y(t)=Ce^{−t}$ sigue el campo en todas partes y empieza en $C$.",
-        "fr": "Chaque petit trait est une pente locale donnée par la même règle. Au-dessus de zéro, les pentes descendent ; au-dessous, elles montent. La courbe $y(t)=Ce^{−t}$ suit partout le champ et part de $C$."
-      }
-    },
-    {
-      "t": "h",
-      "text": {
         "en": "Start with a real situation",
         "ar": "لنبدأ بموقف من الواقع",
         "es": "Empieza con una situación real",
@@ -98,48 +67,6 @@
         "ar": "كوب شاي حرارته ٩٠ درجة مئوية في غرفة حرارتها ٢٠ درجة. عندما يكون ساخناً جداً يبرد بسرعة، وكلما اقترب من حرارة الغرفة برد ببطء. نحن نعرف **قاعدة التغيّر**: معدل التبريد يتناسب مع الفرق عن حرارة الغرفة. هل يمكننا التنبؤ بالحرارة في أي لحظة؟",
         "es": "Una taza de té a 90 °C está en una habitación a 20 °C. Cuando está muy caliente se enfría rápido; al acercarse a la temperatura ambiente se enfría despacio. Conocemos la **regla del cambio**: la rapidez de enfriamiento es proporcional a la diferencia con la temperatura ambiente. ¿Podemos predecir la temperatura en cualquier momento?",
         "fr": "Une tasse de thé à 90 °C est posée dans une pièce à 20 °C. Quand il est très chaud, le thé refroidit vite ; en s’approchant de la température de la pièce, il refroidit lentement. On connaît la **règle du changement** : la vitesse de refroidissement est proportionnelle à l’écart avec la température de la pièce. Peut-on prédire la température à tout moment ?"
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "☕",
-          "label": {
-            "en": "Freshly poured tea",
-            "ar": "شاي صُبّ للتو",
-            "es": "Té recién servido",
-            "fr": "Thé fraîchement servi"
-          },
-          "value": "90 °C"
-        },
-        {
-          "icon": "🌡️",
-          "label": {
-            "en": "Room temperature",
-            "ar": "درجة حرارة الغرفة",
-            "es": "Temperatura ambiente",
-            "fr": "Température de la pièce"
-          },
-          "value": "20 °C"
-        },
-        {
-          "icon": "⏱️",
-          "label": {
-            "en": "Cooling slows over time",
-            "ar": "يتباطأ التبريد مع الزمن",
-            "es": "El enfriamiento se frena con el tiempo",
-            "fr": "Le refroidissement ralentit avec le temps"
-          },
-          "value": ""
-        }
-      ],
-      "caption": {
-        "en": "Freshly poured tea (90 °C), Room temperature (20 °C), Cooling slows over time.",
-        "ar": "شاي صُبّ للتو (90 °C)، درجة حرارة الغرفة (20 °C)، يتباطأ التبريد مع الزمن.",
-        "es": "Té recién servido (90 °C), Temperatura ambiente (20 °C), El enfriamiento se frena con el tiempo.",
-        "fr": "Thé fraîchement servi (90 °C), température de la pièce (20 °C), le refroidissement ralentit avec le temps."
       }
     },
     {
@@ -235,19 +162,50 @@
         ]
       ],
       "caption": {
-        "en": "The difference shrinks by roughly the same factor every 10 minutes (about half): exponential decay.",
-        "ar": "الفرق يتناقص بالعامل نفسه تقريباً كل ١٠ دقائق (نحو النصف): اضمحلال أسي.",
-        "es": "La diferencia se reduce aproximadamente por el mismo factor cada 10 minutos (cerca de la mitad): decrecimiento exponencial.",
-        "fr": "L’écart diminue à peu près du même facteur toutes les 10 minutes (environ la moitié) : décroissance exponentielle."
+        "en": "Every 10 minutes the difference from the room becomes about half: 70, 34, 17, …",
+        "ar": "كل ١٠ دقائق يصبح الفرق عن حرارة الغرفة نحو نصفه: ٧٠، ٣٤، ١٧، …",
+        "es": "Cada 10 minutos la diferencia con la habitación queda en casi la mitad: 70, 34, 17, …",
+        "fr": "Toutes les 10 minutes, l’écart avec la pièce est à peu près divisé par deux : 70, 34, 17, …"
       }
     },
     {
       "t": "p",
       "text": {
-        "en": "The rule \"rate of change = $−k$ × difference\" is a **differential equation**. Its solution is an exponential decay curve. Physics, medicine, ecology and economics are full of such rules: we know how things change, and differential equations turn that into predictions.",
-        "ar": "القاعدة «معدل التغيّر = $−k$ × الفرق» **معادلة تفاضلية**، وحلها منحنى اضمحلال أسي. والفيزياء والطب وعلم البيئة والاقتصاد مليئة بمثل هذه القواعد: نعرف كيف تتغير الأشياء، والمعادلات التفاضلية تحوّل ذلك إلى تنبؤات.",
-        "es": "La regla «tasa de cambio = $−k$ × diferencia» es una **ecuación diferencial**. Su solución es una curva de decrecimiento exponencial. La física, la medicina, la ecología y la economía están llenas de reglas así: sabemos cómo cambian las cosas, y las ecuaciones diferenciales lo convierten en predicciones.",
-        "fr": "La règle « taux de variation = $−k$ × écart » est une **équation différentielle**. Sa solution est une courbe de décroissance exponentielle. La physique, la médecine, l’écologie et l’économie sont pleines de règles de ce genre : on sait comment les choses changent, et les équations différentielles en tirent des prédictions."
+        "en": "The tea follows a simple rule: the bigger the difference from the room, the faster it cools. A rule like this, about how fast something changes, is a **differential equation**. Solving it gives the temperature at any time.",
+        "ar": "يتبع الشاي قاعدة بسيطة: كلما زاد الفرق عن حرارة الغرفة برد أسرع. والقاعدة التي تصف سرعة التغيّر مثل هذه تسمّى **معادلة تفاضلية**. وحلّها يعطينا درجة الحرارة في أي وقت.",
+        "es": "El té sigue una regla sencilla: cuanto mayor es la diferencia con la habitación, más rápido se enfría. Una regla así, sobre la rapidez de un cambio, es una **ecuación diferencial**. Al resolverla sabemos la temperatura en cualquier momento.",
+        "fr": "Le thé suit une règle simple : plus l’écart avec la pièce est grand, plus il refroidit vite. Une telle règle, qui dit à quelle vitesse une chose change, est une **équation différentielle**. La résoudre donne la température à tout instant."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Follow the slopes",
+        "ar": "اتبع الميول",
+        "es": "Sigue las pendientes",
+        "fr": "Suivez les pentes"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The rule $y′=−y$ tells the slope at every height. At height 2 the slope is −2: the curve falls fast. At height 1 it is −1: it falls more slowly. The starting value $y(0)$ tells where the curve begins. After that, just follow the slopes.",
+        "ar": "القاعدة $y′=−y$ تعطي الميل عند كل ارتفاع. عند الارتفاع ٢ الميل −٢، فينخفض المنحنى بسرعة. وعند الارتفاع ١ الميل −١، فينخفض أبطأ. والقيمة $y(0)$ تبيّن أين يبدأ المنحنى. وبعدها ما عليك إلا أن تتبع الميول.",
+        "es": "La regla $y′=−y$ da la pendiente a cada altura. A la altura 2 la pendiente es −2: la curva baja rápido. A la altura 1 es −1: baja más despacio. El valor inicial $y(0)$ dice dónde empieza la curva. Después basta con seguir las pendientes.",
+        "fr": "La règle $y′=−y$ donne la pente à chaque hauteur. À la hauteur 2, la pente est −2 : la courbe descend vite. À la hauteur 1, elle est −1 : la courbe descend plus lentement. La valeur de départ $y(0)$ dit où la courbe commence. Ensuite, il suffit de suivre les pentes."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "initialValueField"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Above zero the short lines point down, and below zero they point up. So every curve moves towards zero. The curve $y(t)=Ce^{−t}$ follows them everywhere and starts at height $C$.",
+        "ar": "فوق الصفر تتجه الخطوط القصيرة إلى الأسفل، وتحته إلى الأعلى. لذلك يتجه كل منحنى نحو الصفر. والمنحنى $y(t)=Ce^{−t}$ يتبعها في كل مكان ويبدأ من الارتفاع $C$.",
+        "es": "Por encima de cero las líneas cortas apuntan hacia abajo y por debajo, hacia arriba. Por eso todas las curvas van hacia cero. La curva $y(t)=Ce^{−t}$ las sigue siempre y empieza a la altura $C$.",
+        "fr": "Au-dessus de zéro, les petits traits descendent ; en dessous, ils montent. Toutes les courbes vont donc vers zéro. La courbe $y(t)=Ce^{−t}$ les suit partout et part de la hauteur $C$."
       }
     },
     {
@@ -324,10 +282,10 @@
     {
       "t": "why",
       "text": {
-        "en": "The function $e^{kt}$ has the special property that its derivative is $k$ times itself, so it fits the rule exactly. Many different curves satisfy the rule (one for each starting value); the **initial condition** $y(0) = y_0$ picks out the one that matches reality.",
-        "ar": "للدالة $e^{kt}$ خاصية مميزة: مشتقتها تساوي $k$ مضروباً في الدالة نفسها، لذا تطابق القاعدة تماماً. وهناك منحنيات كثيرة تحقق القاعدة (واحد لكل قيمة ابتدائية)، و**الشرط الابتدائي** $y(0) = y_0$ يختار المنحنى الذي يطابق الواقع.",
-        "es": "La función $e^{kt}$ tiene la propiedad especial de que su derivada es $k$ veces ella misma, así que cumple la regla exactamente. Muchas curvas distintas cumplen la regla (una por cada valor inicial); la **condición inicial** $y(0) = y_0$ elige la que coincide con la realidad.",
-        "fr": "La fonction $e^{kt}$ a la propriété particulière que sa dérivée vaut $k$ fois elle-même : elle vérifie donc exactement la règle. Beaucoup de courbes différentes vérifient la règle (une pour chaque valeur de départ) ; la **condition initiale** $y(0) = y_0$ choisit celle qui correspond à la réalité."
+        "en": "The derivative of $e^{kt}$ is $k$ times itself, which is exactly what the rule asks for. There is one curve for each starting value. Knowing where we start, $y(0)=y_0$, tells us which curve is ours.",
+        "ar": "مشتقة $e^{kt}$ هي $k$ مضروباً في الدالة نفسها، وهذا ما تطلبه القاعدة بالضبط. ولكل قيمة ابتدائية منحنى. ومعرفة نقطة البداية $y(0)=y_0$ تخبرنا أي منحنى هو المطلوب.",
+        "es": "La derivada de $e^{kt}$ es $k$ por ella misma, justo lo que pide la regla. Hay una curva para cada valor inicial. Saber dónde empezamos, $y(0)=y_0$, nos dice cuál es la nuestra.",
+        "fr": "La dérivée de $e^{kt}$ est $k$ fois elle-même, exactement ce que demande la règle. Il y a une courbe pour chaque valeur de départ. Savoir d’où l’on part, $y(0)=y_0$, dit laquelle est la nôtre."
       }
     },
     {
@@ -614,9 +572,15 @@
     }
   ],
   "definition": {
-    "en": "An **ordinary differential equation (ODE)** relates an unknown function of one independent variable to its ordinary derivatives. A solution is a function that makes the equation true, often selected by an initial condition.",
-    "ar": "تربط **المعادلة التفاضلية العادية** دالةً مجهولة لمتغيّر مستقل واحد بمشتقّاتها العادية. والحل دالة تحقّق المعادلة، ويحدّد الشرط الابتدائي في كثير من الحالات حلّاً بعينه.",
-    "es": "Una **ecuación diferencial ordinaria (EDO)** relaciona una función desconocida de una variable independiente con sus derivadas ordinarias. Una solución es una función que hace cierta la ecuación, a menudo seleccionada por una condición inicial.",
-    "fr": "Une **équation différentielle ordinaire (EDO)** relie une fonction inconnue d’une seule variable indépendante à ses dérivées ordinaires. Une solution est une fonction qui rend l’équation vraie, souvent choisie par une condition initiale."
+    "en": "An **ordinary differential equation** tells how fast a quantity changes, and we look for the quantity itself. It links an unknown function of one variable, often time, to its derivatives. A starting value often picks out one solution.",
+    "ar": "**المعادلة التفاضلية العادية** تخبرنا كم يسرع تغيّر مقدار ما، ونبحث نحن عن المقدار نفسه. فهي تربط دالة مجهولة في متغيّر واحد، غالباً الزمن، بمشتقاتها. وكثيراً ما تحدّد القيمة عند البداية حلاً واحداً.",
+    "es": "Una **ecuación diferencial ordinaria** dice qué tan rápido cambia una cantidad, y buscamos la cantidad misma. Relaciona una función desconocida de una variable, a menudo el tiempo, con sus derivadas. Un valor inicial suele elegir una solución.",
+    "fr": "Une **équation différentielle ordinaire** dit à quelle vitesse une quantité change, et on cherche la quantité elle-même. Elle relie une fonction inconnue d’une variable, souvent le temps, à ses dérivées. Une valeur de départ désigne souvent une solution."
+  },
+  "definitionNote": {
+    "en": "Each short line shows the direction to follow at that place. Start at the red point and follow them to draw the blue solution.",
+    "ar": "كل خط قصير يبيّن الاتجاه الذي نتبعه في ذلك الموضع. ابدأ من النقطة الحمراء واتبع الخطوط لترسم الحل الأزرق.",
+    "es": "Cada línea corta muestra la dirección que hay que seguir en ese lugar. Empieza en el punto rojo y síguelas para dibujar la solución azul.",
+    "fr": "Chaque petit trait montre la direction à suivre à cet endroit. Partez du point rouge et suivez-les pour dessiner la solution bleue."
   }
 }

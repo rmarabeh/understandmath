@@ -444,9 +444,15 @@
     }
   ],
   "definition": {
-    "en": "Bisection approximates a root by repeatedly halving an interval for a continuous function and keeping the half whose endpoints have opposite signs, unless the midpoint is already a root.",
-    "ar": "التنصيف يقرّب جذراً لدالة متصلة بتقسيم الفترة إلى نصفين مراراً والاحتفاظ بالنصف الذي تختلف فيه إشارتا الدالة عند الطرفين، إلا إذا كانت نقطة المنتصف جذراً بالفعل.",
-    "es": "La bisección aproxima una raíz de una función continua partiendo repetidamente un intervalo por la mitad y conservando la mitad cuyos extremos tienen signos opuestos, salvo que el punto medio ya sea una raíz.",
-    "fr": "La dichotomie approche une racine d’une fonction continue en divisant un intervalle par deux de façon répétée et en gardant la moitié dont les extrémités donnent des signes contraires, sauf si le milieu est déjà une racine."
+    "en": "The bisection method finds where an unbroken curve crosses zero. Start with an interval where the function is negative at one end and positive at the other. Cut it in half, keep the half where the sign changes, and repeat. If the middle gives exactly zero, you are done.",
+    "ar": "طريقة التنصيف تجد أين يقطع منحنى متصل الصفر. ابدأ بفترة تكون الدالة سالبة عند أحد طرفيها وموجبة عند الآخر. نصّفها، واحتفظ بالنصف الذي تتغير فيه الإشارة، ثم كرّر. وإذا أعطى المنتصف صفراً تماماً فقد وجدت الجذر.",
+    "es": "El método de bisección halla dónde una curva sin cortes cruza el cero. Empieza con un intervalo en el que la función sea negativa en un extremo y positiva en el otro. Divídelo por la mitad, quédate con la mitad donde cambia el signo y repite. Si el punto medio da exactamente cero, ya terminaste.",
+    "fr": "La méthode de dichotomie trouve où une courbe continue passe par zéro. Partez d’un intervalle où la fonction est négative à un bout et positive à l’autre. Coupez-le en deux, gardez la moitié où le signe change et recommencez. Si le milieu donne exactement zéro, c’est fini."
+  },
+  "definitionNote": {
+    "en": "The green bars show the interval after each step. It halves each time and always contains the red point, the root.",
+    "ar": "تبيّن الخطوط الخضراء الفترة بعد كل خطوة. تصغر إلى النصف كل مرة، وتبقى النقطة الحمراء، أي الجذر، داخلها دائماً.",
+    "es": "Las barras verdes muestran el intervalo en cada paso. Se reduce a la mitad cada vez y siempre contiene el punto rojo, la raíz.",
+    "fr": "Les barres vertes montrent l’intervalle à chaque étape. Il est divisé par deux à chaque fois et contient toujours le point rouge, la racine."
   }
 }

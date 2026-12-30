@@ -39,10 +39,10 @@
         "fr": "Deux tarifs de location"
       },
       "text": {
-        "en": "A room costs 6 riyals for a booking of up to 2 hours. For a booking longer than 2 hours, the total is 10 riyals. The total depends on which condition the booking meets.",
-        "ar": "استئجار قاعة لمدة لا تتجاوز ساعتين يكلف ٦ ريالات. وإذا تجاوز الحجز ساعتين فالتكلفة الإجمالية ١٠ ريالات. يتوقف السعر على الشرط الذي ينطبق على مدة الحجز.",
-        "es": "Una sala cuesta 6 riyales por una reserva de hasta 2 horas. Para una reserva de más de 2 horas, el total es de 10 riyales. El total depende de qué condición cumple la reserva.",
-        "fr": "Une salle coûte 6 riyals pour une réservation de 2 heures au plus. Pour une réservation de plus de 2 heures, le total est de 10 riyals. Le total dépend de la condition remplie."
+        "en": "Booking a room for up to 2 hours costs 6 riyals. If you stay longer than 2 hours, the price is 10 riyals. To know the price, first ask: which rule fits my time?",
+        "ar": "حجز غرفة حتى ساعتين يكلّف ٦ ريالات. وإذا بقيت أكثر من ساعتين يصبح السعر ١٠ ريالات. لمعرفة السعر اسأل أولاً: أي قاعدة تناسب الوقت الذي حجزته؟",
+        "es": "Reservar una sala hasta 2 horas cuesta 6 riales. Si te quedas más de 2 horas, el precio es 10 riales. Para saber el precio, pregunta primero: ¿qué regla corresponde a mi tiempo?",
+        "fr": "Réserver une salle jusqu’à 2 heures coûte 6 riyals. Si vous restez plus de 2 heures, le prix est de 10 riyals. Pour connaître le prix, demandez d’abord : quelle règle correspond à ma durée ?"
       }
     },
     {
@@ -241,10 +241,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Each rule applies only on its own domain. At a boundary, the inequality sign decides which formula supplies the actual output.",
-        "ar": "تُطبّق كل قاعدة على مجالها. وعند الحد تحدّد إشارة المتباينة أيّ قاعدة تعطي الناتج الفعلي.",
-        "es": "Cada regla se aplica solo en su propio dominio. En una frontera, el signo de desigualdad decide qué fórmula da la salida real.",
-        "fr": "Chaque règle ne s’applique que sur son propre domaine. À une frontière, le signe d’inégalité décide quelle formule donne la vraie sortie."
+        "en": "First find which condition your number meets, then use only that rule. At the change point, look at the sign: $≤$ includes the point and $<$ does not.",
+        "ar": "ابحث أولاً عن الشرط الذي يحققه عددك، ثم استخدم قاعدته فقط. وعند نقطة التحوّل انظر إلى الإشارة: $≤$ تشمل النقطة و$<$ لا تشملها.",
+        "es": "Primero busca qué condición cumple tu número y usa solo esa regla. En el punto de cambio, mira el signo: $≤$ incluye el punto y $<$ no.",
+        "fr": "Cherchez d’abord la condition que vérifie votre nombre, puis utilisez seulement cette règle. Au point de changement, regardez le signe : $≤$ inclut le point, $<$ non."
       }
     },
     {
@@ -384,10 +384,10 @@
       "t": "summary",
       "items": [
         {
-          "en": "Each rule applies only on its own domain. At a boundary, the inequality sign decides which formula supplies the actual output.",
-          "ar": "تُطبّق كل قاعدة على مجالها. وعند الحد تحدّد إشارة المتباينة أيّ قاعدة تعطي الناتج الفعلي.",
-          "es": "Cada regla se aplica solo en su propio dominio. En una frontera, el signo de desigualdad decide qué fórmula da la salida real.",
-          "fr": "Chaque règle ne s’applique que sur son propre domaine. À une frontière, le signe d’inégalité décide quelle formule donne la vraie sortie."
+          "en": "First find which condition your number meets, then use only that rule. At the change point, look at the sign: $≤$ includes the point and $<$ does not.",
+          "ar": "ابحث أولاً عن الشرط الذي يحققه عددك، ثم استخدم قاعدته فقط. وعند نقطة التحوّل انظر إلى الإشارة: $≤$ تشمل النقطة و$<$ لا تشملها.",
+          "es": "Primero busca qué condición cumple tu número y usa solo esa regla. En el punto de cambio, mira el signo: $≤$ incluye el punto y $<$ no.",
+          "fr": "Cherchez d’abord la condition que vérifie votre nombre, puis utilisez seulement cette règle. Au point de changement, regardez le signe : $≤$ inclut le point, $<$ non."
         },
         {
           "en": "Read which interval includes equality and use that interval’s rule.",
@@ -411,9 +411,15 @@
     }
   ],
   "definition": {
-    "en": "A piecewise function uses different formulas on different parts of its domain, with one output for each allowed input.",
-    "ar": "الدالة المعرّفة على أجزاء تستخدم قواعد مختلفة في أجزاء مختلفة من مجالها، وتعطي ناتجاً واحداً لكل مُدخل مسموح.",
-    "es": "Una función a trozos usa fórmulas distintas en partes distintas de su dominio, con una sola salida para cada entrada permitida.",
-    "fr": "Une fonction définie par morceaux utilise des formules différentes sur différentes parties de son domaine, avec une seule sortie pour chaque entrée permise."
+    "en": "A piecewise function uses different rules for different parts of its domain. Each input still gets exactly one output.",
+    "ar": "الدالة المعرّفة على أجزاء تستخدم قاعدة مختلفة لكل جزء من مجالها. ومع ذلك يكون لكل مُدخل ناتج واحد فقط.",
+    "es": "Una función a trozos usa reglas distintas en partes distintas de su dominio. Aun así, cada entrada tiene una sola salida.",
+    "fr": "Une fonction définie par morceaux utilise des règles différentes selon la partie de son domaine. Chaque entrée garde pourtant une seule sortie."
+  },
+  "definitionNote": {
+    "en": "Renting a hall costs 6 for up to 2 hours and 10 for longer. At exactly 2 hours the filled dot counts, so the price is 6.",
+    "ar": "استئجار قاعة يكلّف ٦ حتى ساعتين، و١٠ لأكثر من ذلك. عند ساعتين بالضبط نأخذ النقطة المملوءة، فالسعر ٦.",
+    "es": "Alquilar una sala cuesta 6 hasta 2 horas y 10 si es más tiempo. Con 2 horas exactas cuenta el punto relleno: el precio es 6.",
+    "fr": "Louer une salle coûte 6 jusqu’à 2 heures et 10 au-delà. À 2 heures exactement, c’est le point plein qui compte : le prix est 6."
   }
 }

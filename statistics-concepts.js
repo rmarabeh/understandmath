@@ -49,10 +49,10 @@ WIDGETS.drawDependence = {
 
 /* A two-stage tree. Each branch stores its numerator and denominator as counts. */
 function probabilityTreeSVG(tree, P = 1) {
-  const xs = [45, 270, 487], rootY = 153;
+  const xs = [45, 270, 487], rootY = 161;
   const heads = [tree.start, ...tree.stages, T('Full path', 'المسار الكامل', 'Camino', 'Chemin')];
   let svg = heads.map((heading, i) =>
-    vText([xs[0], xs[1], 466, 584][i], 28, heading, 'var(--ink)', 19)).join('');
+    vText([xs[0], xs[1], 466, 584][i], 22, heading, 'var(--ink)', 19)).join('');
   const ratio = ([n, d]) => `${n}/${d}`;
   const branch = (x, y, toX, toY, chance, highlighted, progress) => {
     const color = highlighted ? 'var(--primary-text)' : 'var(--muted)';
@@ -62,7 +62,7 @@ function probabilityTreeSVG(tree, P = 1) {
   };
   svg += `<circle cx="${xs[0]}" cy="${rootY}" r="6" fill="var(--ink)"/>`;
   tree.children.forEach(({ label, chance, next }, i) => {
-    const y = 91 + 124 * i;
+    const y = 99 + 124 * i;
     const active = next.some(outcome => outcome.highlight);
     const stage = vPhase(P, 0, .45);
     svg += branch(xs[0], rootY, xs[1], y, chance, active, stage);

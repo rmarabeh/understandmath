@@ -323,10 +323,10 @@
     {
       "t": "why",
       "text": {
-        "en": "A condition replaces the whole sample with one row or column. The cell count can stay the same while the denominator changes.",
-        "ar": "يستبدل الشرط العيّنة كلها بصف أو عمود واحد. قد يبقى عدد الخلية نفسه ويتغيّر المقام.",
-        "es": "Una condición sustituye toda la muestra por una fila o una columna. El recuento de la celda puede ser el mismo mientras cambia el denominador.",
-        "fr": "Une condition remplace l’échantillon entier par une ligne ou une colonne. L’effectif de la case peut rester le même alors que le dénominateur change."
+        "en": "Read the words after “given” or “among”. They tell you which row or column to use, and you divide by its total. The 12 stays the same, but $[[12|40]]$ and $[[12|20]]$ answer different questions.",
+        "ar": "اقرأ ما بعد كلمة «من بين» أو «إذا علمنا». فهو يحدد الصف أو العمود الذي نستخدمه، ونقسم على مجموعه. العدد ١٢ لا يتغيّر، لكن $[[12|40]]$ و$[[12|20]]$ يجيبان عن سؤالين مختلفين.",
+        "es": "Lee lo que viene después de «dado que» o «entre». Indica qué fila o columna usar, y se divide entre su total. El 12 no cambia, pero $[[12|40]]$ y $[[12|20]]$ responden a preguntas distintas.",
+        "fr": "Lisez ce qui suit « sachant que » ou « parmi ». Cela indique la ligne ou la colonne à utiliser, et on divise par son total. Le 12 ne change pas, mais $[[12|40]]$ et $[[12|20]]$ répondent à des questions différentes."
       }
     },
     {
@@ -450,10 +450,10 @@
     {
       "t": "why",
       "text": {
-        "en": "There are $9+89=98$ positive tests, of which only 9 are from people with the condition. The probability within the positive group is about 9.2%.",
-        "ar": "عدد النتائج الإيجابية $9+89=98$، منها ٩ فقط لأشخاص لديهم الحالة. الاحتمال داخل مجموعة النتائج الإيجابية نحو ٩٫٢٪.",
-        "es": "Hay $9+89=98$ pruebas positivas, de las cuales solo 9 son de personas con la enfermedad. La probabilidad dentro del grupo positivo es de aproximadamente 9.2%.",
-        "fr": "Il y a $9+89=98$ tests positifs, dont 9 seulement viennent de personnes malades. La probabilité à l’intérieur du groupe positif est d’environ 9.2 %."
+        "en": "Among 1,000 people, 98 test positive: 9 who have the condition and 89 who do not. So a positive test means a chance of only 9 out of 98, about 9%. Healthy people are so many that even a few mistakes among them outnumber the real cases.",
+        "ar": "من بين ١٠٠٠ شخص تظهر النتيجة إيجابية عند ٩٨: منهم ٩ لديهم الحالة و٨٩ ليست لديهم. إذن النتيجة الإيجابية تعني احتمال ٩ من ٩٨ فقط، أي نحو ٩٪. فالأصحّاء كثيرون جداً، حتى إن أخطاء قليلة بينهم تفوق الحالات الحقيقية عدداً.",
+        "es": "De 1000 personas, 98 dan positivo: 9 que tienen la enfermedad y 89 que no. Un positivo significa solo 9 de 98, cerca del 9%. Hay tantas personas sanas que unos pocos errores entre ellas superan a los casos reales.",
+        "fr": "Sur 1000 personnes, 98 ont un test positif : 9 qui ont la maladie et 89 qui ne l’ont pas. Un test positif ne donne donc que 9 chances sur 98, environ 9 %. Les personnes saines sont si nombreuses que quelques erreurs parmi elles dépassent les vrais cas."
       }
     },
     {
@@ -540,10 +540,10 @@
       "t": "summary",
       "items": [
         {
-          "en": "A condition replaces the whole sample with one row or column. The cell count can stay the same while the denominator changes.",
-          "ar": "يستبدل الشرط العيّنة كلها بصف أو عمود واحد. قد يبقى عدد الخلية نفسه ويتغيّر المقام.",
-          "es": "Una condición sustituye toda la muestra por una fila o una columna. El recuento de la celda puede ser el mismo mientras cambia el denominador.",
-          "fr": "Une condition remplace l’échantillon entier par une ligne ou une colonne. L’effectif de la case peut rester le même alors que le dénominateur change."
+          "en": "The condition tells you which row or column to use. Divide by that total.",
+          "ar": "الشرط يحدد الصف أو العمود الذي نستخدمه. ونقسم على مجموعه.",
+          "es": "La condición indica qué fila o columna usar. Divide entre ese total.",
+          "fr": "La condition indique la ligne ou la colonne à utiliser. Divisez par ce total."
         },
         {
           "en": "With a condition, divide by the size of the group named in that condition.",
@@ -567,9 +567,15 @@
     }
   ],
   "definition": {
-    "en": "A two-way table classifies the same observations in two ways. Each cell counts the observations that fit both its row and its column.",
-    "ar": "الجدول الثنائي يصنّف المشاهدات نفسها وفق صفتين. وتعدّ كل خلية المشاهدات التي تنتمي إلى صفّها وعمودها معاً.",
-    "es": "Una tabla de doble entrada clasifica las mismas observaciones de dos maneras. Cada celda cuenta las observaciones que corresponden a la vez a su fila y a su columna.",
-    "fr": "Un tableau à double entrée classe les mêmes observations de deux façons. Chaque case compte les observations qui correspondent à la fois à sa ligne et à sa colonne."
+    "en": "A two-way table sorts the same people or things by two questions at once. Each cell counts those that fit both its row and its column.",
+    "ar": "الجدول الثنائي يصنّف الأشخاص أو الأشياء نفسها بحسب سؤالين معاً. وكل خلية تعدّ من ينتمي إلى صفّها وعمودها معاً.",
+    "es": "Una tabla de doble entrada clasifica a las mismas personas o cosas con dos preguntas a la vez. Cada celda cuenta las que cumplen su fila y su columna.",
+    "fr": "Un tableau à double entrée classe les mêmes personnes ou objets selon deux questions à la fois. Chaque case compte ceux qui correspondent à sa ligne et à sa colonne."
+  },
+  "definitionNote": {
+    "en": "Two questions were asked: morning or evening, tea or coffee? The blue cell is in the evening row and in the tea column.",
+    "ar": "طُرح سؤالان: صباحاً أم مساءً؟ وشاي أم قهوة؟ والخلية الزرقاء تقع في صف المساء وفي عمود الشاي.",
+    "es": "Se hicieron dos preguntas: ¿mañana o tarde?, ¿té o café? La celda azul está en la fila de la tarde y en la columna del té.",
+    "fr": "On a posé deux questions : matin ou soir, thé ou café ? La case bleue est dans la ligne du soir et dans la colonne du thé."
   }
 }

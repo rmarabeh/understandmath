@@ -128,6 +128,8 @@ try {
           const kept = lesson.blocks.flatMap(block => block.blocks || block).filter(block => block.t === 'example' && block.explains || block.id?.startsWith('map')).length;
           if (shown !== kept) errors.push(`${lesson.slug}: ${shown} examples shown, expected ${kept}`);
           if (!article.querySelector('.lesson-definition svg.definition-visual')?.childElementCount) errors.push(`${lesson.slug}: the definition has no drawing`);
+          // The number lessons explain their drawings in the drawing itself.
+          if (!article.querySelector('.lesson-definition .definition-note')?.textContent.trim()) errors.push(`${lesson.slug}: the definition drawing has no explanation`);
           // Everyday uses come after the explanation, and the history comes last.
           const rowIds = [...article.querySelectorAll('.lesson-rows > .lesson-row')].map(row => row.dataset.row);
           const isUse = id => /^\d+(\.\d+)*$/.test(id.split(':')[1]) && lesson.blocks.some((block, k) => block.t === 'apply' && id.startsWith(`${lesson.slug}:${k}.`));
@@ -512,8 +514,8 @@ try {
   // The questions are hidden, but their answers must still be checked correctly if they are shown again.
   assert.deepEqual(await page.evaluate(() => {
     const graded = (key, value) => numericQuizCorrect(lessonForKey(key), value);
-    return [graded('sequences-recursion:36', '1,023'), graded('sequences-recursion:36', '١٬٠٢٣'),
-      graded('percentages:36', '25%'), graded('percentages:36', '٢٥٪'), graded('percentages:36', '75%')];
+    return [graded('sequences-recursion:35', '1,023'), graded('sequences-recursion:35', '١٬٠٢٣'),
+      graded('percentages:36', '25%'), graded('percentages:36', '٢٥٪'), graded('percentages:35', '75%')];
   }), [true, true, true, true, false]);
   assert.equal(await page.evaluate(() => parseNumber('1,25')), 1.25);
   assert.equal(await page.evaluate(() => parseNumber('3/8')), 0.375);

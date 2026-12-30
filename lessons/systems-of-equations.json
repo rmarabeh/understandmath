@@ -547,16 +547,16 @@
       "items": [
         {
           "title": {
-            "en": "Business",
-            "ar": "الأعمال",
-            "es": "Negocios",
-            "fr": "Commerce"
+            "en": "When does a stall start to earn?",
+            "ar": "متى يبدأ الكشك بالربح؟",
+            "es": "¿Cuándo empieza a ganar un puesto?",
+            "fr": "Quand un stand commence-t-il à gagner ?"
           },
           "text": {
-            "en": "A shop has costs and sales. The point where the two lines cross is where it stops losing money and starts to earn.",
-            "ar": "للمتجر تكاليف ومبيعات. نقطة تقاطع الخطين هي حيث تتوقف الخسارة ويبدأ الربح.",
-            "es": "Una tienda tiene costos y ventas. El punto donde se cruzan las dos rectas es donde deja de perder y empieza a ganar.",
-            "fr": "Un magasin a des coûts et des ventes. Le point où les deux droites se croisent est celui où il cesse de perdre de l’argent et commence à en gagner."
+            "en": "A juice stall pays 30 for the day plus 2 per cup, and sells each cup for 5. Costs are $y=2x+30$ and sales are $y=5x$. The lines meet at $x=10$: from the 11th cup on, the stall earns money.",
+            "ar": "كشك عصير يدفع ٣٠ لليوم و٢ لكل كوب، ويبيع الكوب بسعر ٥. التكلفة $y=2x+30$ والمبيعات $y=5x$. يلتقي الخطان عند $x=10$: ابتداءً من الكوب ١١ يربح الكشك.",
+            "es": "Un puesto de zumos paga 30 por día más 2 por vaso, y vende cada vaso a 5. Los costes son $y=2x+30$ y las ventas, $y=5x$. Las rectas se cruzan en $x=10$: desde el vaso 11, el puesto gana dinero.",
+            "fr": "Un stand de jus paie 30 par jour plus 2 par verre, et vend chaque verre 5. Les coûts sont $y=2x+30$ et les ventes $y=5x$. Les droites se coupent en $x=10$ : à partir du 11e verre, le stand gagne de l’argent."
           }
         },
         {
@@ -727,9 +727,15 @@
     }
   ],
   "definition": {
-    "en": "A system asks us to satisfy several equations at once. With two variables, a solution is a pair $(x,y)$ that lies on every equation’s graph.",
-    "ar": "نظام المعادلات يطلب قيماً تحقّق عدّة معادلات في الوقت نفسه. عند وجود متغيّرين، الحل زوج $(x,y)$ يقع على رسوم جميع المعادلات.",
-    "es": "Un sistema nos pide cumplir varias ecuaciones a la vez. Con dos variables, una solución es un par $(x,y)$ que está en la gráfica de todas las ecuaciones.",
-    "fr": "Un système demande de vérifier plusieurs équations à la fois. Avec deux variables, une solution est un couple $(x,y)$ situé sur le graphique de chaque équation."
+    "en": "A system of equations is a set of equations that must all be true together. With two unknowns, the solution is a pair $(x,y)$ that works in every equation.",
+    "ar": "نظام المعادلات مجموعة معادلات يجب أن تصحّ كلها معاً. وإذا كان فيه مجهولان، فالحل زوج $(x,y)$ يحقّق كل المعادلات.",
+    "es": "Un sistema de ecuaciones es un conjunto de ecuaciones que deben cumplirse a la vez. Con dos incógnitas, la solución es un par $(x,y)$ que cumple todas las ecuaciones.",
+    "fr": "Un système d’équations est un ensemble d’équations qui doivent être vraies ensemble. Avec deux inconnues, la solution est un couple $(x,y)$ qui vérifie toutes les équations."
+  },
+  "definitionNote": {
+    "en": "The lines cross at $(2,3)$. Check it in both: $3=2+1$ and $2+3=5$.",
+    "ar": "يتقاطع المستقيمان عند $(2,3)$. تحقّق في المعادلتين: $3=2+1$ و$2+3=5$.",
+    "es": "Las rectas se cortan en $(2,3)$. Compruébalo en las dos: $3=2+1$ y $2+3=5$.",
+    "fr": "Les droites se coupent en $(2,3)$. Vérifiez dans les deux : $3=2+1$ et $2+3=5$."
   }
 }
