@@ -380,6 +380,14 @@ try {
   await page.locator('#lang').selectOption('en');
   await row.locator('[data-widget=paperFolds]').waitFor();
   assert.equal(await page.locator('.lesson-row[open]').count(), 1);
+  // Even when the language changes before the browser reports that the row opened or closed.
+  const openAfterPress = lang => page.evaluate(lang => {
+    document.querySelector('[data-widget=paperFolds]').closest('details').querySelector('summary').click();
+    setLanguage(lang);
+    return document.querySelectorAll('.lesson-row[open]').length;
+  }, lang);
+  assert.equal(await openAfterPress('ar'), 0);
+  assert.equal(await openAfterPress('en'), 1);
 
   await page.goto(`${origin}/Understand_Math.html?lang=en#lessons`);
   await page.locator('#resume-lesson').waitFor();

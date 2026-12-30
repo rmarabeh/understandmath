@@ -2765,6 +2765,8 @@ function blockHTML(b, key, after = '') {
 function renderLesson(slug, topic) {
   const ls = lessonBySlug(slug), view = $('lessonview');
   if (!ls) { view.innerHTML = `<div class="lesson"><p class="notice">${esc(t('ls.notfound'))}</p><a class="btn" href="#lessons">${esc(t('ls.all'))}</a></div>`; return; }
+  // The toggle event comes a moment after the press, so read the rows themselves before replacing them.
+  view.querySelectorAll('.lesson-row').forEach(row => { if (row.open) OPEN_ROWS.add(row.dataset.row); else OPEN_ROWS.delete(row.dataset.row); });
   // Some lessons appear in more than one topic. Follow the topic the reader opened.
   const activeTopic = TOPICS[topic]?.lessons.some(entry => entry.slug === slug) ? topic : ls.topic;
   const tp = TOPICS[activeTopic];
