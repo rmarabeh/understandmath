@@ -281,14 +281,14 @@ const HISTORY_DIAGRAMS = {
     caption: T('Dividing a whole into a half and two quarters shows how ¾ can be written as the sum of two distinct unit fractions.',
       'يبيّن تقسيم الواحد إلى نصف وربعين كيف يمكن كتابة ثلاثة أرباع كمجموع كسرَي وحدة مختلفين.', 'Dividir un entero en una mitad y dos cuartos muestra cómo ¾ se puede escribir como suma de dos fracciones unitarias distintas.', 'Partager un tout en un demi et deux quarts montre comment écrire ¾ comme la somme de deux fractions unitaires distinctes.')
   },
-  'quadratic-functions': {
+  'factoring-quadratics': {
     drawing: `<rect x="74" y="10" width="120" height="120"/>
       <path class="history-shade" d="M156 92 H194 V130 H156 Z"/>
       <path d="M156 10 V130 M74 92 H194"/>
-      <text x="115" y="51">x²</text><text x="175" y="51">3x</text>
-      <text x="115" y="111">3x</text><text x="175" y="111">9</text>`,
-    caption: T('Completing the square. Add a 3 by 3 corner to the area $x²+6x$ to form a square of area $(x+3)²$. The drawing uses modern notation.',
-      'إكمال المربع. أضف مربعاً ضلعه ٣ إلى المساحة $x²+6x$ لتحصل على مربع مساحته $(x+3)²$. يستخدم الرسم الرموز الحديثة.', 'Completar el cuadrado. Añade una esquina de 3 por 3 al área $x²+6x$ para formar un cuadrado de área $(x+3)²$. El dibujo usa notación moderna.', 'Compléter le carré. Ajoutez un coin de 3 sur 3 à l’aire $x²+6x$ pour former un carré d’aire $(x+3)²$. Le dessin utilise la notation moderne.')
+      <text x="115" y="51">x²</text><text x="175" y="51">5x</text>
+      <text x="115" y="111">5x</text><text x="175" y="111">25</text>`,
+    caption: T('Completing the square. Add a 5 by 5 corner to the area $x²+10x$ to form a square of area $(x+5)²$. The drawing uses modern notation.',
+      'إكمال المربع. أضف مربعاً ضلعه ٥ إلى المساحة $x²+10x$ لتحصل على مربع مساحته $(x+5)²$. يستخدم الرسم الرموز الحديثة.', 'Completar el cuadrado. Añade una esquina de 5 por 5 al área $x²+10x$ para formar un cuadrado de área $(x+5)²$. El dibujo usa notación moderna.', 'Compléter le carré. Ajoutez un coin de 5 sur 5 à l’aire $x²+10x$ pour former un carré d’aire $(x+5)²$. Le dessin utilise la notation moderne.')
   },
   'graph-theory': {
     drawing: `<path d="M55 24 Q35 40 55 70 Q35 100 55 116 M55 24 Q75 40 55 70 Q75 100 55 116 M55 24 L205 70 L55 116 M55 70 H205"/>
