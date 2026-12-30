@@ -21,7 +21,7 @@ function vRealWorldScene(b, P) {
 }
 
 function vMessageTree(P) {
-  const stages = [[250], [105, 250, 395], [53, 105, 157, 198, 250, 302, 343, 395, 447]];
+  const stages = [[217], [72, 217, 362], [20, 72, 124, 165, 217, 269, 310, 362, 414]];
   const heights = [35, 104, 184];
   const colours = ['var(--primary-text)', 'var(--predict-ink)', 'var(--primary-text)'];
   const labels = [
@@ -45,7 +45,7 @@ function vMessageTree(P) {
         <path d="M${x - 12} ${y - 7} l12 8 12 -8" fill="none" stroke="${colours[day]}" stroke-width="2"/>
       </g>`;
     });
-    svg += vText(550, y + 5, labels[day], 'var(--ink)', 18, 'middle', `opacity="${phase}"`);
+    svg += vText(537, y + 5, labels[day], 'var(--ink)', 16, 'middle', `opacity="${phase}"`);
   });
   return { h: 214, svg };
 }
@@ -106,8 +106,8 @@ function vLemonadePour(P) {
       vText(centre, 35, servings === 1 ? T('One pitcher', 'إبريق واحد', 'Una jarra', 'Une carafe') : T('Double the recipe', 'ضاعف الوصفة', 'El doble de la receta', 'Doubler la recette'), glass, 22);
     for (const [row, count, color] of [[0, 2 * servings, lemon], [1, 3 * servings, water]]) {
       const y = 65 + 37 * row;
-      const label = row === 0 ? T('Lemon juice', 'عصير الليمون', 'Jugo de limón', 'Jus de citron') : T('Water', 'الماء', 'Agua', 'Eau');
-      svg += vText(left + 60, y + 5, label, glass, 17);
+      const label = row === 0 ? T('Lemon', 'الليمون', 'Limón', 'Citron') : T('Water', 'الماء', 'Agua', 'Eau');
+      svg += vText(left + 52, y + 5, label, glass, 15);
       for (let i = 0; i < count; i++) {
         svg += `<g data-ingredient="${row === 0 ? 'juice' : 'water'}" transform="translate(${left + 116 + i * 28} ${y})">${cup(color)}</g>`;
       }

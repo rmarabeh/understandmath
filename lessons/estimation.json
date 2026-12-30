@@ -54,159 +54,40 @@
     {
       "t": "model",
       "title": {
-        "en": "How many people are in the stadium?",
-        "ar": "كم شخصاً في الملعب؟",
-        "es": "¿Cuántas personas hay en el estadio?",
-        "fr": "Combien de personnes dans le stade ?"
+        "en": "Is 100 riyals enough?",
+        "ar": "هل تكفي ١٠٠ ريال؟",
+        "es": "¿Bastan 100 riyales?",
+        "fr": "100 riyals suffisent-ils ?"
       },
       "text": {
-        "en": "A news report says 80 000 fans watched a match. Is that believable? You cannot count them, but you can estimate: about how many seats are in one row, how many rows are in one section, and how many sections are there?",
-        "ar": "يقول تقرير إخباري إن ٨٠٠٠٠ مشجع شاهدوا مباراة. هل هذا معقول؟ لا يمكنك عدّهم، لكن يمكنك التقدير: كم مقعداً تقريباً في الصف الواحد؟ وكم صفاً في القسم الواحد؟ وكم قسماً في الملعب؟",
-        "es": "Una noticia dice que 80 000 aficionados vieron un partido. ¿Es creíble? No puedes contarlos, pero sí estimar: ¿cuántos asientos hay más o menos en una fila, cuántas filas en una sección y cuántas secciones hay?",
-        "fr": "Un journal annonce que 80 000 supporters ont assisté à un match. Est-ce crédible ? Vous ne pouvez pas les compter, mais vous pouvez estimer : environ combien de sièges dans une rangée, combien de rangées dans une tribune, et combien de tribunes ?"
+        "en": "You want three things that cost 19, 31 and 48 riyals. You have 100 riyals. Without a calculator, can you buy them all?",
+        "ar": "تريد شراء ثلاثة أشياء أسعارها ١٩ و٣١ و٤٨ ريالاً، ومعك ١٠٠ ريال. هل تكفي من دون آلة حاسبة؟",
+        "es": "Quieres tres cosas que cuestan 19, 31 y 48 riyales. Tienes 100 riyales. Sin calculadora, ¿puedes comprarlas todas?",
+        "fr": "Vous voulez trois articles à 19, 31 et 48 riyals. Vous avez 100 riyals. Sans calculatrice, pouvez-vous tout acheter ?"
       }
     },
     {
-      "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
+      "t": "list",
+      "items": [
         {
-          "icon": "🪑",
-          "label": {
-            "en": "Estimate one row",
-            "ar": "قدّر مقاعد صف واحد",
-            "es": "Estima una fila",
-            "fr": "Estimer une rangée"
-          },
-          "value": ""
+          "en": "Replace each price with the nearest ten: 19 ≈ 20, 31 ≈ 30, 48 ≈ 50.",
+          "ar": "استبدل كل سعر بأقرب عشرة: 19 ≈ 20، و31 ≈ 30، و48 ≈ 50.",
+          "es": "Cambia cada precio por la decena más cercana: 19 ≈ 20, 31 ≈ 30, 48 ≈ 50.",
+          "fr": "Remplacez chaque prix par la dizaine la plus proche : 19 ≈ 20, 31 ≈ 30, 48 ≈ 50."
         },
         {
-          "icon": "▦",
-          "label": {
-            "en": "Count rows per section",
-            "ar": "عدّ الصفوف في كل قسم",
-            "es": "Cuenta filas por sección",
-            "fr": "Compter les rangées par tribune"
-          },
-          "value": ""
+          "en": "Add the easy numbers: $20 + 30 + 50 = 100$.",
+          "ar": "اجمع الأعداد السهلة: $20 + 30 + 50 = 100$.",
+          "es": "Suma los números fáciles: $20 + 30 + 50 = 100$.",
+          "fr": "Additionnez les nombres faciles : $20 + 30 + 50 = 100$."
         },
         {
-          "icon": "🏟️",
-          "label": {
-            "en": "Scale to the stadium",
-            "ar": "عمّم التقدير على الملعب",
-            "es": "Amplía a todo el estadio",
-            "fr": "Étendre au stade entier"
-          },
-          "value": ""
+          "en": "The estimate is right at 100, so check: $19 + 31 + 48 = 98$. It is enough, just.",
+          "ar": "التقدير يساوي ١٠٠ تماماً، لذلك نتحقّق: $19 + 31 + 48 = 98$. المبلغ يكفي، لكن بفارق صغير.",
+          "es": "La estimación llega justo a 100, así que compruébalo: $19 + 31 + 48 = 98$. Basta por poco.",
+          "fr": "L’estimation tombe juste sur 100, alors vérifiez : $19 + 31 + 48 = 98$. Cela suffit, de peu."
         }
-      ],
-      "caption": {
-        "en": "Estimate one row, Count rows per section, Scale to the stadium.",
-        "ar": "قدّر مقاعد صف واحد، عدّ الصفوف في كل قسم، عمّم التقدير على الملعب.",
-        "es": "Estima una fila, Cuenta filas por sección, Amplía a todo el estadio.",
-        "fr": "Estimer une rangée, compter les rangées par tribune, étendre au stade entier."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "barmodel",
-      "total": 80000,
-      "parts": 40,
-      "shade": 40,
-      "partLabel": " ",
-      "totalLabel": {
-        "en": "≈ 80 000 seats",
-        "ar": "≈ ٨٠٠٠٠ مقعد",
-        "es": "≈ 80 000 asientos",
-        "fr": "≈ 80 000 sièges"
-      },
-      "color": "#2563eb",
-      "caption": {
-        "en": "40 sections × about 2000 seats each.",
-        "ar": "٤٠ قسماً × نحو ٢٠٠٠ مقعد في كل قسم.",
-        "es": "40 secciones × unos 2000 asientos cada una.",
-        "fr": "40 tribunes × environ 2000 sièges chacune."
-      }
-    },
-    {
-      "t": "table",
-      "head": [
-        {
-          "en": "Step",
-          "ar": "الخطوة",
-          "es": "Paso",
-          "fr": "Étape"
-        },
-        {
-          "en": "Estimate",
-          "ar": "التقدير",
-          "es": "Estimación",
-          "fr": "Estimation"
-        },
-        {
-          "en": "Running total",
-          "ar": "المجموع التراكمي",
-          "es": "Total acumulado",
-          "fr": "Total en cours"
-        }
-      ],
-      "rows": [
-        [
-          {
-            "en": "seats in a row",
-            "ar": "مقاعد الصف",
-            "es": "asientos en una fila",
-            "fr": "sièges dans une rangée"
-          },
-          "≈ 40",
-          "40"
-        ],
-        [
-          {
-            "en": "rows in a section",
-            "ar": "صفوف القسم",
-            "es": "filas en una sección",
-            "fr": "rangées dans une tribune"
-          },
-          "≈ 50",
-          "40 × 50 = 2000"
-        ],
-        [
-          {
-            "en": "sections",
-            "ar": "الأقسام",
-            "es": "secciones",
-            "fr": "tribunes"
-          },
-          "≈ 40",
-          "2000 × 40 = 80 000"
-        ]
-      ],
-      "caption": {
-        "en": "Three rough guesses multiply to a believable total: the report is plausible.",
-        "ar": "ثلاثة تخمينات تقريبية تُضرب لتعطي مجموعاً معقولاً: التقرير قابل للتصديق.",
-        "es": "Tres estimaciones aproximadas se multiplican y dan un total creíble: la noticia es verosímil.",
-        "fr": "Trois estimations grossières donnent par multiplication un total crédible : l’annonce est plausible."
-      }
-    },
-    {
-      "t": "p",
-      "text": {
-        "en": "No single guess was exact, but errors partly cancel out: one guess too high, another too low. Breaking a hard question into easy pieces is called **Fermi estimation**, after the physicist Enrico Fermi, who liked to ask students questions like \"how many piano tuners are there in Chicago?\".",
-        "ar": "لم يكن أي تخمين دقيقاً، لكن الأخطاء تلغي بعضها جزئياً: تخمين أكبر من اللازم وآخر أصغر. وتقسيم السؤال الصعب إلى أجزاء سهلة يُسمى **تقدير فيرمي**، نسبةً إلى الفيزيائي إنريكو فيرمي الذي كان يحب أن يسأل طلابه أسئلة مثل «كم عدد مصلحي البيانو في شيكاغو؟».",
-        "es": "Ninguna estimación por separado era exacta, pero los errores se compensan en parte: una se pasa y otra se queda corta. Dividir una pregunta difícil en partes fáciles se llama **estimación de Fermi**, por el físico Enrico Fermi, a quien le gustaba hacer a sus estudiantes preguntas como «¿cuántos afinadores de pianos hay en Chicago?».",
-        "fr": "Aucune estimation n’était exacte, mais les erreurs se compensent en partie : l’une est trop haute, l’autre trop basse. Décomposer une question difficile en morceaux faciles s’appelle l’**estimation de Fermi**, d’après le physicien Enrico Fermi, qui aimait demander à ses étudiants, par exemple, « combien y a-t-il d’accordeurs de piano à Chicago ? »."
-      }
-    },
-    {
-      "t": "def",
-      "text": {
-        "en": "An **estimate** is an approximate value found with simple, rounded numbers. Its goal is to be close enough to decide or to check, usually within the right power of ten (the right \"order of magnitude\").",
-        "ar": "**التقدير** قيمة تقريبية نحصل عليها بأعداد بسيطة مقرّبة. وهدفه أن يكون قريباً بما يكفي لاتخاذ قرار أو للتحقق، وعادةً ضمن قوة العشرة الصحيحة («رتبة المقدار» الصحيحة).",
-        "es": "Una **estimación** es un valor aproximado que se halla con números sencillos y redondeados. Su objetivo es estar lo bastante cerca para decidir o comprobar, normalmente dentro de la potencia de diez correcta (el «orden de magnitud» correcto).",
-        "fr": "Une **estimation** est une valeur approchée obtenue avec des nombres simples et arrondis. Son but est d’être assez proche pour décider ou vérifier, en général à la bonne puissance de dix (le bon « ordre de grandeur »)."
-      }
+      ]
     },
     {
       "t": "visual",
@@ -260,6 +141,53 @@
         "ar": "التقريب يعني القفز إلى أقرب عشرة: 43 أقرب إلى 40، و47 أقرب إلى 50. ونقطة المنتصف 45 هي الفاصل.",
         "es": "Redondear significa saltar a la decena **más cercana**: 43 está más cerca de 40 y 47, más cerca de 50. El punto medio, 45, decide.",
         "fr": "Arrondir, c’est sauter à la dizaine la plus **proche** : 43 est plus proche de 40, 47 est plus proche de 50. Le milieu, 45, marque la limite."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "How many people fit in a stadium?",
+        "ar": "كم شخصاً يتسع له الملعب؟",
+        "es": "¿Cuántas personas caben en un estadio?",
+        "fr": "Combien de personnes dans un stade ?"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The news says that 80,000 people watched a match. Is that possible? We cannot count them, but we can split the question into three easy guesses.",
+        "ar": "يقول الخبر إن ٨٠٠٠٠ شخص شاهدوا المباراة. هل هذا ممكن؟ لا نستطيع عدّهم، لكن يمكن أن نقسم السؤال إلى ثلاثة تخمينات سهلة.",
+        "es": "La noticia dice que 80 000 personas vieron un partido. ¿Es posible? No podemos contarlas, pero podemos dividir la pregunta en tres estimaciones fáciles.",
+        "fr": "On annonce que 80 000 personas ont vu un match. Est-ce possible ? On ne peut pas les compter, mais on peut découper la question en trois estimations faciles."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "stadium-seats",
+      "still": true,
+      "caption": {
+        "en": "About 40 seats in a row, 50 rows in a section and 40 sections: about 80,000 seats. The report is believable.",
+        "ar": "نحو ٤٠ مقعداً في الصف، و٥٠ صفاً في القسم، و٤٠ قسماً في الملعب: نحو ٨٠٠٠٠ مقعد. فالخبر معقول.",
+        "es": "Unos 40 asientos por fila, 50 filas por sección y 40 secciones: unos 80 000 asientos. La noticia es creíble.",
+        "fr": "Environ 40 sièges par rangée, 50 rangées par tribune et 40 tribunes : environ 80 000 sièges. L’annonce est crédible."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "No guess was exact, but the answer is close enough to judge the news. Splitting a hard question into easy guesses is called a **Fermi estimate**, after the physicist Enrico Fermi.",
+        "ar": "لم يكن أي تخمين دقيقاً، لكن الجواب قريب بما يكفي للحكم على الخبر. تقسيم السؤال الصعب إلى تخمينات سهلة يُسمّى **تقدير فيرمي**، نسبةً إلى الفيزيائي إنريكو فيرمي.",
+        "es": "Ninguna estimación fue exacta, pero la respuesta es lo bastante cercana para juzgar la noticia. Dividir una pregunta difícil en estimaciones fáciles se llama **estimación de Fermi**, por el físico Enrico Fermi.",
+        "fr": "Aucune estimation n’était exacte, mais la réponse est assez proche pour juger l’annonce. Découper une question difficile en estimations faciles s’appelle une **estimation de Fermi**, du nom du physicien Enrico Fermi."
+      }
+    },
+    {
+      "t": "def",
+      "text": {
+        "en": "An **estimate** is an approximate value found with simple, rounded numbers. It should be close enough to make a decision or to check an answer.",
+        "ar": "**التقدير** قيمة تقريبية نحصل عليها بأعداد بسيطة مقرّبة. ويكفي أن يكون قريباً بما يساعدنا على اتخاذ قرار أو التحقّق من جواب.",
+        "es": "Una **estimación** es un valor aproximado que se obtiene con números sencillos y redondeados. Debe ser lo bastante cercana para decidir o comprobar una respuesta.",
+        "fr": "Une **estimation** est une valeur approchée obtenue avec des nombres simples et arrondis. Elle doit être assez proche pour décider ou vérifier une réponse."
       }
     },
     {
@@ -334,20 +262,6 @@
     {
       "t": "apply",
       "items": [
-        {
-          "title": {
-            "en": "Shopping",
-            "ar": "التسوق",
-            "es": "Compras",
-            "fr": "Achats"
-          },
-          "text": {
-            "en": "Three items cost 19, 31 and 48. Think 20 + 30 + 50, and expect to pay about 100.",
-            "ar": "ثلاثة أشياء أسعارها ١٩ و٣١ و٤٨. فكّر: ٢٠ + ٣٠ + ٥٠، وتوقّع أن تدفع نحو ١٠٠.",
-            "es": "Tres artículos cuestan 19, 31 y 48. Piensa 20 + 30 + 50 y espera pagar unos 100.",
-            "fr": "Trois articles coûtent 19, 31 et 48. Pensez 20 + 30 + 50 et attendez-vous à payer environ 100."
-          }
-        },
         {
           "title": {
             "en": "Engineering",

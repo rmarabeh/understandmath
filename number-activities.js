@@ -130,3 +130,137 @@ WIDGETS.numberline = {
 };
 // Nothing in these two moves by itself, so they need no speed buttons.
 WIDGETS.packOranges.ownSpeed = WIDGETS.commonPieces.ownSpeed = true;
+
+/** Lamps that are worth 128, 64, … 1. A lit lamp is written 1 and counted, a dark one is written 0. */
+function registerLamps(name, count, title, prompt, buttons, note) {
+  const worth = Array.from({ length: count }, (_, i) => 2 ** (count - 1 - i));
+  registerExample(name, title, prompt, {
+    defaults: { value: 0 },
+    act(action, value, st) {
+      if (action === 'lamp') st.value ^= +value;
+      if (action === 'show') st.value = +value;
+    }
+  });
+  const bulb = '<svg viewBox="0 0 40 50" aria-hidden="true"><path d="M20 3 a16 16 0 0 1 9 29 v6 h-18 v-6 a16 16 0 0 1 9 -29 Z"/><path d="M13 43 h14" fill="none"/></svg>';
+  Object.assign(WIDGETS[name], {
+    ownSpeed: true,
+    build: () => `<div class="lamps" dir="ltr" style="--lamps:${count}">${worth.map(v => `<button type="button" data-act="lamp" data-v="${v}">${v}${bulb}<b></b></button>`).join('')}</div>
+      <div class="steps" aria-live="polite" data-example-result></div>
+      ${exampleControls(...buttons.map(([label, value]) => exampleButton('show', L(label), value)))}`,
+    draw(el, { value }) {
+      const on = worth.filter(v => value & v), digits = value.toString(2).padStart(count, '0');
+      el.querySelectorAll('[data-act=lamp]').forEach((lamp, i) => {
+        lamp.setAttribute('aria-pressed', String(digits[i] === '1'));
+        lamp.querySelector('b').textContent = digits[i];
+      });
+      const sum = on.length > 1 ? `${on.join(' + ')} = ${value}` : String(value);
+      el.querySelector('[data-example-result]').innerHTML = rich(`$${sum}$`) + `<div>${rich(note(value, digits))}</div>`;
+    }
+  });
+}
+registerLamps('lampNumber', 4, T('Light the lamps to make 13', 'أضئ المصابيح لتحصل على ١٣', 'Enciende lámparas para formar 13', 'Allumez des lampes pour faire 13'),
+  T('Press a lamp to turn it on or off. The number above a lamp is its value.', 'اضغط على المصباح لتضيئه أو تطفئه. العدد فوق المصباح هو قيمته.', 'Pulsa una lámpara para encenderla o apagarla. El número de arriba es su valor.', 'Appuyez sur une lampe pour l’allumer ou l’éteindre. Le nombre au-dessus est sa valeur.'),
+  [[T('Show 13', 'اعرض ١٣', 'Mostrar 13', 'Afficher 13'), 13], [T('All off', 'أطفئ الكل', 'Apagar todas', 'Tout éteindre'), 0]],
+  (value, digits) => value === 13 ? exampleCopy(`This is 13. In binary we write ${digits}.`, `هذا هو العدد ١٣. نكتبه في النظام الثنائي ${digits}.`, `Esto es 13. En binario se escribe ${digits}.`, `C’est 13. En binaire, on écrit ${digits}.`)
+    : value > 13 ? exampleCopy('That is more than 13. Turn a lamp off.', 'هذا أكبر من ١٣. أطفئ مصباحاً.', 'Es más de 13. Apaga una lámpara.', 'C’est plus que 13. Éteignez une lampe.')
+    : exampleCopy(`We still need ${13 - value}.`, `ما زلنا نحتاج إلى ${13 - value}.`, `Todavía faltan ${13 - value}.`, `Il manque encore ${13 - value}.`));
+registerLamps('lampByte', 8, T('One byte: eight lamps', 'بايت واحد: ثمانية مصابيح', 'Un byte: ocho lámparas', 'Un octet : huit lampes'),
+  T('Press “Letter A”, then turn on the lamp worth 2. Which letter do you get?', 'اضغط على «الحرف A»، ثم أضئ المصباح الذي قيمته ٢. أيّ حرف يظهر؟', 'Pulsa «Letra A» y enciende la lámpara que vale 2. ¿Qué letra sale?', 'Appuyez sur « Lettre A », puis allumez la lampe qui vaut 2. Quelle lettre obtenez-vous ?'),
+  [[T('Letter A', 'الحرف A', 'Letra A', 'Lettre A'), 65], [T('All on', 'أضئ الكل', 'Encender todas', 'Tout allumer'), 255], [T('All off', 'أطفئ الكل', 'Apagar todas', 'Tout éteindre'), 0]],
+  (value, digits) => value > 64 && value < 91
+    ? exampleCopy(`The byte ${digits} stores the letter ${String.fromCharCode(value)}.`, `البايت ${digits} يحفظ الحرف ${String.fromCharCode(value)}.`, `El byte ${digits} guarda la letra ${String.fromCharCode(value)}.`, `L’octet ${digits} enregistre la lettre ${String.fromCharCode(value)}.`)
+    : exampleCopy(`The byte is ${digits}.`, `البايت هو ${digits}.`, `El byte es ${digits}.`, `L’octet est ${digits}.`));
+
+/** Fold a sheet in half again and again; the pile beside it shows the layers from the side. */
+registerExample('foldPaper', T('Fold the paper', 'اطوِ الورقة', 'Dobla el papel', 'Pliez le papier'),
+  T('How many layers will there be after 5 folds? Guess first, then fold.', 'كم طبقة ستصبح بعد ٥ طيّات؟ خمّن أولاً، ثم اطوِ الورقة.', '¿Cuántas capas habrá después de 5 dobleces? Adivina primero y luego dobla.', 'Combien de couches après 5 pliages ? Devinez d’abord, puis pliez.'), {
+  defaults: { folds: 0, shown: 0 }, height: 250,
+  controls: () => exampleControls(
+    exampleButton('fold', exampleCopy('Fold in half', 'اطوِ إلى النصف', 'Doblar por la mitad', 'Plier en deux')),
+    exampleButton('unfold', exampleCopy('Unfold once', 'افتح طيّة واحدة', 'Desdoblar una vez', 'Déplier une fois')),
+    exampleButton('reset', exampleCopy('Start again', 'ابدأ من جديد', 'Volver a empezar', 'Recommencer'))),
+  act(action, value, st) {
+    if (action === 'fold') st.folds = Math.min(10, st.folds + 1);
+    if (action === 'unfold') st.folds = Math.max(0, st.folds - 1);
+    if (action === 'reset') st.folds = 0;
+  },
+  draw(el, st) {
+    const { folds, shown } = st, layers = 2 ** folds;
+    st.shown = folds;
+    el.querySelector('[data-act=fold]').disabled = folds === 10;
+    el.querySelector('[data-act=unfold]').disabled = folds === 0;
+    const sideways = folds % 2 === 1;   // the first fold goes from right to left, the next one from bottom to top
+    const width = 256 / 2 ** Math.ceil(folds / 2), height = 160 / 2 ** Math.floor(folds / 2), left = 30, top = 24;
+    const paper = 'fill="#c7d2fe" stroke="#4338ca" stroke-width="2"';
+    let picture = `<rect x="${left}" y="${top}" width="256" height="160" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="5 6"/>` + exampleBox(left, top, width, height, '#c7d2fe', 'stroke="#4338ca" stroke-width="2"');
+    if (folds > shown) picture += `<g transform="translate(${left + (sideways ? width : 0)} ${top + (sideways ? 0 : height)})"><rect class="paper-flap" style="--fold:${sideways ? 'scale(-1,1)' : 'scale(1,-1)'}" width="${width}" height="${height}" ${paper}/></g>`;
+    // 64 layers fill the drawing; a taller pile is shown cut off.
+    const each = 160 / 64, pile = Math.min(layers, 64) * each, bottom = top + 160;
+    picture += exampleBox(400, bottom - pile, 180, pile, '#c7d2fe', 'stroke="#4338ca" stroke-width="1"');
+    if (layers <= 32) for (let i = 1; i < layers; i++) picture += `<path d="M400 ${bottom - i * each} h180" stroke="#4338ca" stroke-width=".8"/>`;
+    if (layers > 64) picture += `<path d="M394 ${top + 26} l24 -12 24 12 24 -12 24 12 24 -12 24 12 24 -12 24 12" fill="none" stroke="var(--card)" stroke-width="9"/>`;
+    picture += exampleLabel(158, 226, T('the paper', 'الورقة', 'el papel', 'le papier'), 21) + exampleLabel(490, 226, T('the layers from the side', 'الطبقات من الجانب', 'las capas de lado', 'les couches de profil'), 21);
+    const product = folds > 1 ? `${Array(folds).fill(2).join(' × ')} = 2^{${folds}} = ${layers}` : folds ? '2^1 = 2' : '1';
+    return { picture, explanation: exampleCopy(`Folds: ${folds}. Layers: `, `عدد الطيّات: ${folds}. عدد الطبقات: `, `Dobleces: ${folds}. Capas: `, `Pliages : ${folds}. Couches : `) + `$${product}$` + (folds === 10
+      ? exampleCopy('. If one sheet is 0.1 mm thick, the pile is about 10 cm. Real paper gets too thick to fold long before this.', '. إذا كان سمك الورقة 0.1 مم، يصبح سمك الطبقات نحو 10 سم. والورقة الحقيقية يصعب طيّها قبل ذلك بكثير.', '. Si una hoja mide 0.1 mm de grosor, el montón mide unos 10 cm. Un papel real no se deja doblar tantas veces.', '. Si une feuille mesure 0,1 mm d’épaisseur, la pile mesure environ 10 cm. Un vrai papier ne se plie pas autant de fois.') : '') };
+  }
+});
+WIDGETS.foldPaper.ownSpeed = true;
+
+/* Still drawings for the number lessons */
+
+/** One square for each student: 18 of 24 passed in class A, 21 of 30 in class B. */
+function vClassGrids() {
+  const one = (centre, letter, passed, total, color) => {
+    let svg = vText(centre, 28, letter, 'var(--ink)', 24);
+    for (let i = 0; i < total; i++) svg += `<rect x="${centre - 117 + i % 6 * 39}" y="${46 + Math.floor(i / 6) * 39}" width="35" height="35" rx="6" fill="${i < passed ? color : 'var(--line)'}"/>`;
+    return svg + vText(centre, 272, T(`${passed} of ${total} passed`, `نجح ${passed} من ${total}`, `Aprueban ${passed} de ${total}`, `${passed} sur ${total} réussissent`), 'var(--ink)', 22);
+  };
+  return { h: 288, svg: one(165, T('Class A', 'الصف (أ)', 'Clase A', 'Classe A'), 18, 24, '#6366f1') + one(475, T('Class B', 'الصف (ب)', 'Clase B', 'Classe B'), 21, 30, '#0d9488') };
+}
+
+/** 20% off 250: take 20 from each hundred, and 10 from the half hundred. One small square is one riyal. */
+function vDiscountHundreds() {
+  const block = (left, rows, off) => {
+    let svg = '';
+    for (let i = 0; i < rows * 10; i++) svg += `<rect x="${left + i % 10 * 17}" y="${40 + Math.floor(i / 10) * 17}" width="15" height="15" rx="2.5" fill="${i < off ? '#e11d48' : '#0d9488'}"/>`;
+    const middle = left + 84;
+    return svg + vText(middle, 28, String(rows * 10), 'var(--ink)', 23) + vText(middle, 238, `− ${off}`, '#e11d48', 24, 'middle', 'direction="ltr"') + vText(middle, 270, T(`pay ${rows * 10 - off}`, `تدفع ${rows * 10 - off}`, `pagas ${rows * 10 - off}`, `payer ${rows * 10 - off}`), 'var(--predict-ink)', 22);
+  };
+  return { h: 284, svg: block(24, 10, 20) + block(236, 10, 20) + block(448, 5, 10) + vText(214, 128, '+', 'var(--ink)', 24) + vText(426, 128, '+', 'var(--ink)', 24) };
+}
+
+/** Five steps of adding 3 beside five steps of multiplying by 3, then both as bars on one scale. */
+function vAddOrMultiply() {
+  const add = [3, 6, 9, 12, 15], times = [3, 9, 27, 81, 243], x = i => 78 + i * 121;
+  const row = (values, top, step, title, color, below) => vText(320, top, title, 'var(--ink)', 22) + values.map((value, i) =>
+    `<rect x="${x(i) - 34}" y="${top + 42}" width="68" height="42" rx="10" fill="var(--card)" stroke="${color}" stroke-width="3"/>` + vText(x(i), top + 71, String(value), 'var(--ink)', 23) +
+    vText(x(i), top + 109, below(i), color, 20) +
+    (i ? `<path d="M${x(i - 1) + 10} ${top + 38} Q${x(i) - 60} ${top + 12} ${x(i) - 14} ${top + 36} m-12 -2 l12 2 -4 -11" fill="none" stroke="${color}" stroke-width="2.5"/>` + vText(x(i) - 60, top + 70, step, color, 20, 'middle', 'direction="ltr"') : '')).join('');
+  const base = 494, bar = (left, value, color) => `<rect x="${left}" y="${base - value * .75}" width="30" height="${value * .75}" fill="${color}"/>`;
+  return { h: 530, svg: row(add, 24, '+3', T('Add 3 each time', 'نضيف ٣ كل مرة', 'Sumar 3 cada vez', 'Ajouter 3 à chaque fois'), '#0d9488', i => `3 × ${i + 1}`) +
+    row(times, 164, '×3', T('Multiply by 3 each time', 'نضرب في ٣ كل مرة', 'Multiplicar por 3 cada vez', 'Multiplier par 3 à chaque fois'), '#e11d48', i => '3' + '¹²³⁴⁵'[i]) +
+    `<path d="M30 ${base} H610" stroke="var(--muted)" stroke-width="2"/>` +
+    add.map((value, i) => bar(x(i) - 32, value, '#0d9488') + bar(x(i) + 2, times[i], '#e11d48') + vText(x(i) - 17, base - value * .75 - 7, String(value), '#0d9488', 18) + vText(x(i) + 18, base - times[i] * .75 - 7, String(times[i]), '#e11d48', 18) + vText(x(i), base + 26, String(i + 1), 'var(--ink)', 19)).join('') };
+}
+
+/** 40 seats in a row, 50 rows in a section, 40 sections in the stadium. */
+function vStadiumSeats() {
+  const panel = (i, title, value) => `<rect x="${12 + i * 208}" y="8" width="200" height="212" rx="14" fill="var(--card)" stroke="var(--line)"/>` + vText(112 + i * 208, 38, title, 'var(--ink)', 21) + vText(112 + i * 208, 206, value, 'var(--primary-text)', 19, 'middle', 'direction="ltr"');
+  const lines = Array.from({ length: 50 }, (_, i) => `<path d="M240 ${54 + i * 2.5} h160" stroke="#6366f1" stroke-width="1.6" stroke-dasharray="3 1"/>`).join('');
+  const seats = Array.from({ length: 40 }, (_, i) => `<circle cx="${29 + i % 10 * 18.5}" cy="${84 + Math.floor(i / 10) * 20}" r="7" fill="#6366f1"/>`).join('');
+  const sections = Array.from({ length: 40 }, (_, i) => {
+    const a = i * Math.PI / 20, b = a + Math.PI / 20 - .03, at = (r, angle) => `${(528 + r * Math.cos(angle)).toFixed(1)} ${(116 + r * .74 * Math.sin(angle)).toFixed(1)}`;
+    return `<path d="M${at(48, a)} L${at(84, a)} L${at(84, b)} L${at(48, b)} Z" fill="#6366f1"/>`;
+  }).join('');
+  return { h: 228, svg: panel(0, T('one row', 'صف واحد', 'una fila', 'une rangée'), '≈ 40') + panel(1, T('one section', 'قسم واحد', 'una sección', 'une tribune'), '40 × 50 = 2000') +
+    panel(2, T('the stadium', 'الملعب', 'el estadio', 'le stade'), '2000 × 40 = 80000') + seats + lines + sections };
+}
+
+/** 150 000 000 = 1.5 × 10⁸: the point jumps eight places to the left. */
+function vPointJumps() {
+  const x = i => 92 + i * 57, digits = [...'150000000'];
+  return { h: 176, svg: digits.map((digit, i) => vText(x(i), 104, digit, 'var(--ink)', 38)).join('') +
+    digits.slice(1).map((_, i) => `<path d="M${x(i) + 85} 66 q-28 -34 -56 0" fill="none" stroke="#0d9488" stroke-width="3"/>` + vText(x(i) + 57, 36, String(8 - i), '#0d9488', 18)).join('') +
+    `<circle cx="${x(0) + 28}" cy="102" r="6" fill="#e11d48"/>` + vText(320, 156, '150000000 = 1.5 × 10⁸', 'var(--primary-text)', 25, 'middle', 'direction="ltr"') };
+}

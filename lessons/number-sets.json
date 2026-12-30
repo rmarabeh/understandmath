@@ -50,17 +50,46 @@
     {
       "t": "model",
       "title": {
-        "en": "An elevator, a recipe and a square",
+        "en": "A lift, a recipe and a square",
         "ar": "مصعد ووصفة ومربّع",
         "es": "Un ascensor, una receta y un cuadrado",
         "fr": "Un ascenseur, une recette et un carré"
       },
       "text": {
-        "en": "You can count three floors with 3, label a basement floor −1, measure half a cup with ½, and describe the diagonal of a unit square with √2. Each task calls for a different kind of number.",
-        "ar": "نعدّ ثلاثة طوابق بالعدد ٣، ونرمز لطابق تحت الأرض بالعدد −١، ونقيس نصف كوب بالكسر ½، ونصف طول قطر مربّع وحدة بالعدد √2. كل موقف يوسّع ما نستطيع التعبير عنه بالأعداد.",
-        "es": "Puedes contar tres pisos con 3, llamar −1 a un piso del sótano, medir media taza con ½ y describir la diagonal de un cuadrado unitario con √2. Cada tarea pide un tipo distinto de número.",
-        "fr": "On peut compter trois étages avec 3, noter −1 un sous-sol, mesurer une demi-tasse avec ½ et décrire la diagonale d’un carré de côté 1 avec √2. Chaque tâche demande une sorte de nombre différente."
+        "en": "Counting numbers are not enough for everything we meet. Look at four situations. Each one needs a new kind of number.",
+        "ar": "أعداد العدّ لا تكفي لكل ما نراه حولنا. انظر إلى أربعة مواقف، وكل موقف يحتاج إلى نوع جديد من الأعداد.",
+        "es": "Los números para contar no bastan para todo. Mira cuatro situaciones: cada una necesita un nuevo tipo de número.",
+        "fr": "Les nombres pour compter ne suffisent pas à tout. Voici quatre situations : chacune demande une nouvelle sorte de nombre."
       }
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "Count 3 floors: **3** is a natural number.",
+          "ar": "نعدّ ٣ طوابق: **٣** عدد طبيعي.",
+          "es": "Contamos 3 pisos: **3** es un número natural.",
+          "fr": "On compte 3 étages : **3** est un nombre naturel."
+        },
+        {
+          "en": "One floor below the ground: **−1** is an integer.",
+          "ar": "طابق واحد تحت الأرض: **−١** عدد صحيح.",
+          "es": "Un piso bajo tierra: **−1** es un número entero.",
+          "fr": "Un étage sous le sol : **−1** est un nombre entier."
+        },
+        {
+          "en": "Half a cup of milk: **½** is a rational number.",
+          "ar": "نصف كوب من الحليب: **½** عدد نسبي.",
+          "es": "Media taza de leche: **½** es un número racional.",
+          "fr": "Une demi-tasse de lait : **½** est un nombre rationnel."
+        },
+        {
+          "en": "The diagonal of a square with side 1: **√2** is a real number, but it is not a fraction.",
+          "ar": "قطر مربّع طول ضلعه ١: **√2** عدد حقيقي، لكنه ليس كسراً.",
+          "es": "La diagonal de un cuadrado de lado 1: **√2** es un número real, pero no es una fracción.",
+          "fr": "La diagonale d’un carré de côté 1 : **√2** est un nombre réel, mais pas une fraction."
+        }
+      ]
     },
     {
       "t": "widget",
@@ -78,11 +107,40 @@
     {
       "t": "p",
       "text": {
-        "en": "From the smallest box outward: ℕ counts whole quantities (including 0 in this lesson). ℤ also includes negative whole numbers. ℚ includes all fractions of integers with nonzero denominator. ℝ contains every point on the number line, including irrational numbers such as √2 and π.",
-        "ar": "من أصغر إطار إلى أكبره: ℕ للأعداد الطبيعية وتشمل الصفر في هذا الدرس. ℤ للأعداد الصحيحة وتضمّ الأعداد الصحيحة السالبة أيضاً. ℚ للأعداد النسبية التي يمكن كتابتها في صورة كسر من عددين صحيحين ومقامه غير صفر. ℝ للأعداد الحقيقية على خط الأعداد، ومنها غير النسبية مثل √2 وπ.",
-        "es": "De la caja más pequeña hacia fuera: ℕ cuenta cantidades enteras (en esta lección incluye el 0). ℤ incluye también los enteros negativos. ℚ incluye todas las fracciones de enteros con denominador distinto de cero. ℝ contiene todos los puntos de la recta numérica, incluidos los irracionales como √2 y π.",
-        "fr": "De la plus petite boîte vers l’extérieur : ℕ compte des quantités entières (0 compris dans cette leçon). ℤ comprend aussi les entiers négatifs. ℚ comprend toutes les fractions d’entiers à dénominateur non nul. ℝ contient tous les points de la droite numérique, y compris des nombres irrationnels comme √2 et π."
+        "en": "Each box sits inside a bigger one. From the smallest to the biggest:",
+        "ar": "كل إطار يقع داخل إطار أكبر. من الأصغر إلى الأكبر:",
+        "es": "Cada caja está dentro de otra mayor. De la menor a la mayor:",
+        "fr": "Chaque cadre est dans un cadre plus grand. Du plus petit au plus grand :"
       }
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "**ℕ, natural numbers:** 0, 1, 2, 3… (we include 0 in this lesson).",
+          "ar": "**ℕ الأعداد الطبيعية:** ٠ و١ و٢ و٣… (نعدّ الصفر منها في هذا الدرس).",
+          "es": "**ℕ, números naturales:** 0, 1, 2, 3… (en esta lección incluimos el 0).",
+          "fr": "**ℕ, nombres naturels :** 0, 1, 2, 3… (0 est inclus dans cette leçon)."
+        },
+        {
+          "en": "**ℤ, integers:** the natural numbers and −1, −2, −3…",
+          "ar": "**ℤ الأعداد الصحيحة:** الأعداد الطبيعية ومعها −١ و−٢ و−٣…",
+          "es": "**ℤ, números enteros:** los naturales y −1, −2, −3…",
+          "fr": "**ℤ, nombres entiers :** les naturels et −1, −2, −3…"
+        },
+        {
+          "en": "**ℚ, rational numbers:** every number that can be written as a fraction of two integers, such as $[[1|2]]$, or $5 = [[5|1]]$.",
+          "ar": "**ℚ الأعداد النسبية:** كل عدد يمكن كتابته كسراً من عددين صحيحين، مثل $[[1|2]]$، ومثل $5 = [[5|1]]$.",
+          "es": "**ℚ, números racionales:** todo número que se puede escribir como fracción de dos enteros, como $[[1|2]]$ o $5 = [[5|1]]$.",
+          "fr": "**ℚ, nombres rationnels :** tout nombre qui s’écrit comme fraction de deux entiers, comme $[[1|2]]$ ou $5 = [[5|1]]$."
+        },
+        {
+          "en": "**ℝ, real numbers:** every point on the number line. This also includes numbers that are not fractions, such as √2 and π.",
+          "ar": "**ℝ الأعداد الحقيقية:** كل نقطة على خط الأعداد، ومنها أعداد ليست كسوراً مثل √2 وπ.",
+          "es": "**ℝ, números reales:** todos los puntos de la recta numérica, también los que no son fracciones, como √2 y π.",
+          "fr": "**ℝ, nombres réels :** tous les points de la droite graduée, y compris ceux qui ne sont pas des fractions, comme √2 et π."
+        }
+      ]
     },
     {
       "t": "example",

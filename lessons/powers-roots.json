@@ -180,10 +180,39 @@
     {
       "t": "p",
       "text": {
-        "en": "Writing $3^5$ instead of $3 × 3 × 3 × 3 × 3$ is the idea of a **power**: the base (3) is what we multiply, the exponent (5) is how many times. A **square root** asks the reverse question: which number multiplied by itself gives this? For example, a square garden of area 81 m² has side $√81 = 9$ m.",
-        "ar": "كتابة $3^5$ بدلاً من $3 × 3 × 3 × 3 × 3$ هي فكرة **القوة**: الأساس (٣) هو ما نضربه، والأس (٥) هو عدد المرات. أما **الجذر التربيعي** فيطرح السؤال العكسي: أي عدد إذا ضُرب في نفسه أعطى هذا العدد؟ فمثلاً حديقة مربعة مساحتها ٨١ م² طول ضلعها $√81 = 9$ م.",
-        "es": "Escribir $3^5$ en lugar de $3 × 3 × 3 × 3 × 3$ es la idea de **potencia**: la base (3) es lo que multiplicamos y el exponente (5), cuántas veces. La **raíz cuadrada** hace la pregunta inversa: ¿qué número multiplicado por sí mismo da esto? Por ejemplo, un jardín cuadrado de 81 m² de área tiene lado $√81 = 9$ m.",
-        "fr": "Écrire $3^5$ au lieu de $3 × 3 × 3 × 3 × 3$, c’est l’idée de **puissance** : la base (3) est ce que l’on multiplie, l’exposant (5) indique combien de fois. Une **racine carrée** pose la question inverse : quel nombre multiplié par lui-même donne ceci ? Par exemple, un jardin carré de 81 m² a pour côté $√81 = 9$ m."
+        "en": "Instead of $3 × 3 × 3 × 3 × 3$ we write $3^5$. This is a **power**. The base, 3, is the number we multiply. The exponent, 5, says how many times it appears.",
+        "ar": "بدلاً من $3 × 3 × 3 × 3 × 3$ نكتب $3^5$. هذه هي **القوة**. الأساس ٣ هو العدد الذي نضربه. والأُسّ ٥ يخبرنا كم مرة يظهر.",
+        "es": "En lugar de $3 × 3 × 3 × 3 × 3$ escribimos $3^5$. Esto es una **potencia**. La base, 3, es el número que multiplicamos. El exponente, 5, dice cuántas veces aparece.",
+        "fr": "Au lieu de $3 × 3 × 3 × 3 × 3$, on écrit $3^5$. C’est une **puissance**. La base, 3, est le nombre que l’on multiplie. L’exposant, 5, dit combien de fois il apparaît."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Adding 3 or multiplying by 3?",
+        "ar": "نضيف ٣ أم نضرب في ٣؟",
+        "es": "¿Sumar 3 o multiplicar por 3?",
+        "fr": "Ajouter 3 ou multiplier par 3 ?"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Both start at 3. Adding 3 each time grows by the same amount. Multiplying by 3 each time grows slowly at first, then very fast.",
+        "ar": "نبدأ في الحالتين من ٣. عندما نضيف ٣ كل مرة تكون الزيادة ثابتة. وعندما نضرب في ٣ كل مرة تكون الزيادة صغيرة أولاً، ثم تصبح كبيرة جداً.",
+        "es": "Las dos empiezan en 3. Al sumar 3 cada vez, el aumento es siempre igual. Al multiplicar por 3 cada vez, crece despacio al principio y luego muy deprisa.",
+        "fr": "On part de 3 dans les deux cas. En ajoutant 3, l’augmentation reste la même. En multipliant par 3, elle est petite au début, puis énorme."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "add-or-multiply",
+      "still": true,
+      "caption": {
+        "en": "The bars compare the two ways at each step. At step 5, adding gives 15 and multiplying gives 243.",
+        "ar": "تقارن الأعمدة بين الطريقتين في كل خطوة. في الخطوة ٥ يعطي الجمع ١٥، ويعطي الضرب ٢٤٣.",
+        "es": "Las barras comparan las dos formas en cada paso. En el paso 5, sumar da 15 y multiplicar da 243.",
+        "fr": "Les barres comparent les deux façons à chaque étape. À l’étape 5, l’addition donne 15 et la multiplication donne 243."
       }
     },
     {
@@ -198,10 +227,56 @@
     {
       "t": "p",
       "text": {
-        "en": "Fold a sheet of paper in half and it is 2 layers thick. Fold again: 4, then 8, 16, 32… After 10 folds there would be $2^{10} = 1024$ layers. A **power** is a short way of writing repeated multiplication.",
-        "ar": "اطوِ ورقة إلى نصفين فيصبح سمكها طبقتين. اطوِها مرة أخرى: ٤، ثم ٨، ١٦، ٣٢… وبعد ١٠ طيّات يصبح لديك $2^{10} = 1024$ طبقة. **القوة** طريقة مختصرة لكتابة الضرب المتكرر.",
-        "es": "Dobla una hoja de papel por la mitad y tendrá 2 capas. Dóblala otra vez: 4, luego 8, 16, 32… Tras 10 dobleces habría $2^{10} = 1024$ capas. Una **potencia** es una forma corta de escribir una multiplicación repetida.",
-        "fr": "Pliez une feuille de papier en deux : elle a 2 épaisseurs. Pliez encore : 4, puis 8, 16, 32… Après 10 plis, il y aurait $2^{10} = 1024$ épaisseurs. Une **puissance** est une façon courte d’écrire une multiplication répétée."
+        "en": "Fold a sheet of paper in half and it has 2 layers. Every new fold doubles the number of layers: 4, 8, 16, 32…",
+        "ar": "اطوِ ورقة إلى النصف فتصبح طبقتين. وكل طيّة جديدة تضاعف عدد الطبقات: ٤ ثم ٨ ثم ١٦ ثم ٣٢…",
+        "es": "Dobla una hoja por la mitad y tendrá 2 capas. Cada nuevo doblez duplica las capas: 4, 8, 16, 32…",
+        "fr": "Pliez une feuille en deux : elle a 2 couches. Chaque nouveau pliage double le nombre de couches : 4, 8, 16, 32…"
+      }
+    },
+    {
+      "t": "widget",
+      "w": "foldPaper"
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "The square and the square root",
+        "ar": "المربع والجذر التربيعي",
+        "es": "El cuadrado y la raíz cuadrada",
+        "fr": "Le carré et la racine carrée"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "To **square** a number, multiply it by itself: a square with side 3 has area $3 × 3 = 9$. The **square root** goes back: which side gives this area? A square garden with an area of 81 m² has a side of $√81 = 9$ m.",
+        "ar": "**تربيع** العدد هو ضربه في نفسه: مربع طول ضلعه ٣ مساحته $3 × 3 = 9$. و**الجذر التربيعي** يعود بنا إلى الخلف: ما طول الضلع الذي يعطي هذه المساحة؟ حديقة مربعة مساحتها ٨١ م² طول ضلعها $√81 = 9$ م.",
+        "es": "Elevar al **cuadrado** es multiplicar un número por sí mismo: un cuadrado de lado 3 tiene área $3 × 3 = 9$. La **raíz cuadrada** hace el camino de vuelta: ¿qué lado da esa área? Un jardín cuadrado de 81 m² tiene un lado de $√81 = 9$ m.",
+        "fr": "Élever au **carré**, c’est multiplier un nombre par lui-même : un carré de côté 3 a pour aire $3 × 3 = 9$. La **racine carrée** fait le chemin inverse : quel côté donne cette aire ? Un jardin carré de 81 m² a un côté de $√81 = 9$ m."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "array",
+      "rows": 3,
+      "cols": 3,
+      "color": "#0d9488",
+      "label": "3² = 3 × 3 = 9",
+      "caption": {
+        "en": "\"Squared\" really means a square: 3 rows of 3. The square root goes backwards, from the area to the side.",
+        "ar": "«التربيع» يعني مربعاً فعلاً: 3 صفوف في كل منها 3. والجذر التربيعي يعود من المساحة إلى طول الضلع.",
+        "es": "«Al cuadrado» significa realmente un cuadrado: 3 filas de 3. La raíz cuadrada va al revés, del área al lado.",
+        "fr": "« Au carré » désigne vraiment un carré : 3 rangées de 3. La racine carrée fait le chemin inverse, de l’aire au côté."
+      },
+      "still": true
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Rules for exponents",
+        "ar": "قواعد الأسس",
+        "es": "Reglas de los exponentes",
+        "fr": "Règles des exposants"
       }
     },
     {
@@ -211,70 +286,6 @@
         "ar": "للعدد الصحيح $n ≥ 1$ يكون $a^n = a × a × … × a$ ($n$ من العوامل). والجذر التربيعي $√b$ (حيث $b ≥ 0$) هو العدد غير السالب الذي مربعه $b$.",
         "es": "Para un número natural $n ≥ 1$, $a^n = a × a × … × a$ ($n$ factores). La raíz cuadrada $√b$ (para $b ≥ 0$) es el número no negativo cuyo cuadrado es $b$.",
         "fr": "Pour un entier $n ≥ 1$, $a^n = a × a × … × a$ ($n$ facteurs). La racine carrée $√b$ (pour $b ≥ 0$) est le nombre positif ou nul dont le carré est $b$."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "array",
-      "rows": 3,
-      "cols": 3,
-      "color": "#0d9488",
-      "label": {
-        "en": "3² = 3 × 3 = 9, and √9 = 3 is the side",
-        "ar": "3² = 3 × 3 = 9، و √9 = 3 هو طول الضلع",
-        "es": "3² = 3 × 3 = 9, y √9 = 3 es el lado",
-        "fr": "3² = 3 × 3 = 9, et √9 = 3 est le côté"
-      },
-      "dur": 1600,
-      "caption": {
-        "en": "\"Squared\" really means a square: 3 rows of 3. The square root goes backwards, from the area to the side.",
-        "ar": "«التربيع» يعني مربعاً فعلاً: 3 صفوف في كل منها 3. والجذر التربيعي يعود من المساحة إلى طول الضلع.",
-        "es": "«Al cuadrado» significa realmente un cuadrado: 3 filas de 3. La raíz cuadrada va al revés, del área al lado.",
-        "fr": "« Au carré » désigne vraiment un carré : 3 rangées de 3. La racine carrée fait le chemin inverse, de l’aire au côté."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "fn",
-      "xr": [
-        0,
-        6
-      ],
-      "yr": [
-        0,
-        64
-      ],
-      "xstep": 1,
-      "ystep": 8,
-      "curves": [
-        {
-          "f": "2*x",
-          "color": "#0d9488",
-          "label": {
-            "en": "adding 2 each step: 2x",
-            "ar": "إضافة 2 كل خطوة: 2x",
-            "es": "sumar 2 en cada paso: 2x",
-            "fr": "ajouter 2 à chaque pas : 2x"
-          },
-          "lx": 5
-        },
-        {
-          "f": "2**x",
-          "color": "#e11d48",
-          "label": {
-            "en": "doubling: 2ˣ",
-            "ar": "المضاعفة: 2ˣ",
-            "es": "duplicar: 2ˣ",
-            "fr": "doubler : 2ˣ"
-          },
-          "lx": 5.4
-        }
-      ],
-      "caption": {
-        "en": "Repeated adding grows along a straight line; repeated multiplying (powers) shoots up.",
-        "ar": "الإضافة المتكررة تنمو على خط مستقيم، أما الضرب المتكرر (القوى) فيرتفع بسرعة هائلة.",
-        "es": "Sumar repetidamente crece en línea recta; multiplicar repetidamente (potencias) se dispara.",
-        "fr": "L’addition répétée croît en ligne droite ; la multiplication répétée (les puissances) s’envole."
       }
     },
     {

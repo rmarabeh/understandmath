@@ -45,232 +45,119 @@
     {
       "t": "h",
       "text": {
-        "en": "Start with a real situation",
-        "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real",
-        "fr": "Partir d’une situation réelle"
+        "en": "Out of every hundred",
+        "ar": "من كل مئة",
+        "es": "De cada cien",
+        "fr": "Sur chaque centaine"
       }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "“Percent” means “out of every hundred”. So 35% means 35 out of 100. Each small square below is 1%. Move the slider and watch the squares.",
+        "ar": "كلمة «بالمئة» تعني «من كل مئة». فـ ٣٥٪ تعني ٣٥ من كل ١٠٠. كل مربع صغير في الشبكة هو ١٪. حرّك المؤشّر وراقب المربعات.",
+        "es": "«Por ciento» significa «de cada cien». Así, 35% significa 35 de cada 100. Cada cuadrito es el 1%. Mueve el control y observa los cuadritos.",
+        "fr": "« Pour cent » signifie « sur chaque centaine ». Ainsi, 35 % signifie 35 sur 100. Chaque petit carré vaut 1 %. Déplacez le curseur et observez les carrés."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "percent"
     },
     {
       "t": "model",
       "title": {
         "en": "Which class did better?",
         "ar": "أي الصفين كان أفضل؟",
-        "es": "¿A qué clase le fue mejor?",
-        "fr": "Quelle classe a le mieux réussi ?"
+        "es": "¿Qué clase lo hizo mejor?",
+        "fr": "Quelle classe a le mieux réussi ?"
       },
       "text": {
-        "en": "In class A, 18 of 24 students passed a test. In class B, 21 of 30 passed. Class B has more passes, but it is also bigger. To compare fairly we ask: **how many out of every 100** students passed?",
-        "ar": "في الصف (أ) نجح ١٨ طالباً من ٢٤ في اختبار، وفي الصف (ب) نجح ٢١ من ٣٠. عدد الناجحين في (ب) أكبر، لكنه صف أكبر أيضاً. وللمقارنة بعدل نسأل: **كم طالباً نجح من كل ١٠٠ طالب؟**",
-        "es": "En la clase A, 18 de 24 estudiantes aprobaron un examen. En la clase B aprobaron 21 de 30. En la clase B hay más aprobados, pero también es más grande. Para comparar de forma justa preguntamos: **¿cuántos de cada 100** estudiantes aprobaron?",
-        "fr": "Dans la classe A, 18 élèves sur 24 ont réussi un test. Dans la classe B, 21 sur 30 l’ont réussi. La classe B compte plus de réussites, mais elle est aussi plus nombreuse. Pour comparer équitablement, on se demande : **combien d’élèves sur 100** ont réussi ?"
+        "en": "Class A has 24 students and 18 of them passed. Class B has 30 students and 21 of them passed. More students passed in B, but B is also a bigger class. A fair question is: **how many would pass out of every 100 students?**",
+        "ar": "في الصف (أ) ٢٤ طالباً، نجح منهم ١٨. وفي الصف (ب) ٣٠ طالباً، نجح منهم ٢١. الناجحون في (ب) أكثر، لكن عدد طلابه أكبر أيضاً. لذلك نسأل سؤالاً عادلاً: **كم طالباً ينجح من كل ١٠٠ طالب؟**",
+        "es": "La clase A tiene 24 alumnos y aprobaron 18. La clase B tiene 30 y aprobaron 21. En B aprobaron más, pero también es una clase más grande. La pregunta justa es: **¿cuántos aprobarían de cada 100 alumnos?**",
+        "fr": "La classe A compte 24 élèves et 18 ont réussi. La classe B en compte 30 et 21 ont réussi. Il y a plus de réussites en B, mais la classe est aussi plus grande. La question équitable est : **combien réussiraient sur 100 élèves ?**"
       }
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "📝",
-          "label": {
-            "en": "Class A: passed",
-            "ar": "الصف أ: الناجحون",
-            "es": "Clase A: aprobados",
-            "fr": "Classe A : réussites"
-          },
-          "value": "18 / 24"
-        },
-        {
-          "icon": "📝",
-          "label": {
-            "en": "Class B: passed",
-            "ar": "الصف ب: الناجحون",
-            "es": "Clase B: aprobados",
-            "fr": "Classe B : réussites"
-          },
-          "value": "21 / 30"
-        },
-        {
-          "icon": "⚖️",
-          "label": {
-            "en": "Compare out of 100",
-            "ar": "قارن من أصل ١٠٠",
-            "es": "Compara sobre 100",
-            "fr": "Comparer sur 100"
-          },
-          "value": "%"
-        }
-      ],
+      "kind": "class-grids",
+      "still": true,
       "caption": {
-        "en": "Class A: passed (18 / 24), Class B: passed (21 / 30), Compare out of 100 (%).",
-        "ar": "الصف أ: الناجحون (18 / 24)، الصف ب: الناجحون (21 / 30)، قارن من أصل ١٠٠ (%).",
-        "es": "Clase A: aprobados (18 / 24), Clase B: aprobados (21 / 30), Compara sobre 100 (%).",
-        "fr": "Classe A : réussites (18 / 24), classe B : réussites (21 / 30), comparaison sur 100 (%)."
+        "en": "Each square is one student. The coloured squares are the students who passed.",
+        "ar": "كل مربع يمثّل طالباً واحداً. المربعات الملوّنة هي الطلاب الناجحون.",
+        "es": "Cada cuadrado es un alumno. Los cuadrados de color son los que aprobaron.",
+        "fr": "Chaque carré est un élève. Les carrés colorés sont ceux qui ont réussi."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Class A: $[[18|24]] = [[3|4]] = [[75|100]] = 75\\%$",
+        "ar": "الصف (أ): $[[18|24]] = [[3|4]] = [[75|100]] = 75\\%$",
+        "es": "Clase A: $[[18|24]] = [[3|4]] = [[75|100]] = 75\\%$",
+        "fr": "Classe A : $[[18|24]] = [[3|4]] = [[75|100]] = 75\\%$"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Class B: $[[21|30]] = [[7|10]] = [[70|100]] = 70\\%$",
+        "ar": "الصف (ب): $[[21|30]] = [[7|10]] = [[70|100]] = 70\\%$",
+        "es": "Clase B: $[[21|30]] = [[7|10]] = [[70|100]] = 70\\%$",
+        "fr": "Classe B : $[[21|30]] = [[7|10]] = [[70|100]] = 70\\%$"
       }
     },
     {
       "t": "visual",
       "kind": "grid",
+      "still": true,
       "items": [
         {
-          "p": 1
+          "p": 75,
+          "color": "#6366f1",
+          "label": {
+            "en": "Class A: 75%",
+            "ar": "الصف (أ): 75%",
+            "es": "Clase A: 75%",
+            "fr": "Classe A : 75 %"
+          }
         },
         {
-          "p": 25
-        },
-        {
-          "p": 50
-        },
-        {
-          "p": 75
+          "p": 70,
+          "color": "#0d9488",
+          "label": {
+            "en": "Class B: 70%",
+            "ar": "الصف (ب): 70%",
+            "es": "Clase B: 70%",
+            "fr": "Classe B : 70 %"
+          }
         }
       ],
       "caption": {
-        "en": "Each grid has 100 small squares. 1% is one square; 50% is half the grid.",
-        "ar": "في كل شبكة ١٠٠ مربع صغير. ١٪ مربع واحد، و٥٠٪ نصف الشبكة.",
-        "es": "Cada cuadrícula tiene 100 cuadrados pequeños. El 1% es un cuadrado; el 50% es media cuadrícula.",
-        "fr": "Chaque grille compte 100 petits carrés. 1 %, c’est un carré ; 50 %, c’est la moitié de la grille."
-      }
-    },
-    {
-      "t": "table",
-      "head": [
-        {
-          "en": "Class",
-          "ar": "الصف",
-          "es": "Clase",
-          "fr": "Classe"
-        },
-        {
-          "en": "Passed",
-          "ar": "الناجحون",
-          "es": "Aprobados",
-          "fr": "Réussites"
-        },
-        {
-          "en": "Fraction",
-          "ar": "الكسر",
-          "es": "Fracción",
-          "fr": "Fraction"
-        },
-        {
-          "en": "Out of 100",
-          "ar": "من كل ١٠٠",
-          "es": "De cada 100",
-          "fr": "Sur 100"
-        },
-        {
-          "en": "Percentage",
-          "ar": "النسبة المئوية",
-          "es": "Porcentaje",
-          "fr": "Pourcentage"
-        }
-      ],
-      "rows": [
-        [
-          {
-            "en": "A",
-            "ar": "أ",
-            "es": "A",
-            "fr": "A"
-          },
-          "18 / 24",
-          "$[[18|24]] = 0.75$",
-          "75",
-          "75%"
-        ],
-        [
-          {
-            "en": "B",
-            "ar": "ب",
-            "es": "B",
-            "fr": "B"
-          },
-          "21 / 30",
-          "$[[21|30]] = 0.70$",
-          "70",
-          "70%"
-        ]
-      ],
-      "caption": {
-        "en": "Scaling both to \"out of 100\" makes the comparison fair.",
-        "ar": "تحويل الصفين إلى «من كل ١٠٠» يجعل المقارنة عادلة.",
-        "es": "Llevar ambas a «de cada 100» hace justa la comparación.",
-        "fr": "Ramener les deux « sur 100 » rend la comparaison équitable."
+        "en": "If each class had 100 students, 75 would pass in A and 70 in B.",
+        "ar": "لو كان في كل صف ١٠٠ طالب، لنجح ٧٥ في (أ) و٧٠ في (ب).",
+        "es": "Si cada clase tuviera 100 alumnos, aprobarían 75 en A y 70 en B.",
+        "fr": "Si chaque classe comptait 100 élèves, 75 réussiraient en A et 70 en B."
       }
     },
     {
       "t": "p",
       "text": {
-        "en": "So class A did better (75% against 70%), even though fewer students passed. That is the whole point of percentages: they turn every fraction into the **same denominator, 100**, so different groups can be compared at a glance.",
-        "ar": "إذن كان الصف (أ) أفضل (٧٥٪ مقابل ٧٠٪) مع أن عدد الناجحين فيه أقل. وهذه هي الفكرة كلها من النسب المئوية: إنها تحوّل كل كسر إلى **المقام نفسه، أي ١٠٠**، فنستطيع مقارنة مجموعات مختلفة بنظرة واحدة.",
-        "es": "Así que a la clase A le fue mejor (75% frente a 70%), aunque aprobaron menos estudiantes. Para eso sirven los porcentajes: convierten cualquier fracción al **mismo denominador, 100**, y así se pueden comparar grupos distintos de un vistazo.",
-        "fr": "La classe A a donc mieux réussi (75 % contre 70 %), même si moins d’élèves y ont réussi. C’est tout l’intérêt des pourcentages : ils donnent à toutes les fractions le **même dénominateur, 100**, pour comparer des groupes différents d’un coup d’œil."
-      }
-    },
-    {
-      "t": "key",
-      "text": {
-        "en": "\"Percent\" means \"per 100\": 25% is 25 out of every 100.",
-        "ar": "«بالمئة» تعني «من كل ١٠٠»: ٢٥٪ تعني ٢٥ من كل ١٠٠.",
-        "es": "«Por ciento» significa «de cada 100»: el 25% es 25 de cada 100.",
-        "fr": "« Pour cent » veut dire « sur 100 » : 25 %, c’est 25 sur 100."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "chart",
-      "max": 100,
-      "items": [
-        {
-          "label": {
-            "en": "Class A",
-            "ar": "الصف أ",
-            "es": "Clase A",
-            "fr": "Classe A"
-          },
-          "value": 75,
-          "text": "75%"
-        },
-        {
-          "label": {
-            "en": "Class B",
-            "ar": "الصف ب",
-            "es": "Clase B",
-            "fr": "Classe B"
-          },
-          "value": 70,
-          "text": "70%"
-        }
-      ],
-      "caption": {
-        "en": "As percentages, the two classes can be compared directly.",
-        "ar": "بالنسب المئوية يمكن مقارنة الصفين مباشرة.",
-        "es": "Como porcentajes, las dos clases se pueden comparar directamente.",
-        "fr": "Exprimés en pourcentages, les résultats des deux classes se comparent directement."
+        "en": "So class A did better, even though fewer of its students passed. Percentages put both classes on the **same scale of 100**, so we can compare them fairly.",
+        "ar": "إذن الصف (أ) أفضل، مع أن عدد الناجحين فيه أقل. النسبة المئوية تضع الصفين على **المقياس نفسه، أي ١٠٠**، فتصبح المقارنة عادلة.",
+        "es": "Así que la clase A lo hizo mejor, aunque aprobaron menos alumnos. Los porcentajes ponen las dos clases en la **misma escala de 100** y la comparación es justa.",
+        "fr": "La classe A a donc mieux réussi, même avec moins de réussites. Les pourcentages mettent les deux classes sur la **même échelle de 100**, et la comparaison devient équitable."
       }
     },
     {
       "t": "h",
       "text": {
-        "en": "Out of a hundred",
-        "ar": "من كل مئة",
-        "es": "De cada cien",
-        "fr": "Sur cent"
+        "en": "Find a percentage of an amount",
+        "ar": "نسبة مئوية من مقدار",
+        "es": "Hallar un porcentaje de una cantidad",
+        "fr": "Trouver un pourcentage d’une quantité"
       }
-    },
-    {
-      "t": "p",
-      "text": {
-        "en": "\"Per cent\" comes from Latin *per centum*, \"for each hundred\". 35% means 35 out of every 100. Using the same denominator, 100, makes different quantities easy to compare.",
-        "ar": "كلمة «بالمئة» تعني «من كل مئة». فـ ٣٥٪ تعني ٣٥ من كل ١٠٠. واستخدام المقام نفسه، أي ١٠٠، يسهّل المقارنة بين كميات مختلفة.",
-        "es": "«Por ciento» viene del latín *per centum*, «por cada cien». El 35% significa 35 de cada 100. Usar el mismo denominador, 100, facilita comparar cantidades distintas.",
-        "fr": "« Pour cent » vient du latin *per centum*, « pour chaque centaine ». 35 % signifie 35 sur 100. Utiliser le même dénominateur, 100, permet de comparer facilement des quantités différentes."
-      }
-    },
-    {
-      "t": "widget",
-      "w": "percent"
     },
     {
       "t": "def",
@@ -282,12 +169,12 @@
       }
     },
     {
-      "t": "eq",
-      "tex": {
-        "en": "p% of N = [[p|100]] × N        percentage change = [[new − old|old]] × 100%",
-        "ar": "p% of N = [[p|100]] × N        percentage change = [[new − old|old]] × 100%",
-        "es": "p% de N = [[p|100]] × N        cambio porcentual = [[nuevo − inicial|inicial]] × 100%",
-        "fr": "p% de N = [[p|100]] × N        variation en % = [[nouveau − ancien|ancien]] × 100%"
+      "t": "p",
+      "text": {
+        "en": "To find a **percentage change**, divide the change by the old value, then multiply by 100.",
+        "ar": "لإيجاد **نسبة التغيّر**: اقسم مقدار التغيّر على القيمة القديمة، ثم اضرب في ١٠٠.",
+        "es": "Para hallar la **variación porcentual**, divide el cambio entre el valor antiguo y multiplica por 100.",
+        "fr": "Pour trouver la **variation en pourcentage**, divisez le changement par l’ancienne valeur, puis multipliez par 100."
       }
     },
     {
@@ -682,53 +569,49 @@
     {
       "t": "p",
       "text": {
-        "en": "A jacket costs 250 and the shop offers **20% off**. Instead of working out the discount and subtracting it, notice that you pay the remaining **80%** of the price.",
-        "ar": "سعر سترة ٢٥٠ والمتجر يقدّم **خصماً بنسبة ٢٠٪**. بدلاً من حساب الخصم وطرحه، لاحظ أنك تدفع **٨٠٪** المتبقية من السعر.",
-        "es": "Una chaqueta cuesta 250 y la tienda ofrece un **20% de descuento**. En lugar de calcular el descuento y restarlo, fíjate en que pagas el **80%** restante del precio.",
-        "fr": "Une veste coûte 250 et le magasin offre **20 % de remise**. Au lieu de calculer la remise puis de la soustraire, remarquez que vous payez les **80 %** restants du prix."
+        "en": "A jacket costs 250 riyals and the shop takes **20% off**. That means 20 riyals off every 100 riyals.",
+        "ar": "سعر سترة ٢٥٠ ريالاً، والخصم **٢٠٪**. هذا يعني أن المتجر يخصم ٢٠ ريالاً من كل ١٠٠ ريال.",
+        "es": "Una chaqueta cuesta 250 riyales y la tienda descuenta un **20%**. Eso significa 20 riyales menos por cada 100.",
+        "fr": "Une veste coûte 250 riyals et le magasin fait **20 % de remise**. Cela veut dire 20 riyals de moins sur chaque centaine."
       }
     },
     {
       "t": "visual",
-      "kind": "barmodel",
-      "total": 250,
-      "parts": 5,
-      "shade": 4,
-      "partLabel": "50",
-      "totalLabel": {
-        "en": "250 = 100%",
-        "ar": "250 = 100%",
-        "es": "250 = 100%",
-        "fr": "250 = 100%"
-      },
-      "shadeLabel": {
-        "en": "you pay 80% = 200",
-        "ar": "تدفع 80% = 200",
-        "es": "pagas el 80% = 200",
-        "fr": "vous payez 80 % = 200"
-      },
-      "color": "#e11d48"
+      "kind": "discount-hundreds",
+      "still": true,
+      "caption": {
+        "en": "Each small square is 1 riyal. Red is the discount and green is what you pay. The last part is half a hundred, so its discount is 10.",
+        "ar": "كل مربع صغير ريال واحد. الأحمر هو الخصم والأخضر ما تدفعه. الجزء الأخير نصف مئة، لذلك خصمه ١٠.",
+        "es": "Cada cuadrito es 1 riyal. El rojo es el descuento y el verde lo que pagas. La última parte es media centena, así que su descuento es 10.",
+        "fr": "Chaque petit carré vaut 1 riyal. Le rouge est la remise et le vert ce que vous payez. La dernière partie est une demi-centaine : sa remise est 10."
+      }
     },
     {
       "t": "list",
       "items": [
         {
-          "en": "20% means 20 out of every 100, or one fifth.",
-          "ar": "٢٠٪ تعني ٢٠ من كل ١٠٠، أي الخُمس.",
-          "es": "El 20% significa 20 de cada 100, o un quinto.",
-          "fr": "20 % signifie 20 sur 100, soit un cinquième."
+          "en": "Split the price into hundreds: $250 = 100 + 100 + 50$.",
+          "ar": "قسّم السعر إلى مئات: $250 = 100 + 100 + 50$.",
+          "es": "Separa el precio en centenas: $250 = 100 + 100 + 50$.",
+          "fr": "Découpez le prix en centaines : $250 = 100 + 100 + 50$."
         },
         {
-          "en": "A discount of p% means paying $(100 − p)\\%$: multiply by $1 − [[p|100]]$.",
-          "ar": "خصم بنسبة p٪ يعني دفع $(100 − p)\\%$: أي الضرب في $1 − [[p|100]]$.",
-          "es": "Un descuento del p% significa pagar el $(100 − p)\\%$: multiplica por $1 − [[p|100]]$.",
-          "fr": "Une remise de p % revient à payer $(100 − p)\\%$ : multipliez par $1 − [[p|100]]$."
+          "en": "Discount: $20 + 20 + 10 = 50$ riyals.",
+          "ar": "الخصم: $20 + 20 + 10 = 50$ ريالاً.",
+          "es": "Descuento: $20 + 20 + 10 = 50$ riyales.",
+          "fr": "Remise : $20 + 20 + 10 = 50$ riyals."
         },
         {
-          "en": "Two discounts in a row multiply; they do not add.",
-          "ar": "الخصمان المتتاليان يُضربان ولا يُجمعان.",
-          "es": "Dos descuentos seguidos se multiplican; no se suman.",
-          "fr": "Deux remises successives se multiplient ; elles ne s’additionnent pas."
+          "en": "You pay: $250 − 50 = 200$ riyals.",
+          "ar": "تدفع: $250 − 50 = 200$ ريال.",
+          "es": "Pagas: $250 − 50 = 200$ riyales.",
+          "fr": "Vous payez : $250 − 50 = 200$ riyals."
+        },
+        {
+          "en": "A shortcut: 20% off means you pay 80%, so $0.8 × 250 = 200$.",
+          "ar": "طريقة أسرع: خصم ٢٠٪ يعني أنك تدفع ٨٠٪، إذن $0.8 × 250 = 200$.",
+          "es": "Un atajo: un 20% de descuento significa pagar el 80%, así que $0.8 × 250 = 200$.",
+          "fr": "Un raccourci : 20 % de remise revient à payer 80 %, donc $0.8 × 250 = 200$."
         }
       ]
     },

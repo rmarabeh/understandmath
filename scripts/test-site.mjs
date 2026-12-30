@@ -198,6 +198,29 @@ try {
   const allowedTall = ['unitcircle', 'convergencePlot', 'refwidget', 'inequalityTypes'];
   assert.deepEqual(laptop.tall.filter(item => !allowedTall.includes(item.split(': ')[1])), []);
 
+  // Lamps 8, 4 and 1 make 13, a byte stores a letter, and each fold doubles the layers.
+  await page.goto(`${origin}/Understand_Math.html?lang=ar#lesson/number-systems`);
+  await openRows();
+  const lamps = page.locator('[data-widget=lampNumber]'), byte = page.locator('[data-widget=lampByte]');
+  for (const worth of [8, 4, 1]) await lamps.locator(`[data-act=lamp][data-v="${worth}"]`).click();
+  assert.equal(await lamps.locator('.lamps b').allTextContents().then(digits => digits.join('')), '1101');
+  assert.match(await lamps.locator('[data-example-result]').textContent(), /1101/);
+  await byte.locator('[data-act=show][data-v="65"]').click();
+  await byte.locator('[data-act=lamp][data-v="2"]').click();
+  assert.match(await byte.locator('[data-example-result]').textContent(), /01000011.*C/);
+  await page.goto(`${origin}/Understand_Math.html?lang=ar#lesson/powers-roots`);
+  await openRows();
+  const folding = page.locator('[data-widget=foldPaper]');
+  for (let fold = 0; fold < 5; fold++) await folding.locator('[data-act=fold]').click();
+  assert.match(await folding.locator('[data-example-result] annotation').textContent(), /= 2\^\{5\} = 32$/);
+  for (let fold = 0; fold < 5; fold++) await folding.locator('[data-act=fold]').click();
+  assert.equal(await folding.locator('[data-act=fold]').isDisabled(), true);
+  // The class drawing shows 24 and 30 students with 18 and 21 coloured, and the discount takes 50 of 250 squares.
+  assert.deepEqual(await page.evaluate(() => {
+    const count = (svg, text) => svg.split(text).length - 1;
+    return [count(vClassGrids().svg, '<rect'), count(vClassGrids().svg, '#6366f1'), count(vClassGrids().svg, '#0d9488'), count(vDiscountHundreds().svg, '" fill="#e11d48"/>'), count(vDiscountHundreds().svg, '<rect')];
+  }), [54, 18, 21, 50, 250]);
+
   // The tenth bag of oranges sends all ten into a crate, sixths fit both bars, and the number line shows both readings of a move.
   await page.goto(`${origin}/Understand_Math.html?lang=ar#lesson/place-value`);
   await openRows();
@@ -490,7 +513,7 @@ try {
   assert.deepEqual(await page.evaluate(() => {
     const graded = (key, value) => numericQuizCorrect(lessonForKey(key), value);
     return [graded('sequences-recursion:36', '1,023'), graded('sequences-recursion:36', '١٬٠٢٣'),
-      graded('percentages:37', '25%'), graded('percentages:37', '٢٥٪'), graded('percentages:36', '75%')];
+      graded('percentages:36', '25%'), graded('percentages:36', '٢٥٪'), graded('percentages:36', '75%')];
   }), [true, true, true, true, false]);
   assert.equal(await page.evaluate(() => parseNumber('1,25')), 1.25);
   assert.equal(await page.evaluate(() => parseNumber('3/8')), 0.375);
