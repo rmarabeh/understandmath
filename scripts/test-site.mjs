@@ -198,14 +198,23 @@ try {
   const allowedTall = ['unitcircle', 'convergencePlot', 'refwidget', 'inequalityTypes'];
   assert.deepEqual(laptop.tall.filter(item => !allowedTall.includes(item.split(': ')[1])), []);
 
-  // Packing 123 oranges ends with its digits, sixths fit both bars, and the number line shows both readings of a move.
+  // The tenth bag of oranges sends all ten into a crate, sixths fit both bars, and the number line shows both readings of a move.
   await page.goto(`${origin}/Understand_Math.html?lang=ar#lesson/place-value`);
   await openRows();
   const packing = page.locator('[data-widget=packOranges]');
+  const packed = () => packing.locator('[data-example-result] annotation').textContent();
+  for (let bag = 0; bag < 9; bag++) await packing.locator('[data-act=bag]').click();
+  assert.match(await packed(), /^0 .*100 \+ 9 .*10 \+ 33 = 123$/);
+  await packing.locator('[data-act=bag]').click();
+  assert.match(await packed(), /^1 .*100 \+ 0 .*10 \+ 23 = 123$/);
+  assert.equal(await packing.locator('.bag-slide').count(), 10);
   await packing.locator('[data-act=allBags]').click();
-  await packing.locator('[data-act=crate]').click();
-  assert.match(await packing.locator('[data-example-result] annotation').textContent(), /^1 .*100 \+ 2 .*10 \+ 3 = 123$/);
-  assert.equal(await packing.locator('[data-act=crate]').isDisabled(), true);
+  assert.match(await packed(), /^1 .*100 \+ 2 .*10 \+ 3 = 123$/);
+  assert.equal(await packing.locator('.bag-slide').count(), 0);
+  assert.equal(await packing.locator('[data-act=bag]').isDisabled(), true);
+  // The 347 oranges move the same way: 10 full bags never stay outside a crate.
+  assert.deepEqual(await page.evaluate(() => [0, 9.5, 10, 24.5, 49].map(step => vOrangeGroups(step / 49).svg.match(/\d+ \+ \d+ \+ \d+ = 347/)?.[0])),
+    ['0 + 0 + 347 = 347', '0 + 90 + 257 = 347', '100 + 0 + 247 = 347', '100 + 90 + 157 = 347', '300 + 40 + 7 = 347']);
   await page.goto(`${origin}/Understand_Math.html?lang=ar#lesson/fractions`);
   await openRows();
   const pieces = page.locator('[data-widget=commonPieces]');

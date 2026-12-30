@@ -277,7 +277,7 @@ function vTicketTotal() {
   const card = (x, w, color, icon, value) => `<rect x="${x}" y="16" width="${w}" height="80" rx="12" fill="var(--card)" stroke="${color}" stroke-width="3"/>
     <text x="${x + w / 2}" y="54" text-anchor="middle" font-size="28">${icon}</text>` + vText(x + w / 2, 84, value, 'var(--ink)', 21);
   return { h: 144, svg: [20, 122, 224].map(x => card(x, 92, '#6366f1', '🎟️', '4')).join('') + vText(168, 130, '3 × 4 = 12', 'var(--ink)', 21) +
-    vText(344, 66, '+', 'var(--ink)', 28) + card(372, 104, '#f59e0b', '🚚', '5') + vText(424, 130, '5', 'var(--ink)', 21) + vText(552, 66, '= 17', 'var(--primary-text)', 28) };
+    vText(344, 66, '+', 'var(--ink)', 28) + card(372, 104, '#f59e0b', '🧾', '5') + vText(424, 130, '5', 'var(--ink)', 21) + vText(552, 66, '= 17', 'var(--primary-text)', 28) };
 }
 
 function vParityCheck() {

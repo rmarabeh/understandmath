@@ -1,36 +1,58 @@
 /* Activities for the first number lessons: packing in tens, common pieces, and stepping along the number line. */
+/** Crates, bags and loose oranges side by side. `slide(crate, dx, dy)` gives the attributes that move a crate's bags in from the bag area. */
+function packingPicture(total, crates, bags, slide) {
+  const each = (n, draw) => Array.from({ length: n }, (_, i) => draw(i)).join('');
+  const bag = `<path d="M-6 0 h12 l12 24 q0 18 -18 18 q-18 0 -18 -18 Z" fill="#fde3b3" stroke="#9a5200" stroke-width="2"/>` + exampleLabel(0, 32, '10', 17, '#2b1a0c');
+  const place = i => [173 + i % 5 * 41, 34 + Math.floor(i / 5) * 72];
+  const loose = total - 100 * crates - 10 * bags;
+  const [columns, gap, radius] = total > 150 ? [26, 10.3, 4.2] : [15, 18, 8];   // a big pile needs smaller oranges
+  let picture = examplePath('M146 12 V200 M362 12 V200', 'var(--line)');
+  picture += each(10, i => `<circle cx="${place(i)[0]}" cy="${place(i)[1] + 22}" r="19" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-dasharray="4 5"/>`);
+  picture += each(bags, i => `<g transform="translate(${place(i)})">${bag}</g>`);
+  picture += each(loose, i => `<circle cx="${374 + i % columns * gap}" cy="${22 + Math.floor(i / columns) * (gap + 2)}" r="${radius}" fill="#f59e0b" stroke="#9a5200"/>`);
+  picture += each(crates, c => exampleBox(4, 10 + c * 64, 134, 58, '#c38c5c', 'rx="6" stroke="#744221" stroke-width="3"') + exampleLabel(28, 46 + c * 64, '100', 20, '#2b1a0c'));
+  picture += each(crates, c => each(10, i => {
+    const x = 58 + i % 5 * 17, y = 17 + c * 64 + Math.floor(i / 5) * 24;
+    return `<g transform="translate(${x} ${y})"><g ${slide(c, place(i)[0] - x, place(i)[1] - y)}><g transform="scale(.42)">${bag}</g></g></g>`;
+  }));
+  for (const [x, count, label] of [[71, crates, T('crates', 'صناديق', 'cajas', 'caisses')], [254, bags, T('bags', 'أكياس', 'bolsas', 'sacs')], [500, loose, T('loose', 'منفردة', 'sueltas', 'seules')]])
+    picture += exampleLabel(x, 226, count, 24, exampleBlue) + exampleLabel(x, 252, label, 19);
+  return picture;
+}
+
+/** 347 oranges: fill bags one after another; each time 10 bags are full, they move into a crate. */
+function vOrangeGroups(P) {
+  const total = 347, move = 5;   // moving a crate takes as long as filling 5 bags
+  let step = P * (34 + 3 * move), crates = 0, arrived = 1;
+  while (crates < 3 && step >= 10) { step -= 10; crates++; arrived = Math.min(1, step / move); step = Math.max(0, step - move); }
+  const bags = Math.min(9, Math.floor(step + 1e-9)), loose = total - 100 * crates - 10 * bags;
+  const picture = packingPicture(total, crates, bags, (c, dx, dy) => {
+    const left = c === crates - 1 ? 1 - arrived : 0;
+    return `transform="translate(${dx * left} ${dy * left}) scale(${1 + 1.38 * left})"`;
+  });
+  return { h: 292, svg: picture + vText(320, 284, `${100 * crates} + ${10 * bags} + ${loose} = ${total}`, 'var(--primary-text)', 22) };
+}
+
 registerExample('packOranges', T('Fill the bags and crates', 'املأ الأكياس والصناديق', 'Llena las bolsas y las cajas', 'Remplir les sacs et les caisses'),
-  T('Fill bags of 10 until fewer than 10 oranges are loose. Then put 10 bags in a crate.', 'املأ أكياساً من ١٠ حتى يبقى أقل من ١٠ برتقالات. ثم ضع ١٠ أكياس في صندوق.', 'Llena bolsas de 10 hasta que queden menos de 10 naranjas sueltas. Luego pon 10 bolsas en una caja.', 'Remplissez des sacs de 10 jusqu’à ce qu’il reste moins de 10 oranges seules. Mettez ensuite 10 sacs dans une caisse.'), {
-  defaults: { total: 123, crates: 0, bags: 0 }, height: 256,
+  T('Fill bags of 10 until fewer than 10 oranges are loose. As soon as there are 10 bags, they move into a crate.', 'املأ أكياساً من ١٠ حتى يبقى أقل من ١٠ برتقالات. كلما اكتملت ١٠ أكياس انتقلت فوراً إلى صندوق.', 'Llena bolsas de 10 hasta que queden menos de 10 naranjas sueltas. En cuanto hay 10 bolsas, pasan a una caja.', 'Remplissez des sacs de 10 jusqu’à ce qu’il reste moins de 10 oranges seules. Dès qu’il y a 10 sacs, ils passent dans une caisse.'), {
+  defaults: { total: 123, filled: 0, packed: 0 }, height: 262,
   controls: st => exampleChoices('total', [[23, '23'], [123, '123']], st.total) + exampleControls(
     exampleButton('bag', exampleCopy('Fill a bag (10)', 'املأ كيساً (١٠)', 'Llenar una bolsa (10)', 'Remplir un sac (10)')),
     exampleButton('allBags', exampleCopy('Fill all the bags', 'املأ كل الأكياس', 'Llenar todas las bolsas', 'Remplir tous les sacs')),
-    exampleButton('crate', exampleCopy('Fill a crate (10 bags)', 'املأ صندوقاً (١٠ أكياس)', 'Llenar una caja (10 bolsas)', 'Remplir une caisse (10 sacs)')),
     exampleButton('reset', exampleCopy('Start again', 'ابدأ من جديد', 'Volver a empezar', 'Recommencer'))),
   act(action, value, st) {
-    const loose = st.total - 100 * st.crates - 10 * st.bags;
-    if (action === 'total' || action === 'reset') Object.assign(st, { total: action === 'total' ? +value : st.total, crates: 0, bags: 0 });
-    else if (action === 'bag' && loose >= 10) st.bags++;
-    else if (action === 'allBags') st.bags += Math.floor(loose / 10);
-    else if (action === 'crate' && st.bags >= 10) { st.bags -= 10; st.crates++; }
+    const most = Math.floor(st.total / 10);
+    if (action === 'total' || action === 'reset') Object.assign(st, { total: action === 'total' ? +value : st.total, filled: 0, packed: 0 });
+    else if (action === 'bag') st.filled = Math.min(most, st.filled + 1);
+    else if (action === 'allBags') st.filled = most;
   },
-  draw(el, { total, crates, bags }) {
-    const loose = total - 100 * crates - 10 * bags;
+  draw(el, st) {
+    const { total, filled, packed } = st, loose = total - 10 * filled, crates = Math.floor(filled / 10), bags = filled % 10;
+    st.packed = crates;   // only a crate that has just been completed gets the movement
     setSeg(el, 'total', total);
     for (const action of ['bag', 'allBags']) el.querySelector(`[data-act="${action}"]`).disabled = loose < 10;
-    el.querySelector('[data-act="crate"]').disabled = bags < 10;
-    const each = (n, draw) => Array.from({ length: n }, (_, i) => draw(i)).join('');
-    let picture = examplePath('M150 12 V196 M340 12 V196', 'var(--line)');
-    picture += each(crates, i => exampleBox(35, 40 + i * 90, 84, 78, '#c38c5c', 'rx="6" stroke="#744221" stroke-width="3"') + exampleLabel(77, 88, '100', 24, '#2b1a0c'));
-    picture += each(bags, i => {
-      const x = 180 + i % 4 * 43, y = 24 + Math.floor(i / 4) * 58;
-      return `<path d="M${x - 6} ${y} h12 l12 24 q0 18 -18 18 q-18 0 -18 -18 Z" fill="#fde3b3" stroke="#9a5200" stroke-width="2"/>` + exampleLabel(x, y + 32, '10', 17, '#2b1a0c');
-    });
-    picture += each(loose, i => `<circle cx="${358 + i % 15 * 19}" cy="${24 + Math.floor(i / 15) * 20}" r="8" fill="#f59e0b" stroke="#9a5200"/>`);
-    for (const [x, count, label] of [[77, crates, T('crates', 'صناديق', 'cajas', 'caisses')], [245, bags, T('bags', 'أكياس', 'bolsas', 'sacs')], [490, loose, T('loose', 'منفردة', 'sueltas', 'seules')]])
-      picture += exampleLabel(x, 220, count, 24, exampleBlue) + exampleLabel(x, 246, label, 19);
-    const packed = loose < 10 && bags < 10;
-    return { picture, explanation: `$${crates} × 100 + ${bags} × 10 + ${loose} = ${total}$` + (packed
+    const picture = packingPicture(total, crates, bags, (c, dx, dy) => c < packed ? '' : `class="bag-slide" style="--x:${dx}px;--y:${dy}px"`);
+    return { picture, explanation: `$${crates} × 100 + ${bags} × 10 + ${loose} = ${total}$` + (loose < 10
       ? ' ' + exampleCopy('Everything is packed. The counts are the digits of the number.', 'اكتملت التعبئة. الأعداد التي حصلت عليها هي أرقام العدد نفسها.', 'Todo está empaquetado. Las cantidades son las cifras del número.', 'Tout est emballé. Les quantités sont les chiffres du nombre.') : '') };
   }
 });

@@ -1,26 +1,4 @@
 /* Lesson diagram renderers. Diagram data is stored with each lesson. */
-function vOrangeGroups(P) {
-  const fruit = (x, y, r = 6) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#f59e0b" stroke="#9a5200"/>
-    <path d="M${x} ${y - r} q2 -4 5 -3" fill="none" stroke="#0d766e" stroke-width="2"/>`;
-  const phase = vPhase(P, 0, .9);
-  const boxes = Array.from({ length: 3 }, (_, i) => {
-    const x = 32 + i * 45;
-    return `<rect x="${x}" y="48" width="37" height="36" rx="4" fill="#c38c5c" stroke="#744221" stroke-width="2"/>` +
-      fruit(x + 11, 61, 5) + fruit(x + 25, 61, 5) + vText(x + 18, 78, '100', '#432712', 12);
-  }).join('');
-  const bags = Array.from({ length: 4 }, (_, i) => {
-    const x = 237 + i * 42;
-    return `<path d="M${x - 5} 49 h10 l9 18 q0 14 -14 14 q-14 0 -14 -14 Z" fill="#fde3b3" stroke="#9a5200" stroke-width="2"/>` +
-      fruit(x, 63, 4) + vText(x, 77, '10', '#432712', 11);
-  }).join('');
-  const singles = Array.from({ length: 7 }, (_, i) => fruit(450 + i * 23, 67)).join('');
-  return { h: 155, svg: `<g opacity="${phase}">${boxes}${bags}${singles}</g>` +
-    vText(95, 110, T('3 crates of 100', '٣ صناديق من مئة', '3 cajas de 100', '3 caisses de 100'), 'var(--ink)', 18) +
-    vText(300, 110, T('4 bags of 10', '٤ أكياس من عشرة', '4 bolsas de 10', '4 sacs de 10'), 'var(--ink)', 18) +
-    vText(520, 110, T('7 loose oranges', '٧ برتقالات منفردة', '7 naranjas sueltas', '7 oranges à l’unité'), 'var(--ink)', 18) +
-    vText(320, 140, '300 + 40 + 7 = 347', 'var(--primary-text)', 20) };
-}
-
 function vMatchstickBundles(P) {
   const gather = vPhase(P, .08, .48), hundred = vPhase(P, .62, .92);
   const stick = (x, y, size = 29) =>
