@@ -39,7 +39,7 @@ const DEFINITION_VISUALS = (() => {
       arrow(322, 60, 240, 60) + arrow(198, 60, 128, 60) + tx(281, 48, '× 10') + tx(163, 48, '× 10') +
       tx(69, 132, w('hundreds', 'مئات', 'centenas', 'centaines')) + tx(218, 132, w('tens', 'عشرات', 'decenas', 'dizaines')) + tx(341, 132, w('ones', 'آحاد', 'unidades', 'unités')) +
       tx(69, 156, '100') + tx(218, 156, '10') + tx(341, 156, '1')],
-    'estimation': () => { const [X, s] = nl(40, 50, 66, 5); return [106, s + hop(X(48), X(50), 60, 16, G) + dot(X(48), 66, I) + dot(X(50), 66, G) + tx(X(48) - 8, 50, '48', 17, ink, 'end') + tx(200, 24, '48 ≈ 50', 20)]; },
+    'estimation': () => { const [X, s] = nl(990, 1000, 66, 5); return [106, s + hop(X(997), X(1000), 60, 16, G) + dot(X(997), 66, I) + dot(X(1000), 66, G) + tx(X(997) - 8, 50, '997', 17, ink, 'end') + tx(200, 24, '997 ≈ 1000', 20)]; },
     'odd-even': () => [126, dots(60, 26, 2, 3, 32) + dots(250, 26, 2, 3, 32) + dot(346, 42, R) + tx(92, 94, '6 = 3 + 3') + tx(298, 94, '7 = 3 + 3 + 1') +
       tx(92, 118, w('even', 'زوجي', 'par', 'pair')) + tx(298, 118, w('odd', 'فردي', 'impar', 'impair'))],
     'multiplication-division': () => [140, range(3, i => box(26 + i * 122, 12, 104, 64, soft, G, 14) + dots(63 + i * 122, 29, 2, 2, 30, I, 8)) +
@@ -61,7 +61,10 @@ const DEFINITION_VISUALS = (() => {
     'percentages': () => [134, range(100, i => box(60 + i % 10 * 12, 8 + Math.floor(i / 10) * 12, 12, 12, i < 25 ? I : line, 'var(--card)', 2, 1.5)) + svgFrac(260, 70, 25, 100, ink, 24) + tx(310, 78, '= 25%', 22, ink, 'start')],
     'number-systems': () => [126, ['1', '0', '1', '1'].map((d, i) => box(74 + i * 66, 40, 54, 46, soft, I, 8) + tx(101 + i * 66, 71, d, 24) + tx(101 + i * 66, 28, [8, 4, 2, 1][i], 16, mut)).join('') + tx(200, 114, '8 + 2 + 1 = 11')],
     'number-sets': () => [172, [['ℝ', 190, 78, A], ['ℚ', 145, 60, R], ['ℤ', 100, 42, G], ['ℕ', 54, 24, I]].map(([s, rx, ry, c], i) => `<ellipse cx="${200 - i * 12}" cy="86" rx="${rx}" ry="${ry}" fill="${c}" fill-opacity=".16" stroke="${c}" stroke-width="2.5"/>`).join('') + tx(164, 93, 'ℕ', 21) + tx(248, 93, 'ℤ', 21) + tx(308, 93, 'ℚ', 21) + tx(362, 93, 'ℝ', 21)],
-    'powers-roots': () => [130, range(9, i => box(60 + i % 3 * 32, 10 + Math.floor(i / 3) * 32, 32, 32, I, 'var(--card)', 4, 3)) + tx(108, 126, '3', 17) + tx(44, 64, '3', 17) + tx(270, 50, '3² = 3 × 3 = 9', 19) + tx(270, 86, '√9 = 3', 19)],
+    'powers-roots': () => [262, range(3, i => chip(46 + i * 58, 44, 38, '2', I, 22) + (i ? tx(17 + i * 58, 51, '×', 20) : '')) + path('M28 74 v8 H180 v-8', mut) + tx(104, 104, w('3 times', '٣ مرات', '3 veces', '3 fois')) +
+      tx(212, 52, '=', 24) + tx(248, 56, '2', 34) + tx(266, 38, '3', 21, R) + tx(328, 54, '= 8', 26) + tx(300, 20, w('exponent', 'الأُسّ', 'exponente', 'exposant'), 16, R, 'middle') + tx(248, 84, w('base', 'الأساس', 'base', 'base'), 16) +
+      path('M20 122 H380', line, 2) + range(9, i => box(56 + i % 3 * 32, 138 + Math.floor(i / 3) * 32, 32, 32, G, 'var(--card)', 4, 3)) + tx(104, 256, '3', 18) + tx(40, 192, '3', 18) +
+      tx(270, 160, w('side 3 → area 9', 'الضلع ٣ ← المساحة ٩', 'lado 3 → área 9', 'côté 3 → aire 9'), 16) + tx(270, 184, '3² = 9', 20) + tx(270, 220, w('area 9 → side 3', 'المساحة ٩ ← الضلع ٣', 'área 9 → lado 3', 'aire 9 → côté 3'), 16) + tx(270, 244, '√9 = 3', 20)],
     'prime-numbers': () => [116, dots(36, 40, 1, 7, 24, I, 8) + dots(280, 28, 2, 3, 26, G, 8) + tx(108, 82, '7 = 1 × 7') + tx(306, 82, '6 = 2 × 3') + tx(108, 106, w('prime', 'أولي', 'primo', 'premier')) + tx(306, 106, w('not prime', 'غير أولي', 'no primo', 'non premier'))],
     'ratio-proportion': () => [128, range(2, i => box(34 + i * 30, 18, 26, 26, I, 'none')) + range(3, i => box(34 + i * 30, 52, 26, 26, A, 'none')) + tx(168, 54, '=', 26) + range(4, i => box(208 + i * 28, 18, 24, 26, I, 'none')) + range(6, i => box(208 + i * 28, 52, 24, 26, A, 'none')) + tx(78, 110, '2 : 3', 19) + tx(290, 110, '4 : 6', 19)],
     'scientific-notation': () => [128, ['4', '5', '0', '0'].map((d, i) => tx(110 + i * 60, 74, d, 32)).join('') + [0, 1, 2].map(i => hop(140 + i * 60, 200 + i * 60, 40, 12, G)).join('') + dot(140, 74, R, 5) + tx(200, 116, '4500 = 4.5 × 10³', 20)],

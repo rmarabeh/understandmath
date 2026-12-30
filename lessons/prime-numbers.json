@@ -60,10 +60,10 @@
         "fr": "Disposer des chaises"
       },
       "text": {
-        "en": "A school hall needs chairs arranged in equal rows. With 12 chairs there are several choices. With 13 chairs, a full rectangle requires one long row or one long column. Which numbers allow many arrangements, and which allow only one?",
-        "ar": "تحتاج قاعة مدرسة إلى ترتيب الكراسي في صفوف متساوية. مع ١٢ كرسياً هناك عدة خيارات، أما مع ١٣ كرسياً، فلا يكتمل المستطيل إلا بصف واحد طويل أو عمود واحد طويل. أي الأعداد تسمح بترتيبات كثيرة، وأيها تسمح بترتيب واحد فقط؟",
-        "es": "En el salón de una escuela hay que colocar sillas en filas iguales. Con 12 sillas hay varias opciones. Con 13 sillas, un rectángulo completo exige una sola fila larga o una sola columna larga. ¿Qué números permiten muchas disposiciones y cuáles solo una?",
-        "fr": "Dans une salle d’école, il faut disposer des chaises en rangées égales. Avec 12 chaises, il y a plusieurs choix. Avec 13 chaises, un rectangle complet impose une longue rangée ou une longue colonne. Quels nombres permettent beaucoup de dispositions, et lesquels n’en permettent qu’une ?"
+        "en": "A school wants to put chairs in equal rows with none left over. With 12 chairs there are several ways. With 13 chairs there is only one long row. Why?",
+        "ar": "تريد مدرسة أن ترتّب الكراسي في صفوف متساوية دون أن يبقى كرسي. مع ١٢ كرسياً توجد عدة طرق. ومع ١٣ كرسياً توجد طريقة واحدة فقط: صف واحد طويل. لماذا؟",
+        "es": "Una escuela quiere poner sillas en filas iguales sin que sobre ninguna. Con 12 sillas hay varias formas. Con 13 solo hay una: una fila larga. ¿Por qué?",
+        "fr": "Une école veut placer des chaises en rangées égales, sans reste. Avec 12 chaises, il y a plusieurs façons. Avec 13, il n’y en a qu’une : une longue rangée. Pourquoi ?"
       }
     },
     {
@@ -161,10 +161,10 @@
     {
       "t": "p",
       "text": {
-        "en": "Numbers like 13 and 17 cannot be split into equal groups other than 1 and themselves; they are **prime**. Every other number can be built by multiplying primes together, the way molecules are built from atoms: $12 = 2 × 2 × 3$. Primes are the atoms of multiplication.",
-        "ar": "الأعداد مثل ١٣ و١٧ لا يمكن تقسيمها إلى مجموعات متساوية إلا بـ ١ وبنفسها، وهي **أعداد أولية**. وكل عدد آخر يمكن بناؤه بضرب أعداد أولية معاً، كما تُبنى الجزيئات من الذرات: $12 = 2 × 2 × 3$. فالأعداد الأولية هي ذرات عملية الضرب.",
-        "es": "Números como 13 y 17 no se pueden dividir en grupos iguales, salvo de 1 o de ellos mismos; son **primos**. Todos los demás números mayores que 1 se pueden construir multiplicando primos, como las moléculas se construyen con átomos: $12 = 2 × 2 × 3$. Los primos son los átomos de la multiplicación.",
-        "fr": "Des nombres comme 13 et 17 ne se partagent pas en groupes égaux autres que 1 et eux-mêmes ; ils sont **premiers**. Tout autre nombre se construit en multipliant des nombres premiers, comme les molécules se construisent à partir d’atomes : $12 = 2 × 2 × 3$. Les nombres premiers sont les atomes de la multiplication."
+        "en": "Numbers such as 13 and 17 can be split into equal rows only as one single row. They are **prime numbers**. Numbers such as 12, 15 and 18 have other ways, so they are **composite**.",
+        "ar": "الأعداد مثل ١٣ و١٧ لا يمكن ترتيبها في صفوف متساوية إلا في صف واحد، وهي **أعداد أولية**. أما ١٢ و١٥ و١٨ فلها ترتيبات أخرى، وهي **أعداد مؤلفة**.",
+        "es": "Los números como 13 y 17 solo se pueden ordenar en una única fila: son **números primos**. Los números como 12, 15 y 18 admiten otras formas: son **compuestos**.",
+        "fr": "Les nombres comme 13 et 17 ne se rangent qu’en une seule rangée : ce sont des **nombres premiers**. Les nombres comme 12, 15 et 18 ont d’autres rangements : ils sont **composés**."
       }
     },
     {
@@ -295,6 +295,34 @@
       }
     },
     {
+      "t": "h",
+      "text": {
+        "en": "Every number is built from primes",
+        "ar": "كل عدد مبني من أعداد أولية",
+        "es": "Todo número se construye con primos",
+        "fr": "Tout nombre est construit avec des nombres premiers"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Primes are the building blocks of multiplication. Keep splitting 84 into factors until only primes are left: $84 = 2 × 2 × 3 × 7$.",
+        "ar": "الأعداد الأولية هي لبنات عملية الضرب. قسّم ٨٤ إلى عوامل، ثم قسّم العوامل، حتى لا تبقى إلا أعداد أولية: $84 = 2 × 2 × 3 × 7$.",
+        "es": "Los primos son los ladrillos de la multiplicación. Divide 84 en factores hasta que solo queden primos: $84 = 2 × 2 × 3 × 7$.",
+        "fr": "Les nombres premiers sont les briques de la multiplication. Découpez 84 en facteurs jusqu’à n’avoir que des nombres premiers : $84 = 2 × 2 × 3 × 7$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "factor-tree",
+      "caption": {
+        "en": "Each fork splits one number into two factors. Stop at the leaves 2, 2, 3 and 7 because they are prime.",
+        "ar": "يقسم كل تفرّع عدداً إلى عاملين. نتوقّف عند الأطراف ٢، ٢، ٣، ٧ لأنها أعداد أولية.",
+        "es": "Cada bifurcación divide un número en dos factores. Detente en las hojas 2, 2, 3 y 7 porque son primos.",
+        "fr": "Chaque embranchement partage un nombre en deux facteurs. Arrêtez-vous aux feuilles 2, 2, 3 et 7, car elles sont premières."
+      }
+    },
+    {
       "t": "thm",
       "title": {
         "en": "Fundamental theorem of arithmetic",
@@ -308,10 +336,6 @@
         "es": "Todo número natural mayor que 1 se puede escribir como producto de primos de una única forma, salvo el orden de los factores.",
         "fr": "Tout entier supérieur à 1 s’écrit comme un produit de nombres premiers d’une seule façon, à l’ordre des facteurs près."
       }
-    },
-    {
-      "t": "eq",
-      "tex": "360 = 2³ × 3² × 5"
     },
     {
       "t": "proof",
@@ -364,16 +388,6 @@
           "fr": "Donc $84 = 2^2 × 3 × 7$."
         }
       ]
-    },
-    {
-      "t": "visual",
-      "kind": "factor-tree",
-      "caption": {
-        "en": "Each fork splits one number into two factors. Stop at the leaves 2, 2, 3 and 7 because they are prime.",
-        "ar": "يقسم كل تفرّع عدداً إلى عاملين. نتوقّف عند الأطراف ٢، ٢، ٣، ٧ لأنها أعداد أولية.",
-        "es": "Cada bifurcación divide un número en dos factores. Detente en las hojas 2, 2, 3 y 7 porque son primos.",
-        "fr": "Chaque embranchement partage un nombre en deux facteurs. Arrêtez-vous aux feuilles 2, 2, 3 et 7, car elles sont premières."
-      }
     },
     {
       "t": "mistake",
@@ -587,5 +601,11 @@
     "ar": "العدد الأولي عدد صحيح أكبر من ١، قواسِمه الموجبة الوحيدة هي ١ والعدد نفسه.",
     "es": "Un número primo es un número natural mayor que 1 cuyos únicos divisores positivos son 1 y él mismo.",
     "fr": "Un nombre premier est un entier supérieur à 1 dont les seuls diviseurs positifs sont 1 et lui-même."
+  },
+  "definitionNote": {
+    "en": "7 dots fit only in one row. 6 dots can also make 2 rows of 3, so 6 is not prime.",
+    "ar": "٧ نقاط لا تترتّب إلا في صف واحد. أما ٦ نقاط فتترتّب أيضاً في صفين من ٣، إذن ٦ ليس أولياً.",
+    "es": "7 puntos solo caben en una fila. 6 puntos también forman 2 filas de 3, así que 6 no es primo.",
+    "fr": "7 points ne tiennent qu’en une rangée. 6 points forment aussi 2 rangées de 3 : 6 n’est donc pas premier."
   }
 }

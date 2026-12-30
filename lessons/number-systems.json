@@ -54,21 +54,113 @@
     {
       "t": "model",
       "title": {
-        "en": "Show 13 with on/off lights",
-        "ar": "اعرض العدد ١٣ بمصابيح تُضاء أو تُطفأ",
-        "es": "Muestra el 13 con luces encendidas y apagadas",
-        "fr": "Représenter 13 avec des lampes allumées ou éteintes"
+        "en": "Show 13 with four lamps",
+        "ar": "اعرض العدد ١٣ بأربعة مصابيح",
+        "es": "Mostrar 13 con cuatro lámparas",
+        "fr": "Afficher 13 avec quatre lampes"
       },
       "text": {
-        "en": "Four lights count for 8, 4, 2 and 1. Turn on the 8, 4 and 1 lights to show thirteen. Write 1 for on and 0 for off. The lights spell 1101.",
-        "ar": "لدينا أربعة مصابيح قيمها ٨ و٤ و٢ و١. لعرض العدد ١٣ نضيء مصابيح ٨ و٤ و١. نكتب ١ للمصباح المضاء و٠ للمطفأ، فنحصل على 1101.",
-        "es": "Cuatro luces valen 8, 4, 2 y 1. Enciende las luces de 8, 4 y 1 para mostrar el trece. Escribe 1 si está encendida y 0 si está apagada. Las luces dicen 1101.",
-        "fr": "Quatre lampes valent 8, 4, 2 et 1. Allumez les lampes 8, 4 et 1 pour représenter treize. Écrivez 1 pour allumé et 0 pour éteint. Les lampes donnent 1101."
+        "en": "Each lamp has a value: 8, 4, 2 or 1. We count the value of a lamp only when it is on. Which lamps should we turn on to get 13?",
+        "ar": "لكل مصباح قيمة: ٨ أو ٤ أو ٢ أو ١. نحسب قيمة المصباح فقط عندما يكون مضاءً. أيّ المصابيح نضيء لنحصل على ١٣؟",
+        "es": "Cada lámpara tiene un valor: 8, 4, 2 o 1. Solo contamos el valor de las lámparas encendidas. ¿Cuáles encendemos para obtener 13?",
+        "fr": "Chaque lampe a une valeur : 8, 4, 2 ou 1. On ne compte que les lampes allumées. Lesquelles faut-il allumer pour obtenir 13 ?"
       }
     },
     {
       "t": "widget",
-      "w": "binaryConversion"
+      "w": "lampNumber"
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Start with the biggest lamp and ask each time: does it fit in what is left?",
+        "ar": "ابدأ بالمصباح الأكبر، واسأل كل مرة: هل تتسع له الكمية الباقية؟",
+        "es": "Empieza por la lámpara mayor y pregunta cada vez: ¿cabe en lo que queda?",
+        "fr": "Commencez par la plus grande lampe et demandez chaque fois : tient-elle dans ce qui reste ?"
+      }
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "Lamp 8: it fits in 13, so turn it **on**. $13 − 8 = 5$ is left.",
+          "ar": "المصباح ٨: أصغر من ١٣، إذن **نضيئه**. يبقى $13 − 8 = 5$.",
+          "es": "Lámpara 8: cabe en 13, así que la **encendemos**. Quedan $13 − 8 = 5$.",
+          "fr": "Lampe 8 : elle tient dans 13, on l’**allume**. Il reste $13 − 8 = 5$."
+        },
+        {
+          "en": "Lamp 4: it fits in 5, so turn it **on**. $5 − 4 = 1$ is left.",
+          "ar": "المصباح ٤: أصغر من ٥، إذن **نضيئه**. يبقى $5 − 4 = 1$.",
+          "es": "Lámpara 4: cabe en 5, así que la **encendemos**. Queda $5 − 4 = 1$.",
+          "fr": "Lampe 4 : elle tient dans 5, on l’**allume**. Il reste $5 − 4 = 1$."
+        },
+        {
+          "en": "Lamp 2: it is more than 1, so leave it **off**.",
+          "ar": "المصباح ٢: أكبر من ١، إذن **نتركه مطفأً**.",
+          "es": "Lámpara 2: es más que 1, así que queda **apagada**.",
+          "fr": "Lampe 2 : c’est plus que 1, on la laisse **éteinte**."
+        },
+        {
+          "en": "Lamp 1: it is exactly what is left, so turn it **on**. Nothing is left.",
+          "ar": "المصباح ١: يساوي الباقي تماماً، إذن **نضيئه**. لا يبقى شيء.",
+          "es": "Lámpara 1: es justo lo que queda, así que la **encendemos**. No queda nada.",
+          "fr": "Lampe 1 : c’est exactement ce qui reste, on l’**allume**. Il ne reste rien."
+        }
+      ]
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Now write 1 for on and 0 for off: on, on, off, on. The decimal number 13 is **1101** in binary.",
+        "ar": "نكتب الآن ١ للمضاء و٠ للمطفأ: مضاء، مضاء، مطفأ، مضاء. فالعدد العشري ١٣ يُكتب في الثنائي **1101**.",
+        "es": "Ahora escribe 1 si está encendida y 0 si está apagada: sí, sí, no, sí. El número decimal 13 es **1101** en binario.",
+        "fr": "Écrivez maintenant 1 pour allumée et 0 pour éteinte : oui, oui, non, oui. Le nombre décimal 13 s’écrit **1101** en binaire."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "A byte: eight lamps",
+        "ar": "البايت (byte): ثمانية مصابيح",
+        "es": "Un byte: ocho lámparas",
+        "fr": "Un octet (byte) : huit lampes"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "One lamp is called a **bit**: it is 0 or 1. Eight bits together are called a **byte**. The lamps are now worth 128, 64, 32, 16, 8, 4, 2 and 1.",
+        "ar": "المصباح الواحد يُسمّى **بِت (bit)**، وقيمته ٠ أو ١. وثمانية بتات معاً تُسمّى **بايت (byte)**. قيم المصابيح الآن هي ١٢٨ و٦٤ و٣٢ و١٦ و٨ و٤ و٢ و١.",
+        "es": "Una lámpara se llama **bit**: vale 0 o 1. Ocho bits juntos se llaman **byte**. Ahora las lámparas valen 128, 64, 32, 16, 8, 4, 2 y 1.",
+        "fr": "Une lampe s’appelle un **bit** : 0 ou 1. Huit bits ensemble forment un **octet** (byte). Les lampes valent maintenant 128, 64, 32, 16, 8, 4, 2 et 1."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "lampByte"
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "A computer stores each English letter as a number. The letter A is 65.",
+          "ar": "يحفظ الحاسوب كل حرف إنجليزي على شكل عدد. الحرف A هو العدد ٦٥.",
+          "es": "El ordenador guarda cada letra inglesa como un número. La letra A es 65.",
+          "fr": "L’ordinateur enregistre chaque lettre anglaise sous forme de nombre. La lettre A est 65."
+        },
+        {
+          "en": "$65 = 64 + 1$, so only two lamps are on: 01000001.",
+          "ar": "$65 = 64 + 1$، لذلك نضيء مصباحين فقط: 01000001.",
+          "es": "$65 = 64 + 1$, así que solo se encienden dos lámparas: 01000001.",
+          "fr": "$65 = 64 + 1$, donc deux lampes seulement sont allumées : 01000001."
+        },
+        {
+          "en": "All off is 0 and all on is 255, so one byte can hold 256 different numbers.",
+          "ar": "إذا أطفأنا الكل حصلنا على ٠، وإذا أضأنا الكل حصلنا على ٢٥٥. فالبايت الواحد يتسع لـ ٢٥٦ عدداً مختلفاً.",
+          "es": "Todas apagadas es 0 y todas encendidas es 255: un byte admite 256 números distintos.",
+          "fr": "Tout éteint donne 0 et tout allumé donne 255 : un octet peut contenir 256 nombres différents."
+        }
+      ]
     },
     {
       "t": "h",
@@ -82,11 +174,34 @@
     {
       "t": "p",
       "text": {
-        "en": "In decimal, ten ones make one ten. The places from right to left are 1, 10, 100, and so on. In binary, two ones make one two. The places from right to left are 1, 2, 4, 8, and so on. Decimal uses the digits 0–9. Binary uses only 0 and 1. Octal groups by eight, and hexadecimal groups by sixteen.",
-        "ar": "في العشري، كل عشر آحاد تكوّن عشرة واحدة، وقيم المنازل من اليمين هي ١ ثم ١٠ ثم ١٠٠ وهكذا. في الثنائي، كل وحدتين تكوّنان وحدة من المنزلة التالية، وقيم المنازل من اليمين هي ١ ثم ٢ ثم ٤ ثم ٨ وهكذا. العشري يستخدم الأرقام من ٠ إلى ٩، والثنائي يستخدم ٠ و١ فقط. وهناك أيضاً النظام الثماني بأساس ٨ والسداسي عشري بأساس ١٦.",
-        "es": "En decimal, diez unidades forman una decena. Las posiciones, de derecha a izquierda, son 1, 10, 100, etc. En binario, dos unidades forman un grupo de dos. Las posiciones, de derecha a izquierda, son 1, 2, 4, 8, etc. El decimal usa las cifras 0–9. El binario usa solo 0 y 1. El octal agrupa de ocho en ocho, y el hexadecimal, de dieciséis en dieciséis.",
-        "fr": "En décimal, dix unités forment une dizaine. Les positions, de droite à gauche, valent 1, 10, 100, etc. En binaire, deux unités forment un groupe de deux. Les positions, de droite à gauche, valent 1, 2, 4, 8, etc. Le décimal utilise les chiffres de 0 à 9. Le binaire n’utilise que 0 et 1. L’octal groupe par huit, et l’hexadécimal par seize."
+        "en": "The idea is the same in both systems. Only the size of a group changes.",
+        "ar": "الفكرة واحدة في النظامين. الذي يتغيّر هو حجم المجموعة فقط.",
+        "es": "La idea es la misma en los dos sistemas. Solo cambia el tamaño del grupo.",
+        "fr": "L’idée est la même dans les deux systèmes. Seule la taille du groupe change."
       }
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "**Decimal:** every 10 make one of the next place. The places are worth 1, 10, 100… and the digits are 0 to 9.",
+          "ar": "**العشري:** كل ١٠ تكوّن واحداً في المنزلة التالية. قيم المنازل ١ ثم ١٠ ثم ١٠٠… والأرقام من ٠ إلى ٩.",
+          "es": "**Decimal:** cada 10 forman una unidad del lugar siguiente. Los lugares valen 1, 10, 100… y las cifras van del 0 al 9.",
+          "fr": "**Décimal :** 10 unités en forment une de la place suivante. Les places valent 1, 10, 100… et les chiffres vont de 0 à 9."
+        },
+        {
+          "en": "**Binary:** every 2 make one of the next place. The places are worth 1, 2, 4, 8… and the only digits are 0 and 1.",
+          "ar": "**الثنائي:** كل ٢ تكوّنان واحداً في المنزلة التالية. قيم المنازل ١ ثم ٢ ثم ٤ ثم ٨… والرقمان الوحيدان ٠ و١.",
+          "es": "**Binario:** cada 2 forman una unidad del lugar siguiente. Los lugares valen 1, 2, 4, 8… y las únicas cifras son 0 y 1.",
+          "fr": "**Binaire :** 2 unités en forment une de la place suivante. Les places valent 1, 2, 4, 8… et les seuls chiffres sont 0 et 1."
+        },
+        {
+          "en": "There are other bases too, such as 8 (octal) and 16 (hexadecimal).",
+          "ar": "وهناك أنظمة أخرى، مثل الثماني (٨) والسداسي عشري (١٦).",
+          "es": "También hay otras bases, como 8 (octal) y 16 (hexadecimal).",
+          "fr": "Il existe d’autres bases, comme 8 (octal) et 16 (hexadécimal)."
+        }
+      ]
     },
     {
       "t": "h",
@@ -98,12 +213,36 @@
       }
     },
     {
+      "t": "p",
+      "text": {
+        "en": "Divide by 2 again and again, and write the remainder each time. Stop when the result is 0. Then read the remainders from the last to the first.",
+        "ar": "نقسم على ٢ مرة بعد مرة، ونكتب الباقي في كل مرة. نتوقّف عندما يصبح الناتج ٠. ثم نقرأ البواقي من الأخير إلى الأول.",
+        "es": "Divide entre 2 una y otra vez y anota el resto cada vez. Para cuando el resultado sea 0. Luego lee los restos del último al primero.",
+        "fr": "Divisez par 2 encore et encore en notant le reste à chaque fois. Arrêtez quand le résultat est 0. Lisez ensuite les restes du dernier au premier."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "binary-division-ladder",
+      "caption": {
+        "en": "Divide downward, then read the remainders upward: 1101₂.",
+        "ar": "اقسم من الأعلى إلى الأسفل، ثم اقرأ البواقي من الأسفل إلى الأعلى: 1101₂.",
+        "es": "Divide hacia abajo y luego lee los restos hacia arriba: 1101₂.",
+        "fr": "Divisez en descendant, puis lisez les restes en remontant : 1101₂."
+      },
+      "value": 13
+    },
+    {
+      "t": "widget",
+      "w": "binaryConversion"
+    },
+    {
       "t": "why",
       "text": {
-        "en": "Dividing by 2 puts as many units as possible into pairs. The remainder tells us whether a single unit is left, so it gives the rightmost binary digit. Repeat with the quotient to find the next digit. Stop when the quotient is zero and read the remainders in reverse order. Zero itself is written 0.",
-        "ar": "عندما نقسم على ٢، نكوّن أكبر عدد ممكن من الأزواج. إذا بقيت وحدة منفردة فالباقي ١، وإلا فالباقي ٠. هذا الباقي هو الرقم في المنزلة الأولى من اليمين. نكرّر القسمة على ناتج القسمة لإيجاد المنزلة التالية. نتوقّف حين يصبح الناتج صفراً ونقرأ البواقي من الأخيرة إلى الأولى. والصفر نفسه يُكتب ٠.",
-        "es": "Dividir entre 2 agrupa en parejas tantas unidades como sea posible. El resto nos dice si queda una unidad suelta, así que da la cifra binaria de más a la derecha. Repite con el cociente para hallar la siguiente cifra. Detente cuando el cociente sea cero y lee los restos en orden inverso. El propio cero se escribe 0.",
-        "fr": "Diviser par 2, c’est regrouper le plus d’unités possible en paires. Le reste indique s’il reste une unité seule ; il donne donc le chiffre binaire le plus à droite. Recommencez avec le quotient pour trouver le chiffre suivant. Arrêtez-vous quand le quotient est zéro et lisez les restes en ordre inverse. Zéro lui-même s’écrit 0."
+        "en": "Dividing by 2 makes pairs. If one item is left without a partner, the remainder is 1; if not, it is 0. That remainder is the rightmost digit. The pairs are then paired again, which gives the next digit to the left.",
+        "ar": "القسمة على ٢ تعني تكوين أزواج. إذا بقي واحد بلا زوج فالباقي ١، وإذا لم يبقَ شيء فالباقي ٠. هذا الباقي هو الرقم الأول من اليمين. ثم نجمع الأزواج نفسها في أزواج، فنحصل على الرقم التالي نحو اليسار.",
+        "es": "Dividir entre 2 es formar parejas. Si queda uno sin pareja, el resto es 1; si no, es 0. Ese resto es la cifra de más a la derecha. Luego se emparejan las parejas y sale la cifra siguiente hacia la izquierda.",
+        "fr": "Diviser par 2, c’est former des paires. S’il reste un élément seul, le reste est 1 ; sinon, c’est 0. Ce reste est le chiffre le plus à droite. On regroupe ensuite les paires par deux, ce qui donne le chiffre suivant vers la gauche."
       }
     },
     {
@@ -134,17 +273,6 @@
           "fr": "Additionnez les positions marquées par un 1. $8 + 4 + 1 = 13$."
         }
       ]
-    },
-    {
-      "t": "visual",
-      "kind": "binary-division-ladder",
-      "caption": {
-        "en": "Divide downward, then read the remainders upward: 1101₂.",
-        "ar": "اقسم من الأعلى إلى الأسفل، ثم اقرأ البواقي من الأسفل إلى الأعلى: 1101₂.",
-        "es": "Divide hacia abajo y luego lee los restos hacia arriba: 1101₂.",
-        "fr": "Divisez en descendant, puis lisez les restes en remontant : 1101₂."
-      },
-      "value": 13
     },
     {
       "t": "mcq",
@@ -289,5 +417,11 @@
         "fr": "valeurs de position en binaire"
       }
     }
-  ]
+  ],
+  "definitionNote": {
+    "en": "The base here is 2, so the places are worth 1, 2, 4 and 8. Add the places that hold a 1.",
+    "ar": "الأساس هنا ٢، لذلك قيم المنازل ١ و٢ و٤ و٨. نجمع قيم المنازل التي فيها ١.",
+    "es": "Aquí la base es 2, así que los lugares valen 1, 2, 4 y 8. Suma los lugares que tienen un 1.",
+    "fr": "Ici la base est 2 : les places valent 1, 2, 4 et 8. On additionne celles qui contiennent un 1."
+  }
 }
