@@ -16,10 +16,10 @@
     "fr": "Fonctions définies par morceaux"
   },
   "question": {
-    "en": "What happens when a price rule changes at a boundary?",
-    "ar": "ماذا يحدث عندما تتغير قاعدة السعر عند حدّ معين؟",
-    "es": "¿Qué ocurre cuando una regla de precios cambia en una frontera?",
-    "fr": "Que se passe-t-il quand une règle de prix change à une frontière ?"
+    "en": "How can one function use a different rule for each part?",
+    "ar": "كيف تستخدم دالة واحدة قاعدة مختلفة لكل جزء؟",
+    "es": "¿Cómo puede una función usar una regla distinta en cada parte?",
+    "fr": "Comment une fonction peut-elle utiliser une règle différente pour chaque partie ?"
   },
   "objectives": [
     {
@@ -33,134 +33,283 @@
     {
       "t": "model",
       "title": {
-        "en": "Two rental prices",
-        "ar": "سعران للاستئجار",
-        "es": "Dos precios de alquiler",
-        "fr": "Deux tarifs de location"
+        "en": "Extra marks on a test",
+        "ar": "زيادة درجات الاختبار",
+        "es": "Puntos extra en un examen",
+        "fr": "Des points en plus à un contrôle"
       },
       "text": {
-        "en": "Booking a room for up to 2 hours costs 6 riyals. If you stay longer than 2 hours, the price is 10 riyals. To know the price, first ask: which rule fits my time?",
-        "ar": "حجز غرفة حتى ساعتين يكلّف ٦ ريالات. وإذا بقيت أكثر من ساعتين يصبح السعر ١٠ ريالات. لمعرفة السعر اسأل أولاً: أي قاعدة تناسب الوقت الذي حجزته؟",
-        "es": "Reservar una sala hasta 2 horas cuesta 6 riales. Si te quedas más de 2 horas, el precio es 10 riales. Para saber el precio, pregunta primero: ¿qué regla corresponde a mi tiempo?",
-        "fr": "Réserver une salle jusqu’à 2 heures coûte 6 riyals. Si vous restez plus de 2 heures, le prix est de 10 riyals. Pour connaître le prix, demandez d’abord : quelle règle correspond à ma durée ?"
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🚪",
-          "label": {
-            "en": "Room booking",
-            "ar": "حجز قاعة",
-            "es": "Reserva de sala",
-            "fr": "Réservation de salle"
-          },
-          "value": ""
-        },
-        {
-          "icon": "⏱️",
-          "label": {
-            "en": "Up to two hours",
-            "ar": "حتى ساعتين",
-            "es": "Hasta dos horas",
-            "fr": "Deux heures au plus"
-          },
-          "value": "6 QAR"
-        },
-        {
-          "icon": "⏱️",
-          "label": {
-            "en": "More than two hours",
-            "ar": "أكثر من ساعتين",
-            "es": "Más de dos horas",
-            "fr": "Plus de deux heures"
-          },
-          "value": "10 QAR"
-        }
-      ],
-      "caption": {
-        "en": "Room booking, Up to two hours (6 QAR), More than two hours (10 QAR).",
-        "ar": "حجز قاعة، حتى ساعتين (6 QAR)، أكثر من ساعتين (10 QAR).",
-        "es": "Reserva de sala, Hasta dos horas (6 QAR), Más de dos horas (10 QAR).",
-        "fr": "Réservation de salle, deux heures au plus (6 QAR), plus de deux heures (10 QAR)."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "fn",
-      "xr": [
-        0,
-        4
-      ],
-      "yr": [
-        0,
-        12
-      ],
-      "xstep": 1,
-      "ystep": 2,
-      "curves": [
-        {
-          "f": "x>0 && x<=2 ? 6 : NaN"
-        },
-        {
-          "f": "x>2 ? 10 : NaN",
-          "color": "#0d9488"
-        }
-      ],
-      "points": [
-        {
-          "x": 0,
-          "y": 6,
-          "open": true,
-          "color": "#6366f1"
-        },
-        {
-          "x": 2,
-          "y": 6,
-          "color": "#6366f1"
-        },
-        {
-          "x": 2,
-          "y": 10,
-          "open": true,
-          "color": "#0d9488"
-        }
-      ],
-      "caption": {
-        "en": "The filled point at (2, 6) includes bookings of exactly 2 hours. The open point at (2, 10) excludes them from that rule.",
-        "ar": "تشمل النقطة المملوءة (2, 6) الحجز لساعتين بالضبط. وتستبعد النقطة المفتوحة (2, 10) هذا الحجز من القاعدة الثانية.",
-        "es": "El punto relleno en (2, 6) incluye las reservas de exactamente 2 horas. El punto hueco en (2, 10) las excluye de esa regla.",
-        "fr": "Le point plein en (2, 6) comprend les réservations d’exactement 2 heures. Le point ouvert en (2, 10) les exclut de cette règle."
+        "en": "A test is marked out of 5, and the lowest mark was 1. The teacher decides to add marks: the lower the mark, the more is added. Anyone with 4 or more gets nothing extra. To know what a student gets, first find the row that includes their mark.",
+        "ar": "اختبار من ٥ درجات، وأقل درجة فيه كانت ١. قرّر المدرّس زيادة الدرجات: كلما كانت الدرجة أقل كانت الزيادة أكبر، ومن حصل على ٤ أو أكثر لا يُزاد له شيء. لمعرفة زيادة أي طالب، ابحث أولاً عن الصف الذي يشمل درجته.",
+        "es": "Un examen vale 5 puntos y la nota más baja fue 1. El profesor decide sumar puntos: cuanto más baja es la nota, más suma. Quien tiene 4 o más no recibe nada extra. Para saber cuánto recibe un estudiante, busca primero la fila que incluye su nota.",
+        "fr": "Un contrôle est noté sur 5 et la note la plus basse est 1. Le professeur décide d’ajouter des points : plus la note est basse, plus il en ajoute. À partir de 4, il n’ajoute rien. Pour savoir ce que reçoit un élève, cherchez d’abord la ligne qui comprend sa note."
       }
     },
     {
       "t": "table",
       "head": [
         {
-          "en": "Time in hours",
-          "ar": "الزمن بالساعات",
-          "es": "Tiempo en horas",
-          "fr": "Durée en heures"
+          "en": "Mark $x$",
+          "ar": "الدرجة $x$",
+          "es": "Nota $x$",
+          "fr": "Note $x$"
         },
         {
-          "en": "Cost in riyals",
-          "ar": "التكلفة بالريال",
-          "es": "Costo en riyales",
-          "fr": "Coût en riyals"
+          "en": "Marks added",
+          "ar": "الزيادة",
+          "es": "Suma",
+          "fr": "Points ajoutés"
+        },
+        {
+          "en": "Example",
+          "ar": "مثال",
+          "es": "Ejemplo",
+          "fr": "Exemple"
         }
       ],
       "rows": [
         [
-          "$0<x≤2$",
-          "6"
+          "$4≤x≤5$",
+          "0",
+          "$4+0=4$"
         ],
         [
-          "$x>2$",
-          "10"
+          "$3≤x<4$",
+          "1",
+          "$3+1=4$"
+        ],
+        [
+          "$2≤x<3$",
+          "2",
+          "$2+2=4$"
+        ],
+        [
+          "$1≤x<2$",
+          "3",
+          "$1+3=4$"
         ]
       ]
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        5
+      ],
+      "yr": [
+        0,
+        4
+      ],
+      "xstep": 1,
+      "ystep": 1,
+      "curves": [
+        {
+          "f": "x>=1 && x<2 ? 3 : NaN",
+          "color": "#e11d48"
+        },
+        {
+          "f": "x>=2 && x<3 ? 2 : NaN",
+          "color": "#f59e0b"
+        },
+        {
+          "f": "x>=3 && x<4 ? 1 : NaN",
+          "color": "#0d9488"
+        },
+        {
+          "f": "x>=4 ? 0 : NaN",
+          "color": "#6366f1"
+        }
+      ],
+      "points": [
+        {
+          "x": 1,
+          "y": 3,
+          "color": "#e11d48"
+        },
+        {
+          "x": 2,
+          "y": 3,
+          "open": true,
+          "color": "#e11d48"
+        },
+        {
+          "x": 2,
+          "y": 2,
+          "color": "#f59e0b"
+        },
+        {
+          "x": 3,
+          "y": 2,
+          "open": true,
+          "color": "#f59e0b"
+        },
+        {
+          "x": 3,
+          "y": 1,
+          "color": "#0d9488"
+        },
+        {
+          "x": 4,
+          "y": 1,
+          "open": true,
+          "color": "#0d9488"
+        },
+        {
+          "x": 4,
+          "y": 0,
+          "color": "#6366f1"
+        },
+        {
+          "x": 5,
+          "y": 0,
+          "color": "#6366f1"
+        }
+      ],
+      "caption": {
+        "en": "Across: the mark. Up: the marks added. A filled point is included and an open point is not. At a mark of exactly 3, the filled point is (3, 1), so 1 mark is added.",
+        "ar": "الأفقي: الدرجة. الرأسي: الزيادة. النقطة المملوءة مشمولة، والمفتوحة غير مشمولة. عند الدرجة ٣ بالضبط النقطة المملوءة هي (3, 1)، فالزيادة درجة واحدة.",
+        "es": "Horizontal: la nota. Vertical: los puntos que se suman. Un punto relleno está incluido y uno hueco no. Con una nota de exactamente 3, el punto relleno es (3, 1): se suma 1 punto.",
+        "fr": "Horizontalement : la note. Verticalement : les points ajoutés. Un point plein est compris, un point ouvert ne l’est pas. Pour la note 3 exactement, le point plein est (3, 1) : on ajoute 1 point."
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Renting a car",
+        "ar": "استئجار سيارة",
+        "es": "Alquilar un coche",
+        "fr": "Louer une voiture"
+      },
+      "text": {
+        "en": "Renting a car costs 60 riyals a day. If you rent it for 7 days or more, the price drops to 50 riyals a day. The number of days $x$ decides which rule gives the total.",
+        "ar": "استئجار سيارة يكلّف ٦٠ ريالاً في اليوم. وإذا استأجرتها ٧ أيام أو أكثر ينخفض السعر إلى ٥٠ ريالاً في اليوم. عدد الأيام $x$ هو الذي يحدد القاعدة التي نحسب بها المبلغ الكلي.",
+        "es": "Alquilar un coche cuesta 60 riyales al día. Si lo alquilas 7 días o más, el precio baja a 50 riyales al día. El número de días $x$ decide qué regla da el total.",
+        "fr": "Louer une voiture coûte 60 riyals par jour. À partir de 7 jours, le prix baisse à 50 riyals par jour. Le nombre de jours $x$ décide de la règle qui donne le total."
+      }
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Days $x$",
+          "ar": "الأيام $x$",
+          "es": "Días $x$",
+          "fr": "Jours $x$"
+        },
+        {
+          "en": "Total",
+          "ar": "المبلغ",
+          "es": "Total",
+          "fr": "Total"
+        },
+        {
+          "en": "Example",
+          "ar": "مثال",
+          "es": "Ejemplo",
+          "fr": "Exemple"
+        }
+      ],
+      "rows": [
+        [
+          "$1≤x≤6$",
+          "$60x$",
+          "$6×60=360$"
+        ],
+        [
+          "$x≥7$",
+          "$50x$",
+          "$7×50=350$"
+        ]
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        10
+      ],
+      "yr": [
+        0,
+        600
+      ],
+      "xstep": 1,
+      "ystep": 100,
+      "curves": [],
+      "points": [
+        {
+          "x": 1,
+          "y": 60,
+          "color": "#6366f1"
+        },
+        {
+          "x": 2,
+          "y": 120,
+          "color": "#6366f1"
+        },
+        {
+          "x": 3,
+          "y": 180,
+          "color": "#6366f1"
+        },
+        {
+          "x": 4,
+          "y": 240,
+          "color": "#6366f1"
+        },
+        {
+          "x": 5,
+          "y": 300,
+          "color": "#6366f1"
+        },
+        {
+          "x": 6,
+          "y": 360,
+          "color": "#6366f1",
+          "label": "(6, 360)",
+          "dx": -28,
+          "dy": -14
+        },
+        {
+          "x": 7,
+          "y": 350,
+          "color": "#0d9488",
+          "label": "(7, 350)",
+          "dx": -10,
+          "dy": 24
+        },
+        {
+          "x": 8,
+          "y": 400,
+          "color": "#0d9488"
+        },
+        {
+          "x": 9,
+          "y": 450,
+          "color": "#0d9488"
+        },
+        {
+          "x": 10,
+          "y": 500,
+          "color": "#0d9488"
+        }
+      ],
+      "caption": {
+        "en": "One point for each number of days. The rule changes at 7 days, so 7 days cost 350 riyals, less than 6 days at 360.",
+        "ar": "نقطة لكل عدد من الأيام. تتغيّر القاعدة عند ٧ أيام، فتكلّف ٧ أيام ٣٥٠ ريالاً، أي أقل من ٦ أيام التي تكلّف ٣٦٠.",
+        "es": "Un punto por cada número de días. La regla cambia a los 7 días: 7 días cuestan 350 riyales, menos que 6 días, que cuestan 360.",
+        "fr": "Un point pour chaque nombre de jours. La règle change à 7 jours : 7 jours coûtent 350 riyals, moins que 6 jours à 360."
+      }
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "First find which condition your number meets, then use only that rule. At the change point, look at the sign: $≤$ includes the point and $<$ does not.",
+        "ar": "ابحث أولاً عن الشرط الذي يحققه عددك، ثم استخدم قاعدته فقط. وعند نقطة التحوّل انظر إلى الإشارة: $≤$ تشمل النقطة و$<$ لا تشملها.",
+        "es": "Primero busca qué condición cumple tu número y usa solo esa regla. En el punto de cambio, mira el signo: $≤$ incluye el punto y $<$ no.",
+        "fr": "Cherchez d’abord la condition que vérifie votre nombre, puis utilisez seulement cette règle. Au point de changement, regardez le signe : $≤$ inclut le point, $<$ non."
+      }
     },
     {
       "t": "example",
@@ -172,10 +321,16 @@
       },
       "steps": [
         {
-          "en": "At $x=2$, only the first condition holds, so the cost is 6. At $x=2.1$, the second condition holds, so the cost is 10.",
-          "ar": "عند $x=2$ يتحقق الشرط الأول فقط، فالتكلفة ٦. وعند $x=2.1$ يتحقق الشرط الثاني، فالتكلفة ١٠.",
-          "es": "En $x=2$ solo se cumple la primera condición, así que el costo es 6. En $x=2.1$ se cumple la segunda, así que el costo es 10.",
-          "fr": "En $x=2$, seule la première condition est vraie : le coût est 6. En $x=2.1$, c’est la seconde : le coût est 10."
+          "en": "A mark of 2.5 meets $2≤x<3$, so 2 marks are added.",
+          "ar": "الدرجة ٢٫٥ تحقق $2≤x<3$، فتُزاد درجتان.",
+          "es": "Una nota de 2.5 cumple $2≤x<3$: se suman 2 puntos.",
+          "fr": "La note 2.5 vérifie $2≤x<3$ : on ajoute 2 points."
+        },
+        {
+          "en": "A mark of exactly 3 does not meet $2≤x<3$. It meets $3≤x<4$, so only 1 mark is added.",
+          "ar": "الدرجة ٣ بالضبط لا تحقق $2≤x<3$، بل تحقق $3≤x<4$، فتُزاد درجة واحدة فقط.",
+          "es": "Una nota de exactamente 3 no cumple $2≤x<3$. Cumple $3≤x<4$: solo se suma 1 punto.",
+          "fr": "La note 3 exactement ne vérifie pas $2≤x<3$. Elle vérifie $3≤x<4$ : on ajoute seulement 1 point."
         },
         {
           "en": "Each allowed input has one output, even at the point where the rule changes.",
@@ -184,68 +339,6 @@
           "fr": "Chaque entrée permise a une seule sortie, même au point où la règle change."
         }
       ]
-    },
-    {
-      "t": "visual",
-      "kind": "fn",
-      "xr": [
-        0,
-        4
-      ],
-      "yr": [
-        0,
-        12
-      ],
-      "xstep": 1,
-      "ystep": 2,
-      "curves": [
-        {
-          "f": "x>0 && x<=2 ? 6 : NaN"
-        },
-        {
-          "f": "x>2 ? 10 : NaN",
-          "color": "#0d9488"
-        }
-      ],
-      "points": [
-        {
-          "x": 0,
-          "y": 6,
-          "open": true
-        },
-        {
-          "x": 2,
-          "y": 6,
-          "label": "(2, 6)"
-        },
-        {
-          "x": 2,
-          "y": 10,
-          "open": true,
-          "color": "#0d9488"
-        },
-        {
-          "x": 2.1,
-          "y": 10,
-          "label": "(2.1, 10)",
-          "dx": 14
-        }
-      ],
-      "caption": {
-        "en": "Exactly 2 hours uses the lower price. Just beyond 2 hours, the booking jumps to the higher price.",
-        "ar": "الحجز لساعتين بالضبط له السعر الأدنى. وبعد تجاوز الساعتين مباشرة ينتقل الحجز إلى السعر الأعلى.",
-        "es": "Exactamente 2 horas usa el precio menor. Justo por encima de 2 horas, la reserva salta al precio mayor.",
-        "fr": "Exactement 2 heures donne le prix le plus bas. Juste au-delà de 2 heures, on passe au prix le plus élevé."
-      }
-    },
-    {
-      "t": "why",
-      "text": {
-        "en": "First find which condition your number meets, then use only that rule. At the change point, look at the sign: $≤$ includes the point and $<$ does not.",
-        "ar": "ابحث أولاً عن الشرط الذي يحققه عددك، ثم استخدم قاعدته فقط. وعند نقطة التحوّل انظر إلى الإشارة: $≤$ تشمل النقطة و$<$ لا تشملها.",
-        "es": "Primero busca qué condición cumple tu número y usa solo esa regla. En el punto de cambio, mira el signo: $≤$ incluye el punto y $<$ no.",
-        "fr": "Cherchez d’abord la condition que vérifie votre nombre, puis utilisez seulement cette règle. Au point de changement, regardez le signe : $≤$ inclut le point, $<$ non."
-      }
     },
     {
       "t": "example",
@@ -417,9 +510,9 @@
     "fr": "Une fonction définie par morceaux utilise des règles différentes selon la partie de son domaine. Chaque entrée garde pourtant une seule sortie."
   },
   "definitionNote": {
-    "en": "Renting a hall costs 6 for up to 2 hours and 10 for longer. At exactly 2 hours the filled dot counts, so the price is 6.",
-    "ar": "استئجار قاعة يكلّف ٦ حتى ساعتين، و١٠ لأكثر من ذلك. عند ساعتين بالضبط نأخذ النقطة المملوءة، فالسعر ٦.",
-    "es": "Alquilar una sala cuesta 6 hasta 2 horas y 10 si es más tiempo. Con 2 horas exactas cuenta el punto relleno: el precio es 6.",
-    "fr": "Louer une salle coûte 6 jusqu’à 2 heures et 10 au-delà. À 2 heures exactement, c’est le point plein qui compte : le prix est 6."
+    "en": "A test is marked out of 5. Each colour is one rule: it shows how many marks the teacher adds. A mark of exactly 3 starts the part that adds 1.",
+    "ar": "اختبار من ٥ درجات. كل لون قاعدة تبيّن كم درجة يضيف المدرّس. والدرجة ٣ بالضبط هي بداية الجزء الذي يضيف درجة واحدة.",
+    "es": "Un examen vale 5 puntos. Cada color es una regla: muestra cuántos puntos suma el profesor. Una nota de exactamente 3 inicia la parte que suma 1.",
+    "fr": "Un contrôle est noté sur 5. Chaque couleur est une règle : elle montre combien de points le professeur ajoute. La note 3 exactement commence la partie qui ajoute 1."
   }
 }
