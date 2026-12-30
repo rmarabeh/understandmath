@@ -20,14 +20,8 @@
   color: color-mix(in srgb, var(--accent) 72%, var(--ink));
 }
 .topic-sketch path { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-.lesson-opening { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 16px; align-items: start; }
-.lesson-opening > * { min-width: 0; }
-.lesson-opening .concept-prediction { margin-block: 12px; }
-.lesson-opening .widget { width: 100%; }
 .lesson-neighbor-name { display: block; font-size: .9em; }
 @media (max-width: 700px) {
-  .lesson-opening { grid-template-columns: minmax(0, 1fr); gap: 0; }
-  .lesson-opening .widget { margin-top: 8px; }
   .visual-controls { display: flex; align-items: center; justify-content: flex-end; gap: 8px; margin-block: 6px; }
   .visual-controls .vspeed, .visual-controls .vreplay { position: static; }
 }

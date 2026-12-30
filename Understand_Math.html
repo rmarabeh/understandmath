@@ -339,7 +339,7 @@ html[lang=ar] :is(.seg button,.concept-experiment output){unicode-bidi:plaintext
 .steps{font-family:"Cambria Math",Georgia,serif;text-align:center;font-size:18px;line-height:2}
 /* fitExperiments() adds .side to an experiment taller than the window: the drawing sits beside its controls */
 :is(.widget,.labhost>.panel).side{--w:min(1100px,calc(100vw/var(--ui) - 64px));display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);grid-template-rows:repeat(18,auto) 1fr;column-gap:24px;align-items:start;padding:14px 20px}
-.lesson>.widget:is(.side,.pair),.lesson-opening>.widget:is(.side,.pair){width:var(--w);margin-inline:calc((100% - var(--w))/2)}
+.lesson>.widget:is(.side,.pair){width:var(--w);margin-inline:calc((100% - var(--w))/2)}
 .side>*{grid-column:2;min-width:0}
 .side>.wspeed{justify-self:end}
 .side>:is(svg,.angle-circles){grid-column:1;grid-row:1/-1;align-self:center;max-width:none;max-height:calc(100vh/var(--ui) - 130px)}
@@ -353,7 +353,6 @@ html[lang=ar] :is(.seg button,.concept-experiment output){unicode-bidi:plaintext
 .pair>.wspeed{grid-area:1/2;justify-self:end}.pair>h3{grid-area:1/1}
 .pair>svg,.pair>p:has(+svg){grid-column:auto;margin-block:2px}
 .pair>p:has(+svg){order:1}.pair>svg{order:2}.pair>svg~:not(svg,p:has(+svg)){order:3}
-.lesson-opening:has(>.widget:is(.side,.pair)){grid-template-columns:minmax(0,1fr)}
 @media(max-width:700px){.opts,.wrongright{grid-template-columns:1fr}.lesson p,.lesson li{font-size:16px}}
 
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -2672,8 +2671,8 @@ function revealPart(selector) {
  * `intro` is the first section. Later sections, examples and notes become rows.
  * A picture that follows an example or a note belongs to it unless marked "explains", and so does text marked "ofExample".
  */
-function lessonLayout(ls, skip) {
-  const parts = ls.blocks.flatMap((b, k) => k === skip ? [] :
+function lessonLayout(ls) {
+  const parts = ls.blocks.flatMap((b, k) =>
     b.t === 'group' ? b.blocks.map((part, i) => ({ b: part, key: `${ls.slug}:${k}.${i}` })) : [{ b, key: `${ls.slug}:${k}` }]);
   const sections = [{ body: [] }], ideas = [], examples = [], notes = [], questions = [], summary = [];
   let host = null;   // the row that a following picture belongs to
@@ -2705,8 +2704,8 @@ function lessonLayout(ls, skip) {
   return { intro, ideas: ideas.filter(item => item !== intro), examples: examples.filter(({ b }) => !isHidden(b)), notes, questions, summary };
 }
 
-function lessonBodyHTML(ls, skip) {
-  const { intro, ideas, examples, notes, questions, summary } = lessonLayout(ls, skip);
+function lessonBodyHTML(ls) {
+  const { intro, ideas, examples, notes, questions, summary } = lessonLayout(ls);
   const html = parts => (parts || []).map(({ b, key }) => blockHTML(b, key)).join('');
   const rowHTML = ({ b, key, after }) => blockHTML(b, key, html(after));
   const noteRow = (type, title) => {
@@ -2769,12 +2768,6 @@ function blockHTML(b, key, after = '') {
   }
 }
 
-const lessonOpenings = {
-  circles: { widget: 'discoverPi' },
-  'place-value': { visual: 'orange-groups' },
-  'trigonometric-functions': { widget: 'openingTrigTriangle' }
-};
-
 function renderLesson(slug, topic) {
   const ls = lessonBySlug(slug), view = $('lessonview');
   if (!ls) { view.innerHTML = `<div class="lesson"><p class="notice">${esc(t('ls.notfound'))}</p><a class="btn" href="#lessons">${esc(t('ls.all'))}</a></div>`; return; }
@@ -2784,10 +2777,6 @@ function renderLesson(slug, topic) {
   const roadmap = orderedTopicEntries(tp).filter(({ lesson }) => lesson).map(({ lesson }) => lesson.slug);
   const i = roadmap.indexOf(slug);
   const link = s => { const o = lessonBySlug(s); return o ? `<a class="chip" href="#lesson/${s}">${esc(L(o.title))}</a>` : ''; };
-  const opening = lessonOpenings[slug];
-  const openingIndex = opening ? ls.blocks.findIndex(b => b.w === opening.widget && b.t === 'widget' ||
-    b.kind === opening.visual && b.t === 'visual') : -1;
-  const openingDiagram = openingIndex < 0 ? '' : blockHTML(ls.blocks[openingIndex], slug + ':' + openingIndex);
   const prev = roadmap[i - 1], next = i >= 0 ? roadmap[i + 1] : undefined;
   const definition = ls.definition;
   studyProgress.last = { slug, topic: activeTopic };
@@ -2797,13 +2786,11 @@ function renderLesson(slug, topic) {
     ${topicCrumbs(activeTopic, L(ls.title))}
     <h1 id="lessontitle" tabindex="-1">${esc(L(ls.title))}</h1>
     <div class="meta"><span class="pill level">${esc(t('lvl.' + ls.difficulty))}</span><span class="pill">${esc(L(tp.name))}</span></div>
-    ${openingDiagram ? '<div class="lesson-opening"><div>' : ''}
     ${definition ? `<section class="box def lesson-definition" aria-labelledby="definition-title"><h2 id="definition-title" class="label">${esc(t('ls.def'))}</h2><p>${rich(L(definition))}</p></section>` : ''}
-    ${openingDiagram ? `</div>${openingDiagram}</div>` : ''}
     ${lessonRow(slug + ':goals', '', '', studyText('Goals and what to know first', 'أهداف الدرس وما يلزم معرفته قبله', 'Objetivos y conocimientos previos', 'Objectifs et prérequis'),
       `<b>${esc(t('ls.objectives'))}</b><ul>${ls.objectives.map(o => `<li>${rich(L(o))}</li>`).join('')}</ul>
       ${ls.prereq.length ? `<p class="tag">${esc(t('ls.prereq'))}${colon()}</p><div class="chiplinks">${ls.prereq.map(link).join('')}</div>` : ''}`)}
-    ${lessonBodyHTML(ls, openingIndex)}
+    ${lessonBodyHTML(ls)}
     <div class="lesson-progress">${SHOW_QUESTIONS ? `<p id="lesson-progress" data-slug="${esc(slug)}" role="status"></p>` : ''}
       <button class="btn outline" type="button" data-complete-lesson="${esc(slug)}" aria-pressed="${!!studyProgress.completed[slug]}">${completionLabel(slug)}</button></div>
     ${SHOW_QUESTIONS ? extraPracticeHTML(slug) : ''}
