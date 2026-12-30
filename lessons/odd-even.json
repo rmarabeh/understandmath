@@ -46,17 +46,40 @@
     {
       "t": "model",
       "title": {
-        "en": "Start with a real situation",
-        "ar": "لنبدأ بموقف من الواقع",
-        "es": "Empieza con una situación real",
-        "fr": "Partir d’une situation réelle"
+        "en": "Sharing apples between two baskets",
+        "ar": "توزيع التفاح على سلّتين",
+        "es": "Repartir manzanas en dos cestas",
+        "fr": "Répartir des pommes dans deux paniers"
       },
       "text": {
-        "en": "When you share fruit between two people, sometimes both get the same amount with nothing left over. Sometimes one piece is left.",
-        "ar": "عندما توزّع الفاكهة بين شخصين بالتساوي، قد تنتهي الكمية كلها أو تبقى قطعة واحدة.",
-        "es": "Al repartir fruta a partes iguales entre dos personas, puede que no sobre nada o que quede una pieza.",
-        "fr": "En partageant des fruits à parts égales entre deux personnes, il peut rester un fruit ou aucun."
+        "en": "Can you share the apples equally between two baskets, with none left over?",
+        "ar": "هل يمكنك تقسيم التفاح على سلّتين بالتساوي دون أن تبقى تفاحة؟",
+        "es": "¿Puedes repartir las manzanas por igual en dos cestas sin que sobre ninguna?",
+        "fr": "Pouvez-vous répartir les pommes également dans deux paniers sans qu’il en reste ?"
       }
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "You have 14 apples. Yes: 7 in each basket. The number 14 is **even**.",
+          "ar": "لديك ١٤ تفاحة. نعم: ٧ في كل سلّة. العدد ١٤ **زوجي**.",
+          "es": "Tienes 14 manzanas. Sí: 7 en cada cesta. El número 14 es **par**.",
+          "fr": "Vous avez 14 pommes. Oui : 7 dans chaque panier. Le nombre 14 est **pair**."
+        },
+        {
+          "en": "You have 16 apples. Yes: 8 in each basket. The number 16 is **even**.",
+          "ar": "لديك ١٦ تفاحة. نعم: ٨ في كل سلّة. العدد ١٦ **زوجي**.",
+          "es": "Tienes 16 manzanas. Sí: 8 en cada cesta. El número 16 es **par**.",
+          "fr": "Vous avez 16 pommes. Oui : 8 dans chaque panier. Le nombre 16 est **pair**."
+        },
+        {
+          "en": "You have 15 apples. No: 7 in each basket and one is left. The number 15 is **odd**.",
+          "ar": "لديك ١٥ تفاحة. لا: ٧ في كل سلّة وتبقى تفاحة واحدة. العدد ١٥ **فردي**.",
+          "es": "Tienes 15 manzanas. No: 7 en cada cesta y sobra una. El número 15 es **impar**.",
+          "fr": "Vous avez 15 pommes. Non : 7 dans chaque panier et il en reste une. Le nombre 15 est **impair**."
+        }
+      ]
     },
     {
       "t": "example",
@@ -86,10 +109,10 @@
       "kind": "even-shares",
       "dur": 2700,
       "caption": {
-        "en": "Fourteen splits into 7 and 7. Fifteen splits into two equal groups of 7 with one left over.",
-        "ar": "ينقسم العدد ١٤ إلى مجموعتين من ٧. ويعطي العدد ١٥ مجموعتين متساويتين من ٧ مع تفاحة واحدة متبقّية.",
-        "es": "Catorce se divide en 7 y 7. Quince se divide en dos grupos iguales de 7 y sobra una.",
-        "fr": "Quatorze se partage en 7 et 7. Quinze se partage en deux groupes égaux de 7, et il en reste un."
+        "en": "14 and 16 split into two equal baskets. With 15, one apple is left over.",
+        "ar": "ينقسم العددان ١٤ و١٦ على سلّتين بالتساوي. ومع ١٥ تبقى تفاحة واحدة.",
+        "es": "14 y 16 se reparten en dos cestas iguales. Con 15 sobra una manzana.",
+        "fr": "14 et 16 se partagent en deux paniers égaux. Avec 15, il reste une pomme."
       },
       "explains": true
     },
@@ -484,16 +507,45 @@
         },
         {
           "title": {
-            "en": "Error checking",
-            "ar": "اكتشاف الأخطاء",
-            "es": "Detección de errores",
-            "fr": "Détection d’erreurs"
+            "en": "How a computer notices a mistake",
+            "ar": "كيف يلاحظ الحاسوب خطأً في رسالة؟",
+            "es": "Cómo nota un ordenador un error",
+            "fr": "Comment un ordinateur remarque une erreur"
           },
           "text": {
-            "en": "A computer adds one extra bit so that the number of ones is even. If it arrives odd, a bit was changed on the way.",
-            "ar": "يضيف الحاسوب بِتاً إضافياً ليصبح عدد الآحاد زوجياً. إذا وصل العدد فردياً فقد تغيّر بِت في الطريق.",
-            "es": "Una computadora añade un bit para que el número de unos sea par. Si llega impar, un bit cambió por el camino.",
-            "fr": "Un ordinateur ajoute un bit pour que le nombre de uns soit pair. S’il arrive impair, un bit a changé en route."
+            "en": "Computers send messages as 0s and 1s. Sometimes a digit changes on the way. Even numbers help to notice it:",
+            "ar": "يرسل الحاسوب الرسائل على شكل أصفار وآحاد. وقد يتغيّر رقم منها في الطريق. تساعدنا الأعداد الزوجية على ملاحظة ذلك:",
+            "es": "Los ordenadores envían mensajes con ceros y unos. A veces una cifra cambia por el camino. Los números pares ayudan a notarlo:",
+            "fr": "Les ordinateurs envoient des messages faits de 0 et de 1. Parfois, un chiffre change en route. Les nombres pairs aident à le remarquer :"
+          },
+          "list": [
+            {
+              "en": "The message 1011 has three 1s. Three is odd.",
+              "ar": "في الرسالة 1011 ثلاثة آحاد، والعدد ٣ فردي.",
+              "es": "El mensaje 1011 tiene tres unos. Tres es impar.",
+              "fr": "Le message 1011 contient trois 1. Trois est impair."
+            },
+            {
+              "en": "The sender adds one more 1 at the end: 10111. Now there are four 1s, an even number.",
+              "ar": "يضيف المرسل 1 في آخرها فتصبح 10111. الآن فيها أربعة آحاد، وهو عدد زوجي.",
+              "es": "El emisor añade un 1 al final: 10111. Ahora hay cuatro unos, un número par.",
+              "fr": "L’expéditeur ajoute un 1 à la fin : 10111. Il y a maintenant quatre 1, un nombre pair."
+            },
+            {
+              "en": "If 10011 arrives, it has three 1s. That is odd, so the receiver knows that a digit changed.",
+              "ar": "إذا وصلت 10011 ففيها ثلاثة آحاد، وهو عدد فردي. فيعرف المستقبِل أن رقماً قد تغيّر.",
+              "es": "Si llega 10011, tiene tres unos. Es impar, así que el receptor sabe que una cifra cambió.",
+              "fr": "Si 10011 arrive, il contient trois 1. C’est impair : le destinataire sait donc qu’un chiffre a changé."
+            }
+          ],
+          "figure": {
+            "kind": "parity-check",
+            "caption": {
+              "en": "The third digit changed from 1 to 0, so the count of 1s became odd.",
+              "ar": "تغيّر الرقم الثالث من 1 إلى 0، فأصبح عدد الآحاد فردياً.",
+              "es": "La tercera cifra cambió de 1 a 0, así que la cantidad de unos pasó a ser impar.",
+              "fr": "Le troisième chiffre est passé de 1 à 0 : le nombre de 1 est devenu impair."
+            }
           }
         }
       ]

@@ -51,29 +51,33 @@ function vMessageTree(P) {
 }
 
 function vEvenShares(P) {
-  const apple = (x, y, opacity) => `<g class="share-apple" opacity="${opacity}">
+  const apple = (x, y, opacity) => `<g class="share-apple" opacity="${opacity}" transform="translate(${x * .25} ${y * .25}) scale(.75)">
     <path d="M${x} ${y - 8} q2 -6 6 -7" fill="none" stroke="#0f766e" stroke-width="3"/>
     <path d="M${x} ${y - 8} C${x - 20} ${y - 18} ${x - 16} ${y + 13} ${x} ${y + 9}
       C${x + 16} ${y + 13} ${x + 20} ${y - 18} ${x} ${y - 8}Z" fill="#e11d48"/>
     </g>`;
+  const titles = {
+    14: T('14 apples: even', '١٤ تفاحة: زوجي', '14 manzanas: par', '14 pommes : pair'),
+    15: T('15 apples: odd', '١٥ تفاحة: فردي', '15 manzanas: impar', '15 pommes : impair'),
+    16: T('16 apples: even', '١٦ تفاحة: زوجي', '16 manzanas: par', '16 pommes : pair')
+  };
   const draw = (total, top, start) => {
-    let svg = vText(320, top + 23, total === 14
-      ? T('14 apples: even', '١٤ تفاحة: زوجي', '14 manzanas: par', '14 pommes : pair') : T('15 apples: odd', '١٥ تفاحة: فردي', '15 manzanas: impar', '15 pommes : impair'), 'var(--ink)', 23);
-    const baskets = [20, 252];
-    for (const [index, x] of baskets.entries()) {
+    let svg = vText(320, top + 23, titles[total], 'var(--ink)', 23);
+    const each = Math.floor(total / 2), gap = 184 / (each - 1);
+    for (const [index, x] of [20, 252].entries()) {
       svg += `<rect x="${x}" y="${top + 35}" width="220" height="48" rx="14" fill="var(--soft)" stroke="var(--line)"/>`;
-      svg += `<g data-basket="${index}">` + Array.from({ length: 7 }, (_, pair) =>
-        apple(x + 18 + pair * 30, top + 60, vPhase(P, start + pair * .055, start + pair * .055 + .11))
-      ).join('') + '</g>' + vText(x + 110, top + 106, '7', 'var(--primary-text)', 19);
+      svg += `<g data-basket="${index}">` + Array.from({ length: each }, (_, pair) =>
+        apple(x + 18 + pair * gap, top + 60, vPhase(P, start + pair * .03, start + pair * .03 + .08))
+      ).join('') + '</g>' + vText(x + 110, top + 106, each, 'var(--primary-text)', 19);
     }
     const leftover = total % 2;
-    const visible = vPhase(P, start + .43, start + .55);
+    const visible = vPhase(P, start + .26, start + .34);
     svg += `<g data-leftover="${leftover}" opacity="${visible}">` +
       (leftover ? apple(552, top + 60, 1) : '') +
       vText(552, top + 106, leftover ? T('1 left', 'تبقّت ١', 'Sobra 1', 'Il en reste 1') : T('None left', 'لم يتبقّ شيء', 'No sobra ninguna', 'Il n’en reste pas'), 'var(--ink)', 18) + '</g>';
     return svg;
   };
-  return { h: 242, svg: draw(14, 4, 0) + draw(15, 123, .42) };
+  return { h: 361, svg: draw(14, 4, 0) + draw(16, 123, .33) + draw(15, 242, .66) };
 }
 
 function vLemonadePour(P) {
@@ -246,4 +250,42 @@ function vShadowTriangles(P) {
       ${vText((x + tip) / 2, ground + 32, run, shadow, 23)}`;
   }).join('');
   return { h: 237, svg };
+}
+
+/** Pens for the order of operations: loose pens and boxes, or the same set for every student. */
+function vPenGroups({ grouped }) {
+  const pen = (x, y, color) => `<path d="M${x} ${y} h12 v44 l-6 12 l-6 -12 Z" fill="${color}"/><path d="M${x} ${y + 8} h12" stroke="#fff" stroke-width="2"/>`;
+  const pens = (x, y, n, color) => Array.from({ length: n }, (_, i) => pen(x + i * 20, y, color)).join('');
+  const frame = (x, y, w, h) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="var(--soft)" stroke="var(--muted)" stroke-width="2"/>`;
+  if (!grouped) return { h: 136, svg: pens(60, 28, 5, '#6366f1') + vText(108, 122, '5', 'var(--ink)', 22) + vText(212, 66, '+', 'var(--ink)', 28) +
+    [260, 400].map(x => frame(x, 14, 110, 84) + pens(x + 29, 28, 3, '#0d9488')).join('') + vText(385, 122, '2 × 3 = 6', 'var(--ink)', 22) +
+    vText(560, 66, '= 11', 'var(--primary-text)', 26) };
+  return { h: 136, svg: [20, 200, 380].map(x => frame(x, 14, 166, 84) + pens(x + 16, 28, 5, '#6366f1') + pens(x + 116, 28, 2, '#e11d48') +
+    vText(x + 83, 122, '5 + 2 = 7', 'var(--ink)', 20)).join('') + vText(592, 66, '= 21', 'var(--primary-text)', 26) };
+}
+
+function vBottleBoxes() {
+  const bottle = (x, y) => `<path d="M${x + 4} ${y} h6 v7 q5 3 5 8 v15 h-16 v-15 q0 -5 5 -8 Z" fill="#0d9488"/>`;
+  return { h: 210, svg: Array.from({ length: 6 }, (_, i) => {
+    const x = 28 + i % 3 * 200, y = 10 + Math.floor(i / 3) * 98;
+    return `<rect x="${x}" y="${y}" width="184" height="88" rx="8" fill="#d9a06b" fill-opacity=".35" stroke="#a5673f" stroke-width="3"/>` +
+      Array.from({ length: 8 }, (_, k) => bottle(x + 32 + k % 4 * 35, y + 9 + Math.floor(k / 4) * 38)).join('');
+  }).join('') };
+}
+
+function vTicketTotal() {
+  const card = (x, w, color, icon, value) => `<rect x="${x}" y="16" width="${w}" height="80" rx="12" fill="var(--card)" stroke="${color}" stroke-width="3"/>
+    <text x="${x + w / 2}" y="54" text-anchor="middle" font-size="28">${icon}</text>` + vText(x + w / 2, 84, value, 'var(--ink)', 21);
+  return { h: 144, svg: [20, 122, 224].map(x => card(x, 92, '#6366f1', '🎟️', '4')).join('') + vText(168, 130, '3 × 4 = 12', 'var(--ink)', 21) +
+    vText(344, 66, '+', 'var(--ink)', 28) + card(372, 104, '#f59e0b', '🚚', '5') + vText(424, 130, '5', 'var(--ink)', 21) + vText(552, 66, '= 17', 'var(--primary-text)', 28) };
+}
+
+function vParityCheck() {
+  const row = (digits, y, label, count, ok) => vText(100, y + 34, label, 'var(--ink)', 19) + [...digits].map((digit, i) => {
+    const changed = !ok && i === 2;
+    return `<rect x="${190 + i * 50}" y="${y}" width="44" height="50" rx="8" fill="${changed ? '#e11d48' : digit === '1' ? '#6366f1' : 'var(--soft)'}" stroke="var(--line)"/>` +
+      vText(212 + i * 50, y + 34, digit, changed || digit === '1' ? '#fff' : 'var(--ink)', 24);
+  }).join('') + vText(540, y + 34, count, 'var(--ink)', 19);
+  return { h: 148, svg: row('10111', 12, T('Sent', 'المُرسَل', 'Enviado', 'Envoyé'), T('four 1s: even ✓', '٤ آحاد: زوجي ✓', '4 unos: par ✓', 'quatre 1 : pair ✓'), true) +
+    row('10011', 84, T('Received', 'المُستلَم', 'Recibido', 'Reçu'), T('three 1s: odd ✗', '٣ آحاد: فردي ✗', '3 unos: impar ✗', 'trois 1 : impair ✗'), false) };
 }

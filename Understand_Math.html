@@ -246,6 +246,7 @@ html[lang=ar] .lesson h1{letter-spacing:0}
 html[lang=ar] .box>b.label{letter-spacing:0;font-size:13px}
 .box p{margin:4px 0}
 .lesson .lesson-definition h2{color:var(--blue);font-size:16px;margin:0 0 4px}
+.definition-visual{display:block;width:100%;max-width:460px;height:auto;margin:14px auto 2px;direction:ltr}
 .box.def{border-inline-start:5px solid var(--blue)}.box.def>b.label{color:var(--blue)}
 .box.thm{border-inline-start:5px solid var(--purple)}.box.thm>b.label{color:var(--purple)}
 .box.why{border-inline-start:5px solid var(--teal);background:var(--predict-bg)}.box.why>b.label{color:var(--teal)}
@@ -851,8 +852,8 @@ const I18N = {
     'wplan.predict': 'What happens to the line if only the fixed fee changes? And if only the price per minute changes?',
     'wplan.aria': 'Graph of the bill y = {m}x + {b}; at {x} minutes the bill is {y}',
     'ev.documented': 'Documented', 'ev.disputed': 'Disputed', 'ev.legend': 'Legend or later tradition',
-    'wn.title': 'Walk the number line', 'wn.start': 'Start at', 'wn.change': 'Number', 'wn.add': 'Add', 'wn.sub': 'Subtract',
-    'wn.predict': 'What is $3 − (−4)$? Make a guess, then set it up and check.',
+    'wn.title': 'Move along the number line', 'wn.start': 'Start at', 'wn.left': 'Step left', 'wn.right': 'Step right', 'wn.reset': 'Start again',
+    'wn.predict': 'The orange point starts at 3. Move it 4 steps to the right: $3 + 4$ and $3 − (−4)$ end at the same place. You can also drag the point or change the start.',
     'wn.aria': 'Number line from −20 to 20 with an arrow from {s} to {r}',
     'wp.title': 'The hundred grid', 'wp.p': 'Percentage', 'wp.n': 'Amount', 'wp.of': 'of',
     'wp.predict': 'Is 20% of 50 the same as 50% of 20? Guess, then try both.', 'wp.aria': '{p} of 100 squares shaded',
@@ -985,8 +986,8 @@ const I18N = {
     'wplan.predict': 'ماذا يحدث للمستقيم إذا تغيّر الرسم الثابت فقط؟ وماذا لو تغيّر سعر الدقيقة فقط؟',
     'wplan.aria': 'رسم الفاتورة y = {m}x + {b}؛ عند {x} دقيقة تكون الفاتورة {y}',
     'ev.documented': 'موثّق', 'ev.disputed': 'محل خلاف', 'ev.legend': 'رواية أو تقليد متأخر',
-    'wn.title': 'تنقّل على خط الأعداد', 'wn.start': 'ابدأ من', 'wn.change': 'العدد', 'wn.add': 'اجمع', 'wn.sub': 'اطرح',
-    'wn.predict': 'كم يساوي $3 − (−4)$؟ خمّن أولاً، ثم جرّب وتحقّق.',
+    'wn.title': 'تحرّك على خط الأعداد', 'wn.start': 'ابدأ من', 'wn.left': 'خطوة إلى اليسار', 'wn.right': 'خطوة إلى اليمين', 'wn.reset': 'ابدأ من جديد',
+    'wn.predict': 'تبدأ النقطة البرتقالية من 3. حرّكها 4 خطوات إلى اليمين: يصل $3 + 4$ و $3 − (−4)$ إلى المكان نفسه. يمكنك أيضاً سحب النقطة أو تغيير البداية.',
     'wn.aria': 'خط أعداد من −20 إلى 20 وسهم من {s} إلى {r}',
     'wp.title': 'شبكة المئة', 'wp.p': 'النسبة المئوية', 'wp.n': 'الكمية', 'wp.of': 'من',
     'wp.predict': 'هل ٢٠٪ من ٥٠ تساوي ٥٠٪ من ٢٠؟ خمّن، ثم جرّب الحالتين.', 'wp.aria': 'تظليل {p} من ١٠٠ مربع',
@@ -1321,12 +1322,8 @@ const I18N = {
     'ev.documented': 'Documentado',
     'ev.disputed': 'En disputa',
     'ev.legend': 'Leyenda o tradición posterior',
-    'wn.title': 'Camina por la recta numérica',
-    'wn.start': 'Empezar en',
-    'wn.change': 'Número',
-    'wn.add': 'Sumar',
-    'wn.sub': 'Restar',
-    'wn.predict': '¿Cuánto es $3 − (−4)$? Haz una estimación y luego compruébala.',
+    'wn.title': 'Muévete por la recta numérica', 'wn.start': 'Empezar en', 'wn.left': 'Un paso a la izquierda', 'wn.right': 'Un paso a la derecha', 'wn.reset': 'Volver a empezar',
+    'wn.predict': 'El punto naranja empieza en 3. Muévelo 4 pasos a la derecha: $3 + 4$ y $3 − (−4)$ llegan al mismo lugar. También puedes arrastrarlo o cambiar el inicio.',
     'wn.aria': 'Recta numérica de −20 a 20 con una flecha de {s} a {r}',
     'wp.title': 'La cuadrícula de cien',
     'wp.p': 'Porcentaje',
@@ -1688,12 +1685,8 @@ const I18N = {
     'ev.documented': 'Documenté',
     'ev.disputed': 'Contesté',
     'ev.legend': 'Légende ou tradition tardive',
-    'wn.title': 'Marcher sur la droite numérique',
-    'wn.start': 'Départ',
-    'wn.change': 'Nombre',
-    'wn.add': 'Ajouter',
-    'wn.sub': 'Soustraire',
-    'wn.predict': 'Que vaut $3 − (−4)$ ? Faites une prévision, puis réglez les valeurs et vérifiez.',
+    'wn.title': 'Avancer sur la droite numérique', 'wn.start': 'Départ', 'wn.left': 'Un pas à gauche', 'wn.right': 'Un pas à droite', 'wn.reset': 'Recommencer',
+    'wn.predict': 'Le point orange part de 3. Déplacez-le de 4 pas vers la droite : $3 + 4$ et $3 − (−4)$ arrivent au même endroit. Vous pouvez aussi le faire glisser ou changer le départ.',
     'wn.aria': 'Droite numérique de −20 à 20 avec une flèche de {s} à {r}',
     'wp.title': 'La grille de cent',
     'wp.p': 'Pourcentage',
@@ -2713,20 +2706,21 @@ function lessonBodyHTML(ls) {
     return found.length ? lessonRow(`${ls.slug}:${type}`, '', '', title, found.map(item => rowHTML(item) + html(item.after)).join('')) : '';
   };
   const uses = notes.filter(({ b }) => b.t === 'apply').flatMap(({ b, key, after }) => b.items.map((item, i) =>
-    lessonRow(`${key}.${i}`, '', '', L(item.title), `<p>${rich(L(item.text))}</p>${i === b.items.length - 1 ? html(after) : ''}`))).join('');
+    lessonRow(`${key}.${i}`, '', '', L(item.title), `<p>${rich(L(item.text))}</p>${item.list ? blockHTML({ t: 'list', items: item.list }) : ''}${item.figure ? visualHTML(item.figure) : ''}${i === b.items.length - 1 ? html(after) : ''}`))).join('');
   const placed = ls.blocks.some(b => b.t === 'concept' || b.t === 'deeper' && b.blocks.some(part => part.t === 'concept'));
   const activity = placed ? '' : conceptActivityHTML(ls.slug);
   const groups = [
     [studyText('Examples', 'أمثلة', 'Ejemplos', 'Exemples'), examples.map(rowHTML).join('')],
-    [t('ls.apply'), uses],
     [studyText('More about the idea', 'المزيد عن الفكرة', 'Más sobre la idea', 'Pour aller plus loin'),
       (activity && lessonRow(ls.slug + ':concept', '', '', studyText('Try it yourself', 'جرّب بنفسك', 'Pruébalo', 'À vous d’essayer'), activity)) +
       ideas.map(item => item.body ? lessonRow(item.key, '', '', L(item.heading.text), html(item.body)) : rowHTML(item)).join('') +
-      (SHOW_MISTAKES ? noteRow('mistake', t('ls.mistake')) : '') + noteRow('history', t('ls.history'))]
+      (SHOW_MISTAKES ? noteRow('mistake', t('ls.mistake')) : '')],
+    [t('ls.apply'), uses],
+    ['', noteRow('history', t('ls.history'))]   // its row already carries the title
   ].filter(([, rows]) => rows);
   const hint = `<p class="tag">${esc(studyText('Press a title to open it.', 'اضغط على أي عنوان لعرض محتواه.', 'Pulsa un título para abrirlo.', 'Appuyez sur un titre pour l’ouvrir.'))}</p>`;
   return (intro?.heading ? blockHTML(intro.heading) : '') + html(intro?.body) +
-    groups.map(([title, rows], i) => `<section class="lesson-rows"><h2>${esc(title)}</h2>${i ? '' : hint}${rows}</section>`).join('') +
+    groups.map(([title, rows], i) => `<section class="lesson-rows">${title ? `<h2>${esc(title)}</h2>` : ''}${i ? '' : hint}${rows}</section>`).join('') +
     (SHOW_QUESTIONS && questions.length ? `<h2>${esc(t('ls.practice'))}</h2>${html(questions)}` : '') + html(summary);
 }
 
@@ -2741,7 +2735,7 @@ function blockHTML(b, key, after = '') {
     case 'h': return `<h2>${rich(L(b.text))}</h2>`;
     case 'p': return `<p>${rich(L(b.text))}</p>`;
     case 'list': return `<ul>${b.items.map(item => `<li>${rich(L(item))}</li>`).join('')}</ul>`;
-    case 'visual': return visualHTML(b, key);
+    case 'visual': return visualHTML(b, b.still ? undefined : key);   // a still picture needs no replay button
     case 'key': return `<p class="keyline">${rich(L(b.text))}</p>`;
     case 'tip': return box('tip', esc(t('ls.tip')), `<p>${rich(L(b.text))}</p>`);
     case 'model': return box('model', esc(t('ls.model')) + (b.title ? ' · ' + rich(L(b.title)) : ''), `<p>${rich(L(b.text))}</p>`);
@@ -2786,7 +2780,7 @@ function renderLesson(slug, topic) {
     ${topicCrumbs(activeTopic, L(ls.title))}
     <h1 id="lessontitle" tabindex="-1">${esc(L(ls.title))}</h1>
     <div class="meta"><span class="pill level">${esc(t('lvl.' + ls.difficulty))}</span><span class="pill">${esc(L(tp.name))}</span></div>
-    ${definition ? `<section class="box def lesson-definition" aria-labelledby="definition-title"><h2 id="definition-title" class="label">${esc(t('ls.def'))}</h2><p>${rich(L(definition))}</p></section>` : ''}
+    ${definition ? `<section class="box def lesson-definition" aria-labelledby="definition-title"><h2 id="definition-title" class="label">${esc(t('ls.def'))}</h2><p>${rich(L(definition))}</p>${definitionVisualHTML(slug)}</section>` : ''}
     ${lessonRow(slug + ':goals', '', '', studyText('Goals and what to know first', 'أهداف الدرس وما يلزم معرفته قبله', 'Objetivos y conocimientos previos', 'Objectifs et prérequis'),
       `<b>${esc(t('ls.objectives'))}</b><ul>${ls.objectives.map(o => `<li>${rich(L(o))}</li>`).join('')}</ul>
       ${ls.prereq.length ? `<p class="tag">${esc(t('ls.prereq'))}${colon()}</p><div class="chiplinks">${ls.prereq.map(link).join('')}</div>` : ''}`)}
@@ -3109,6 +3103,10 @@ function visualSVG(b, prog = 1) {
     case 'cafe-tables': return vCafeTables(P);
     case 'matchstick-squares': return vMatchstickSquares(P);
     case 'even-shares': return vEvenShares(P);
+    case 'pen-groups': return vPenGroups(b);
+    case 'bottle-boxes': return vBottleBoxes();
+    case 'ticket-total': return vTicketTotal();
+    case 'parity-check': return vParityCheck();
     case 'matchstick-bundles': return vMatchstickBundles(P);
     case 'chair-arrangements': return vChairArrangements(P);
     case 'opening-flow': return vOpeningFlow(b, P);
@@ -3522,35 +3520,7 @@ const setOut = (el, k, v) => { const o = el.querySelector(`[data-out="${k}"]`); 
 const setSeg = (el, name, v) => el.querySelectorAll(`[data-act="${name}"]`).forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === String(v))));
 const signed = v => (v < 0 ? `(${fmt(v)})` : fmt(v));
 
-/* 10.1 Number line: start + / − number */
-WIDGETS.numberline = {
-  title: 'wn.title', predict: 'wn.predict', defaults: { s: 3, c: -4, op: 'sub' },
-  build: (st, uid) => `<svg viewBox="0 0 640 150" role="img" data-svg></svg><div class="math" data-res aria-live="polite"></div>
-    <div class="wctl">${seg('op', [['add', t('wn.add')], ['sub', t('wn.sub')]], st.op)}</div>
-    ${slider('s', t('wn.start'), -10, 10, 1, st.s)}${slider('c', t('wn.change'), -10, 10, 1, st.c)}`,
-  act: (a, v, st) => { if (a === 'op') st.op = v; },
-  draw(el, st, uid) {
-    const r = st.op === 'add' ? st.s + st.c : st.s - st.c, move = r - st.s;
-    setOut(el, 's', fmt(st.s)); setOut(el, 'c', fmt(st.c)); setSeg(el, 'op', st.op);
-    el.querySelector('[data-res]').textContent = st.op === 'add'
-      ? `${fmt(st.s)} + ${signed(st.c)} = ${fmt(r)}`
-      : `${fmt(st.s)} − ${signed(st.c)} = ${fmt(st.s)} + ${signed(-st.c)} = ${fmt(r)}`;
-    const X = v => 20 + (v + 20) * 15, y = 95;
-    let s = `<defs><marker id="ar${uid}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0d9488"/></marker></defs>`;
-    s += `<path d="M10 ${y} H630" class="g-axis"/>`;
-    for (let v = -20; v <= 20; v++) {
-      s += `<path d="M${X(v)} ${y - (v % 5 ? 4 : 8)} V${y + (v % 5 ? 4 : 8)}" class="g-axis"/>`;
-      if (v % 5 === 0) s += `<text x="${X(v)}" y="${y + 24}" text-anchor="middle" font-size="12" class="g-text">${fmt(v)}</text>`;
-    }
-    if (move !== 0) {
-      const h = Math.min(60, 12 + Math.abs(move) * 3), mid = (X(st.s) + X(r)) / 2;
-      s += `<path d="M${X(st.s)} ${y - 6} Q${mid} ${y - 6 - 2 * h} ${X(r)} ${y - 6}" fill="none" stroke="#0d9488" stroke-width="3" marker-end="url(#ar${uid})"/>`;
-      s += `<text x="${mid}" y="${y - 10 - h}" text-anchor="middle" font-size="14" font-weight="bold" fill="#0d9488">${move > 0 ? '+' : ''}${fmt(move)}</text>`;
-    }
-    s += `<circle cx="${X(st.s)}" cy="${y}" r="7" fill="#4f46e5"/><circle cx="${X(r)}" cy="${y}" r="7" fill="#f59e0b" stroke="#fff" stroke-width="2"/>`;
-    const svg = el.querySelector('[data-svg]'); svg.innerHTML = s; svg.setAttribute('aria-label', t('wn.aria', { s: st.s, r }));
-  }
-};
+/* 10.1 The number line is in number-activities.js */
 
 /* 10.2 Hundred grid: p% of N */
 WIDGETS.percent = {
@@ -4632,9 +4602,11 @@ function init() {
 <script src="newsletter.js"></script>
 <script src="opening-visuals.js"></script>
 <script src="real-world-scenes.js"></script>
+<script src="definition-visuals.js"></script>
 <script src="limits-and-equations.js"></script>
 <script src="worked-example-visuals.js"></script>
 <script src="conceptual-examples.js"></script>
+<script src="number-activities.js"></script>
 <script src="math-shorts.js"></script>
 <script>init(); initSiteServices();</script>
 </body>
