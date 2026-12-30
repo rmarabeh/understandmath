@@ -396,13 +396,13 @@ function animateExample(st, el, redraw, update, duration = 1000) {
   ANIMS.push(frame);
 }
 
-registerExample('backwardsFilm', T('Play the walk forwards or backwards', 'شغّل فيلم المشي إلى الأمام أو بالعكس', 'Reproduce la caminata hacia delante o hacia atrás', 'Passer la marche en avant ou en arrière'),
-  T('Which direction will you see after reversing both the walk and the film?', 'ما الاتجاه الظاهر إذا عكست المشي والعرض معاً؟', '¿Qué sentido verás después de invertir tanto la caminata como la película?', 'Quel sens verrez-vous après avoir inversé à la fois la marche et le film ?'), {
+registerExample('backwardsFilm', T('Play the video normally or in reverse', 'شغّل الفيديو بشكل عادي أو بالعكس', 'Reproduce el video normal o al revés', 'Passer la vidéo normalement ou à l’envers'),
+  T('Choose how the person walked and how the video plays. Then press play and watch the direction.', 'اختر كيف مشى الشخص وكيف يُشغَّل الفيديو، ثم اضغط زر التشغيل وراقب الاتجاه.', 'Elige cómo caminó la persona y cómo se reproduce el video. Luego pulsa el botón y observa el sentido.', 'Choisissez le sens de la marche et celui de la vidéo, puis lancez-la et observez la direction.'), {
   defaults: { walk: 1, film: 1, progress: 1, playing: false },
   controls: st => exampleControls(
-    seg('walk', [[1,exampleCopy('Walk forwards','امشِ للأمام', 'Caminar hacia delante', 'Marcher en avant')],[-1,exampleCopy('Walk backwards','امشِ للخلف', 'Caminar hacia atrás', 'Marcher en arrière')]], st.walk),
-    seg('film', [[1,exampleCopy('Normal playback','عرض عادي', 'Reproducción normal', 'Lecture normale')],[-1,exampleCopy('Reverse playback','عرض عكسي', 'Reproducción inversa', 'Lecture inversée')]], st.film),
-    exampleButton('play', exampleCopy('Play walk', 'شغّل المشي', 'Reproducir la caminata', 'Lancer la marche'))),
+    seg('walk', [[1,exampleCopy('Walk forwards','مشى إلى الأمام', 'Caminar hacia delante', 'Marcher en avant')],[-1,exampleCopy('Walk backwards','مشى إلى الخلف', 'Caminar hacia atrás', 'Marcher en arrière')]], st.walk),
+    seg('film', [[1,exampleCopy('Normal playback','تشغيل عادي', 'Reproducción normal', 'Lecture normale')],[-1,exampleCopy('Reverse playback','تشغيل بالعكس', 'Reproducción inversa', 'Lecture inversée')]], st.film),
+    exampleButton('play', exampleCopy('Play video', 'شغّل الفيديو', 'Reproducir el video', 'Lancer la vidéo'))),
   act(action, value, st, el, redraw) {
     if (action === 'play') animateExample(st, el, redraw, p => { st.progress = p; }, 850);
     else st[action] = +value;

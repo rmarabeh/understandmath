@@ -33,72 +33,105 @@
     {
       "t": "model",
       "title": {
-        "en": "Two shelves, two arrangements",
-        "ar": "رفّان وترتيبان",
-        "es": "Dos estantes, dos disposiciones",
-        "fr": "Deux étagères, deux dispositions"
+        "en": "Counting pens in two ways",
+        "ar": "عدّ الأقلام في موقفين",
+        "es": "Contar bolígrafos en dos situaciones",
+        "fr": "Compter des stylos dans deux situations"
       },
       "text": {
-        "en": "Put 2 stacks of 6 notebooks on a shelf and add 6 loose notebooks. The arrangement is $6+2×6=18$. If each of 6 boxes contains a group of 6 and a group of 2, the total is $(6+2)×6=48$.",
-        "ar": "ضع رزمتين من الدفاتر في كلٍّ منهما ٦ دفاتر على رف، وأضف ٦ دفاتر منفردة. المجموع $6+2×6=18$. وإذا احتوى كلٌّ من ٦ صناديق على مجموعة من ٦ دفاتر وأخرى من دفترين، فالمجموع $(6+2)×6=48$.",
-        "es": "Pon 2 pilas de 6 cuadernos en un estante y añade 6 cuadernos sueltos. La disposición es $6+2×6=18$. Si cada una de 6 cajas contiene un grupo de 6 y otro de 2, el total es $(6+2)×6=48$.",
-        "fr": "Posez 2 piles de 6 cahiers sur une étagère et ajoutez 6 cahiers isolés. Cela donne $6+2×6=18$. Si chacune de 6 boîtes contient un groupe de 6 et un groupe de 2, le total est $(6+2)×6=48$."
+        "en": "Both situations use the numbers 5, 2 and 3. The groups are different, so the totals are different.",
+        "ar": "يستخدم الموقفان الأعداد نفسها: ٥ و٢ و٣. لكن المجموعات مختلفة، لذلك يختلف المجموع.",
+        "es": "Las dos situaciones usan los números 5, 2 y 3. Los grupos son distintos, así que los totales también.",
+        "fr": "Les deux situations utilisent les nombres 5, 2 et 3. Les groupes sont différents, donc les totaux aussi."
       }
     },
     {
-      "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
+      "t": "p",
+      "text": {
+        "en": "**Situation 1: loose pens and boxes**",
+        "ar": "**الموقف الأول: أقلام منفردة وعلب**",
+        "es": "**Situación 1: bolígrafos sueltos y cajas**",
+        "fr": "**Situation 1 : stylos seuls et boîtes**"
+      }
+    },
+    {
+      "t": "list",
+      "items": [
         {
-          "icon": "📚",
-          "label": {
-            "en": "Two stacks of six",
-            "ar": "رزمتان في كلٍّ منهما ستة",
-            "es": "Dos pilas de seis",
-            "fr": "Deux piles de six"
-          },
-          "value": "2 × 6"
+          "en": "You have 5 loose pens.",
+          "ar": "لديك ٥ أقلام منفردة.",
+          "es": "Tienes 5 bolígrafos sueltos.",
+          "fr": "Vous avez 5 stylos seuls."
         },
         {
-          "icon": "📒",
-          "label": {
-            "en": "Six loose notebooks",
-            "ar": "ستة دفاتر منفردة",
-            "es": "Seis cuadernos sueltos",
-            "fr": "Six cahiers isolés"
-          },
-          "value": "+6"
+          "en": "You also have 2 boxes with 3 pens in each: $2×3=6$.",
+          "ar": "ولديك علبتان، في كل علبة ٣ أقلام: $2×3=6$.",
+          "es": "También tienes 2 cajas con 3 bolígrafos cada una: $2×3=6$.",
+          "fr": "Vous avez aussi 2 boîtes de 3 stylos : $2×3=6$."
         },
         {
-          "icon": "▦",
-          "label": {
-            "en": "Count the groups first",
-            "ar": "احسب المجموعات أولاً",
-            "es": "Cuenta primero los grupos",
-            "fr": "Compter d’abord les groupes"
-          },
-          "value": "18"
+          "en": "The total is $5+2×3=5+6=11$.",
+          "ar": "المجموع: $5+2×3=5+6=11$.",
+          "es": "El total es $5+2×3=5+6=11$.",
+          "fr": "Le total est $5+2×3=5+6=11$."
         }
-      ],
-      "caption": {
-        "en": "Two stacks of six (2 × 6), Six loose notebooks (+6), Count the groups first (18).",
-        "ar": "رزمتان في كلٍّ منهما ستة (2 × 6)، ستة دفاتر منفردة (+6)، احسب المجموعات أولاً (18).",
-        "es": "Dos pilas de seis (2 × 6), Seis cuadernos sueltos (+6), Cuenta primero los grupos (18).",
-        "fr": "Deux piles de six (2 × 6), six cahiers isolés (+6), compter d’abord les groupes (18)."
-      }
+      ]
     },
     {
       "t": "visual",
-      "kind": "array",
-      "rows": 3,
-      "cols": 6,
-      "mark": 12,
+      "kind": "pen-groups",
+      "grouped": false,
       "caption": {
-        "en": "The marked dots make two rows of six. The third row adds six loose dots: $6+2×6=18$.",
-        "ar": "تشكّل النقاط المميّزة صفّين في كلٍّ منهما ست نقاط. ويضيف الصف الثالث ست نقاط منفردة: $6+2×6=18$.",
-        "es": "Los puntos marcados forman dos filas de seis. La tercera fila añade seis puntos sueltos: $6+2×6=18$.",
-        "fr": "Les points marqués forment deux rangées de six. La troisième rangée ajoute six points isolés : $6+2×6=18$."
+        "en": "Only the boxes are multiplied: $5+2×3=11$.",
+        "ar": "نضرب العلب فقط: $5+2×3=11$.",
+        "es": "Solo se multiplican las cajas: $5+2×3=11$.",
+        "fr": "On multiplie seulement les boîtes : $5+2×3=11$."
+      },
+      "still": true
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "**Situation 2: the same set for each student**",
+        "ar": "**الموقف الثاني: مجموعة لكل طالب**",
+        "es": "**Situación 2: el mismo juego para cada estudiante**",
+        "fr": "**Situation 2 : le même lot pour chaque élève**"
       }
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "There are 3 students.",
+          "ar": "لدينا ٣ طلاب.",
+          "es": "Hay 3 estudiantes.",
+          "fr": "Il y a 3 élèves."
+        },
+        {
+          "en": "Each student has 5 blue pens and 2 red pens: $5+2=7$.",
+          "ar": "مع كل طالب ٥ أقلام زرقاء وقلمان أحمران: $5+2=7$.",
+          "es": "Cada uno tiene 5 bolígrafos azules y 2 rojos: $5+2=7$.",
+          "fr": "Chacun a 5 stylos bleus et 2 rouges : $5+2=7$."
+        },
+        {
+          "en": "The total is $(5+2)×3=7×3=21$.",
+          "ar": "المجموع: $(5+2)×3=7×3=21$.",
+          "es": "El total es $(5+2)×3=7×3=21$.",
+          "fr": "Le total est $(5+2)×3=7×3=21$."
+        }
+      ]
+    },
+    {
+      "t": "visual",
+      "kind": "pen-groups",
+      "grouped": true,
+      "caption": {
+        "en": "The parentheses mean that the whole set of 7 is repeated 3 times: $(5+2)×3=21$.",
+        "ar": "تعني الأقواس أن المجموعة كلها، وهي ٧ أقلام، تتكرر ٣ مرات: $(5+2)×3=21$.",
+        "es": "Los paréntesis indican que todo el juego de 7 se repite 3 veces: $(5+2)×3=21$.",
+        "fr": "Les parenthèses indiquent que tout le lot de 7 est répété 3 fois : $(5+2)×3=21$."
+      },
+      "still": true
     },
     {
       "t": "def",
@@ -192,16 +225,45 @@
       "items": [
         {
           "title": {
-            "en": "A group purchase",
-            "ar": "شراء جماعي",
-            "es": "Una compra en grupo",
-            "fr": "Un achat groupé"
+            "en": "Buying museum tickets",
+            "ar": "شراء تذاكر المتحف",
+            "es": "Comprar entradas para el museo",
+            "fr": "Acheter des billets de musée"
           },
           "text": {
-            "en": "A group pays a 5-riyal fee once and buys three 4-riyal tickets. The tickets cost 12 first, then add the fee: $5+3×4=17$.",
-            "ar": "تدفع مجموعة رسماً قدره ٥ ريالات مرة واحدة وتشتري ٣ تذاكر بـ ٤ ريالات للتذكرة. ثمن التذاكر ١٢ أولاً، ثم نضيف الرسم: $5+3×4=17$.",
-            "es": "Un grupo paga una vez una tarifa de 5 riyales y compra tres entradas de 4. Primero las entradas, 12, y luego se suma la tarifa: $5+3×4=17$.",
-            "fr": "Un groupe paie une fois 5 riyals de frais et achète trois billets à 4 riyals. D’abord les billets, 12, puis on ajoute les frais : $5+3×4=17$."
+            "en": "You buy 3 museum tickets online. Each ticket costs 4 riyals. You also pay 5 riyals once for delivery. How much do you pay in total?",
+            "ar": "تشتري ٣ تذاكر للمتحف عبر الإنترنت. ثمن كل تذكرة ٤ ريالات. وتدفع أيضاً ٥ ريالات مرة واحدة للتوصيل. كم تدفع في المجموع؟",
+            "es": "Compras por internet 3 entradas para el museo. Cada una cuesta 4 riyales. También pagas 5 riyales una sola vez por el envío. ¿Cuánto pagas en total?",
+            "fr": "Vous achetez 3 billets de musée en ligne. Chaque billet coûte 4 riyals. Vous payez aussi 5 riyals une seule fois pour la livraison. Combien payez-vous en tout ?"
+          },
+          "list": [
+            {
+              "en": "Tickets: $3×4=12$ riyals.",
+              "ar": "ثمن التذاكر: $3×4=12$ ريالاً.",
+              "es": "Entradas: $3×4=12$ riyales.",
+              "fr": "Billets : $3×4=12$ riyals."
+            },
+            {
+              "en": "Delivery, paid once: 5 riyals.",
+              "ar": "التوصيل، مرة واحدة: ٥ ريالات.",
+              "es": "Envío, una sola vez: 5 riyales.",
+              "fr": "Livraison, payée une fois : 5 riyals."
+            },
+            {
+              "en": "Total: $5+3×4=5+12=17$ riyals.",
+              "ar": "المجموع: $5+3×4=5+12=17$ ريالاً.",
+              "es": "Total: $5+3×4=5+12=17$ riyales.",
+              "fr": "Total : $5+3×4=5+12=17$ riyals."
+            }
+          ],
+          "figure": {
+            "kind": "ticket-total",
+            "caption": {
+              "en": "Multiply the tickets first, then add the delivery.",
+              "ar": "اضرب ثمن التذاكر أولاً، ثم أضف التوصيل.",
+              "es": "Multiplica primero las entradas y luego suma el envío.",
+              "fr": "Multipliez d’abord les billets, puis ajoutez la livraison."
+            }
           }
         }
       ]

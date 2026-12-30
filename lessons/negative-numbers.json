@@ -233,6 +233,55 @@
     {
       "t": "h",
       "text": {
+        "en": "Hot and cold cubes",
+        "ar": "مكعّبات ساخنة وباردة",
+        "es": "Cubos calientes y fríos",
+        "fr": "Cubes chauds et froids"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "In a make-believe pot, a hot cube adds 1° and a cold cube adds −1°. Start at 0°. Add three cold cubes and then remove two.",
+        "ar": "في قدر خيالي يُضيف المكعّب الساخن ١° والبارد −١°. ابدأ من ٠°، وأضف ثلاثة مكعّبات باردة ثم أزل اثنين منها.",
+        "es": "En una olla imaginaria, un cubo caliente suma 1° y un cubo frío suma −1°. Empieza en 0°. Añade tres cubos fríos y luego quita dos.",
+        "fr": "Dans une marmite imaginaire, un cube chaud ajoute 1° et un cube froid ajoute −1°. Partez de 0°. Ajoutez trois cubes froids, puis retirez-en deux."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "coldCubes"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "Removing two cold cubes removes their −2° contribution. The thermometer rises from −3° to −1°, which is $−3−(−2)=−1$.",
+        "ar": "بإزالة مكعّبين باردين نحذف أثرهما البالغ −٢°. فيرتفع المؤشّر من −٣° إلى −١°، أي $−3−(−2)=−1$.",
+        "es": "Quitar dos cubos fríos elimina su aporte de −2°. El termómetro sube de −3° a −1°, es decir, $−3−(−2)=−1$.",
+        "fr": "Retirer deux cubes froids supprime leur contribution de −2°. Le thermomètre remonte de −3° à −1°, soit $−3−(−2)=−1$."
+      }
+    },
+    {
+      "q": {
+        "en": "Start at 5°. What temperature do you get after removing four cold cubes already in the pot?",
+        "ar": "ابدأ من ٥°. ما درجة الحرارة بعد إزالة أربعة مكعّبات باردة موجودة في القدر؟",
+        "es": "Empieza en 5°. ¿Qué temperatura obtienes después de quitar cuatro cubos fríos que ya estaban en la olla?",
+        "fr": "Partez de 5°. Quelle température obtient-on après avoir retiré quatre cubes froids déjà présents dans la marmite ?"
+      },
+      "inlinePractice": true,
+      "t": "num",
+      "answer": 9,
+      "tol": 0,
+      "solution": {
+        "en": "$5−(−4)=5+4=9$.",
+        "ar": "$5−(−4)=5+4=9$.",
+        "es": "$5−(−4)=5+4=9$.",
+        "fr": "$5−(−4)=5+4=9$."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
         "en": "Below zero",
         "ar": "ما دون الصفر",
         "es": "Bajo cero",
@@ -358,41 +407,6 @@
         "es": "Pares cero: cada $+1$ cancela un $−1$. Tres positivos cancelan tres de los cinco negativos y queda $−2$.",
         "fr": "Paires nulles : chaque $+1$ annule un $−1$. Trois positifs annulent trois des cinq négatifs, et il reste $−2$."
       }
-    },
-    {
-      "t": "proof",
-      "title": {
-        "en": "Why $(−1) × (−1) = 1$",
-        "ar": "لماذا $(−1) × (−1) = 1$",
-        "es": "Por qué $(−1) × (−1) = 1$",
-        "fr": "Pourquoi $(−1) × (−1) = 1$"
-      },
-      "steps": [
-        {
-          "en": "Any number times 0 is 0, so $(−1) × 0 = 0$.",
-          "ar": "ناتج ضرب أي عدد في الصفر هو الصفر، لذا $(−1) × 0 = 0$.",
-          "es": "Cualquier número por 0 es 0, así que $(−1) × 0 = 0$.",
-          "fr": "Tout nombre multiplié par 0 donne 0, donc $(−1) × 0 = 0$."
-        },
-        {
-          "en": "Write 0 as $1 + (−1)$: $(−1) × (1 + (−1)) = 0$.",
-          "ar": "نكتب الصفر على الصورة $1 + (−1)$: $(−1) × (1 + (−1)) = 0$.",
-          "es": "Escribe 0 como $1 + (−1)$: $(−1) × (1 + (−1)) = 0$.",
-          "fr": "Écrivez 0 sous la forme $1 + (−1)$ : $(−1) × (1 + (−1)) = 0$."
-        },
-        {
-          "en": "Distribute: $(−1) × 1 + (−1) × (−1) = 0$, that is $−1 + (−1) × (−1) = 0$.",
-          "ar": "نوزّع الضرب: $(−1) × 1 + (−1) × (−1) = 0$، أي $−1 + (−1) × (−1) = 0$.",
-          "es": "Distribuye: $(−1) × 1 + (−1) × (−1) = 0$, es decir, $−1 + (−1) × (−1) = 0$.",
-          "fr": "Distribuez : $(−1) × 1 + (−1) × (−1) = 0$, c’est-à-dire $−1 + (−1) × (−1) = 0$."
-        },
-        {
-          "en": "The only number that adds to −1 to give 0 is 1, so $(−1) × (−1) = 1$. The rule is forced by the distributive law.",
-          "ar": "العدد الوحيد الذي إذا أضيف إلى −١ أعطى صفراً هو ١، لذا $(−1) × (−1) = 1$. فالقاعدة نتيجة حتمية لخاصية التوزيع.",
-          "es": "El único número que sumado a −1 da 0 es 1, así que $(−1) × (−1) = 1$. La propiedad distributiva obliga a esta regla.",
-          "fr": "Le seul nombre qui, ajouté à −1, donne 0 est 1, donc $(−1) × (−1) = 1$. C’est la distributivité qui impose cette règle."
-        }
-      ]
     },
     {
       "t": "example",
@@ -526,69 +540,43 @@
     {
       "t": "h",
       "text": {
-        "en": "Hot and cold cubes",
-        "ar": "مكعّبات ساخنة وباردة",
-        "es": "Cubos calientes y fríos",
-        "fr": "Cubes chauds et froids"
+        "en": "Why do two negatives make a positive? Play a video backwards",
+        "ar": "لماذا سالب × سالب = موجب؟ جرّب تشغيل فيديو بالعكس",
+        "es": "¿Por qué menos por menos es más? Reproduce un video al revés",
+        "fr": "Pourquoi moins par moins donne plus ? Passez une vidéo à l’envers"
       }
     },
     {
       "t": "p",
       "text": {
-        "en": "In a make-believe pot, a hot cube adds 1° and a cold cube adds −1°. Start at 0°. Add three cold cubes and then remove two.",
-        "ar": "في قدر خيالي يُضيف المكعّب الساخن ١° والبارد −١°. ابدأ من ٠°، وأضف ثلاثة مكعّبات باردة ثم أزل اثنين منها.",
-        "es": "En una olla imaginaria, un cubo caliente suma 1° y un cubo frío suma −1°. Empieza en 0°. Añade tres cubos fríos y luego quita dos.",
-        "fr": "Dans une marmite imaginaire, un cube chaud ajoute 1° et un cube froid ajoute −1°. Partez de 0°. Ajoutez trois cubes froids, puis retirez-en deux."
+        "en": "You film a person walking. You can play the video normally or in reverse. In which direction does the person seem to move?",
+        "ar": "صوّرت شخصاً يمشي. يمكنك تشغيل الفيديو بشكل عادي أو بالعكس. في أي اتجاه سيبدو لك أنه يمشي؟",
+        "es": "Grabas a una persona caminando. Puedes reproducir el video de forma normal o al revés. ¿En qué sentido parece moverse?",
+        "fr": "Vous filmez une personne qui marche. Vous pouvez passer la vidéo normalement ou à l’envers. Dans quel sens semble-t-elle avancer ?"
       }
     },
     {
-      "t": "widget",
-      "w": "coldCubes"
-    },
-    {
-      "t": "why",
-      "text": {
-        "en": "Removing two cold cubes removes their −2° contribution. The thermometer rises from −3° to −1°, which is $−3−(−2)=−1$.",
-        "ar": "بإزالة مكعّبين باردين نحذف أثرهما البالغ −٢°. فيرتفع المؤشّر من −٣° إلى −١°، أي $−3−(−2)=−1$.",
-        "es": "Quitar dos cubos fríos elimina su aporte de −2°. El termómetro sube de −3° a −1°, es decir, $−3−(−2)=−1$.",
-        "fr": "Retirer deux cubes froids supprime leur contribution de −2°. Le thermomètre remonte de −3° à −1°, soit $−3−(−2)=−1$."
-      }
-    },
-    {
-      "q": {
-        "en": "Start at 5°. What temperature do you get after removing four cold cubes already in the pot?",
-        "ar": "ابدأ من ٥°. ما درجة الحرارة بعد إزالة أربعة مكعّبات باردة موجودة في القدر؟",
-        "es": "Empieza en 5°. ¿Qué temperatura obtienes después de quitar cuatro cubos fríos que ya estaban en la olla?",
-        "fr": "Partez de 5°. Quelle température obtient-on après avoir retiré quatre cubes froids déjà présents dans la marmite ?"
-      },
-      "inlinePractice": true,
-      "t": "num",
-      "answer": 9,
-      "tol": 0,
-      "solution": {
-        "en": "$5−(−4)=5+4=9$.",
-        "ar": "$5−(−4)=5+4=9$.",
-        "es": "$5−(−4)=5+4=9$.",
-        "fr": "$5−(−4)=5+4=9$."
-      }
-    },
-    {
-      "t": "h",
-      "text": {
-        "en": "A film played backwards",
-        "ar": "فيلم يُعرض بالعكس",
-        "es": "Una película al revés",
-        "fr": "Un film passé à l’envers"
-      }
-    },
-    {
-      "t": "p",
-      "text": {
-        "en": "Let forward walking count as positive. Reversing playback reverses the apparent walk. Try all four combinations of walk and playback directions.",
-        "ar": "اعتبر المشي إلى الأمام موجباً. عكس العرض يعكس اتجاه المشي الظاهر. جرّب الحالات الأربع لاتجاه المشي والعرض.",
-        "es": "Cuenta como positivo caminar hacia delante. Al invertir la reproducción se invierte la caminata que se ve. Prueba las cuatro combinaciones de sentido de la caminata y de la reproducción.",
-        "fr": "Comptez la marche avant comme positive. Passer le film à l’envers inverse la marche apparente. Essayez les quatre combinaisons de sens de marche et de lecture."
-      }
+      "t": "list",
+      "items": [
+        {
+          "en": "They walk forwards and the video plays normally: you see them move **forwards**.",
+          "ar": "مشى إلى الأمام، والتشغيل عادي: تراه يمشي **إلى الأمام**.",
+          "es": "Camina hacia delante y el video va normal: la ves ir **hacia delante**.",
+          "fr": "Elle marche en avant et la vidéo passe normalement : vous la voyez aller **en avant**."
+        },
+        {
+          "en": "They walk forwards and the video plays in reverse: you see them move **backwards**.",
+          "ar": "مشى إلى الأمام، والتشغيل بالعكس: تراه يمشي **إلى الخلف**.",
+          "es": "Camina hacia delante y el video va al revés: la ves ir **hacia atrás**.",
+          "fr": "Elle marche en avant et la vidéo passe à l’envers : vous la voyez aller **en arrière**."
+        },
+        {
+          "en": "They walk backwards and the video plays in reverse: you see them move **forwards**.",
+          "ar": "مشى إلى الخلف، والتشغيل بالعكس: تراه يمشي **إلى الأمام**.",
+          "es": "Camina hacia atrás y el video va al revés: la ves ir **hacia delante**.",
+          "fr": "Elle marche à reculons et la vidéo passe à l’envers : vous la voyez aller **en avant**."
+        }
+      ]
     },
     {
       "t": "widget",
@@ -597,10 +585,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Two reversals restore the original direction. Someone walking backwards in a reversed film appears to walk forwards, a model for $−×−=+$.",
-        "ar": "انعكاسان يعيدان الاتجاه الأصلي. من يمشي للخلف في فيلم يُعرض بالعكس يبدو وكأنه يمشي للأمام. هكذا نمثّل $−×−=+$.",
-        "es": "Dos inversiones restauran el sentido original. Alguien que camina hacia atrás en una película invertida parece caminar hacia delante: es un modelo de $−×−=+$.",
-        "fr": "Deux inversions rétablissent le sens de départ. Une personne qui recule dans un film passé à l’envers semble avancer : c’est un modèle de $−×−=+$."
+        "en": "Give each reversal a minus sign. One reversal gives a minus: $(+1)×(−1)=−1$. A second reversal cancels the first: $(−1)×(−1)=+1$.",
+        "ar": "ضع إشارة سالب لكل عكس. عكس واحد يعطي سالباً: $(+1)×(−1)=−1$. والعكس الثاني يلغي الأول: $(−1)×(−1)=+1$.",
+        "es": "Pon un signo menos por cada inversión. Una inversión da menos: $(+1)×(−1)=−1$. La segunda anula la primera: $(−1)×(−1)=+1$.",
+        "fr": "Mettez un signe moins pour chaque inversion. Une inversion donne moins : $(+1)×(−1)=−1$. La seconde annule la première : $(−1)×(−1)=+1$."
       }
     },
     {
@@ -735,10 +723,10 @@
           "fr": "Soustraire un nombre revient à ajouter son opposé : $a − b = a + (−b)$."
         },
         {
-          "en": "Negative × negative = positive, a consequence of the distributive law.",
-          "ar": "سالب × سالب = موجب، وهذا نتيجة لخاصية التوزيع.",
-          "es": "Negativo × negativo = positivo, una consecuencia de la propiedad distributiva.",
-          "fr": "Négatif × négatif = positif, une conséquence de la distributivité."
+          "en": "Negative × negative = positive: the second reversal cancels the first.",
+          "ar": "سالب × سالب = موجب: العكس الثاني يلغي الأول.",
+          "es": "Negativo × negativo = positivo: la segunda inversión anula la primera.",
+          "fr": "Négatif × négatif = positif : la seconde inversion annule la première."
         }
       ]
     }

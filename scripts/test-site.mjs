@@ -127,6 +127,12 @@ try {
           const shown = article.querySelectorAll('.lesson-row.example').length;
           const kept = lesson.blocks.flatMap(block => block.blocks || block).filter(block => block.t === 'example' && block.explains || block.id?.startsWith('map')).length;
           if (shown !== kept) errors.push(`${lesson.slug}: ${shown} examples shown, expected ${kept}`);
+          if (!article.querySelector('.lesson-definition svg.definition-visual')?.childElementCount) errors.push(`${lesson.slug}: the definition has no drawing`);
+          // Everyday uses come after the explanation, and the history comes last.
+          const rowIds = [...article.querySelectorAll('.lesson-rows > .lesson-row')].map(row => row.dataset.row);
+          const isUse = id => /^\d+(\.\d+)*$/.test(id.split(':')[1]) && lesson.blocks.some((block, k) => block.t === 'apply' && id.startsWith(`${lesson.slug}:${k}.`));
+          const order = rowIds.map(id => id.endsWith(':history') ? 2 : isUse(id) ? 1 : 0);
+          if (order.some((value, i) => value < order[i - 1])) errors.push(`${lesson.slug}: sections out of order`);
           if (article.querySelectorAll('h3, h2').length !== [...article.querySelectorAll('h3, h2')].filter(title => title.textContent.trim()).length)
             errors.push(`${lesson.slug}: empty title`);
           // The words come first: a drawing often gives away the answer to the situation it illustrates.
@@ -191,6 +197,26 @@ try {
   // These have more controls or notes than one laptop screen can hold, even with the drawing beside them.
   const allowedTall = ['unitcircle', 'convergencePlot', 'refwidget', 'inequalityTypes'];
   assert.deepEqual(laptop.tall.filter(item => !allowedTall.includes(item.split(': ')[1])), []);
+
+  // Packing 123 oranges ends with its digits, sixths fit both bars, and the number line shows both readings of a move.
+  await page.goto(`${origin}/Understand_Math.html?lang=ar#lesson/place-value`);
+  await openRows();
+  const packing = page.locator('[data-widget=packOranges]');
+  await packing.locator('[data-act=allBags]').click();
+  await packing.locator('[data-act=crate]').click();
+  assert.match(await packing.locator('[data-example-result] annotation').textContent(), /^1 .*100 \+ 2 .*10 \+ 3 = 123$/);
+  assert.equal(await packing.locator('[data-act=crate]').isDisabled(), true);
+  await page.goto(`${origin}/Understand_Math.html?lang=ar#lesson/fractions`);
+  await openRows();
+  const pieces = page.locator('[data-widget=commonPieces]');
+  assert.equal(await pieces.locator('[data-example-result] .katex').count(), 0);
+  await pieces.locator('[data-act=six]').click();
+  assert.match(await pieces.locator('[data-example-result] annotation').textContent(), /5\}?\{6/);
+  await page.goto(`${origin}/Understand_Math.html?lang=ar#lesson/negative-numbers`);
+  await openRows();
+  const walk = page.locator('[data-widget=numberline]');
+  for (let i = 0; i < 4; i++) await walk.locator('[data-v="1"]').click();
+  assert.deepEqual(await walk.locator('[data-res] > div').allTextContents(), ['3 + 4 = 7', '3 − (−4) = 7']);
 
   // Every translated string needs all four languages, and the interface keys must match.
   await page.goto(`${origin}/Understand_Math.html?lang=es#home`);
@@ -354,6 +380,14 @@ try {
   await page.locator('#lang').selectOption('en');
   await row.locator('[data-widget=paperFolds]').waitFor();
   assert.equal(await page.locator('.lesson-row[open]').count(), 1);
+  // Even when the language changes before the browser reports that the row opened or closed.
+  const openAfterPress = lang => page.evaluate(lang => {
+    document.querySelector('[data-widget=paperFolds]').closest('details').querySelector('summary').click();
+    setLanguage(lang);
+    return document.querySelectorAll('.lesson-row[open]').length;
+  }, lang);
+  assert.equal(await openAfterPress('ar'), 0);
+  assert.equal(await openAfterPress('en'), 1);
 
   await page.goto(`${origin}/Understand_Math.html?lang=en#lessons`);
   await page.locator('#resume-lesson').waitFor();
