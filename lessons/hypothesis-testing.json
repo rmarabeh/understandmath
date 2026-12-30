@@ -48,11 +48,34 @@
         "fr": "Cinq lancers d’une pièce"
       },
       "text": {
-        "en": "A new coin lands heads five times in five tosses. Could a fair coin produce such a high count?",
-        "ar": "ظهرت الصورة خمس مرات في خمس رميات لقطعة جديدة. هل يمكن لقطعة عادلة أن تعطي هذا العدد المرتفع؟",
-        "es": "Una moneda nueva sale cara cinco veces en cinco lanzamientos. ¿Podría una moneda equilibrada dar un recuento tan alto?",
-        "fr": "Une pièce neuve tombe cinq fois sur face en cinq lancers. Une pièce équilibrée pourrait-elle donner un nombre aussi élevé ?"
+        "en": "You toss a new coin five times and get heads every time. Is the coin unfair, or were you just lucky?",
+        "ar": "رميت قطعة نقود جديدة خمس مرات فظهرت الصورة في كل مرة. هل القطعة غير عادلة، أم كان ذلك حظاً فقط؟",
+        "es": "Lanzas una moneda nueva cinco veces y siempre sale cara. ¿Está trucada o solo fue suerte?",
+        "fr": "Vous lancez une nouvelle pièce cinq fois et obtenez face à chaque fois. Est-elle truquée, ou était-ce de la chance ?"
       }
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "Suppose the coin is fair. This is the null hypothesis.",
+          "ar": "نفترض أن القطعة عادلة. هذه هي فرضية العدم.",
+          "es": "Supón que la moneda es justa. Esa es la hipótesis nula.",
+          "fr": "Supposons que la pièce est équilibrée. C’est l’hypothèse nulle."
+        },
+        {
+          "en": "Five tosses can end in $2×2×2×2×2=32$ equally likely ways. Only 1 of them is all heads.",
+          "ar": "لخمس رميات $2×2×2×2×2=32$ نتيجة متساوية الاحتمال. واحدة منها فقط كلها صورة.",
+          "es": "Cinco lanzamientos pueden acabar de $2×2×2×2×2=32$ maneras igual de probables. Solo 1 es todo caras.",
+          "fr": "Cinq lancers peuvent donner $2×2×2×2×2=32$ résultats également probables. Un seul est « que des faces »."
+        },
+        {
+          "en": "So the p-value is $[[1|32]]≈0.03$, about 3 in 100. A fair coin rarely does this, so we have a reason to doubt it. It is not a proof.",
+          "ar": "إذن القيمة p هي $[[1|32]]≈0.03$، أي نحو ٣ من ١٠٠. نادراً ما يحدث ذلك مع قطعة عادلة، فلدينا سبب للشك فيها. لكنه ليس برهاناً.",
+          "es": "El valor p es $[[1|32]]≈0.03$, unas 3 de cada 100. Una moneda justa rara vez hace esto: hay motivo para dudar, pero no es una prueba definitiva.",
+          "fr": "La valeur p est $[[1|32]]≈0.03$, environ 3 sur 100. Une pièce équilibrée fait rarement cela : on a une raison d’en douter, mais ce n’est pas une preuve."
+        }
+      ]
     },
     {
       "t": "visual",
@@ -97,28 +120,28 @@
         }
       ],
       "caption": {
-        "en": "For five fair tosses, the bars show the number of heads and its probability. A test for excess heads uses the upper tail.",
-        "ar": "لخمس رميات عادلة تبيّن الأعمدة عدد مرات ظهور الصورة واحتماله. ويستخدم اختبار زيادة الصورة الذيل العلوي.",
-        "es": "Para cinco lanzamientos equilibrados, las barras muestran el número de caras y su probabilidad. Una prueba de exceso de caras usa la cola superior.",
-        "fr": "Pour cinq lancers équilibrés, les barres montrent le nombre de faces et sa probabilité. Un test d’excès de faces utilise la queue supérieure."
+        "en": "The left side shows the number of heads in five tosses of a fair coin, and the bar shows its probability. The green bar is our result.",
+        "ar": "في الجانب عدد مرات ظهور الصورة في خمس رميات لقطعة عادلة، والعمود يبيّن احتماله. والعمود الأخضر هو نتيجتنا.",
+        "es": "A la izquierda, el número de caras en cinco lanzamientos de una moneda justa; la barra muestra su probabilidad. La barra verde es nuestro resultado.",
+        "fr": "À gauche, le nombre de faces en cinq lancers d’une pièce équilibrée ; la barre montre sa probabilité. La barre verte est notre résultat."
       }
     },
     {
       "t": "def",
       "text": {
-        "en": "A hypothesis test compares a statistic with its distribution under a null hypothesis. The p-value is the probability under that model of a result at least as extreme in the direction specified by the alternative.",
-        "ar": "يقارن اختبار الفرضيات إحصاءً بتوزيعه في ظل فرضية العدم. والقيمة الاحتمالية هي احتمال نتيجة بهذه الدرجة من التطرّف أو أكثر في الاتجاه الذي تحدّده الفرضية البديلة وفق ذلك النموذج.",
-        "es": "Una prueba de hipótesis compara un estadístico con su distribución bajo una hipótesis nula. El valor p es la probabilidad, según ese modelo, de un resultado al menos igual de extremo en la dirección que indica la alternativa.",
-        "fr": "Un test d’hypothèse compare une statistique à sa distribution sous une hypothèse nulle. La valeur p est la probabilité, selon ce modèle, d’un résultat au moins aussi extrême dans le sens indiqué par l’hypothèse alternative."
+        "en": "A hypothesis test asks: if nothing special were going on, how surprising would this result be? The assumption that nothing special is going on is the null hypothesis. The p-value is the chance, under it, of a result at least this extreme.",
+        "ar": "اختبار الفرضيات يسأل: لو لم يكن هناك شيء خاص، فكم ستكون هذه النتيجة مفاجئة؟ وافتراض أنه لا شيء خاص يسمّى فرضية العدم. والقيمة الاحتمالية p هي احتمال أن نحصل، وفق هذه الفرضية، على نتيجة بهذا التطرف أو أكثر.",
+        "es": "Una prueba de hipótesis pregunta: si no pasara nada especial, ¿qué tan sorprendente sería este resultado? Suponer que no pasa nada especial es la hipótesis nula. El valor p es la probabilidad, bajo ella, de un resultado al menos tan extremo.",
+        "fr": "Un test d’hypothèse demande : s’il ne se passait rien de particulier, ce résultat serait-il surprenant ? Supposer qu’il ne se passe rien de particulier est l’hypothèse nulle. La valeur p est la probabilité, sous cette hypothèse, d’un résultat au moins aussi extrême."
       }
     },
     {
       "t": "why",
       "text": {
-        "en": "Specify the alternative before seeing the data. A one-sided test counts the tail named by the alternative. A two-sided test accounts for departures in either direction.",
-        "ar": "حدّد الفرضية البديلة قبل رؤية البيانات. يعدّ الاختبار أحادي الطرف النتائج في الذيل الذي تسمّيه البديلة. ويراعي الاختبار ثنائي الطرف الانحرافات في الاتجاهين.",
-        "es": "Fija la alternativa antes de ver los datos. Una prueba unilateral cuenta la cola que nombra la alternativa. Una prueba bilateral tiene en cuenta las desviaciones en ambas direcciones.",
-        "fr": "Précisez l’hypothèse alternative avant de voir les données. Un test unilatéral compte la queue indiquée par l’hypothèse alternative. Un test bilatéral tient compte des écarts dans les deux sens."
+        "en": "Decide your question before you toss. “Does it give too **many** heads?” looks at one side only: this is a one-sided test. “Is it unfair in **either** direction?” must also count five tails: this is a two-sided test.",
+        "ar": "حدّد سؤالك قبل الرمي. «هل تعطي صوراً **أكثر** من اللازم؟» ينظر إلى جهة واحدة: اختبار أحادي الطرف. و«هل هي غير عادلة في **أي** اتجاه؟» يحسب أيضاً خمس كتابات: اختبار ثنائي الطرف.",
+        "es": "Decide tu pregunta antes de lanzar. «¿Da **demasiadas** caras?» mira un solo lado: es una prueba unilateral. «¿Está trucada en **cualquier** dirección?» también cuenta cinco cruces: es una prueba bilateral.",
+        "fr": "Choisissez votre question avant de lancer. « Donne-t-elle **trop** de faces ? » ne regarde qu’un côté : c’est un test unilatéral. « Est-elle truquée dans **un sens ou l’autre** ? » compte aussi cinq piles : c’est un test bilatéral."
       }
     },
     {
@@ -283,10 +306,10 @@
       "t": "summary",
       "items": [
         {
-          "en": "A hypothesis test compares a statistic with its distribution under a null hypothesis. The p-value is the probability under that model of a result at least as extreme in the direction specified by the alternative.",
-          "ar": "يقارن اختبار الفرضيات إحصاءً بتوزيعه في ظل فرضية العدم. والقيمة الاحتمالية هي احتمال نتيجة بهذه الدرجة من التطرّف أو أكثر في الاتجاه الذي تحدّده الفرضية البديلة وفق ذلك النموذج.",
-          "es": "Una prueba de hipótesis compara un estadístico con su distribución bajo una hipótesis nula. El valor p es la probabilidad, según ese modelo, de un resultado al menos igual de extremo en la dirección que indica la alternativa.",
-          "fr": "Un test d’hypothèse compare une statistique à sa distribution sous une hypothèse nulle. La valeur p est la probabilité, selon ce modèle, d’un résultat au moins aussi extrême dans le sens indiqué par l’hypothèse alternative."
+          "en": "Assume nothing special is happening, then ask how surprising the result would be.",
+          "ar": "افترض أنه لا يحدث شيء خاص، ثم اسأل كم ستكون النتيجة مفاجئة.",
+          "es": "Supón que no pasa nada especial y pregunta qué tan sorprendente sería el resultado.",
+          "fr": "Supposez qu’il ne se passe rien de particulier, puis demandez à quel point le résultat serait surprenant."
         },
         {
           "en": "The p-value assumes the null and measures how unusual the observed statistic is under that assumption.",
@@ -304,9 +327,15 @@
     }
   ],
   "definition": {
-    "en": "A hypothesis test compares a statistic with its distribution under a null hypothesis. The p-value is the probability under that model of a result at least as extreme in the direction specified by the alternative.",
-    "ar": "يقارن اختبار الفرضيات إحصاءً بتوزيعه في ظل فرضية العدم. والقيمة الاحتمالية هي احتمال نتيجة بهذه الدرجة من التطرّف أو أكثر في الاتجاه الذي تحدّده الفرضية البديلة وفق ذلك النموذج.",
-    "es": "Una prueba de hipótesis compara un estadístico con su distribución bajo una hipótesis nula. El valor p es la probabilidad, según ese modelo, de un resultado al menos igual de extremo en la dirección que indica la alternativa.",
-    "fr": "Un test d’hypothèse compare une statistique à sa distribution sous une hypothèse nulle. La valeur p est la probabilité, selon ce modèle, d’un résultat au moins aussi extrême dans le sens indiqué par l’hypothèse alternative."
+    "en": "A hypothesis test asks: if nothing special were going on, how surprising would this result be? The assumption that nothing special is going on is the null hypothesis. The p-value is the chance, under it, of a result at least this extreme.",
+    "ar": "اختبار الفرضيات يسأل: لو لم يكن هناك شيء خاص، فكم ستكون هذه النتيجة مفاجئة؟ وافتراض أنه لا شيء خاص يسمّى فرضية العدم. والقيمة الاحتمالية p هي احتمال أن نحصل، وفق هذه الفرضية، على نتيجة بهذا التطرف أو أكثر.",
+    "es": "Una prueba de hipótesis pregunta: si no pasara nada especial, ¿qué tan sorprendente sería este resultado? Suponer que no pasa nada especial es la hipótesis nula. El valor p es la probabilidad, bajo ella, de un resultado al menos tan extremo.",
+    "fr": "Un test d’hypothèse demande : s’il ne se passait rien de particulier, ce résultat serait-il surprenant ? Supposer qu’il ne se passe rien de particulier est l’hypothèse nulle. La valeur p est la probabilité, sous cette hypothèse, d’un résultat au moins aussi extrême."
+  },
+  "definitionNote": {
+    "en": "The curve shows the results chance alone would give. The red area is the p-value: the smaller it is, the more surprising the result.",
+    "ar": "يبيّن المنحنى النتائج التي تعطيها الصدفة وحدها. والمساحة الحمراء هي القيمة p: كلما صغرت كانت النتيجة أكثر مفاجأة.",
+    "es": "La curva muestra los resultados que daría solo el azar. El área roja es el valor p: cuanto menor, más sorprendente es el resultado.",
+    "fr": "La courbe montre les résultats que donnerait le hasard seul. L’aire rouge est la valeur p : plus elle est petite, plus le résultat est surprenant."
   }
 }

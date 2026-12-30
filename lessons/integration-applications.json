@@ -38,17 +38,34 @@
     {
       "t": "model",
       "title": {
-        "en": "A region between two boundaries",
-        "ar": "منطقة بين حدّين",
-        "es": "Una región entre dos fronteras",
-        "fr": "Une région entre deux frontières"
+        "en": "Paint the space between two lines",
+        "ar": "لوّن المساحة بين خطين",
+        "es": "Pinta el espacio entre dos líneas",
+        "fr": "Peindre l’espace entre deux lignes"
       },
       "text": {
-        "en": "On $0≤x≤2$, a straight boundary has height $y=x$ and a flat boundary has height $y=2$. What is the area between them?",
-        "ar": "على $0≤x≤2$ يرتفع حد مستقيم إلى $y=x$ وحد أفقي إلى $y=2$. فما المساحة بينهما؟",
-        "es": "En $0≤x≤2$, una frontera recta tiene altura $y=x$ y una frontera plana tiene altura $y=2$. ¿Cuál es el área entre ellas?",
-        "fr": "Sur $0≤x≤2$, une frontière droite a la hauteur $y=x$ et une frontière horizontale la hauteur $y=2$. Quelle est l’aire entre les deux ?"
+        "en": "A wall panel is 2 m wide. Its top edge is flat at a height of 2 m. A sloping line $y=x$ goes from the bottom left corner to the top right. How much area is there to paint between the two lines?",
+        "ar": "لوح جداري عرضه ٢ م. حافته العليا أفقية على ارتفاع ٢ م. ويمر خط مائل $y=x$ من الركن السفلي الأيسر إلى الركن العلوي الأيمن. ما المساحة التي نلوّنها بين الخطين؟",
+        "es": "Un panel de pared mide 2 m de ancho. Su borde superior es horizontal, a 2 m de altura. Una línea inclinada $y=x$ va de la esquina inferior izquierda a la superior derecha. ¿Cuánta área hay que pintar entre las dos líneas?",
+        "fr": "Un panneau mural mesure 2 m de large. Son bord supérieur est horizontal, à 2 m de haut. Une ligne inclinée $y=x$ va du coin inférieur gauche au coin supérieur droit. Quelle aire faut-il peindre entre les deux lignes ?"
       }
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "Measure the gap between the lines: 2 m at the left, 1 m in the middle, 0 m at the right. At any place $x$ it is $2−x$.",
+          "ar": "نقيس الفرق بين الخطين: ٢ م في اليسار، و١ م في الوسط، و٠ م في اليمين. وعند أي موضع $x$ هو $2−x$.",
+          "es": "Mide la separación entre las líneas: 2 m a la izquierda, 1 m en el centro y 0 m a la derecha. En cualquier lugar $x$ es $2−x$.",
+          "fr": "Mesurez l’écart entre les lignes : 2 m à gauche, 1 m au milieu, 0 m à droite. En un point $x$ quelconque, il vaut $2−x$."
+        },
+        {
+          "en": "Add up thin strips of height $2−x$. Here the shape is a triangle, so we can check: $[[2×2|2]]=2$ m².",
+          "ar": "نجمع أشرطة رفيعة ارتفاعها $2−x$. والشكل هنا مثلث، فيمكننا التأكد: $[[2×2|2]]=2$ م².",
+          "es": "Suma tiras finas de altura $2−x$. Aquí la figura es un triángulo, así que podemos comprobar: $[[2×2|2]]=2$ m².",
+          "fr": "Additionnez des bandes fines de hauteur $2−x$. Ici, la forme est un triangle, on peut donc vérifier : $[[2×2|2]]=2$ m²."
+        }
+      ]
     },
     {
       "t": "visual",
@@ -85,19 +102,19 @@
     {
       "t": "def",
       "text": {
-        "en": "Integration accumulates slices. For area, integrate the nonnegative height between the two curves. For volume, integrate each cross-section’s area.",
-        "ar": "يجمع التكامل الشرائح. لإيجاد المساحة، كامل الارتفاع غير السالب بين المنحنيين. ولإيجاد الحجم، كامل مساحة المقطع العرضي.",
-        "es": "La integración acumula rebanadas. Para el área, integra la altura no negativa entre las dos curvas. Para el volumen, integra el área de cada sección transversal.",
-        "fr": "L’intégration accumule des tranches. Pour une aire, intégrez la hauteur positive ou nulle entre les deux courbes. Pour un volume, intégrez l’aire de chaque section."
+        "en": "Integration finds a total by cutting something into thin slices and adding them. For the area between two curves, add thin strips. For a volume, add thin layers.",
+        "ar": "التكامل يجد المقدار الكلي بتقسيم الشيء إلى شرائح رفيعة وجمعها. للمساحة بين منحنيين نجمع أشرطة رفيعة، وللحجم نجمع طبقات رقيقة.",
+        "es": "La integración halla un total cortando algo en rebanadas finas y sumándolas. Para el área entre dos curvas se suman tiras finas. Para un volumen se suman capas finas.",
+        "fr": "L’intégration trouve un total en découpant une chose en tranches fines que l’on additionne. Pour l’aire entre deux courbes, on additionne des bandes fines. Pour un volume, des couches fines."
       }
     },
     {
       "t": "why",
       "text": {
-        "en": "Each vertical strip has area approximately height times width. With thinner strips the approximation tends to the integral. A slab of a solid uses cross-sectional area times thickness instead.",
-        "ar": "مساحة كل شريط رأسي تقارب ارتفاعه مضروباً في عرضه. عندما تصغر الشرائح يقترب التقريب من التكامل. وفي الجسم الصلب نضرب مساحة المقطع في سُمك الشريحة.",
-        "es": "Cada franja vertical tiene un área aproximada de altura por ancho. Con franjas más finas, la aproximación tiende a la integral. Una rebanada de un sólido usa, en cambio, el área de la sección transversal por el grosor.",
-        "fr": "Chaque bande verticale a une aire d’environ hauteur fois largeur. Avec des bandes plus minces, l’approximation tend vers l’intégrale. Pour une tranche de solide, on utilise l’aire de la section fois l’épaisseur."
+        "en": "A thin strip is almost a rectangle: height × width. The thinner the strips, the smaller the error, and the total becomes the integral. A solid works the same way: a thin slice has volume **area × thickness**.",
+        "ar": "الشريط الرفيع يكاد يكون مستطيلاً: الارتفاع × العرض. وكلما صارت الأشرطة أرفع صغر الخطأ، ويصبح المجموع هو التكامل. والمجسّم مثل ذلك: حجم الشريحة الرقيقة هو **المساحة × السُّمك**.",
+        "es": "Una tira fina es casi un rectángulo: altura × ancho. Cuanto más finas, menor es el error, y el total se convierte en la integral. Con un sólido pasa igual: una rebanada fina tiene volumen **área × grosor**.",
+        "fr": "Une bande fine est presque un rectangle : hauteur × largeur. Plus les bandes sont fines, plus l’erreur est petite, et le total devient l’intégrale. Un solide fonctionne de même : une tranche fine a pour volume **aire × épaisseur**."
       }
     },
     {
@@ -259,10 +276,10 @@
       "t": "summary",
       "items": [
         {
-          "en": "Integration accumulates slices. For area, integrate the nonnegative height between the two curves. For volume, integrate each cross-section’s area.",
-          "ar": "يجمع التكامل الشرائح. لإيجاد المساحة، كامل الارتفاع غير السالب بين المنحنيين. ولإيجاد الحجم، كامل مساحة المقطع العرضي.",
-          "es": "La integración acumula rebanadas. Para el área, integra la altura no negativa entre las dos curvas. Para el volumen, integra el área de cada sección transversal.",
-          "fr": "L’intégration accumule des tranches. Pour une aire, intégrez la hauteur positive ou nulle entre les deux courbes. Pour un volume, intégrez l’aire de chaque section."
+          "en": "To find a total, cut it into thin slices and add them: strips for an area, layers for a volume.",
+          "ar": "لإيجاد المقدار الكلي قسّمه إلى شرائح رفيعة واجمعها: أشرطة للمساحة، وطبقات للحجم.",
+          "es": "Para hallar un total, córtalo en rebanadas finas y súmalas: tiras para un área, capas para un volumen.",
+          "fr": "Pour trouver un total, découpez-le en tranches fines et additionnez-les : bandes pour une aire, couches pour un volume."
         },
         {
           "en": "Split at each crossing and subtract lower from upper on every piece.",
@@ -280,9 +297,15 @@
     }
   ],
   "definition": {
-    "en": "Integration accumulates slices. For area, integrate the nonnegative height between the two curves. For volume, integrate each cross-section’s area.",
-    "ar": "يجمع التكامل الشرائح. لإيجاد المساحة، كامل الارتفاع غير السالب بين المنحنيين. ولإيجاد الحجم، كامل مساحة المقطع العرضي.",
-    "es": "La integración acumula rebanadas. Para el área, integra la altura no negativa entre las dos curvas. Para el volumen, integra el área de cada sección transversal.",
-    "fr": "L’intégration accumule des tranches. Pour une aire, intégrez la hauteur positive ou nulle entre les deux courbes. Pour un volume, intégrez l’aire de chaque section."
+    "en": "Integration finds a total by cutting something into thin slices and adding them. For the area between two curves, add thin strips. For a volume, add thin layers.",
+    "ar": "التكامل يجد المقدار الكلي بتقسيم الشيء إلى شرائح رفيعة وجمعها. للمساحة بين منحنيين نجمع أشرطة رفيعة، وللحجم نجمع طبقات رقيقة.",
+    "es": "La integración halla un total cortando algo en rebanadas finas y sumándolas. Para el área entre dos curvas se suman tiras finas. Para un volumen se suman capas finas.",
+    "fr": "L’intégration trouve un total en découpant une chose en tranches fines que l’on additionne. Pour l’aire entre deux courbes, on additionne des bandes fines. Pour un volume, des couches fines."
+  },
+  "definitionNote": {
+    "en": "One orange strip is almost a rectangle: height × width. One orange disc is almost a short cylinder: area × thickness.",
+    "ar": "الشريط البرتقالي الواحد يكاد يكون مستطيلاً: الارتفاع × العرض. والقرص البرتقالي الواحد يكاد يكون أسطوانة قصيرة: المساحة × السُّمك.",
+    "es": "Una tira naranja es casi un rectángulo: altura × ancho. Un disco naranja es casi un cilindro bajo: área × grosor.",
+    "fr": "Une bande orange est presque un rectangle : hauteur × largeur. Un disque orange est presque un petit cylindre : aire × épaisseur."
   }
 }
