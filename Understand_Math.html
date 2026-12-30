@@ -788,7 +788,7 @@ const I18N = {
     'sideA': 'Side a', 'sideB': 'Side b',
     'pyth.aria': 'Right triangle with legs {a} and {b}; the squares on its sides have areas {a2}, {b2} and {c2}',
     'quad.title': 'Quadratic functions', 'quad.text': 'Change one coefficient at a time. How does each change affect the graph?',
-    'quad.reset': 'Reset graph', 'quad.coef': 'Coefficient {x}', 'quad.vertex': 'Vertex', 'quad.disc': 'Discriminant',
+    'quad.reset': 'Reset graph', 'quad.coef': 'Coefficient {x}', 'quad.vertex': 'Vertex',
     'quad.roots2': 'two real roots', 'quad.roots1': 'one repeated root', 'quad.roots0': 'no real roots (the parabola does not cross the x-axis)',
     'quad.linear': 'When a = 0 the graph is a straight line, so the function is linear, not quadratic.',
     'quad.const0': 'Every number is a solution of 0 = 0, so the graph is the x-axis itself.',
@@ -921,7 +921,7 @@ const I18N = {
     'sideA': 'الضلع a', 'sideB': 'الضلع b',
     'pyth.aria': 'مثلث قائم طولا ضلعيه القائمين {a} و{b}، ومساحات المربعات المنشأة على أضلاعه {a2} و{b2} و{c2}',
     'quad.title': 'الدوال التربيعية', 'quad.text': 'غيّر معاملًا واحدًا في كل مرة. كيف يؤثر كل تغيير في الرسم؟',
-    'quad.reset': 'إعادة ضبط الرسم', 'quad.coef': 'المعامل {x}', 'quad.vertex': 'الرأس', 'quad.disc': 'المميّز',
+    'quad.reset': 'إعادة ضبط الرسم', 'quad.coef': 'المعامل {x}', 'quad.vertex': 'الرأس',
     'quad.roots2': 'جذران حقيقيان', 'quad.roots1': 'جذر مكرر', 'quad.roots0': 'لا جذور حقيقية (القطع المكافئ لا يقطع المحور السيني)',
     'quad.linear': 'عندما a = 0 يصبح الرسم خطاً مستقيماً، فتكون الدالة خطية لا تربيعية.',
     'quad.const0': 'كل عدد حقيقي يحقق 0 = 0، لذا فالرسم هو المحور السيني نفسه.',
@@ -1077,7 +1077,6 @@ const I18N = {
     'quad.reset': 'Restablecer la gráfica',
     'quad.coef': 'Coeficiente {x}',
     'quad.vertex': 'Vértice',
-    'quad.disc': 'Discriminante',
     'quad.roots2': 'dos raíces reales',
     'quad.roots1': 'una raíz doble',
     'quad.roots0': 'sin raíces reales (la parábola no corta el eje x)',
@@ -1440,7 +1439,6 @@ const I18N = {
     'quad.reset': 'Réinitialiser la courbe',
     'quad.coef': 'Coefficient {x}',
     'quad.vertex': 'Sommet',
-    'quad.disc': 'Discriminant',
     'quad.roots2': 'deux racines réelles',
     'quad.roots1': 'une racine double',
     'quad.roots0': 'aucune racine réelle (la parabole ne coupe pas l’axe des x)',
@@ -2382,7 +2380,7 @@ function pyth() {
   $('triangle').setAttribute('aria-label', t('pyth.aria', { a, b, a2: a * a, b2: b * b, c2 }));
 }
 
-/* 8.3 Quadratic functions — y = ax² + bx + c, with vertex, discriminant and roots. */
+/* 8.3 Quadratic functions — y = ax² + bx + c, with vertex and roots. */
 const Q_DEFAULT = { a: 1, b: 0, c: -2 };
 function quadEquation(a, b, c) {
   const terms = [];
@@ -2426,7 +2424,7 @@ function quadratic() {
       [lo, hi].forEach(r => { s += `<circle cx="${X(r)}" cy="${Y(0)}" r="4.5" fill="#fff" stroke="#0d9488" stroke-width="2.5"/>`; });
     } else { roots = t('quad.roots0'); }
     if (Math.abs(D) < 1e-12) s += `<circle cx="${X(h)}" cy="${Y(0)}" r="4.5" fill="#fff" stroke="#0d9488" stroke-width="2.5"/>`;
-    info.innerHTML = `${esc(t('quad.vertex'))} <span class="ltr">(${fmt(h)}, ${fmt(k)})</span> · ${esc(t('quad.disc'))} <span class="ltr">Δ = ${fmt(D)}</span> · <span>${esc(roots).replace(/(x [=≈] [^,]+)/g, '<span class="ltr">$1</span>')}</span>`;
+    info.innerHTML = `${esc(t('quad.vertex'))} <span class="ltr">(${fmt(h)}, ${fmt(k)})</span> · <span>${esc(roots).replace(/(x [=≈] [^,]+)/g, '<span class="ltr">$1</span>')}</span>`;
   } else {
     info.classList.add('warn');
     info.textContent = t(b === 0 && c === 0 ? 'quad.const0' : 'quad.linear');
@@ -3099,6 +3097,7 @@ function visualSVG(b, prog = 1) {
     case 'harmonic-groups': return vHarmonicGroups(P);
     case 'mobius-strip': return vMobiusStrip();
     case 'square-corner-example': return vSquareCornerExample(b, P);
+    case 'throw-changes': return vThrowChanges(P);
     case 'doubled-circle-area': return vDoubledCircleArea(b, P);
     case 'triangle-mirror-lines': return vTriangleMirrorLines();
     case 'closed-house': return vClosedHouse();
@@ -3301,7 +3300,7 @@ function vFn(b, P) {
   s += '</g>';
   const fin = vPhase(P, .75, 1);
   (b.curves || []).forEach((c, j) => { if (c.label && fin > 0) { const lx = c.lx ?? b.xr[0] + (b.xr[1] - b.xr[0]) * .82, ly = Math.max(b.yr[0], Math.min(b.yr[1], F(c)(lx)));
-    s += `<text x="${pf.X(lx)}" y="${pf.Y(ly) - 10}" font-size="14" font-weight="bold" text-anchor="middle" fill="${c.color || VCOL[j % VCOL.length]}" opacity="${fin}">${esc(vlabel(c.label))}</text>`; } });
+    s += `<text x="${pf.X(lx)}" y="${pf.Y(ly) + (c.ldy ?? -10)}" font-size="14" font-weight="bold" text-anchor="middle" fill="${c.color || VCOL[j % VCOL.length]}" opacity="${fin}">${esc(vlabel(c.label))}</text>`; } });
   (b.vlines || []).forEach(v => { s += `<line x1="${pf.X(v.x)}" y1="20" x2="${pf.X(v.x)}" y2="270" stroke="var(--muted)" stroke-dasharray="4 4" opacity="${fin}"/>` + (v.label ? `<text x="${pf.X(v.x) + 5}" y="34" font-size="12" fill="var(--muted)" opacity="${fin}">${esc(vlabel(v.label))}</text>` : ''); });
   (b.points || []).forEach((p, i) => { if (fin > 0) s += `<g opacity="${fin}"><circle cx="${pf.X(p.x)}" cy="${pf.Y(p.y)}" r="6" fill="${p.open ? 'var(--card)' : p.color || '#e11d48'}" stroke="${p.open ? p.color || '#e11d48' : '#fff'}" stroke-width="2"/>` +
     (p.label ? `<text x="${pf.X(p.x) + (p.dx ?? 10)}" y="${pf.Y(p.y) + (p.dy ?? -10)}" font-size="13" font-weight="bold" fill="${p.color || '#e11d48'}">${esc(vlabel(p.label))}</text>` : '') + '</g>'; });
