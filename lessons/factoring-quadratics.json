@@ -27,6 +27,12 @@
       "ar": "اعكس قانون التوزيع واربط العوامل بالجذور.",
       "es": "Invertir la propiedad distributiva y relacionar los factores con las raíces.",
       "fr": "Utiliser la distributivité à l’envers et relier facteurs et racines."
+    },
+    {
+      "en": "Complete a square by finding its missing corner.",
+      "ar": "إكمال المربّع بإيجاد ركنه الناقص.",
+      "es": "Completar un cuadrado hallando la esquina que falta.",
+      "fr": "Compléter un carré en trouvant son coin manquant."
     }
   ],
   "blocks": [
@@ -293,6 +299,128 @@
       }
     },
     {
+      "t": "h",
+      "text": {
+        "en": "Completing the square: when the rectangle is a square",
+        "ar": "إكمال المربّع: عندما يصبح المستطيل مربّعاً",
+        "es": "Completar el cuadrado: cuando el rectángulo es un cuadrado",
+        "fr": "Compléter le carré : quand le rectangle est un carré"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Solve $x²+10x=39$. Start with a square of side $x$ and split the area $10x$ into two strips of width 5. Place them on adjacent sides of the square. What area is missing in the corner?",
+        "ar": "حلّ $x²+10x=39$. ابدأ بمربّع طول ضلعه $x$، وقسّم مساحة $10x$ إلى شريطين عرض كلٍّ منهما ٥. ضع الشريطين على ضلعين متجاورين. ما مساحة الركن الناقص؟",
+        "es": "Resuelve $x²+10x=39$. Empieza con un cuadrado de lado $x$ y divide el área $10x$ en dos franjas de ancho 5. Colócalas en lados contiguos del cuadrado. ¿Qué área falta en la esquina?",
+        "fr": "Résolvez $x²+10x=39$. Partez d’un carré de côté $x$ et partagez l’aire $10x$ en deux bandes de largeur 5. Placez-les sur deux côtés voisins du carré. Quelle aire manque dans le coin ?"
+      }
+    },
+    {
+      "t": "widget",
+      "w": "squareCorner"
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The missing corner is a square of side 5, so its area is $5² = 25$. Add 25 to both sides: $(x+5)² = 39+25 = 64$. The side of the big square is 8, so $x = 3$. The equation also has a negative solution, $x = −13$, because $(−8)² = 64$ too.",
+        "ar": "الركن الناقص مربّع طول ضلعه ٥، فمساحته $5² = 25$. أضف ٢٥ إلى طرفي المعادلة: $(x+5)² = 39+25 = 64$. ضلع المربّع الكبير ٨، إذن $x = 3$. وللمعادلة حل سالب أيضاً هو $x = −13$، لأن $(−8)² = 64$ كذلك.",
+        "es": "La esquina que falta es un cuadrado de lado 5, así que su área es $5² = 25$. Suma 25 en ambos lados: $(x+5)² = 39+25 = 64$. El lado del cuadrado grande es 8, así que $x = 3$. La ecuación también tiene una solución negativa, $x = −13$, porque $(−8)² = 64$.",
+        "fr": "Le coin manquant est un carré de côté 5, donc son aire est $5² = 25$. Ajoutez 25 aux deux membres : $(x+5)² = 39+25 = 64$. Le côté du grand carré est 8, donc $x = 3$. L’équation a aussi une solution négative, $x = −13$, car $(−8)² = 64$ également."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Complete the square by filling a corner",
+        "ar": "أكمل المربّع بملء الزاوية",
+        "es": "Completa el cuadrado rellenando una esquina",
+        "fr": "Compléter le carré en remplissant un coin"
+      },
+      "steps": [
+        {
+          "en": "Start with $x² + 6x + 5 = 0$. Move 5 to the other side. Picture $x² + 6x$ as an $x$-by-$x$ square plus two strips of size $3$ by $x$.",
+          "ar": "ابدأ بـ $x² + 6x + 5 = 0$. انقل العدد ٥ إلى الطرف الآخر. تخيّل $x² + 6x$ على هيئة مربّع ضلعه $x$ وشريطين أبعادهما $3$ و$x$.",
+          "es": "Empieza con $x² + 6x + 5 = 0$. Pasa el 5 al otro lado. Imagina $x² + 6x$ como un cuadrado de $x$ por $x$ más dos franjas de $3$ por $x$.",
+          "fr": "Partez de $x² + 6x + 5 = 0$. Passez 5 de l’autre côté. Représentez $x² + 6x$ par un carré de côté $x$ et deux bandes de $3$ sur $x$."
+        },
+        {
+          "en": "Place the strips along adjacent sides of the square. Filling the $3$-by-$3$ corner adds $9$. Add $9$ to both sides to get $(x + 3)² = 4$.",
+          "ar": "ضع الشريطين على ضلعين متجاورين. ملء الزاوية الناقصة بمربّع أبعاده $3$ و$3$ يضيف $9$. أضف $9$ إلى الطرفين فتحصل على $(x + 3)² = 4$.",
+          "es": "Coloca las franjas en lados contiguos del cuadrado. Rellenar la esquina de $3$ por $3$ añade $9$. Suma $9$ en ambos lados para obtener $(x + 3)² = 4$.",
+          "fr": "Placez les bandes le long de deux côtés voisins du carré. Remplir le coin de $3$ sur $3$ ajoute $9$. Ajoutez $9$ aux deux membres pour obtenir $(x + 3)² = 4$."
+        },
+        {
+          "en": "Both $2$ and $−2$ square to $4$, so $x + 3 = ±2$ and the solutions are $−1$ and $−5$. The area picture explains the identity, and the algebra works for negative values of $x$ too.",
+          "ar": "مربّع كلٍّ من $2$ و$−2$ يساوي $4$، لذلك $x + 3 = ±2$ والحلّان هما $−1$ و$−5$. يوضّح رسم المساحة المتطابقة، وتصح الخطوات الجبرية حتى عندما تكون قيمة $x$ سالبة.",
+          "es": "El cuadrado de $2$ y el de $−2$ son $4$, así que $x + 3 = ±2$ y las soluciones son $−1$ y $−5$. El dibujo de áreas explica la identidad, y el álgebra también funciona para valores negativos de $x$.",
+          "fr": "$2$ et $−2$ ont tous deux pour carré $4$, donc $x + 3 = ±2$ et les solutions sont $−1$ et $−5$. Le dessin des aires explique l’identité, et l’algèbre fonctionne aussi pour les valeurs négatives de $x$."
+        }
+      ],
+      "figure": {
+        "kind": "square-corner-example",
+        "caption": {
+          "en": "Place a strip of area 3x on each of two adjacent sides of the x² square. The missing corner is 3 by 3, so adding 9 completes the square. The diagram shows x as a positive length.",
+          "ar": "ضع شريطًا مساحته 3x على كلٍّ من ضلعين متجاورين لمربّع مساحته x². أبعاد الزاوية الناقصة ٣ في ٣، فإضافة ٩ تُكمل المربّع. يمثّل x في الرسم طولًا موجبًا.",
+          "es": "Coloca una franja de área 3x en cada uno de dos lados contiguos del cuadrado x². La esquina que falta es de 3 por 3, así que sumar 9 completa el cuadrado. El diagrama muestra x como una longitud positiva.",
+          "fr": "Placez une bande d’aire 3x sur chacun des deux côtés voisins du carré x². Le coin manquant mesure 3 sur 3 : ajouter 9 complète donc le carré. Le schéma représente x comme une longueur positive."
+        },
+        "dur": 2400
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "From the missing corner to the roots",
+        "ar": "من الركن الناقص إلى الجذور",
+        "es": "De la esquina que falta a las raíces",
+        "fr": "Du coin manquant aux racines"
+      },
+      "steps": [
+        {
+          "en": "The gap is a square of side 5, so add its area $5²=25$ to both sides. The completed square has side $x+5$, and $(x+5)²=39+25=64$.",
+          "ar": "الفراغ مربّع طول ضلعه ٥. أضف مساحته $5²=25$ إلى طرفَي المعادلة. يصبح ضلع المربّع الكامل $x+5$، ونحصل على $(x+5)²=39+25=64$.",
+          "es": "El hueco es un cuadrado de lado 5, así que suma su área $5²=25$ en ambos lados. El cuadrado completo tiene lado $x+5$, y $(x+5)²=39+25=64$.",
+          "fr": "Le vide est un carré de côté 5 : ajoutez son aire $5²=25$ aux deux membres. Le carré complété a pour côté $x+5$, et $(x+5)²=39+25=64$."
+        },
+        {
+          "en": "If $x$ represents a length, take $x+5=8$ to get $x=3$. Algebra also allows $x+5=−8$, so the original equation has another root, $x=−13$.",
+          "ar": "إذا مثّل $x$ طولاً، فاختر $x+5=8$ لتحصل على $x=3$. ويسمح الجبر أيضاً بـ $x+5=−8$، فللمعادلة الأصلية جذر آخر هو $x=−13$.",
+          "es": "Si $x$ representa una longitud, toma $x+5=8$ para obtener $x=3$. El álgebra también permite $x+5=−8$, así que la ecuación original tiene otra raíz, $x=−13$.",
+          "fr": "Si $x$ représente une longueur, prenez $x+5=8$ pour obtenir $x=3$. L’algèbre permet aussi $x+5=−8$ : l’équation de départ a donc une autre racine, $x=−13$."
+        }
+      ],
+      "figure": {
+        "kind": "square-corner-example",
+        "extra": 5,
+        "caption": {
+          "en": "The two strips each have area 5x. The missing corner has area 25.",
+          "ar": "مساحة كل شريط 5x، ومساحة الركن الناقص ٢٥.",
+          "es": "Cada tira tiene área 5x. La esquina que falta tiene área 25.",
+          "fr": "Chaque bande a une aire de 5x. Le coin manquant a une aire de 25."
+        },
+        "dur": 2400
+      }
+    },
+    {
+      "t": "num",
+      "inlinePractice": true,
+      "q": {
+        "en": "What number completes the square in $x²+12x+…$?",
+        "ar": "ما العدد الذي يُكمل المربّع في $x²+12x+…$؟",
+        "es": "¿Qué número completa el cuadrado en $x²+12x+…$?",
+        "fr": "Quel nombre complète le carré dans $x²+12x+…$ ?"
+      },
+      "answer": 36,
+      "tol": 0,
+      "solution": {
+        "en": "Halve 12 to get the side length 6, then square it: $6²=36$.",
+        "ar": "اقسم ١٢ على ٢ لتحصل على طول ضلع الركن ٦، ثم ربّعه: $6²=36$.",
+        "es": "La mitad de 12 da el lado, 6; luego elévalo al cuadrado: $6²=36$.",
+        "fr": "Prenez la moitié de 12 pour obtenir le côté, 6, puis élevez-la au carré : $6²=36$."
+      }
+    },
+    {
       "t": "mistake",
       "wrong": {
         "en": "Set each factor to zero even when their product is 40.",
@@ -331,6 +459,16 @@
           }
         }
       ]
+    },
+    {
+      "t": "history",
+      "evidence": "documented",
+      "text": {
+        "en": "Around 820 CE, Al-Khwarizmi solved $x²+10x=39$ by drawing. He started from a square and added pieces until it became one larger square.",
+        "ar": "نحو عام ٨٢٠م حلّ الخوارزمي المعادلة $x²+10x=39$ بالرسم. بدأ بمربّع، ثم أضاف إليه قطعاً حتى صار مربّعاً واحداً أكبر.",
+        "es": "Hacia el año 820, Al-Juarismi resolvió $x²+10x=39$ con un dibujo. Partió de un cuadrado y le añadió piezas hasta formar un cuadrado más grande.",
+        "fr": "Vers 820, Al-Khwarizmi résolut $x²+10x=39$ par un dessin. Il partit d’un carré et lui ajouta des morceaux jusqu’à former un carré plus grand."
+      }
     },
     {
       "t": "mcq",
@@ -421,6 +559,12 @@
           "ar": "طبّق قاعدة حاصل الضرب الصفري بعد كتابة المعادلة وصفر في أحد طرفيها.",
           "es": "Aplica la regla del producto nulo cuando la ecuación tenga cero en un lado.",
           "fr": "Appliquez la règle du produit nul une fois que l’équation a zéro dans un membre."
+        },
+        {
+          "en": "To complete the square in $x²+10x$, halve 10 and square it: add $5² = 25$ to get $(x+5)²$.",
+          "ar": "لإكمال المربّع في $x²+10x$، خذ نصف ١٠ ثم ربّعه: أضف $5² = 25$ فتحصل على $(x+5)²$.",
+          "es": "Para completar el cuadrado en $x²+10x$, toma la mitad de 10 y elévala al cuadrado: suma $5² = 25$ para obtener $(x+5)²$.",
+          "fr": "Pour compléter le carré dans $x²+10x$, prenez la moitié de 10 et élevez-la au carré : ajoutez $5² = 25$ pour obtenir $(x+5)²$."
         }
       ]
     }
@@ -434,6 +578,26 @@
         "ar": "التدرّب على تحليل العبارات التربيعية ذات المعامل الرئيس ١",
         "es": "Práctica de factorización de cuadráticas mónicas",
         "fr": "S’entraîner à factoriser des trinômes unitaires"
+      }
+    },
+    {
+      "title": "تقنية في دقيقة — القانون الذي حفظته في المدرسة كان صورة",
+      "url": "https://www.youtube.com/shorts/ShH9Tz7bn1U",
+      "note": {
+        "en": "Arabic Short by تقنية في دقيقة. The worked example and diagram were created for Understand Math.",
+        "ar": "مقطع عربي من قناة «تقنية في دقيقة». المثال المحلول والرسم من إعداد موقع افهم الرياضيات.",
+        "es": "Video corto en árabe de تقنية في دقيقة. El ejemplo resuelto y el diagrama se crearon para Entiende las Matemáticas.",
+        "fr": "Short en arabe de la chaîne تقنية في دقيقة. L’exemple résolu et le schéma ont été créés pour Comprendre les Mathématiques."
+      }
+    },
+    {
+      "title": "MacTutor: Al-Khwarizmi",
+      "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Al-Khwarizmi/",
+      "note": {
+        "en": "completing the square geometrically",
+        "ar": "إكمال المربع هندسياً",
+        "es": "completar el cuadrado geométricamente",
+        "fr": "compléter le carré géométriquement"
       }
     }
   ],

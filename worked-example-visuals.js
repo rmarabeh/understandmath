@@ -240,6 +240,27 @@ function vSquareCornerExample(b, P) {
   };
 }
 
+/* How much a thrown ball rises or falls each second. Every bar ends 10 m below the one before. */
+function vThrowChanges(P) {
+  const zero = 125, scale = 5.4, width = 52, up = '#0d9488', down = '#e11d48';
+  const left = i => 72 + i * 148, end = v => zero - v * scale;
+  let svg = `<path d="M50 ${zero} H610" stroke="var(--muted)" stroke-width="2"/>`;
+  [15, 5, -5, -15].forEach((change, i, all) => {
+    const x = left(i), y = end(change), color = change > 0 ? up : down;
+    svg += `<g opacity="${vPhase(P, i * .22, i * .22 + .2)}">`;
+    if (i) {
+      const from = end(all[i - 1]), arrow = x - 24;
+      svg += `<path d="M${left(i - 1) + width} ${from} H${arrow + 8}" stroke="var(--muted)" stroke-width="2" stroke-dasharray="4 4"/>
+        <path d="M${arrow} ${from} V${y - 3} m-6 -8 l6 8 l6 -8" fill="none" stroke="var(--predict-ink)" stroke-width="3"/>` +
+        vText(arrow - 9, (from + y) / 2 + (i === 2 ? -5 : 5), '−10', 'var(--predict-ink)', 17, 'end');
+    }
+    svg += `<rect x="${x}" y="${Math.min(zero, y)}" width="${width}" height="${Math.abs(y - zero)}" fill="${color}"/>` +
+      vText(x + width / 2, change > 0 ? y - 8 : y + 21, (change > 0 ? '+' : '−') + Math.abs(change) + ' m', color, 19) +
+      vText(x + width / 2, 258, `${i}–${i + 1} s`, 'var(--ink)', 16) + '</g>';
+  });
+  return { h: 270, svg };
+}
+
 function vDoubledCircleArea() {
   const centers = [{ x: 200, r: 45, label: 'r' }, { x: 420, r: 90, label: '2r' }];
   const quadrants = ['#2563eb', '#0d9488', '#7c3aed', '#b45309'];
