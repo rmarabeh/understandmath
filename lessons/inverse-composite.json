@@ -53,98 +53,68 @@
     {
       "t": "model",
       "title": {
-        "en": "Buying online from abroad",
-        "ar": "الشراء من الخارج عبر الإنترنت",
-        "es": "Comprar en línea en el extranjero",
-        "fr": "Acheter en ligne à l’étranger"
+        "en": "A test mark",
+        "ar": "علامة اختبار",
+        "es": "La nota de un examen",
+        "fr": "Une note de contrôle"
       },
       "text": {
-        "en": "A jacket costs 50 dollars. Step 1 converts dollars to riyals (× 3.64). Step 2 adds 5% tax (× 1.05). Doing one step after the other is a **composite** function. If you only know the final price, you can work back by undoing each step in reverse order: an **inverse** function.",
-        "ar": "سعر سترة ٥٠ دولاراً. الخطوة الأولى تحوّل الدولار إلى ريال (× ٣٫٦٤)، والخطوة الثانية تضيف ضريبة ٥٪ (× ١٫٠٥). تنفيذ خطوة بعد أخرى **دالة مركبة**. وإذا عرفت السعر النهائي فقط، يمكنك الرجوع بإلغاء كل خطوة بترتيب معكوس: وهذه **دالة عكسية**.",
-        "es": "Una chaqueta cuesta 50 dólares. El paso 1 convierte dólares a riyales (× 3.64). El paso 2 añade un 5% de impuesto (× 1.05). Hacer un paso después de otro es una función **compuesta**. Si solo conoces el precio final, puedes volver atrás deshaciendo cada paso en orden inverso: una función **inversa**.",
-        "fr": "Une veste coûte 50 dollars. L’étape 1 convertit les dollars en riyals (× 3.64). L’étape 2 ajoute 5 % de taxe (× 1.05). Faire une étape après l’autre, c’est une fonction **composée**. Si vous ne connaissez que le prix final, vous pouvez revenir en arrière en défaisant chaque étape dans l’ordre inverse : c’est une fonction **réciproque**."
+        "en": "Sara got 6 out of 10 on a test. The teacher wants marks out of 5, which means dividing by 2: Sara’s mark becomes 3. Then the teacher adds 1 bonus mark for every student: her mark becomes 4. The result of the first step went into the second step. Two steps joined like this make a **composite** function.",
+        "ar": "حصلت سارة على ٦ من ١٠ في اختبار. أراد المعلم أن تكون العلامة من ٥، فقسمها على ٢ وصارت ٣. ثم أضاف علامة واحدة لكل طالب، فصارت علامة سارة ٤. لاحظ أن ناتج الخطوة الأولى دخل في الخطوة الثانية. ربط خطوتين بهذا الشكل يسمى **دالة مركبة**.",
+        "es": "Sara sacó 6 de 10 en un examen. Para pasar la nota a una escala de 5, se divide entre 2: la nota de Sara pasa a ser 3. Después se suma 1 punto extra a cada estudiante: su nota pasa a ser 4. El resultado del primer paso entró en el segundo. Dos pasos unidos así forman una función **compuesta**.",
+        "fr": "Sara a obtenu 6 sur 10 à un contrôle. Pour ramener la note sur 5, on divise par 2 : la note de Sara devient 3. Ensuite, on ajoute 1 point bonus à chaque élève : sa note devient 4. Le résultat de la première étape est entré dans la deuxième. Deux étapes reliées ainsi forment une fonction **composée**."
       }
     },
     {
       "t": "visual",
       "kind": "real-world-scene",
+      "flow": true,
       "panels": [
         {
-          "icon": "🧥",
+          "icon": "📝",
           "label": {
-            "en": "Jacket price",
-            "ar": "سعر السترة",
-            "es": "Precio de la chaqueta",
-            "fr": "Prix de la veste"
+            "en": "Mark out of 10",
+            "ar": "العلامة من ١٠",
+            "es": "Nota sobre 10",
+            "fr": "Note sur 10"
           },
-          "value": "50 USD"
+          "value": "6"
         },
         {
-          "icon": "💱",
+          "icon": "✂️",
           "label": {
-            "en": "Convert to riyals",
-            "ar": "حوّل إلى الريال",
-            "es": "Convertir a riyales",
-            "fr": "Convertir en riyals"
+            "en": "Make it out of 5",
+            "ar": "نحوّلها إلى ٥",
+            "es": "Pasar a 5",
+            "fr": "Ramener sur 5"
           },
-          "value": "×3.64"
+          "value": "6 ÷ 2 = 3"
         },
         {
-          "icon": "🧾",
+          "icon": "⭐",
           "label": {
-            "en": "Add tax",
-            "ar": "أضف الضريبة",
-            "es": "Añadir el impuesto",
-            "fr": "Ajouter la taxe"
+            "en": "Add the bonus",
+            "ar": "نضيف علامة",
+            "es": "Sumar el extra",
+            "fr": "Point bonus"
           },
-          "value": "×1.05"
+          "value": "3 + 1 = 4"
         }
       ],
       "caption": {
-        "en": "Jacket price (50 USD), Convert to riyals (×3.64), Add tax (×1.05).",
-        "ar": "سعر السترة (50 USD)، حوّل إلى الريال (×3.64)، أضف الضريبة (×1.05).",
-        "es": "Precio de la chaqueta (50 USD), Convertir a riyales (×3.64), Añadir el impuesto (×1.05).",
-        "fr": "Prix de la veste (50 USD), convertir en riyals (×3.64), ajouter la taxe (×1.05)."
+        "en": "The 3 from the first step is the start of the second step.",
+        "ar": "العدد ٣ هو ناتج الخطوة الأولى وبداية الخطوة الثانية.",
+        "es": "El 3 que da el primer paso es el inicio del segundo.",
+        "fr": "Le 3 obtenu à la première étape est le départ de la deuxième."
       }
     },
     {
-      "t": "visual",
-      "kind": "chart",
-      "max": 200,
-      "items": [
-        {
-          "label": {
-            "en": "50 dollars",
-            "ar": "٥٠ دولاراً",
-            "es": "50 dólares",
-            "fr": "50 dollars"
-          },
-          "value": 50
-        },
-        {
-          "label": {
-            "en": "× 3.64 → riyals",
-            "ar": "× ٣٫٦٤ ← ريال",
-            "es": "× 3.64 → riyales",
-            "fr": "× 3.64 → riyals"
-          },
-          "value": 182
-        },
-        {
-          "label": {
-            "en": "× 1.05 → with tax",
-            "ar": "× ١٫٠٥ ← مع الضريبة",
-            "es": "× 1.05 → total",
-            "fr": "× 1.05 → avec taxe"
-          },
-          "value": 191.1
-        }
-      ],
-      "caption": {
-        "en": "Forward: two steps. Backward: undo them in the opposite order.",
-        "ar": "إلى الأمام: خطوتان. وإلى الخلف: نلغيهما بالترتيب المعاكس.",
-        "es": "Hacia delante: dos pasos. Hacia atrás: deshazlos en el orden contrario.",
-        "fr": "À l’aller : deux étapes. Au retour : on les défait dans l’ordre inverse."
+      "t": "p",
+      "text": {
+        "en": "Now go backwards. Sara’s final mark is 4. What did she get on the test? Start with the last step: take away the bonus mark, $4 − 1 = 3$. Then multiply by 2, $3 × 2 = 6$. The function that takes us from the result back to the start is the **inverse** function.",
+        "ar": "والآن نرجع إلى الخلف. علامة سارة النهائية ٤، فكم كانت علامتها في الاختبار؟ نبدأ بالخطوة الأخيرة: نطرح العلامة المضافة، $4 − 1 = 3$. ثم نضرب في ٢، $3 × 2 = 6$. الدالة التي ترجعنا من الناتج إلى البداية تسمى **الدالة العكسية**.",
+        "es": "Ahora vamos hacia atrás. La nota final de Sara es 4. ¿Cuánto sacó en el examen? Empieza por el último paso: quita el punto extra, $4 − 1 = 3$. Luego multiplica por 2, $3 × 2 = 6$. La función que nos lleva del resultado al inicio es la función **inversa**.",
+        "fr": "Revenons maintenant en arrière. La note finale de Sara est 4. Combien avait-elle au contrôle ? Commencez par la dernière étape : retirez le point bonus, $4 − 1 = 3$. Multipliez ensuite par 2, $3 × 2 = 6$. La fonction qui ramène du résultat au départ est la fonction **réciproque**."
       }
     },
     {
@@ -167,12 +137,6 @@
           "ar": "الخطوة ٢",
           "es": "Paso 2",
           "fr": "Étape 2"
-        },
-        {
-          "en": "Result",
-          "ar": "الناتج",
-          "es": "Resultado",
-          "fr": "Résultat"
         }
       ],
       "rows": [
@@ -183,9 +147,8 @@
             "es": "hacia delante",
             "fr": "aller"
           },
-          "50 × 3.64 = 182",
-          "182 × 1.05 = 191.10",
-          "191.10"
+          "6 ÷ 2 = 3",
+          "3 + 1 = 4"
         ],
         [
           {
@@ -194,16 +157,15 @@
             "es": "hacia atrás",
             "fr": "retour"
           },
-          "191.10 ÷ 1.05 = 182",
-          "182 ÷ 3.64 = 50",
-          "50"
+          "4 − 1 = 3",
+          "3 × 2 = 6"
         ]
       ],
       "caption": {
-        "en": "To undo, reverse both the order and the operations.",
-        "ar": "للإلغاء نعكس الترتيب والعمليات معاً.",
-        "es": "Para deshacer, invierte tanto el orden como las operaciones.",
-        "fr": "Pour défaire, inversez à la fois l’ordre et les opérations."
+        "en": "Going back, we start with the last step and do the opposite: subtract instead of add, multiply instead of divide.",
+        "ar": "عند الرجوع نبدأ بالخطوة الأخيرة ونعمل العكس: نطرح بدل الجمع، ونضرب بدل القسمة.",
+        "es": "Al volver, empezamos por el último paso y hacemos lo contrario: restar en vez de sumar, multiplicar en vez de dividir.",
+        "fr": "Au retour, on commence par la dernière étape et on fait le contraire : soustraire au lieu d’ajouter, multiplier au lieu de diviser."
       }
     },
     {
@@ -218,19 +180,89 @@
     {
       "t": "h",
       "text": {
-        "en": "Steps in a recipe",
-        "ar": "خطوات في وصفة",
-        "es": "Pasos de una receta",
-        "fr": "Les étapes d’une recette"
+        "en": "Second example: a jacket from abroad",
+        "ar": "مثال ثانٍ: شراء سترة من الخارج",
+        "es": "Segundo ejemplo: una chaqueta del extranjero",
+        "fr": "Deuxième exemple : une veste achetée à l’étranger"
       }
     },
     {
       "t": "p",
       "text": {
-        "en": "To convert a price in dollars to riyals and then add tax, you apply one rule after another: that is a **composite** function. To get back from the final price to the original, you undo each step in reverse order: remove the tax, then convert back. That is the **inverse**.",
-        "ar": "لتحويل سعر بالدولار إلى ريال ثم إضافة الضريبة، تطبّق قاعدة بعد أخرى: هذه **دالة مركبة**. وللعودة من السعر النهائي إلى الأصلي تعكس كل خطوة بترتيب معكوس: تحذف الضريبة ثم تحوّل العملة رجوعاً. وهذه هي **الدالة العكسية**.",
-        "es": "Para convertir un precio de dólares a riyales y luego añadir el impuesto, aplicas una regla tras otra: eso es una función **compuesta**. Para volver del precio final al original, deshaces cada paso en orden inverso: quitas el impuesto y luego conviertes de vuelta. Eso es la **inversa**.",
-        "fr": "Pour convertir un prix en dollars en riyals puis ajouter la taxe, on applique une règle après l’autre : c’est une fonction **composée**. Pour revenir du prix final au prix de départ, on défait chaque étape dans l’ordre inverse : retirer la taxe, puis reconvertir. C’est la **réciproque**."
+        "en": "A jacket costs 50 dollars in an online shop. How much will you pay in riyals? First change the dollars to riyals. Each dollar is 3.64 riyals, so $50 × 3.64 = 182$ riyals. Then add 5% tax. Adding 5% is the same as multiplying by 1.05, so $182 × 1.05 = 191.10$ riyals.",
+        "ar": "ثمن سترة في متجر على الإنترنت ٥٠ دولاراً. كم ستدفع بالريال؟ أولاً نحوّل الدولارات إلى ريالات. كل دولار يساوي ٣٫٦٤ ريال، إذن $50 × 3.64 = 182$ ريالاً. ثم نضيف ضريبة ٥٪. إضافة ٥٪ تعني الضرب في ١٫٠٥، إذن $182 × 1.05 = 191.10$ ريالاً.",
+        "es": "Una chaqueta cuesta 50 dólares en una tienda en línea. ¿Cuánto pagarás en riyales? Primero cambia los dólares a riyales. Cada dólar son 3.64 riyales, así que $50 × 3.64 = 182$ riyales. Después añade un 5% de impuesto. Añadir un 5% es lo mismo que multiplicar por 1.05, así que $182 × 1.05 = 191.10$ riyales.",
+        "fr": "Une veste coûte 50 dollars dans une boutique en ligne. Combien paierez-vous en riyals ? Convertissez d’abord les dollars en riyals. Un dollar vaut 3.64 riyals, donc $50 × 3.64 = 182$ riyals. Ajoutez ensuite 5 % de taxe. Ajouter 5 %, c’est multiplier par 1.05, donc $182 × 1.05 = 191.10$ riyals."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "real-world-scene",
+      "flow": true,
+      "panels": [
+        {
+          "icon": "🧥",
+          "label": {
+            "en": "Price in dollars",
+            "ar": "الثمن بالدولار",
+            "es": "Precio en dólares",
+            "fr": "Prix en dollars"
+          },
+          "value": "50"
+        },
+        {
+          "icon": "💱",
+          "label": {
+            "en": "Change to riyals",
+            "ar": "نحوّله إلى ريال",
+            "es": "Cambiar a riyales",
+            "fr": "En riyals"
+          },
+          "value": "× 3.64 = 182"
+        },
+        {
+          "icon": "🧾",
+          "label": {
+            "en": "Add the tax",
+            "ar": "نضيف الضريبة",
+            "es": "Añadir el impuesto",
+            "fr": "Ajouter la taxe"
+          },
+          "value": "× 1.05 = 191.10"
+        }
+      ],
+      "caption": {
+        "en": "First the currency, then the tax.",
+        "ar": "العملة أولاً، ثم الضريبة.",
+        "es": "Primero la moneda, luego el impuesto.",
+        "fr": "D’abord la monnaie, ensuite la taxe."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Suppose you only know that you paid 191.10 riyals. What was the price in dollars? The tax was added last, so remove it first: divide by 1.05, $191.10 ÷ 1.05 = 182$ riyals. Then change the riyals back to dollars: divide by 3.64, $182 ÷ 3.64 = 50$ dollars.",
+        "ar": "لنفترض أنك تعرف فقط أنك دفعت ١٩١٫١٠ ريالاً. كم كان الثمن بالدولار؟ أُضيفت الضريبة في الآخر، فنزيلها أولاً: نقسم على ١٫٠٥، $191.10 ÷ 1.05 = 182$ ريالاً. ثم نحوّل الريالات إلى دولارات: نقسم على ٣٫٦٤، $182 ÷ 3.64 = 50$ دولاراً.",
+        "es": "Supón que solo sabes que pagaste 191.10 riyales. ¿Cuál era el precio en dólares? El impuesto se añadió al final, así que quítalo primero: divide entre 1.05, $191.10 ÷ 1.05 = 182$ riyales. Luego cambia los riyales a dólares: divide entre 3.64, $182 ÷ 3.64 = 50$ dólares.",
+        "fr": "Supposons que vous sachiez seulement que vous avez payé 191.10 riyals. Quel était le prix en dollars ? La taxe a été ajoutée en dernier, donc retirez-la d’abord : divisez par 1.05, $191.10 ÷ 1.05 = 182$ riyals. Reconvertissez ensuite les riyals en dollars : divisez par 3.64, $182 ÷ 3.64 = 50$ dollars."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "From steps to symbols",
+        "ar": "من الخطوات إلى الرموز",
+        "es": "De los pasos a los símbolos",
+        "fr": "Des étapes aux symboles"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Write Sara’s two steps as functions. The first divides by 2: $g(x) = [[x|2]]$. The second adds 1: $f(x) = x + 1$. For her mark, $g(6) = 3$ and then $f(3) = 4$. We write both steps together as $f(g(6)) = 4$. Read it from the inside out: $g$ first, then $f$.",
+        "ar": "لنكتب خطوتي علامة سارة على شكل دالتين. الأولى تقسم على ٢: $g(x) = [[x|2]]$. والثانية تضيف ١: $f(x) = x + 1$. لعلامة سارة $g(6) = 3$ ثم $f(3) = 4$. ونكتب الخطوتين معاً هكذا: $f(g(6)) = 4$. نقرؤها من الداخل إلى الخارج: $g$ أولاً ثم $f$.",
+        "es": "Escribe los dos pasos de la nota de Sara como funciones. El primero divide entre 2: $g(x) = [[x|2]]$. El segundo suma 1: $f(x) = x + 1$. Para su nota, $g(6) = 3$ y luego $f(3) = 4$. Escribimos los dos pasos juntos así: $f(g(6)) = 4$. Se lee de dentro hacia fuera: primero $g$, luego $f$.",
+        "fr": "Écrivons les deux étapes de la note de Sara sous forme de fonctions. La première divise par 2 : $g(x) = [[x|2]]$. La deuxième ajoute 1 : $f(x) = x + 1$. Pour sa note, $g(6) = 3$, puis $f(3) = 4$. On écrit les deux étapes ensemble ainsi : $f(g(6)) = 4$. On lit de l’intérieur vers l’extérieur : d’abord $g$, puis $f$."
       }
     },
     {
