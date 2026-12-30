@@ -17,10 +17,16 @@
     "fr": "Équations aux dérivées partielles"
   },
   "definition": {
-    "en": "A **partial differential equation (PDE)** relates a function of two or more independent variables to its partial derivatives. A partial derivative measures change in one input while holding the other inputs fixed.",
-    "ar": "تربط **المعادلة التفاضلية الجزئية** دالةً لمتغيّرين مستقلّين أو أكثر بمشتقّاتها الجزئية. وتقيس المشتقة الجزئية التغيّر في مدخل واحد مع تثبيت المدخلات الأخرى.",
-    "es": "Una **ecuación en derivadas parciales (EDP)** relaciona una función de dos o más variables independientes con sus derivadas parciales. Una derivada parcial mide el cambio respecto a una entrada mientras las demás se mantienen fijas.",
-    "fr": "Une **équation aux dérivées partielles (EDP)** relie une fonction de deux variables indépendantes ou plus à ses dérivées partielles. Une dérivée partielle mesure la variation par rapport à une entrée quand les autres restent fixes."
+    "en": "A **partial differential equation** describes a quantity that depends on two or more things at once, such as heat that depends on place and on time. It links the changes in each one. A partial derivative measures one change while the others stay fixed.",
+    "ar": "**المعادلة التفاضلية الجزئية** تصف مقداراً يعتمد على شيئين أو أكثر معاً، مثل الحرارة التي تعتمد على المكان وعلى الزمن. وهي تربط بين تغيّراته بالنسبة إلى كل منها. والمشتقة الجزئية تقيس تغيّراً واحداً مع تثبيت الباقي.",
+    "es": "Una **ecuación en derivadas parciales** describe una cantidad que depende de dos o más cosas a la vez, como el calor, que depende del lugar y del tiempo. Relaciona los cambios respecto a cada una. Una derivada parcial mide un cambio mientras lo demás queda fijo.",
+    "fr": "Une **équation aux dérivées partielles** décrit une quantité qui dépend de deux choses ou plus à la fois, comme la chaleur, qui dépend du lieu et du temps. Elle relie les variations selon chacune. Une dérivée partielle mesure une variation, les autres restant fixes."
+  },
+  "definitionNote": {
+    "en": "Each row is the same rod at a later time. The heat in the middle spreads out along $x$ as $t$ grows.",
+    "ar": "كل صف هو القضيب نفسه في وقت لاحق. تنتشر الحرارة من الوسط على طول $x$ كلما زاد $t$.",
+    "es": "Cada fila es la misma varilla en un momento posterior. El calor del centro se reparte a lo largo de $x$ cuando $t$ crece.",
+    "fr": "Chaque ligne est la même tige à un moment plus tardif. La chaleur du milieu se répand le long de $x$ quand $t$ augmente."
   },
   "question": {
     "en": "How does heat at one position depend on what is happening nearby?",
@@ -52,19 +58,56 @@
     {
       "t": "h",
       "text": {
-        "en": "Start with the independent variables",
-        "ar": "ابدأ بالمتغيّرات المستقلّة",
-        "es": "Empieza por las variables independientes",
-        "fr": "Commencer par les variables indépendantes"
+        "en": "A warm rod with cold ends",
+        "ar": "قضيب دافئ طرفاه باردان",
+        "es": "Una varilla caliente con extremos fríos",
+        "fr": "Une tige chaude aux bouts froids"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Where and when?",
+        "ar": "أين ومتى؟",
+        "es": "¿Dónde y cuándo?",
+        "fr": "Où et quand ?"
+      },
+      "text": {
+        "en": "A metal rod is warm in the middle and its two ends are kept cold. How warm is it? That depends on **where** you touch it and **when**. Move the time slider and see how the hump of heat gets lower.",
+        "ar": "قضيب معدني وسطه دافئ وطرفاه باردان دائماً. كم حرارته؟ هذا يعتمد على **أين** تلمسه و**متى**. حرّك مؤشر الزمن وانظر كيف تنخفض قمة الحرارة.",
+        "es": "Una varilla metálica está caliente en el centro y sus extremos se mantienen fríos. ¿Qué temperatura tiene? Depende de **dónde** la toques y de **cuándo**. Mueve el control del tiempo y mira cómo baja la joroba de calor.",
+        "fr": "Une tige de métal est chaude au milieu et ses deux bouts restent froids. Quelle est sa température ? Cela dépend de **l’endroit** où on la touche et du **moment**. Déplacez le curseur du temps et regardez la bosse de chaleur s’abaisser."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "heatRod"
+    },
+    {
+      "t": "why",
+      "text": {
+        "en": "The heat equation is $u_t=κu_{xx}$ with $κ>0$. In words: a place that is warmer than the average of its neighbours cools down, and a place that is colder warms up. At the top of the hump, both sides are cooler, so the top falls.",
+        "ar": "معادلة الحرارة هي $u_t=κu_{xx}$ حيث $κ>0$. وبالكلمات: الموضع الأدفأ من متوسط جيرانه يبرد، والأبرد منه يدفأ. وعند قمة الحرارة يكون الجانبان أبرد، فتنخفض القمة.",
+        "es": "La ecuación del calor es $u_t=κu_{xx}$ con $κ>0$. En palabras: un lugar más caliente que el promedio de sus vecinos se enfría, y uno más frío se calienta. En lo alto de la joroba los dos lados están más fríos, así que baja.",
+        "fr": "L’équation de la chaleur est $u_t=κu_{xx}$ avec $κ>0$. En mots : un endroit plus chaud que la moyenne de ses voisins refroidit, et un endroit plus froid se réchauffe. Au sommet de la bosse, les deux côtés sont plus froids, donc le sommet descend."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "One thing changing, or two?",
+        "ar": "يتغيّر شيء واحد أم شيئان؟",
+        "es": "¿Cambia una cosa o dos?",
+        "fr": "Une seule variable ou deux ?"
       }
     },
     {
       "t": "def",
       "text": {
-        "en": "A temperature reading at a single point can be a function $T(t)$ of time alone. Its derivative is ordinary. For an entire rod, $u(x,t)$ assigns a temperature to each position at each time. The notation $∂u/∂t$ means change in time at a fixed position, and $∂u/∂x$ means change along the rod at a fixed time.",
-        "ar": "يمكن تمثيل قراءة الحرارة في نقطة واحدة بدالة $T(t)$ للزمن وحده، ومشتقتها عادية. أما $u(x,t)$ فتعطي حرارة كل موضع من القضيب في كل لحظة. الرمز $∂u/∂t$ يعني التغيّر عبر الزمن عند موضع ثابت، و$∂u/∂x$ يعني التغيّر على طول القضيب عند زمن ثابت.",
-        "es": "La temperatura en un solo punto puede ser una función $T(t)$ solo del tiempo. Su derivada es ordinaria. En una barra entera, $u(x,t)$ asigna una temperatura a cada posición en cada instante. La notación $∂u/∂t$ significa el cambio en el tiempo en una posición fija, y $∂u/∂x$, el cambio a lo largo de la barra en un instante fijo.",
-        "fr": "Un relevé de température en un seul point peut être une fonction $T(t)$ du temps seul. Sa dérivée est ordinaire. Pour une barre entière, $u(x,t)$ associe une température à chaque position et à chaque instant. La notation $∂u/∂t$ désigne la variation dans le temps à une position fixe, et $∂u/∂x$ la variation le long de la barre à un instant fixe."
+        "en": "For one point, the temperature $T(t)$ depends only on time, so an ordinary derivative is enough. For the whole rod, $u(x,t)$ depends on the place $x$ and the time $t$. Then $∂u/∂t$ is the change over time while you stay at one place, and $∂u/∂x$ is the change along the rod at one moment.",
+        "ar": "عند نقطة واحدة تعتمد الحرارة $T(t)$ على الزمن فقط، فتكفي المشتقة العادية. أما للقضيب كله فتعتمد $u(x,t)$ على المكان $x$ والزمن $t$. وعندها $∂u/∂t$ هي التغيّر مع الزمن وأنت ثابت في مكان واحد، و$∂u/∂x$ هي التغيّر على طول القضيب في لحظة واحدة.",
+        "es": "En un solo punto, la temperatura $T(t)$ depende solo del tiempo y basta una derivada ordinaria. En toda la varilla, $u(x,t)$ depende del lugar $x$ y del tiempo $t$. Entonces $∂u/∂t$ es el cambio con el tiempo sin moverse de un lugar, y $∂u/∂x$ es el cambio a lo largo de la varilla en un instante.",
+        "fr": "En un seul point, la température $T(t)$ ne dépend que du temps : une dérivée ordinaire suffit. Pour toute la tige, $u(x,t)$ dépend du lieu $x$ et du temps $t$. Alors $∂u/∂t$ est la variation dans le temps en restant au même endroit, et $∂u/∂x$ la variation le long de la tige à un instant donné."
       }
     },
     {
@@ -121,34 +164,6 @@
           }
         ]
       ]
-    },
-    {
-      "t": "model",
-      "title": {
-        "en": "A warm rod with cold ends",
-        "ar": "قضيب دافئ وطرفاه باردان",
-        "es": "Una barra caliente con extremos fríos",
-        "fr": "Une barre chaude aux extrémités froides"
-      },
-      "text": {
-        "en": "A rod extends from $x=0$ to $x=1$. Its ends are held at temperature zero relative to a reference. It starts warmest in the middle. Move the time and position sliders to compare its temperature profiles.",
-        "ar": "يمتد قضيب من $x=0$ إلى $x=1$. يُثبَّت طرفاه عند درجة صفر بالنسبة إلى قيمة مرجعية. يكون منتصفه الأدفأ في البداية. حرّك مؤشّري الزمن والموضع وقارن منحنيات الحرارة.",
-        "es": "Una barra va de $x=0$ a $x=1$. Sus extremos se mantienen a temperatura cero respecto a una referencia. Al empezar, su punto más caliente está en el centro. Mueve los controles de tiempo y posición para comparar sus perfiles de temperatura.",
-        "fr": "Une barre va de $x=0$ à $x=1$. Ses extrémités sont maintenues à la température zéro par rapport à une référence. Au départ, elle est la plus chaude au milieu. Déplacez les curseurs de temps et de position pour comparer ses profils de température."
-      }
-    },
-    {
-      "t": "widget",
-      "w": "heatRod"
-    },
-    {
-      "t": "why",
-      "text": {
-        "en": "In the one-dimensional heat equation, $u_t=κu_{xx}$ with $κ>0$. The second spatial derivative $u_{xx}$ measures how the spatial slope changes. At the top of a concave-down temperature hump, $u_{xx}$ is negative, so the temperature there falls.",
-        "ar": "في معادلة الحرارة أحادية البعد، $u_t=κu_{xx}$ حيث $κ>0$. تقيس المشتقة المكانية الثانية $u_{xx}$ كيف يتغيّر الميل على طول القضيب. وعند قمة منحنى مقعّر إلى الأسفل تكون $u_{xx}$ سالبة، فتنخفض الحرارة هناك.",
-        "es": "En la ecuación del calor en una dimensión, $u_t=κu_{xx}$ con $κ>0$. La segunda derivada espacial $u_{xx}$ mide cómo cambia la pendiente espacial. En lo alto de una joroba de temperatura cóncava hacia abajo, $u_{xx}$ es negativa, así que la temperatura baja allí.",
-        "fr": "Dans l’équation de la chaleur à une dimension, $u_t=κu_{xx}$ avec $κ>0$. La dérivée seconde en espace $u_{xx}$ mesure comment change la pente le long de la barre. Au sommet d’une bosse de température concave, $u_{xx}$ est négative, donc la température y baisse."
-      }
     },
     {
       "t": "example",

@@ -483,9 +483,15 @@
     }
   ],
   "definition": {
-    "en": "Newton’s method estimates a root by drawing a tangent at the current guess and using where it crosses the horizontal axis as the next guess.",
-    "ar": "طريقة نيوتن تقرّب الجذر برسم المماس عند التخمين الحالي واستخدام نقطة قطعه للمحور الأفقي لتحديد التخمين التالي.",
-    "es": "El método de Newton estima una raíz trazando una tangente en la aproximación actual y usando el punto donde corta el eje horizontal como siguiente aproximación.",
-    "fr": "La méthode de Newton estime une racine en traçant la tangente à l’estimation actuelle et en prenant comme estimation suivante le point où elle coupe l’axe horizontal."
+    "en": "Newton’s method finds where a curve crosses zero. At the current guess, draw the tangent, the straight line that follows the curve there. Where the tangent meets the axis is the next guess.",
+    "ar": "طريقة نيوتن تجد أين يقطع المنحنى الصفر. عند التخمين الحالي نرسم المماس، وهو المستقيم الذي يساير المنحنى هناك. ونقطة التقاء المماس بالمحور هي التخمين التالي.",
+    "es": "El método de Newton halla dónde una curva cruza el cero. En la estimación actual se traza la tangente, la recta que sigue a la curva allí. Donde la tangente corta el eje está la siguiente estimación.",
+    "fr": "La méthode de Newton trouve où une courbe passe par zéro. À l’estimation actuelle, on trace la tangente, la droite qui suit la courbe à cet endroit. Là où elle coupe l’axe se trouve l’estimation suivante."
+  },
+  "definitionNote": {
+    "en": "Start at $x_0$, go up to the curve, and slide down the red line to $x_1$. Do it again to reach $x_2$, which is close to the root.",
+    "ar": "ابدأ من $x_0$، واصعد إلى المنحنى، ثم انزل على الخط الأحمر إلى $x_1$. كرّر ذلك لتصل إلى $x_2$، وهو قريب من الجذر.",
+    "es": "Empieza en $x_0$, sube hasta la curva y baja por la línea roja hasta $x_1$. Repite para llegar a $x_2$, cerca de la raíz.",
+    "fr": "Partez de $x_0$, montez jusqu’à la courbe, puis descendez la ligne rouge jusqu’à $x_1$. Recommencez pour atteindre $x_2$, proche de la racine."
   }
 }

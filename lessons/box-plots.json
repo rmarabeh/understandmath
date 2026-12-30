@@ -42,10 +42,10 @@
     {
       "t": "p",
       "text": {
-        "en": "Sort 20 pupils by height and divide the ordered list into four groups of five. Mark each boundary halfway between the two heights on either side.",
-        "ar": "رتّب ٢٠ طالباً حسب الطول وقسّم القائمة المرتّبة إلى أربع مجموعات من خمسة. ضع كل حدّ في منتصف الطولين على جانبيه.",
-        "es": "Ordena 20 estudiantes por estatura y divide la lista ordenada en cuatro grupos de cinco. Marca cada frontera a medio camino entre las dos estaturas que tiene a los lados.",
-        "fr": "Classez 20 élèves par taille et partagez la liste ordonnée en quatre groupes de cinq. Marquez chaque limite à mi-chemin entre les deux tailles voisines."
+        "en": "Line up 20 pupils from shortest to tallest. Split the line into four groups of 5. The three places where we split are the quartiles.",
+        "ar": "رتّب ٢٠ طالباً من الأقصر إلى الأطول. قسّم الصف إلى أربع مجموعات في كل منها ٥. والمواضع الثلاثة التي قسمنا عندها هي الرُّبيعات.",
+        "es": "Ordena a 20 alumnos del más bajo al más alto. Divide la fila en cuatro grupos de 5. Los tres lugares de corte son los cuartiles.",
+        "fr": "Alignez 20 élèves du plus petit au plus grand. Partagez la rangée en quatre groupes de 5. Les trois endroits où l’on coupe sont les quartiles."
       }
     },
     {
@@ -55,10 +55,10 @@
     {
       "t": "why",
       "text": {
-        "en": "The box spans the two middle groups. Its width measures their spread in centimetres, while the count inside each of the four groups stays five.",
-        "ar": "يغطي الصندوق المجموعتين الوسطيتين. يقيس عرضه مدى تشتّت أطوالهما بالسنتيمترات، بينما يبقى عدد الطلاب في كل مجموعة خمسة.",
-        "es": "La caja abarca los dos grupos centrales. Su ancho mide su dispersión en centímetros, mientras que cada uno de los cuatro grupos sigue teniendo cinco.",
-        "fr": "La boîte couvre les deux groupes du milieu. Sa largeur mesure leur dispersion en centimètres, tandis que chacun des quatre groupes compte toujours cinq élèves."
+        "en": "The box covers the two middle groups, so it holds the middle half: 10 of the 20 pupils. Each group always has 5 pupils. A wide part does not mean more pupils: it means their heights are more spread out.",
+        "ar": "يغطي الصندوق المجموعتين الوسطيين، أي النصف الأوسط: ١٠ من ٢٠ طالباً. في كل مجموعة ٥ طلاب دائماً. والجزء العريض لا يعني طلاباً أكثر، بل يعني أن أطوالهم أكثر تباعداً.",
+        "es": "La caja cubre los dos grupos del centro, es decir, la mitad central: 10 de los 20 alumnos. Cada grupo tiene siempre 5. Una parte ancha no significa más alumnos, sino alturas más dispersas.",
+        "fr": "La boîte couvre les deux groupes du milieu, donc la moitié centrale : 10 élèves sur 20. Chaque groupe a toujours 5 élèves. Une partie large ne veut pas dire plus d’élèves, mais des tailles plus dispersées."
       }
     },
     {
@@ -88,53 +88,53 @@
         "fr": "Comparer des temps de trajet"
       },
       "text": {
-        "en": "Two bus routes can have the same median travel time and different spreads. Box plots show both.",
-        "ar": "قد يكون لخطّي حافلة وسيط زمن الرحلة نفسه وتشتّت مختلف. يبيّن مخطّط الصندوق الأمرين.",
-        "es": "Dos rutas de autobús pueden tener la misma mediana del tiempo de viaje y dispersiones distintas. Los diagramas de caja muestran ambas cosas.",
-        "fr": "Deux lignes de bus peuvent avoir le même temps de trajet médian et des dispersions différentes. Les boîtes à moustaches montrent les deux."
+        "en": "Two bus routes take about the same time on a typical day. But on route B some trips are much shorter and others much longer. Which bus is easier to plan for? Compare the two boxes: the narrower one is more predictable.",
+        "ar": "مسارا حافلات يستغرقان الزمن نفسه تقريباً في اليوم المعتاد. لكن في المسار ب رحلات أقصر بكثير وأخرى أطول بكثير. أي المسارين يسهل التخطيط له؟ قارن الصندوقين: الأضيق يمكن توقّعه أكثر.",
+        "es": "Dos líneas de autobús tardan casi lo mismo en un día normal. Pero en la línea B hay viajes mucho más cortos y otros mucho más largos. ¿Con cuál es más fácil planificar? Compara las dos cajas: la más estrecha es más predecible.",
+        "fr": "Deux lignes de bus mettent à peu près le même temps un jour ordinaire. Mais sur la ligne B, certains trajets sont bien plus courts et d’autres bien plus longs. Pour laquelle est-il plus facile de s’organiser ? Comparez les deux boîtes : la plus étroite est plus prévisible."
       }
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "📖",
-          "label": {
-            "en": "Eight reading times",
-            "ar": "ثماني مدد للقراءة",
-            "es": "Ocho tiempos de lectura",
-            "fr": "Huit temps de lecture"
-          },
-          "value": ""
-        },
-        {
-          "icon": "📋",
-          "label": {
-            "en": "Sort from short to long",
-            "ar": "رتّب من الأقصر إلى الأطول",
-            "es": "Ordena de menor a mayor",
-            "fr": "Classer du plus court au plus long"
-          },
-          "value": "2 … 24 min"
-        },
-        {
-          "icon": "▭",
-          "label": {
-            "en": "Box spans the quartiles",
-            "ar": "يمتد الصندوق بين الربيعين",
-            "es": "La caja abarca los cuartiles",
-            "fr": "La boîte relie les quartiles"
-          },
-          "value": "5 … 13 min"
-        }
-      ],
+      "kind": "box-plot",
       "caption": {
-        "en": "Eight reading times, Sort from short to long (2 … 24 min), Box spans the quartiles (5 … 13 min).",
-        "ar": "ثماني مدد للقراءة، رتّب من الأقصر إلى الأطول (2 … 24 min)، يمتد الصندوق بين الربيعين (5 … 13 min).",
-        "es": "Ocho tiempos de lectura, Ordena de menor a mayor (2 … 24 min), La caja abarca los cuartiles (5 … 13 min).",
-        "fr": "Huit temps de lecture, classer du plus court au plus long (2 … 24 min), la boîte relie les quartiles (5 … 13 min)."
-      }
+        "en": "On the same time scale, B’s box spans 12 minutes, twice A’s 6 minutes. The whiskers and medians are illustrative.",
+        "ar": "على مقياس الزمن نفسه، يمتد صندوق المسار ب على ١٢ دقيقة، أي ضعف صندوق المسار أ الذي يمتد على ٦ دقائق. الوسيط والطرفان قيم توضيحية.",
+        "es": "En la misma escala de tiempo, la caja de B abarca 12 minutos, el doble de los 6 de A. Los bigotes y las medianas son ilustrativos.",
+        "fr": "Sur la même échelle de temps, la boîte de B couvre 12 minutes, deux fois les 6 minutes de A. Les moustaches et les médianes sont données à titre d’illustration."
+      },
+      "series": [
+        {
+          "label": {
+            "en": "Route A",
+            "ar": "المسار أ",
+            "es": "Ruta A",
+            "fr": "Ligne A"
+          },
+          "values": [
+            7,
+            12,
+            15,
+            18,
+            25
+          ]
+        },
+        {
+          "label": {
+            "en": "Route B",
+            "ar": "المسار ب",
+            "es": "Ruta B",
+            "fr": "Ligne B"
+          },
+          "values": [
+            5,
+            10,
+            16,
+            22,
+            28
+          ]
+        }
+      ]
     },
     {
       "t": "example",
@@ -179,11 +179,12 @@
     {
       "t": "why",
       "text": {
-        "en": "If 24 becomes 30, the upper whisker grows while the middle half keeps the same spread. Some box plots use a different whisker convention and show outliers as separate dots.",
-        "ar": "إذا أصبحت ٢٤ تساوي ٣٠، يطول الشارب الأعلى بينما يبقى تشتت النصف الأوسط كما هو. تستخدم بعض مخططات الصندوق قاعدة مختلفة للشوارب وتمثّل القيم المتطرفة بنقاط منفصلة.",
-        "es": "Si 24 pasa a ser 30, el bigote superior crece mientras la mitad central mantiene la misma dispersión. Algunos diagramas de caja usan otra convención para los bigotes y muestran los valores atípicos como puntos separados.",
-        "fr": "Si 24 devient 30, la moustache supérieure s’allonge tandis que la moitié centrale garde la même dispersion. Certaines boîtes à moustaches suivent une autre convention et montrent les valeurs aberrantes par des points séparés."
-      }
+        "en": "Change the longest time from 24 to 30. Only the right whisker gets longer. The box stays the same, because the middle half has not changed. Some box plots show such far values as separate dots.",
+        "ar": "غيّر أطول زمن من ٢٤ إلى ٣٠. يطول الخط الأيمن فقط، ويبقى الصندوق كما هو لأن النصف الأوسط لم يتغيّر. وفي بعض المخططات تظهر القيم البعيدة نقاطاً منفصلة.",
+        "es": "Cambia el tiempo más largo de 24 a 30. Solo se alarga el bigote derecho. La caja no cambia, porque la mitad central es la misma. Algunos diagramas muestran esos valores lejanos como puntos aparte.",
+        "fr": "Changez la durée la plus longue de 24 à 30. Seule la moustache droite s’allonge. La boîte ne change pas, car la moitié centrale est la même. Certains diagrammes montrent ces valeurs éloignées par des points séparés."
+      },
+      "ofExample": true
     },
     {
       "t": "why",
@@ -217,48 +218,6 @@
         }
       ],
       "stepDiagram": true
-    },
-    {
-      "t": "visual",
-      "kind": "box-plot",
-      "caption": {
-        "en": "On the same time scale, B’s box spans 12 minutes, twice A’s 6 minutes. The whiskers and medians are illustrative.",
-        "ar": "على مقياس الزمن نفسه، يمتد صندوق المسار ب على ١٢ دقيقة، أي ضعف صندوق المسار أ الذي يمتد على ٦ دقائق. الوسيط والطرفان قيم توضيحية.",
-        "es": "En la misma escala de tiempo, la caja de B abarca 12 minutos, el doble de los 6 de A. Los bigotes y las medianas son ilustrativos.",
-        "fr": "Sur la même échelle de temps, la boîte de B couvre 12 minutes, deux fois les 6 minutes de A. Les moustaches et les médianes sont données à titre d’illustration."
-      },
-      "series": [
-        {
-          "label": {
-            "en": "Route A",
-            "ar": "المسار أ",
-            "es": "Ruta A",
-            "fr": "Ligne A"
-          },
-          "values": [
-            7,
-            12,
-            15,
-            18,
-            25
-          ]
-        },
-        {
-          "label": {
-            "en": "Route B",
-            "ar": "المسار ب",
-            "es": "Ruta B",
-            "fr": "Ligne B"
-          },
-          "values": [
-            5,
-            10,
-            16,
-            22,
-            28
-          ]
-        }
-      ]
     },
     {
       "t": "mistake",
@@ -400,9 +359,15 @@
     }
   ],
   "definition": {
-    "en": "A box plot summarizes sorted data. Its box spans the middle half of the data, and a line inside marks the median.",
-    "ar": "مخطّط الصندوق يلخّص البيانات المرتّبة. ويمتدّ الصندوق بين الربيع الأول والثالث ليبيّن النصف الأوسط، ويشير الخط داخله إلى الوسيط.",
-    "es": "Un diagrama de caja resume datos ordenados. Su caja abarca la mitad central de los datos y una línea en su interior marca la mediana.",
-    "fr": "Une boîte à moustaches résume des données triées. Sa boîte couvre la moitié centrale des données, et un trait à l’intérieur marque la médiane."
+    "en": "A box plot shows sorted data in four parts, each holding about a quarter of the values. The box covers the middle half, and the line inside it is the median.",
+    "ar": "مخطّط الصندوق يعرض البيانات المرتّبة في أربعة أجزاء، في كل جزء ربع القيم تقريباً. يغطي الصندوق النصف الأوسط، والخط الذي داخله هو الوسيط.",
+    "es": "Un diagrama de caja muestra los datos ordenados en cuatro partes, cada una con cerca de un cuarto de los valores. La caja cubre la mitad central y la línea de dentro es la mediana.",
+    "fr": "Une boîte à moustaches montre les données triées en quatre parties, chacune contenant environ un quart des valeurs. La boîte couvre la moitié centrale et le trait intérieur est la médiane."
+  },
+  "definitionNote": {
+    "en": "Each part holds about 25% of the values. A wide part means that those values are more spread out, not that there are more of them.",
+    "ar": "في كل جزء نحو ٢٥٪ من القيم. الجزء العريض يعني أن قيمه متباعدة أكثر، لا أن عددها أكبر.",
+    "es": "Cada parte tiene cerca del 25% de los valores. Una parte ancha indica valores más separados, no más valores.",
+    "fr": "Chaque partie contient environ 25 % des valeurs. Une partie large signifie des valeurs plus dispersées, pas plus nombreuses."
   }
 }

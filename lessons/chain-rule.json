@@ -40,17 +40,49 @@
     {
       "t": "model",
       "title": {
-        "en": "An expanding circle",
-        "ar": "دائرة تتّسع",
-        "es": "Un círculo que se expande",
-        "fr": "Un cercle qui s’agrandit"
+        "en": "Three gears in a row",
+        "ar": "ثلاثة تروس متتالية",
+        "es": "Tres engranajes seguidos",
+        "fr": "Trois roues dentées à la suite"
       },
       "text": {
-        "en": "A circle’s radius grows at 2 cm/s. When the radius is 3 cm, how quickly is the area growing?",
-        "ar": "يزداد نصف قطر دائرة بمعدل ٢ سم/ث. عندما يكون نصف القطر ٣ سم، ما معدل زيادة المساحة؟",
-        "es": "El radio de un círculo crece a 2 cm/s. Cuando el radio es de 3 cm, ¿con qué rapidez crece el área?",
-        "fr": "Le rayon d’un cercle augmente de 2 cm/s. Quand il vaut 3 cm, à quelle vitesse l’aire augmente-t-elle ?"
+        "en": "Gear A turns 5 times a minute. Gear B turns 2 times for each turn of A, so it turns 10 times. Gear C turns 3 times for each turn of B, so it turns 30 times. C is $2×3=6$ times as fast as A: **we multiply the rates**.",
+        "ar": "يدور الترس A خمس مرات في الدقيقة. ويدور B مرتين مع كل دورة من A، أي ١٠ مرات. ويدور C ثلاث مرات مع كل دورة من B، أي ٣٠ مرة. إذن C أسرع من A بمقدار $2×3=6$ مرات: **نضرب المعدلات**.",
+        "es": "El engranaje A da 5 vueltas por minuto. B da 2 vueltas por cada vuelta de A: 10 vueltas. C da 3 vueltas por cada vuelta de B: 30 vueltas. C va $2×3=6$ veces más rápido que A: **multiplicamos las tasas**.",
+        "fr": "La roue A fait 5 tours par minute. B fait 2 tours pour chaque tour de A : 10 tours. C fait 3 tours pour chaque tour de B : 30 tours. C tourne $2×3=6$ fois plus vite que A : **on multiplie les taux**."
       }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The same idea works for a circle that grows. Its radius is 3 cm now and grows 2 cm each second. How fast does the area grow?",
+        "ar": "الفكرة نفسها تصلح لدائرة تكبر. نصف قطرها الآن ٣ سم ويزيد ٢ سم كل ثانية. ما سرعة زيادة مساحتها؟",
+        "es": "La misma idea sirve para un círculo que crece. Su radio mide ahora 3 cm y crece 2 cm cada segundo. ¿Qué tan rápido crece el área?",
+        "fr": "La même idée vaut pour un cercle qui grandit. Son rayon mesure 3 cm et augmente de 2 cm par seconde. À quelle vitesse l’aire augmente-t-elle ?"
+      }
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "At radius 3 cm, the area grows by about 18.8 cm² for each centimetre of radius.",
+          "ar": "عندما يكون نصف القطر ٣ سم تزيد المساحة بمعدل نحو ١٨٫٨ سم² لكل سنتيمتر من نصف القطر.",
+          "es": "Con radio 3 cm, el área crece unos 18.8 cm² por cada centímetro de radio.",
+          "fr": "Quand le rayon est de 3 cm, l’aire augmente d’environ 18.8 cm² par centimètre de rayon."
+        },
+        {
+          "en": "The radius grows 2 cm each second.",
+          "ar": "يزيد نصف القطر ٢ سم كل ثانية.",
+          "es": "El radio crece 2 cm cada segundo.",
+          "fr": "Le rayon augmente de 2 cm par seconde."
+        },
+        {
+          "en": "Multiply: at that moment the area grows at about $18.8×2≈37.7$ cm² per second.",
+          "ar": "نضرب: في تلك اللحظة تزيد المساحة بمعدل نحو $18.8×2≈37.7$ سم² في الثانية.",
+          "es": "Multiplicamos: en ese momento el área crece a unos $18.8×2≈37.7$ cm² por segundo.",
+          "fr": "On multiplie : à cet instant, l’aire augmente d’environ $18.8×2≈37.7$ cm² par seconde."
+        }
+      ]
     },
     {
       "t": "visual",
@@ -80,28 +112,28 @@
         }
       ],
       "caption": {
-        "en": "Area grows faster per centimetre when the radius is larger.",
-        "ar": "يزداد مقدار نمو المساحة لكل سنتيمتر عندما يكبر نصف القطر.",
-        "es": "El área crece más rápido por centímetro cuando el radio es mayor.",
-        "fr": "L’aire augmente plus vite par centimètre quand le rayon est plus grand."
+        "en": "The curve is steeper when the radius is larger. At $r=3$ its slope is about 18.8.",
+        "ar": "يزداد انحدار المنحنى كلما كبر نصف القطر. وعند $r=3$ ميله نحو ١٨٫٨.",
+        "es": "La curva es más empinada cuando el radio es mayor. En $r=3$ su pendiente es de unos 18.8.",
+        "fr": "La courbe est plus raide quand le rayon est plus grand. En $r=3$, sa pente est d’environ 18.8."
       }
     },
     {
       "t": "def",
       "text": {
-        "en": "The chain rule differentiates a composition. Multiply the outer derivative evaluated at the inner value by the inner derivative.",
-        "ar": "تشتق قاعدة السلسلة دالة مركّبة. اضرب مشتقة الدالة الخارجية عند القيمة الداخلية في مشتقة الدالة الداخلية.",
-        "es": "La regla de la cadena deriva una composición. Multiplica la derivada exterior, evaluada en el valor interior, por la derivada interior.",
-        "fr": "La règle de la chaîne dérive une fonction composée. Multipliez la dérivée extérieure, évaluée en la valeur intérieure, par la dérivée intérieure."
+        "en": "The chain rule finds the rate of change when one change causes another. Multiply the rates along the chain. In symbols, the derivative of $f(g(x))$ is $f′(g(x)) · g′(x)$.",
+        "ar": "قاعدة السلسلة تجد معدل التغيّر عندما يسبب تغيّرٌ تغيّراً آخر. نضرب المعدلات على طول السلسلة. وبالرموز: مشتقة $f(g(x))$ هي $f′(g(x)) · g′(x)$.",
+        "es": "La regla de la cadena halla la tasa de cambio cuando un cambio provoca otro. Se multiplican las tasas a lo largo de la cadena. En símbolos, la derivada de $f(g(x))$ es $f′(g(x)) · g′(x)$.",
+        "fr": "La règle de la chaîne donne le taux de variation quand un changement en provoque un autre. On multiplie les taux le long de la chaîne. En symboles, la dérivée de $f(g(x))$ est $f′(g(x)) · g′(x)$."
       }
     },
     {
       "t": "why",
       "text": {
-        "en": "A small time step changes the radius by roughly radius rate times the step. The resulting area change is approximately area sensitivity times that change in radius. The units cancel from cm²/cm times cm/s to cm²/s.",
-        "ar": "يزداد نصف القطر خلال زمن صغير بنحو معدل تغيّره مضروباً في الزمن. وتتغيّر المساحة بنحو حساسيتها لنصف القطر مضروبة في تلك الزيادة. تختصر الوحدات من سم²/سم في سم/ث إلى سم²/ث.",
-        "es": "Un pequeño intervalo de tiempo cambia el radio aproximadamente en la tasa del radio por ese intervalo. El cambio de área resultante es aproximadamente la sensibilidad del área por ese cambio del radio. Las unidades se cancelan: cm²/cm por cm/s da cm²/s.",
-        "fr": "Un petit pas de temps change le rayon d’environ la vitesse du rayon multipliée par ce pas. La variation d’aire est alors environ la sensibilité de l’aire multipliée par cette variation du rayon. Les unités se simplifient : cm²/cm fois cm/s donne cm²/s."
+        "en": "Time changes the radius, and the radius changes the area. The units show why we multiply: (cm² per cm) × (cm per second) gives cm² per second.",
+        "ar": "الزمن يغيّر نصف القطر، ونصف القطر يغيّر المساحة. والوحدات تبيّن لماذا نضرب المعدلين: إذا ضربنا «سم² لكل سم» في «سم لكل ثانية» نحصل على سم² لكل ثانية.",
+        "es": "El tiempo cambia el radio, y el radio cambia el área. Las unidades muestran por qué se multiplica: (cm² por cm) × (cm por segundo) da cm² por segundo.",
+        "fr": "Le temps change le rayon, et le rayon change l’aire. Les unités montrent pourquoi on multiplie : (cm² par cm) × (cm par seconde) donne des cm² par seconde."
       }
     },
     {
@@ -261,10 +293,10 @@
       "t": "summary",
       "items": [
         {
-          "en": "The chain rule differentiates a composition. Multiply the outer derivative evaluated at the inner value by the inner derivative.",
-          "ar": "تشتق قاعدة السلسلة دالة مركّبة. اضرب مشتقة الدالة الخارجية عند القيمة الداخلية في مشتقة الدالة الداخلية.",
-          "es": "La regla de la cadena deriva una composición. Multiplica la derivada exterior, evaluada en el valor interior, por la derivada interior.",
-          "fr": "La règle de la chaîne dérive une fonction composée. Multipliez la dérivée extérieure, évaluée en la valeur intérieure, par la dérivée intérieure."
+          "en": "When one change causes another, multiply the rates along the chain.",
+          "ar": "عندما يسبب تغيّرٌ تغيّراً آخر، نضرب المعدلات على طول السلسلة.",
+          "es": "Cuando un cambio provoca otro, multiplica las tasas a lo largo de la cadena.",
+          "fr": "Quand un changement en provoque un autre, multipliez les taux le long de la chaîne."
         },
         {
           "en": "Always multiply by the derivative of the inner function.",
@@ -282,9 +314,15 @@
     }
   ],
   "definition": {
-    "en": "The chain rule differentiates a composition. Multiply the outer derivative evaluated at the inner value by the inner derivative.",
-    "ar": "تشتق قاعدة السلسلة دالة مركّبة. اضرب مشتقة الدالة الخارجية عند القيمة الداخلية في مشتقة الدالة الداخلية.",
-    "es": "La regla de la cadena deriva una composición. Multiplica la derivada exterior, evaluada en el valor interior, por la derivada interior.",
-    "fr": "La règle de la chaîne dérive une fonction composée. Multipliez la dérivée extérieure, évaluée en la valeur intérieure, par la dérivée intérieure."
+    "en": "The chain rule finds the rate of change when one change causes another. Multiply the rates along the chain. In symbols, the derivative of $f(g(x))$ is $f′(g(x)) · g′(x)$.",
+    "ar": "قاعدة السلسلة تجد معدل التغيّر عندما يسبب تغيّرٌ تغيّراً آخر. نضرب المعدلات على طول السلسلة. وبالرموز: مشتقة $f(g(x))$ هي $f′(g(x)) · g′(x)$.",
+    "es": "La regla de la cadena halla la tasa de cambio cuando un cambio provoca otro. Se multiplican las tasas a lo largo de la cadena. En símbolos, la derivada de $f(g(x))$ es $f′(g(x)) · g′(x)$.",
+    "fr": "La règle de la chaîne donne le taux de variation quand un changement en provoque un autre. On multiplie les taux le long de la chaîne. En symboles, la dérivée de $f(g(x))$ est $f′(g(x)) · g′(x)$."
+  },
+  "definitionNote": {
+    "en": "When gear A turns once, B turns twice. B makes C turn 3 times as fast as itself. So C turns $2×3=6$ times.",
+    "ar": "عندما يدور الترس A دورة واحدة يدور B دورتين. ويدور C أسرع من B بثلاث مرات. إذن يدور C ست دورات: $2×3=6$.",
+    "es": "Cuando el engranaje A da una vuelta, B da dos. C gira 3 veces más rápido que B. Entonces C da $2×3=6$ vueltas.",
+    "fr": "Quand la roue A fait un tour, B en fait deux. C tourne 3 fois plus vite que B. Donc C fait $2×3=6$ tours."
   }
 }

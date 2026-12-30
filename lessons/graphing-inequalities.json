@@ -40,10 +40,10 @@
         "fr": "Un atelier de six heures"
       },
       "text": {
-        "en": "A workshop can use up to six hours, split between building ($x$) and painting ($y$). Both times must be nonnegative, and the total must satisfy $x+y≤6$.",
-        "ar": "يمكن أن تستغرق الورشة ست ساعات كحد أقصى، موزّعة بين البناء ($x$) والطلاء ($y$). الزمنان غير سالبين ويحقق مجموعهما $x+y≤6$.",
-        "es": "Un taller puede usar hasta seis horas, repartidas entre construir ($x$) y pintar ($y$). Ambos tiempos deben ser no negativos y el total debe cumplir $x+y≤6$.",
-        "fr": "Un atelier dispose de six heures au plus, réparties entre construction ($x$) et peinture ($y$). Les deux durées sont positives ou nulles, et le total doit vérifier $x+y≤6$."
+        "en": "You have 6 hours for a project. You spend $x$ hours building and $y$ hours painting. Building 2 hours and painting 1 is fine: that is 3 hours. Building 4 and painting 4 is too much: that is 8. All the possible plans satisfy $x+y≤6$.",
+        "ar": "لديك ٦ ساعات لمشروع. تقضي $x$ ساعة في البناء و$y$ ساعة في الدهان. البناء ساعتين والدهان ساعة ممكن: المجموع ٣ ساعات. أما ٤ ساعات بناء و٤ دهان فكثير: المجموع ٨. كل الخطط الممكنة تحقق $x+y≤6$.",
+        "es": "Tienes 6 horas para un proyecto. Dedicas $x$ horas a construir e $y$ horas a pintar. Construir 2 horas y pintar 1 está bien: son 3 horas. Construir 4 y pintar 4 es demasiado: son 8. Todos los planes posibles cumplen $x+y≤6$.",
+        "fr": "Vous avez 6 heures pour un projet. Vous passez $x$ heures à construire et $y$ heures à peindre. Construire 2 heures et peindre 1 heure, c’est possible : 3 heures. Construire 4 et peindre 4, c’est trop : 8 heures. Tous les plans possibles vérifient $x+y≤6$."
       }
     },
     {
@@ -215,10 +215,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Along the equality line the budget is used exactly. Moving to one side lowers the total, while moving to the other raises it.",
-        "ar": "على مستقيم المساواة تُستهلك الميزانية تماماً. الانتقال إلى إحدى جهتيه يخفض المجموع والانتقال إلى الجهة الأخرى يرفعه.",
-        "es": "Sobre la recta de la igualdad se gasta exactamente el presupuesto. Moverse hacia un lado baja el total y hacia el otro lo sube.",
-        "fr": "Sur la droite d’égalité, le budget est utilisé exactement. Se déplacer d’un côté diminue le total, de l’autre il augmente."
+        "en": "On the line we use exactly the whole amount. On one side we use less, and on the other side we use more. So all the points on one side work and all the points on the other side fail. Testing one point is enough.",
+        "ar": "على الخط نستخدم المقدار كله بالضبط. وعلى أحد الجانبين نستخدم أقل، وعلى الجانب الآخر أكثر. لذلك تنجح كل نقاط أحد الجانبين وتفشل كل نقاط الآخر. ويكفي أن نختبر نقطة واحدة.",
+        "es": "Sobre la recta usamos exactamente todo. A un lado usamos menos y al otro, más. Por eso todos los puntos de un lado cumplen y todos los del otro no. Basta probar un punto.",
+        "fr": "Sur la droite, on utilise exactement tout. D’un côté on utilise moins, de l’autre plus. Donc tous les points d’un côté conviennent et tous ceux de l’autre non. Il suffit de tester un point."
       }
     },
     {
@@ -410,10 +410,10 @@
       "t": "summary",
       "items": [
         {
-          "en": "Along the equality line the budget is used exactly. Moving to one side lowers the total, while moving to the other raises it.",
-          "ar": "على مستقيم المساواة تُستهلك الميزانية تماماً. الانتقال إلى إحدى جهتيه يخفض المجموع والانتقال إلى الجهة الأخرى يرفعه.",
-          "es": "Sobre la recta de la igualdad se gasta exactamente el presupuesto. Moverse hacia un lado baja el total y hacia el otro lo sube.",
-          "fr": "Sur la droite d’égalité, le budget est utilisé exactement. Se déplacer d’un côté diminue le total, de l’autre il augmente."
+          "en": "One side of the line works and the other does not. Test one point to find which.",
+          "ar": "أحد جانبي الخط يحقق المتباينة والآخر لا يحققها. اختبر نقطة واحدة لتعرف أيهما.",
+          "es": "Un lado de la recta cumple y el otro no. Prueba un punto para saber cuál.",
+          "fr": "Un côté de la droite convient, l’autre non. Testez un point pour savoir lequel."
         },
         {
           "en": "Use a solid line for $≤$ or $≥$ and a dashed line for a strict inequality.",
@@ -437,9 +437,15 @@
     }
   ],
   "definition": {
-    "en": "Graphing an inequality means showing all points that make the comparison true. For two variables, the solution can cover a region, and a strict inequality excludes points where the two sides are equal.",
-    "ar": "رسم المتباينة يعني إظهار كل النقاط التي تحقّق المقارنة. ومع متغيّرين قد يغطي الحل منطقة، والمتباينة الصارمة تستثني النقاط التي يتساوى عندها الطرفان.",
-    "es": "Representar una desigualdad significa mostrar todos los puntos que hacen cierta la comparación. Con dos variables, la solución puede cubrir una región, y una desigualdad estricta excluye los puntos donde los dos lados son iguales.",
-    "fr": "Représenter une inéquation, c’est montrer tous les points qui la rendent vraie. Avec deux variables, la solution peut couvrir une région, et une inégalité stricte exclut les points où les deux membres sont égaux."
+    "en": "Graphing an inequality in two variables means colouring all the points $(x,y)$ that make it true. The border is solid when equality is allowed and dashed when it is not.",
+    "ar": "تمثيل متباينة بمتغيرين يعني تلوين كل النقاط $(x,y)$ التي تجعلها صحيحة. ويكون الحد خطاً متصلاً إذا كان التساوي مسموحاً، ومتقطعاً إذا لم يكن.",
+    "es": "Representar una desigualdad con dos variables es colorear todos los puntos $(x,y)$ que la cumplen. El borde es continuo si se admite la igualdad y discontinuo si no.",
+    "fr": "Représenter une inéquation à deux variables, c’est colorier tous les points $(x,y)$ qui la vérifient. Le bord est plein si l’égalité est permise et en pointillés sinon."
+  },
+  "definitionNote": {
+    "en": "At $(1,2)$, $2>1$ is true, so the point is coloured. At $(3,1)$, $1>3$ is false, so the point stays outside.",
+    "ar": "عند $(1,2)$ العبارة $2>1$ صحيحة، فالنقطة داخل المنطقة الملوّنة. وعند $(3,1)$ العبارة $1>3$ خاطئة، فالنقطة خارجها.",
+    "es": "En $(1,2)$, $2>1$ es cierto y el punto está en la zona coloreada. En $(3,1)$, $1>3$ es falso y el punto queda fuera.",
+    "fr": "En $(1,2)$, $2>1$ est vrai : le point est dans la zone coloriée. En $(3,1)$, $1>3$ est faux : le point reste dehors."
   }
 }
