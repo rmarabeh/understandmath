@@ -7,6 +7,7 @@
     "negative-numbers"
   ],
   "related": [
+    "factoring-quadratics",
     "derivatives"
   ],
   "title": {
@@ -17,7 +18,7 @@
   },
   "question": {
     "en": "Why does a thrown ball trace a parabola, and what do $a$, $b$ and $c$ control?",
-    "ar": "لماذا يرسم الكرة المقذوفة مساراً على شكل قطع مكافئ؟ وماذا تتحكم فيه المعاملات $a$ و $b$ و $c$؟",
+    "ar": "لماذا ترسم الكرة المقذوفة مساراً على شكل قطع مكافئ؟ وماذا تتحكم فيه المعاملات $a$ و $b$ و $c$؟",
     "es": "¿Por qué una pelota lanzada describe una parábola, y qué controlan $a$, $b$ y $c$?",
     "fr": "Pourquoi une balle lancée décrit-elle une parabole, et que contrôlent $a$, $b$ et $c$ ?"
   },
@@ -29,16 +30,16 @@
       "fr": "Décrire comment $a$, $b$ et $c$ modifient le graphique de $y = ax² + bx + c$."
     },
     {
-      "en": "Find the vertex by completing the square.",
-      "ar": "إيجاد الرأس بإكمال المربع.",
-      "es": "Hallar el vértice completando el cuadrado.",
-      "fr": "Trouver le sommet en complétant le carré."
+      "en": "Recognise a quadratic function from the way its values change.",
+      "ar": "تمييز الدالة التربيعية من طريقة تغيّر قيمها.",
+      "es": "Reconocer una función cuadrática por la forma en que cambian sus valores.",
+      "fr": "Reconnaître une fonction du second degré à la façon dont ses valeurs changent."
     },
     {
-      "en": "Use the discriminant to count real roots and solve with the formula.",
-      "ar": "استخدام المميّز لمعرفة عدد الجذور الحقيقية، والحل بالقانون العام.",
-      "es": "Usar el discriminante para contar raíces reales y resolver con la fórmula.",
-      "fr": "Utiliser le discriminant pour compter les racines réelles et résoudre avec la formule."
+      "en": "Find the vertex and the roots on the graph, and say what they mean.",
+      "ar": "تحديد الرأس والجذور على الرسم ومعرفة معناها.",
+      "es": "Localizar el vértice y las raíces en la gráfica y decir qué significan.",
+      "fr": "Repérer le sommet et les racines sur le graphique, et dire ce qu’ils signifient."
     }
   ],
   "blocks": [
@@ -60,10 +61,10 @@
         "fr": "Une balle lancée vers le haut"
       },
       "text": {
-        "en": "A ball is thrown straight up at 20 m/s. A camera records its height every second (taking $g ≈ 10$ m/s² and ignoring air resistance). Is this a linear relationship like the phone plan?",
-        "ar": "قُذفت كرة إلى الأعلى مباشرة بسرعة ٢٠ م/ث، وسجّلت كاميرا ارتفاعها كل ثانية (باعتبار $g ≈ 10$ م/ث² وإهمال مقاومة الهواء). هل هذه علاقة خطية مثل باقة الهاتف؟",
-        "es": "Se lanza una pelota verticalmente hacia arriba a 20 m/s. Una cámara registra su altura cada segundo (con $g ≈ 10$ m/s² y sin resistencia del aire). ¿Es una relación lineal como la del plan telefónico?",
-        "fr": "On lance une balle verticalement à 20 m/s. Une caméra enregistre sa hauteur chaque seconde (en prenant $g ≈ 10$ m/s² et en négligeant la résistance de l’air). Est-ce une relation linéaire, comme pour le forfait téléphonique ?"
+        "en": "A ball is thrown straight up at 20 m/s. A camera records its height every second (taking $g ≈ 10$ m/s² and ignoring air resistance). Is this a linear relationship?",
+        "ar": "قُذفت كرة إلى الأعلى مباشرة بسرعة ٢٠ م/ث، وسجّلت كاميرا ارتفاعها كل ثانية (باعتبار $g ≈ 10$ م/ث² وإهمال مقاومة الهواء). هل هذه علاقة خطية؟",
+        "es": "Se lanza una pelota verticalmente hacia arriba a 20 m/s. Una cámara registra su altura cada segundo (con $g ≈ 10$ m/s² y sin resistencia del aire). ¿Es una relación lineal?",
+        "fr": "On lance une balle verticalement à 20 m/s. Une caméra enregistre sa hauteur chaque seconde (en prenant $g ≈ 10$ m/s² et en négligeant la résistance de l’air). Est-ce une relation linéaire ?"
       }
     },
     {
@@ -86,16 +87,16 @@
           "fr": "Hauteur $h$ (m)"
         },
         {
-          "en": "First change",
-          "ar": "التغيّر الأول",
-          "es": "Primer cambio",
-          "fr": "Première variation"
+          "en": "Change in height during this second",
+          "ar": "تغيّر الارتفاع في هذه الثانية",
+          "es": "Cambio de altura en este segundo",
+          "fr": "Variation de la hauteur pendant cette seconde"
         },
         {
-          "en": "Change of the change",
-          "ar": "تغيّر التغيّر",
-          "es": "Cambio del cambio",
-          "fr": "Variation de la variation"
+          "en": "Difference from the change before it",
+          "ar": "الفرق عن التغيّر الذي قبله",
+          "es": "Diferencia con el cambio anterior",
+          "fr": "Écart avec la variation précédente"
         }
       ],
       "rows": [
@@ -131,19 +132,47 @@
         ]
       ],
       "caption": {
-        "en": "The changes are not constant, but the change of the changes is: that is the signature of a quadratic.",
-        "ar": "التغيّرات ليست ثابتة، لكن تغيّر التغيّرات ثابت: وهذه بصمة الدالة التربيعية.",
-        "es": "Los cambios no son constantes, pero el cambio de los cambios sí: esa es la marca de una función cuadrática.",
-        "fr": "Les variations ne sont pas constantes, mais la variation des variations l’est : c’est la signature d’une fonction du second degré."
+        "en": "The height each second, and how much it changed.",
+        "ar": "ارتفاع الكرة كل ثانية، ومقدار تغيّره.",
+        "es": "La altura cada segundo y cuánto cambió.",
+        "fr": "La hauteur à chaque seconde, et sa variation."
       }
     },
     {
       "t": "p",
       "text": {
-        "en": "The heights rise and then fall, symmetrically around $t = 2$. The first changes are not constant, so the model is **not** linear. But they drop by the same 10 every second, because gravity reduces the speed by the same amount each second. When the \"change of the change\" is constant, the model is **quadratic**: here $h = 20t − 5t²$. Its graph is a parabola, its highest point (the **vertex**) is at $t = 2$, and it lands again (a **root**) at $t = 4$.",
-        "ar": "الارتفاعات تزداد ثم تتناقص، بتماثل حول $t = 2$. التغيّرات الأولى ليست ثابتة، فالنموذج **ليس** خطياً. لكنها تنقص بالمقدار نفسه ١٠ كل ثانية، لأن الجاذبية تنقص السرعة بالمقدار نفسه كل ثانية. وعندما يكون «تغيّر التغيّر» ثابتاً يكون النموذج **تربيعياً**: وهو هنا $h = 20t − 5t²$. منحناه قطع مكافئ، وأعلى نقطة فيه (**الرأس**) عند $t = 2$، ويعود إلى الأرض (**جذر**) عند $t = 4$.",
-        "es": "Las alturas suben y luego bajan, de forma simétrica alrededor de $t = 2$. Los primeros cambios no son constantes, así que el modelo **no** es lineal. Pero bajan los mismos 10 cada segundo, porque la gravedad reduce la velocidad en la misma cantidad cada segundo. Cuando el «cambio del cambio» es constante, el modelo es **cuadrático**: aquí $h = 20t − 5t²$. Su gráfica es una parábola, su punto más alto (el **vértice**) está en $t = 2$, y vuelve al suelo (una **raíz**) en $t = 4$.",
-        "fr": "Les hauteurs montent puis descendent, symétriquement autour de $t = 2$. Les premières variations ne sont pas constantes, donc le modèle n’est **pas** linéaire. Mais elles diminuent de la même quantité, 10, chaque seconde, car la gravité réduit la vitesse d’autant à chaque seconde. Quand la « variation de la variation » est constante, le modèle est **du second degré** : ici $h = 20t − 5t²$. Son graphique est une parabole, son point le plus haut (le **sommet**) est en $t = 2$, et la balle retombe au sol (une **racine**) en $t = 4$."
+        "en": "Look at how much the height changes each second. The ball rises 15 m, then only 5 m. Then it falls 5 m, then 15 m. The change is different every second, so this is **not** a linear relationship.",
+        "ar": "انظر كم يتغيّر الارتفاع في كل ثانية. ترتفع الكرة ١٥ متراً، ثم ٥ أمتار فقط. بعد ذلك تهبط ٥ أمتار، ثم ١٥ متراً. التغيّر يختلف من ثانية إلى أخرى، إذن العلاقة **ليست** خطية.",
+        "es": "Mira cuánto cambia la altura cada segundo. La pelota sube 15 m y luego solo 5 m. Después baja 5 m y luego 15 m. El cambio es distinto en cada segundo, así que la relación **no** es lineal.",
+        "fr": "Regardez de combien la hauteur change chaque seconde. La balle monte de 15 m, puis de 5 m seulement. Ensuite elle descend de 5 m, puis de 15 m. La variation est différente à chaque seconde, donc la relation **n’est pas** linéaire."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "throw-changes",
+      "caption": {
+        "en": "Each bar is the change in height during one second: green for going up, red for coming down. Every bar ends 10 m lower than the bar before it.",
+        "ar": "كل عمود هو تغيّر الارتفاع في ثانية واحدة: الأخضر صعود والأحمر هبوط. وكل عمود ينتهي أخفض من الذي قبله بمقدار ١٠ أمتار.",
+        "es": "Cada barra es el cambio de altura en un segundo: verde al subir, roja al bajar. Cada barra termina 10 m más abajo que la anterior.",
+        "fr": "Chaque barre est la variation de hauteur pendant une seconde : verte en montée, rouge en descente. Chaque barre s’arrête 10 m plus bas que la précédente."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "But there is a pattern: from $15$ to $5$, to $−5$, to $−15$, we take away the **same number, 10**, every time. Gravity slows the ball by the same amount each second. This is how to recognise a **quadratic function**: the change itself goes up or down by a fixed amount at each equal step.",
+        "ar": "لكن هناك نمط: من $15$ إلى $5$ ثم إلى $−5$ ثم إلى $−15$، ننقص **العدد نفسه، ١٠**، في كل مرة. فالجاذبية تنقص سرعة الكرة بالمقدار نفسه كل ثانية. وهكذا نتعرّف على **الدالة التربيعية**: التغيّر نفسه يزيد أو ينقص بمقدار ثابت مع كل خطوة متساوية.",
+        "es": "Pero hay un patrón: de $15$ a $5$, a $−5$, a $−15$, quitamos **el mismo número, 10**, cada vez. La gravedad frena la pelota en la misma cantidad cada segundo. Así se reconoce una **función cuadrática**: el propio cambio aumenta o disminuye en una cantidad fija en cada paso igual.",
+        "fr": "Mais il y a une régularité : de $15$ à $5$, à $−5$, à $−15$, on enlève **le même nombre, 10**, à chaque fois. La gravité ralentit la balle d’autant chaque seconde. C’est ainsi qu’on reconnaît une **fonction du second degré** : la variation elle-même augmente ou diminue d’une quantité fixe à chaque pas égal."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "The curve of the height is a parabola. Its highest point, the **vertex**, is at $t = 2$. The ball is on the ground at $t = 0$ and $t = 4$: these are the **roots**, and the vertex is halfway between them.",
+        "ar": "منحنى الارتفاع قطع مكافئ. أعلى نقطة فيه هي **الرأس**، عند $t = 2$. وتكون الكرة على الأرض عند $t = 0$ و$t = 4$، وهذان هما **الجذران**. والرأس في منتصف المسافة بينهما.",
+        "es": "La curva de la altura es una parábola. Su punto más alto, el **vértice**, está en $t = 2$. La pelota está en el suelo en $t = 0$ y $t = 4$: son las **raíces**, y el vértice está justo a mitad de camino entre ellas.",
+        "fr": "La courbe de la hauteur est une parabole. Son point le plus haut, le **sommet**, est en $t = 2$. La balle est au sol en $t = 0$ et $t = 4$ : ce sont les **racines**, et le sommet est à mi-chemin entre elles."
       }
     },
     {
@@ -289,101 +318,88 @@
       }
     },
     {
-      "t": "eq",
-      "tex": "f(x) = a(x − h)² + k,   h = −[[b|2a]],   k = f(h)"
-    },
-    {
-      "t": "proof",
-      "title": {
-        "en": "Completing the square",
-        "ar": "إكمال المربع",
-        "es": "Completar el cuadrado",
-        "fr": "Compléter le carré"
-      },
-      "steps": [
-        {
-          "en": "Factor out $a$: $ax² + bx + c = a(x² + [[b|a]]x) + c$.",
-          "ar": "نُخرج $a$ عاملاً مشتركاً: $ax² + bx + c = a(x² + [[b|a]]x) + c$.",
-          "es": "Saca factor común $a$: $ax² + bx + c = a(x² + [[b|a]]x) + c$.",
-          "fr": "Mettez $a$ en facteur : $ax² + bx + c = a(x² + [[b|a]]x) + c$."
-        },
-        {
-          "en": "Add and subtract $([[b|2a]])²$ inside the bracket: $a((x + [[b|2a]])² − [[b²|4a²]]) + c$.",
-          "ar": "نضيف $([[b|2a]])²$ ونطرحه داخل القوس: $a((x + [[b|2a]])² − [[b²|4a²]]) + c$.",
-          "es": "Suma y resta $([[b|2a]])²$ dentro del paréntesis: $a((x + [[b|2a]])² − [[b²|4a²]]) + c$.",
-          "fr": "Ajoutez et retranchez $([[b|2a]])²$ dans la parenthèse : $a((x + [[b|2a]])² − [[b²|4a²]]) + c$."
-        },
-        {
-          "en": "Simplify: $a(x + [[b|2a]])² + c − [[b²|4a]]$.",
-          "ar": "بالتبسيط: $a(x + [[b|2a]])² + c − [[b²|4a]]$.",
-          "es": "Simplifica: $a(x + [[b|2a]])² + c − [[b²|4a]]$.",
-          "fr": "Simplifiez : $a(x + [[b|2a]])² + c − [[b²|4a]]$."
-        },
-        {
-          "en": "A square is never negative, so (for $a > 0$) the smallest value occurs when $x = −[[b|2a]]$. That point is the vertex.",
-          "ar": "المربع لا يكون سالباً أبداً، لذا (عندما $a > 0$) تكون أصغر قيمة عند $x = −[[b|2a]]$، وهذه النقطة هي الرأس.",
-          "es": "Un cuadrado nunca es negativo, así que (para $a > 0$) el valor mínimo se da cuando $x = −[[b|2a]]$. Ese punto es el vértice.",
-          "fr": "Un carré n’est jamais négatif, donc (pour $a > 0$) la plus petite valeur est atteinte quand $x = −[[b|2a]]$. Ce point est le sommet."
-        }
-      ]
-    },
-    {
-      "t": "why",
+      "t": "p",
       "text": {
-        "en": "Setting the completed square equal to zero and solving gives the quadratic formula. The quantity under the square root, the **discriminant** $Δ = b² − 4ac$, decides how many times the parabola meets the x-axis: twice if $Δ > 0$, once if $Δ = 0$, never if $Δ < 0$.",
-        "ar": "بمساواة الصورة المربعة بالصفر وحلها نحصل على القانون العام. والمقدار تحت الجذر، أي **المميّز** $Δ = b² − 4ac$، يحدد عدد مرات التقاء القطع المكافئ بالمحور السيني: مرتين إذا كان $Δ > 0$، ومرة واحدة إذا كان $Δ = 0$، ولا يلتقي به إذا كان $Δ < 0$.",
-        "es": "Igualar a cero el cuadrado completado y resolver da la fórmula cuadrática. La cantidad bajo la raíz cuadrada, el **discriminante** $Δ = b² − 4ac$, decide cuántas veces corta la parábola el eje x: dos si $Δ > 0$, una si $Δ = 0$, ninguna si $Δ < 0$.",
-        "fr": "En égalant à zéro la forme ainsi obtenue puis en résolvant, on obtient la formule quadratique. La quantité sous la racine, le **discriminant** $Δ = b² − 4ac$, détermine combien de fois la parabole rencontre l’axe des x : deux fois si $Δ > 0$, une fois si $Δ = 0$, jamais si $Δ < 0$."
+        "en": "**How many roots?** A root is a place where the curve meets the horizontal axis. Slide the same curve up or down and look at the axis: the curve can cross it twice, touch it once, or never reach it.",
+        "ar": "**كم جذراً للدالة؟** الجذر هو مكان التقاء المنحنى بالمحور الأفقي. حرّك المنحنى نفسه إلى الأعلى أو الأسفل وانظر إلى المحور: قد يقطعه مرتين، أو يلمسه مرة واحدة، أو لا يصل إليه أبداً.",
+        "es": "**¿Cuántas raíces hay?** Una raíz es un lugar donde la curva toca el eje horizontal. Desliza la misma curva hacia arriba o hacia abajo y mira el eje: puede cortarlo dos veces, tocarlo una vez o no llegar nunca a él.",
+        "fr": "**Combien de racines ?** Une racine est un endroit où la courbe rencontre l’axe horizontal. Faites glisser la même courbe vers le haut ou vers le bas et regardez l’axe : elle peut le couper deux fois, le toucher une fois ou ne jamais l’atteindre."
       }
     },
     {
-      "t": "example",
-      "title": {
-        "en": "Complete the square by filling a corner",
-        "ar": "أكمل المربّع بملء الزاوية",
-        "es": "Completa el cuadrado rellenando una esquina",
-        "fr": "Compléter le carré en remplissant un coin"
-      },
-      "steps": [
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        -8,
+        8
+      ],
+      "yr": [
+        -4,
+        7
+      ],
+      "xstep": 1,
+      "ystep": 1,
+      "curves": [
         {
-          "en": "Start with $x² + 6x + 5 = 0$. Move 5 to the other side. Picture $x² + 6x$ as an $x$-by-$x$ square plus two strips of size $3$ by $x$.",
-          "ar": "ابدأ بـ $x² + 6x + 5 = 0$. انقل العدد ٥ إلى الطرف الآخر. تخيّل $x² + 6x$ على هيئة مربّع ضلعه $x$ وشريطين أبعادهما $3$ و$x$.",
-          "es": "Empieza con $x² + 6x + 5 = 0$. Pasa el 5 al otro lado. Imagina $x² + 6x$ como un cuadrado de $x$ por $x$ más dos franjas de $3$ por $x$.",
-          "fr": "Partez de $x² + 6x + 5 = 0$. Passez 5 de l’autre côté. Représentez $x² + 6x$ par un carré de côté $x$ et deux bandes de $3$ sur $x$."
+          "f": "1.5*(x+5)**2-2",
+          "color": "#0d9488",
+          "label": {
+            "en": "two roots",
+            "ar": "جذران",
+            "es": "dos raíces",
+            "fr": "deux racines"
+          },
+          "lx": -5,
+          "ldy": 26
         },
         {
-          "en": "Place the strips along adjacent sides of the square. Filling the $3$-by-$3$ corner adds $9$. Add $9$ to both sides to get $(x + 3)² = 4$.",
-          "ar": "ضع الشريطين على ضلعين متجاورين. ملء الزاوية الناقصة بمربّع أبعاده $3$ و$3$ يضيف $9$. أضف $9$ إلى الطرفين فتحصل على $(x + 3)² = 4$.",
-          "es": "Coloca las franjas en lados contiguos del cuadrado. Rellenar la esquina de $3$ por $3$ añade $9$. Suma $9$ en ambos lados para obtener $(x + 3)² = 4$.",
-          "fr": "Placez les bandes le long de deux côtés voisins du carré. Remplir le coin de $3$ sur $3$ ajoute $9$. Ajoutez $9$ aux deux membres pour obtenir $(x + 3)² = 4$."
+          "f": "1.5*x**2",
+          "color": "#6366f1",
+          "label": {
+            "en": "one root",
+            "ar": "جذر واحد",
+            "es": "una raíz",
+            "fr": "une racine"
+          },
+          "lx": 0,
+          "ldy": 26
         },
         {
-          "en": "Both $2$ and $−2$ square to $4$, so $x + 3 = ±2$ and the solutions are $−1$ and $−5$. The area picture explains the identity, and the algebra works for negative values of $x$ too.",
-          "ar": "مربّع كلٍّ من $2$ و$−2$ يساوي $4$، لذلك $x + 3 = ±2$ والحلّان هما $−1$ و$−5$. يوضّح رسم المساحة المتطابقة، وتصح الخطوات الجبرية حتى عندما تكون قيمة $x$ سالبة.",
-          "es": "El cuadrado de $2$ y el de $−2$ son $4$, así que $x + 3 = ±2$ y las soluciones son $−1$ y $−5$. El dibujo de áreas explica la identidad, y el álgebra también funciona para valores negativos de $x$.",
-          "fr": "$2$ et $−2$ ont tous deux pour carré $4$, donc $x + 3 = ±2$ et les solutions sont $−1$ et $−5$. Le dessin des aires explique l’identité, et l’algèbre fonctionne aussi pour les valeurs négatives de $x$."
-        },
-        {
-          "en": "The quadratic formula uses the same steps for $ax² + bx + c = 0$: divide by $a$ (with $a ≠ 0$), move the constant, and add the square of half the linear coefficient to each side.",
-          "ar": "يتبع القانون العام الخطوات نفسها مع $ax² + bx + c = 0$: اقسم على $a$ (حيث $a ≠ 0$)، وانقل الحد الثابت، ثم أضف مربّع نصف معامل الحد الخطي إلى الطرفين.",
-          "es": "La fórmula cuadrática usa los mismos pasos para $ax² + bx + c = 0$: divide entre $a$ (con $a ≠ 0$), pasa la constante y suma en cada lado el cuadrado de la mitad del coeficiente lineal.",
-          "fr": "La formule quadratique suit les mêmes étapes pour $ax² + bx + c = 0$ : diviser par $a$ (avec $a ≠ 0$), déplacer la constante, puis ajouter à chaque membre le carré de la moitié du coefficient de $x$."
+          "f": "1.5*(x-5)**2+2",
+          "color": "#e11d48",
+          "label": {
+            "en": "no roots",
+            "ar": "لا جذور",
+            "es": "sin raíces",
+            "fr": "aucune racine"
+          },
+          "lx": 5,
+          "ldy": 26
         }
       ],
-      "figure": {
-        "kind": "square-corner-example",
-        "caption": {
-          "en": "Place a strip of area 3x on each of two adjacent sides of the x² square. The missing corner is 3 by 3, so adding 9 completes the square. The diagram shows x as a positive length.",
-          "ar": "ضع شريطًا مساحته 3x على كلٍّ من ضلعين متجاورين لمربّع مساحته x². أبعاد الزاوية الناقصة ٣ في ٣، فإضافة ٩ تُكمل المربّع. يمثّل x في الرسم طولًا موجبًا.",
-          "es": "Coloca una franja de área 3x en cada uno de dos lados contiguos del cuadrado x². La esquina que falta es de 3 por 3, así que sumar 9 completa el cuadrado. El diagrama muestra x como una longitud positiva.",
-          "fr": "Placez une bande d’aire 3x sur chacun des deux côtés voisins du carré x². Le coin manquant mesure 3 sur 3 : ajouter 9 complète donc le carré. Le schéma représente x comme une longueur positive."
+      "points": [
+        {
+          "x": -6.1547,
+          "y": 0,
+          "color": "#0d9488"
         },
-        "dur": 2400
+        {
+          "x": -3.8453,
+          "y": 0,
+          "color": "#0d9488"
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "color": "#6366f1"
+        }
+      ],
+      "caption": {
+        "en": "The same curve at three heights. Lowest: it meets the axis twice. Middle: the vertex just touches it. Highest: it never meets it.",
+        "ar": "المنحنى نفسه على ثلاثة ارتفاعات. الأخفض يلتقي بالمحور مرتين، والأوسط يلمسه برأسه فقط، والأعلى لا يلتقي به.",
+        "es": "La misma curva a tres alturas. La más baja corta el eje dos veces, la del medio solo lo toca con el vértice y la más alta no llega a él.",
+        "fr": "La même courbe à trois hauteurs. La plus basse coupe l’axe deux fois, celle du milieu le touche seulement par son sommet, la plus haute ne le rencontre jamais."
       }
-    },
-    {
-      "t": "eq",
-      "tex": "x = [[−b ± √(b² − 4ac)|2a]]"
     },
     {
       "t": "example",
@@ -395,22 +411,22 @@
       },
       "steps": [
         {
-          "en": "Vertex: $h = −[[−6|2]] = 3$, $k = 9 − 18 + 5 = −4$, so the vertex is $(3, −4)$.",
-          "ar": "الرأس: $h = −[[−6|2]] = 3$، و $k = 9 − 18 + 5 = −4$، إذن الرأس $(3, −4)$.",
-          "es": "Vértice: $h = −[[−6|2]] = 3$, $k = 9 − 18 + 5 = −4$, así que el vértice es $(3, −4)$.",
-          "fr": "Sommet : $h = −[[−6|2]] = 3$, $k = 9 − 18 + 5 = −4$, donc le sommet est $(3, −4)$."
+          "en": "Factor: two numbers with sum $−6$ and product $5$ are $−1$ and $−5$, so $f(x) = (x − 1)(x − 5)$.",
+          "ar": "حلّل: العددان اللذان مجموعهما $−6$ وحاصل ضربهما $5$ هما $−1$ و$−5$، إذن $f(x) = (x − 1)(x − 5)$.",
+          "es": "Factoriza: dos números con suma $−6$ y producto $5$ son $−1$ y $−5$, así que $f(x) = (x − 1)(x − 5)$.",
+          "fr": "Factorisez : deux nombres de somme $−6$ et de produit $5$ sont $−1$ et $−5$, donc $f(x) = (x − 1)(x − 5)$."
         },
         {
-          "en": "$Δ = 36 − 20 = 16 > 0$: two roots.",
-          "ar": "$Δ = 36 − 20 = 16 > 0$: جذران.",
-          "es": "$Δ = 36 − 20 = 16 > 0$: dos raíces.",
-          "fr": "$Δ = 36 − 20 = 16 > 0$ : deux racines."
+          "en": "The roots are $x = 1$ and $x = 5$.",
+          "ar": "الجذران هما $x = 1$ و$x = 5$.",
+          "es": "Las raíces son $x = 1$ y $x = 5$.",
+          "fr": "Les racines sont $x = 1$ et $x = 5$."
         },
         {
-          "en": "$x = [[6 ± 4|2]]$, so $x = 1$ or $x = 5$.",
-          "ar": "$x = [[6 ± 4|2]]$، أي $x = 1$ أو $x = 5$.",
-          "es": "$x = [[6 ± 4|2]]$, así que $x = 1$ o $x = 5$.",
-          "fr": "$x = [[6 ± 4|2]]$, donc $x = 1$ ou $x = 5$."
+          "en": "The vertex is halfway between them, at $x = 3$. There $f(3) = 9 − 18 + 5 = −4$, so the vertex is $(3, −4)$.",
+          "ar": "الرأس في منتصف المسافة بينهما، عند $x = 3$. وهناك $f(3) = 9 − 18 + 5 = −4$، إذن الرأس $(3, −4)$.",
+          "es": "El vértice está a mitad de camino, en $x = 3$. Allí $f(3) = 9 − 18 + 5 = −4$, así que el vértice es $(3, −4)$.",
+          "fr": "Le sommet est à mi-chemin, en $x = 3$. Là, $f(3) = 9 − 18 + 5 = −4$, donc le sommet est $(3, −4)$."
         }
       ],
       "stepDiagram": true,
@@ -475,16 +491,16 @@
           "fr": "Une balle lancée vers le haut à 20 m/s a pour hauteur $h(t) = 20t − 5t²$ mètres (en prenant $g ≈ 10$ m/s² et en négligeant la résistance de l’air)."
         },
         {
-          "en": "Vertex at $t = −[[20|2 × (−5)]] = 2$ s, height $h(2) = 40 − 20 = 20$ m.",
-          "ar": "الرأس عند $t = −[[20|2 × (−5)]] = 2$ ثانية، والارتفاع $h(2) = 40 − 20 = 20$ متراً.",
-          "es": "Vértice en $t = −[[20|2 × (−5)]] = 2$ s, altura $h(2) = 40 − 20 = 20$ m.",
-          "fr": "Sommet en $t = −[[20|2 × (−5)]] = 2$ s, hauteur $h(2) = 40 − 20 = 20$ m."
+          "en": "The ball is on the ground when $h = 0$: $5t(4 − t) = 0$, so at $t = 0$ and $t = 4$ s.",
+          "ar": "تكون الكرة على الأرض عندما $h = 0$: $5t(4 − t) = 0$، أي عند $t = 0$ و$t = 4$ ثوانٍ.",
+          "es": "La pelota está en el suelo cuando $h = 0$: $5t(4 − t) = 0$, es decir, en $t = 0$ y $t = 4$ s.",
+          "fr": "La balle est au sol quand $h = 0$ : $5t(4 − t) = 0$, donc en $t = 0$ et $t = 4$ s."
         },
         {
-          "en": "It lands when $h = 0$: $5t(4 − t) = 0$, so at $t = 4$ s.",
-          "ar": "تعود إلى الأرض عندما $h = 0$: $5t(4 − t) = 0$، أي عند $t = 4$ ثوانٍ.",
-          "es": "Llega al suelo cuando $h = 0$: $5t(4 − t) = 0$, es decir, en $t = 4$ s.",
-          "fr": "Elle retombe quand $h = 0$ : $5t(4 − t) = 0$, donc en $t = 4$ s."
+          "en": "The vertex is halfway, at $t = 2$ s, and the height is $h(2) = 40 − 20 = 20$ m.",
+          "ar": "الرأس في المنتصف، عند $t = 2$ ثانية، والارتفاع $h(2) = 40 − 20 = 20$ متراً.",
+          "es": "El vértice está a mitad de camino, en $t = 2$ s, y la altura es $h(2) = 40 − 20 = 20$ m.",
+          "fr": "Le sommet est à mi-chemin, en $t = 2$ s, et la hauteur est $h(2) = 40 − 20 = 20$ m."
         }
       ],
       "figure": {
@@ -600,10 +616,10 @@
         "fr": "$x = 3$ ou $x = −3$"
       },
       "why": {
-        "en": "Both $3²$ and $(−3)²$ equal 9. That is why the formula has a ±.",
-        "ar": "كل من $3²$ و $(−3)²$ يساوي ٩، ولهذا يحتوي القانون العام على ±.",
-        "es": "Tanto $3²$ como $(−3)²$ son iguales a 9. Por eso la fórmula lleva ±.",
-        "fr": "$3²$ et $(−3)²$ valent tous deux 9. C’est pourquoi la formule contient un ±."
+        "en": "Both $3²$ and $(−3)²$ equal 9, so there are two solutions.",
+        "ar": "كل من $3²$ و$(−3)²$ يساوي ٩، لذلك للمعادلة حلّان.",
+        "es": "Tanto $3²$ como $(−3)²$ son iguales a 9, así que hay dos soluciones.",
+        "fr": "$3²$ et $(−3)²$ valent tous deux 9 : il y a donc deux solutions."
       }
     },
     {
@@ -657,84 +673,10 @@
       "t": "history",
       "evidence": "documented",
       "text": {
-        "en": "Babylonian scribes solved problems equivalent to quadratic equations around 1800 BCE. Al-Khwarizmi (about 820 CE) justified the solution geometrically by literally completing a square, and Brahmagupta (628 CE) stated a rule equivalent to the formula for one root.",
-        "ar": "حلّ الكتبة البابليون مسائل تكافئ المعادلات التربيعية نحو عام ١٨٠٠ ق.م. وبرّر الخوارزمي (نحو ٨٢٠م) الحل هندسياً بإكمال مربع فعلياً، ونصّ براهماغوبتا (٦٢٨م) على قاعدة تكافئ القانون العام لإيجاد أحد الجذرين.",
-        "es": "Los escribas babilonios resolvían problemas equivalentes a ecuaciones cuadráticas hacia 1800 a. C. Al-Juarismi (hacia 820 d. C.) justificó la solución geométricamente completando literalmente un cuadrado, y Brahmagupta (628 d. C.) enunció una regla equivalente a la fórmula para una raíz.",
-        "fr": "Les scribes babyloniens résolvaient des problèmes équivalents à des équations du second degré vers 1800 av. J.-C. Al-Khwarizmi (vers 820) justifia la solution géométriquement en complétant littéralement un carré, et Brahmagupta (628) énonça une règle équivalente à la formule pour l’une des racines."
-      }
-    },
-    {
-      "t": "h",
-      "text": {
-        "en": "Completing the square is a picture",
-        "ar": "إكمال المربّع فكرة تُرى",
-        "es": "Completar el cuadrado es un dibujo",
-        "fr": "Compléter le carré, c’est un dessin"
-      }
-    },
-    {
-      "t": "p",
-      "text": {
-        "en": "Solve $x²+10x=39$. Start with a square of side $x$ and split the area $10x$ into two strips of width 5. Place them on adjacent sides of the square. What area is missing in the corner?",
-        "ar": "حلّ $x²+10x=39$. ابدأ بمربّع طول ضلعه $x$، وقسّم مساحة $10x$ إلى شريطين عرض كلٍّ منهما ٥. ضع الشريطين على ضلعين متجاورين. ما مساحة الركن الناقص؟",
-        "es": "Resuelve $x²+10x=39$. Empieza con un cuadrado de lado $x$ y divide el área $10x$ en dos franjas de ancho 5. Colócalas en lados contiguos del cuadrado. ¿Qué área falta en la esquina?",
-        "fr": "Résolvez $x²+10x=39$. Partez d’un carré de côté $x$ et partagez l’aire $10x$ en deux bandes de largeur 5. Placez-les sur deux côtés voisins du carré. Quelle aire manque dans le coin ?"
-      }
-    },
-    {
-      "t": "widget",
-      "w": "squareCorner"
-    },
-    {
-      "t": "example",
-      "title": {
-        "en": "From the missing corner to the roots",
-        "ar": "من الركن الناقص إلى الجذور",
-        "es": "De la esquina que falta a las raíces",
-        "fr": "Du coin manquant aux racines"
-      },
-      "steps": [
-        {
-          "en": "The gap is a square of side 5, so add its area $5²=25$ to both sides. The completed square has side $x+5$, and $(x+5)²=39+25=64$.",
-          "ar": "الفراغ مربّع طول ضلعه ٥. أضف مساحته $5²=25$ إلى طرفَي المعادلة. يصبح ضلع المربّع الكامل $x+5$، ونحصل على $(x+5)²=39+25=64$.",
-          "es": "El hueco es un cuadrado de lado 5, así que suma su área $5²=25$ en ambos lados. El cuadrado completo tiene lado $x+5$, y $(x+5)²=39+25=64$.",
-          "fr": "Le vide est un carré de côté 5 : ajoutez son aire $5²=25$ aux deux membres. Le carré complété a pour côté $x+5$, et $(x+5)²=39+25=64$."
-        },
-        {
-          "en": "If $x$ represents a length, take $x+5=8$ to get $x=3$. Algebra also allows $x+5=−8$, so the original equation has another root, $x=−13$. Completing the square in the general quadratic gives the quadratic formula.",
-          "ar": "إذا مثّل $x$ طولاً، فاختر $x+5=8$ لتحصل على $x=3$. ويسمح الجبر أيضاً بـ $x+5=−8$، فللمعادلة الأصلية جذر آخر هو $x=−13$. وبإكمال المربّع في المعادلة التربيعية العامّة نحصل على القانون العام.",
-          "es": "Si $x$ representa una longitud, toma $x+5=8$ para obtener $x=3$. El álgebra también permite $x+5=−8$, así que la ecuación original tiene otra raíz, $x=−13$. Completar el cuadrado en la cuadrática general da la fórmula cuadrática.",
-          "fr": "Si $x$ représente une longueur, prenez $x+5=8$ pour obtenir $x=3$. L’algèbre permet aussi $x+5=−8$ : l’équation de départ a donc une autre racine, $x=−13$. Compléter le carré dans le cas général donne la formule quadratique."
-        }
-      ],
-      "figure": {
-        "kind": "square-corner-example",
-        "extra": 5,
-        "caption": {
-          "en": "The two strips each have area 5x. The missing corner has area 25.",
-          "ar": "مساحة كل شريط 5x، ومساحة الركن الناقص ٢٥.",
-          "es": "Cada tira tiene área 5x. La esquina que falta tiene área 25.",
-          "fr": "Chaque bande a une aire de 5x. Le coin manquant a une aire de 25."
-        },
-        "dur": 2400
-      }
-    },
-    {
-      "t": "num",
-      "inlinePractice": true,
-      "q": {
-        "en": "What number completes the square in $x²+12x+…$?",
-        "ar": "ما العدد الذي يُكمل المربّع في $x²+12x+…$؟",
-        "es": "¿Qué número completa el cuadrado en $x²+12x+…$?",
-        "fr": "Quel nombre complète le carré dans $x²+12x+…$ ?"
-      },
-      "answer": 36,
-      "tol": 0,
-      "solution": {
-        "en": "Halve 12 to get the side length 6, then square it: $6²=36$.",
-        "ar": "اقسم ١٢ على ٢ لتحصل على طول ضلع الركن ٦، ثم ربّعه: $6²=36$.",
-        "es": "La mitad de 12 da el lado, 6; luego elévalo al cuadrado: $6²=36$.",
-        "fr": "Prenez la moitié de 12 pour obtenir le côté, 6, puis élevez-la au carré : $6²=36$."
+        "en": "Babylonian scribes solved problems equivalent to quadratic equations around 1800 BCE. Al-Khwarizmi (about 820 CE) justified the solution geometrically by literally completing a square, and Brahmagupta (628 CE) stated a rule for finding one root.",
+        "ar": "حلّ الكتبة البابليون مسائل تكافئ المعادلات التربيعية نحو عام ١٨٠٠ ق.م. وبرّر الخوارزمي (نحو ٨٢٠م) الحل هندسياً بإكمال مربع فعلياً، ونصّ براهماغوبتا (٦٢٨م) على قاعدة لإيجاد أحد الجذرين.",
+        "es": "Los escribas babilonios resolvían problemas equivalentes a ecuaciones cuadráticas hacia 1800 a. C. Al-Juarismi (hacia 820 d. C.) justificó la solución geométricamente completando literalmente un cuadrado, y Brahmagupta (628 d. C.) enunció una regla para hallar una raíz.",
+        "fr": "Les scribes babyloniens résolvaient des problèmes équivalents à des équations du second degré vers 1800 av. J.-C. Al-Khwarizmi (vers 820) justifia la solution géométriquement en complétant littéralement un carré, et Brahmagupta (628) énonça une règle pour trouver l’une des racines."
       }
     },
     {
@@ -786,10 +728,10 @@
       "answer": 1,
       "tol": 0,
       "solution": {
-        "en": "$Δ = 16 − 16 = 0$: one repeated root, $x = −2$, because $x² + 4x + 4 = (x + 2)²$.",
-        "ar": "$Δ = 16 − 16 = 0$: جذر واحد مكرر هو $x = −2$، لأن $x² + 4x + 4 = (x + 2)²$.",
-        "es": "$Δ = 16 − 16 = 0$: una raíz doble, $x = −2$, porque $x² + 4x + 4 = (x + 2)²$.",
-        "fr": "$Δ = 16 − 16 = 0$ : une racine double, $x = −2$, car $x² + 4x + 4 = (x + 2)²$."
+        "en": "$x² + 4x + 4 = (x + 2)²$, which is zero only at $x = −2$: one root.",
+        "ar": "$x² + 4x + 4 = (x + 2)²$، ولا يساوي صفراً إلا عند $x = −2$: جذر واحد.",
+        "es": "$x² + 4x + 4 = (x + 2)²$, que vale cero solo en $x = −2$: una raíz.",
+        "fr": "$x² + 4x + 4 = (x + 2)²$, qui ne vaut zéro qu’en $x = −2$ : une racine."
       }
     },
     {
@@ -803,32 +745,32 @@
       "answer": 9,
       "tol": 0,
       "solution": {
-        "en": "Vertex at $x = −[[6|2(−1)]] = 3$; $f(3) = −9 + 18 = 9$.",
-        "ar": "الرأس عند $x = −[[6|2(−1)]] = 3$، و $f(3) = −9 + 18 = 9$.",
-        "es": "Vértice en $x = −[[6|2(−1)]] = 3$; $f(3) = −9 + 18 = 9$.",
-        "fr": "Sommet en $x = −[[6|2(−1)]] = 3$ ; $f(3) = −9 + 18 = 9$."
+        "en": "$−x² + 6x = x(6 − x)$ is zero at $x = 0$ and $x = 6$. The vertex is halfway, at $x = 3$, and $f(3) = −9 + 18 = 9$.",
+        "ar": "$−x² + 6x = x(6 − x)$ يساوي صفراً عند $x = 0$ و$x = 6$. الرأس في المنتصف، عند $x = 3$، و$f(3) = −9 + 18 = 9$.",
+        "es": "$−x² + 6x = x(6 − x)$ vale cero en $x = 0$ y $x = 6$. El vértice está a mitad de camino, en $x = 3$, y $f(3) = −9 + 18 = 9$.",
+        "fr": "$−x² + 6x = x(6 − x)$ vaut zéro en $x = 0$ et $x = 6$. Le sommet est à mi-chemin, en $x = 3$, et $f(3) = −9 + 18 = 9$."
       }
     },
     {
       "t": "summary",
       "items": [
         {
-          "en": "$a$: opening and width; vertex at $x = −[[b|2a]]$.",
-          "ar": "$a$: اتجاه الفتحة والاتساع، والرأس عند $x = −[[b|2a]]$.",
-          "es": "$a$: abertura y anchura; vértice en $x = −[[b|2a]]$.",
-          "fr": "$a$ : ouverture et largeur ; sommet en $x = −[[b|2a]]$."
+          "en": "In a quadratic function the change is not fixed, but it goes up or down by the same amount at each equal step.",
+          "ar": "في الدالة التربيعية التغيّر ليس ثابتاً، لكنه يزيد أو ينقص بالمقدار نفسه مع كل خطوة متساوية.",
+          "es": "En una función cuadrática el cambio no es fijo, pero aumenta o disminuye en la misma cantidad en cada paso igual.",
+          "fr": "Dans une fonction du second degré, la variation n’est pas fixe, mais elle augmente ou diminue de la même quantité à chaque pas égal."
         },
         {
-          "en": "Completing the square reveals the vertex and leads to the quadratic formula.",
-          "ar": "إكمال المربع يكشف الرأس ويقود إلى القانون العام.",
-          "es": "Completar el cuadrado revela el vértice y conduce a la fórmula cuadrática.",
-          "fr": "Compléter le carré fait apparaître le sommet et mène à la formule quadratique."
+          "en": "Its graph is a parabola. The vertex is the highest or lowest point, and the two sides mirror each other.",
+          "ar": "رسمها قطع مكافئ. الرأس أعلى نقطة أو أخفض نقطة فيه، والجانبان متماثلان.",
+          "es": "Su gráfica es una parábola. El vértice es el punto más alto o más bajo, y los dos lados son simétricos.",
+          "fr": "Son graphique est une parabole. Le sommet est le point le plus haut ou le plus bas, et les deux côtés sont symétriques."
         },
         {
-          "en": "$Δ = b² − 4ac$ tells you whether there are 2, 1 or 0 real roots.",
-          "ar": "المميّز $Δ = b² − 4ac$ يحدد إن كان للمعادلة جذران أو جذر واحد أو لا جذور حقيقية.",
-          "es": "$Δ = b² − 4ac$ te dice si hay 2, 1 o 0 raíces reales.",
-          "fr": "$Δ = b² − 4ac$ indique s’il y a 2, 1 ou 0 racines réelles."
+          "en": "The roots are where the curve meets the horizontal axis. There can be two, one or none.",
+          "ar": "الجذور هي أماكن التقاء المنحنى بالمحور الأفقي. قد نجد جذرين، أو جذراً واحداً، أو لا نجد أي جذر.",
+          "es": "Las raíces son los puntos donde la curva toca el eje horizontal. Puede haber dos, una o ninguna.",
+          "fr": "Les racines sont les points où la courbe rencontre l’axe horizontal. Il peut y en avoir deux, une ou aucune."
         }
       ]
     }
@@ -892,16 +834,6 @@
         "ar": "شروح وتمارين بالعربية",
         "es": "explicaciones y práctica en árabe",
         "fr": "explications et exercices en arabe"
-      }
-    },
-    {
-      "title": "تقنية في دقيقة — القانون الذي حفظته في المدرسة كان صورة",
-      "url": "https://www.youtube.com/shorts/ShH9Tz7bn1U",
-      "note": {
-        "en": "Arabic Short by تقنية في دقيقة. The worked example and diagram were created for Understand Math.",
-        "ar": "مقطع عربي من قناة «تقنية في دقيقة». المثال المحلول والرسم من إعداد موقع افهم الرياضيات.",
-        "es": "Video corto en árabe de تقنية في دقيقة. El ejemplo resuelto y el diagrama se crearon para Entiende las Matemáticas.",
-        "fr": "Short en arabe de la chaîne تقنية في دقيقة. L’exemple résolu et le schéma ont été créés pour Comprendre les Mathématiques."
       }
     }
   ],

@@ -18,29 +18,29 @@
     "fr": "Fonctions linéaires"
   },
   "question": {
-    "en": "A pool starts with 2000 litres and gains 500 litres each hour. How do those two numbers appear on its graph?",
-    "ar": "يبدأ حوض بـ٢٠٠٠ لتر، ويزداد ماؤه ٥٠٠ لتر كل ساعة. أين يظهر هذان العددان على الرسم؟",
-    "es": "Una piscina empieza con 2000 litros y gana 500 litros cada hora. ¿Cómo aparecen esos dos números en su gráfica?",
-    "fr": "Une piscine contient 2000 litres au départ et gagne 500 litres par heure. Comment ces deux nombres apparaissent-ils sur son graphique ?"
+    "en": "A pool holds 2000 litres and gains 500 litres each hour. How much water will it hold after 3 hours?",
+    "ar": "في مسبح ٢٠٠٠ لتر، ويُضاف إليه ٥٠٠ لتر كل ساعة. كم لتراً سيصبح فيه بعد ٣ ساعات؟",
+    "es": "Una piscina tiene 2000 litros y gana 500 litros cada hora. ¿Cuánta agua tendrá después de 3 horas?",
+    "fr": "Une piscine contient 2000 litres et gagne 500 litres par heure. Combien d’eau contiendra-t-elle après 3 heures ?"
   },
   "objectives": [
     {
-      "en": "Interpret slope as a rate of change and the intercept as a starting value.",
-      "ar": "تفسير الميل معدلاً للتغير والمقطع قيمةً ابتدائية.",
-      "es": "Interpretar la pendiente como tasa de cambio y la ordenada al origen como valor inicial.",
-      "fr": "Interpréter la pente comme un taux de variation et l’ordonnée à l’origine comme une valeur de départ."
+      "en": "See the slope as the amount added or removed at each step.",
+      "ar": "فهم الميل على أنه مقدار الزيادة أو النقصان في كل خطوة.",
+      "es": "Ver la pendiente como la cantidad que se suma o se quita en cada paso.",
+      "fr": "Voir la pente comme la quantité ajoutée ou retirée à chaque pas."
     },
     {
-      "en": "Write $y = mx + b$ from a description or two points.",
-      "ar": "كتابة $y = mx + b$ من وصف أو من نقطتين.",
-      "es": "Escribir $y = mx + b$ a partir de una descripción o de dos puntos.",
-      "fr": "Écrire $y = mx + b$ à partir d’une description ou de deux points."
+      "en": "Find where a line meets the $y$-axis and the $x$-axis, and say what each point means.",
+      "ar": "معرفة أين يقطع الخط محور $y$ ومحور $x$، وماذا تعني كل نقطة.",
+      "es": "Encontrar dónde corta una recta el eje $y$ y el eje $x$, y decir qué significa cada punto.",
+      "fr": "Trouver où une droite coupe l’axe des $y$ et l’axe des $x$, et dire ce que signifie chaque point."
     },
     {
-      "en": "Use linear models to make predictions.",
-      "ar": "استخدام النماذج الخطية للتنبؤ.",
-      "es": "Usar modelos lineales para hacer predicciones.",
-      "fr": "Utiliser des modèles linéaires pour faire des prévisions."
+      "en": "Write $y = mx + b$ from a story or from two points.",
+      "ar": "كتابة $y = mx + b$ من قصة أو من نقطتين.",
+      "es": "Escribir $y = mx + b$ a partir de una historia o de dos puntos.",
+      "fr": "Écrire $y = mx + b$ à partir d’une histoire ou de deux points."
     }
   ],
   "blocks": [
@@ -62,200 +62,333 @@
         "fr": "Remplir une piscine"
       },
       "text": {
-        "en": "A pool already holds 2000 litres. A hose adds 500 litres every hour. The amount of water is a function of time with a **starting value** and a **constant rate**.",
-        "ar": "في مسبح ٢٠٠٠ لتر من الماء. يضيف خرطوم ٥٠٠ لتر كل ساعة. كمية الماء دالة في الزمن لها **قيمة ابتدائية** و**معدل ثابت**.",
-        "es": "Una piscina ya contiene 2000 litros. Una manguera añade 500 litros cada hora. La cantidad de agua es una función del tiempo con un **valor inicial** y una **tasa constante**.",
-        "fr": "Une piscine contient déjà 2000 litres. Un tuyau ajoute 500 litres par heure. La quantité d’eau est une fonction du temps avec une **valeur de départ** et un **taux constant**."
+        "en": "A pool has 2000 litres of water. We open the tap, and 500 litres are added every hour. **How many litres will there be after 3 hours?**",
+        "ar": "في مسبح ٢٠٠٠ لتر من الماء. فتحنا الصنبور، فصار يُضاف ٥٠٠ لتر كل ساعة. **كم لتراً سيصبح في المسبح بعد ٣ ساعات؟**",
+        "es": "Una piscina tiene 2000 litros de agua. Abrimos el grifo y se añaden 500 litros cada hora. **¿Cuántos litros habrá después de 3 horas?**",
+        "fr": "Une piscine contient 2000 litres d’eau. On ouvre le robinet, et 500 litres s’ajoutent chaque heure. **Combien de litres y aura-t-il après 3 heures ?**"
+      }
+    },
+    {
+      "t": "widget",
+      "w": "poolGuess"
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "In words: the water now = the water at the start + 500 for each hour. After $t$ hours: $W = 2000 + 500t$. The 500 is the **slope**: how much the water rises every hour.",
+        "ar": "بالكلمات: الماء الآن = ماء البداية + ٥٠٠ عن كل ساعة. وبعد $t$ ساعة: $W = 2000 + 500t$. العدد ٥٠٠ هو **الميل**، أي مقدار الزيادة كل ساعة.",
+        "es": "En palabras: el agua de ahora = el agua del principio + 500 por cada hora. Después de $t$ horas: $W = 2000 + 500t$. El 500 es la **pendiente**: cuánto sube el agua cada hora.",
+        "fr": "Avec des mots : l’eau maintenant = l’eau du départ + 500 pour chaque heure. Après $t$ heures : $W = 2000 + 500t$. Le 500 est la **pente** : ce que l’eau gagne chaque heure."
       }
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🏊",
-          "label": {
-            "en": "Water already in the pool",
-            "ar": "الماء الموجود في المسبح",
-            "es": "Agua que ya hay en la piscina",
-            "fr": "Eau déjà dans la piscine"
-          },
-          "value": "2000 L"
-        },
-        {
-          "icon": "💧",
-          "label": {
-            "en": "Added each hour",
-            "ar": "يُضاف كل ساعة",
-            "es": "Se añade cada hora",
-            "fr": "Ajout par heure"
-          },
-          "value": "+500 L"
-        },
-        {
-          "icon": "⏱️",
-          "label": {
-            "en": "After one hour",
-            "ar": "بعد ساعة واحدة",
-            "es": "Después de una hora",
-            "fr": "Après une heure"
-          },
-          "value": "2500 L"
-        }
-      ],
+      "kind": "pool-steps",
       "caption": {
-        "en": "Water already in the pool (2000 L), Added each hour (+500 L), After one hour (2500 L).",
-        "ar": "الماء الموجود في المسبح (2000 L)، يُضاف كل ساعة (+500 L)، بعد ساعة واحدة (2500 L).",
-        "es": "Agua que ya hay en la piscina (2000 L), Se añade cada hora (+500 L), Después de una hora (2500 L).",
-        "fr": "Eau déjà dans la piscine (2000 L), ajout par heure (+500 L), après une heure (2500 L)."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "chart",
-      "max": 4000,
-      "items": [
-        {
-          "label": {
-            "en": "0 h",
-            "ar": "٠ ساعة",
-            "es": "0 h",
-            "fr": "0 h"
-          },
-          "value": 2000
-        },
-        {
-          "label": {
-            "en": "1 h",
-            "ar": "ساعة",
-            "es": "1 h",
-            "fr": "1 h"
-          },
-          "value": 2500
-        },
-        {
-          "label": {
-            "en": "2 h",
-            "ar": "ساعتان",
-            "es": "2 h",
-            "fr": "2 h"
-          },
-          "value": 3000
-        },
-        {
-          "label": {
-            "en": "3 h",
-            "ar": "٣ ساعات",
-            "es": "3 h",
-            "fr": "3 h"
-          },
-          "value": 3500
-        },
-        {
-          "label": {
-            "en": "4 h",
-            "ar": "٤ ساعات",
-            "es": "4 h",
-            "fr": "4 h"
-          },
-          "value": 4000
-        }
-      ],
-      "caption": {
-        "en": "Litres in the pool: the same 500 L added every hour.",
-        "ar": "اللترات في المسبح: ٥٠٠ لتر نفسها تُضاف كل ساعة.",
-        "es": "Litros en la piscina: los mismos 500 L añadidos cada hora.",
-        "fr": "Litres dans la piscine : les mêmes 500 L ajoutés chaque heure."
-      }
-    },
-    {
-      "t": "table",
-      "head": [
-        {
-          "en": "Hours $t$",
-          "ar": "الساعات $t$",
-          "es": "Horas $t$",
-          "fr": "Heures $t$"
-        },
-        "0",
-        "1",
-        "2",
-        "3",
-        "4"
-      ],
-      "rows": [
-        [
-          {
-            "en": "Water $W$ (L)",
-            "ar": "الماء $W$ (لتر)",
-            "es": "Agua $W$ (L)",
-            "fr": "Eau $W$ (L)"
-          },
-          "2000",
-          "2500",
-          "3000",
-          "3500",
-          "4000"
-        ],
-        [
-          {
-            "en": "Change",
-            "ar": "التغيّر",
-            "es": "Cambio",
-            "fr": "Variation"
-          },
-          "—",
-          "+500",
-          "+500",
-          "+500",
-          "+500"
-        ]
-      ],
-      "caption": {
-        "en": "Constant change each hour → straight-line graph.",
-        "ar": "تغيّر ثابت كل ساعة ← رسم مستقيم.",
-        "es": "Cambio constante cada hora → gráfica en línea recta.",
-        "fr": "Variation constante à chaque heure → le graphique est une droite."
+        "en": "Each step of one hour to the right goes up 500 litres. The steps are equal, so the points lie on a straight line.",
+        "ar": "كل خطوة ساعة واحدة إلى اليمين ترفعنا ٥٠٠ لتر. الدرجات متساوية، لذلك تقع النقاط على خط مستقيم.",
+        "es": "Cada paso de una hora a la derecha sube 500 litros. Los escalones son iguales, por eso los puntos están en una línea recta.",
+        "fr": "Chaque pas d’une heure vers la droite fait monter de 500 litres. Les marches sont égales, donc les points sont alignés."
       }
     },
     {
       "t": "p",
       "text": {
-        "en": "So $W(t) = 500t + 2000$: the slope 500 is the rate (litres per hour) and the intercept 2000 is the amount at $t = 0$. Every linear function has this structure, and recognising it in a story is the main skill.",
-        "ar": "إذن $W(t) = 500t + 2000$: الميل ٥٠٠ هو المعدل (لتر في الساعة)، والمقطع ٢٠٠٠ هو الكمية عند $t = 0$. وكل دالة خطية لها هذه البنية، وتمييزها داخل القصة هو المهارة الأساسية.",
-        "es": "Así, $W(t) = 500t + 2000$: la pendiente 500 es la tasa (litros por hora) y la ordenada al origen 2000 es la cantidad en $t = 0$. Toda función lineal tiene esta estructura, y reconocerla en una historia es la habilidad principal.",
-        "fr": "Donc $W(t) = 500t + 2000$ : la pente 500 est le taux (litres par heure) et l’ordonnée à l’origine 2000 est la quantité à $t = 0$. Toute fonction linéaire a cette structure, et l’essentiel est de savoir la reconnaître dans une situation."
+        "en": "**The slope is like stairs.** It tells you how much you go up or down at each step to the right.",
+        "ar": "**الميل مثل الدرج.** يخبرك كم تصعد أو تنزل مع كل خطوة إلى اليمين.",
+        "es": "**La pendiente es como una escalera.** Te dice cuánto subes o bajas con cada paso a la derecha.",
+        "fr": "**La pente est comme un escalier.** Elle dit de combien on monte ou on descend à chaque pas vers la droite."
+      }
+    },
+    {
+      "t": "widget",
+      "w": "slopeStairs"
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Draining the pool",
+        "ar": "إفراغ المسبح",
+        "es": "Vaciar la piscina",
+        "fr": "Vider la piscine"
+      },
+      "text": {
+        "en": "Now the pool has 2000 litres and **loses** 500 litres every hour. The slope is −500, so the line goes down. When will the pool be empty?",
+        "ar": "الآن في المسبح ٢٠٠٠ لتر، و**ينقص** ٥٠٠ لتر كل ساعة. الميل $−500$، لذلك ينزل الخط. متى يفرغ المسبح؟",
+        "es": "Ahora la piscina tiene 2000 litros y **pierde** 500 litros cada hora. La pendiente es −500, por eso la recta baja. ¿Cuándo estará vacía?",
+        "fr": "Maintenant, la piscine contient 2000 litres et **perd** 500 litres chaque heure. La pente est −500, donc la droite descend. Quand sera-t-elle vide ?"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "pool-intercepts",
+      "still": true,
+      "caption": {
+        "en": "The line crosses each axis at a point with a simple meaning.",
+        "ar": "يقطع الخط كل محور في نقطة لها معنى بسيط.",
+        "es": "La recta corta cada eje en un punto con un significado sencillo.",
+        "fr": "La droite coupe chaque axe en un point qui a un sens simple."
+      }
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "**y-intercept** (y-int): where the line crosses the y-axis. Here $x = 0$: no time has passed, and there are 2000 litres.",
+          "ar": "**المقطع الصادي (y-int):** حيث يقطع الخط محور $y$. هنا $x = 0$: لم يمر أي وقت، وفي المسبح ٢٠٠٠ لتر.",
+          "es": "**Corte con el eje y** (ordenada al origen): aquí $x = 0$. No ha pasado tiempo y hay 2000 litros.",
+          "fr": "**Ordonnée à l’origine** : où la droite coupe l’axe des y. Ici $x = 0$ : aucun temps n’est passé, et il y a 2000 litres."
+        },
+        {
+          "en": "**x-intercept** (x-int): where the line crosses the x-axis. Here $y = 0$: no water is left, after 4 hours.",
+          "ar": "**المقطع السيني (x-int):** حيث يقطع الخط محور $x$. هنا $y = 0$: لم يبق ماء، وذلك بعد ٤ ساعات.",
+          "es": "**Corte con el eje x** (abscisa al origen): aquí $y = 0$. No queda agua, después de 4 horas.",
+          "fr": "**Abscisse à l’origine** : où la droite coupe l’axe des x. Ici $y = 0$ : il n’y a plus d’eau, après 4 heures."
+        }
+      ]
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Find the slope by counting steps",
+        "ar": "أوجد الميل بعدّ الخطوات",
+        "es": "Halla la pendiente contando pasos",
+        "fr": "Trouver la pente en comptant les pas"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Choose two points on the line. Count the steps to the right, $Δx$. Then count the steps up or down, $Δy$. Steps down are negative. Divide:",
+        "ar": "اختر نقطتين على الخط. عُدّ الخطوات إلى اليمين، وهي $Δx$. ثم عُدّ الخطوات إلى الأعلى أو الأسفل، وهي $Δy$. النزول سالب. ثم اقسم:",
+        "es": "Elige dos puntos de la recta. Cuenta los pasos a la derecha, $Δx$. Luego cuenta los pasos hacia arriba o abajo, $Δy$. Hacia abajo son negativos. Divide:",
+        "fr": "Choisissez deux points de la droite. Comptez les pas vers la droite, $Δx$. Comptez ensuite les pas vers le haut ou vers le bas, $Δy$. Vers le bas, ils sont négatifs. Divisez :"
+      }
+    },
+    {
+      "t": "eq",
+      "tex": "m = [[Δy|Δx]] = [[y₂ − y₁|x₂ − x₁]]"
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Positive slope: every 3 steps right, 4 steps up",
+        "ar": "ميل موجب: كل ٣ خطوات يميناً تتبعها ٤ خطوات للأعلى",
+        "es": "Pendiente positiva: cada 3 pasos a la derecha, 4 hacia arriba",
+        "fr": "Pente positive : tous les 3 pas à droite, 4 pas vers le haut"
+      },
+      "steps": [
+        {
+          "en": "Start at $(0,1)$. Count 3 steps right (green), then 4 steps up (orange). You reach $(3,5)$.",
+          "ar": "ابدأ من $(0,1)$. عُدّ ٣ خطوات إلى اليمين (الأخضر)، ثم ٤ خطوات إلى الأعلى (البرتقالي). تصل إلى $(3,5)$.",
+          "es": "Empieza en $(0,1)$. Cuenta 3 pasos a la derecha (verde) y luego 4 hacia arriba (naranja). Llegas a $(3,5)$.",
+          "fr": "Partez de $(0,1)$. Comptez 3 pas vers la droite (vert), puis 4 pas vers le haut (orange). Vous arrivez à $(3,5)$."
+        },
+        {
+          "en": "Repeat the same steps: 3 right, 4 up. You reach $(6,9)$, which is on the same line.",
+          "ar": "كرّر الخطوات نفسها: ٣ يميناً ثم ٤ للأعلى. تصل إلى $(6,9)$، وهي على الخط نفسه.",
+          "es": "Repite los mismos pasos: 3 a la derecha, 4 hacia arriba. Llegas a $(6,9)$, que está en la misma recta.",
+          "fr": "Répétez les mêmes pas : 3 à droite, 4 vers le haut. Vous arrivez à $(6,9)$, sur la même droite."
+        },
+        {
+          "en": "Slope = steps up ÷ steps right: $m = [[4|3]]$. It is positive because the line goes up.",
+          "ar": "الميل = خطوات الصعود ÷ خطوات اليمين: $m = [[4|3]]$. وهو موجب لأن الخط يصعد.",
+          "es": "Pendiente = pasos hacia arriba ÷ pasos a la derecha: $m = [[4|3]]$. Es positiva porque la recta sube.",
+          "fr": "Pente = pas vers le haut ÷ pas vers la droite : $m = [[4|3]]$. Elle est positive, car la droite monte."
+        }
+      ],
+      "explains": true
+    },
+    {
+      "t": "visual",
+      "kind": "slope",
+      "points": [
+        [
+          0,
+          1
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          6,
+          9
+        ]
+      ],
+      "caption": {
+        "en": "The same move twice: 3 steps right, then 4 steps up.",
+        "ar": "الحركة نفسها مرتين: ٣ خطوات يميناً، ثم ٤ خطوات للأعلى.",
+        "es": "El mismo movimiento dos veces: 3 pasos a la derecha y 4 hacia arriba.",
+        "fr": "Le même déplacement deux fois : 3 pas à droite, puis 4 pas vers le haut."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Negative slope: every 3 steps right, 4 steps down",
+        "ar": "ميل سالب: كل ٣ خطوات يميناً تتبعها ٤ خطوات للأسفل",
+        "es": "Pendiente negativa: cada 3 pasos a la derecha, 4 hacia abajo",
+        "fr": "Pente négative : tous les 3 pas à droite, 4 pas vers le bas"
+      },
+      "steps": [
+        {
+          "en": "Start at $(0,9)$. Count 3 steps right (green), then 4 steps down (red). You reach $(3,5)$.",
+          "ar": "ابدأ من $(0,9)$. عُدّ ٣ خطوات إلى اليمين (الأخضر)، ثم ٤ خطوات إلى الأسفل (الأحمر). تصل إلى $(3,5)$.",
+          "es": "Empieza en $(0,9)$. Cuenta 3 pasos a la derecha (verde) y luego 4 hacia abajo (rojo). Llegas a $(3,5)$.",
+          "fr": "Partez de $(0,9)$. Comptez 3 pas vers la droite (vert), puis 4 pas vers le bas (rouge). Vous arrivez à $(3,5)$."
+        },
+        {
+          "en": "Repeat the same steps: 3 right, 4 down. You reach $(6,1)$, which is on the same line.",
+          "ar": "كرّر الخطوات نفسها: ٣ يميناً ثم ٤ للأسفل. تصل إلى $(6,1)$، وهي على الخط نفسه.",
+          "es": "Repite los mismos pasos: 3 a la derecha, 4 hacia abajo. Llegas a $(6,1)$, que está en la misma recta.",
+          "fr": "Répétez les mêmes pas : 3 à droite, 4 vers le bas. Vous arrivez à $(6,1)$, sur la même droite."
+        },
+        {
+          "en": "Steps down are negative, so $m = [[−4|3]] = −[[4|3]]$. The line goes down.",
+          "ar": "خطوات النزول سالبة، إذن $m = [[−4|3]] = −[[4|3]]$. والخط ينزل.",
+          "es": "Los pasos hacia abajo son negativos, así que $m = [[−4|3]] = −[[4|3]]$. La recta baja.",
+          "fr": "Les pas vers le bas sont négatifs, donc $m = [[−4|3]] = −[[4|3]]$. La droite descend."
+        }
+      ],
+      "explains": true
+    },
+    {
+      "t": "visual",
+      "kind": "slope",
+      "points": [
+        [
+          0,
+          9
+        ],
+        [
+          3,
+          5
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "caption": {
+        "en": "The same move twice: 3 steps right, then 4 steps down.",
+        "ar": "الحركة نفسها مرتين: ٣ خطوات يميناً، ثم ٤ خطوات للأسفل.",
+        "es": "El mismo movimiento dos veces: 3 pasos a la derecha y 4 hacia abajo.",
+        "fr": "Le même déplacement deux fois : 3 pas à droite, puis 4 pas vers le bas."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Zero slope: right 3, stay at the same height",
+        "ar": "ميل صفري: ٣ يميناً مع بقاء الارتفاع ثابتاً",
+        "es": "Pendiente cero: 3 a la derecha, misma altura",
+        "fr": "Pente nulle : 3 vers la droite, à la même hauteur"
+      },
+      "steps": [
+        {
+          "en": "Go 3 right and your height stays 4, like walking on flat ground. From $(0,4)$ you reach $(3,4)$.",
+          "ar": "تحرّك ٣ يميناً فيبقى ارتفاعك ٤، كأنك تمشي على أرض مستوية. من $(0,4)$ تصل إلى $(3,4)$.",
+          "es": "Avanza 3 a la derecha y tu altura sigue en 4, como en terreno llano. Desde $(0,4)$ llegas a $(3,4)$.",
+          "fr": "Avancez de 3 vers la droite et votre hauteur reste 4, comme sur un terrain plat. De $(0,4)$, vous arrivez à $(3,4)$."
+        },
+        {
+          "en": "The slope is $m = [[0|3]] = 0$: no climb at all. The line $y=4$ is horizontal.",
+          "ar": "الميل $m = [[0|3]] = 0$: لا صعود إطلاقاً. المستقيم $y=4$ أفقي.",
+          "es": "La pendiente es $m = [[0|3]] = 0$: no hay subida. La recta $y=4$ es horizontal.",
+          "fr": "La pente est $m = [[0|3]] = 0$ : aucune montée. La droite $y=4$ est horizontale."
+        }
+      ],
+      "explains": true
+    },
+    {
+      "t": "visual",
+      "kind": "slope",
+      "points": [
+        [
+          0,
+          4
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "caption": {
+        "en": "3 steps right, 0 steps up: the height never changes.",
+        "ar": "٣ خطوات يميناً و٠ للأعلى: الارتفاع لا يتغيّر.",
+        "es": "3 pasos a la derecha, 0 hacia arriba: la altura no cambia.",
+        "fr": "3 pas à droite, 0 vers le haut : la hauteur ne change jamais."
+      }
+    },
+    {
+      "t": "example",
+      "title": {
+        "en": "Undefined slope: up 4, no horizontal change",
+        "ar": "ميل غير معرّف: ٤ صعوداً دون تغيّر أفقي",
+        "es": "Pendiente no definida: 4 arriba, sin cambio horizontal",
+        "fr": "Pente non définie : 4 vers le haut, aucune variation horizontale"
+      },
+      "steps": [
+        {
+          "en": "Go straight up from $(2,1)$ to $(2,5)$, like a wall. You climb 4 and move 0 to the side.",
+          "ar": "اصعد رأسياً من $(2,1)$ إلى $(2,5)$ كأنه جدار. تصعد ٤ ولا تتحرك أفقياً.",
+          "es": "Sube en vertical de $(2,1)$ a $(2,5)$, como por una pared. Subes 4 y avanzas 0.",
+          "fr": "Montez tout droit de $(2,1)$ à $(2,5)$, comme le long d’un mur. Vous montez de 4 et avancez de 0."
+        },
+        {
+          "en": "The slope would be $[[4|0]]$, and we cannot divide by 0. A vertical line has no slope.",
+          "ar": "سيكون الميل $[[4|0]]$، ولا يمكن القسمة على صفر. المستقيم الرأسي ليس له ميل معرّف.",
+          "es": "La pendiente sería $[[4|0]]$ y no se puede dividir entre 0. Una recta vertical no tiene pendiente.",
+          "fr": "La pente serait $[[4|0]]$, et on ne peut pas diviser par 0. Une droite verticale n’a pas de pente."
+        }
+      ],
+      "explains": true
+    },
+    {
+      "t": "visual",
+      "kind": "slope",
+      "points": [
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          5
+        ],
+        [
+          2,
+          9
+        ]
+      ],
+      "caption": {
+        "en": "4 steps up, 0 steps right: the line is like a wall.",
+        "ar": "٤ خطوات للأعلى و٠ لليمين: الخط مثل الجدار.",
+        "es": "4 pasos hacia arriba, 0 a la derecha: la recta es como una pared.",
+        "fr": "4 pas vers le haut, 0 à droite : la droite est comme un mur."
       }
     },
     {
       "t": "h",
       "text": {
-        "en": "Same step every time",
-        "ar": "الخطوة نفسها في كل مرة",
-        "es": "El mismo paso cada vez",
-        "fr": "Toujours le même pas"
+        "en": "The rule: y = mx + b",
+        "ar": "القاعدة: y = mx + b",
+        "es": "La regla: y = mx + b",
+        "fr": "La règle : y = mx + b"
       }
     },
     {
       "t": "p",
       "text": {
-        "en": "A taxi starts at 10 and adds 2.5 for every kilometre. Each extra kilometre adds the **same** amount, so the graph of cost against distance is a straight line. That constant step is the slope; the starting fee is where the line crosses the y-axis.",
-        "ar": "تبدأ أجرة سيارة الأجرة من ١٠ وتزيد ٢٫٥ لكل كيلومتر. كل كيلومتر إضافي يضيف المقدار **نفسه**، لذا يكون رسم التكلفة مقابل المسافة خطاً مستقيماً. هذه الخطوة الثابتة هي الميل، والأجرة الابتدائية هي نقطة تقاطع المستقيم مع محور الصادات.",
-        "es": "Un taxi empieza en 10 y suma 2.5 por cada kilómetro. Cada kilómetro adicional suma la **misma** cantidad, así que la gráfica del costo según la distancia es una línea recta. Ese paso constante es la pendiente; la tarifa inicial es donde la recta corta el eje y.",
-        "fr": "Un taxi démarre à 10 et ajoute 2.5 par kilomètre. Chaque kilomètre de plus ajoute la **même** somme, donc le graphique du coût en fonction de la distance est une droite. Ce pas constant est la pente ; la prise en charge est le point où la droite coupe l’axe des y."
-      }
-    },
-    {
-      "t": "widget",
-      "w": "linear"
-    },
-    {
-      "t": "def",
-      "text": {
-        "en": "A linear function has the form $f(x) = mx + b$. The slope $m$ is the change in $y$ for each increase of 1 in $x$; $b = f(0)$ is the y-intercept.",
-        "ar": "الدالة الخطية على الصورة $f(x) = mx + b$. الميل $m$ هو التغير في $y$ عند زيادة $x$ بمقدار ١، و $b = f(0)$ هو المقطع الصادي.",
-        "es": "Una función lineal tiene la forma $f(x) = mx + b$. La pendiente $m$ es el cambio de $y$ por cada aumento de 1 en $x$; $b = f(0)$ es la ordenada al origen.",
-        "fr": "Ici, une fonction linéaire a la forme $f(x) = mx + b$ (on parle aussi de fonction affine). La pente $m$ est la variation de $y$ quand $x$ augmente de 1 ; $b = f(0)$ est l’ordonnée à l’origine."
+        "en": "A taxi costs 10 riyals at the start and 2.5 for each kilometre: $y = 2.5x + 10$. The number multiplied by $x$ is the slope, $m = 2.5$. The number alone is the starting value, $b = 10$.",
+        "ar": "أجرة سيارة ١٠ ريالات عند الركوب، و٢٫٥ لكل كيلومتر: $y = 2.5x + 10$. العدد المضروب في $x$ هو الميل $m = 2.5$. والعدد الذي يقف وحده هو قيمة البداية $b = 10$.",
+        "es": "Un taxi cuesta 10 riyales al subir y 2.5 por kilómetro: $y = 2.5x + 10$. El número que multiplica a $x$ es la pendiente, $m = 2.5$. El número que está solo es el valor inicial, $b = 10$.",
+        "fr": "Un taxi coûte 10 riyals au départ et 2.5 par kilomètre : $y = 2.5x + 10$. Le nombre qui multiplie $x$ est la pente, $m = 2.5$. Le nombre seul est la valeur de départ, $b = 10$."
       }
     },
     {
@@ -328,231 +461,12 @@
       }
     },
     {
-      "t": "eq",
-      "tex": {
-        "en": "m = [[change in y|change in x]] = [[y₂ − y₁|x₂ − x₁]]",
-        "ar": "m = [[change in y|change in x]] = [[y₂ − y₁|x₂ − x₁]]",
-        "es": "m = [[cambio en y|cambio en x]] = [[y₂ − y₁|x₂ − x₁]]",
-        "fr": "m = [[variation de y|variation de x]] = [[y₂ − y₁|x₂ − x₁]]"
-      }
-    },
-    {
       "t": "why",
       "text": {
-        "en": "If the rate of change is constant, then from any point, moving 1 to the right always raises $y$ by $m$. Points that keep that same steepness all lie on one straight line. Positive $m$ means rising, negative means falling, $m = 0$ means flat.",
-        "ar": "إذا كان معدل التغير ثابتاً، فإن التحرك ١ إلى اليمين من أي نقطة يرفع $y$ دائماً بمقدار $m$. والنقاط التي تحافظ على الانحدار نفسه تقع كلها على مستقيم واحد. الميل الموجب يعني الصعود، والسالب يعني الهبوط، و $m = 0$ يعني خطاً أفقياً.",
-        "es": "Si la tasa de cambio es constante, entonces desde cualquier punto, moverse 1 a la derecha siempre sube $y$ en $m$. Los puntos que mantienen esa misma inclinación están todos en una recta. $m$ positiva significa que sube; negativa, que baja; $m = 0$, que es horizontal.",
-        "fr": "Si le taux de variation est constant, alors, à partir de n’importe quel point, avancer de 1 vers la droite fait toujours monter $y$ de $m$. Les points qui gardent cette même inclinaison sont tous sur une même droite. $m$ positif : la droite monte ; négatif : elle descend ; $m = 0$ : elle est horizontale."
-      }
-    },
-    {
-      "t": "h",
-      "text": {
-        "en": "Four kinds of slope",
-        "ar": "أربعة أنواع من الميل",
-        "es": "Cuatro tipos de pendiente",
-        "fr": "Quatre sortes de pente"
-      }
-    },
-    {
-      "t": "p",
-      "text": {
-        "en": "Start at a point on the line and choose another point. Find the horizontal change $Δx$ and the vertical change $Δy$. The slope tells you how much $y$ changes for a given change in $x$. On a straight line, the same horizontal step gives the same vertical change wherever you start.",
-        "ar": "ابدأ من نقطة على المستقيم واختر نقطة أخرى. احسب التغيّر الأفقي $Δx$ والتغيّر الرأسي $Δy$. يخبرك الميل بمقدار تغيّر $y$ عندما تتغيّر $x$. وعلى المستقيم، تؤدي الخطوة الأفقية نفسها إلى التغيّر الرأسي نفسه أينما بدأت.",
-        "es": "Empieza en un punto de la recta y elige otro. Halla el cambio horizontal $Δx$ y el vertical $Δy$. La pendiente te dice cuánto cambia $y$ para un cambio dado de $x$. En una recta, el mismo paso horizontal da el mismo cambio vertical empieces donde empieces.",
-        "fr": "Partez d’un point de la droite et choisissez-en un autre. Trouvez la variation horizontale $Δx$ et la variation verticale $Δy$. La pente indique de combien $y$ change pour une variation donnée de $x$. Sur une droite, le même pas horizontal donne la même variation verticale, quel que soit le point de départ."
-      }
-    },
-    {
-      "t": "example",
-      "title": {
-        "en": "Positive slope: right 3, up 4",
-        "ar": "ميل موجب: ٣ يميناً و٤ صعوداً",
-        "es": "Pendiente positiva: 3 a la derecha, 4 arriba",
-        "fr": "Pente positive : 3 vers la droite, 4 vers le haut"
-      },
-      "steps": [
-        {
-          "en": "Go 3 right and you climb 4, like walking uphill. From $(0,1)$ you reach $(3,5)$, then $(6,9)$.",
-          "ar": "تحرّك ٣ يميناً فتصعد ٤، كأنك تمشي صعوداً. من $(0,1)$ تصل إلى $(3,5)$ ثم إلى $(6,9)$.",
-          "es": "Avanza 3 a la derecha y subes 4, como al caminar cuesta arriba. Desde $(0,1)$ llegas a $(3,5)$ y luego a $(6,9)$.",
-          "fr": "Avancez de 3 vers la droite et vous montez de 4, comme sur une côte. De $(0,1)$, vous arrivez à $(3,5)$, puis à $(6,9)$."
-        },
-        {
-          "en": "The slope is climb ÷ step: $m = [[4|3]]$. It is positive because the line goes up.",
-          "ar": "الميل = الصعود ÷ الخطوة: $m = [[4|3]]$. وهو موجب لأن المستقيم يصعد.",
-          "es": "La pendiente es subida ÷ avance: $m = [[4|3]]$. Es positiva porque la recta sube.",
-          "fr": "La pente est montée ÷ avancée : $m = [[4|3]]$. Elle est positive, car la droite monte."
-        }
-      ],
-      "explains": true
-    },
-    {
-      "t": "visual",
-      "kind": "slope",
-      "points": [
-        [
-          0,
-          1
-        ],
-        [
-          3,
-          5
-        ],
-        [
-          6,
-          9
-        ]
-      ],
-      "caption": {
-        "en": "A rising line repeats the step +3 horizontally, +4 vertically.",
-        "ar": "يكرّر المستقيم الصاعد الخطوة +٣ أفقياً و+٤ رأسياً.",
-        "es": "Una recta creciente repite el paso +3 en horizontal, +4 en vertical.",
-        "fr": "Une droite montante répète le pas +3 horizontalement, +4 verticalement."
-      }
-    },
-    {
-      "t": "example",
-      "title": {
-        "en": "Negative slope: right 3, down 4",
-        "ar": "ميل سالب: ٣ يميناً و٤ نزولاً",
-        "es": "Pendiente negativa: 3 a la derecha, 4 abajo",
-        "fr": "Pente négative : 3 vers la droite, 4 vers le bas"
-      },
-      "steps": [
-        {
-          "en": "Go 3 right and you drop 4, like walking downhill. From $(0,9)$ you reach $(3,5)$, then $(6,1)$.",
-          "ar": "تحرّك ٣ يميناً فتنزل ٤، كأنك تمشي نزولاً. من $(0,9)$ تصل إلى $(3,5)$ ثم إلى $(6,1)$.",
-          "es": "Avanza 3 a la derecha y bajas 4, como al caminar cuesta abajo. Desde $(0,9)$ llegas a $(3,5)$ y luego a $(6,1)$.",
-          "fr": "Avancez de 3 vers la droite et vous descendez de 4, comme sur une descente. De $(0,9)$, vous arrivez à $(3,5)$, puis à $(6,1)$."
-        },
-        {
-          "en": "The slope is $m = [[−4|3]] = −[[4|3]]$. It is negative because the line goes down.",
-          "ar": "الميل $m = [[−4|3]] = −[[4|3]]$. وهو سالب لأن المستقيم ينزل.",
-          "es": "La pendiente es $m = [[−4|3]] = −[[4|3]]$. Es negativa porque la recta baja.",
-          "fr": "La pente est $m = [[−4|3]] = −[[4|3]]$. Elle est négative, car la droite descend."
-        }
-      ],
-      "explains": true
-    },
-    {
-      "t": "visual",
-      "kind": "slope",
-      "points": [
-        [
-          0,
-          9
-        ],
-        [
-          3,
-          5
-        ],
-        [
-          6,
-          1
-        ]
-      ],
-      "caption": {
-        "en": "A falling line repeats the step +3 horizontally, −4 vertically.",
-        "ar": "يكرّر المستقيم الهابط الخطوة +٣ أفقياً و−٤ رأسياً.",
-        "es": "Una recta decreciente repite el paso +3 en horizontal, −4 en vertical.",
-        "fr": "Une droite descendante répète le pas +3 horizontalement, −4 verticalement."
-      }
-    },
-    {
-      "t": "example",
-      "title": {
-        "en": "Zero slope: right 3, stay at the same height",
-        "ar": "ميل صفري: ٣ يميناً مع بقاء الارتفاع ثابتاً",
-        "es": "Pendiente cero: 3 a la derecha, misma altura",
-        "fr": "Pente nulle : 3 vers la droite, à la même hauteur"
-      },
-      "steps": [
-        {
-          "en": "Go 3 right and your height stays 4, like walking on flat ground. From $(0,4)$ you reach $(3,4)$.",
-          "ar": "تحرّك ٣ يميناً فيبقى ارتفاعك ٤، كأنك تمشي على أرض مستوية. من $(0,4)$ تصل إلى $(3,4)$.",
-          "es": "Avanza 3 a la derecha y tu altura sigue en 4, como en terreno llano. Desde $(0,4)$ llegas a $(3,4)$.",
-          "fr": "Avancez de 3 vers la droite et votre hauteur reste 4, comme sur un terrain plat. De $(0,4)$, vous arrivez à $(3,4)$."
-        },
-        {
-          "en": "The slope is $m = [[0|3]] = 0$: no climb at all. The line $y=4$ is horizontal.",
-          "ar": "الميل $m = [[0|3]] = 0$: لا صعود إطلاقاً. المستقيم $y=4$ أفقي.",
-          "es": "La pendiente es $m = [[0|3]] = 0$: no hay subida. La recta $y=4$ es horizontal.",
-          "fr": "La pente est $m = [[0|3]] = 0$ : aucune montée. La droite $y=4$ est horizontale."
-        }
-      ],
-      "explains": true
-    },
-    {
-      "t": "visual",
-      "kind": "slope",
-      "points": [
-        [
-          0,
-          4
-        ],
-        [
-          3,
-          4
-        ],
-        [
-          6,
-          4
-        ]
-      ],
-      "caption": {
-        "en": "On the horizontal line, each 3-unit increase in x gives zero change in y.",
-        "ar": "على المستقيم الأفقي، كل زيادة في x بمقدار ٣ وحدات تقابلها زيادة صفرية في y.",
-        "es": "En la recta horizontal, cada aumento de 3 unidades en x produce un cambio nulo en y.",
-        "fr": "Sur la droite horizontale, chaque augmentation de 3 unités de x ne change pas y."
-      }
-    },
-    {
-      "t": "example",
-      "title": {
-        "en": "Undefined slope: up 4, no horizontal change",
-        "ar": "ميل غير معرّف: ٤ صعوداً دون تغيّر أفقي",
-        "es": "Pendiente no definida: 4 arriba, sin cambio horizontal",
-        "fr": "Pente non définie : 4 vers le haut, aucune variation horizontale"
-      },
-      "steps": [
-        {
-          "en": "Go straight up from $(2,1)$ to $(2,5)$, like a wall. You climb 4 and move 0 to the side.",
-          "ar": "اصعد رأسياً من $(2,1)$ إلى $(2,5)$ كأنه جدار. تصعد ٤ ولا تتحرك أفقياً.",
-          "es": "Sube en vertical de $(2,1)$ a $(2,5)$, como por una pared. Subes 4 y avanzas 0.",
-          "fr": "Montez tout droit de $(2,1)$ à $(2,5)$, comme le long d’un mur. Vous montez de 4 et avancez de 0."
-        },
-        {
-          "en": "The slope would be $[[4|0]]$, and we cannot divide by 0. A vertical line has no slope.",
-          "ar": "سيكون الميل $[[4|0]]$، ولا يمكن القسمة على صفر. المستقيم الرأسي ليس له ميل معرّف.",
-          "es": "La pendiente sería $[[4|0]]$ y no se puede dividir entre 0. Una recta vertical no tiene pendiente.",
-          "fr": "La pente serait $[[4|0]]$, et on ne peut pas diviser par 0. Une droite verticale n’a pas de pente."
-        }
-      ],
-      "explains": true
-    },
-    {
-      "t": "visual",
-      "kind": "slope",
-      "points": [
-        [
-          2,
-          1
-        ],
-        [
-          2,
-          5
-        ],
-        [
-          2,
-          9
-        ]
-      ],
-      "caption": {
-        "en": "On the vertical line, y increases by 4 each step and x stays fixed. There is no 3-unit step in x along this line.",
-        "ar": "على المستقيم الرأسي، تزيد y بمقدار ٤ في كل خطوة وتبقى x ثابتة. لا توجد خطوة أفقية مقدارها ٣ وحدات على هذا المستقيم.",
-        "es": "En la recta vertical, y aumenta 4 en cada paso y x queda fija. En esta recta no hay ningún paso de 3 unidades en x.",
-        "fr": "Sur la droite verticale, y augmente de 4 à chaque pas et x reste fixe. Il n’y a pas de pas de 3 unités en x le long de cette droite."
+        "en": "Why is the graph straight? Every step to the right changes the height by the same amount, like stairs with equal steps. If one step were higher than the others, the line would bend.",
+        "ar": "لماذا يكون الرسم مستقيماً؟ لأن كل خطوة إلى اليمين تغيّر الارتفاع بالمقدار نفسه، مثل درج درجاته متساوية. لو كانت إحدى الدرجات أعلى من غيرها لانكسر الخط.",
+        "es": "¿Por qué la gráfica es recta? Cada paso a la derecha cambia la altura lo mismo, como una escalera de escalones iguales. Si un escalón fuera más alto, la línea se doblaría.",
+        "fr": "Pourquoi le graphique est-il droit ? Chaque pas vers la droite change la hauteur de la même quantité, comme un escalier aux marches égales. Si une marche était plus haute, la ligne se plierait."
       }
     },
     {
@@ -682,22 +596,22 @@
       "t": "summary",
       "items": [
         {
-          "en": "Linear = constant rate of change = straight-line graph.",
-          "ar": "خطي = معدل تغير ثابت = رسم مستقيم.",
-          "es": "Lineal = tasa de cambio constante = gráfica en línea recta.",
-          "fr": "Linéaire = taux de variation constant = le graphique est une droite."
+          "en": "A linear function changes by the same amount at every step, so its graph is a straight line.",
+          "ar": "الدالة الخطية تتغيّر بالمقدار نفسه في كل خطوة، فيكون رسمها خطاً مستقيماً.",
+          "es": "Una función lineal cambia lo mismo en cada paso, por eso su gráfica es una línea recta.",
+          "fr": "Une fonction linéaire change de la même quantité à chaque pas : son graphique est une droite."
         },
         {
-          "en": "$m$: change per unit of $x$; $b$: value when $x = 0$.",
-          "ar": "$m$: التغير لكل وحدة من $x$؛ $b$: القيمة عندما $x = 0$.",
-          "es": "$m$: cambio por unidad de $x$; $b$: valor cuando $x = 0$.",
-          "fr": "$m$ : variation par unité de $x$ ; $b$ : valeur quand $x = 0$."
+          "en": "The slope $m$ is the height of each step: positive goes up, negative goes down.",
+          "ar": "الميل $m$ هو ارتفاع كل درجة: الموجب يصعد، والسالب ينزل.",
+          "es": "La pendiente $m$ es la altura de cada escalón: positiva sube, negativa baja.",
+          "fr": "La pente $m$ est la hauteur de chaque marche : positive, on monte ; négative, on descend."
         },
         {
-          "en": "Many everyday costs and conversions are linear.",
-          "ar": "كثير من التكاليف والتحويلات اليومية خطية.",
-          "es": "Muchos costos y conversiones cotidianos son lineales.",
-          "fr": "Beaucoup de coûts et de conversions du quotidien sont linéaires."
+          "en": "The y-intercept is the starting value ($x = 0$). The x-intercept is where the value becomes zero ($y = 0$).",
+          "ar": "المقطع الصادي هو قيمة البداية ($x = 0$). والمقطع السيني هو حيث تصبح القيمة صفراً ($y = 0$).",
+          "es": "El corte con el eje y es el valor inicial ($x = 0$). El corte con el eje x es donde el valor llega a cero ($y = 0$).",
+          "fr": "L’ordonnée à l’origine est la valeur de départ ($x = 0$). L’abscisse à l’origine est l’endroit où la valeur devient nulle ($y = 0$)."
         }
       ]
     }
@@ -745,10 +659,10 @@
     }
   ],
   "definition": {
-    "en": "A linear function changes by the same amount at every step, so its graph is a straight line. It has the form $f(x)=mx+b$: $b$ is the value at $x=0$, and $m$ is the change when $x$ grows by 1.",
-    "ar": "الدالة الخطية تتغيّر بالمقدار نفسه في كل خطوة، لذلك يكون رسمها خطاً مستقيماً. وصورتها $f(x)=mx+b$: العدد $b$ هو القيمة عند $x=0$، و$m$ هو مقدار التغيّر عندما تزيد $x$ بمقدار ١.",
-    "es": "Una función lineal cambia lo mismo en cada paso, por eso su gráfica es una recta. Tiene la forma $f(x)=mx+b$: $b$ es el valor en $x=0$ y $m$ es el cambio cuando $x$ aumenta 1.",
-    "fr": "Une fonction linéaire change de la même quantité à chaque pas ; son graphique est donc une droite. Elle s’écrit ici $f(x)=mx+b$ : $b$ est la valeur en $x=0$, et $m$ la variation quand $x$ augmente de 1."
+    "en": "A linear function changes by the same amount at every step, so its graph is a straight line. It has the form $f(x)=mx+b$: $b$ is the starting value, at $x=0$, and $m$ is the slope, the change at each step of 1.",
+    "ar": "الدالة الخطية تتغيّر بالمقدار نفسه في كل خطوة، لذلك يكون رسمها خطاً مستقيماً. وصورتها $f(x)=mx+b$: العدد $b$ هو قيمة البداية عند $x=0$، و$m$ هو الميل، أي مقدار التغيّر في كل خطوة مقدارها ١.",
+    "es": "Una función lineal cambia lo mismo en cada paso, por eso su gráfica es una línea recta. Tiene la forma $f(x)=mx+b$: $b$ es el valor inicial, en $x=0$, y $m$ es la pendiente, el cambio en cada paso de 1.",
+    "fr": "Une fonction linéaire (ou affine) change de la même quantité à chaque pas : son graphique est donc une droite. Elle a la forme $f(x)=mx+b$ : $b$ est la valeur de départ, en $x=0$, et $m$ est la pente, la variation à chaque pas de 1."
   },
   "definitionNote": {
     "en": "The line starts at 1, so $b=1$. Each step of 1 to the right goes up 2, so $m=2$.",
