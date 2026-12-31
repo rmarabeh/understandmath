@@ -53,129 +53,57 @@
     {
       "t": "model",
       "title": {
-        "en": "Making an open box",
-        "ar": "صنع صندوق مفتوح",
-        "es": "Hacer una caja abierta",
-        "fr": "Fabriquer une boîte ouverte"
+        "en": "Making a garden bigger",
+        "ar": "توسيع حديقة",
+        "es": "Agrandar un jardín",
+        "fr": "Agrandir un jardin"
       },
       "text": {
-        "en": "From a 20 cm × 20 cm sheet of card, cut a square of side $x$ from each corner and fold up the sides. The box has base $(20 − 2x)$ by $(20 − 2x)$ and height $x$, so its volume is $V = x(20 − 2x)^2$. Expanded, that is $4x^3 − 80x^2 + 400x$: a **polynomial**.",
-        "ar": "من ورقة مقوّاة مقاسها ٢٠ سم × ٢٠ سم، اقطع مربعاً طول ضلعه $x$ من كل زاوية واطوِ الجوانب إلى الأعلى. قاعدة الصندوق $(20 − 2x)$ في $(20 − 2x)$ وارتفاعه $x$، فحجمه $V = x(20 − 2x)^2$. وبعد الفك يصبح $4x^3 − 80x^2 + 400x$: وهذه **كثيرة حدود**.",
-        "es": "En una hoja de cartulina de 20 cm × 20 cm, corta un cuadrado de lado $x$ en cada esquina y dobla los lados hacia arriba. La caja tiene base de $(20 − 2x)$ por $(20 − 2x)$ y altura $x$, así que su volumen es $V = x(20 − 2x)^2$. Desarrollado, es $4x^3 − 80x^2 + 400x$: un **polinomio**.",
-        "fr": "Dans une feuille de carton de 20 cm × 20 cm, découpez un carré de côté $x$ à chaque coin et relevez les côtés. La boîte a une base de $(20 − 2x)$ sur $(20 − 2x)$ et une hauteur $x$ ; son volume est donc $V = x(20 − 2x)^2$. Une fois développé, on obtient $4x^3 − 80x^2 + 400x$ : un **polynôme**."
+        "en": "A square garden has sides of $x$ metres. We make it 3 m longer on one side and 2 m longer on the other. We plant flowers and vegetables in the new parts, and put a pond in the corner. What is the area of the whole garden now?",
+        "ar": "حديقة مربعة طول ضلعها $x$ متر. نمدّها ٣ أمتار من جهة ومترين من الجهة الأخرى. نزرع الأزهار والخضار في الأجزاء الجديدة، ونضع بركة في الزاوية. ما مساحة الحديقة كلها الآن؟",
+        "es": "Un jardín cuadrado tiene lados de $x$ metros. Lo alargamos 3 m por un lado y 2 m por el otro. En las partes nuevas plantamos flores y verduras, y en la esquina ponemos un estanque. ¿Cuál es ahora el área de todo el jardín?",
+        "fr": "Un jardin carré a des côtés de $x$ mètres. On l’allonge de 3 m d’un côté et de 2 m de l’autre. Dans les nouvelles parties, on plante des fleurs et des légumes, et on place un bassin dans le coin. Quelle est maintenant l’aire de tout le jardin ?"
       }
     },
     {
       "t": "visual",
       "kind": "scene",
-      "scene": "card-boxes",
+      "scene": "garden-parts",
       "caption": {
-        "en": "Box volume (cm³) for different cuts: it rises, peaks near $x = 3$, then falls.",
-        "ar": "حجم الصندوق (سم³) لقطوع مختلفة: يزداد، ويبلغ ذروته قرب $x = 3$، ثم يتناقص.",
-        "es": "Volumen de la caja (cm³) con distintos cortes: sube, llega al máximo cerca de $x = 3$ y luego baja.",
-        "fr": "Volume de la boîte (cm³) selon la découpe : il monte, atteint un maximum près de $x = 3$, puis redescend."
+        "en": "The garden has four parts: the old garden $x^2$, the flowers $3x$, the vegetables $2x$ and the pond $6$. Each part is one term.",
+        "ar": "للحديقة أربعة أجزاء: الحديقة القديمة $x^2$، والأزهار $3x$، والخضار $2x$، والبركة $6$. وكل جزء منها حدّ.",
+        "es": "El jardín tiene cuatro partes: el jardín antiguo $x^2$, las flores $3x$, las verduras $2x$ y el estanque $6$. Cada parte es un término.",
+        "fr": "Le jardin a quatre parties : l’ancien jardin $x^2$, les fleurs $3x$, les légumes $2x$ et le bassin $6$. Chaque partie est un terme."
       }
     },
     {
-      "t": "table",
-      "head": [
+      "t": "list",
+      "items": [
         {
-          "en": "Cut $x$ (cm)",
-          "ar": "القطع $x$ (سم)",
-          "es": "Corte $x$ (cm)",
-          "fr": "Découpe $x$ (cm)"
+          "en": "Find the area of each part, length times width: $x·x = x^2$, then $3·x = 3x$, then $2·x = 2x$, and the pond $3·2 = 6$.",
+          "ar": "احسب مساحة كل جزء، أي الطول في العرض: $x·x = x^2$، ثم $3·x = 3x$، ثم $2·x = 2x$، والبركة $3·2 = 6$.",
+          "es": "Calcula el área de cada parte, largo por ancho: $x·x = x^2$, luego $3·x = 3x$, luego $2·x = 2x$, y el estanque $3·2 = 6$.",
+          "fr": "Calculez l’aire de chaque partie, longueur fois largeur : $x·x = x^2$, puis $3·x = 3x$, puis $2·x = 2x$, et le bassin $3·2 = 6$."
         },
-        "0",
-        "2",
-        "3",
-        "4",
-        "6",
-        "10"
-      ],
-      "rows": [
-        [
-          {
-            "en": "Volume (cm³)",
-            "ar": "الحجم (سم³)",
-            "es": "Volumen (cm³)",
-            "fr": "Volume (cm³)"
-          },
-          "0",
-          "512",
-          "588",
-          "576",
-          "384",
-          "0"
-        ]
-      ],
-      "caption": {
-        "en": "The volume is 0 when $x = 0$ or $x = 10$: these are roots, and they show up as factors $x$ and $(20 − 2x)$.",
-        "ar": "الحجم صفر عندما $x = 0$ أو $x = 10$: وهذان جذران، ويظهران عاملَين $x$ و $(20 − 2x)$.",
-        "es": "El volumen es 0 cuando $x = 0$ o $x = 10$: son raíces, y aparecen como los factores $x$ y $(20 − 2x)$.",
-        "fr": "Le volume est nul quand $x = 0$ ou $x = 10$ : ce sont des racines, qui apparaissent dans les facteurs $x$ et $(20 − 2x)$."
-      }
-    },
-    {
-      "t": "p",
-      "text": {
-        "en": "Look at the box again: $V = x(20 − 2x)^2$. The volume is zero when $x = 0$ (no height) and when $x = 10$ (no base left). We can read these numbers straight from the factors, because a product is zero exactly when one of its factors is zero. The numbers that make a polynomial zero are called its **roots**. The link between factors and roots is the main idea of this lesson.",
-        "ar": "انظر إلى الصندوق مرة أخرى: $V = x(20 − 2x)^2$. الحجم صفر عندما $x = 0$ (لا ارتفاع) وعندما $x = 10$ (لم تبقَ قاعدة). ونقرأ هذين العددين من العوامل مباشرة، لأن ناتج الضرب لا يكون صفراً إلا إذا كان أحد عوامله صفراً. والأعداد التي تجعل كثيرة الحدود صفراً اسمها **الجذور**. والصلة بين العوامل والجذور هي الفكرة الرئيسة في هذا الدرس.",
-        "es": "Mira otra vez la caja: $V = x(20 − 2x)^2$. El volumen es cero cuando $x = 0$ (sin altura) y cuando $x = 10$ (no queda base). Estos números se leen directamente en los factores, porque un producto es cero justo cuando uno de sus factores es cero. Los números que hacen cero un polinomio se llaman **raíces**. La relación entre factores y raíces es la idea principal de esta lección.",
-        "fr": "Regardez encore la boîte : $V = x(20 − 2x)^2$. Le volume est nul quand $x = 0$ (pas de hauteur) et quand $x = 10$ (plus de base). On lit ces nombres directement dans les facteurs, car un produit est nul exactement quand l’un de ses facteurs est nul. Les nombres qui annulent un polynôme s’appellent ses **racines**. Le lien entre facteurs et racines est l’idée principale de cette leçon."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "fn",
-      "xr": [
-        0,
-        10
-      ],
-      "yr": [
-        0,
-        650
-      ],
-      "xstep": 1,
-      "ystep": 100,
-      "curves": [
         {
-          "f": "x*(20-2*x)**2",
-          "color": "#6366f1",
-          "label": "V = x(20 − 2x)²",
-          "lx": 7
+          "en": "Add them. The two strips have the same length $x$, so $3x + 2x = 5x$. The total is $x^2 + 5x + 6$. A sum of **terms** like this is a **polynomial**.",
+          "ar": "اجمعها. للشريطين الطول نفسه $x$، لذلك $3x + 2x = 5x$. والمجموع $x^2 + 5x + 6$. ومجموع **حدود** كهذا اسمه **كثيرة حدود**.",
+          "es": "Súmalas. Las dos franjas tienen la misma longitud $x$, así que $3x + 2x = 5x$. El total es $x^2 + 5x + 6$. Una suma de **términos** como esta es un **polinomio**.",
+          "fr": "Additionnez-les. Les deux bandes ont la même longueur $x$, donc $3x + 2x = 5x$. Le total est $x^2 + 5x + 6$. Une somme de **termes** comme celle-ci est un **polynôme**."
+        },
+        {
+          "en": "Now look at the whole garden. It is one rectangle with sides $x + 3$ and $x + 2$. So $x^2 + 5x + 6 = (x + 2)(x + 3)$. Going from the sum to the product is called **factoring**.",
+          "ar": "انظر الآن إلى الحديقة كلها. إنها مستطيل واحد ضلعاه $x + 3$ و $x + 2$. إذن $x^2 + 5x + 6 = (x + 2)(x + 3)$. والانتقال من المجموع إلى الضرب اسمه **التحليل إلى عوامل**.",
+          "es": "Mira ahora el jardín entero. Es un solo rectángulo de lados $x + 3$ y $x + 2$. Por eso $x^2 + 5x + 6 = (x + 2)(x + 3)$. Pasar de la suma al producto se llama **factorizar**.",
+          "fr": "Regardez maintenant le jardin entier. C’est un seul rectangle de côtés $x + 3$ et $x + 2$. Donc $x^2 + 5x + 6 = (x + 2)(x + 3)$. Passer de la somme au produit s’appelle **factoriser**."
+        },
+        {
+          "en": "Check with a number, $x = 4$. The parts give $16 + 12 + 8 + 6 = 42$, and the whole rectangle gives $6 × 7 = 42$.",
+          "ar": "تحقّق بعدد، مثلاً $x = 4$. الأجزاء تعطي $16 + 12 + 8 + 6 = 42$، والمستطيل كله يعطي $6 × 7 = 42$.",
+          "es": "Compruébalo con un número, $x = 4$. Las partes dan $16 + 12 + 8 + 6 = 42$, y el rectángulo entero da $6 × 7 = 42$.",
+          "fr": "Vérifiez avec un nombre, $x = 4$. Les parties donnent $16 + 12 + 8 + 6 = 42$, et le rectangle entier donne $6 × 7 = 42$."
         }
-      ],
-      "points": [
-        {
-          "x": 3.33,
-          "y": 592.6,
-          "label": {
-            "en": "largest box, x ≈ 3.3",
-            "ar": "أكبر صندوق، x ≈ 3.3",
-            "es": "caja más grande, x ≈ 3.3",
-            "fr": "plus grande boîte, x ≈ 3.3"
-          }
-        },
-        {
-          "x": 0,
-          "y": 0,
-          "label": "0",
-          "color": "#0d9488"
-        },
-        {
-          "x": 10,
-          "y": 0,
-          "label": "0",
-          "color": "#0d9488",
-          "dx": -18
-        }
-      ],
-      "caption": {
-        "en": "The same polynomial as a graph: zero at the roots $x = 0$ and $x = 10$, with the biggest volume in between.",
-        "ar": "كثيرة الحدود نفسها رسماً: صفر عند الجذرين $x = 0$ و $x = 10$، وأكبر حجم بينهما.",
-        "es": "El mismo polinomio como gráfica: cero en las raíces $x = 0$ y $x = 10$, con el mayor volumen entre ellas.",
-        "fr": "Le même polynôme en graphique : nul aux racines $x = 0$ et $x = 10$, avec le plus grand volume entre les deux."
-      }
+      ]
     },
     {
       "t": "h",
@@ -289,6 +217,254 @@
         "ar": "بعد قلب الإشارات، جمّع وألغِ تماماً كما في الجمع.",
         "es": "Tras cambiar los signos, agrupa y cancela igual que en la suma.",
         "fr": "Une fois les signes changés, regroupez et simplifiez exactement comme pour l’addition."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "Multiplying: think of area",
+        "ar": "الضرب: فكّر في المساحة",
+        "es": "Multiplicar: piensa en áreas",
+        "fr": "Multiplier : penser à une aire"
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "A rectangle’s area is length times width. So draw the two brackets as the sides of a rectangle, then add the areas of the pieces inside.",
+        "ar": "مساحة المستطيل هي الطول في العرض. لذلك ارسم القوسين كضلعي مستطيل، ثم اجمع مساحات القطع التي بداخله.",
+        "es": "El área de un rectángulo es largo por ancho. Dibuja entonces los dos paréntesis como lados de un rectángulo y suma las áreas de las piezas de dentro.",
+        "fr": "L’aire d’un rectangle est la longueur fois la largeur. Dessinez donc les deux parenthèses comme les côtés d’un rectangle, puis additionnez les aires des morceaux."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "area",
+      "mode": "prod",
+      "a": 4,
+      "b": 1.8,
+      "c": 2.6,
+      "la": "x",
+      "lb": "2",
+      "lc": "3",
+      "dur": 3200,
+      "caption": {
+        "en": "$(x + 2)(x + 3)$ is the area of a rectangle with sides $x + 2$ and $x + 3$. It splits into four pieces: $x^2$, $2x$, $3x$ and $6$.",
+        "ar": "$(x + 2)(x + 3)$ هي مساحة مستطيل ضلعاه $x + 2$ و $x + 3$. وتنقسم إلى أربع قطع: $x^2$ و $2x$ و $3x$ و $6$.",
+        "es": "$(x + 2)(x + 3)$ es el área de un rectángulo de lados $x + 2$ y $x + 3$. Se divide en cuatro piezas: $x^2$, $2x$, $3x$ y $6$.",
+        "fr": "$(x + 2)(x + 3)$ est l’aire d’un rectangle de côtés $x + 2$ et $x + 3$. Il se partage en quatre morceaux : $x^2$, $2x$, $3x$ et $6$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "area",
+      "mode": "sq",
+      "a": 4,
+      "b": 1.6,
+      "la": "x",
+      "lb": "2",
+      "dur": 3000,
+      "caption": {
+        "en": "$(x + 2)^2 = x^2 + 4x + 4$: the square has two equal rectangles $2x$.",
+        "ar": "$(x + 2)^2 = x^2 + 4x + 4$: في المربع مستطيلان متساويان مساحة كل منهما $2x$.",
+        "es": "$(x + 2)^2 = x^2 + 4x + 4$: el cuadrado tiene dos rectángulos iguales $2x$.",
+        "fr": "$(x + 2)^2 = x^2 + 4x + 4$ : le carré contient deux rectangles égaux $2x$."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "area",
+      "mode": "diff",
+      "a": 4,
+      "b": 1.2,
+      "la": "x",
+      "lb": "2",
+      "dur": 3600,
+      "caption": {
+        "en": "$(x − 2)^2 = x^2 − 4x + 4$: cut two strips $2x$ off $x^2$, then add back the corner 4 that was cut twice.",
+        "ar": "$(x − 2)^2 = x^2 − 4x + 4$: اقطع شريطين $2x$ من $x^2$، ثم أعد الركن 4 الذي قُطع مرتين.",
+        "es": "$(x − 2)^2 = x^2 − 4x + 4$: quita dos franjas $2x$ de $x^2$ y luego suma la esquina 4, que se quitó dos veces.",
+        "fr": "$(x − 2)^2 = x^2 − 4x + 4$ : retirez deux bandes $2x$ de $x^2$, puis rajoutez le coin 4 qui a été retiré deux fois."
+      }
+    },
+    {
+      "t": "mistake",
+      "wrong": {
+        "en": "$(x + 2)(x + 3) = x^2 + 6$",
+        "ar": "$(x + 2)(x + 3) = x^2 + 6$",
+        "es": "$(x + 2)(x + 3) = x^2 + 6$",
+        "fr": "$(x + 2)(x + 3) = x^2 + 6$"
+      },
+      "right": {
+        "en": "$x^2 + 5x + 6$",
+        "ar": "$x^2 + 5x + 6$",
+        "es": "$x^2 + 5x + 6$",
+        "fr": "$x^2 + 5x + 6$"
+      },
+      "why": {
+        "en": "Each term of the first bracket multiplies each term of the second: four products.",
+        "ar": "كل حد في القوس الأول يُضرب في كل حد في القوس الثاني: أربعة نواتج ضرب.",
+        "es": "Cada término del primer paréntesis multiplica a cada término del segundo: cuatro productos.",
+        "fr": "Chaque terme de la première parenthèse multiplie chaque terme de la seconde : quatre produits."
+      }
+    },
+    {
+      "t": "h",
+      "text": {
+        "en": "From a sheet of card to a box: factors and roots",
+        "ar": "من ورقة إلى صندوق: العوامل والجذور",
+        "es": "De una hoja a una caja: factores y raíces",
+        "fr": "D’une feuille à une boîte : facteurs et racines"
+      }
+    },
+    {
+      "t": "model",
+      "title": {
+        "en": "Making an open box",
+        "ar": "صنع صندوق مفتوح",
+        "es": "Hacer una caja abierta",
+        "fr": "Fabriquer une boîte ouverte"
+      },
+      "text": {
+        "en": "You have a square sheet of card, 20 cm on each side. You want to make a box without a lid. Cut a small square out of each corner, then fold up the four sides. How much can the box hold?",
+        "ar": "معك ورقة مقوّاة مربعة طول ضلعها ٢٠ سم، وتريد أن تصنع منها صندوقاً بلا غطاء. اقطع مربعاً صغيراً من كل زاوية، ثم اطوِ الجوانب الأربعة إلى أعلى. كم يتّسع الصندوق؟",
+        "es": "Tienes una hoja cuadrada de cartulina de 20 cm de lado. Quieres hacer una caja sin tapa. Corta un cuadrado pequeño en cada esquina y dobla los cuatro lados hacia arriba. ¿Cuánto cabe en la caja?",
+        "fr": "Vous avez une feuille de carton carrée de 20 cm de côté. Vous voulez fabriquer une boîte sans couvercle. Découpez un petit carré à chaque coin, puis relevez les quatre côtés. Combien la boîte peut-elle contenir ?"
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "scene",
+      "scene": "box-steps",
+      "caption": {
+        "en": "We cut 3 cm at each corner. Between two cuts, $20 − 3 − 3 = 14$ cm of the side is left. The sides that we fold up are 3 cm high.",
+        "ar": "نقطع ٣ سم عند كل زاوية. فيبقى من الضلع بين القطعين $20 − 3 − 3 = 14$ سم. وارتفاع الجوانب التي نطويها ٣ سم.",
+        "es": "Cortamos 3 cm en cada esquina. Entre dos cortes quedan $20 − 3 − 3 = 14$ cm del lado. Los lados que doblamos tienen 3 cm de altura.",
+        "fr": "On coupe 3 cm à chaque coin. Entre deux découpes, il reste $20 − 3 − 3 = 14$ cm du côté. Les côtés que l’on relève ont une hauteur de 3 cm."
+      }
+    },
+    {
+      "t": "list",
+      "items": [
+        {
+          "en": "With a cut of 3 cm, the base is 14 cm by 14 cm and the height is 3 cm. The volume is $14 × 14 × 3 = 588$ cm³.",
+          "ar": "إذا قطعنا ٣ سم، فالقاعدة ١٤ سم في ١٤ سم والارتفاع ٣ سم. والحجم $14 × 14 × 3 = 588$ سم³.",
+          "es": "Con un corte de 3 cm, la base mide 14 cm por 14 cm y la altura es de 3 cm. El volumen es $14 × 14 × 3 = 588$ cm³.",
+          "fr": "Avec une découpe de 3 cm, la base mesure 14 cm sur 14 cm et la hauteur est de 3 cm. Le volume est $14 × 14 × 3 = 588$ cm³."
+        },
+        {
+          "en": "Now let the cut be any length $x$. Each side loses $x$ at both ends, so the base has side $20 − 2x$. The height is $x$.",
+          "ar": "والآن ليكن القطع أي طول $x$. يفقد كل ضلع $x$ من طرفيه، فيصبح ضلع القاعدة $20 − 2x$. والارتفاع $x$.",
+          "es": "Ahora el corte puede medir cualquier longitud $x$. Cada lado pierde $x$ en los dos extremos, así que la base tiene lado $20 − 2x$. La altura es $x$.",
+          "fr": "Maintenant, la découpe a une longueur quelconque $x$. Chaque côté perd $x$ aux deux bouts, donc la base a pour côté $20 − 2x$. La hauteur est $x$."
+        },
+        {
+          "en": "The volume is $V = x(20 − 2x)^2$. Multiply out the brackets and it becomes $4x^3 − 80x^2 + 400x$, a polynomial of degree 3.",
+          "ar": "الحجم $V = x(20 − 2x)^2$. وبعد فك الأقواس يصبح $4x^3 − 80x^2 + 400x$، وهي كثيرة حدود من الدرجة ٣.",
+          "es": "El volumen es $V = x(20 − 2x)^2$. Al desarrollar los paréntesis queda $4x^3 − 80x^2 + 400x$, un polinomio de grado 3.",
+          "fr": "Le volume est $V = x(20 − 2x)^2$. En développant les parenthèses, on obtient $4x^3 − 80x^2 + 400x$, un polynôme de degré 3."
+        }
+      ]
+    },
+    {
+      "t": "table",
+      "head": [
+        {
+          "en": "Cut $x$ (cm)",
+          "ar": "القطع $x$ (سم)",
+          "es": "Corte $x$ (cm)",
+          "fr": "Découpe $x$ (cm)"
+        },
+        "0",
+        "2",
+        "3",
+        "4",
+        "6",
+        "10"
+      ],
+      "rows": [
+        [
+          {
+            "en": "Volume (cm³)",
+            "ar": "الحجم (سم³)",
+            "es": "Volumen (cm³)",
+            "fr": "Volume (cm³)"
+          },
+          "0",
+          "512",
+          "588",
+          "576",
+          "384",
+          "0"
+        ]
+      ],
+      "caption": {
+        "en": "The volume is 0 when $x = 0$ or $x = 10$: these are roots, and they show up as factors $x$ and $(20 − 2x)$.",
+        "ar": "الحجم صفر عندما $x = 0$ أو $x = 10$: وهذان جذران، ويظهران عاملَين $x$ و $(20 − 2x)$.",
+        "es": "El volumen es 0 cuando $x = 0$ o $x = 10$: son raíces, y aparecen como los factores $x$ y $(20 − 2x)$.",
+        "fr": "Le volume est nul quand $x = 0$ ou $x = 10$ : ce sont des racines, qui apparaissent dans les facteurs $x$ et $(20 − 2x)$."
+      }
+    },
+    {
+      "t": "p",
+      "text": {
+        "en": "Look at the box again: $V = x(20 − 2x)^2$. The volume is zero when $x = 0$ (no height) and when $x = 10$ (no base left). We can read these numbers straight from the factors, because a product is zero exactly when one of its factors is zero. The numbers that make a polynomial zero are called its **roots**. The link between factors and roots is the main idea of this lesson.",
+        "ar": "انظر إلى الصندوق مرة أخرى: $V = x(20 − 2x)^2$. الحجم صفر عندما $x = 0$ (لا ارتفاع) وعندما $x = 10$ (لم تبقَ قاعدة). ونقرأ هذين العددين من العوامل مباشرة، لأن ناتج الضرب لا يكون صفراً إلا إذا كان أحد عوامله صفراً. والأعداد التي تجعل كثيرة الحدود صفراً اسمها **الجذور**. والصلة بين العوامل والجذور هي الفكرة الرئيسة في هذا الدرس.",
+        "es": "Mira otra vez la caja: $V = x(20 − 2x)^2$. El volumen es cero cuando $x = 0$ (sin altura) y cuando $x = 10$ (no queda base). Estos números se leen directamente en los factores, porque un producto es cero justo cuando uno de sus factores es cero. Los números que hacen cero un polinomio se llaman **raíces**. La relación entre factores y raíces es la idea principal de esta lección.",
+        "fr": "Regardez encore la boîte : $V = x(20 − 2x)^2$. Le volume est nul quand $x = 0$ (pas de hauteur) et quand $x = 10$ (plus de base). On lit ces nombres directement dans les facteurs, car un produit est nul exactement quand l’un de ses facteurs est nul. Les nombres qui annulent un polynôme s’appellent ses **racines**. Le lien entre facteurs et racines est l’idée principale de cette leçon."
+      }
+    },
+    {
+      "t": "visual",
+      "kind": "fn",
+      "xr": [
+        0,
+        10
+      ],
+      "yr": [
+        0,
+        650
+      ],
+      "xstep": 1,
+      "ystep": 100,
+      "curves": [
+        {
+          "f": "x*(20-2*x)**2",
+          "color": "#6366f1",
+          "label": "V = x(20 − 2x)²",
+          "lx": 7
+        }
+      ],
+      "points": [
+        {
+          "x": 3.33,
+          "y": 592.6,
+          "label": {
+            "en": "largest box, x ≈ 3.3",
+            "ar": "أكبر صندوق، x ≈ 3.3",
+            "es": "caja más grande, x ≈ 3.3",
+            "fr": "plus grande boîte, x ≈ 3.3"
+          }
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "label": "0",
+          "color": "#0d9488"
+        },
+        {
+          "x": 10,
+          "y": 0,
+          "label": "0",
+          "color": "#0d9488",
+          "dx": -18
+        }
+      ],
+      "caption": {
+        "en": "The same polynomial as a graph: zero at the roots $x = 0$ and $x = 10$, with the biggest volume in between.",
+        "ar": "كثيرة الحدود نفسها رسماً: صفر عند الجذرين $x = 0$ و $x = 10$، وأكبر حجم بينهما.",
+        "es": "El mismo polinomio como gráfica: cero en las raíces $x = 0$ y $x = 10$, con el mayor volumen entre ellas.",
+        "fr": "Le même polynôme en graphique : nul aux racines $x = 0$ et $x = 10$, avec le plus grand volume entre les deux."
       }
     },
     {
@@ -431,95 +607,6 @@
         "ar": "منحنى $p(x) = (x − 1)(x − 2)(x − 3)$ يقطع محور x عند الجذور 1 و2 و3 تماماً: جذر لكل عامل.",
         "es": "La gráfica de $p(x) = (x − 1)(x − 2)(x − 3)$ corta el eje x exactamente en las raíces 1, 2 y 3: una raíz por cada factor.",
         "fr": "Le graphique de $p(x) = (x − 1)(x − 2)(x − 3)$ coupe l’axe des x exactement aux racines 1, 2 et 3 : une racine par facteur."
-      }
-    },
-    {
-      "t": "h",
-      "text": {
-        "en": "Multiplying: think of area",
-        "ar": "الضرب: فكّر في المساحة",
-        "es": "Multiplicar: piensa en áreas",
-        "fr": "Multiplier : penser à une aire"
-      }
-    },
-    {
-      "t": "p",
-      "text": {
-        "en": "A rectangle’s area is length times width. So draw the two brackets as the sides of a rectangle, then add the areas of the pieces inside.",
-        "ar": "مساحة المستطيل هي الطول في العرض. لذلك ارسم القوسين كضلعي مستطيل، ثم اجمع مساحات القطع التي بداخله.",
-        "es": "El área de un rectángulo es largo por ancho. Dibuja entonces los dos paréntesis como lados de un rectángulo y suma las áreas de las piezas de dentro.",
-        "fr": "L’aire d’un rectangle est la longueur fois la largeur. Dessinez donc les deux parenthèses comme les côtés d’un rectangle, puis additionnez les aires des morceaux."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "area",
-      "mode": "prod",
-      "a": 4,
-      "b": 1.8,
-      "c": 2.6,
-      "la": "x",
-      "lb": "2",
-      "lc": "3",
-      "dur": 3200,
-      "caption": {
-        "en": "$(x + 2)(x + 3)$ is the area of a rectangle with sides $x + 2$ and $x + 3$. It splits into four pieces: $x^2$, $2x$, $3x$ and $6$.",
-        "ar": "$(x + 2)(x + 3)$ هي مساحة مستطيل ضلعاه $x + 2$ و $x + 3$. وتنقسم إلى أربع قطع: $x^2$ و $2x$ و $3x$ و $6$.",
-        "es": "$(x + 2)(x + 3)$ es el área de un rectángulo de lados $x + 2$ y $x + 3$. Se divide en cuatro piezas: $x^2$, $2x$, $3x$ y $6$.",
-        "fr": "$(x + 2)(x + 3)$ est l’aire d’un rectangle de côtés $x + 2$ et $x + 3$. Il se partage en quatre morceaux : $x^2$, $2x$, $3x$ et $6$."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "area",
-      "mode": "sq",
-      "a": 4,
-      "b": 1.6,
-      "la": "x",
-      "lb": "2",
-      "dur": 3000,
-      "caption": {
-        "en": "$(x + 2)^2 = x^2 + 4x + 4$: the square has two equal rectangles $2x$.",
-        "ar": "$(x + 2)^2 = x^2 + 4x + 4$: في المربع مستطيلان متساويان مساحة كل منهما $2x$.",
-        "es": "$(x + 2)^2 = x^2 + 4x + 4$: el cuadrado tiene dos rectángulos iguales $2x$.",
-        "fr": "$(x + 2)^2 = x^2 + 4x + 4$ : le carré contient deux rectangles égaux $2x$."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "area",
-      "mode": "diff",
-      "a": 4,
-      "b": 1.2,
-      "la": "x",
-      "lb": "2",
-      "dur": 3600,
-      "caption": {
-        "en": "$(x − 2)^2 = x^2 − 4x + 4$: cut two strips $2x$ off $x^2$, then add back the corner 4 that was cut twice.",
-        "ar": "$(x − 2)^2 = x^2 − 4x + 4$: اقطع شريطين $2x$ من $x^2$، ثم أعد الركن 4 الذي قُطع مرتين.",
-        "es": "$(x − 2)^2 = x^2 − 4x + 4$: quita dos franjas $2x$ de $x^2$ y luego suma la esquina 4, que se quitó dos veces.",
-        "fr": "$(x − 2)^2 = x^2 − 4x + 4$ : retirez deux bandes $2x$ de $x^2$, puis rajoutez le coin 4 qui a été retiré deux fois."
-      }
-    },
-    {
-      "t": "mistake",
-      "wrong": {
-        "en": "$(x + 2)(x + 3) = x^2 + 6$",
-        "ar": "$(x + 2)(x + 3) = x^2 + 6$",
-        "es": "$(x + 2)(x + 3) = x^2 + 6$",
-        "fr": "$(x + 2)(x + 3) = x^2 + 6$"
-      },
-      "right": {
-        "en": "$x^2 + 5x + 6$",
-        "ar": "$x^2 + 5x + 6$",
-        "es": "$x^2 + 5x + 6$",
-        "fr": "$x^2 + 5x + 6$"
-      },
-      "why": {
-        "en": "Each term of the first bracket multiplies each term of the second: four products.",
-        "ar": "كل حد في القوس الأول يُضرب في كل حد في القوس الثاني: أربعة نواتج ضرب.",
-        "es": "Cada término del primer paréntesis multiplica a cada término del segundo: cuatro productos.",
-        "fr": "Chaque terme de la première parenthèse multiplie chaque terme de la seconde : quatre produits."
       }
     },
     {

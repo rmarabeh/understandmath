@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { readFile, writeFile, mkdir, readdir, copyFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -83,19 +84,25 @@ if (process.argv.includes('--pages')) {
   if (feedback && !/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(feedback)) {
     throw new Error('FEEDBACK_ENDPOINT must be a Google Apps Script deployment URL ending in /exec.');
   }
-  const source = (await read('Understand_Math.html'))
+  const page = (await read('Understand_Math.html'))
     .replace('content="share-card.png"', `content="${escape(siteBase ? new URL('share-card.png', siteBase).href : 'share-card.png')}"`)
     .replace(/id="site-services" data-endpoint="([^"]*)"/, (_, saved) => `id="site-services" data-endpoint="${feedback ? escape(feedback) : saved}"`);
+  const assets = [...new Set([...page.matchAll(/(?:src|href)="([a-z][a-z0-9-]*\.(?:js|css))"/g)].map(match => match[1]))];
+  /* Open pages compare this version with version.txt, and a new version also gives every script a new address. */
+  const hash = createHash('sha256').update(page);
+  for (const file of assets) hash.update(await read(file));
+  const version = hash.digest('hex').slice(0, 12);
+  const source = page.replace('</head>', `<meta name="um-version" content="${version}">\n</head>`);
+  const versioned = html => html.replace(/((?:src|href)="(?:\.\.\/\.\.\/)?[a-z][a-z0-9-]*\.(?:js|css))"/g, `$1?v=${version}"`);
   const meta = '<meta name="um-site-root" content="">';
-  const home = source.replace('</head>', meta + '\n</head>').replace(
+  const home = versioned(source).replace('</head>', meta + '\n</head>').replace(
     '<div id="learning-paths"></div>',
     '<div id="learning-paths"></div><p><a class="chip" href="catalogue.html" data-i18n="lessons.direct">Direct lesson addresses</a></p>');
-  await Promise.all([writeFile(join(out, 'index.html'), home), writeFile(join(out, 'Understand_Math.html'), home)]);
+  await Promise.all([writeFile(join(out, 'index.html'), home), writeFile(join(out, 'Understand_Math.html'), home), writeFile(join(out, 'version.txt'), version)]);
   await Promise.all(['noto-sans-arabic.woff2', 'noto-sans-arabic-license.txt', 'favicon.png', 'share-card.png', 'optimisation-roads.webp', 'optimisation-food.webp', 'katex-license.txt'].map(file => copyFile(join(root, file), join(out, file))));
   await mkdir(join(out, 'katex-fonts'), { recursive: true });
   await Promise.all((await readdir(join(root, 'katex-fonts'))).map(file =>
     copyFile(join(root, 'katex-fonts', file), join(out, 'katex-fonts', file))));
-  const assets = [...new Set([...source.matchAll(/(?:src|href)="([a-z][a-z0-9-]*\.(?:js|css))"/g)].map(match => match[1]))];
   await Promise.all(assets.map(file => copyFile(join(root, file), join(out, file))));
 
   const plain = text => text.replace(/[$*]/g, '').replace(/\[\[(.*?)\|(.*?)\]\]/g, '$1/$2').replace(/\\([a-z]+)/g, '$1');
@@ -128,7 +135,7 @@ ${codes.filter(code => code !== lang).map(code => `<link rel="alternate" hreflan
 <p><a href="../../catalogue.html">${index}</a></p></article>
 <div id="lessonview" hidden></div>`);
       await mkdir(dirname(join(out, path)), { recursive: true });
-      await writeFile(join(out, path), markup);
+      await writeFile(join(out, path), versioned(markup));
     }
   }
   const list = codes.map((lang, index) => `<section lang="${lang}" dir="${languages[lang].dir}">
