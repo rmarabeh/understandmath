@@ -339,13 +339,6 @@ const vScene = (() => {
       const p = vPhase(P, .2, .8), group = (x0, sketch) => times(20, i => { const x = x0 + 26 + i % 7 * 38, y = 116 + Math.floor(i / 7) * 52, artist = i < sketch; return person(x, y, artist ? AMBER : '#94a3b8', .9) + (artist ? `<g opacity="${p}">` + box(x + 5, y - 28, 14, 17, '#fff', 1, 'stroke="#64748b" stroke-width="1.5"') + path(`M${x + 8} ${y - 16} l4 -7 4 5`, RED, 2) + '</g>' : ''); });
       return { h: 286, svg: box(14, 50, 296, 186, 'rgba(245,158,11,.16)', 10) + box(330, 50, 296, 186, SOFT, 10) + sun(56, 26, 9) + tx(178, 34, say('Morning: 20', 'الصباح: ٢٠', 'Mañana: 20', 'Matin : 20'), 22) + tx(478, 34, say('Afternoon: 20', 'بعد الظهر: ٢٠', 'Tarde: 20', 'Après-midi : 20'), 22) + group(20, 12) + group(336, 0) + tx(320, 270, say('sketching in the morning: 12', 'رسموا في الصباح: ١٢', 'dibujaron por la mañana: 12', 'dessin le matin : 12'), 22, 'var(--ink)') };
     },
-    'swim-and-ride': P => {
-      const show = (from, spots, color) => spots.map(([x, y], i) => person(x, y, color, .78, vPhase(P, from + i * .02, from + i * .02 + .25))).join('');
-      const cells = (xs, y) => xs.map(x => [x, y]);
-      return { h: 292, svg: frame(8, 8, 624, 250, LINE, 14, 'none', 2.5) + dot(244, 132, 112, SEA, `fill-opacity=".35" stroke="${BLUE}" stroke-width="3"`) + dot(396, 132, 112, '#f9a8d4', 'fill-opacity=".35" stroke="#db2777" stroke-width="3"') + '<g font-size="34" text-anchor="middle"><text x="110" y="52">🏊</text><text x="530" y="52">🚲</text></g>' +
-        show(0, [...cells([200, 232], 88), ...cells([166, 200, 234], 134), ...cells([166, 200, 234], 180), ...cells([198, 226, 252], 222)], BLUE) + show(.25, [...cells([304, 336], 112), ...cells([302, 320, 338], 154), ...cells([308, 332], 196)], PURPLE) + show(.5, [...cells([410, 442], 88), ...cells([406, 440, 474], 134), ...cells([406, 440, 474], 180)], '#db2777') + show(.7, cells([40, 70, 570, 600], 236), '#94a3b8') +
-        tx(200, 284, '11', 24, BLUE) + tx(320, 284, '7', 24, PURPLE) + tx(440, 284, '8', 24, '#db2777') + tx(585, 284, '4', 24, MUTED) };
-    },
     'weather-month': P => {
       const p = 30 * vPhase(P, .05, .95), warm = ['#fde68a', '#fcd34d', '#fbbf24', '#f59e0b', '#f97316'];
       return { h: 244, svg: path('M76 210 V128 M124 210 V128', MUTED, 5) + box(48, 52, 104, 78, '#fff', 4, 'stroke="#64748b" stroke-width="3"') + path('M58 68 H142 M58 82 H142 M58 96 H142 M58 110 H142', '#94a3b8', 3) + fill('M38 54 L100 24 L162 54 Z', '#e2e8f0', 'stroke="#64748b" stroke-width="3"') + thermometer(100, 62, 112, 104, 1, 24, RED) + sun(200, 38, 14) + path('M20 210 H190', GRASS, 6) + tx(104, 234, say('noon', 'الظهر', 'mediodía', 'midi'), 21) +

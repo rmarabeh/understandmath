@@ -94,8 +94,9 @@ const DEFINITION_VISUALS = (() => {
     'two-way-tables': () => [160, box(150, 36, 100, 42, soft, line, 0) + box(250, 36, 100, 42, soft, line, 0) + box(150, 78, 100, 42, I, line, 0) + box(250, 78, 100, 42, soft, line, 0) +
       tx(200, 26, w('tea', 'شاي', 'té', 'thé')) + tx(300, 26, w('coffee', 'قهوة', 'café', 'café')) + tx(100, 63, w('morning', 'صباحاً', 'mañana', 'matin')) + tx(100, 105, w('evening', 'مساءً', 'tarde', 'soir')) +
       ['8', '5', '3', '9'].map((s, i) => tx(200 + i % 2 * 100, 64 + Math.floor(i / 2) * 42, s, 19, i === 2 ? '#fff' : ink)).join('') + tx(200, 150, w('3 people chose tea in the evening', '3 أشخاص اختاروا الشاي مساءً', '3 personas eligieron té por la tarde', '3 personnes ont choisi du thé le soir'), 15)],
-    'sets-logic': () => [174, ring(155, 88, 60, I, 3, 'rgba(99,102,241,.2)') + ring(245, 88, 60, A, 3, 'rgba(245,158,11,.2)') + dots(114, 76, 2, 3, 20, I, 6) + dots(255, 76, 2, 2, 20, A, 6) + dots(200, 72, 3, 1, 18, R, 6) +
-      tx(120, 18, w('can swim', 'يجيد السباحة', 'sabe nadar', 'sait nager'), 16) + tx(286, 18, w('can cycle', 'يركب الدراجة', 'monta en bici', 'fait du vélo'), 16) + tx(200, 168, w('both', 'الاثنان معاً', 'las dos cosas', 'les deux'), 16, R)],
+    'sets-logic': () => [172, ring(150, 100, 66, I, 3, 'rgba(99,102,241,.2)') + tx(150, 22, w('the set', 'المجموعة', 'el conjunto', 'l’ensemble'), 17, I) +
+      tx(125, 84, '2', 22) + tx(175, 84, '4', 22) + tx(125, 132, '6', 22) + tx(175, 132, '8', 22) + tx(290, 84, '3', 22) + tx(330, 118, '5', 22) + tx(280, 140, '7', 22) +
+      tx(306, 22, w('outside it', 'خارجها', 'fuera', 'dehors'), 17, mut)],
     'visual-proofs': () => [130, range(9, i => { const r = Math.floor(i / 3), c = i % 3; return box(60 + c * 32, 10 + r * 32, 32, 32, [I, G, A][Math.max(r, c)], 'var(--card)', 4, 3); }) + tx(280, 64, '1 + 3 + 5 = 3²', 20)],
     'speed-distance-time': () => [120, path('M40 56 H360', mut, 6) + dot(40, 56, G, 9) + dot(360, 56, R, 9) + arrow(60, 32, 340, 32, I) + tx(200, 22, '120 km') + tx(200, 82, '2 h') + tx(200, 112, '120 ÷ 2 = 60 km/h', 18)],
     'divisibility': () => [154, range(4, i => box(24 + i * 70, 12, 62, 34, soft, G, 12) + dots(37 + i * 70, 29, 1, 3, 18, I, 6)) + tx(348, 35, '12 ÷ 3 = 4', 16) + tx(164, 68, w('nothing left over', 'لا يبقى شيء', 'no sobra nada', 'il ne reste rien'), 15) +

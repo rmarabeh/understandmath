@@ -58,21 +58,44 @@
         "fr": "Organiser une sortie scolaire"
       },
       "text": {
-        "en": "A teacher asks 30 students two questions: \"Can you swim?\" and \"Can you ride a bike?\". 18 can swim, 15 can ride, and 7 can do both. How many students can do at least one? How many can do neither?",
-        "ar": "يسأل معلم ٣٠ طالباً سؤالين: «هل تجيد السباحة؟» و«هل تجيد ركوب الدراجة؟». ١٨ يجيدون السباحة، و١٥ يجيدون ركوب الدراجة، و٧ يجيدون الاثنين. كم طالباً يجيد واحدة على الأقل؟ وكم لا يجيد أياً منهما؟",
-        "es": "Una profesora hace dos preguntas a 30 estudiantes: «¿Sabes nadar?» y «¿Sabes montar en bicicleta?». 18 saben nadar, 15 saben montar y 7 saben ambas cosas. ¿Cuántos saben hacer al menos una? ¿Cuántos no saben ninguna?",
-        "fr": "On pose deux questions à 30 élèves : « Savez-vous nager ? » et « Savez-vous faire du vélo ? ». 18 savent nager, 15 savent faire du vélo et 7 savent faire les deux. Combien savent faire au moins l’un des deux ? Combien ne savent faire ni l’un ni l’autre ?"
+        "en": "A teacher asks 20 students two questions: \"Can you swim?\" and \"Can you ride a bike?\". 12 can swim, 9 can ride, and 5 can do both. How many students can do at least one? How many can do neither?",
+        "ar": "يسأل معلم ٢٠ طالباً سؤالين: «هل تجيد السباحة؟» و«هل تجيد ركوب الدراجة؟». ١٢ يجيدون السباحة، و٩ يجيدون ركوب الدراجة، و٥ يجيدون الاثنين. كم طالباً يجيد واحدة على الأقل؟ وكم لا يجيد أياً منهما؟",
+        "es": "Una profesora hace dos preguntas a 20 estudiantes: «¿Sabes nadar?» y «¿Sabes montar en bicicleta?». 12 saben nadar, 9 saben montar y 5 saben ambas cosas. ¿Cuántos saben hacer al menos una? ¿Cuántos no saben ninguna?",
+        "fr": "On pose deux questions à 20 élèves : « Savez-vous nager ? » et « Savez-vous faire du vélo ? ». 12 savent nager, 9 savent faire du vélo et 5 savent faire les deux. Combien savent faire au moins l’un des deux ? Combien ne savent faire ni l’un ni l’autre ?"
       }
     },
     {
       "t": "visual",
-      "kind": "scene",
-      "scene": "swim-and-ride",
+      "kind": "venn",
+      "people": true,
+      "a": 7,
+      "b": 4,
+      "both": 5,
+      "neither": 4,
+      "la": {
+        "en": "🏊 swimming",
+        "ar": "🏊 السباحة",
+        "es": "🏊 natación",
+        "fr": "🏊 natation"
+      },
+      "lb": {
+        "en": "🚲 cycling",
+        "ar": "🚲 الدراجة",
+        "es": "🚲 bicicleta",
+        "fr": "🚲 vélo"
+      },
+      "lneither": {
+        "en": "neither",
+        "ar": "لا هذه ولا تلك",
+        "es": "ninguna",
+        "fr": "aucun des deux"
+      },
+      "dur": 2600,
       "caption": {
-        "en": "11 + 7 + 8 + 4 = 30 students: each student counted exactly once.",
-        "ar": "١١ + ٧ + ٨ + ٤ = ٣٠ طالباً: كل طالب محسوب مرة واحدة فقط.",
-        "es": "11 + 7 + 8 + 4 = 30 estudiantes: cada uno contado exactamente una vez.",
-        "fr": "11 + 7 + 8 + 4 = 30 élèves : chacun est compté exactement une fois."
+        "en": "Each small circle is one student. The 5 students in the middle can do both, so they are inside both large circles. 7 can only swim, 4 can only ride, and 4 are outside: 7 + 5 + 4 + 4 = 20.",
+        "ar": "كل دائرة صغيرة طالب. الطلاب الخمسة في الوسط يجيدون الاثنين، لذلك هم داخل الدائرتين الكبيرتين معاً. و٧ يجيدون السباحة فقط، و٤ يجيدون ركوب الدراجة فقط، و٤ خارج الدائرتين: ٧ + ٥ + ٤ + ٤ = ٢٠.",
+        "es": "Cada círculo pequeño es un estudiante. Los 5 del centro saben hacer las dos cosas, por eso están dentro de los dos círculos grandes. 7 solo saben nadar, 4 solo saben montar en bicicleta y 4 están fuera: 7 + 5 + 4 + 4 = 20.",
+        "fr": "Chaque petit cercle est un élève. Les 5 élèves du milieu savent faire les deux, ils sont donc dans les deux grands cercles. 7 savent seulement nager, 4 savent seulement faire du vélo et 4 sont dehors : 7 + 5 + 4 + 4 = 20."
       }
     },
     {
@@ -99,7 +122,7 @@
             "es": "solo nadar",
             "fr": "nage seulement"
           },
-          "18 − 7 = 11"
+          "12 − 5 = 7"
         ],
         [
           {
@@ -108,7 +131,7 @@
             "es": "solo montar",
             "fr": "vélo seulement"
           },
-          "15 − 7 = 8"
+          "9 − 5 = 4"
         ],
         [
           {
@@ -117,7 +140,7 @@
             "es": "ambas",
             "fr": "les deux"
           },
-          "7"
+          "5"
         ],
         [
           {
@@ -126,7 +149,7 @@
             "es": "al menos una",
             "fr": "au moins un"
           },
-          "11 + 8 + 7 = 26"
+          "7 + 4 + 5 = 16"
         ],
         [
           {
@@ -135,14 +158,14 @@
             "es": "ninguna",
             "fr": "ni l’un ni l’autre"
           },
-          "30 − 26 = 4"
+          "20 − 16 = 4"
         ]
       ],
       "caption": {
-        "en": "Counting the overlap only once is the key; a Venn diagram makes it visible.",
-        "ar": "المفتاح هو عدّ المنطقة المشتركة مرة واحدة فقط، وشكل فن يوضّح ذلك.",
-        "es": "La clave es contar la intersección una sola vez; un diagrama de Venn lo hace visible.",
-        "fr": "L’essentiel est de ne compter qu’une fois la partie commune ; un diagramme de Venn la rend visible."
+        "en": "Count the students in the middle only once.",
+        "ar": "احسب الطلاب الذين في الوسط مرة واحدة فقط.",
+        "es": "Cuenta a los estudiantes del centro una sola vez.",
+        "fr": "Comptez les élèves du milieu une seule fois."
       }
     },
     {
@@ -463,9 +486,9 @@
     "fr": "Un ensemble est une collection d’objets différents. La logique étudie des énoncés vrais ou faux, et la façon dont des mots comme « et », « ou », « non » et « si » les relient."
   },
   "definitionNote": {
-    "en": "Each dot is one student. The 3 red dots are inside both circles: those students can swim and can cycle.",
-    "ar": "كل نقطة طالب. النقاط الحمراء الثلاث داخل الدائرتين معاً: هؤلاء الطلاب يجيدون السباحة ويركبون الدراجة.",
-    "es": "Cada punto es un estudiante. Los 3 puntos rojos están en los dos círculos: esos estudiantes saben nadar y montar en bici.",
-    "fr": "Chaque point est un élève. Les 3 points rouges sont dans les deux cercles : ces élèves savent nager et faire du vélo."
+    "en": "This set collects the numbers 2, 4, 6 and 8. The statement “4 is in the set” is true. The statement “5 is in the set” is false.",
+    "ar": "تجمع هذه المجموعة الأعداد ٢ و٤ و٦ و٨. العبارة «٤ في المجموعة» صحيحة، والعبارة «٥ في المجموعة» خاطئة.",
+    "es": "Este conjunto reúne los números 2, 4, 6 y 8. El enunciado «4 está en el conjunto» es verdadero. El enunciado «5 está en el conjunto» es falso.",
+    "fr": "Cet ensemble réunit les nombres 2, 4, 6 et 8. L’énoncé « 4 est dans l’ensemble » est vrai. L’énoncé « 5 est dans l’ensemble » est faux."
   }
 }
