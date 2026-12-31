@@ -3454,7 +3454,10 @@ function vBalance(b, P) {
   return { h: 268, svg: s };
 }
 /* Venn diagram: two sets slide together; the overlap holds what is in both. b.a, b.b, b.both, b.la, b.lb */
+/* Two overlapping groups. b.a and b.b count what is in one group only, b.both what is in the two.
+   b.people draws every member as a small circle, with b.neither members outside both groups. */
 function vVenn(b, P) {
+  if (b.people) return vVennPeople(b, P);
   const m = vPhase(P, .1, .6), f = vPhase(P, .6, 1), r = 95, cy = 130, d = 230 - 100 * m;
   const xa = 320 - d / 2, xb = 320 + d / 2;
   let s = `<circle cx="${xa}" cy="${cy}" r="${r}" fill="#6366f1" fill-opacity=".3" stroke="#6366f1" stroke-width="3"/><circle cx="${xb}" cy="${cy}" r="${r}" fill="#f59e0b" fill-opacity=".3" stroke="#d97706" stroke-width="3"/>`;
@@ -3462,6 +3465,28 @@ function vVenn(b, P) {
   if (f > 0) s += `<g opacity="${f}">` + vText(xa - 45, cy + 6, b.a, '#4f46e5', 22) + vText(320, cy + 6, b.both, 'var(--ink)', 22) + vText(xb + 45, cy + 6, b.b, '#b45309', 22) +
     (b.lboth ? vText(320, cy + r + 30, b.lboth, 'var(--muted)', 13) : '') + '</g>';
   return { h: 270, svg: s };
+}
+
+function vVennPeople(b, P) {
+  const r = 112, cy = 154, xa = 170, xb = 320, dotR = 11, gap = 29;
+  const inside = (x, y, cx) => Math.hypot(x - cx, y - cy) < r - dotR - 5, outside = (x, y, cx) => Math.hypot(x - cx, y - cy) > r + dotR + 5;
+  // The n places nearest the middle of a region, on a grid centred there.
+  const places = (n, cx, fits) => {
+    const all = [];
+    for (let i = -4; i <= 4; i++) for (let j = -4; j <= 4; j++) { const x = cx + i * gap, y = cy + j * gap; if (fits(x, y)) all.push([x, y]); }
+    return all.sort((p, q) => Math.hypot(p[0] - cx, p[1] - cy) - Math.hypot(q[0] - cx, q[1] - cy)).slice(0, n);
+  };
+  const group = (spots, col, from) => spots.map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="${dotR}" fill="${col}" opacity="${vPhase(P, from + i * .02, from + i * .02 + .15)}"/>`).join('');
+  const big = (x, col) => `<circle cx="${x}" cy="${cy}" r="${r}" fill="${col}" fill-opacity=".18" stroke="${col}" stroke-width="3"/>`;
+  const A = '#6366f1', B = '#d97706', both = '#e11d48', out = 'var(--muted)';
+  const s = `<rect x="8" y="4" width="624" height="276" rx="14" fill="none" stroke="var(--line)" stroke-width="2.5"/>` + big(xa, A) + big(xb, B) +
+    vText(xa - 25, 32, b.la, 'var(--ink)', 21) + vText(xb + 25, 32, b.lb, 'var(--ink)', 21) + vText(534, 100, b.lneither, 'var(--ink)', 21) +
+    group(places(b.a, xa - 45, (x, y) => inside(x, y, xa) && outside(x, y, xb)), A, .05) +
+    group(places(b.both, (xa + xb) / 2, (x, y) => inside(x, y, xa) && inside(x, y, xb)), both, .3) +
+    group(places(b.b, xb + 45, (x, y) => inside(x, y, xb) && outside(x, y, xa)), B, .55) +
+    group(places(b.neither, 534, (x, y) => outside(x, y, xb) && y > 110 && x < 610), out, .75) +
+    [[xa - 45, b.a, A], [(xa + xb) / 2, b.both, both], [xb + 45, b.b, B], [534, b.neither, out]].map(([x, n, col]) => vText(x, 308, n, col, 24)).join('');
+  return { h: 318, svg: s };
 }
 
 /* Vectors and linear maps on a grid. b.range = [min, max]; b.vecs = [{v:[x,y], color, label}];
