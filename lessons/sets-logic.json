@@ -21,16 +21,16 @@
   },
   "objectives": [
     {
-      "en": "Describe sets and use union, intersection and complement.",
-      "ar": "وصف المجموعات واستخدام الاتحاد والتقاطع والمتممة.",
-      "es": "Describir conjuntos y usar la unión, la intersección y el complemento.",
-      "fr": "Décrire des ensembles et utiliser la réunion, l’intersection et le complémentaire."
+      "en": "Describe a group of things, and find what two groups share, what they contain together and what is outside.",
+      "ar": "وصف مجموعة من الأشياء، وإيجاد ما تشترك فيه مجموعتان، وما تحتويانه معاً، وما هو خارجهما.",
+      "es": "Describir un grupo de cosas y hallar qué comparten dos grupos, qué contienen juntos y qué queda fuera.",
+      "fr": "Décrire un groupe d’objets et trouver ce que deux groupes ont en commun, ce qu’ils contiennent ensemble et ce qui est dehors."
     },
     {
-      "en": "Evaluate statements with AND, OR, NOT and \"if … then\".",
-      "ar": "تقييم العبارات باستخدام «و» و«أو» و«ليس» و«إذا … فإن».",
-      "es": "Evaluar enunciados con Y, O, NO y «si… entonces».",
-      "fr": "Évaluer des énoncés avec ET, OU, NON et « si … alors »."
+      "en": "Decide whether a sentence with \"and\", \"or\", \"not\" or \"if … then\" is true.",
+      "ar": "معرفة هل الجملة التي فيها «و» أو «أو» أو «ليس» أو «إذا … فإن» صحيحة.",
+      "es": "Decidir si es verdadera una frase con «y», «o», «no» o «si … entonces».",
+      "fr": "Décider si une phrase avec « et », « ou », « non » ou « si … alors » est vraie."
     },
     {
       "en": "Draw and read Venn diagrams.",
@@ -259,10 +259,10 @@
     {
       "t": "def",
       "text": {
-        "en": "$A ∪ B$ (union): in $A$ **or** $B$ (or both). $A ∩ B$ (intersection): in $A$ **and** $B$. $A′$ (complement): **not** in $A$. \"If $P$ then $Q$\" is false only when $P$ is true and $Q$ is false.",
-        "ar": "$A ∪ B$ (الاتحاد): في $A$ **أو** $B$ (أو كليهما). $A ∩ B$ (التقاطع): في $A$ **و** $B$ معاً. $A′$ (المتممة): **ليس** في $A$. والعبارة «إذا $P$ فإن $Q$» تكون خاطئة فقط عندما تكون $P$ صحيحة و $Q$ خاطئة.",
-        "es": "$A ∪ B$ (unión): en $A$ **o** en $B$ (o en ambos). $A ∩ B$ (intersección): en $A$ **y** en $B$. $A′$ (complemento): **no** en $A$. «Si $P$, entonces $Q$» solo es falso cuando $P$ es verdadero y $Q$ es falso.",
-        "fr": "$A ∪ B$ (réunion) : dans $A$ **ou** dans $B$ (ou dans les deux). $A ∩ B$ (intersection) : dans $A$ **et** dans $B$. $A′$ (complémentaire) : **pas** dans $A$. « Si $P$, alors $Q$ » n’est faux que lorsque $P$ est vrai et $Q$ faux."
+        "en": "The **union** $A ∪ B$ contains everything that is in $A$ **or** in $B$, or in both. The **intersection** $A ∩ B$ contains only what is in $A$ **and** in $B$. The **complement** $A′$ contains everything that is **not** in $A$. The sentence \"if $P$ then $Q$\" is like a promise. It is false only when the promise is broken: $P$ happens but $Q$ does not.",
+        "ar": "**الاتحاد** $A ∪ B$ يحتوي كل ما هو في $A$ **أو** في $B$ أو في الاثنين. و**التقاطع** $A ∩ B$ يحتوي فقط ما هو في $A$ **و**في $B$ معاً. و**المتممة** $A′$ تحتوي كل ما **ليس** في $A$. وجملة «إذا $P$ فإن $Q$» تشبه الوعد. لا تكون خاطئة إلا إذا أُخلف الوعد: وقع $P$ ولم يقع $Q$.",
+        "es": "La **unión** $A ∪ B$ contiene todo lo que está en $A$ **o** en $B$, o en los dos. La **intersección** $A ∩ B$ contiene solo lo que está en $A$ **y** en $B$. El **complemento** $A′$ contiene todo lo que **no** está en $A$. La frase «si $P$, entonces $Q$» es como una promesa. Solo es falsa cuando la promesa se rompe: ocurre $P$ pero no $Q$.",
+        "fr": "L’**union** $A ∪ B$ contient tout ce qui est dans $A$ **ou** dans $B$, ou dans les deux. L’**intersection** $A ∩ B$ contient seulement ce qui est dans $A$ **et** dans $B$. Le **complémentaire** $A′$ contient tout ce qui **n’**est **pas** dans $A$. La phrase « si $P$, alors $Q$ » est comme une promesse. Elle n’est fausse que si la promesse est rompue : $P$ arrive mais pas $Q$."
       }
     },
     {
@@ -304,10 +304,10 @@
     {
       "t": "why",
       "text": {
-        "en": "When counting a union, items in both sets are counted twice, once in $A$ and once in $B$, so we subtract the overlap once. A Venn diagram makes this visible: the middle region belongs to both circles.",
-        "ar": "عند عدّ عناصر الاتحاد تُحسب العناصر المشتركة مرتين، مرة في $A$ ومرة في $B$، لذا نطرح التقاطع مرة واحدة. وشكل فن يوضح ذلك: المنطقة الوسطى تنتمي إلى الدائرتين معاً.",
-        "es": "Al contar una unión, los elementos que están en ambos conjuntos se cuentan dos veces, una en $A$ y otra en $B$, así que restamos la intersección una vez. Un diagrama de Venn lo hace visible: la región central pertenece a ambos círculos.",
-        "fr": "Quand on compte une réunion, les éléments des deux ensembles sont comptés deux fois, une fois dans $A$ et une fois dans $B$ ; on soustrait donc une fois la partie commune. Un diagramme de Venn le rend visible : la région du milieu appartient aux deux cercles."
+        "en": "Suppose 18 students swim and 15 cycle. If you just add 18 and 15, the 7 who do both are counted twice, once as swimmers and once as cyclists. So take 7 away once: $18 + 15 − 7 = 26$. In the picture, these 7 are in the middle part, which belongs to both circles.",
+        "ar": "لنفترض أن ١٨ طالباً يسبحون و١٥ يركبون الدراجة. إذا جمعت ١٨ و١٥ فقط فقد عددت السبعة الذين يجيدون الاثنين مرتين، مرة مع السباحين ومرة مع راكبي الدراجات. لذلك اطرح ٧ مرة واحدة: $18 + 15 − 7 = 26$. وفي الرسم يقع هؤلاء السبعة في الجزء الأوسط الذي ينتمي إلى الدائرتين.",
+        "es": "Supón que 18 estudiantes nadan y 15 montan en bicicleta. Si solo sumas 18 y 15, los 7 que hacen las dos cosas se cuentan dos veces, una como nadadores y otra como ciclistas. Así que resta 7 una vez: $18 + 15 − 7 = 26$. En el dibujo, esos 7 están en la parte central, que pertenece a los dos círculos.",
+        "fr": "Supposons que 18 élèves nagent et que 15 font du vélo. Si vous additionnez simplement 18 et 15, les 7 qui font les deux sont comptés deux fois, une fois comme nageurs et une fois comme cyclistes. Retirez donc 7 une fois : $18 + 15 − 7 = 26$. Sur le dessin, ces 7 sont dans la partie du milieu, qui appartient aux deux cercles."
       }
     },
     {

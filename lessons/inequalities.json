@@ -233,19 +233,19 @@
     {
       "t": "def",
       "text": {
-        "en": "$a < b$ means $a$ lies to the left of $b$ on the number line. Solving an inequality means finding every value that makes it true.",
-        "ar": "$a < b$ تعني أن $a$ يقع يسار $b$ على خط الأعداد. وحل المتباينة يعني إيجاد كل القيم التي تجعلها صحيحة.",
-        "es": "$a < b$ significa que $a$ está a la izquierda de $b$ en la recta numérica. Resolver una desigualdad significa hallar todos los valores que la hacen cierta.",
-        "fr": "$a < b$ signifie que $a$ se trouve à gauche de $b$ sur la droite numérique. Résoudre une inéquation, c’est trouver toutes les valeurs qui la rendent vraie."
+        "en": "$a < b$ means that $a$ is smaller than $b$, so $a$ is to the left of $b$ on the number line. Solving an inequality means finding **all** the numbers that make it true, not just one.",
+        "ar": "$a < b$ تعني أن $a$ أصغر من $b$، أي أن $a$ يقع يسار $b$ على خط الأعداد. وحل المتباينة يعني إيجاد **كل** الأعداد التي تجعلها صحيحة، لا عدد واحد فقط.",
+        "es": "$a < b$ significa que $a$ es menor que $b$, así que $a$ está a la izquierda de $b$ en la recta numérica. Resolver una desigualdad es hallar **todos** los números que la hacen verdadera, no solo uno.",
+        "fr": "$a < b$ veut dire que $a$ est plus petit que $b$ : $a$ est donc à gauche de $b$ sur la droite des nombres. Résoudre une inégalité, c’est trouver **tous** les nombres qui la rendent vraie, pas seulement un."
       }
     },
     {
       "t": "why",
       "text": {
-        "en": "Adding the same number to both sides shifts both points equally, so their order stays. Multiplying by a negative number reflects every point across 0: $2 < 5$, but $−2 > −5$. The reflection reverses left and right, so the sign must flip.",
-        "ar": "إضافة العدد نفسه إلى الطرفين تزيح النقطتين بالمقدار نفسه فيبقى ترتيبهما. أما الضرب في عدد سالب فيعكس كل نقطة حول الصفر: $2 < 5$ لكن $−2 > −5$. والانعكاس يبدّل اليمين واليسار، لذا يجب أن تنقلب الإشارة.",
-        "es": "Sumar el mismo número a ambos lados desplaza igual los dos puntos, así que su orden se mantiene. Multiplicar por un número negativo refleja cada punto respecto al 0: $2 < 5$, pero $−2 > −5$. La reflexión intercambia izquierda y derecha, así que el signo debe invertirse.",
-        "fr": "Ajouter le même nombre aux deux membres décale les deux points de la même façon, donc leur ordre ne change pas. Multiplier par un nombre négatif renvoie chaque point de l’autre côté de 0 : $2 < 5$, mais $−2 > −5$. La symétrie échange la gauche et la droite, il faut donc changer le sens de l’inégalité."
+        "en": "If you add the same number to both sides, both points move together, so the one on the left stays on the left. Multiplying by a negative number is different. It sends every point to the other side of zero, like a mirror. We know that $2 < 5$, but after the flip $−2$ is to the right of $−5$, so $−2 > −5$. Left and right have changed places, and that is why we turn the sign round.",
+        "ar": "إذا أضفت العدد نفسه إلى الطرفين تتحرك النقطتان معاً، فتبقى التي على اليسار على اليسار. أما الضرب في عدد سالب فمختلف، لأنه ينقل كل نقطة إلى الجهة الأخرى من الصفر كما في المرآة. نعرف أن $2 < 5$، لكن بعد القلب يصبح $−2$ يمين $−5$، أي $−2 > −5$. لقد تبادل اليمين واليسار مكانيهما، ولهذا نقلب الإشارة.",
+        "es": "Si sumas el mismo número a los dos lados, ambos puntos se mueven juntos, así que el de la izquierda sigue a la izquierda. Multiplicar por un número negativo es distinto. Envía cada punto al otro lado del cero, como un espejo. Sabemos que $2 < 5$, pero tras la vuelta $−2$ queda a la derecha de $−5$, así que $−2 > −5$. Izquierda y derecha han cambiado de lugar, y por eso damos la vuelta al signo.",
+        "fr": "Si l’on ajoute le même nombre des deux côtés, les deux points se déplacent ensemble : celui de gauche reste à gauche. Multiplier par un nombre négatif est différent. Cela envoie chaque point de l’autre côté de zéro, comme un miroir. On sait que $2 < 5$, mais après le retournement $−2$ est à droite de $−5$, donc $−2 > −5$. La gauche et la droite ont échangé leurs places, et c’est pourquoi on retourne le signe."
       }
     },
     {
@@ -413,10 +413,10 @@
     {
       "t": "p",
       "text": {
-        "en": "The **solution set** contains every allowed input that makes the comparison true. Start by marking where the two sides are equal or where an expression is undefined. A filled point belongs to the solution, and an open point is excluded. For continuous expressions, their order stays the same between these boundaries, so one test value tells you which intervals to keep.",
-        "ar": "**مجموعة الحل** تضمّ كل مدخل مسموح يجعل المقارنة صحيحة. حدّد أولاً أين يتساوى الطرفان وأين يصبح أحد التعبيرين غير معرّف. النقطة المملوءة ضمن الحل، والمفتوحة خارجه. عندما يكون التعبيران متصلين بين حدّين يبقى ترتيبهما ثابتاً، فتستطيع اختبار قيمة واحدة لمعرفة هل الفترة كلها ضمن الحل.",
-        "es": "El **conjunto solución** contiene todos los valores permitidos que hacen cierta la comparación. Empieza por marcar dónde los dos lados son iguales o dónde una expresión no está definida. Un punto relleno pertenece a la solución y un punto hueco queda excluido. En expresiones continuas, el orden se mantiene entre esas fronteras, así que un valor de prueba te dice qué intervalos conservar.",
-        "fr": "L’**ensemble des solutions** contient toutes les entrées permises qui rendent la comparaison vraie. Commencez par marquer les endroits où les deux membres sont égaux ou où une expression n’est pas définie. Un point plein appartient aux solutions, un point vide en est exclu. Pour des expressions continues, l’ordre ne change pas entre ces frontières : une seule valeur test indique donc quels intervalles garder."
+        "en": "The **solution set** is the collection of all the numbers that work. To find it, first look for the border points: the numbers where the two sides are equal, or where one side has no value. They cut the number line into pieces. When the graphs have no gaps inside a piece, the answer is the same everywhere in it, so testing one number is enough. On the drawing, a filled dot means that the border point is included, and an open dot means that it is not.",
+        "ar": "**مجموعة الحل** هي كل الأعداد التي تصلح. ولإيجادها ابحث أولاً عن نقاط الحدود: الأعداد التي يتساوى عندها الطرفان، أو التي لا يكون لأحد الطرفين قيمة عندها. هذه النقاط تقسم خط الأعداد إلى أجزاء. وإذا لم يكن في الرسم انقطاع داخل الجزء فالجواب واحد فيه كله، فيكفي أن تجرّب عدداً واحداً منه. وفي الرسم تعني النقطة المملوءة أن نقطة الحد ضمن الحل، وتعني النقطة المفتوحة أنها ليست ضمنه.",
+        "es": "El **conjunto solución** son todos los números que sirven. Para hallarlo, busca primero los puntos frontera: los números donde los dos lados son iguales o donde un lado no tiene valor. Ellos cortan la recta numérica en trozos. Si las gráficas no tienen cortes dentro de un trozo, la respuesta es la misma en todo él, así que basta con probar un número. En el dibujo, un punto relleno indica que la frontera está incluida, y un punto abierto, que no lo está.",
+        "fr": "L’**ensemble des solutions** contient tous les nombres qui conviennent. Pour le trouver, cherchez d’abord les points frontières : les nombres où les deux côtés sont égaux, ou bien où un côté n’a pas de valeur. Ils coupent la droite des nombres en morceaux. Si les courbes n’ont pas de coupure dans un morceau, la réponse est la même partout dans ce morceau : il suffit donc d’essayer un nombre. Sur le dessin, un point plein veut dire que la frontière est comprise, et un point vide qu’elle ne l’est pas."
       }
     },
     {
@@ -426,10 +426,10 @@
     {
       "t": "p",
       "text": {
-        "en": "With **two variables**, a solution is a pair $(x,y)$. For $x+y≤4$, the pair $(1,2)$ works because its sum is 3. The boundary $x+y=4$ is included. If several inequalities must hold at once, keep the overlap of their shaded regions.",
-        "ar": "مع **متغيّرين** يكون الحل زوجاً $(x,y)$. مثلاً، يحقّق الزوج $(1,2)$ المتباينة $x+y≤4$ لأن مجموعه ٣. والحدّ $x+y=4$ ضمن الحل. وإذا كان المطلوب تحقيق عدة متباينات في الوقت نفسه، نحتفظ بالجزء المشترك من مناطقها المظلّلة.",
-        "es": "Con **dos variables**, una solución es un par $(x,y)$. Para $x+y≤4$, el par $(1,2)$ sirve porque su suma es 3. La frontera $x+y=4$ está incluida. Si deben cumplirse varias desigualdades a la vez, conserva la zona donde se superponen sus regiones sombreadas.",
-        "fr": "Avec **deux variables**, une solution est un couple $(x,y)$. Pour $x+y≤4$, le couple $(1,2)$ convient car sa somme est 3. La frontière $x+y=4$ est comprise. Si plusieurs inéquations doivent être vraies ensemble, gardez la partie commune de leurs régions coloriées."
+        "en": "With **two variables** a solution is a pair of numbers $(x,y)$. For example, $(1,2)$ is a solution of $x+y≤4$, because $1+2=3$ and 3 is not more than 4. All the solutions together fill a region on the graph. The line $x+y=4$ is its border, and it is included. If several inequalities must be true at once, keep only the part where all their regions overlap.",
+        "ar": "مع **متغيّرين** يكون الحل زوجاً من الأعداد $(x,y)$. مثلاً الزوج $(1,2)$ حل للمتباينة $x+y≤4$، لأن $1+2=3$ والعدد ٣ لا يزيد على ٤. وكل الحلول معاً تملأ منطقة على الرسم. والمستقيم $x+y=4$ هو حدّها، وهو ضمن الحل. وإذا وجب أن تصح عدة متباينات معاً فاحتفظ فقط بالجزء الذي تتداخل فيه كل المناطق.",
+        "es": "Con **dos variables**, una solución es un par de números $(x,y)$. Por ejemplo, $(1,2)$ es solución de $x+y≤4$, porque $1+2=3$ y 3 no es más que 4. Todas las soluciones juntas llenan una región de la gráfica. La recta $x+y=4$ es su frontera y está incluida. Si deben cumplirse varias desigualdades a la vez, quédate solo con la parte donde se superponen todas las regiones.",
+        "fr": "Avec **deux variables**, une solution est un couple de nombres $(x,y)$. Par exemple, $(1,2)$ est une solution de $x+y≤4$, car $1+2=3$ et 3 ne dépasse pas 4. Toutes les solutions ensemble remplissent une région du graphique. La droite $x+y=4$ est sa frontière, et elle est comprise. Si plusieurs inégalités doivent être vraies en même temps, gardez seulement la partie où toutes les régions se recouvrent."
       }
     },
     {

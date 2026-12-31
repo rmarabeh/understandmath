@@ -28,16 +28,16 @@
       "fr": "Utiliser les critères de divisibilité par 2, 3, 4, 5, 9 et 10."
     },
     {
-      "en": "Find the greatest common divisor and least common multiple.",
-      "ar": "إيجاد القاسم المشترك الأكبر والمضاعف المشترك الأصغر.",
-      "es": "Hallar el máximo común divisor y el mínimo común múltiplo.",
-      "fr": "Trouver le plus grand commun diviseur et le plus petit commun multiple."
+      "en": "Find the biggest number that divides two numbers, and the first number that is in both their times tables.",
+      "ar": "إيجاد أكبر عدد يقسم عددين، وأول عدد يظهر في جدول ضرب كل منهما.",
+      "es": "Hallar el mayor número que divide a dos números y el primero que aparece en las tablas de los dos.",
+      "fr": "Trouver le plus grand nombre qui divise deux nombres, et le premier nombre qui est dans leurs deux tables."
     },
     {
-      "en": "Use Euclid's algorithm.",
-      "ar": "استخدام خوارزمية إقليدس.",
-      "es": "Usar el algoritmo de Euclides.",
-      "fr": "Utiliser l’algorithme d’Euclide."
+      "en": "Use Euclid's quick method for the greatest common divisor.",
+      "ar": "استخدام طريقة إقليدس السريعة لإيجاد القاسم المشترك الأكبر.",
+      "es": "Usar el método rápido de Euclides para el máximo común divisor.",
+      "fr": "Utiliser la méthode rapide d’Euclide pour le plus grand commun diviseur."
     }
   ],
   "blocks": [
@@ -225,10 +225,10 @@
     {
       "t": "def",
       "text": {
-        "en": "A **common divisor** divides both numbers with no remainder. The **greatest common divisor (GCD)** is the largest such divisor. A **common multiple** is a multiple of both numbers. The **least common multiple (LCM)** is the first positive one.",
-        "ar": "**القاسم المشترك** يقسم العددين دون باقٍ، و**القاسم المشترك الأكبر** هو أكبر هذه القواسم. **المضاعف المشترك** عدد من مضاعفات كلٍّ من العددين، و**المضاعف المشترك الأصغر** هو أول مضاعف مشترك موجب.",
-        "es": "Un **divisor común** divide a ambos números sin resto. El **máximo común divisor (MCD)** es el mayor de ellos. Un **múltiplo común** es múltiplo de ambos números. El **mínimo común múltiplo (mcm)** es el primero positivo.",
-        "fr": "Un **diviseur commun** divise les deux nombres sans reste. Le **plus grand commun diviseur (PGCD)** est le plus grand d’entre eux. Un **multiple commun** est un multiple des deux nombres. Le **plus petit commun multiple (PPCM)** est le premier qui soit strictement positif."
+        "en": "A **common divisor** divides both numbers with nothing left over. The biggest one is the **greatest common divisor (GCD)**. A **common multiple** is a number that is in the times tables of both numbers. The smallest one, apart from zero, is the **least common multiple (LCM)**. For 4 and 6, the GCD is 2 and the LCM is 12.",
+        "ar": "**القاسم المشترك** يقسم العددين دون أن يبقى شيء. وأكبر هذه القواسم هو **القاسم المشترك الأكبر**. و**المضاعف المشترك** عدد يظهر في جدول ضرب كل من العددين. وأصغر هذه المضاعفات، ما عدا الصفر، هو **المضاعف المشترك الأصغر**. فالعددان ٤ و٦ قاسمهما المشترك الأكبر ٢ ومضاعفهما المشترك الأصغر ١٢.",
+        "es": "Un **divisor común** divide a los dos números sin que sobre nada. El mayor es el **máximo común divisor (MCD)**. Un **múltiplo común** es un número que está en las tablas de los dos. El menor, sin contar el cero, es el **mínimo común múltiplo (MCM)**. Para 4 y 6, el MCD es 2 y el MCM es 12.",
+        "fr": "Un **diviseur commun** divise les deux nombres sans rien laisser. Le plus grand est le **plus grand commun diviseur (PGCD)**. Un **multiple commun** est un nombre qui est dans les tables des deux nombres. Le plus petit, sans compter zéro, est le **plus petit commun multiple (PPCM)**. Pour 4 et 6, le PGCD est 2 et le PPCM est 12."
       }
     },
     {
@@ -286,10 +286,10 @@
     {
       "t": "why",
       "text": {
-        "en": "$10 = 9 + 1$, $100 = 99 + 1$, $1000 = 999 + 1$… so each place value is a multiple of 9 plus 1. Therefore a number differs from the sum of its digits by a multiple of 9, and both leave the same remainder when divided by 9 (or by 3).",
-        "ar": "$10 = 9 + 1$ و $100 = 99 + 1$ و $1000 = 999 + 1$… فكل قيمة منزلية مضاعف للعدد ٩ زائد ١. لذا يختلف العدد عن مجموع أرقامه بمضاعف للعدد ٩، ويتركان الباقي نفسه عند القسمة على ٩ (أو على ٣).",
-        "es": "$10 = 9 + 1$, $100 = 99 + 1$, $1000 = 999 + 1$… así que cada valor posicional es un múltiplo de 9 más 1. Por tanto, un número difiere de la suma de sus cifras en un múltiplo de 9, y ambos dejan el mismo resto al dividir entre 9 (o entre 3).",
-        "fr": "$10 = 9 + 1$, $100 = 99 + 1$, $1000 = 999 + 1$… chaque valeur de position est donc un multiple de 9 plus 1. Un nombre diffère ainsi de la somme de ses chiffres par un multiple de 9, et tous deux ont le même reste dans la division par 9 (ou par 3)."
+        "en": "Why does adding the digits work for 9? Take 4572. The 4 stands for 4 thousands. Share each thousand into groups of 9: $1000 = 999 + 1$, so exactly 1 is left over from each. The same happens with hundreds, $100 = 99 + 1$, and with tens, $10 = 9 + 1$. So after making groups of 9 we have 4 left from the thousands, 5 from the hundreds, 7 from the tens and 2 ones, and this is just the sum of the digits. If that sum divides by 9, the whole number does. It works for 3 too, because 9, 99 and 999 also divide by 3.",
+        "ar": "لماذا ينجح جمع الأرقام مع ٩؟ خذ ٤٥٧٢. الرقم ٤ يعني ٤ آلاف. قسّم كل ألف إلى مجموعات من ٩: $1000 = 999 + 1$، فيبقى ١ تماماً من كل ألف. والأمر نفسه يحدث مع المئات $100 = 99 + 1$ ومع العشرات $10 = 9 + 1$. فبعد تكوين مجموعات من ٩ يبقى ٤ من الآلاف و٥ من المئات و٧ من العشرات و٢ من الآحاد، وهذا هو مجموع الأرقام نفسه. فإذا قبل هذا المجموع القسمة على ٩ قبلها العدد كله. وينجح ذلك مع ٣ أيضاً لأن ٩ و٩٩ و٩٩٩ تقبل القسمة على ٣.",
+        "es": "¿Por qué funciona sumar las cifras con el 9? Toma 4572. El 4 representa 4 millares. Reparte cada millar en grupos de 9: $1000 = 999 + 1$, así que de cada uno sobra justo 1. Lo mismo pasa con las centenas, $100 = 99 + 1$, y con las decenas, $10 = 9 + 1$. Tras formar grupos de 9 nos quedan 4 de los millares, 5 de las centenas, 7 de las decenas y 2 unidades, que es justo la suma de las cifras. Si esa suma se divide entre 9, el número también. Sirve también para el 3, porque 9, 99 y 999 se dividen entre 3.",
+        "fr": "Pourquoi additionner les chiffres marche-t-il pour 9 ? Prenez 4572. Le 4 représente 4 milliers. Partagez chaque millier en groupes de 9 : $1000 = 999 + 1$, il reste donc exactement 1 de chacun. C’est pareil pour les centaines, $100 = 99 + 1$, et pour les dizaines, $10 = 9 + 1$. Après avoir fait des groupes de 9, il reste 4 des milliers, 5 des centaines, 7 des dizaines et 2 unités, c’est-à-dire la somme des chiffres. Si cette somme se divise par 9, le nombre aussi. Cela marche pour 3, car 9, 99 et 999 se divisent aussi par 3."
       }
     },
     {
@@ -568,10 +568,10 @@
       "t": "summary",
       "items": [
         {
-          "en": "Divisibility rules come from place value.",
-          "ar": "قواعد قابلية القسمة نابعة من القيمة المنزلية.",
-          "es": "Los criterios de divisibilidad vienen del valor posicional.",
-          "fr": "Les critères de divisibilité viennent de la valeur de position."
+          "en": "The divisibility rules work because of tens, hundreds and thousands.",
+          "ar": "قواعد قابلية القسمة تنجح بسبب العشرات والمئات والآلاف.",
+          "es": "Las reglas de divisibilidad funcionan gracias a las decenas, centenas y millares.",
+          "fr": "Les règles de divisibilité marchent grâce aux dizaines, aux centaines et aux milliers."
         },
         {
           "en": "Euclid's algorithm finds the GCD quickly.",

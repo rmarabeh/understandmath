@@ -35,10 +35,10 @@
       "fr": "Utiliser et expliquer les règles des exposants."
     },
     {
-      "en": "Understand square roots as the inverse of squaring.",
-      "ar": "فهم الجذر التربيعي عمليةً عكسية للتربيع.",
-      "es": "Entender la raíz cuadrada como la operación inversa de elevar al cuadrado.",
-      "fr": "Comprendre la racine carrée comme l’inverse de l’élévation au carré."
+      "en": "See that the square root undoes squaring.",
+      "ar": "فهم أن الجذر التربيعي يلغي التربيع.",
+      "es": "Ver que la raíz cuadrada deshace el cuadrado.",
+      "fr": "Voir que la racine carrée défait le carré."
     }
   ],
   "blocks": [
@@ -282,10 +282,10 @@
     {
       "t": "def",
       "text": {
-        "en": "For a whole number $n ≥ 1$, $a^n = a × a × … × a$ ($n$ factors). The square root $√b$ (for $b ≥ 0$) is the non-negative number whose square is $b$.",
-        "ar": "للعدد الصحيح $n ≥ 1$ يكون $a^n = a × a × … × a$ ($n$ من العوامل). والجذر التربيعي $√b$ (حيث $b ≥ 0$) هو العدد غير السالب الذي مربعه $b$.",
-        "es": "Para un número natural $n ≥ 1$, $a^n = a × a × … × a$ ($n$ factores). La raíz cuadrada $√b$ (para $b ≥ 0$) es el número no negativo cuyo cuadrado es $b$.",
-        "fr": "Pour un entier $n ≥ 1$, $a^n = a × a × … × a$ ($n$ facteurs). La racine carrée $√b$ (pour $b ≥ 0$) est le nombre positif ou nul dont le carré est $b$."
+        "en": "$a^n$ means that $a$ is multiplied by itself so that it appears $n$ times: $a^n = a × a × … × a$. The square root $√b$ is the number that gives $b$ when you multiply it by itself. We choose the one that is not negative, and $b$ itself must not be negative.",
+        "ar": "$a^n$ تعني أن نضرب $a$ في نفسه بحيث يظهر $n$ مرة: $a^n = a × a × … × a$. والجذر التربيعي $√b$ هو العدد الذي يعطي $b$ عندما تضربه في نفسه. ونختار العدد غير السالب، ويجب ألا يكون $b$ نفسه سالباً.",
+        "es": "$a^n$ significa multiplicar $a$ por sí mismo de modo que aparezca $n$ veces: $a^n = a × a × … × a$. La raíz cuadrada $√b$ es el número que da $b$ al multiplicarlo por sí mismo. Elegimos el que no es negativo, y $b$ tampoco puede ser negativo.",
+        "fr": "$a^n$ veut dire que l’on multiplie $a$ par lui-même pour qu’il apparaisse $n$ fois : $a^n = a × a × … × a$. La racine carrée $√b$ est le nombre qui donne $b$ quand on le multiplie par lui-même. On choisit celui qui n’est pas négatif, et $b$ ne doit pas être négatif non plus."
       }
     },
     {
@@ -295,10 +295,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Count the factors: $a^3 × a^2 = (a·a·a)(a·a) = a^5$, so exponents add. Dividing removes factors: $[[a^3|a^3]] = a^{3−3} = a^0$, but any non-zero number divided by itself is 1, so $a^0 = 1$. In the same way $a^{−n} = [[1|a^n]]$ keeps the pattern going.",
-        "ar": "اعدد العوامل: $a^3 × a^2 = (a·a·a)(a·a) = a^5$، لذا تُجمع الأسس. والقسمة تحذف عوامل: $[[a^3|a^3]] = a^{3−3} = a^0$، لكن أي عدد غير صفري مقسوماً على نفسه يساوي ١، إذن $a^0 = 1$. وبالطريقة نفسها $a^{−n} = [[1|a^n]]$ يحافظ على النمط.",
-        "es": "Cuenta los factores: $a^3 × a^2 = (a·a·a)(a·a) = a^5$, así que los exponentes se suman. Dividir quita factores: $[[a^3|a^3]] = a^{3−3} = a^0$, pero cualquier número distinto de cero dividido entre sí mismo es 1, así que $a^0 = 1$. Del mismo modo, $a^{−n} = [[1|a^n]]$ continúa el patrón.",
-        "fr": "Comptez les facteurs : $a^3 × a^2 = (a·a·a)(a·a) = a^5$, donc les exposants s’additionnent. Diviser retire des facteurs : $[[a^3|a^3]] = a^{3−3} = a^0$ ; or tout nombre non nul divisé par lui-même donne 1, donc $a^0 = 1$. De même, $a^{−n} = [[1|a^n]]$ prolonge la régularité."
+        "en": "You do not need to memorise the rules. Just count how many times $a$ appears. In $a^3 × a^2 = (a·a·a)(a·a)$ it appears 5 times, so the answer is $a^5$: when we multiply, we add the exponents. When we divide, the same factors on top and bottom cancel, so we subtract. Now take $[[a^3|a^3]]$. Subtracting gives $a^0$, but any number (except zero) divided by itself is 1, so $a^0 = 1$. One step further down gives negative exponents: $a^{−n} = [[1|a^n]]$.",
+        "ar": "لا تحتاج إلى حفظ القوانين، بل عُدّ فقط كم مرة يظهر $a$. في $a^3 × a^2 = (a·a·a)(a·a)$ يظهر ٥ مرات، فالناتج $a^5$: عند الضرب نجمع الأسس. وعند القسمة تُختصر العوامل المتشابهة في البسط والمقام، فنطرح الأسس. والآن خذ $[[a^3|a^3]]$. الطرح يعطي $a^0$، لكن أي عدد (غير الصفر) مقسوماً على نفسه يساوي ١، إذن $a^0 = 1$. وإذا واصلنا النزول وصلنا إلى الأسس السالبة: $a^{−n} = [[1|a^n]]$.",
+        "es": "No hace falta memorizar las reglas. Solo cuenta cuántas veces aparece $a$. En $a^3 × a^2 = (a·a·a)(a·a)$ aparece 5 veces, así que el resultado es $a^5$: al multiplicar, sumamos los exponentes. Al dividir, los factores iguales de arriba y abajo se cancelan, así que restamos. Ahora mira $[[a^3|a^3]]$. Al restar sale $a^0$, pero cualquier número (menos el cero) dividido entre sí mismo es 1, así que $a^0 = 1$. Si seguimos bajando llegamos a los exponentes negativos: $a^{−n} = [[1|a^n]]$.",
+        "fr": "Inutile d’apprendre les règles par cœur. Comptez simplement combien de fois $a$ apparaît. Dans $a^3 × a^2 = (a·a·a)(a·a)$, il apparaît 5 fois, donc le résultat est $a^5$ : quand on multiplie, on ajoute les exposants. Quand on divise, les facteurs identiques en haut et en bas se simplifient, donc on soustrait. Prenez maintenant $[[a^3|a^3]]$. La soustraction donne $a^0$, mais tout nombre (sauf zéro) divisé par lui-même vaut 1, donc $a^0 = 1$. En continuant à descendre, on arrive aux exposants négatifs : $a^{−n} = [[1|a^n]]$."
       }
     },
     {
@@ -546,10 +546,10 @@
     }
   ],
   "definition": {
-    "en": "A positive whole-number power tells how many times the base appears as a factor. Taking a root reverses this idea by finding a number that gives the original value when raised to that power.",
-    "ar": "الأُسّ الصحيح الموجب يبيّن عدد مرات ظهور الأساس عاملاً في الضرب. وإيجاد الجذر يعكس الفكرة، فنبحث عن عدد يعطينا القيمة الأصلية عند رفعه إلى ذلك الأُسّ.",
-    "es": "Una potencia con exponente natural positivo indica cuántas veces aparece la base como factor. Extraer una raíz invierte esta idea: se busca un número que, elevado a esa potencia, dé el valor original.",
-    "fr": "Une puissance entière positive indique combien de fois la base apparaît comme facteur. Prendre une racine inverse cette idée : on cherche un nombre qui, élevé à cette puissance, redonne la valeur de départ."
+    "en": "A power is a short way to write the same multiplication many times: $2^3$ means $2 × 2 × 2 = 8$. A root goes back the other way. It asks: which number did we multiply by itself to get this? So $√9 = 3$, because $3 × 3 = 9$.",
+    "ar": "القوة طريقة قصيرة لكتابة ضرب متكرر: $2^3$ تعني $2 × 2 × 2 = 8$. والجذر يرجع في الاتجاه المعاكس، فهو يسأل: أي عدد ضربناه في نفسه لنحصل على هذا الناتج؟ إذن $√9 = 3$ لأن $3 × 3 = 9$.",
+    "es": "Una potencia es una forma corta de escribir una multiplicación repetida: $2^3$ significa $2 × 2 × 2 = 8$. Una raíz va en sentido contrario. Pregunta: ¿qué número multiplicamos por sí mismo para obtener esto? Así, $√9 = 3$, porque $3 × 3 = 9$.",
+    "fr": "Une puissance est une écriture courte d’une multiplication répétée : $2^3$ veut dire $2 × 2 × 2 = 8$. Une racine fait le chemin inverse. Elle demande : quel nombre a-t-on multiplié par lui-même pour obtenir ceci ? Ainsi $√9 = 3$, car $3 × 3 = 9$."
   },
   "definitionNote": {
     "en": "The small red 3 counts how many 2s we multiply. In the square, the power goes from side to area and the root goes back.",
