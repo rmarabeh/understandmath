@@ -22,16 +22,16 @@
   },
   "objectives": [
     {
-      "en": "Compose functions and read $f(g(x))$.",
-      "ar": "تركيب الدوال وقراءة $f(g(x))$.",
-      "es": "Componer funciones y leer $f(g(x))$.",
-      "fr": "Composer des fonctions et lire $f(g(x))$."
+      "en": "Join two steps into one function and read $f(g(x))$.",
+      "ar": "ربط خطوتين في دالة واحدة وقراءة $f(g(x))$.",
+      "es": "Unir dos pasos en una función y leer $f(g(x))$.",
+      "fr": "Réunir deux étapes en une fonction et lire $f(g(x))$."
     },
     {
-      "en": "Find the inverse of a simple function.",
-      "ar": "إيجاد الدالة العكسية لدالة بسيطة.",
-      "es": "Hallar la inversa de una función sencilla.",
-      "fr": "Trouver la réciproque d’une fonction simple."
+      "en": "Go back from the result to the start, and write this as an inverse function.",
+      "ar": "الرجوع من الناتج إلى البداية، وكتابة ذلك على شكل دالة عكسية.",
+      "es": "Volver del resultado al inicio y escribirlo como función inversa.",
+      "fr": "Revenir du résultat au départ et l’écrire sous forme de fonction réciproque."
     },
     {
       "en": "Know when an inverse exists.",
@@ -139,10 +139,10 @@
     {
       "t": "p",
       "text": {
-        "en": "Like putting on socks then shoes, and taking off shoes then socks: composing applies steps in order, and the inverse peels them off in the opposite order.",
-        "ar": "مثل لبس الجوارب ثم الحذاء، ثم خلع الحذاء ثم الجوارب: التركيب يطبّق الخطوات بالترتيب، والعكس ينزعها بالترتيب المعاكس.",
-        "es": "Como ponerse los calcetines y luego los zapatos, y quitarse los zapatos y luego los calcetines: componer aplica los pasos en orden, y la inversa los quita en el orden contrario.",
-        "fr": "C’est comme mettre ses chaussettes puis ses chaussures, et enlever ses chaussures puis ses chaussettes : la composition applique les étapes dans l’ordre, et la réciproque les retire dans l’ordre inverse."
+        "en": "Think of socks and shoes. You put on the socks first, then the shoes. To undo this, you take off the shoes first, then the socks. The inverse works the same way: it undoes the steps one by one, starting with the last.",
+        "ar": "فكّر في الجوارب والحذاء. تلبس الجوارب أولاً ثم الحذاء. ولتعود كما كنت، تخلع الحذاء أولاً ثم الجوارب. والدالة العكسية تعمل بالطريقة نفسها: تلغي الخطوات واحدة بعد أخرى، بدءاً من الخطوة الأخيرة.",
+        "es": "Piensa en los calcetines y los zapatos. Primero te pones los calcetines y luego los zapatos. Para deshacerlo, te quitas primero los zapatos y luego los calcetines. La inversa funciona igual: deshace los pasos uno por uno, empezando por el último.",
+        "fr": "Pensez aux chaussettes et aux chaussures. Vous mettez d’abord les chaussettes, puis les chaussures. Pour revenir en arrière, vous enlevez d’abord les chaussures, puis les chaussettes. La réciproque fait pareil : elle défait les étapes une par une, en commençant par la dernière."
       }
     },
     {
@@ -204,10 +204,10 @@
     {
       "t": "def",
       "text": {
-        "en": "The composite $f ∘ g$ is $(f ∘ g)(x) = f(g(x))$: apply $g$ first, then $f$. The inverse $f^{−1}$ undoes $f$: $f^{−1}(f(x)) = x$.",
-        "ar": "الدالة المركبة $f ∘ g$ هي $(f ∘ g)(x) = f(g(x))$: نطبّق $g$ أولاً ثم $f$. والدالة العكسية $f^{−1}$ تلغي أثر $f$: $f^{−1}(f(x)) = x$.",
-        "es": "La compuesta $f ∘ g$ es $(f ∘ g)(x) = f(g(x))$: aplica primero $g$ y luego $f$. La inversa $f^{−1}$ deshace $f$: $f^{−1}(f(x)) = x$.",
-        "fr": "La composée $f ∘ g$ est $(f ∘ g)(x) = f(g(x))$ : appliquez d’abord $g$, puis $f$. La réciproque $f^{−1}$ défait $f$ : $f^{−1}(f(x)) = x$."
+        "en": "The **composite** function is written $f ∘ g$, and $(f ∘ g)(x) = f(g(x))$. This means: do $g$ first, then put its result into $f$. The **inverse** function is written $f^{−1}$. It takes the result of $f$ and gives back the number you started with: $f^{−1}(f(x)) = x$.",
+        "ar": "**الدالة المركبة** تُكتب $f ∘ g$، ومعناها $(f ∘ g)(x) = f(g(x))$: نفّذ $g$ أولاً، ثم أدخل ناتجها في $f$. و**الدالة العكسية** تُكتب $f^{−1}$. تأخذ ناتج $f$ وتعيد إليك العدد الذي بدأت به: $f^{−1}(f(x)) = x$.",
+        "es": "La función **compuesta** se escribe $f ∘ g$, y $(f ∘ g)(x) = f(g(x))$. Significa: haz primero $g$ y luego pon su resultado en $f$. La función **inversa** se escribe $f^{−1}$. Toma el resultado de $f$ y devuelve el número con el que empezaste: $f^{−1}(f(x)) = x$.",
+        "fr": "La fonction **composée** s’écrit $f ∘ g$, et $(f ∘ g)(x) = f(g(x))$. Cela signifie : faites d’abord $g$, puis mettez son résultat dans $f$. La fonction **réciproque** s’écrit $f^{−1}$. Elle prend le résultat de $f$ et redonne le nombre de départ : $f^{−1}(f(x)) = x$."
       }
     },
     {
@@ -272,10 +272,10 @@
     {
       "t": "why",
       "text": {
-        "en": "$f$ says \"multiply by 2, then add 3\". To undo it, reverse the steps and the operations: \"subtract 3, then divide by 2\". An inverse exists only if no two inputs give the same output (the function is one-to-one); otherwise we would not know which input to return.",
-        "ar": "$f$ تقول: «اضرب في ٢ ثم أضف ٣». ولإلغاء ذلك نعكس الخطوات والعمليات: «اطرح ٣ ثم اقسم على ٢». ولا توجد دالة عكسية إلا إذا لم يعطِ مدخلان المخرج نفسه (أي الدالة متباينة)، وإلا فلن نعرف أي المدخلين نعيد.",
-        "es": "$f$ dice «multiplica por 2 y luego suma 3». Para deshacerla, invierte los pasos y las operaciones: «resta 3 y luego divide entre 2». La inversa solo existe si no hay dos entradas con la misma salida (la función es inyectiva); de lo contrario, no sabríamos qué entrada devolver.",
-        "fr": "$f$ dit « multiplier par 2, puis ajouter 3 ». Pour la défaire, inversez les étapes et les opérations : « soustraire 3, puis diviser par 2 ». Une réciproque n’existe que si deux entrées différentes ne donnent jamais la même sortie (la fonction est injective) ; sinon, on ne saurait pas quelle entrée rendre."
+        "en": "The function $f$ says “multiply by 2, then add 3”. To go back, do the opposite of each step, starting with the last: “subtract 3, then divide by 2”. Sometimes there is no way back. If two different numbers give the same result, we cannot tell which one we started from, so there is no inverse.",
+        "ar": "الدالة $f$ تقول: «اضرب في ٢ ثم أضف ٣». وللرجوع نعمل عكس كل خطوة بدءاً من الأخيرة: «اطرح ٣ ثم اقسم على ٢». وأحياناً لا يمكن الرجوع. إذا أعطى عددان مختلفان الناتج نفسه، فلن نعرف من أيهما بدأنا، ولذلك لا توجد دالة عكسية.",
+        "es": "La función $f$ dice «multiplica por 2 y luego suma 3». Para volver, haz lo contrario de cada paso, empezando por el último: «resta 3 y luego divide entre 2». A veces no se puede volver. Si dos números distintos dan el mismo resultado, no sabemos con cuál empezamos, así que no hay inversa.",
+        "fr": "La fonction $f$ dit « multiplier par 2, puis ajouter 3 ». Pour revenir, faites le contraire de chaque étape, en commençant par la dernière : « soustraire 3, puis diviser par 2 ». Parfois, on ne peut pas revenir. Si deux nombres différents donnent le même résultat, on ne sait pas duquel on est parti : il n’y a donc pas de réciproque."
       }
     },
     {
@@ -288,16 +288,16 @@
       },
       "steps": [
         {
-          "en": "$F(C) = 1.8C + 32$ converts Celsius to Fahrenheit.",
-          "ar": "$F(C) = 1.8C + 32$ تحوّل المئوية إلى فهرنهايت.",
-          "es": "$F(C) = 1.8C + 32$ convierte grados Celsius a Fahrenheit.",
-          "fr": "$F(C) = 1.8C + 32$ convertit les degrés Celsius en Fahrenheit."
+          "en": "$F(C) = 1.8C + 32$ changes Celsius to Fahrenheit: multiply by 1.8, then add 32.",
+          "ar": "$F(C) = 1.8C + 32$ تحوّل الدرجة المئوية إلى فهرنهايت: نضرب في ١٫٨ ثم نضيف ٣٢.",
+          "es": "$F(C) = 1.8C + 32$ cambia grados Celsius a Fahrenheit: multiplica por 1.8 y luego suma 32.",
+          "fr": "$F(C) = 1.8C + 32$ change les degrés Celsius en Fahrenheit : on multiplie par 1.8, puis on ajoute 32."
         },
         {
-          "en": "Inverse: $C = [[F − 32|1.8]]$. For 212 °F: $C = 100$ °C.",
-          "ar": "العكسية: $C = [[F − 32|1.8]]$. لـ ٢١٢ فهرنهايت: $C = 100$ مئوية.",
-          "es": "Inversa: $C = [[F − 32|1.8]]$. Para 212 °F: $C = 100$ °C.",
-          "fr": "Réciproque : $C = [[F − 32|1.8]]$. Pour 212 °F : $C = 100$ °C."
+          "en": "To go back, subtract 32 and then divide by 1.8: $C = [[F − 32|1.8]]$. For 212 °F, $212 − 32 = 180$ and $180 ÷ 1.8 = 100$, so it is 100 °C.",
+          "ar": "للرجوع نطرح ٣٢ ثم نقسم على ١٫٨: $C = [[F − 32|1.8]]$. لـ ٢١٢ فهرنهايت: $212 − 32 = 180$ ثم $180 ÷ 1.8 = 100$، أي ١٠٠ درجة مئوية.",
+          "es": "Para volver, resta 32 y luego divide entre 1.8: $C = [[F − 32|1.8]]$. Para 212 °F, $212 − 32 = 180$ y $180 ÷ 1.8 = 100$, es decir, 100 °C.",
+          "fr": "Pour revenir, soustrayez 32, puis divisez par 1.8 : $C = [[F − 32|1.8]]$. Pour 212 °F, $212 − 32 = 180$ et $180 ÷ 1.8 = 100$, soit 100 °C."
         }
       ],
       "stepDiagram": true
@@ -311,16 +311,16 @@
         "fr": "$f^{−1}(x) = [[1|f(x)]]$"
       },
       "right": {
-        "en": "$f^{−1}$ is the function that undoes $f$, not its reciprocal.",
-        "ar": "$f^{−1}$ هي الدالة التي تلغي أثر $f$، وليست مقلوبها.",
-        "es": "$f^{−1}$ es la función que deshace $f$, no su recíproco.",
-        "fr": "$f^{−1}$ est la fonction qui défait $f$, et non son inverse $1/f$."
+        "en": "The small $−1$ is only a name for “the function that goes back”. It does not mean 1 divided by $f$.",
+        "ar": "العلامة الصغيرة $−1$ هي مجرد اسم معناه «الدالة التي ترجعنا»، وليس معناها ١ مقسوماً على $f$.",
+        "es": "El pequeño $−1$ es solo un nombre para «la función que vuelve atrás». No significa 1 dividido entre $f$.",
+        "fr": "Le petit $−1$ est seulement un nom pour « la fonction qui revient en arrière ». Il ne signifie pas 1 divisé par $f$."
       },
       "why": {
-        "en": "For $f(x) = 2x + 3$: $f^{−1}(x) = [[x − 3|2]]$, but $[[1|2x + 3]]$ is something else.",
-        "ar": "للدالة $f(x) = 2x + 3$: $f^{−1}(x) = [[x − 3|2]]$، أما $[[1|2x + 3]]$ فشيء آخر.",
-        "es": "Para $f(x) = 2x + 3$: $f^{−1}(x) = [[x − 3|2]]$, pero $[[1|2x + 3]]$ es otra cosa.",
-        "fr": "Pour $f(x) = 2x + 3$ : $f^{−1}(x) = [[x − 3|2]]$, mais $[[1|2x + 3]]$ est autre chose."
+        "en": "Try $f(x) = 2x + 3$. Then $f(1) = 5$, so $f^{−1}(5)$ must be 1. But $[[1|f(5)]] = [[1|13]]$, which is not 1.",
+        "ar": "جرّب $f(x) = 2x + 3$. هنا $f(1) = 5$، إذن يجب أن يكون $f^{−1}(5)$ هو ١. لكن $[[1|f(5)]] = [[1|13]]$، وهذا ليس ١.",
+        "es": "Prueba $f(x) = 2x + 3$. Entonces $f(1) = 5$, así que $f^{−1}(5)$ debe ser 1. Pero $[[1|f(5)]] = [[1|13]]$, que no es 1.",
+        "fr": "Essayez $f(x) = 2x + 3$. On a $f(1) = 5$, donc $f^{−1}(5)$ doit valoir 1. Mais $[[1|f(5)]] = [[1|13]]$, ce qui n’est pas 1."
       }
     },
     {
@@ -403,10 +403,10 @@
     {
       "t": "p",
       "text": {
-        "en": "Put on socks and then shoes. To return to the starting state, remove the shoes first. Now run the input through “add 3” and then “double”.",
-        "ar": "البس الجوارب ثم الحذاء. للعودة إلى البداية، اخلع الحذاء أولاً. والآن شغّل آلة الأعداد: أضف ٣ ثم ضاعف.",
-        "es": "Ponte los calcetines y luego los zapatos. Para volver al estado inicial, quítate primero los zapatos. Ahora pasa la entrada por «sumar 3» y luego por «duplicar».",
-        "fr": "Mettez vos chaussettes puis vos chaussures. Pour revenir à l’état de départ, enlevez d’abord les chaussures. Faites maintenant passer l’entrée par « ajouter 3 » puis par « doubler »."
+        "en": "Now try it with numbers. The machine takes your number, adds 3, and then doubles the result. Watch the way back: it undoes the doubling first, and then the adding.",
+        "ar": "والآن جرّب ذلك بالأعداد. تأخذ الآلة عددك وتضيف إليه ٣ ثم تضاعف الناتج. راقب طريق الرجوع: تلغي المضاعفة أولاً، ثم الإضافة.",
+        "es": "Ahora pruébalo con números. La máquina toma tu número, le suma 3 y luego duplica el resultado. Observa el camino de vuelta: primero deshace la duplicación y luego la suma.",
+        "fr": "Essayez maintenant avec des nombres. La machine prend votre nombre, ajoute 3, puis double le résultat. Regardez le chemin du retour : il défait d’abord le doublement, puis l’addition."
       }
     },
     {
@@ -416,10 +416,10 @@
     {
       "t": "why",
       "text": {
-        "en": "To undo $y=2(x+3)$, halve the output and then subtract 3. Each inverse reverses one step, starting with the most recent step.",
-        "ar": "لعكس $y=2(x+3)$، اقسم الناتج على ٢ ثم اطرح ٣. تعكس كل عملية خطوة واحدة بدءاً من الخطوة الأخيرة.",
-        "es": "Para deshacer $y=2(x+3)$, divide la salida entre 2 y luego resta 3. Cada inversa revierte un paso, empezando por el más reciente.",
-        "fr": "Pour défaire $y=2(x+3)$, prenez la moitié de la sortie puis soustrayez 3. Chaque opération inverse annule une étape, en commençant par la plus récente."
+        "en": "The machine calculates $y=2(x+3)$: add 3, then multiply by 2. To find $x$ again, start with the last step: divide by 2, then subtract 3.",
+        "ar": "الآلة تحسب $y=2(x+3)$: تضيف ٣ ثم تضرب في ٢. ولنجد $x$ من جديد نبدأ بالخطوة الأخيرة: نقسم على ٢ ثم نطرح ٣.",
+        "es": "La máquina calcula $y=2(x+3)$: suma 3 y luego multiplica por 2. Para volver a hallar $x$, empieza por el último paso: divide entre 2 y luego resta 3.",
+        "fr": "La machine calcule $y=2(x+3)$ : elle ajoute 3, puis multiplie par 2. Pour retrouver $x$, commencez par la dernière étape : divisez par 2, puis soustrayez 3."
       }
     },
     {
@@ -500,22 +500,22 @@
       "t": "summary",
       "items": [
         {
-          "en": "$f(g(x))$: do $g$ first, then $f$; order matters.",
-          "ar": "$f(g(x))$: نطبّق $g$ أولاً ثم $f$، والترتيب مهم.",
-          "es": "$f(g(x))$: primero $g$ y luego $f$; el orden importa.",
-          "fr": "$f(g(x))$ : d’abord $g$, puis $f$ ; l’ordre compte."
+          "en": "In $f(g(x))$ we do $g$ first and then $f$. Changing the order can change the result.",
+          "ar": "في $f(g(x))$ ننفّذ $g$ أولاً ثم $f$. وتغيير الترتيب قد يغيّر الناتج.",
+          "es": "En $f(g(x))$ hacemos primero $g$ y luego $f$. Cambiar el orden puede cambiar el resultado.",
+          "fr": "Dans $f(g(x))$, on fait d’abord $g$, puis $f$. Changer l’ordre peut changer le résultat."
         },
         {
-          "en": "The inverse reverses the steps in reverse order.",
-          "ar": "الدالة العكسية تعكس الخطوات بترتيب معكوس.",
-          "es": "La inversa revierte los pasos en orden contrario.",
-          "fr": "La réciproque annule les étapes dans l’ordre inverse."
+          "en": "The inverse goes back from the result to the start. It undoes the steps, beginning with the last one.",
+          "ar": "الدالة العكسية ترجعنا من الناتج إلى البداية. تلغي الخطوات بدءاً من الأخيرة.",
+          "es": "La inversa vuelve del resultado al inicio. Deshace los pasos, empezando por el último.",
+          "fr": "La réciproque revient du résultat au départ. Elle défait les étapes, en commençant par la dernière."
         },
         {
-          "en": "Only one-to-one functions have inverses.",
-          "ar": "الدوال المتباينة فقط لها دوال عكسية.",
-          "es": "Solo las funciones inyectivas tienen inversa.",
-          "fr": "Seules les fonctions injectives ont une réciproque sur leur image."
+          "en": "A function has an inverse only if each result comes from one number.",
+          "ar": "للدالة دالة عكسية فقط إذا كان كل ناتج يأتي من عدد واحد.",
+          "es": "Una función tiene inversa solo si cada resultado viene de un único número.",
+          "fr": "Une fonction a une réciproque seulement si chaque résultat vient d’un seul nombre."
         }
       ]
     }
