@@ -32,16 +32,16 @@
       "fr": "Reconnaître les suites arithmétiques et géométriques."
     },
     {
-      "en": "Write explicit and recursive formulas.",
-      "ar": "كتابة الصيغ الصريحة والصيغ الاستدعائية.",
-      "es": "Escribir fórmulas explícitas y recursivas.",
-      "fr": "Écrire des formules explicites et par récurrence."
+      "en": "Write a rule that gives the next number, and a formula that goes straight to any place in the list.",
+      "ar": "كتابة قاعدة تعطي العدد التالي، وصيغة توصلك مباشرة إلى أي موضع في القائمة.",
+      "es": "Escribir una regla que dé el número siguiente y una fórmula que vaya directamente a cualquier lugar de la lista.",
+      "fr": "Écrire une règle qui donne le nombre suivant, et une formule qui mène directement à n’importe quelle place de la liste."
     },
     {
-      "en": "Sum arithmetic and geometric series.",
-      "ar": "جمع المتسلسلات الحسابية والهندسية.",
-      "es": "Sumar series aritméticas y geométricas.",
-      "fr": "Additionner les termes de suites arithmétiques et géométriques."
+      "en": "Add up the numbers of an arithmetic or a geometric sequence quickly.",
+      "ar": "جمع أعداد المتتالية الحسابية أو الهندسية بسرعة.",
+      "es": "Sumar rápido los números de una sucesión aritmética o geométrica.",
+      "fr": "Additionner rapidement les nombres d’une suite arithmétique ou géométrique."
     }
   ],
   "blocks": [
@@ -197,10 +197,10 @@
     {
       "t": "def",
       "text": {
-        "en": "**Arithmetic** sequence: add a constant $d$, so $a_n = a_1 + (n − 1)d$. **Geometric** sequence: multiply by a constant $r$, so $a_n = a_1 r^{n−1}$. A **recursive** formula gives $a_{n+1}$ in terms of earlier terms.",
-        "ar": "المتتالية **الحسابية**: نضيف ثابتاً $d$، فيكون $a_n = a_1 + (n − 1)d$. المتتالية **الهندسية**: نضرب في ثابت $r$، فيكون $a_n = a_1 r^{n−1}$. والصيغة **الاستدعائية** تعطي $a_{n+1}$ بدلالة الحدود السابقة.",
-        "es": "Sucesión **aritmética**: suma una constante $d$, así que $a_n = a_1 + (n − 1)d$. Sucesión **geométrica**: multiplica por una constante $r$, así que $a_n = a_1 r^{n−1}$. Una fórmula **recursiva** da $a_{n+1}$ en función de términos anteriores.",
-        "fr": "Suite **arithmétique** : ajouter une constante $d$, donc $a_n = a_1 + (n − 1)d$. Suite **géométrique** : multiplier par une constante $r$, donc $a_n = a_1 r^{n−1}$. Une formule **de récurrence** donne $a_{n+1}$ en fonction des termes précédents."
+        "en": "We write $a_1$ for the first number, $a_2$ for the second, and $a_n$ for the number in place $n$. In an **arithmetic** sequence we add the same number $d$ each time, so $a_n = a_1 + (n − 1)d$. In a **geometric** sequence we multiply by the same number $r$ each time, so $a_n = a_1 r^{n−1}$. In both we use $n − 1$, because the first number is already there and needs no step. A **recursive** rule instead tells you how to get the next number, $a_{n+1}$, from the ones before it.",
+        "ar": "نكتب $a_1$ للعدد الأول و$a_2$ للثاني و$a_n$ للعدد الذي في الموضع $n$. في المتتالية **الحسابية** نضيف العدد نفسه $d$ كل مرة، فيكون $a_n = a_1 + (n − 1)d$. وفي المتتالية **الهندسية** نضرب في العدد نفسه $r$ كل مرة، فيكون $a_n = a_1 r^{n−1}$. ونستخدم $n − 1$ في الحالتين لأن العدد الأول موجود من البداية ولا يحتاج إلى خطوة. أما القاعدة **الاستدعائية** فتخبرك كيف تحصل على العدد التالي $a_{n+1}$ من الأعداد التي قبله.",
+        "es": "Escribimos $a_1$ para el primer número, $a_2$ para el segundo y $a_n$ para el que ocupa el lugar $n$. En una sucesión **aritmética** sumamos cada vez el mismo número $d$, así que $a_n = a_1 + (n − 1)d$. En una **geométrica** multiplicamos cada vez por el mismo número $r$, así que $a_n = a_1 r^{n−1}$. En ambas usamos $n − 1$ porque el primer número ya está ahí y no necesita ningún paso. Una regla **recursiva**, en cambio, te dice cómo obtener el número siguiente, $a_{n+1}$, a partir de los anteriores.",
+        "fr": "On écrit $a_1$ pour le premier nombre, $a_2$ pour le deuxième et $a_n$ pour celui de la place $n$. Dans une suite **arithmétique**, on ajoute chaque fois le même nombre $d$, donc $a_n = a_1 + (n − 1)d$. Dans une suite **géométrique**, on multiplie chaque fois par le même nombre $r$, donc $a_n = a_1 r^{n−1}$. On utilise $n − 1$ dans les deux cas, car le premier nombre est déjà là et ne demande aucun pas. Une règle **récurrente** dit plutôt comment obtenir le nombre suivant, $a_{n+1}$, à partir des précédents."
       }
     },
     {
@@ -522,10 +522,10 @@
         {
           "t": "why",
           "text": {
-            "en": "For an arithmetic sum, write it forwards and backwards and add: each pair of terms gives the same total $a_1 + a_n$, and there are $n$ pairs counting each term twice, so divide by 2. For a geometric sum $S$, the trick is that $S − rS$ cancels almost every term.",
-            "ar": "في المجموع الحسابي، اكتبه من البداية ومن النهاية واجمع: كل زوج من الحدود يعطي المجموع نفسه $a_1 + a_n$، وهناك $n$ من الأزواج يُحسب فيها كل حد مرتين، فنقسم على ٢. وفي المجموع الهندسي $S$ تكمن الحيلة في أن $S − rS$ تلغي معظم الحدود.",
-            "es": "Para una suma aritmética, escríbela hacia delante y hacia atrás y suma: cada pareja de términos da el mismo total $a_1 + a_n$, y hay $n$ parejas que cuentan cada término dos veces, así que divide entre 2. Para una suma geométrica $S$, el truco es que $S − rS$ cancela casi todos los términos.",
-            "fr": "Pour une somme arithmétique, écrivez-la à l’endroit et à l’envers puis additionnez : chaque paire de termes donne le même total $a_1 + a_n$, et il y a $n$ paires qui comptent chaque terme deux fois ; on divise donc par 2. Pour une somme géométrique $S$, l’astuce est que presque tous les termes s’annulent dans $S − rS$."
+            "en": "To add an arithmetic list, write it once forwards and once backwards, one under the other. Every column now adds up to the same number, $a_1 + a_n$, and there are $n$ columns. This counts the list twice, so divide by 2. For a geometric list, call the sum $S$ and write $rS$ under it. The two lines contain almost the same numbers, so when you subtract them nearly everything cancels.",
+            "ar": "لجمع قائمة حسابية اكتبها مرة من البداية ومرة من النهاية، واحدة تحت الأخرى. عندها يعطي كل عمود المجموع نفسه $a_1 + a_n$، وهناك $n$ من الأعمدة. وبهذا نكون قد جمعنا القائمة مرتين، فنقسم على ٢. أما القائمة الهندسية فسمِّ مجموعها $S$ واكتب $rS$ تحته. في السطرين الأعداد نفسها تقريباً، فعندما تطرحهما يُلغى كل شيء تقريباً.",
+            "es": "Para sumar una lista aritmética, escríbela una vez al derecho y otra al revés, una debajo de la otra. Ahora cada columna suma lo mismo, $a_1 + a_n$, y hay $n$ columnas. Así contamos la lista dos veces, por lo que dividimos entre 2. En una lista geométrica, llama $S$ a la suma y escribe $rS$ debajo. Las dos líneas tienen casi los mismos números, así que al restarlas casi todo se cancela.",
+            "fr": "Pour additionner une liste arithmétique, écrivez-la une fois à l’endroit et une fois à l’envers, l’une sous l’autre. Chaque colonne donne alors la même somme, $a_1 + a_n$, et il y a $n$ colonnes. La liste est ainsi comptée deux fois, donc on divise par 2. Pour une liste géométrique, appelez la somme $S$ et écrivez $rS$ en dessous. Les deux lignes contiennent presque les mêmes nombres : en les soustrayant, presque tout s’annule."
           }
         },
         {
@@ -941,22 +941,22 @@
       "t": "summary",
       "items": [
         {
-          "en": "Arithmetic: add a constant; geometric: multiply by a constant.",
-          "ar": "الحسابية: نضيف ثابتاً؛ الهندسية: نضرب في ثابت.",
-          "es": "Aritmética: suma una constante; geométrica: multiplica por una constante.",
-          "fr": "Arithmétique : ajouter une constante ; géométrique : multiplier par une constante."
+          "en": "Arithmetic: add the same number each time. Geometric: multiply by the same number each time.",
+          "ar": "الحسابية: نضيف العدد نفسه كل مرة. الهندسية: نضرب في العدد نفسه كل مرة.",
+          "es": "Aritmética: se suma siempre el mismo número. Geométrica: se multiplica siempre por el mismo número.",
+          "fr": "Arithmétique : on ajoute toujours le même nombre. Géométrique : on multiplie toujours par le même nombre."
         },
         {
-          "en": "Recursion defines each term from earlier terms.",
-          "ar": "الاستدعاء الذاتي يعرّف كل حد بدلالة الحدود السابقة.",
-          "es": "La recursión define cada término a partir de los anteriores.",
-          "fr": "Une récurrence définit chaque terme à partir des précédents."
+          "en": "A recursive rule gives each number from the ones before it.",
+          "ar": "القاعدة الاستدعائية تعطي كل عدد من الأعداد التي قبله.",
+          "es": "Una regla recursiva da cada número a partir de los anteriores.",
+          "fr": "Une règle récurrente donne chaque nombre à partir des précédents."
         },
         {
-          "en": "Pairing and cancelling tricks give quick sum formulas.",
-          "ar": "حيل الاقتران والحذف تعطي صيغ جمع سريعة.",
-          "es": "Los trucos de emparejar y cancelar dan fórmulas rápidas para las sumas.",
-          "fr": "Former des paires ou annuler des termes donne vite des formules de sommes."
+          "en": "You can add a long list quickly: pair the first with the last, or subtract so that most of the numbers cancel.",
+          "ar": "يمكنك جمع قائمة طويلة بسرعة: اجمع الأول مع الأخير، أو اطرح بحيث يُلغى معظم الأعداد.",
+          "es": "Puedes sumar rápido una lista larga: empareja el primero con el último, o resta para que casi todos los números se cancelen.",
+          "fr": "On peut additionner vite une longue liste : associez le premier au dernier, ou soustrayez pour que presque tout s’annule."
         }
       ]
     }
@@ -1014,10 +1014,10 @@
     }
   ],
   "definition": {
-    "en": "A sequence is a list of numbers in order. A recursive rule tells how to get the next number from earlier ones. An arithmetic sequence adds the same number each time. A geometric sequence multiplies by the same number each time.",
-    "ar": "المتتالية قائمة أعداد مرتّبة. والقاعدة الاستدعائية تخبرنا كيف نحصل على العدد التالي من الأعداد التي قبله. في المتتالية الحسابية نضيف العدد نفسه كل مرة، وفي الهندسية نضرب في العدد نفسه كل مرة.",
-    "es": "Una sucesión es una lista ordenada de números. Una regla recursiva dice cómo obtener el siguiente número a partir de los anteriores. La aritmética suma siempre el mismo número. La geométrica multiplica siempre por el mismo número.",
-    "fr": "Une suite est une liste ordonnée de nombres. Une règle de récurrence dit comment obtenir le nombre suivant à partir des précédents. Une suite arithmétique ajoute toujours le même nombre. Une suite géométrique multiplie toujours par le même nombre."
+    "en": "A sequence is a list of numbers in a fixed order. Often a simple rule takes you from each number to the next, and a rule like that is called recursive. If you add the same number every time, the sequence is arithmetic. If you multiply by the same number every time, it is geometric.",
+    "ar": "المتتالية قائمة أعداد لها ترتيب ثابت. وكثيراً ما تنقلك قاعدة بسيطة من كل عدد إلى الذي بعده، وتسمّى هذه القاعدة استدعائية. فإذا كنت تضيف العدد نفسه كل مرة فالمتتالية حسابية، وإذا كنت تضرب في العدد نفسه كل مرة فهي هندسية.",
+    "es": "Una sucesión es una lista de números en un orden fijo. A menudo una regla sencilla te lleva de cada número al siguiente, y una regla así se llama recursiva. Si sumas siempre el mismo número, la sucesión es aritmética. Si multiplicas siempre por el mismo número, es geométrica.",
+    "fr": "Une suite est une liste de nombres dans un ordre fixé. Souvent, une règle simple fait passer de chaque nombre au suivant ; une telle règle est dite récurrente. Si l’on ajoute toujours le même nombre, la suite est arithmétique. Si l’on multiplie toujours par le même nombre, elle est géométrique."
   },
   "definitionNote": {
     "en": "Both lists start at 2. The top one adds 3 each time. The bottom one doubles each time.",

@@ -37,10 +37,10 @@
       "fr": "Calculer des sommes arithmétiques et géométriques avec des formules."
     },
     {
-      "en": "Understand when an infinite geometric series has a finite sum.",
-      "ar": "فهم متى يكون للمتسلسلة الهندسية اللانهائية مجموع منتهٍ.",
-      "es": "Entender cuándo una serie geométrica infinita tiene suma finita.",
-      "fr": "Comprendre quand une série géométrique infinie a une somme finie."
+      "en": "Understand when a list that never ends can still have a sum.",
+      "ar": "فهم متى يكون لقائمة لا تنتهي مجموع محدّد.",
+      "es": "Entender cuándo una lista que no termina puede tener una suma.",
+      "fr": "Comprendre quand une liste sans fin peut quand même avoir une somme."
     }
   ],
   "blocks": [
@@ -252,10 +252,10 @@
     {
       "t": "def",
       "text": {
-        "en": "**Arithmetic series** (add a constant each time): $S_n = [[n(a_1 + a_n)|2]]$. **Geometric series** (multiply by $r$ each time): $S_n = a_1 [[1 − r^n|1 − r]]$. If $|r| < 1$, the infinite geometric series adds up to $S = [[a_1|1 − r]]$.",
-        "ar": "**المتسلسلة الحسابية** (نضيف ثابتاً كل مرة): $S_n = [[n(a_1 + a_n)|2]]$. **المتسلسلة الهندسية** (نضرب في $r$ كل مرة): $S_n = a_1 [[1 − r^n|1 − r]]$. وإذا كان $|r| < 1$ فإن مجموع المتسلسلة الهندسية اللانهائية $S = [[a_1|1 − r]]$.",
-        "es": "**Serie aritmética** (sumar una constante cada vez): $S_n = [[n(a_1 + a_n)|2]]$. **Serie geométrica** (multiplicar por $r$ cada vez): $S_n = a_1 [[1 − r^n|1 − r]]$. Si $|r| < 1$, la serie geométrica infinita suma $S = [[a_1|1 − r]]$.",
-        "fr": "**Série arithmétique** (on ajoute chaque fois une constante) : $S_n = [[n(a_1 + a_n)|2]]$. **Série géométrique** (on multiplie chaque fois par $r$) : $S_n = a_1 [[1 − r^n|1 − r]]$. Si $|r| < 1$, la série géométrique infinie a pour somme $S = [[a_1|1 − r]]$."
+        "en": "$S_n$ means the sum of the first $n$ numbers. **Arithmetic series** (we add the same number each time): $S_n = [[n(a_1 + a_n)|2]]$, that is, the average of the first and last numbers times how many there are. **Geometric series** (we multiply by $r$ each time): $S_n = a_1 [[1 − r^n|1 − r]]$, when $r ≠ 1$. If $r$ is between −1 and 1, the numbers shrink so fast that even the endless sum has a value: $S = [[a_1|1 − r]]$.",
+        "ar": "$S_n$ تعني مجموع أول $n$ من الأعداد. **المتسلسلة الحسابية** (نضيف العدد نفسه كل مرة): $S_n = [[n(a_1 + a_n)|2]]$، أي متوسط العددين الأول والأخير مضروباً في عدد الأعداد. **المتسلسلة الهندسية** (نضرب في $r$ كل مرة): $S_n = a_1 [[1 − r^n|1 − r]]$ عندما $r ≠ 1$. وإذا كان $r$ بين −١ و١ تصغر الأعداد بسرعة تجعل حتى للمجموع الذي لا ينتهي قيمة: $S = [[a_1|1 − r]]$.",
+        "es": "$S_n$ es la suma de los primeros $n$ números. **Serie aritmética** (sumamos siempre el mismo número): $S_n = [[n(a_1 + a_n)|2]]$, es decir, el promedio del primero y el último por la cantidad de números. **Serie geométrica** (multiplicamos siempre por $r$): $S_n = a_1 [[1 − r^n|1 − r]]$, cuando $r ≠ 1$. Si $r$ está entre −1 y 1, los números se hacen pequeños tan rápido que hasta la suma sin fin tiene un valor: $S = [[a_1|1 − r]]$.",
+        "fr": "$S_n$ est la somme des $n$ premiers nombres. **Série arithmétique** (on ajoute toujours le même nombre) : $S_n = [[n(a_1 + a_n)|2]]$, c’est-à-dire la moyenne du premier et du dernier, multipliée par la quantité de nombres. **Série géométrique** (on multiplie toujours par $r$) : $S_n = a_1 [[1 − r^n|1 − r]]$, quand $r ≠ 1$. Si $r$ est entre −1 et 1, les nombres rapetissent si vite que même la somme sans fin a une valeur : $S = [[a_1|1 − r]]$."
       }
     },
     {
@@ -297,10 +297,10 @@
     {
       "t": "why",
       "text": {
-        "en": "For a geometric series, write $S = a + ar + ar^2 + ⋯ + ar^{n−1}$ and multiply by $r$: $rS = ar + ar^2 + ⋯ + ar^n$. Subtract: almost everything cancels, leaving $S − rS = a − ar^n$. When $|r| < 1$, $r^n$ shrinks towards 0, so the infinite sum is $[[a|1 − r]]$.",
-        "ar": "في المتسلسلة الهندسية اكتب $S = a + ar + ar^2 + ⋯ + ar^{n−1}$ واضرب في $r$: $rS = ar + ar^2 + ⋯ + ar^n$. اطرح: يُلغى كل شيء تقريباً، فيبقى $S − rS = a − ar^n$. وعندما يكون $|r| < 1$ يتناقص $r^n$ نحو الصفر، فيكون المجموع اللانهائي $[[a|1 − r]]$.",
-        "es": "Para una serie geométrica, escribe $S = a + ar + ar^2 + ⋯ + ar^{n−1}$ y multiplica por $r$: $rS = ar + ar^2 + ⋯ + ar^n$. Resta: casi todo se cancela y queda $S − rS = a − ar^n$. Cuando $|r| < 1$, $r^n$ se reduce hacia 0, así que la suma infinita es $[[a|1 − r]]$.",
-        "fr": "Pour une série géométrique, écrivez $S = a + ar + ar^2 + ⋯ + ar^{n−1}$ et multipliez par $r$ : $rS = ar + ar^2 + ⋯ + ar^n$. Soustrayez : presque tout s’annule et il reste $S − rS = a − ar^n$. Quand $|r| < 1$, $r^n$ tend vers 0, donc la somme infinie est $[[a|1 − r]]$."
+        "en": "Write the geometric sum on one line: $S = a + ar + ar^2 + ⋯ + ar^{n−1}$. Multiply everything by $r$ and write it on the next line: $rS = ar + ar^2 + ⋯ + ar^n$. The two lines share almost all their numbers. Subtract them and only the first and the last are left: $S − rS = a − ar^n$. Now divide by $1 − r$ to get $S$. If $r$ is between −1 and 1, then $r^n$ gets closer and closer to zero, so for the endless sum only $[[a|1 − r]]$ remains.",
+        "ar": "اكتب المجموع الهندسي في سطر: $S = a + ar + ar^2 + ⋯ + ar^{n−1}$. ثم اضرب كل شيء في $r$ واكتبه في السطر التالي: $rS = ar + ar^2 + ⋯ + ar^n$. في السطرين الأعداد نفسها تقريباً. اطرحهما فلا يبقى إلا الأول والأخير: $S − rS = a − ar^n$. والآن اقسم على $1 − r$ لتحصل على $S$. وإذا كان $r$ بين −١ و١ فإن $r^n$ يقترب أكثر فأكثر من الصفر، فلا يبقى للمجموع الذي لا ينتهي إلا $[[a|1 − r]]$.",
+        "es": "Escribe la suma geométrica en una línea: $S = a + ar + ar^2 + ⋯ + ar^{n−1}$. Multiplica todo por $r$ y escríbelo en la línea siguiente: $rS = ar + ar^2 + ⋯ + ar^n$. Las dos líneas comparten casi todos los números. Réstalas y solo quedan el primero y el último: $S − rS = a − ar^n$. Ahora divide entre $1 − r$ para obtener $S$. Si $r$ está entre −1 y 1, $r^n$ se acerca cada vez más a cero, así que en la suma sin fin solo queda $[[a|1 − r]]$.",
+        "fr": "Écrivez la somme géométrique sur une ligne : $S = a + ar + ar^2 + ⋯ + ar^{n−1}$. Multipliez tout par $r$ et écrivez-le sur la ligne suivante : $rS = ar + ar^2 + ⋯ + ar^n$. Les deux lignes ont presque tous leurs nombres en commun. Soustrayez-les : il ne reste que le premier et le dernier, $S − rS = a − ar^n$. Divisez alors par $1 − r$ pour obtenir $S$. Si $r$ est entre −1 et 1, $r^n$ s’approche de plus en plus de zéro, et pour la somme sans fin il ne reste que $[[a|1 − r]]$."
       }
     },
     {
@@ -360,10 +360,10 @@
     {
       "t": "tip",
       "text": {
-        "en": "An infinite series has a finite sum only if its terms shrink fast enough. Shrinking to 0 is not always enough: $1 + [[1|2]] + [[1|3]] + ⋯$ grows forever.",
-        "ar": "للمتسلسلة اللانهائية مجموع منتهٍ فقط إذا تناقصت حدودها بسرعة كافية. والتناقص نحو الصفر لا يكفي دائماً: $1 + [[1|2]] + [[1|3]] + ⋯$ تنمو بلا نهاية.",
-        "es": "Una serie infinita solo tiene suma finita si sus términos se reducen lo bastante rápido. Reducirse a 0 no siempre basta: $1 + [[1|2]] + [[1|3]] + ⋯$ crece para siempre.",
-        "fr": "Une série infinie n’a une somme finie que si ses termes diminuent assez vite. Tendre vers 0 ne suffit pas toujours : $1 + [[1|2]] + [[1|3]] + ⋯$ grandit sans fin."
+        "en": "An endless list has a sum only if its numbers get small fast enough. Getting closer and closer to zero is not always enough: $1 + [[1|2]] + [[1|3]] + ⋯$ keeps growing past every number you choose.",
+        "ar": "يكون للقائمة التي لا تنتهي مجموع محدّد فقط إذا صغرت أعدادها بسرعة كافية. ولا يكفي دائماً أن تقترب من الصفر: فالمجموع $1 + [[1|2]] + [[1|3]] + ⋯$ يستمر في الكبر حتى يتجاوز أي عدد تختاره.",
+        "es": "Una lista sin fin solo tiene suma si sus números se hacen pequeños lo bastante rápido. Acercarse a cero no siempre basta: $1 + [[1|2]] + [[1|3]] + ⋯$ sigue creciendo y supera cualquier número que elijas.",
+        "fr": "Une liste sans fin n’a une somme que si ses nombres deviennent petits assez vite. S’approcher de zéro ne suffit pas toujours : $1 + [[1|2]] + [[1|3]] + ⋯$ continue de grandir et dépasse tout nombre choisi."
       }
     },
     {
@@ -596,10 +596,10 @@
       "t": "summary",
       "items": [
         {
-          "en": "Series = the sum of a sequence's terms.",
-          "ar": "المتسلسلة = مجموع حدود المتتالية.",
-          "es": "Serie = la suma de los términos de una sucesión.",
-          "fr": "Série = somme des termes d’une suite."
+          "en": "A sequence is a list of numbers. A series is their sum.",
+          "ar": "المتتالية قائمة أعداد، والمتسلسلة مجموعها.",
+          "es": "Una sucesión es una lista de números. Una serie es su suma.",
+          "fr": "Une suite est une liste de nombres. Une série est leur somme."
         },
         {
           "en": "Arithmetic: pair the ends, $[[n(a_1 + a_n)|2]]$. Geometric: $a_1 [[1 − r^n|1 − r]]$.",
@@ -608,10 +608,10 @@
           "fr": "Arithmétique : associez les extrémités, $[[n(a_1 + a_n)|2]]$. Géométrique : $a_1 [[1 − r^n|1 − r]]$."
         },
         {
-          "en": "If $|r| < 1$ the infinite geometric series equals $[[a_1|1 − r]]$.",
-          "ar": "إذا كان $|r| < 1$ فالمتسلسلة الهندسية اللانهائية تساوي $[[a_1|1 − r]]$.",
-          "es": "Si $|r| < 1$, la serie geométrica infinita es igual a $[[a_1|1 − r]]$.",
-          "fr": "Si $|r| < 1$, la série géométrique infinie vaut $[[a_1|1 − r]]$."
+          "en": "If $r$ is between −1 and 1, the endless geometric sum is $[[a_1|1 − r]]$.",
+          "ar": "إذا كان $r$ بين −١ و١ فالمجموع الهندسي الذي لا ينتهي يساوي $[[a_1|1 − r]]$.",
+          "es": "Si $r$ está entre −1 y 1, la suma geométrica sin fin es $[[a_1|1 − r]]$.",
+          "fr": "Si $r$ est entre −1 et 1, la somme géométrique sans fin est $[[a_1|1 − r]]$."
         }
       ]
     }
@@ -669,10 +669,10 @@
     }
   ],
   "definition": {
-    "en": "A series is what you get when you add the numbers of a sequence. Even an endless series can have a finite total, if the running totals settle near one number.",
-    "ar": "المتسلسلة هي ما نحصل عليه عند جمع أعداد متتالية. وحتى المتسلسلة التي لا تنتهي قد يكون لها مجموع محدود، إذا استقرّت المجاميع قرب عدد واحد.",
-    "es": "Una serie es lo que resulta al sumar los números de una sucesión. Incluso una serie infinita puede tener un total finito, si las sumas se estabilizan cerca de un número.",
-    "fr": "Une série est ce que l’on obtient en additionnant les nombres d’une suite. Même une série infinie peut avoir un total fini, si les sommes successives se stabilisent près d’un nombre."
+    "en": "A series is what you get when you add up the numbers of a sequence. Some series never end, and still their sum gets closer and closer to one number. We then call that number the sum of the series.",
+    "ar": "المتسلسلة هي ما تحصل عليه عندما تجمع أعداد المتتالية. وبعض المتسلسلات لا تنتهي أبداً، ومع ذلك يقترب مجموعها أكثر فأكثر من عدد واحد. عندها نسمّي هذا العدد مجموع المتسلسلة.",
+    "es": "Una serie es lo que obtienes al sumar los números de una sucesión. Algunas series no terminan nunca y, aun así, su suma se acerca cada vez más a un número. A ese número lo llamamos la suma de la serie.",
+    "fr": "Une série est ce que l’on obtient en additionnant les nombres d’une suite. Certaines séries ne finissent jamais, et pourtant leur somme s’approche de plus en plus d’un nombre. On appelle ce nombre la somme de la série."
   },
   "definitionNote": {
     "en": "Fill half the bar, then half of what is left, and so on. The bar gets as full as you like, so the total is 1.",

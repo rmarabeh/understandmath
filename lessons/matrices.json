@@ -23,22 +23,22 @@
   },
   "objectives": [
     {
-      "en": "Read a matrix as a table and as an operation.",
-      "ar": "قراءة المصفوفة جدولاً وعمليةً.",
-      "es": "Leer una matriz como tabla y como operación.",
-      "fr": "Lire une matrice comme un tableau et comme une opération."
+      "en": "Read a matrix both as a table and as an instruction that changes other numbers.",
+      "ar": "قراءة المصفوفة على أنها جدول، وعلى أنها تعليمات تغيّر أعداداً أخرى.",
+      "es": "Leer una matriz como tabla y como instrucción que cambia otros números.",
+      "fr": "Lire une matrice comme un tableau et comme une consigne qui change d’autres nombres."
     },
     {
-      "en": "Multiply a matrix by a vector and by another matrix.",
-      "ar": "ضرب مصفوفة في متجه وفي مصفوفة أخرى.",
-      "es": "Multiplicar una matriz por un vector y por otra matriz.",
-      "fr": "Multiplier une matrice par un vecteur et par une autre matrice."
+      "en": "Multiply a matrix by a column of numbers and by another matrix.",
+      "ar": "ضرب المصفوفة في عمود أعداد وفي مصفوفة أخرى.",
+      "es": "Multiplicar una matriz por una columna de números y por otra matriz.",
+      "fr": "Multiplier une matrice par une colonne de nombres et par une autre matrice."
     },
     {
-      "en": "Use determinants and inverses for 2 × 2 systems.",
-      "ar": "استخدام المحددات والمعكوسات لأنظمة ٢ × ٢.",
-      "es": "Usar determinantes e inversas en sistemas de 2 × 2.",
-      "fr": "Utiliser des déterminants et des inverses pour des systèmes 2 × 2."
+      "en": "Solve two equations with two unknowns by using the determinant and the inverse.",
+      "ar": "حل معادلتين بمجهولين باستخدام المحدد والمعكوس.",
+      "es": "Resolver dos ecuaciones con dos incógnitas usando el determinante y la inversa.",
+      "fr": "Résoudre deux équations à deux inconnues avec le déterminant et l’inverse."
     }
   ],
   "blocks": [
@@ -191,10 +191,10 @@
     {
       "t": "p",
       "text": {
-        "en": "The table of quantities is a **matrix**, the prices form a column vector, and \"row times column, then add\" is **matrix multiplication**. The same operation, done billions of times, powers spreadsheets, 3D graphics and neural networks.",
-        "ar": "جدول الكميات **مصفوفة**، والأسعار تكوّن متجهاً عمودياً، و«الصف في العمود ثم الجمع» هو **ضرب المصفوفات**. والعملية نفسها، حين تُنفّذ مليارات المرات، تشغّل جداول البيانات والرسوميات ثلاثية الأبعاد والشبكات العصبية.",
-        "es": "La tabla de cantidades es una **matriz**, los precios forman un vector columna y «fila por columna, y luego sumar» es la **multiplicación de matrices**. La misma operación, repetida miles de millones de veces, hace funcionar las hojas de cálculo, los gráficos 3D y las redes neuronales.",
-        "fr": "Le tableau des quantités est une **matrice**, les prix forment un vecteur colonne, et « ligne fois colonne, puis additionner » est la **multiplication de matrices**. La même opération, répétée des milliards de fois, fait fonctionner les tableurs, les images 3D et les réseaux de neurones."
+        "en": "The table of quantities is a **matrix**, and the prices form a single column. To get the income of one branch, take its row, multiply each quantity by its price and add the answers. Doing this for every row is called **matrix multiplication**. Computers repeat this same step billions of times in spreadsheets, 3D graphics and AI.",
+        "ar": "جدول الكميات **مصفوفة**، والأسعار عمود واحد. ولنعرف إيراد فرع واحد نأخذ صفّه، ونضرب كل كمية في سعرها، ثم نجمع النواتج. وتكرار هذا لكل صف يسمّى **ضرب المصفوفات**. وتكرر الحواسيب هذه الخطوة نفسها مليارات المرات في جداول البيانات والرسوم ثلاثية الأبعاد والذكاء الاصطناعي.",
+        "es": "La tabla de cantidades es una **matriz**, y los precios forman una sola columna. Para saber los ingresos de una sucursal, toma su fila, multiplica cada cantidad por su precio y suma los resultados. Hacer esto con cada fila se llama **multiplicación de matrices**. Las computadoras repiten este mismo paso miles de millones de veces en hojas de cálculo, gráficos 3D e IA.",
+        "fr": "Le tableau des quantités est une **matrice**, et les prix forment une seule colonne. Pour trouver la recette d’un magasin, prenez sa ligne, multipliez chaque quantité par son prix et additionnez. Faire cela pour chaque ligne s’appelle la **multiplication de matrices**. Les ordinateurs répètent cette même étape des milliards de fois dans les tableurs, la 3D et l’IA."
       }
     },
     {
@@ -218,10 +218,10 @@
     {
       "t": "def",
       "text": {
-        "en": "An $m × n$ matrix has $m$ rows and $n$ columns. In $AB$, each entry is a row of $A$ dotted with a column of $B$ (so the columns of $A$ must equal the rows of $B$). For a 2 × 2 matrix the determinant is $ad − bc$; the matrix has an inverse exactly when the determinant is not 0.",
-        "ar": "للمصفوفة من النوع $m × n$ عدد $m$ من الصفوف و $n$ من الأعمدة. وفي $AB$ يكون كل عنصر حاصل الضرب القياسي لصف من $A$ في عمود من $B$ (لذا يجب أن يساوي عدد أعمدة $A$ عدد صفوف $B$). ومحدد المصفوفة ٢ × ٢ هو $ad − bc$، ولها معكوس تماماً عندما لا يساوي المحدد صفراً.",
-        "es": "Una matriz $m × n$ tiene $m$ filas y $n$ columnas. En $AB$, cada entrada es el producto escalar de una fila de $A$ con una columna de $B$ (por eso el número de columnas de $A$ debe ser igual al de filas de $B$). Para una matriz 2 × 2, el determinante es $ad − bc$; la matriz tiene inversa exactamente cuando el determinante no es 0.",
-        "fr": "Une matrice $m × n$ a $m$ lignes et $n$ colonnes. Dans $AB$, chaque élément est le produit scalaire d’une ligne de $A$ et d’une colonne de $B$ (le nombre de colonnes de $A$ doit donc être égal au nombre de lignes de $B$). Pour une matrice 2 × 2, le déterminant est $ad − bc$ ; la matrice a une inverse exactement quand le déterminant n’est pas 0."
+        "en": "A matrix of size $m × n$ has $m$ rows and $n$ columns. To find one number of the product $AB$, take a row of $A$ and a column of $B$, multiply the numbers that match and add them. For this to work, $A$ must have as many columns as $B$ has rows. For the $2 × 2$ matrix with top row $a, b$ and bottom row $c, d$, the number $ad − bc$ is called the **determinant**. If it is not zero, there is an **inverse**: another matrix that undoes what the first one did.",
+        "ar": "المصفوفة التي حجمها $m × n$ لها $m$ من الصفوف و$n$ من الأعمدة. ولإيجاد عدد واحد من حاصل الضرب $AB$ خذ صفاً من $A$ وعموداً من $B$، واضرب الأعداد المتناظرة ثم اجمعها. ولكي ينجح ذلك يجب أن يساوي عدد أعمدة $A$ عدد صفوف $B$. وفي المصفوفة $2 × 2$ التي صفها العلوي $a, b$ وصفها السفلي $c, d$ يسمّى العدد $ad − bc$ **المحدد**. فإذا لم يكن صفراً وُجد **معكوس**، أي مصفوفة أخرى تلغي ما فعلته الأولى.",
+        "es": "Una matriz de tamaño $m × n$ tiene $m$ filas y $n$ columnas. Para hallar un número del producto $AB$, toma una fila de $A$ y una columna de $B$, multiplica los números que se corresponden y súmalos. Para que funcione, $A$ debe tener tantas columnas como filas tiene $B$. En la matriz $2 × 2$ con fila superior $a, b$ y fila inferior $c, d$, el número $ad − bc$ se llama **determinante**. Si no es cero, existe la **inversa**: otra matriz que deshace lo que hizo la primera.",
+        "fr": "Une matrice de taille $m × n$ a $m$ lignes et $n$ colonnes. Pour trouver un nombre du produit $AB$, prenez une ligne de $A$ et une colonne de $B$, multipliez les nombres qui se correspondent et additionnez. Il faut pour cela que $A$ ait autant de colonnes que $B$ a de lignes. Pour la matrice $2 × 2$ de première ligne $a, b$ et de deuxième ligne $c, d$, le nombre $ad − bc$ s’appelle le **déterminant**. S’il n’est pas nul, il existe une **inverse** : une autre matrice qui défait ce que la première a fait."
       }
     },
     {
@@ -251,10 +251,10 @@
     {
       "t": "why",
       "text": {
-        "en": "A system like $2x + y = 5$, $x − y = 1$ is one matrix equation $A\\mathbf{x} = \\mathbf{b}$. If $A$ has an inverse, then $\\mathbf{x} = A^{−1}\\mathbf{b}$, exactly like dividing in $ax = b$. A zero determinant means the two lines are parallel or the same: no unique solution.",
-        "ar": "النظام $2x + y = 5$ و $x − y = 1$ معادلة مصفوفية واحدة $A\\mathbf{x} = \\mathbf{b}$. فإذا كان لـ $A$ معكوس فإن $\\mathbf{x} = A^{−1}\\mathbf{b}$، تماماً كالقسمة في $ax = b$. والمحدد الصفري يعني أن المستقيمين متوازيان أو متطابقان: لا يوجد حل وحيد.",
-        "es": "Un sistema como $2x + y = 5$, $x − y = 1$ es una sola ecuación matricial $A\\mathbf{x} = \\mathbf{b}$. Si $A$ tiene inversa, entonces $\\mathbf{x} = A^{−1}\\mathbf{b}$, exactamente como dividir en $ax = b$. Un determinante cero significa que las dos rectas son paralelas o la misma: no hay solución única.",
-        "fr": "Un système comme $2x + y = 5$, $x − y = 1$ est une seule équation matricielle $A\\mathbf{x} = \\mathbf{b}$. Si $A$ a une inverse, alors $\\mathbf{x} = A^{−1}\\mathbf{b}$, exactement comme on divise dans $ax = b$. Un déterminant nul signifie que les deux droites sont parallèles ou confondues : pas de solution unique."
+        "en": "The two equations $2x + y = 5$ and $x − y = 1$ can be written as one: $A\\mathbf{x} = \\mathbf{b}$. Here $A$ is the table of the numbers in front of $x$ and $y$, $\\mathbf{x}$ holds the unknowns and $\\mathbf{b}$ holds 5 and 1. To solve $ax = b$ you divide by $a$. With matrices you multiply by the inverse instead: $\\mathbf{x} = A^{−1}\\mathbf{b}$. If the determinant is zero there is no inverse. The two equations then draw lines that never meet, or the same line twice, so there is no single answer.",
+        "ar": "المعادلتان $2x + y = 5$ و$x − y = 1$ يمكن كتابتهما معادلة واحدة: $A\\mathbf{x} = \\mathbf{b}$. هنا $A$ جدول الأعداد التي أمام $x$ و$y$، و$\\mathbf{x}$ فيها المجهولان، و$\\mathbf{b}$ فيها ٥ و١. لحل $ax = b$ نقسم على $a$، أما مع المصفوفات فنضرب في المعكوس بدلاً من ذلك: $\\mathbf{x} = A^{−1}\\mathbf{b}$. وإذا كان المحدد صفراً فلا يوجد معكوس. عندها ترسم المعادلتان مستقيمين لا يلتقيان أبداً، أو المستقيم نفسه مرتين، فلا توجد إجابة واحدة.",
+        "es": "Las dos ecuaciones $2x + y = 5$ y $x − y = 1$ se pueden escribir como una sola: $A\\mathbf{x} = \\mathbf{b}$. Aquí $A$ es la tabla de los números que van delante de $x$ e $y$, $\\mathbf{x}$ guarda las incógnitas y $\\mathbf{b}$ guarda 5 y 1. Para resolver $ax = b$ divides entre $a$. Con matrices, en cambio, multiplicas por la inversa: $\\mathbf{x} = A^{−1}\\mathbf{b}$. Si el determinante es cero no hay inversa. Entonces las dos ecuaciones dibujan rectas que nunca se cruzan, o la misma recta dos veces, y no hay una respuesta única.",
+        "fr": "Les deux équations $2x + y = 5$ et $x − y = 1$ peuvent s’écrire en une seule : $A\\mathbf{x} = \\mathbf{b}$. Ici, $A$ est le tableau des nombres placés devant $x$ et $y$, $\\mathbf{x}$ contient les inconnues et $\\mathbf{b}$ contient 5 et 1. Pour résoudre $ax = b$, on divise par $a$. Avec des matrices, on multiplie plutôt par l’inverse : $\\mathbf{x} = A^{−1}\\mathbf{b}$. Si le déterminant est nul, il n’y a pas d’inverse. Les deux équations dessinent alors des droites qui ne se croisent jamais, ou deux fois la même droite, et il n’y a pas de réponse unique."
       }
     },
     {
@@ -421,22 +421,22 @@
       "t": "summary",
       "items": [
         {
-          "en": "A matrix is a table that acts on vectors.",
-          "ar": "المصفوفة جدول يؤثر في المتجهات.",
-          "es": "Una matriz es una tabla que actúa sobre vectores.",
-          "fr": "Une matrice est un tableau qui agit sur des vecteurs."
+          "en": "A matrix is a table of numbers that can also change other numbers.",
+          "ar": "المصفوفة جدول أعداد يمكنه أيضاً أن يغيّر أعداداً أخرى.",
+          "es": "Una matriz es una tabla de números que también puede cambiar otros números.",
+          "fr": "Une matrice est un tableau de nombres qui peut aussi changer d’autres nombres."
         },
         {
-          "en": "Multiply rows by columns; order matters.",
-          "ar": "نضرب الصفوف في الأعمدة، والترتيب مهم.",
-          "es": "Multiplica filas por columnas; el orden importa.",
-          "fr": "Multipliez les lignes par les colonnes ; l’ordre compte."
+          "en": "Multiply rows by columns. The order matters: $AB$ is usually not the same as $BA$.",
+          "ar": "اضرب الصفوف في الأعمدة. والترتيب مهم: فغالباً لا يساوي $AB$ الناتج $BA$.",
+          "es": "Multiplica filas por columnas. El orden importa: $AB$ no suele ser igual a $BA$.",
+          "fr": "Multipliez les lignes par les colonnes. L’ordre compte : $AB$ n’est en général pas égal à $BA$."
         },
         {
-          "en": "Non-zero determinant ⇔ inverse exists ⇔ unique solution.",
-          "ar": "المحدد غير الصفري ⇔ وجود المعكوس ⇔ حل وحيد.",
-          "es": "Determinante distinto de cero ⇔ existe la inversa ⇔ solución única.",
-          "fr": "Déterminant non nul ⇔ l’inverse existe ⇔ solution unique."
+          "en": "If the determinant is not zero, there is an inverse, and the equations have exactly one solution.",
+          "ar": "إذا لم يكن المحدد صفراً وُجد المعكوس، وكان للمعادلات حل واحد فقط.",
+          "es": "Si el determinante no es cero, hay inversa y las ecuaciones tienen exactamente una solución.",
+          "fr": "Si le déterminant n’est pas nul, il y a une inverse et les équations ont exactement une solution."
         }
       ]
     }
@@ -484,10 +484,10 @@
     }
   ],
   "definition": {
-    "en": "A matrix is a rectangular table of numbers arranged in rows and columns. It can hold data, or describe a movement such as a turn or a stretch.",
-    "ar": "المصفوفة جدول مستطيل من الأعداد مرتّب في صفوف وأعمدة. ويمكن أن تحفظ بيانات، أو أن تصف حركة مثل التدوير أو المدّ.",
-    "es": "Una matriz es una tabla rectangular de números en filas y columnas. Puede guardar datos o describir un movimiento, como un giro o un estiramiento.",
-    "fr": "Une matrice est un tableau rectangulaire de nombres rangés en lignes et en colonnes. Elle peut contenir des données ou décrire un mouvement, comme une rotation ou un étirement."
+    "en": "A matrix is a table of numbers set out in rows and columns. We can use it to store information, such as how many of each item a shop sold. We can also use it as an instruction that turns or stretches a picture.",
+    "ar": "المصفوفة جدول أعداد مرتّب في صفوف وأعمدة. يمكن أن نستخدمها لحفظ معلومات، مثل عدد ما باعه محل من كل صنف. ويمكن أن نستخدمها أيضاً تعليمات تدوّر صورة أو تمدّها.",
+    "es": "Una matriz es una tabla de números ordenada en filas y columnas. Podemos usarla para guardar información, como cuánto vendió una tienda de cada producto. También podemos usarla como una instrucción que gira o estira una imagen.",
+    "fr": "Une matrice est un tableau de nombres rangés en lignes et en colonnes. On peut s’en servir pour garder des informations, comme les ventes d’un magasin pour chaque article. On peut aussi l’utiliser comme une consigne qui tourne ou étire une image."
   },
   "definitionNote": {
     "en": "This matrix has 2 rows and 3 columns, so its size is 2 × 3. A row goes across and a column goes down.",

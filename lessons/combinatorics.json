@@ -240,10 +240,10 @@
     {
       "t": "def",
       "text": {
-        "en": "**Multiplication principle**: if a task has stages with $m$ and $n$ choices, there are $m × n$ ways. **Permutations** (order matters): $n!$ ways to arrange $n$ items. **Combinations** (order does not matter): $C(n, k) = [[n!|k!(n − k)!]]$ ways to choose $k$ from $n$.",
-        "ar": "**مبدأ الضرب**: إذا كانت للمهمة مراحل فيها $m$ و $n$ من الاختيارات، فهناك $m × n$ طريقة. **التباديل** (الترتيب مهم): $n!$ طريقة لترتيب $n$ من العناصر. **التوافيق** (الترتيب غير مهم): $C(n, k) = [[n!|k!(n − k)!]]$ طريقة لاختيار $k$ من $n$.",
-        "es": "**Principio de multiplicación**: si una tarea tiene etapas con $m$ y $n$ opciones, hay $m × n$ formas. **Permutaciones** (el orden importa): $n!$ formas de ordenar $n$ elementos. **Combinaciones** (el orden no importa): $C(n, k) = [[n!|k!(n − k)!]]$ formas de elegir $k$ entre $n$.",
-        "fr": "**Principe multiplicatif** : si une tâche a des étapes à $m$ et $n$ choix, il y a $m × n$ façons de faire. **Permutations** (l’ordre compte) : $n!$ façons de ranger $n$ objets. **Combinaisons** (l’ordre ne compte pas) : $C(n, k) = [[n!|k!(n − k)!]]$ façons de choisir $k$ objets parmi $n$."
+        "en": "**Multiplication principle**: if you choose in stages, with $m$ choices first and then $n$ choices, there are $m × n$ ways in total. **Permutations** are orderings: $n$ different things can be put in order in $n!$ ways, where $n! = n × (n − 1) × ⋯ × 1$. **Combinations** are choices where the order does not matter: we can choose $k$ things out of $n$ in $C(n, k) = [[n!|k!(n − k)!]]$ ways.",
+        "ar": "**مبدأ الضرب**: إذا كنت تختار على مراحل، $m$ من الاختيارات أولاً ثم $n$ من الاختيارات، فعدد الطرق كلها $m × n$. **التباديل** هي الترتيبات: يمكن ترتيب $n$ من الأشياء المختلفة بـ$n!$ طريقة، حيث $n! = n × (n − 1) × ⋯ × 1$. **التوافيق** هي الاختيارات التي لا يهم فيها الترتيب: نختار $k$ من الأشياء من بين $n$ بعدد من الطرق يساوي $C(n, k) = [[n!|k!(n − k)!]]$.",
+        "es": "**Principio de multiplicación**: si eliges por etapas, con $m$ opciones primero y luego $n$ opciones, hay $m × n$ formas en total. Las **permutaciones** son órdenes: $n$ cosas distintas se pueden ordenar de $n!$ formas, donde $n! = n × (n − 1) × ⋯ × 1$. Las **combinaciones** son elecciones en las que el orden no importa: podemos elegir $k$ cosas entre $n$ de $C(n, k) = [[n!|k!(n − k)!]]$ formas.",
+        "fr": "**Principe multiplicatif** : si l’on choisit par étapes, avec $m$ choix d’abord puis $n$ choix, il y a $m × n$ façons en tout. Les **permutations** sont des ordres : $n$ objets différents peuvent être rangés de $n!$ façons, où $n! = n × (n − 1) × ⋯ × 1$. Les **combinaisons** sont des choix où l’ordre ne compte pas : on peut choisir $k$ objets parmi $n$ de $C(n, k) = [[n!|k!(n − k)!]]$ façons."
       }
     },
     {
@@ -273,10 +273,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Choosing a president and vice-president from 10 people: 10 choices then 9, so 90 ordered pairs. If we just want a 2-person committee, each pair was counted twice (AB and BA), so there are $90 ÷ 2 = 45$. In general, divide by the $k!$ orders of each group.",
-        "ar": "اختيار رئيس ونائب له من ١٠ أشخاص: ١٠ اختيارات ثم ٩، أي ٩٠ زوجاً مرتباً. وإذا أردنا لجنة من شخصين فقط، فكل زوج عُدّ مرتين (أ ب و ب أ)، لذا يوجد $90 ÷ 2 = 45$. وعموماً نقسم على $k!$ وهي عدد ترتيبات كل مجموعة.",
-        "es": "Elegir presidencia y vicepresidencia entre 10 personas: 10 opciones y luego 9, así que hay 90 pares ordenados. Si solo queremos un comité de 2 personas, cada pareja se contó dos veces (AB y BA), así que hay $90 ÷ 2 = 45$. En general, divide entre las $k!$ ordenaciones de cada grupo.",
-        "fr": "Choisir une présidence et une vice-présidence parmi 10 personnes : 10 choix puis 9, donc 90 couples ordonnés. Si l’on veut seulement un comité de 2 personnes, chaque paire a été comptée deux fois (AB et BA), donc il y en a $90 ÷ 2 = 45$. En général, on divise par les $k!$ ordres de chaque groupe."
+        "en": "Choose a president and a vice-president from 10 people. There are 10 choices for the first and 9 left for the second, so $10 × 9 = 90$. Now choose just a team of two. Sara and Omar are the same team as Omar and Sara, so each team was counted twice, and there are only $90 ÷ 2 = 45$. For a team of $k$ people the same thing happens: each team is counted once for every order of its members, which is $k!$ times, so we divide by $k!$.",
+        "ar": "اختر رئيساً ونائباً له من بين ١٠ أشخاص. هناك ١٠ اختيارات للأول ويبقى ٩ للثاني، أي $10 × 9 = 90$. والآن اختر فريقاً من شخصين فقط. سارة وعمر هما الفريق نفسه مثل عمر وسارة، فقد عددنا كل فريق مرتين، ولا يوجد إلا $90 ÷ 2 = 45$ فريقاً. والأمر نفسه يحدث مع فريق من $k$ أشخاص: نعدّ كل فريق مرة لكل ترتيب لأعضائه، أي $k!$ مرة، لذلك نقسم على $k!$.",
+        "es": "Elige presidente y vicepresidente entre 10 personas. Hay 10 opciones para el primero y quedan 9 para el segundo, así que $10 × 9 = 90$. Ahora elige solo un equipo de dos. Sara y Omar forman el mismo equipo que Omar y Sara, así que cada equipo se contó dos veces y solo hay $90 ÷ 2 = 45$. Con un equipo de $k$ personas pasa lo mismo: cada equipo se cuenta una vez por cada orden de sus miembros, es decir, $k!$ veces, y por eso dividimos entre $k!$.",
+        "fr": "Choisissez un président et un vice-président parmi 10 personnes. Il y a 10 choix pour le premier et il en reste 9 pour le second, donc $10 × 9 = 90$. Choisissez maintenant une simple équipe de deux. Sara et Omar forment la même équipe qu’Omar et Sara : chaque équipe a été comptée deux fois, et il n’y en a que $90 ÷ 2 = 45$. Avec une équipe de $k$ personnes, c’est pareil : chaque équipe est comptée une fois pour chaque ordre de ses membres, soit $k!$ fois, donc on divise par $k!$."
       }
     },
     {
@@ -441,16 +441,16 @@
       "t": "summary",
       "items": [
         {
-          "en": "Independent choices multiply.",
-          "ar": "الاختيارات المستقلة تُضرب.",
-          "es": "Las opciones independientes se multiplican.",
-          "fr": "Les choix indépendants se multiplient."
+          "en": "When you choose in stages, multiply the numbers of choices.",
+          "ar": "عندما تختار على مراحل اضرب أعداد الاختيارات.",
+          "es": "Si eliges por etapas, multiplica los números de opciones.",
+          "fr": "Quand on choisit par étapes, on multiplie les nombres de choix."
         },
         {
-          "en": "Order matters → permutations; it does not → combinations.",
-          "ar": "الترتيب مهم ← تباديل؛ غير مهم ← توافيق.",
-          "es": "El orden importa → permutaciones; no importa → combinaciones.",
-          "fr": "L’ordre compte → permutations ; il ne compte pas → combinaisons."
+          "en": "If the order matters, count permutations. If it does not, count combinations.",
+          "ar": "إذا كان الترتيب مهماً فعُدّ التباديل، وإذا لم يكن مهماً فعُدّ التوافيق.",
+          "es": "Si el orden importa, cuenta permutaciones. Si no importa, cuenta combinaciones.",
+          "fr": "Si l’ordre compte, comptez des permutations. Sinon, comptez des combinaisons."
         },
         {
           "en": "$C(n, k) = [[n!|k!(n − k)!]]$.",

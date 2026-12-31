@@ -24,10 +24,10 @@
   },
   "objectives": [
     {
-      "en": "Represent vectors with arrows and components.",
-      "ar": "تمثيل المتجهات بأسهم ومركبات.",
-      "es": "Representar vectores con flechas y componentes.",
-      "fr": "Représenter des vecteurs par des flèches et des composantes."
+      "en": "Draw a vector as an arrow and write it as steps across and up.",
+      "ar": "رسم المتجه سهماً وكتابته على شكل خطوات أفقية ورأسية.",
+      "es": "Dibujar un vector como una flecha y escribirlo como pasos en horizontal y en vertical.",
+      "fr": "Dessiner un vecteur comme une flèche et l’écrire en pas horizontaux et verticaux."
     },
     {
       "en": "Add vectors and multiply them by numbers.",
@@ -36,10 +36,10 @@
       "fr": "Additionner des vecteurs et les multiplier par des nombres."
     },
     {
-      "en": "Find length and use the dot product.",
-      "ar": "إيجاد الطول واستخدام الضرب القياسي.",
-      "es": "Hallar la longitud y usar el producto escalar.",
-      "fr": "Calculer une longueur et utiliser le produit scalaire."
+      "en": "Find the length of a vector, and use the dot product to test for a right angle.",
+      "ar": "إيجاد طول المتجه، واستخدام الضرب القياسي لاختبار الزاوية القائمة.",
+      "es": "Hallar la longitud de un vector y usar el producto escalar para comprobar un ángulo recto.",
+      "fr": "Trouver la longueur d’un vecteur et utiliser le produit scalaire pour tester un angle droit."
     }
   ],
   "blocks": [
@@ -215,10 +215,10 @@
     {
       "t": "p",
       "text": {
-        "en": "Quantities with size and direction are **vectors**. Writing them as components (east, north) turns combining them into simple addition, and Pythagoras gives the resulting size. Forces, velocities, game graphics and even AI word embeddings are all vectors.",
-        "ar": "الكميات التي لها مقدار واتجاه **متجهات**. وكتابتها بمركباتها (شرق، شمال) تحوّل دمجها إلى جمع بسيط، ونظرية فيثاغورس تعطي المقدار الناتج. والقوى والسرعات ورسوميات الألعاب وحتى تمثيلات الكلمات في الذكاء الاصطناعي كلها متجهات.",
-        "es": "Las cantidades con tamaño y dirección son **vectores**. Escribirlos por componentes (este, norte) convierte su combinación en una simple suma, y Pitágoras da el tamaño resultante. Las fuerzas, las velocidades, los gráficos de los juegos e incluso las representaciones de palabras en la IA son vectores.",
-        "fr": "Les quantités qui ont une grandeur et une direction sont des **vecteurs**. Les écrire en composantes (est, nord) ramène leur combinaison à une simple addition, et Pythagore donne la grandeur du résultat. Les forces, les vitesses, les graphismes de jeux et même les représentations de mots en IA sont des vecteurs."
+        "en": "A quantity with a size and a direction is called a **vector**. To combine two of them, split each one into two parts: how much to the east and how much to the north. Then just add the east parts together and the north parts together. Pythagoras' theorem gives the size of the result. Forces, speeds, movements in games and even the way AI stores the meaning of words are all described with vectors.",
+        "ar": "الكمية التي لها مقدار واتجاه تسمّى **متجهاً**. ولنجمع متجهين نقسم كلاً منهما إلى جزأين: كم إلى الشرق وكم إلى الشمال. ثم نجمع ببساطة جزأي الشرق معاً وجزأي الشمال معاً. ونظرية فيثاغورس تعطينا مقدار الناتج. والقوى والسرعات والحركات في الألعاب، وحتى الطريقة التي يحفظ بها الذكاء الاصطناعي معاني الكلمات، توصف كلها بالمتجهات.",
+        "es": "Una cantidad con tamaño y dirección se llama **vector**. Para juntar dos, separa cada uno en dos partes: cuánto va al este y cuánto al norte. Luego suma las partes del este entre sí y las del norte entre sí. El teorema de Pitágoras da el tamaño del resultado. Las fuerzas, las velocidades, los movimientos de los videojuegos y hasta la forma en que la IA guarda el significado de las palabras se describen con vectores.",
+        "fr": "Une quantité qui a une taille et une direction s’appelle un **vecteur**. Pour en réunir deux, séparez chacun en deux parties : combien vers l’est et combien vers le nord. Ajoutez ensuite les parties est entre elles et les parties nord entre elles. Le théorème de Pythagore donne la taille du résultat. Les forces, les vitesses, les mouvements dans les jeux et même la façon dont l’IA garde le sens des mots se décrivent avec des vecteurs."
       }
     },
     {
@@ -242,10 +242,10 @@
     {
       "t": "def",
       "text": {
-        "en": "A vector in the plane can be written as components $\\mathbf{v} = (v_1, v_2)$. Add component by component; multiply by a number $k$ to scale. Its length is $|\\mathbf{v}| = √(v_1^2 + v_2^2)$.",
-        "ar": "يمكن كتابة المتجه في المستوى بمركباته $\\mathbf{v} = (v_1, v_2)$. نجمع المتجهات مركبةً بمركبة، ونضرب في عدد $k$ لتغيير المقياس. وطوله $|\\mathbf{v}| = √(v_1^2 + v_2^2)$.",
-        "es": "Un vector del plano se puede escribir por componentes $\\mathbf{v} = (v_1, v_2)$. Suma componente a componente; multiplica por un número $k$ para cambiar la escala. Su longitud es $|\\mathbf{v}| = √(v_1^2 + v_2^2)$.",
-        "fr": "Un vecteur du plan peut s’écrire en composantes $\\mathbf{v} = (v_1, v_2)$. Additionnez composante par composante ; multipliez par un nombre $k$ pour changer l’échelle. Sa longueur est $|\\mathbf{v}| = √(v_1^2 + v_2^2)$."
+        "en": "We write a vector as $\\mathbf{v} = (v_1, v_2)$, where $v_1$ is the step across and $v_2$ is the step up. These two numbers are called its **components**. To add two vectors, add the steps across and add the steps up. Multiplying by a positive number $k$ makes the arrow $k$ times as long; a negative number also turns the arrow round. The length comes from Pythagoras' theorem: $|\\mathbf{v}| = √(v_1^2 + v_2^2)$.",
+        "ar": "نكتب المتجه $\\mathbf{v} = (v_1, v_2)$، حيث $v_1$ الخطوة الأفقية و$v_2$ الخطوة الرأسية. ويسمّى هذان العددان **مركّبتَي** المتجه. ولجمع متجهين اجمع الخطوات الأفقية معاً والرأسية معاً. والضرب في عدد موجب $k$ يجعل طول السهم $k$ مرة ما كان، والعدد السالب يعكس اتجاهه أيضاً. والطول نحصل عليه من نظرية فيثاغورس: $|\\mathbf{v}| = √(v_1^2 + v_2^2)$.",
+        "es": "Escribimos un vector como $\\mathbf{v} = (v_1, v_2)$, donde $v_1$ es el paso horizontal y $v_2$ el paso vertical. Estos dos números se llaman **componentes**. Para sumar dos vectores, suma los pasos horizontales y suma los verticales. Multiplicar por un número positivo $k$ hace la flecha $k$ veces más larga; un número negativo además le da la vuelta. La longitud sale del teorema de Pitágoras: $|\\mathbf{v}| = √(v_1^2 + v_2^2)$.",
+        "fr": "On écrit un vecteur $\\mathbf{v} = (v_1, v_2)$, où $v_1$ est le pas horizontal et $v_2$ le pas vertical. Ces deux nombres s’appellent ses **composantes**. Pour ajouter deux vecteurs, ajoutez les pas horizontaux et ajoutez les pas verticaux. Multiplier par un nombre positif $k$ rend la flèche $k$ fois plus longue ; un nombre négatif la retourne aussi. La longueur vient du théorème de Pythagore : $|\\mathbf{v}| = √(v_1^2 + v_2^2)$."
       }
     },
     {
@@ -297,10 +297,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Components split motion into independent east–west and north–south parts, so they simply add. The **dot product** measures how much two vectors point the same way: it is zero exactly when they are perpendicular, which makes it a quick test for right angles.",
-        "ar": "المركبات تقسم الحركة إلى جزأين مستقلين: شرق–غرب وشمال–جنوب، لذا تُجمع ببساطة. و**الضرب القياسي** يقيس مدى اشتراك متجهين في الاتجاه: يساوي صفراً تماماً عندما يكونان متعامدين، فيصبح اختباراً سريعاً للزوايا القائمة.",
-        "es": "Las componentes dividen el movimiento en partes independientes este–oeste y norte–sur, así que simplemente se suman. El **producto escalar** mide cuánto apuntan dos vectores hacia el mismo lado: es cero exactamente cuando son perpendiculares, lo que da una prueba rápida de los ángulos rectos.",
-        "fr": "Les composantes séparent le mouvement en parties est–ouest et nord–sud indépendantes, qui s’additionnent donc simplement. Le **produit scalaire** mesure à quel point deux vecteurs non nuls pointent dans la même direction : il est nul exactement quand ils sont perpendiculaires, ce qui en fait un test rapide de l’angle droit."
+        "en": "Moving east does not change how far north you are. That is why we can add the two parts separately. The **dot product** multiplies matching parts and adds them: $v_1w_1 + v_2w_2$. It tells you how much two arrows point the same way. It is positive if they point roughly the same way, negative if they point roughly opposite ways, and zero exactly when they make a right angle. So it is a quick test for right angles.",
+        "ar": "التحرك شرقاً لا يغيّر مقدار ابتعادك شمالاً. ولهذا يمكننا جمع كل جزء وحده. أما **الضرب القياسي** فيضرب كل جزأين متناظرين ثم يجمع: $v_1w_1 + v_2w_2$. وهو يخبرك كم يتفق السهمان في الاتجاه. يكون موجباً إذا كانا في الاتجاه نفسه تقريباً، وسالباً إذا كانا متعاكسين تقريباً، وصفراً فقط عندما يصنعان زاوية قائمة. فهو اختبار سريع للزوايا القائمة.",
+        "es": "Moverte al este no cambia cuánto has avanzado al norte. Por eso podemos sumar cada parte por separado. El **producto escalar** multiplica las partes que se corresponden y las suma: $v_1w_1 + v_2w_2$. Te dice cuánto apuntan dos flechas hacia el mismo lado. Es positivo si apuntan más o menos igual, negativo si apuntan más o menos al revés y cero justo cuando forman un ángulo recto. Así que es una prueba rápida de ángulos rectos.",
+        "fr": "Aller vers l’est ne change pas votre avancée vers le nord. C’est pourquoi on peut ajouter chaque partie séparément. Le **produit scalaire** multiplie les parties qui se correspondent et les ajoute : $v_1w_1 + v_2w_2$. Il dit à quel point deux flèches vont dans le même sens. Il est positif si elles vont à peu près dans le même sens, négatif si elles vont à peu près en sens contraire, et nul exactement quand elles forment un angle droit. C’est donc un test rapide des angles droits."
       }
     },
     {
@@ -474,16 +474,16 @@
           "fr": "Les vecteurs ont une grandeur et une direction."
         },
         {
-          "en": "Add component by component; length by Pythagoras.",
-          "ar": "نجمع مركبةً بمركبة، والطول من فيثاغورس.",
-          "es": "Suma componente a componente; longitud con Pitágoras.",
-          "fr": "Additionnez composante par composante ; longueur par Pythagore."
+          "en": "To add vectors, add the parts across and the parts up separately. Find the length with Pythagoras' theorem.",
+          "ar": "لجمع المتجهات اجمع الأجزاء الأفقية وحدها والرأسية وحدها. وأوجد الطول بنظرية فيثاغورس.",
+          "es": "Para sumar vectores, suma por separado las partes horizontales y las verticales. Halla la longitud con el teorema de Pitágoras.",
+          "fr": "Pour ajouter des vecteurs, ajoutez séparément les parties horizontales et les parties verticales. Trouvez la longueur avec le théorème de Pythagore."
         },
         {
-          "en": "Dot product zero ⇔ perpendicular.",
-          "ar": "الضرب القياسي صفر ⇔ تعامد.",
-          "es": "Producto escalar cero ⇔ perpendiculares.",
-          "fr": "Pour des vecteurs non nuls : produit scalaire nul ⇔ perpendiculaires."
+          "en": "If the dot product of two arrows is zero, they make a right angle.",
+          "ar": "إذا كان الضرب القياسي لسهمين صفراً فهما يصنعان زاوية قائمة.",
+          "es": "Si el producto escalar de dos flechas es cero, forman un ángulo recto.",
+          "fr": "Si le produit scalaire de deux flèches est nul, elles forment un angle droit."
         }
       ]
     }
@@ -531,10 +531,10 @@
     }
   ],
   "definition": {
-    "en": "A vector has a size and a direction, like “3 steps right and 2 steps up”. Its components say how far it goes along each axis.",
-    "ar": "المتجه له مقدار واتجاه، مثل «٣ خطوات إلى اليمين و٢ إلى الأعلى». ومركّباته تبيّن مقدار الحركة على كل محور.",
-    "es": "Un vector tiene un tamaño y una dirección, como «3 pasos a la derecha y 2 hacia arriba». Sus componentes dicen cuánto avanza en cada eje.",
-    "fr": "Un vecteur a une longueur et une direction, comme « 3 pas à droite et 2 vers le haut ». Ses composantes disent de combien il avance sur chaque axe."
+    "en": "Some quantities need two things: how much, and in which direction. A vector gives both. We draw it as an arrow, and we can write it as steps, for example \"3 to the right and 2 up\".",
+    "ar": "بعض الكميات تحتاج إلى شيئين: كم مقدارها، وفي أي اتجاه. والمتجه يعطي الاثنين معاً. نرسمه سهماً، ويمكن أن نكتبه على شكل خطوات، مثل «٣ إلى اليمين و٢ إلى الأعلى».",
+    "es": "Algunas cantidades necesitan dos cosas: cuánto y en qué dirección. Un vector da las dos. Lo dibujamos como una flecha y podemos escribirlo como pasos, por ejemplo «3 a la derecha y 2 hacia arriba».",
+    "fr": "Certaines quantités ont besoin de deux choses : combien, et dans quelle direction. Un vecteur donne les deux. On le dessine comme une flèche, et on peut l’écrire comme des pas, par exemple « 3 à droite et 2 vers le haut »."
   },
   "definitionNote": {
     "en": "The blue arrow goes straight there. The dashed lines show its two parts: 3 across and 2 up.",

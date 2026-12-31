@@ -25,22 +25,22 @@
   },
   "objectives": [
     {
-      "en": "Encrypt and decrypt with a shift cipher.",
-      "ar": "التشفير وفك التشفير بشيفرة الإزاحة.",
-      "es": "Cifrar y descifrar con un cifrado por desplazamiento.",
-      "fr": "Chiffrer et déchiffrer avec un chiffrement par décalage."
+      "en": "Write and read a secret message by moving each letter along the alphabet.",
+      "ar": "كتابة رسالة سرية وقراءتها بتحريك كل حرف في الأبجدية.",
+      "es": "Escribir y leer un mensaje secreto moviendo cada letra en el alfabeto.",
+      "fr": "Écrire et lire un message secret en décalant chaque lettre dans l’alphabet."
     },
     {
-      "en": "Understand why frequency analysis breaks simple ciphers.",
-      "ar": "فهم لماذا يكسر تحليل التكرار الشيفرات البسيطة.",
-      "es": "Entender por qué el análisis de frecuencias rompe los cifrados simples.",
-      "fr": "Comprendre pourquoi l’analyse des fréquences casse les chiffrements simples."
+      "en": "Understand why counting letters is enough to break simple codes.",
+      "ar": "فهم لماذا يكفي عدّ الحروف لكسر الشيفرات البسيطة.",
+      "es": "Entender por qué contar letras basta para romper códigos simples.",
+      "fr": "Comprendre pourquoi compter les lettres suffit à casser les codes simples."
     },
     {
-      "en": "Grasp the idea of public-key cryptography.",
-      "ar": "استيعاب فكرة التشفير بالمفتاح العام.",
-      "es": "Captar la idea de la criptografía de clave pública.",
-      "fr": "Saisir l’idée de la cryptographie à clé publique."
+      "en": "Understand how one key can be shown to everyone while another stays secret.",
+      "ar": "فهم كيف يمكن أن يكون هناك مفتاح يراه الجميع ومفتاح آخر يبقى سراً.",
+      "es": "Entender cómo una clave puede verla todo el mundo mientras otra se mantiene en secreto.",
+      "fr": "Comprendre comment une clé peut être montrée à tous pendant qu’une autre reste secrète."
     }
   ],
   "blocks": [
@@ -214,10 +214,10 @@
     {
       "t": "p",
       "text": {
-        "en": "Modern **cryptography** is built on such one-way problems. The shop publishes a key based on a huge product of two primes; anyone can lock a message with it, but only the shop, which knows the primes, can unlock it.",
-        "ar": "يقوم **التشفير** الحديث على مثل هذه المسائل ذات الاتجاه الواحد. ينشر المتجر مفتاحاً مبنياً على حاصل ضرب ضخم لعددين أوليين، فيستطيع أي شخص قفل رسالة به، لكن المتجر وحده، الذي يعرف العددين الأوليين، يستطيع فتحها.",
-        "es": "La **criptografía** moderna se construye sobre estos problemas de un solo sentido. La tienda publica una clave basada en el producto enorme de dos primos; cualquiera puede cerrar un mensaje con ella, pero solo la tienda, que conoce los primos, puede abrirlo.",
-        "fr": "La **cryptographie** moderne repose sur de tels problèmes à sens unique. La boutique publie une clé fondée sur un énorme produit de deux nombres premiers ; tout le monde peut verrouiller un message avec elle, mais seule la boutique, qui connaît les nombres premiers, peut le déverrouiller."
+        "en": "Modern **cryptography** uses calculations that are easy to do but very hard to undo. The store multiplies two huge prime numbers and shows everyone the answer. This answer works like an open padlock: anyone can use it to lock a message. But to open the lock you must know the two primes, and only the store knows them.",
+        "ar": "**التشفير** الحديث يستخدم حسابات يسهل إجراؤها ويصعب جداً عكسها. يضرب المتجر عددين أوليين ضخمين ويعرض الناتج على الجميع. وهذا الناتج يشبه قفلاً مفتوحاً: يستطيع أي شخص أن يقفل به رسالة. لكن لفتح القفل يجب أن تعرف العددين الأوليين، والمتجر وحده يعرفهما.",
+        "es": "La **criptografía** moderna usa cálculos fáciles de hacer pero muy difíciles de deshacer. La tienda multiplica dos números primos enormes y muestra el resultado a todos. Ese resultado funciona como un candado abierto: cualquiera puede usarlo para cerrar un mensaje. Pero para abrirlo hay que conocer los dos primos, y solo la tienda los conoce.",
+        "fr": "La **cryptographie** moderne utilise des calculs faciles à faire mais très difficiles à défaire. Le magasin multiplie deux nombres premiers énormes et montre le résultat à tous. Ce résultat est comme un cadenas ouvert : chacun peut s’en servir pour fermer un message. Mais pour l’ouvrir, il faut connaître les deux nombres premiers, et seul le magasin les connaît."
       }
     },
     {
@@ -241,10 +241,10 @@
     {
       "t": "def",
       "text": {
-        "en": "A **shift (Caesar) cipher** with key $k$ maps letter number $x$ to $(x + k) \\bmod 26$. In **public-key** cryptography such as RSA, anyone can encrypt with a public key, but only the holder of the private key can decrypt.",
-        "ar": "**شيفرة الإزاحة (قيصر)** بمفتاح $k$ تحوّل الحرف ذا الرقم $x$ إلى $(x + k) \\bmod 26$. وفي التشفير **بالمفتاح العام** مثل RSA يستطيع أي شخص التشفير بمفتاح عام، لكن صاحب المفتاح الخاص وحده يستطيع فك التشفير.",
-        "es": "Un **cifrado por desplazamiento (César)** con clave $k$ lleva la letra número $x$ a $(x + k) \\bmod 26$. En la criptografía de **clave pública**, como RSA, cualquiera puede cifrar con una clave pública, pero solo quien tiene la clave privada puede descifrar.",
-        "fr": "Un **chiffrement par décalage (de César)** de clé $k$ envoie la lettre numéro $x$ sur $(x + k) \\bmod 26$. En cryptographie à **clé publique**, comme RSA, tout le monde peut chiffrer avec une clé publique, mais seul le détenteur de la clé privée peut déchiffrer."
+        "en": "In a **shift cipher**, also called the Caesar cipher, the key is a number $k$ and every letter moves $k$ places along the alphabet. After Z we start again at A, so letter number $x$ becomes $(x + k) \\bmod 26$, counting from A = 0. In **public-key** encryption, such as RSA, there are two keys. Anyone may use the public key to lock a message, but only the private key can unlock it.",
+        "ar": "في **شيفرة الإزاحة**، وتسمّى أيضاً شيفرة قيصر، يكون المفتاح عدداً $k$، ويتحرك كل حرف $k$ مواضع في الأبجدية. وبعد Z نبدأ من A من جديد، فيصبح الحرف ذو الرقم $x$ هو $(x + k) \\bmod 26$، إذا بدأنا العدّ من A = 0. أما في التشفير **بالمفتاح العام** مثل RSA فهناك مفتاحان. يستطيع أي شخص أن يقفل رسالة بالمفتاح العام، لكن المفتاح الخاص وحده يفتحها.",
+        "es": "En un **cifrado por desplazamiento**, llamado también cifrado César, la clave es un número $k$ y cada letra avanza $k$ lugares en el alfabeto. Después de la Z volvemos a la A, así que la letra número $x$ se convierte en $(x + k) \\bmod 26$, contando desde A = 0. En el cifrado de **clave pública**, como RSA, hay dos claves. Cualquiera puede cerrar un mensaje con la clave pública, pero solo la clave privada puede abrirlo.",
+        "fr": "Dans un **chiffrement par décalage**, appelé aussi chiffre de César, la clé est un nombre $k$ et chaque lettre avance de $k$ places dans l’alphabet. Après Z, on reprend à A : la lettre numéro $x$ devient $(x + k) \\bmod 26$, en comptant depuis A = 0. Dans le chiffrement à **clé publique**, comme RSA, il y a deux clés. Chacun peut fermer un message avec la clé publique, mais seule la clé privée peut l’ouvrir."
       }
     },
     {
@@ -299,10 +299,10 @@
     {
       "t": "why",
       "text": {
-        "en": "RSA relies on a one-way street: multiplying two large primes is easy, but recovering them from the product is extremely hard. The public key contains the product; the private key depends on knowing the primes. Modular arithmetic makes the encryption reversible only with that secret knowledge.",
-        "ar": "يعتمد RSA على طريق باتجاه واحد: ضرب عددين أوليين كبيرين سهل، لكن استرجاعهما من حاصل الضرب صعب للغاية. المفتاح العام يحتوي على حاصل الضرب، والمفتاح الخاص يعتمد على معرفة العددين الأوليين. والحساب المعياري يجعل التشفير قابلاً للعكس فقط بتلك المعرفة السرية.",
-        "es": "RSA se apoya en una calle de un solo sentido: multiplicar dos primos grandes es fácil, pero recuperarlos a partir del producto es extremadamente difícil. La clave pública contiene el producto; la clave privada depende de conocer los primos. La aritmética modular hace que el cifrado solo sea reversible con ese conocimiento secreto.",
-        "fr": "RSA repose sur une rue à sens unique : multiplier deux grands nombres premiers est facile, mais les retrouver à partir du produit est extrêmement difficile. La clé publique contient le produit ; la clé privée dépend de la connaissance des nombres premiers. L’arithmétique modulaire ne rend le chiffrement réversible qu’avec cette connaissance secrète."
+        "en": "RSA is like a one-way street. Multiplying two big prime numbers takes a computer an instant. Finding those two primes when you see only the answer is so hard that nobody knows a practical way to do it for the sizes used today. The public key contains the answer. The private key needs the two primes. So everyone can lock a message, but only the owner of the primes can unlock it.",
+        "ar": "يشبه RSA طريقاً باتجاه واحد. فضرب عددين أوليين كبيرين يأخذ من الحاسوب لحظة. أما إيجاد هذين العددين وأنت لا ترى إلا الناتج فصعب جداً، حتى إن أحداً لا يعرف طريقة عملية لذلك مع الأعداد المستخدمة اليوم. المفتاح العام فيه الناتج، والمفتاح الخاص يحتاج إلى العددين الأوليين. لذلك يستطيع الجميع أن يقفلوا رسالة، لكن صاحب العددين وحده يستطيع فتحها.",
+        "es": "RSA es como una calle de sentido único. Multiplicar dos primos grandes le lleva a una computadora un instante. Hallar esos dos primos viendo solo el resultado es tan difícil que nadie conoce una forma práctica de hacerlo con los tamaños que se usan hoy. La clave pública contiene el resultado. La clave privada necesita los dos primos. Así, todos pueden cerrar un mensaje, pero solo quien tiene los primos puede abrirlo.",
+        "fr": "RSA est comme une rue à sens unique. Multiplier deux grands nombres premiers prend un instant à un ordinateur. Retrouver ces deux nombres en ne voyant que le résultat est si difficile que personne ne connaît de moyen pratique pour les tailles utilisées aujourd’hui. La clé publique contient le résultat. La clé privée a besoin des deux nombres premiers. Chacun peut donc fermer un message, mais seul celui qui a ces nombres peut l’ouvrir."
       }
     },
     {
@@ -492,10 +492,10 @@
       "t": "list",
       "items": [
         {
-          "en": "Prime numbers and factorisation.",
-          "ar": "الأعداد الأولية والتحليل إلى العوامل.",
-          "es": "Números primos y factorización.",
-          "fr": "Nombres premiers et décomposition en facteurs."
+          "en": "Prime numbers, and splitting a number into the primes that make it.",
+          "ar": "الأعداد الأولية، وتقسيم العدد إلى الأعداد الأولية التي تكوّنه.",
+          "es": "Los números primos y cómo separar un número en los primos que lo forman.",
+          "fr": "Les nombres premiers, et la décomposition d’un nombre en facteurs premiers."
         },
         {
           "en": "Modular (clock) arithmetic keeps huge numbers manageable.",
@@ -589,22 +589,22 @@
       "t": "summary",
       "items": [
         {
-          "en": "Simple ciphers fall to brute force or frequency analysis.",
-          "ar": "الشيفرات البسيطة تنكسر بالتجربة الشاملة أو بتحليل التكرار.",
-          "es": "Los cifrados simples caen ante la fuerza bruta o el análisis de frecuencias.",
-          "fr": "Les chiffrements simples cèdent à la force brute ou à l’analyse des fréquences."
+          "en": "Simple codes can be broken by trying every key or by counting which letters appear most.",
+          "ar": "يمكن كسر الشيفرات البسيطة بتجريب كل المفاتيح أو بعدّ الحروف الأكثر ظهوراً.",
+          "es": "Los códigos simples se rompen probando todas las claves o contando qué letras salen más.",
+          "fr": "On casse les codes simples en essayant toutes les clés ou en comptant les lettres les plus fréquentes."
         },
         {
-          "en": "Public-key systems use easy-one-way, hard-backwards mathematics.",
-          "ar": "أنظمة المفتاح العام تستخدم رياضيات سهلة باتجاه وصعبة بالعكس.",
-          "es": "Los sistemas de clave pública usan matemáticas fáciles en un sentido y difíciles en el contrario.",
-          "fr": "Les systèmes à clé publique utilisent des opérations faciles dans un sens et difficiles à inverser."
+          "en": "Public-key systems use calculations that are easy to do and very hard to undo.",
+          "ar": "أنظمة المفتاح العام تستخدم حسابات يسهل إجراؤها ويصعب جداً عكسها.",
+          "es": "Los sistemas de clave pública usan cálculos fáciles de hacer y muy difíciles de deshacer.",
+          "fr": "Les systèmes à clé publique utilisent des calculs faciles à faire et très difficiles à défaire."
         },
         {
-          "en": "Security rests on secret keys, not secret methods.",
-          "ar": "الأمن يقوم على سرية المفاتيح لا سرية الطرق.",
-          "es": "La seguridad se apoya en claves secretas, no en métodos secretos.",
-          "fr": "La sécurité repose sur le secret des clés, pas sur celui des méthodes."
+          "en": "The method can be known to everyone. Only the key must stay secret.",
+          "ar": "يمكن أن يعرف الجميع الطريقة، لكن المفتاح يجب أن يبقى سراً.",
+          "es": "Todos pueden conocer el método. Solo la clave debe ser secreta.",
+          "fr": "La méthode peut être connue de tous. Seule la clé doit rester secrète."
         }
       ]
     }
@@ -642,10 +642,10 @@
     }
   ],
   "definition": {
-    "en": "Cryptography protects information with mathematical rules and keys. For example, it changes a message so that only someone with the right key can read it.",
-    "ar": "التشفير يحمي المعلومات بقواعد رياضية ومفاتيح. فمثلاً، يغيّر الرسالة بحيث لا يقرؤها إلا من لديه المفتاح الصحيح.",
-    "es": "La criptografía protege la información con reglas matemáticas y claves. Por ejemplo, transforma un mensaje para que solo pueda leerlo quien tenga la clave correcta.",
-    "fr": "La cryptographie protège l’information avec des règles mathématiques et des clés. Par exemple, elle transforme un message pour que seule une personne ayant la bonne clé puisse le lire."
+    "en": "Cryptography is about sending a message so that only the right person can read it. We use a secret, called a key, to change the message. Whoever has the right key can change it back, and everyone else sees only nonsense.",
+    "ar": "التشفير يعني أن ترسل رسالة لا يستطيع قراءتها إلا الشخص المقصود. نستخدم سراً اسمه المفتاح لتغيير الرسالة. ومن لديه المفتاح الصحيح يستطيع إرجاعها كما كانت، أما الآخرون فلا يرون إلا كلاماً بلا معنى.",
+    "es": "La criptografía trata de enviar un mensaje que solo pueda leer la persona correcta. Usamos un secreto, llamado clave, para cambiar el mensaje. Quien tiene la clave correcta puede volver a dejarlo como estaba; los demás solo ven algo sin sentido.",
+    "fr": "La cryptographie permet d’envoyer un message que seule la bonne personne peut lire. On utilise un secret, appelé clé, pour transformer le message. Celui qui a la bonne clé peut le remettre comme avant ; les autres ne voient que du charabia."
   },
   "definitionNote": {
     "en": "The key says “move 3 letters forward”, so H becomes K. To read the message, move 3 letters back.",

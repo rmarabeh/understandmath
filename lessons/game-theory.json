@@ -23,22 +23,22 @@
   },
   "objectives": [
     {
-      "en": "Describe a game with players, choices and payoffs.",
-      "ar": "وصف اللعبة باللاعبين والاختيارات والعوائد.",
-      "es": "Describir un juego con jugadores, opciones y pagos.",
-      "fr": "Décrire un jeu avec des joueurs, des choix et des gains."
+      "en": "Describe a game: who plays, what each can choose and what each wins.",
+      "ar": "وصف اللعبة: من يلعب، وماذا يستطيع كل واحد أن يختار، وكم يربح.",
+      "es": "Describir un juego: quién juega, qué puede elegir cada uno y qué gana.",
+      "fr": "Décrire un jeu : qui joue, ce que chacun peut choisir et ce qu’il gagne."
     },
     {
-      "en": "Analyse the prisoner's dilemma with a payoff table.",
-      "ar": "تحليل معضلة السجين بجدول العوائد.",
-      "es": "Analizar el dilema del prisionero con una tabla de pagos.",
-      "fr": "Analyser le dilemme du prisonnier avec un tableau de gains."
+      "en": "Use a table of winnings to understand the prisoner's dilemma.",
+      "ar": "استخدام جدول الأرباح لفهم معضلة السجين.",
+      "es": "Usar una tabla de ganancias para entender el dilema del prisionero.",
+      "fr": "Utiliser un tableau de gains pour comprendre le dilemme du prisonnier."
     },
     {
-      "en": "Understand why repeated games can reward cooperation.",
-      "ar": "فهم لماذا يمكن للألعاب المتكررة أن تكافئ التعاون.",
-      "es": "Entender por qué los juegos repetidos pueden recompensar la cooperación.",
-      "fr": "Comprendre pourquoi les jeux répétés peuvent récompenser la coopération."
+      "en": "Understand why playing the same game many times can make people work together.",
+      "ar": "فهم لماذا قد يجعل تكرار اللعبة نفسها مرات كثيرة الناس يتعاونون.",
+      "es": "Entender por qué jugar muchas veces el mismo juego puede hacer que la gente coopere.",
+      "fr": "Comprendre pourquoi rejouer souvent au même jeu peut pousser les gens à coopérer."
     }
   ],
   "blocks": [
@@ -213,19 +213,19 @@
     {
       "t": "def",
       "text": {
-        "en": "A **game** has players, possible choices (strategies) and payoffs for every combination of choices. A **Nash equilibrium** is a combination where no player can do better by changing only their own choice.",
-        "ar": "**اللعبة** لها لاعبون واختيارات ممكنة (استراتيجيات) وعوائد لكل تركيب من الاختيارات. و**توازن ناش** تركيب لا يستطيع فيه أي لاعب تحسين وضعه بتغيير اختياره وحده.",
-        "es": "Un **juego** tiene jugadores, opciones posibles (estrategias) y pagos para cada combinación de opciones. Un **equilibrio de Nash** es una combinación en la que ningún jugador puede mejorar cambiando solo su propia elección.",
-        "fr": "Un **jeu** a des joueurs, des choix possibles (stratégies) et des gains pour chaque combinaison de choix. Un **équilibre de Nash** est une combinaison où aucun joueur ne peut faire mieux en changeant seulement son propre choix."
+        "en": "A **game** has players, choices that each player can make (called strategies), and a result for each player that depends on what everyone chose. A **Nash equilibrium** is a situation where nobody can do better by changing only their own choice. So everybody stays there, even if another result would be better for all of them.",
+        "ar": "**اللعبة** فيها لاعبون، واختيارات يستطيع كل لاعب أن يختار منها (تسمّى استراتيجيات)، ونتيجة لكل لاعب تعتمد على ما اختاره الجميع. و**توازن ناش** هو موقف لا يستطيع فيه أحد أن يحسّن نتيجته إذا غيّر اختياره وحده. فيبقى الجميع فيه، حتى لو كانت هناك نتيجة أخرى أفضل لهم كلهم.",
+        "es": "Un **juego** tiene jugadores, opciones entre las que cada uno elige (llamadas estrategias) y un resultado para cada uno que depende de lo que eligieron todos. Un **equilibrio de Nash** es una situación en la que nadie puede mejorar cambiando solo su propia elección. Por eso todos se quedan ahí, aunque otro resultado fuera mejor para todos.",
+        "fr": "Un **jeu** a des joueurs, des choix possibles pour chacun (appelés stratégies) et un résultat pour chaque joueur, qui dépend du choix de tous. Un **équilibre de Nash** est une situation où personne ne peut faire mieux en changeant seulement son propre choix. Tout le monde y reste donc, même si un autre résultat serait meilleur pour tous."
       }
     },
     {
       "t": "why",
       "text": {
-        "en": "In a one-off game, \"both cut\" is the equilibrium: neither shop gains by changing alone. But shops meet every day. In a **repeated** game, a strategy like \"tit for tat\" (start fair, then copy what the other did last time) rewards cooperation and punishes betrayal. In famous computer tournaments run by Robert Axelrod around 1980, this simple strategy did remarkably well.",
-        "ar": "في اللعبة التي تُلعب مرة واحدة يكون «كلاهما يخفّض» هو التوازن: لا يربح أي متجر بتغيير اختياره وحده. لكن المتجرين يلتقيان كل يوم. وفي اللعبة **المتكررة** تكافئ استراتيجية مثل «واحدة بواحدة» (ابدأ بعدل، ثم قلّد ما فعله الآخر في المرة السابقة) التعاونَ وتعاقب الخيانة. وفي بطولات حاسوبية شهيرة نظّمها روبرت أكسلرود نحو عام ١٩٨٠ أبلت هذه الاستراتيجية البسيطة بلاءً حسناً لافتاً.",
-        "es": "En un juego que se juega una sola vez, «ambas bajan» es el equilibrio: ninguna tienda gana si cambia sola. Pero las tiendas se encuentran todos los días. En un juego **repetido**, una estrategia como «ojo por ojo» (empieza cooperando y luego copia lo que hizo el otro la última vez) recompensa la cooperación y castiga la traición. En los famosos torneos por computadora que organizó Robert Axelrod hacia 1980, esta estrategia sencilla obtuvo resultados notables.",
-        "fr": "Dans un jeu joué une seule fois, « toutes deux baissent » est l’équilibre : aucune boutique ne gagne à changer seule. Mais les boutiques se retrouvent chaque jour. Dans un jeu **répété**, une stratégie comme « donnant-donnant » (commencer loyalement, puis copier ce que l’autre a fait la fois précédente) récompense la coopération et punit la trahison. Dans de célèbres tournois informatiques organisés par Robert Axelrod vers 1980, cette stratégie simple obtint des résultats remarquables."
+        "en": "If the stores meet only once, both will cut: neither gains by being the only one to keep its price. But real stores meet every day, and each remembers what the other did yesterday. A simple plan is **tit for tat**: start by playing fair, then do whatever the other did last time. It rewards fairness and answers a cut with a cut, so cheating stops paying. Around 1980 Robert Axelrod let computer programs play this game against each other many times, and this simple plan did surprisingly well.",
+        "ar": "لو التقى المتجران مرة واحدة فقط لخفّض كلاهما، فلا أحد يربح إذا أبقى سعره وحده. لكن المتاجر الحقيقية تلتقي كل يوم، ويتذكر كل منها ماذا فعل الآخر أمس. وهناك خطة بسيطة اسمها **واحدة بواحدة**: ابدأ بالعدل، ثم افعل ما فعله الآخر في المرة السابقة. هذه الخطة تكافئ العدل وترد على التخفيض بتخفيض، فلا يعود الغش مربحاً. ونحو عام ١٩٨٠ جعل روبرت أكسلرود برامج حاسوبية تلعب هذه اللعبة بعضها ضد بعض مرات كثيرة، فكانت نتيجة هذه الخطة البسيطة جيدة على نحو مفاجئ.",
+        "es": "Si las tiendas se enfrentan una sola vez, las dos bajan el precio: ninguna gana siendo la única que lo mantiene. Pero las tiendas reales se encuentran cada día y cada una recuerda lo que hizo la otra ayer. Un plan sencillo es **ojo por ojo**: empieza jugando limpio y luego haz lo que hizo la otra la última vez. Premia el juego limpio y responde a una bajada con otra, así que hacer trampa deja de compensar. Hacia 1980 Robert Axelrod hizo que programas de computadora jugaran entre sí muchas veces, y este plan sencillo dio resultados sorprendentemente buenos.",
+        "fr": "Si les magasins ne se rencontrent qu’une fois, les deux baissent leur prix : aucun ne gagne à être le seul à le garder. Mais les vrais magasins se rencontrent chaque jour, et chacun se souvient de ce que l’autre a fait hier. Un plan simple est **donnant-donnant** : commencez par jouer honnêtement, puis faites ce que l’autre a fait la dernière fois. Il récompense l’honnêteté et répond à une baisse par une baisse, si bien que tricher ne rapporte plus. Vers 1980, Robert Axelrod a fait jouer des programmes les uns contre les autres de nombreuses fois, et ce plan simple a étonnamment bien réussi."
       }
     },
     {
@@ -477,22 +477,22 @@
       "t": "summary",
       "items": [
         {
-          "en": "A game: players, choices and payoffs.",
-          "ar": "اللعبة: لاعبون واختيارات وعوائد.",
-          "es": "Un juego: jugadores, opciones y pagos.",
-          "fr": "Un jeu : des joueurs, des choix et des gains."
+          "en": "A game has players, choices and a result for each player.",
+          "ar": "في اللعبة لاعبون واختيارات ونتيجة لكل لاعب.",
+          "es": "Un juego tiene jugadores, opciones y un resultado para cada uno.",
+          "fr": "Un jeu a des joueurs, des choix et un résultat pour chacun."
         },
         {
-          "en": "In the prisoner's dilemma, individual logic leads both players to a worse result.",
-          "ar": "في معضلة السجين يقود المنطق الفردي اللاعبين معاً إلى نتيجة أسوأ.",
-          "es": "En el dilema del prisionero, la lógica individual lleva a ambos jugadores a un resultado peor.",
-          "fr": "Dans le dilemme du prisonnier, la logique individuelle conduit les deux joueurs à un moins bon résultat."
+          "en": "In the prisoner's dilemma each player does what is best for themselves, and both end up worse off.",
+          "ar": "في معضلة السجين يفعل كل لاعب ما هو أفضل له وحده، فتكون النتيجة أسوأ للاثنين.",
+          "es": "En el dilema del prisionero cada uno hace lo mejor para sí mismo y los dos acaban peor.",
+          "fr": "Dans le dilemme du prisonnier, chacun fait ce qui est le mieux pour lui, et les deux finissent moins bien."
         },
         {
-          "en": "Repetition can make cooperation the winning strategy.",
-          "ar": "التكرار قد يجعل التعاون هو الاستراتيجية الرابحة.",
-          "es": "La repetición puede hacer que cooperar sea la estrategia ganadora.",
-          "fr": "La répétition peut faire de la coopération la stratégie gagnante."
+          "en": "When the same players meet again and again, working together can be the best plan.",
+          "ar": "عندما يلتقي اللاعبون أنفسهم مرة بعد مرة قد يكون التعاون أفضل خطة.",
+          "es": "Cuando los mismos jugadores se encuentran una y otra vez, cooperar puede ser el mejor plan.",
+          "fr": "Quand les mêmes joueurs se retrouvent encore et encore, coopérer peut être le meilleur plan."
         }
       ]
     }

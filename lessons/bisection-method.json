@@ -24,22 +24,22 @@
   },
   "objectives": [
     {
-      "en": "Use a sign change to know a root lies in an interval.",
-      "ar": "استخدام تغيّر الإشارة لمعرفة أن جذراً يقع في فترة.",
-      "es": "Usar un cambio de signo para saber que hay una raíz en un intervalo.",
-      "fr": "Utiliser un changement de signe pour savoir qu’une racine se trouve dans un intervalle."
+      "en": "Use a change of sign to know that the graph crosses zero between two points.",
+      "ar": "استخدام تغيّر الإشارة لمعرفة أن المنحنى يقطع الصفر بين نقطتين.",
+      "es": "Usar un cambio de signo para saber que la gráfica cruza el cero entre dos puntos.",
+      "fr": "Utiliser un changement de signe pour savoir que la courbe croise zéro entre deux points."
     },
     {
-      "en": "Carry out bisection steps and track the shrinking interval.",
-      "ar": "تنفيذ خطوات التنصيف وتتبّع الفترة المتقلصة.",
-      "es": "Realizar pasos de bisección y seguir el intervalo que se reduce.",
-      "fr": "Effectuer des étapes de dichotomie et suivre l’intervalle qui rétrécit."
+      "en": "Do the halving steps and keep track of where you are searching.",
+      "ar": "تنفيذ خطوات التنصيف ومتابعة المكان الذي نبحث فيه.",
+      "es": "Hacer los pasos de dividir a la mitad y saber en cada momento dónde estás buscando.",
+      "fr": "Effectuer les partages en deux et suivre la zone de recherche."
     },
     {
-      "en": "Predict how many steps give a required accuracy.",
-      "ar": "توقّع عدد الخطوات التي تعطي الدقة المطلوبة.",
-      "es": "Predecir cuántos pasos dan la precisión deseada.",
-      "fr": "Prévoir combien d’étapes donnent une précision voulue."
+      "en": "Work out how many steps are needed to be accurate enough.",
+      "ar": "معرفة عدد الخطوات اللازمة لنصل إلى الدقة التي نريدها.",
+      "es": "Calcular cuántos pasos hacen falta para tener la precisión que quieres.",
+      "fr": "Calculer combien d’étapes il faut pour être assez précis."
     }
   ],
   "blocks": [
@@ -164,19 +164,19 @@
     {
       "t": "key",
       "text": {
-        "en": "Sign change on [a, b] → a root inside. Halve, keep the half with the sign change, repeat.",
-        "ar": "تغيّر الإشارة على [a, b] ← جذر بينهما. نصّف، واحتفظ بالنصف الذي تتغير فيه الإشارة، وكرّر.",
-        "es": "Cambio de signo en [a, b] → hay una raíz dentro. Parte por la mitad, quédate con la mitad donde cambia el signo y repite.",
-        "fr": "Changement de signe sur [a, b] → une racine à l’intérieur. Divisez par deux, gardez la moitié où le signe change, recommencez."
+        "en": "If the graph is below zero at one end and above zero at the other, it crosses zero in between. Halve, keep the half where the sign changes, and repeat.",
+        "ar": "إذا كان المنحنى تحت الصفر عند طرف وفوقه عند الطرف الآخر فإنه يقطع الصفر بينهما. نصّف، واحتفظ بالنصف الذي تتغير فيه الإشارة، وكرّر.",
+        "es": "Si la gráfica está por debajo de cero en un extremo y por encima en el otro, cruza el cero entre ellos. Divide a la mitad, quédate con la mitad donde cambia el signo y repite.",
+        "fr": "Si la courbe est sous zéro à un bout et au-dessus à l’autre, elle croise zéro entre les deux. Coupez en deux, gardez la moitié où le signe change et recommencez."
       }
     },
     {
       "t": "def",
       "text": {
-        "en": "If $f$ is continuous and $f(a)$, $f(b)$ have opposite signs, compute $m = [[a + b|2]]$. If $f(a)$ and $f(m)$ have opposite signs, the new interval is $[a, m]$; otherwise it is $[m, b]$. After $n$ steps the interval has width $[[b − a|2^n]]$.",
-        "ar": "إذا كانت $f$ متصلة وكان $f(a)$ و $f(b)$ مختلفتين في الإشارة، احسب $m = [[a + b|2]]$. فإذا اختلفت إشارتا $f(a)$ و $f(m)$ تكون الفترة الجديدة $[a, m]$، وإلا فهي $[m, b]$. وبعد $n$ خطوة يصبح عرض الفترة $[[b − a|2^n]]$.",
-        "es": "Si $f$ es continua y $f(a)$, $f(b)$ tienen signos opuestos, calcula $m = [[a + b|2]]$. Si $f(a)$ y $f(m)$ tienen signos opuestos, el nuevo intervalo es $[a, m]$; si no, es $[m, b]$. Después de $n$ pasos, el intervalo tiene longitud $[[b − a|2^n]]$.",
-        "fr": "Si $f$ est continue et si $f(a)$ et $f(b)$ sont de signes contraires, calculez $m = [[a + b|2]]$. Si $f(a)$ et $f(m)$ sont de signes contraires, le nouvel intervalle est $[a, m]$ ; sinon, c’est $[m, b]$. Après $n$ étapes, l’intervalle a pour largeur $[[b − a|2^n]]$."
+        "en": "Take a function $f$ whose graph has no gaps, and two numbers $a$ and $b$ where $f(a)$ and $f(b)$ have opposite signs. Find the middle, $m = [[a + b|2]]$. If $f(m) = 0$, you have the answer. If $f(a)$ and $f(m)$ have opposite signs, keep the part from $a$ to $m$; if not, keep the part from $m$ to $b$. After $n$ steps the part you are searching has width $[[b − a|2^n]]$.",
+        "ar": "خذ دالة $f$ ليس في منحناها انقطاع، وعددين $a$ و$b$ تكون عندهما إشارتا $f(a)$ و$f(b)$ مختلفتين. احسب المنتصف $m = [[a + b|2]]$. إذا كان $f(m) = 0$ فقد وجدت الجواب. وإذا اختلفت إشارتا $f(a)$ و$f(m)$ فاحتفظ بالجزء من $a$ إلى $m$، وإلا فاحتفظ بالجزء من $m$ إلى $b$. وبعد $n$ خطوة يصبح عرض الجزء الذي تبحث فيه $[[b − a|2^n]]$.",
+        "es": "Toma una función $f$ cuya gráfica no tiene cortes y dos números $a$ y $b$ en los que $f(a)$ y $f(b)$ tienen signos contrarios. Calcula el punto medio, $m = [[a + b|2]]$. Si $f(m) = 0$, ya tienes la respuesta. Si $f(a)$ y $f(m)$ tienen signos contrarios, quédate con la parte de $a$ a $m$; si no, con la de $m$ a $b$. Tras $n$ pasos, la parte donde buscas tiene ancho $[[b − a|2^n]]$.",
+        "fr": "Prenez une fonction $f$ dont la courbe n’a pas de coupure, et deux nombres $a$ et $b$ où $f(a)$ et $f(b)$ sont de signes contraires. Calculez le milieu, $m = [[a + b|2]]$. Si $f(m) = 0$, vous avez la réponse. Si $f(a)$ et $f(m)$ sont de signes contraires, gardez la partie de $a$ à $m$ ; sinon, gardez celle de $m$ à $b$. Après $n$ étapes, la zone de recherche a pour largeur $[[b − a|2^n]]$."
       }
     },
     {
@@ -233,10 +233,10 @@
     {
       "t": "why",
       "text": {
-        "en": "This is guaranteed by the **intermediate value theorem**: a continuous function cannot jump from negative to positive without passing through zero. Each step keeps a sign change, so the root is always trapped, and the trap shrinks by half every time. Slow, but it never fails.",
-        "ar": "هذا مضمون بـ**مبرهنة القيمة الوسطى**: الدالة المتصلة لا يمكن أن تقفز من سالب إلى موجب دون أن تمر بالصفر. كل خطوة تحافظ على تغيّر الإشارة، فيبقى الجذر محاصراً دائماً، والمصيدة تصغر إلى النصف في كل مرة. بطيئة لكنها لا تفشل أبداً.",
-        "es": "Lo garantiza el **teorema del valor intermedio**: una función continua no puede saltar de negativa a positiva sin pasar por cero. Cada paso conserva un cambio de signo, así que la raíz siempre está atrapada, y la trampa se reduce a la mitad cada vez. Es lento, pero nunca falla.",
-        "fr": "C’est garanti par le **théorème des valeurs intermédiaires** : une fonction continue ne peut pas passer du négatif au positif sans s’annuler. Chaque étape conserve un changement de signe ; la racine est donc toujours piégée, et le piège rétrécit de moitié à chaque fois. C’est lent, mais cela n’échoue jamais."
+        "en": "Draw a line from below the axis to above it without lifting your pen. You cannot do it without crossing the axis. That is the whole idea, and it is called the **intermediate value theorem**. At every step we keep the half where one end is below and the other is above, so the crossing is always inside. The method is not the fastest, but for a graph with no gaps it always works.",
+        "ar": "ارسم خطاً من تحت المحور إلى فوقه دون أن ترفع القلم. لا يمكنك ذلك دون أن تقطع المحور. هذه هي الفكرة كلها، واسمها **مبرهنة القيمة الوسطى**. وفي كل خطوة نحتفظ بالنصف الذي أحد طرفيه تحت المحور والآخر فوقه، فتبقى نقطة القطع داخله دائماً. هذه الطريقة ليست الأسرع، لكنها تنجح دائماً ما دام المنحنى بلا انقطاع.",
+        "es": "Dibuja una línea desde debajo del eje hasta arriba sin levantar el lápiz. No puedes hacerlo sin cruzar el eje. Esa es toda la idea, y se llama **teorema del valor intermedio**. En cada paso nos quedamos con la mitad que tiene un extremo debajo y otro arriba, así que el cruce siempre está dentro. El método no es el más rápido, pero siempre funciona si la gráfica no tiene cortes.",
+        "fr": "Tracez une ligne d’en dessous de l’axe à au-dessus sans lever le crayon. Impossible de le faire sans croiser l’axe. Voilà toute l’idée ; elle s’appelle le **théorème des valeurs intermédiaires**. À chaque étape, on garde la moitié dont un bout est en dessous et l’autre au-dessus, donc le croisement est toujours dedans. La méthode n’est pas la plus rapide, mais elle marche toujours si la courbe n’a pas de coupure."
       }
     },
     {
@@ -391,22 +391,22 @@
       "t": "summary",
       "items": [
         {
-          "en": "A sign change on a continuous graph traps a root.",
-          "ar": "تغيّر الإشارة على منحنى متصل يحاصر جذراً.",
-          "es": "Un cambio de signo en una gráfica continua atrapa una raíz.",
-          "fr": "Un changement de signe sur une courbe continue piège une racine."
+          "en": "If a graph with no gaps changes sign between two points, it crosses zero between them.",
+          "ar": "إذا تغيّرت إشارة منحنى بلا انقطاع بين نقطتين فإنه يقطع الصفر بينهما.",
+          "es": "Si una gráfica sin cortes cambia de signo entre dos puntos, cruza el cero entre ellos.",
+          "fr": "Si une courbe sans coupure change de signe entre deux points, elle croise zéro entre les deux."
         },
         {
-          "en": "Each step halves the interval: width $[[b − a|2^n]]$.",
-          "ar": "كل خطوة تنصّف الفترة: العرض $[[b − a|2^n]]$.",
-          "es": "Cada paso reduce el intervalo a la mitad: longitud $[[b − a|2^n]]$.",
-          "fr": "Chaque étape divise l’intervalle par deux : largeur $[[b − a|2^n]]$."
+          "en": "Each step halves the part you search. After $n$ steps its width is $[[b − a|2^n]]$.",
+          "ar": "كل خطوة تنصّف الجزء الذي تبحث فيه. وبعد $n$ خطوة يصبح عرضه $[[b − a|2^n]]$.",
+          "es": "Cada paso reduce a la mitad la parte donde buscas. Tras $n$ pasos su ancho es $[[b − a|2^n]]$.",
+          "fr": "Chaque étape divise par deux la zone de recherche. Après $n$ étapes, sa largeur est $[[b − a|2^n]]$."
         },
         {
-          "en": "Reliable but slow: about 3.3 steps per extra decimal digit.",
-          "ar": "موثوقة لكنها بطيئة: نحو ٣٫٣ خطوات لكل منزلة عشرية إضافية.",
-          "es": "Fiable pero lento: unos 3.3 pasos por cada cifra decimal adicional.",
-          "fr": "Fiable mais lente : environ 3.3 étapes par décimale supplémentaire."
+          "en": "It always works but it is slow: you need about 3.3 steps for each extra correct decimal place.",
+          "ar": "تنجح دائماً لكنها بطيئة: تحتاج إلى نحو ٣٫٣ خطوات لكل منزلة عشرية صحيحة إضافية.",
+          "es": "Siempre funciona, pero es lento: hacen falta unos 3.3 pasos por cada decimal correcto más.",
+          "fr": "Elle marche toujours, mais elle est lente : il faut environ 3.3 étapes pour chaque décimale exacte de plus."
         }
       ]
     }
@@ -444,10 +444,10 @@
     }
   ],
   "definition": {
-    "en": "The bisection method finds where an unbroken curve crosses zero. Start with an interval where the function is negative at one end and positive at the other. Cut it in half, keep the half where the sign changes, and repeat. If the middle gives exactly zero, you are done.",
-    "ar": "طريقة التنصيف تجد أين يقطع منحنى متصل الصفر. ابدأ بفترة تكون الدالة سالبة عند أحد طرفيها وموجبة عند الآخر. نصّفها، واحتفظ بالنصف الذي تتغير فيه الإشارة، ثم كرّر. وإذا أعطى المنتصف صفراً تماماً فقد وجدت الجذر.",
-    "es": "El método de bisección halla dónde una curva sin cortes cruza el cero. Empieza con un intervalo en el que la función sea negativa en un extremo y positiva en el otro. Divídelo por la mitad, quédate con la mitad donde cambia el signo y repite. Si el punto medio da exactamente cero, ya terminaste.",
-    "fr": "La méthode de dichotomie trouve où une courbe continue passe par zéro. Partez d’un intervalle où la fonction est négative à un bout et positive à l’autre. Coupez-le en deux, gardez la moitié où le signe change et recommencez. Si le milieu donne exactement zéro, c’est fini."
+    "en": "The bisection method finds where a graph crosses zero. Start with two points, one where the graph is below zero and one where it is above. If the graph has no gaps, it must cross zero somewhere between them. Check the middle, keep the half where the crossing is, and repeat. Each time the space you have to search is half as big.",
+    "ar": "طريقة التنصيف تجد أين يقطع المنحنى الصفر. ابدأ بنقطتين: يكون المنحنى تحت الصفر عند إحداهما وفوقه عند الأخرى. فإذا لم يكن في المنحنى انقطاع فلا بد أن يقطع الصفر في مكان ما بينهما. افحص المنتصف، واحتفظ بالنصف الذي فيه نقطة القطع، ثم كرّر. وفي كل مرة يصغر المكان الذي تبحث فيه إلى النصف.",
+    "es": "El método de bisección halla dónde cruza el cero una gráfica. Empieza con dos puntos: en uno la gráfica está por debajo de cero y en el otro por encima. Si la gráfica no tiene cortes, debe cruzar el cero en algún lugar entre ellos. Mira el punto medio, quédate con la mitad donde está el cruce y repite. Cada vez, el espacio donde buscas se reduce a la mitad.",
+    "fr": "La méthode de dichotomie trouve où une courbe coupe zéro. Partez de deux points : la courbe est sous zéro à l’un et au-dessus à l’autre. Si la courbe n’a pas de coupure, elle doit croiser zéro quelque part entre les deux. Regardez le milieu, gardez la moitié où se trouve le croisement et recommencez. À chaque fois, la zone de recherche est deux fois plus petite."
   },
   "definitionNote": {
     "en": "The green bars show the interval after each step. It halves each time and always contains the red point, the root.",

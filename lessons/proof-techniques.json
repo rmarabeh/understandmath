@@ -23,22 +23,22 @@
   },
   "objectives": [
     {
-      "en": "Understand why examples are not proofs.",
-      "ar": "فهم لماذا لا تُعد الأمثلة براهين.",
-      "es": "Entender por qué los ejemplos no son demostraciones.",
-      "fr": "Comprendre pourquoi des exemples ne sont pas des preuves."
+      "en": "See why a few examples are not enough to be sure.",
+      "ar": "فهم لماذا لا تكفي بضعة أمثلة لكي نتأكد.",
+      "es": "Ver por qué unos pocos ejemplos no bastan para estar seguro.",
+      "fr": "Voir pourquoi quelques exemples ne suffisent pas pour être sûr."
     },
     {
-      "en": "Use direct proof, proof by contradiction and induction.",
-      "ar": "استخدام البرهان المباشر والبرهان بالتناقض والاستقراء الرياضي.",
-      "es": "Usar la demostración directa, la demostración por contradicción y la inducción.",
-      "fr": "Utiliser la preuve directe, la preuve par l’absurde et la récurrence."
+      "en": "Know three ways to show that something is always true.",
+      "ar": "معرفة ثلاث طرق نبيّن بها أن شيئاً ما صحيح دائماً.",
+      "es": "Conocer tres formas de mostrar que algo se cumple siempre.",
+      "fr": "Connaître trois façons de montrer qu’une chose est toujours vraie."
     },
     {
-      "en": "Disprove a claim with a counterexample.",
-      "ar": "دحض ادعاء بمثال مضاد.",
-      "es": "Refutar una afirmación con un contraejemplo.",
-      "fr": "Réfuter une affirmation par un contre-exemple."
+      "en": "Show that a claim is false with a single example that breaks it.",
+      "ar": "بيان أن الادعاء خاطئ بمثال واحد يكسره.",
+      "es": "Mostrar que una afirmación es falsa con un solo ejemplo que la rompe.",
+      "fr": "Montrer qu’une affirmation est fausse avec un seul exemple qui la contredit."
     }
   ],
   "blocks": [
@@ -242,10 +242,10 @@
     {
       "t": "def",
       "text": {
-        "en": "**Direct proof**: start from known facts and reason step by step to the conclusion. **Contradiction**: assume the statement is false and derive something impossible. **Induction**: prove it for $n = 1$, then show that if it holds for $n$ it holds for $n + 1$. **Counterexample**: one case where a claim fails disproves it.",
-        "ar": "**البرهان المباشر**: ننطلق من حقائق معروفة ونستدل خطوة خطوة حتى النتيجة. **البرهان بالتناقض**: نفترض أن العبارة خاطئة ونصل إلى أمر مستحيل. **الاستقراء الرياضي**: نبرهن الحالة $n = 1$، ثم نبيّن أنها إذا صحت لـ $n$ صحت لـ $n + 1$. **المثال المضاد**: حالة واحدة يفشل فيها الادعاء تكفي لدحضه.",
-        "es": "**Demostración directa**: parte de hechos conocidos y razona paso a paso hasta la conclusión. **Contradicción**: supón que el enunciado es falso y deduce algo imposible. **Inducción**: demuéstralo para $n = 1$ y luego muestra que, si se cumple para $n$, se cumple para $n + 1$. **Contraejemplo**: un solo caso en que falla una afirmación la refuta.",
-        "fr": "**Preuve directe** : partir de faits connus et raisonner pas à pas jusqu’à la conclusion. **Par l’absurde** : supposer l’énoncé faux et en déduire une impossibilité. **Récurrence** : le démontrer pour $n = 1$, puis montrer que s’il est vrai pour $n$, il l’est pour $n + 1$. **Contre-exemple** : un seul cas où une affirmation échoue la réfute."
+        "en": "There are three main ways to show that something is always true. **Direct proof**: start from facts you know and go step by step to the result. **Contradiction**: suppose the claim is false and show that this leads to something impossible. **Induction**: show that it is true for the first number, then show that whenever it is true for one number it is also true for the next. To show that a claim is false, one **counterexample** is enough: a single case where it fails.",
+        "ar": "توجد ثلاث طرق رئيسية لنبيّن أن شيئاً ما صحيح دائماً. **البرهان المباشر**: نبدأ من حقائق نعرفها ونسير خطوة خطوة حتى النتيجة. **التناقض**: نفترض أن الادعاء خاطئ ونبيّن أن هذا يؤدي إلى أمر مستحيل. **الاستقراء**: نبيّن أنه صحيح للعدد الأول، ثم نبيّن أنه كلما صح لعدد صح للعدد الذي بعده. أما لنبيّن أن ادعاءً خاطئ فيكفي **مثال مضاد** واحد، أي حالة واحدة لا يصح فيها.",
+        "es": "Hay tres formas principales de mostrar que algo se cumple siempre. **Demostración directa**: parte de hechos que conoces y ve paso a paso hasta el resultado. **Contradicción**: supón que la afirmación es falsa y muestra que eso lleva a algo imposible. **Inducción**: muestra que se cumple para el primer número, y luego que siempre que se cumple para un número también se cumple para el siguiente. Para mostrar que algo es falso basta un **contraejemplo**: un solo caso en el que falla.",
+        "fr": "Il y a trois façons principales de montrer qu’une chose est toujours vraie. **Démonstration directe** : partez de faits connus et avancez pas à pas jusqu’au résultat. **Par l’absurde** : supposez que l’affirmation est fausse et montrez que cela mène à quelque chose d’impossible. **Récurrence** : montrez qu’elle est vraie pour le premier nombre, puis que chaque fois qu’elle est vraie pour un nombre, elle l’est aussi pour le suivant. Pour montrer qu’une affirmation est fausse, un seul **contre-exemple** suffit : un cas où elle échoue."
       }
     },
     {
@@ -324,10 +324,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Mathematics needs certainty that no number of examples can give. A proof connects the claim to facts we already accept by steps that cannot fail. Once proved, a theorem stays true forever: Euclid's theorems are as valid today as 2300 years ago.",
-        "ar": "الرياضيات تحتاج إلى يقين لا تمنحه أي كمية من الأمثلة. والبرهان يربط الادعاء بحقائق نقبلها مسبقاً بخطوات لا يمكن أن تخطئ. وبمجرد برهانها تبقى المبرهنة صحيحة إلى الأبد: فمبرهنات إقليدس صالحة اليوم كما كانت قبل ٢٣٠٠ عام.",
-        "es": "Las matemáticas necesitan una certeza que ningún número de ejemplos puede dar. Una demostración conecta la afirmación con hechos que ya aceptamos mediante pasos que no pueden fallar. Una vez demostrado, un teorema es cierto para siempre: los teoremas de Euclides son tan válidos hoy como hace 2300 años.",
-        "fr": "Les mathématiques demandent une certitude qu’aucun nombre d’exemples ne peut donner. Une preuve relie l’affirmation à des faits déjà admis, par des étapes qui ne peuvent pas échouer. Une fois démontré, un théorème reste vrai pour toujours : ceux d’Euclide sont aussi valables aujourd’hui qu’il y a 2300 ans."
+        "en": "Examples can never cover every case, because there are always more numbers to try. A pattern can work a thousand times and then fail. When we have a reason that covers every case, we can stop checking, and the result stays true for ever. What Euclid explained about 2300 years ago is still true today.",
+        "ar": "الأمثلة لا يمكن أن تغطي كل الحالات، فهناك دائماً أعداد أخرى لم نجرّبها. وقد ينجح نمط ألف مرة ثم يفشل. أما إذا كان لدينا سبب يشمل كل الحالات فلا نحتاج إلى مزيد من التجريب، وتبقى النتيجة صحيحة إلى الأبد. فما شرحه إقليدس قبل نحو ٢٣٠٠ عام ما زال صحيحاً اليوم.",
+        "es": "Los ejemplos nunca cubren todos los casos, porque siempre quedan números por probar. Un patrón puede funcionar mil veces y luego fallar. Cuando tenemos una razón que vale para todos los casos, ya no hace falta seguir probando, y el resultado es cierto para siempre. Lo que Euclides explicó hace unos 2300 años sigue siendo cierto hoy.",
+        "fr": "Les exemples ne couvrent jamais tous les cas, car il reste toujours des nombres à essayer. Une régularité peut marcher mille fois puis échouer. Quand on a une raison valable pour tous les cas, on peut arrêter de vérifier, et le résultat reste vrai pour toujours. Ce qu’Euclide a expliqué il y a environ 2300 ans est encore vrai aujourd’hui."
       }
     },
     {
@@ -458,22 +458,22 @@
       "t": "summary",
       "items": [
         {
-          "en": "Examples suggest; proofs guarantee.",
-          "ar": "الأمثلة توحي، والبراهين تضمن.",
-          "es": "Los ejemplos sugieren; las demostraciones garantizan.",
-          "fr": "Les exemples suggèrent ; les preuves garantissent."
+          "en": "Examples can suggest that something is true, but they cannot make us sure of it.",
+          "ar": "الأمثلة قد توحي بأن شيئاً ما صحيح، لكنها لا تكفي لنتأكد منه.",
+          "es": "Los ejemplos pueden sugerir que algo es cierto, pero no bastan para estar seguros.",
+          "fr": "Les exemples peuvent suggérer qu’une chose est vraie, mais ils ne suffisent pas pour en être sûr."
         },
         {
-          "en": "Direct, contradiction and induction are the main methods.",
-          "ar": "المباشر والتناقض والاستقراء هي الطرق الرئيسية.",
-          "es": "Los métodos principales son la demostración directa, la contradicción y la inducción.",
-          "fr": "La preuve directe, l’absurde et la récurrence sont les principales méthodes."
+          "en": "Three ways to be sure: go directly from known facts, suppose the opposite and find something impossible, or go from each number to the next.",
+          "ar": "ثلاث طرق لنتأكد: أن ننطلق مباشرة من حقائق معروفة، أو أن نفترض العكس فنصل إلى أمر مستحيل، أو أن ننتقل من كل عدد إلى العدد الذي بعده.",
+          "es": "Tres formas de estar seguro: ir directamente desde hechos conocidos, suponer lo contrario y llegar a algo imposible, o pasar de cada número al siguiente.",
+          "fr": "Trois façons d’être sûr : partir directement de faits connus, supposer le contraire et arriver à une impossibilité, ou passer de chaque nombre au suivant."
         },
         {
-          "en": "One counterexample disproves a general claim.",
-          "ar": "مثال مضاد واحد يدحض ادعاءً عاماً.",
-          "es": "Un contraejemplo refuta una afirmación general.",
-          "fr": "Un seul contre-exemple réfute une affirmation générale."
+          "en": "One example that fails is enough to show that a general claim is false.",
+          "ar": "مثال واحد لا يصح فيه الادعاء العام يكفي لبيان أنه خاطئ.",
+          "es": "Un solo ejemplo que falla basta para mostrar que una afirmación general es falsa.",
+          "fr": "Un seul exemple qui échoue suffit à montrer qu’une affirmation générale est fausse."
         }
       ]
     }
@@ -511,10 +511,10 @@
     }
   ],
   "definition": {
-    "en": "A proof is a chain of steps that shows why a statement must be true. Each step uses a fact we already accept.",
-    "ar": "البرهان سلسلة خطوات تبيّن لماذا يجب أن تكون العبارة صحيحة. وتعتمد كل خطوة على حقيقة نقبلها من قبل.",
-    "es": "Una demostración es una cadena de pasos que muestra por qué un enunciado tiene que ser cierto. Cada paso usa un hecho ya aceptado.",
-    "fr": "Une preuve est une suite d’étapes qui montre pourquoi un énoncé doit être vrai. Chaque étape s’appuie sur un fait déjà admis."
+    "en": "In mathematics, being sure means giving reasons that work for every case, not only for the examples we tried. A list of reasons like this, where each step follows from the one before it, is called a proof.",
+    "ar": "في الرياضيات، أن نتأكد يعني أن نعطي أسباباً تصلح لكل حالة، لا للأمثلة التي جرّبناها فقط. وسلسلة الأسباب هذه، التي تنتج فيها كل خطوة من التي قبلها، تسمّى برهاناً.",
+    "es": "En matemáticas, estar seguro significa dar razones que valgan para todos los casos, no solo para los ejemplos que probamos. Una lista de razones así, en la que cada paso sale del anterior, se llama demostración.",
+    "fr": "En mathématiques, être sûr, c’est donner des raisons valables pour tous les cas, pas seulement pour les exemples essayés. Une suite de raisons de ce genre, où chaque étape découle de la précédente, s’appelle une démonstration."
   },
   "definitionNote": {
     "en": "Why is even + even always even? An even number splits into pairs. Put two such groups together and everything is still in pairs.",
