@@ -69,44 +69,13 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🔦",
-          "label": {
-            "en": "Beam to the east",
-            "ar": "الشعاع شرقاً",
-            "es": "Haz hacia el este",
-            "fr": "Faisceau vers l’est"
-          },
-          "value": "30°"
-        },
-        {
-          "icon": "🔦",
-          "label": {
-            "en": "Beam to the west",
-            "ar": "الشعاع غرباً",
-            "es": "Haz hacia el oeste",
-            "fr": "Faisceau vers l’ouest"
-          },
-          "value": "150°"
-        },
-        {
-          "icon": "↕",
-          "label": {
-            "en": "Same reference angle",
-            "ar": "الزاوية المرجعية نفسها",
-            "es": "El mismo ángulo de referencia",
-            "fr": "Même angle de référence"
-          },
-          "value": "30°"
-        }
-      ],
+      "kind": "scene",
+      "scene": "lighthouse",
       "caption": {
-        "en": "Beam to the east (30°), Beam to the west (150°), Same reference angle (30°).",
-        "ar": "الشعاع شرقاً (30°)، الشعاع غرباً (150°)، الزاوية المرجعية نفسها (30°).",
-        "es": "Haz hacia el este (30°), Haz hacia el oeste (150°), El mismo ángulo de referencia (30°).",
-        "fr": "Faisceau vers l’est (30°), faisceau vers l’ouest (150°), même angle de référence (30°)."
+        "en": "Both beams make 30° with the horizontal line, so they reach the same height (blue) on the two cliffs.",
+        "ar": "يصنع كل من الشعاعين $30°$ مع الخط الأفقي، فيصلان إلى الارتفاع نفسه (بالأزرق) على الجرفين.",
+        "es": "Los dos haces forman 30° con la línea horizontal, así que llegan a la misma altura (azul) en los dos acantilados.",
+        "fr": "Les deux faisceaux font 30° avec la ligne horizontale : ils atteignent donc la même hauteur (en bleu) sur les deux falaises."
       }
     },
     {

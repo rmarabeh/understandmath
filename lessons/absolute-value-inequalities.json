@@ -70,44 +70,13 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🔩",
-          "label": {
-            "en": "Shortest accepted",
-            "ar": "أقصر طول مقبول",
-            "es": "El más corto aceptado",
-            "fr": "Le plus court accepté"
-          },
-          "value": "49.8 mm"
-        },
-        {
-          "icon": "📏",
-          "label": {
-            "en": "Target length",
-            "ar": "الطول المستهدف",
-            "es": "Longitud objetivo",
-            "fr": "Longueur cible"
-          },
-          "value": "50 mm"
-        },
-        {
-          "icon": "🔩",
-          "label": {
-            "en": "Longest accepted",
-            "ar": "أطول طول مقبول",
-            "es": "El más largo aceptado",
-            "fr": "Le plus long accepté"
-          },
-          "value": "50.2 mm"
-        }
-      ],
+      "kind": "scene",
+      "scene": "bolt-gauge",
       "caption": {
-        "en": "Shortest accepted (49.8 mm), Target length (50 mm), Longest accepted (50.2 mm).",
-        "ar": "أقصر طول مقبول (49.8 mm)، الطول المستهدف (50 mm)، أطول طول مقبول (50.2 mm).",
-        "es": "El más corto aceptado (49.8 mm), Longitud objetivo (50 mm), El más largo aceptado (50.2 mm).",
-        "fr": "Le plus court accepté (49.8 mm), longueur cible (50 mm), le plus long accepté (50.2 mm)."
+        "en": "A bolt passes if its end stops inside the green zone. The zone is drawn much wider than it really is.",
+        "ar": "يُقبل المسمار إذا وقعت نهايته داخل المنطقة الخضراء. رُسمت المنطقة أعرض بكثير من حقيقتها.",
+        "es": "Un tornillo se acepta si su extremo queda en la zona verde. La zona está dibujada mucho más ancha de lo real.",
+        "fr": "Un boulon est accepté si son extrémité tombe dans la zone verte. La zone est dessinée bien plus large qu’en réalité."
       }
     },
     {

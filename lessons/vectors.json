@@ -69,81 +69,8 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "✈️",
-          "label": {
-            "en": "Plane flies north",
-            "ar": "الطائرة تتجه شمالاً",
-            "es": "El avión vuela al norte",
-            "fr": "L’avion vole vers le nord"
-          },
-          "value": "300 km/h"
-        },
-        {
-          "icon": "💨",
-          "label": {
-            "en": "Wind blows east",
-            "ar": "الريح تهب شرقاً",
-            "es": "El viento sopla al este",
-            "fr": "Le vent souffle vers l’est"
-          },
-          "value": "40 km/h"
-        },
-        {
-          "icon": "↗",
-          "label": {
-            "en": "Combined motion",
-            "ar": "الحركة الناتجة",
-            "es": "Movimiento combinado",
-            "fr": "Mouvement combiné"
-          },
-          "value": "?"
-        }
-      ],
-      "caption": {
-        "en": "Plane flies north (300 km/h), Wind blows east (40 km/h), Combined motion (?).",
-        "ar": "الطائرة تتجه شمالاً (300 km/h)، الريح تهب شرقاً (40 km/h)، الحركة الناتجة (?).",
-        "es": "El avión vuela al norte (300 km/h), El viento sopla al este (40 km/h), Movimiento combinado (?).",
-        "fr": "L’avion vole vers le nord (300 km/h), le vent souffle vers l’est (40 km/h), mouvement combiné (?)."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "chart",
-      "max": 303,
-      "items": [
-        {
-          "label": {
-            "en": "plane (north)",
-            "ar": "الطائرة (شمالاً)",
-            "es": "avión (norte)",
-            "fr": "avion (nord)"
-          },
-          "value": 300
-        },
-        {
-          "label": {
-            "en": "wind (east)",
-            "ar": "الريح (شرقاً)",
-            "es": "viento (este)",
-            "fr": "vent (est)"
-          },
-          "value": 40
-        },
-        {
-          "label": {
-            "en": "actual speed",
-            "ar": "السرعة الفعلية",
-            "es": "rapidez real",
-            "fr": "vitesse réelle"
-          },
-          "value": 303,
-          "color": "#e11d48",
-          "text": "≈ 303"
-        }
-      ],
+      "kind": "scene",
+      "scene": "plane-and-wind",
       "caption": {
         "en": "Not 340: the two motions are at right angles, so we use Pythagoras.",
         "ar": "ليست ٣٤٠: الحركتان متعامدتان، لذا نستخدم فيثاغورس.",

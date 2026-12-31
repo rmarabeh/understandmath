@@ -67,72 +67,8 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "▧",
-          "label": {
-            "en": "Card sheet",
-            "ar": "ورقة مقوّاة",
-            "es": "Hoja de cartulina",
-            "fr": "Feuille de carton"
-          },
-          "value": "20 × 20 cm"
-        },
-        {
-          "icon": "✂️",
-          "label": {
-            "en": "Cut each corner",
-            "ar": "اقطع الأركان الأربعة",
-            "es": "Corta cada esquina",
-            "fr": "Découper chaque coin"
-          },
-          "value": "x × x"
-        },
-        {
-          "icon": "📦",
-          "label": {
-            "en": "Fold up the sides",
-            "ar": "اطوِ الجوانب",
-            "es": "Dobla los lados",
-            "fr": "Relever les côtés"
-          },
-          "value": "(20 − 2x)² × x"
-        }
-      ],
-      "caption": {
-        "en": "Card sheet (20 × 20 cm), Cut each corner (x × x), Fold up the sides ((20 − 2x)² × x).",
-        "ar": "ورقة مقوّاة (20 × 20 cm)، اقطع الأركان الأربعة (x × x)، اطوِ الجوانب ((20 − 2x)² × x).",
-        "es": "Hoja de cartulina (20 × 20 cm), Corta cada esquina (x × x), Dobla los lados ((20 − 2x)² × x).",
-        "fr": "Feuille de carton (20 × 20 cm), découper chaque coin (x × x), relever les côtés ((20 − 2x)² × x)."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "chart",
-      "max": 600,
-      "items": [
-        {
-          "label": "x = 2",
-          "value": 512
-        },
-        {
-          "label": "x = 3",
-          "value": 588
-        },
-        {
-          "label": "x = 4",
-          "value": 576
-        },
-        {
-          "label": "x = 6",
-          "value": 384
-        },
-        {
-          "label": "x = 8",
-          "value": 128
-        }
-      ],
+      "kind": "scene",
+      "scene": "card-boxes",
       "caption": {
         "en": "Box volume (cm³) for different cuts: it rises, peaks near $x = 3$, then falls.",
         "ar": "حجم الصندوق (سم³) لقطوع مختلفة: يزداد، ويبلغ ذروته قرب $x = 3$، ثم يتناقص.",

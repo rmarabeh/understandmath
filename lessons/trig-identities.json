@@ -67,44 +67,13 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🚗",
-          "label": {
-            "en": "Original direction",
-            "ar": "الاتجاه الأصلي",
-            "es": "Dirección original",
-            "fr": "Direction de départ"
-          },
-          "value": "30°"
-        },
-        {
-          "icon": "↻",
-          "label": {
-            "en": "Turn again",
-            "ar": "استدر مرة أخرى",
-            "es": "Gira otra vez",
-            "fr": "Tourner encore"
-          },
-          "value": "+45°"
-        },
-        {
-          "icon": "🧭",
-          "label": {
-            "en": "New heading",
-            "ar": "الاتجاه الجديد",
-            "es": "Nuevo rumbo",
-            "fr": "Nouveau cap"
-          },
-          "value": "75°"
-        }
-      ],
+      "kind": "scene",
+      "scene": "car-turn",
       "caption": {
-        "en": "Original direction (30°), Turn again (+45°), New heading (75°).",
-        "ar": "الاتجاه الأصلي (30°)، استدر مرة أخرى (+45°)، الاتجاه الجديد (75°).",
-        "es": "Dirección original (30°), Gira otra vez (+45°), Nuevo rumbo (75°).",
-        "fr": "Direction de départ (30°), tourner encore (+45°), nouveau cap (75°)."
+        "en": "The car starts in the 30° direction and turns 45° more, so it now heads at 75°.",
+        "ar": "كانت السيارة باتجاه $30°$ ثم انعطفت $45°$ أخرى، فصار اتجاهها $75°$.",
+        "es": "El coche va en la dirección de 30° y gira 45° más: ahora su rumbo es 75°.",
+        "fr": "La voiture roule dans la direction 30° puis tourne encore de 45° : son cap est maintenant 75°."
       }
     },
     {

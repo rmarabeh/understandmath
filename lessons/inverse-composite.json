@@ -67,40 +67,8 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "flow": true,
-      "panels": [
-        {
-          "icon": "📝",
-          "label": {
-            "en": "Mark out of 10",
-            "ar": "العلامة من ١٠",
-            "es": "Nota sobre 10",
-            "fr": "Note sur 10"
-          },
-          "value": "6"
-        },
-        {
-          "icon": "✂️",
-          "label": {
-            "en": "Make it out of 5",
-            "ar": "نحوّلها إلى ٥",
-            "es": "Pasar a 5",
-            "fr": "Ramener sur 5"
-          },
-          "value": "6 ÷ 2 = 3"
-        },
-        {
-          "icon": "⭐",
-          "label": {
-            "en": "Add the bonus",
-            "ar": "نضيف علامة",
-            "es": "Sumar el extra",
-            "fr": "Point bonus"
-          },
-          "value": "3 + 1 = 4"
-        }
-      ],
+      "kind": "scene",
+      "scene": "marks-to-five",
       "caption": {
         "en": "The 3 from the first step is the start of the second step.",
         "ar": "العدد ٣ هو ناتج الخطوة الأولى وبداية الخطوة الثانية.",
@@ -197,40 +165,8 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "flow": true,
-      "panels": [
-        {
-          "icon": "🧥",
-          "label": {
-            "en": "Price in dollars",
-            "ar": "الثمن بالدولار",
-            "es": "Precio en dólares",
-            "fr": "Prix en dollars"
-          },
-          "value": "50"
-        },
-        {
-          "icon": "💱",
-          "label": {
-            "en": "Change to riyals",
-            "ar": "نحوّله إلى ريال",
-            "es": "Cambiar a riyales",
-            "fr": "En riyals"
-          },
-          "value": "× 3.64 = 182"
-        },
-        {
-          "icon": "🧾",
-          "label": {
-            "en": "Add the tax",
-            "ar": "نضيف الضريبة",
-            "es": "Añadir el impuesto",
-            "fr": "Ajouter la taxe"
-          },
-          "value": "× 1.05 = 191.10"
-        }
-      ],
+      "kind": "scene",
+      "scene": "jacket-price",
       "caption": {
         "en": "First the currency, then the tax.",
         "ar": "العملة أولاً، ثم الضريبة.",

@@ -65,44 +65,13 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🌡️",
-          "label": {
-            "en": "Read at noon daily",
-            "ar": "قِس الحرارة ظهراً كل يوم",
-            "es": "Lectura diaria al mediodía",
-            "fr": "Relevé chaque jour à midi"
-          },
-          "value": ""
-        },
-        {
-          "icon": "📋",
-          "label": {
-            "en": "Month of measurements",
-            "ar": "قياسات شهر",
-            "es": "Un mes de mediciones",
-            "fr": "Un mois de mesures"
-          },
-          "value": "30"
-        },
-        {
-          "icon": "📉",
-          "label": {
-            "en": "Spot the unusual day",
-            "ar": "ابحث عن اليوم غير المعتاد",
-            "es": "Detecta el día inusual",
-            "fr": "Repérer le jour inhabituel"
-          },
-          "value": ""
-        }
-      ],
+      "kind": "scene",
+      "scene": "weather-month",
       "caption": {
-        "en": "Read at noon daily, Month of measurements (30), Spot the unusual day.",
-        "ar": "قِس الحرارة ظهراً كل يوم، قياسات شهر (30)، ابحث عن اليوم غير المعتاد.",
-        "es": "Lectura diaria al mediodía, Un mes de mediciones (30), Detecta el día inusual.",
-        "fr": "Relevé chaque jour à midi, un mois de mesures (30), repérer le jour inhabituel."
+        "en": "One square for each day: the hotter the day, the darker the orange. The unusual cold day is blue.",
+        "ar": "مربع لكل يوم: كلما اشتد الحر صار البرتقالي أغمق. اليوم البارد غير المعتاد بالأزرق.",
+        "es": "Un cuadro por día: cuanto más calor, más oscuro el naranja. El día frío inusual es azul.",
+        "fr": "Une case par jour : plus il fait chaud, plus l’orange est foncé. Le jour froid inhabituel est en bleu."
       }
     },
     {
@@ -120,7 +89,7 @@
       "ystep": 5,
       "curves": [
         {
-          "f": "29 + 3*sin(x/4) + 0.15*x",
+          "f": "29 + 3*sin(x/4) + 0.15*x - 9*exp(-2*(x-22)*(x-22))",
           "color": "#0d9488"
         }
       ],
