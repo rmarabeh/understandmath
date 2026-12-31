@@ -65,44 +65,13 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🌡️",
-          "label": {
-            "en": "6 p.m.",
-            "ar": "٦ مساءً",
-            "es": "6 p.m.",
-            "fr": "6 p.m."
-          },
-          "value": "+6 °C"
-        },
-        {
-          "icon": "🌆",
-          "label": {
-            "en": "10 p.m.",
-            "ar": "١٠ مساءً",
-            "es": "10 p.m.",
-            "fr": "10 p.m."
-          },
-          "value": "0 °C"
-        },
-        {
-          "icon": "🌙",
-          "label": {
-            "en": "Midnight",
-            "ar": "منتصف الليل",
-            "es": "Medianoche",
-            "fr": "Minuit"
-          },
-          "value": "−3 °C"
-        }
-      ],
+      "kind": "scene",
+      "scene": "night-thermometers",
       "caption": {
-        "en": "6 p.m. (+6 °C), 10 p.m. (0 °C), Midnight (−3 °C).",
-        "ar": "٦ مساءً (+6 °C)، ١٠ مساءً (0 °C)، منتصف الليل (−3 °C).",
-        "es": "6 p. m. (+6 °C), 10 p. m. (0 °C), medianoche (−3 °C).",
-        "fr": "18 h (+6 °C), 22 h (0 °C), minuit (−3 °C)."
+        "en": "The dashed line marks zero. By midnight the thermometer has dropped below it, to −3 °C.",
+        "ar": "الخط المتقطّع هو الصفر. عند منتصف الليل نزل مقياس الحرارة تحته إلى −3 °C.",
+        "es": "La línea discontinua marca el cero. A medianoche el termómetro ha bajado por debajo, hasta −3 °C.",
+        "fr": "La ligne pointillée marque le zéro. À minuit, le thermomètre est passé en dessous, à −3 °C."
       }
     },
     {

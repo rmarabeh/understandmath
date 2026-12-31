@@ -70,99 +70,8 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "⛵",
-          "label": {
-            "en": "High tide",
-            "ar": "المدّ",
-            "es": "Marea alta",
-            "fr": "Marée haute"
-          },
-          "value": "3.5 m"
-        },
-        {
-          "icon": "⚓",
-          "label": {
-            "en": "Low tide",
-            "ar": "الجزر",
-            "es": "Marea baja",
-            "fr": "Marée basse"
-          },
-          "value": "0.5 m"
-        },
-        {
-          "icon": "↻",
-          "label": {
-            "en": "Cycle repeats",
-            "ar": "تتكرر الدورة",
-            "es": "El ciclo se repite",
-            "fr": "Le cycle se répète"
-          },
-          "value": "12 h"
-        }
-      ],
-      "caption": {
-        "en": "High tide (3.5 m), Low tide (0.5 m), Cycle repeats (12 h).",
-        "ar": "المدّ (3.5 m)، الجزر (0.5 m)، تتكرر الدورة (12 h).",
-        "es": "Marea alta (3.5 m), Marea baja (0.5 m), El ciclo se repite (12 h).",
-        "fr": "Marée haute (3.5 m), marée basse (0.5 m), le cycle se répète (12 h)."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "chart",
-      "max": 3.5,
-      "items": [
-        {
-          "label": {
-            "en": "0 h",
-            "ar": "٠ س",
-            "es": "0 h",
-            "fr": "0 h"
-          },
-          "value": 2
-        },
-        {
-          "label": {
-            "en": "3 h",
-            "ar": "٣ س",
-            "es": "3 h",
-            "fr": "3 h"
-          },
-          "value": 3.5,
-          "color": "#2563eb"
-        },
-        {
-          "label": {
-            "en": "6 h",
-            "ar": "٦ س",
-            "es": "6 h",
-            "fr": "6 h"
-          },
-          "value": 2
-        },
-        {
-          "label": {
-            "en": "9 h",
-            "ar": "٩ س",
-            "es": "9 h",
-            "fr": "9 h"
-          },
-          "value": 0.5,
-          "color": "#e11d48"
-        },
-        {
-          "label": {
-            "en": "12 h",
-            "ar": "١٢ س",
-            "es": "12 h",
-            "fr": "12 h"
-          },
-          "value": 2
-        }
-      ],
+      "kind": "scene",
+      "scene": "tide",
       "caption": {
         "en": "Water depth (m): high tide at 3 h, low tide at 9 h.",
         "ar": "عمق الماء (م): المد عند ٣ س، والجزر عند ٩ س.",
@@ -460,58 +369,8 @@
     },
     {
       "t": "visual",
-      "kind": "chart",
-      "max": 17,
-      "items": [
-        {
-          "label": {
-            "en": "Dec",
-            "ar": "ديسمبر",
-            "es": "Dic",
-            "fr": "déc."
-          },
-          "value": 8,
-          "color": "#2563eb"
-        },
-        {
-          "label": {
-            "en": "Mar",
-            "ar": "مارس",
-            "es": "Mar",
-            "fr": "mars"
-          },
-          "value": 12
-        },
-        {
-          "label": {
-            "en": "Jun",
-            "ar": "يونيو",
-            "es": "Jun",
-            "fr": "juin"
-          },
-          "value": 16.5,
-          "color": "#f59e0b"
-        },
-        {
-          "label": {
-            "en": "Sep",
-            "ar": "سبتمبر",
-            "es": "Sep",
-            "fr": "sept."
-          },
-          "value": 12
-        },
-        {
-          "label": {
-            "en": "Dec",
-            "ar": "ديسمبر",
-            "es": "Dic",
-            "fr": "déc."
-          },
-          "value": 8,
-          "color": "#2563eb"
-        }
-      ],
+      "kind": "scene",
+      "scene": "daylight",
       "caption": {
         "en": "Hours of daylight in a city about 50° north (approximate): a sine wave with a period of one year. Near the equator the amplitude is much smaller.",
         "ar": "ساعات النهار في مدينة على خط عرض نحو 50° شمالاً (تقريباً): موجة جيبية دورها سنة. وقرب خط الاستواء تكون السعة أصغر بكثير.",
@@ -568,31 +427,8 @@
     },
     {
       "t": "visual",
-      "kind": "chart",
-      "max": 290,
-      "items": [
-        {
-          "label": "10°",
-          "value": 8.8
-        },
-        {
-          "label": "30°",
-          "value": 28.9
-        },
-        {
-          "label": "45°",
-          "value": 50
-        },
-        {
-          "label": "60°",
-          "value": 86.6
-        },
-        {
-          "label": "80°",
-          "value": 283.6,
-          "color": "#e11d48"
-        }
-      ],
+      "kind": "scene",
+      "scene": "building-angles",
       "caption": {
         "en": "Height seen at different angles from 50 m away: $50 \\tan θ$ grows slowly, then explodes near 90°, just like the tangent graph.",
         "ar": "الارتفاع المرئي بزوايا مختلفة من مسافة ٥٠ م: $50 \\tan θ$ يزداد ببطء ثم ينفجر قرب 90°، تماماً مثل منحنى الظل.",

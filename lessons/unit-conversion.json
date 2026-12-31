@@ -71,72 +71,8 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🏃",
-          "label": {
-            "en": "Race sign",
-            "ar": "لافتة السباق",
-            "es": "Cartel de la carrera",
-            "fr": "Panneau de la course"
-          },
-          "value": "5 km"
-        },
-        {
-          "icon": "📏",
-          "label": {
-            "en": "Same distance in metres",
-            "ar": "المسافة نفسها بالمتر",
-            "es": "La misma distancia en metros",
-            "fr": "Même distance en mètres"
-          },
-          "value": "5000 m"
-        },
-        {
-          "icon": "⌚",
-          "label": {
-            "en": "A different unit",
-            "ar": "وحدة أخرى",
-            "es": "Otra unidad",
-            "fr": "Une autre unité"
-          },
-          "value": "≈3.1 mi"
-        }
-      ],
-      "caption": {
-        "en": "Race sign (5 km), Same distance in metres (5000 m), A different unit (≈3.1 mi).",
-        "ar": "لافتة السباق (5 km)، المسافة نفسها بالمتر (5000 m)، وحدة أخرى (≈3.1 mi).",
-        "es": "Cartel de la carrera (5 km), La misma distancia en metros (5000 m), Otra unidad (≈3.1 mi).",
-        "fr": "Panneau de la course (5 km), même distance en mètres (5000 m), une autre unité (≈3.1 mi)."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "chart",
-      "max": 5000,
-      "items": [
-        {
-          "label": {
-            "en": "in km",
-            "ar": "بالكيلومتر",
-            "es": "en km",
-            "fr": "en km"
-          },
-          "value": 5,
-          "text": "5"
-        },
-        {
-          "label": {
-            "en": "in m",
-            "ar": "بالمتر",
-            "es": "en m",
-            "fr": "en m"
-          },
-          "value": 5000,
-          "text": "5000"
-        }
-      ],
+      "kind": "scene",
+      "scene": "race-units",
       "caption": {
         "en": "Same race, very different numbers: the unit makes the difference.",
         "ar": "السباق نفسه بأعداد مختلفة جداً: الوحدة هي الفرق.",

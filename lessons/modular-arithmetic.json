@@ -67,49 +67,13 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🗓️",
-          "label": {
-            "en": "Today is Monday",
-            "ar": "اليوم الاثنين",
-            "es": "Hoy es lunes",
-            "fr": "Aujourd’hui, lundi"
-          },
-          "value": ""
-        },
-        {
-          "icon": "↻",
-          "label": {
-            "en": "Weeks repeat",
-            "ar": "يتكرر الأسبوع",
-            "es": "Las semanas se repiten",
-            "fr": "Les semaines se répètent"
-          },
-          "value": {
-            "en": "7 days",
-            "ar": "٧ أيام",
-            "es": "7 días",
-            "fr": "7 jours"
-          }
-        },
-        {
-          "icon": "📝",
-          "label": {
-            "en": "Exam after 100 days",
-            "ar": "الاختبار بعد ١٠٠ يوم",
-            "es": "Examen dentro de 100 días",
-            "fr": "Examen dans 100 jours"
-          },
-          "value": "?"
-        }
-      ],
+      "kind": "scene",
+      "scene": "exam-calendar",
       "caption": {
-        "en": "Today is Monday, Weeks repeat (7 days), Exam after 100 days (?).",
-        "ar": "اليوم الاثنين، يتكرر الأسبوع (٧ أيام)، الاختبار بعد ١٠٠ يوم (?).",
-        "es": "Hoy es lunes, Las semanas se repiten (7 días), Examen dentro de 100 días (?).",
-        "fr": "Aujourd’hui, lundi ; les semaines se répètent (7 jours) ; examen dans 100 jours (?)."
+        "en": "Each column is a week that ends on Monday. After 14 weeks, 2 days remain: Tuesday, then Wednesday, the day of the exam.",
+        "ar": "كل عمود أسبوع ينتهي بيوم الاثنين. بعد ١٤ أسبوعاً يبقى يومان: الثلاثاء ثم الأربعاء، وهو يوم الامتحان.",
+        "es": "Cada columna es una semana que termina en lunes. Tras 14 semanas quedan 2 días: martes y miércoles, el día del examen.",
+        "fr": "Chaque colonne est une semaine qui finit un lundi. Après 14 semaines, il reste 2 jours : mardi, puis mercredi, le jour de l’examen."
       }
     },
     {

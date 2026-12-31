@@ -70,44 +70,13 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "◯",
-          "label": {
-            "en": "Start with a round plate",
-            "ar": "ابدأ بطبق دائري",
-            "es": "Empieza con un plato redondo",
-            "fr": "Prendre une assiette ronde"
-          },
-          "value": ""
-        },
-        {
-          "icon": "📏",
-          "label": {
-            "en": "String as long as radius",
-            "ar": "خيط بطول نصف القطر",
-            "es": "Hilo tan largo como el radio",
-            "fr": "Ficelle de la longueur du rayon"
-          },
-          "value": "r"
-        },
-        {
-          "icon": "⌒",
-          "label": {
-            "en": "Lay it on the rim",
-            "ar": "ضع الخيط على المحيط",
-            "es": "Colócalo sobre el borde",
-            "fr": "La poser sur le bord"
-          },
-          "value": "1 rad"
-        }
-      ],
+      "kind": "scene",
+      "scene": "plate-and-string",
       "caption": {
-        "en": "Start with a round plate, String as long as radius (r), Lay it on the rim (1 rad).",
-        "ar": "ابدأ بطبق دائري، خيط بطول نصف القطر (r)، ضع الخيط على المحيط (1 rad).",
-        "es": "Empieza con un plato redondo, Hilo tan largo como el radio (r), Colócalo sobre el borde (1 rad).",
-        "fr": "Prendre une assiette ronde, ficelle de la longueur du rayon (r), la poser sur le bord (1 rad)."
+        "en": "Each coloured piece on the rim is one string as long as the radius.",
+        "ar": "كل قطعة ملوّنة على الحافة خيط طوله نصف قطر الطبق.",
+        "es": "Cada trozo de color en el borde es una cuerda tan larga como el radio.",
+        "fr": "Chaque morceau coloré sur le bord est une ficelle aussi longue que le rayon."
       }
     },
     {

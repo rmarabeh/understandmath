@@ -71,44 +71,13 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "▧",
-          "label": {
-            "en": "Slide the tile",
-            "ar": "أزِح البلاطة",
-            "es": "Desliza la baldosa",
-            "fr": "Faire glisser le carreau"
-          },
-          "value": "→"
-        },
-        {
-          "icon": "▧",
-          "label": {
-            "en": "Flip the tile",
-            "ar": "اعكس البلاطة",
-            "es": "Refleja la baldosa",
-            "fr": "Retourner le carreau"
-          },
-          "value": "↔"
-        },
-        {
-          "icon": "▨",
-          "label": {
-            "en": "Turn the tile",
-            "ar": "أدِر البلاطة",
-            "es": "Gira la baldosa",
-            "fr": "Faire tourner le carreau"
-          },
-          "value": "↻"
-        }
-      ],
+      "kind": "scene",
+      "scene": "tile-moves",
       "caption": {
-        "en": "Slide the tile (→), Flip the tile (↔), Turn the tile (↻).",
-        "ar": "أزِح البلاطة (→)، اعكس البلاطة (↔)، أدِر البلاطة (↻).",
-        "es": "Desliza la baldosa (→), Refleja la baldosa (↔), Gira la baldosa (↻).",
-        "fr": "Faire glisser le carreau (→), le retourner (↔), le faire tourner (↻)."
+        "en": "The pale tile is the start. The bright tile shows where it lands after each move.",
+        "ar": "البلاطة الباهتة هي البداية، والبلاطة الواضحة موضعها بعد كل حركة.",
+        "es": "La baldosa pálida es el inicio. La baldosa viva muestra dónde queda tras cada movimiento.",
+        "fr": "Le carreau pâle est le départ. Le carreau vif montre où il arrive après chaque mouvement."
       }
     },
     {

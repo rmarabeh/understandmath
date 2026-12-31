@@ -47,71 +47,8 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🏛️",
-          "label": {
-            "en": "Museum visitors",
-            "ar": "زوّار المتحف",
-            "es": "Visitantes del museo",
-            "fr": "Visiteurs du musée"
-          },
-          "value": "40"
-        },
-        {
-          "icon": "🌅",
-          "label": {
-            "en": "Morning visitors",
-            "ar": "زوّار الصباح",
-            "es": "Visitantes de la mañana",
-            "fr": "Visiteurs du matin"
-          },
-          "value": "20"
-        },
-        {
-          "icon": "🎨",
-          "label": {
-            "en": "Morning sketchers",
-            "ar": "اختاروا الرسم صباحاً",
-            "es": "Dibujaron por la mañana",
-            "fr": "Dessinateurs du matin"
-          },
-          "value": "12"
-        }
-      ],
-      "caption": {
-        "en": "Museum visitors (40), Morning visitors (20), Morning sketchers (12).",
-        "ar": "زوّار المتحف (40)، زوّار الصباح (20)، اختاروا الرسم صباحاً (12).",
-        "es": "Visitantes del museo (40), Visitantes de la mañana (20), Dibujaron por la mañana (12).",
-        "fr": "Visiteurs du musée (40), visiteurs du matin (20), dessinateurs du matin (12)."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "bars",
-      "rows": [
-        {
-          "n": 40,
-          "k": 12,
-          "label": {
-            "en": "All visitors",
-            "ar": "كل الزوّار",
-            "es": "Todos",
-            "fr": "Tous les visiteurs"
-          }
-        },
-        {
-          "n": 20,
-          "k": 12,
-          "label": {
-            "en": "Morning visitors",
-            "ar": "زوّار الصباح",
-            "es": "Mañana",
-            "fr": "Visiteurs du matin"
-          }
-        }
-      ],
+      "kind": "scene",
+      "scene": "museum-visitors",
       "caption": {
         "en": "The coloured part is the same 12 morning visitors who chose sketching. The whole group changes from 40 visitors to 20.",
         "ar": "يمثّل الجزء الملوّن زوّار الصباح الـ١٢ الذين اختاروا الرسم في الحالتين. يتغير مجموع المجموعة من ٤٠ زائراً إلى ٢٠.",

@@ -68,44 +68,13 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🏪",
-          "label": {
-            "en": "First shop chooses a price",
-            "ar": "المتجر الأول يختار سعراً",
-            "es": "La primera tienda elige un precio",
-            "fr": "La première boutique choisit un prix"
-          },
-          "value": ""
-        },
-        {
-          "icon": "🏪",
-          "label": {
-            "en": "Second shop chooses",
-            "ar": "المتجر الثاني يختار",
-            "es": "Elige la segunda tienda",
-            "fr": "La seconde boutique choisit"
-          },
-          "value": ""
-        },
-        {
-          "icon": "📱",
-          "label": {
-            "en": "Both sell the same phone",
-            "ar": "كلاهما يبيع الهاتف نفسه",
-            "es": "Ambas venden el mismo teléfono",
-            "fr": "Toutes deux vendent le même téléphone"
-          },
-          "value": ""
-        }
-      ],
+      "kind": "scene",
+      "scene": "rival-shops",
       "caption": {
-        "en": "First shop chooses a price, Second shop chooses, Both sell the same phone.",
-        "ar": "المتجر الأول يختار سعراً، المتجر الثاني يختار، كلاهما يبيع الهاتف نفسه.",
-        "es": "La primera tienda elige un precio, Elige la segunda tienda, Ambas venden el mismo teléfono.",
-        "fr": "La première boutique choisit un prix, la seconde boutique choisit, toutes deux vendent le même téléphone."
+        "en": "Each shop chooses without knowing what the other will do: keep the price or cut it.",
+        "ar": "يختار كل متجر دون أن يعرف قرار الآخر: يُبقي السعر أو يخفّضه.",
+        "es": "Cada tienda elige sin saber qué hará la otra: mantener el precio o rebajarlo.",
+        "fr": "Chaque magasin choisit sans savoir ce que fera l’autre : garder le prix ou le baisser."
       }
     },
     {

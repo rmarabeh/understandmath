@@ -68,63 +68,8 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🖼️",
-          "label": {
-            "en": "Original photo",
-            "ar": "الصورة الأصلية",
-            "es": "Foto original",
-            "fr": "Photo d’origine"
-          },
-          "value": ""
-        },
-        {
-          "icon": "↔",
-          "label": {
-            "en": "Stretch horizontally",
-            "ar": "مدّد أفقياً",
-            "es": "Estirar en horizontal",
-            "fr": "Étirer horizontalement"
-          },
-          "value": "×2"
-        },
-        {
-          "icon": "▭",
-          "label": {
-            "en": "Pixels follow one rule",
-            "ar": "تتحرك البكسلات بقاعدة واحدة",
-            "es": "Los píxeles siguen una regla",
-            "fr": "Les pixels suivent une seule règle"
-          },
-          "value": ""
-        }
-      ],
-      "caption": {
-        "en": "Original photo, Stretch horizontally (×2), Pixels follow one rule.",
-        "ar": "الصورة الأصلية، مدّد أفقياً (×2)، تتحرك البكسلات بقاعدة واحدة.",
-        "es": "Foto original, Estirar en horizontal (×2), Los píxeles siguen una regla.",
-        "fr": "Photo d’origine, étirer horizontalement (×2), les pixels suivent une seule règle."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "bars",
-      "rows": [
-        {
-          "n": 2,
-          "k": 1,
-          "label": "×1",
-          "color": "#94a3b8"
-        },
-        {
-          "n": 2,
-          "k": 2,
-          "label": "×2",
-          "color": "#2563eb"
-        }
-      ],
+      "kind": "scene",
+      "scene": "photo-stretch",
       "caption": {
         "en": "Stretching sideways by 2 doubles every area: the determinant is 2.",
         "ar": "المدّ الأفقي بمعامل ٢ يضاعف كل مساحة: المحدد يساوي ٢.",

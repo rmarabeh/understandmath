@@ -69,44 +69,13 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🏃",
-          "label": {
-            "en": "Sprint filmed at",
-            "ar": "تصوير العدّاءة عند",
-            "es": "Carrera grabada a los",
-            "fr": "Sprint filmé à"
-          },
-          "value": "2.0 s"
-        },
-        {
-          "icon": "🎥",
-          "label": {
-            "en": "Zoom into shorter times",
-            "ar": "قرّب الصورة إلى فترات أقصر",
-            "es": "Acércate a tiempos más cortos",
-            "fr": "Zoomer sur des durées plus courtes"
-          },
-          "value": "0.1 s → 0.01 s"
-        },
-        {
-          "icon": "⏱️",
-          "label": {
-            "en": "Speed approaches",
-            "ar": "تقترب السرعة من",
-            "es": "La velocidad se acerca a",
-            "fr": "La vitesse s’approche de"
-          },
-          "value": "10 m/s"
-        }
-      ],
+      "kind": "scene",
+      "scene": "sprint-camera",
       "caption": {
-        "en": "Sprint filmed at (2.0 s), Zoom into shorter times (0.1 s → 0.01 s), Speed approaches (10 m/s).",
-        "ar": "تصوير العدّاءة عند (2.0 s)، قرّب الصورة إلى فترات أقصر (0.1 s → 0.01 s)، تقترب السرعة من (10 m/s).",
-        "es": "Carrera grabada a los (2.0 s), Acércate a tiempos más cortos (0.1 s → 0.01 s), La velocidad se acerca a (10 m/s).",
-        "fr": "Sprint filmé à (2.0 s), zoomer sur des durées plus courtes (0.1 s → 0.01 s), la vitesse s’approche de (10 m/s)."
+        "en": "The shorter the time interval, the closer the average speed gets to 10 m/s. The lengths are not to scale.",
+        "ar": "كلما قصرت الفترة الزمنية اقتربت السرعة المتوسطة من ١٠ م/ث. الأطوال ليست بمقياس رسم حقيقي.",
+        "es": "Cuanto más corto es el intervalo de tiempo, más se acerca la velocidad media a 10 m/s. Las longitudes no están a escala.",
+        "fr": "Plus l’intervalle de temps est court, plus la vitesse moyenne s’approche de 10 m/s. Les longueurs ne sont pas à l’échelle."
       }
     },
     {

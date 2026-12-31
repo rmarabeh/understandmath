@@ -70,68 +70,8 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🎸",
-          "label": {
-            "en": "Whole string",
-            "ar": "الوتر كاملاً",
-            "es": "Cuerda entera",
-            "fr": "Corde entière"
-          },
-          "value": "110 Hz"
-        },
-        {
-          "icon": "〰",
-          "label": {
-            "en": "String halves",
-            "ar": "نصفا الوتر",
-            "es": "Mitades de la cuerda",
-            "fr": "Moitiés de corde"
-          },
-          "value": "220 Hz"
-        },
-        {
-          "icon": "〰",
-          "label": {
-            "en": "String thirds",
-            "ar": "أثلاث الوتر",
-            "es": "Tercios de la cuerda",
-            "fr": "Tiers de corde"
-          },
-          "value": "330 Hz"
-        }
-      ],
-      "caption": {
-        "en": "Whole string (110 Hz), String halves (220 Hz), String thirds (330 Hz).",
-        "ar": "الوتر كاملاً (110 Hz)، نصفا الوتر (220 Hz)، أثلاث الوتر (330 Hz).",
-        "es": "Cuerda entera (110 Hz), Mitades de la cuerda (220 Hz), Tercios de la cuerda (330 Hz).",
-        "fr": "Corde entière (110 Hz), moitiés de corde (220 Hz), tiers de corde (330 Hz)."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "chart",
-      "max": 1,
-      "items": [
-        {
-          "label": "110 Hz",
-          "value": 1
-        },
-        {
-          "label": "220 Hz",
-          "value": 0.5
-        },
-        {
-          "label": "330 Hz",
-          "value": 0.33
-        },
-        {
-          "label": "440 Hz",
-          "value": 0.25
-        }
-      ],
+      "kind": "scene",
+      "scene": "guitar-harmonics",
       "caption": {
         "en": "The guitar note's ingredients: one loud fundamental and quieter harmonics.",
         "ar": "مكوّنات نغمة الغيتار: نغمة أساسية عالية وتوافقيات أهدأ.",
