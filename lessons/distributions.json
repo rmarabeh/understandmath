@@ -23,10 +23,10 @@
   },
   "objectives": [
     {
-      "en": "Describe a distribution as the pattern of probabilities of all outcomes.",
-      "ar": "وصف التوزيع بأنه نمط احتمالات جميع النواتج.",
-      "es": "Describir una distribución como el patrón de probabilidades de todos los resultados.",
-      "fr": "Décrire une loi de probabilité comme la répartition des probabilités de toutes les issues."
+      "en": "Describe a distribution as a picture of how likely each result is.",
+      "ar": "وصف التوزيع بأنه صورة تبيّن مدى احتمال كل نتيجة.",
+      "es": "Describir una distribución como una imagen de lo probable que es cada resultado.",
+      "fr": "Décrire une distribution comme une image des chances de chaque résultat."
     },
     {
       "en": "Recognise binomial and normal distributions.",
@@ -150,10 +150,10 @@
     {
       "t": "def",
       "text": {
-        "en": "A **probability distribution** gives the probability of each possible value. The **binomial** distribution counts successes in $n$ independent trials with success probability $p$. The **normal** distribution is the symmetric bell curve described by its mean $μ$ and standard deviation $σ$.",
-        "ar": "**التوزيع الاحتمالي** يعطي احتمال كل قيمة ممكنة. و**توزيع ذي الحدين** يعدّ مرات النجاح في $n$ من المحاولات المستقلة باحتمال نجاح $p$. و**التوزيع الطبيعي** منحنى الجرس المتماثل الذي يحدده المتوسط $μ$ والانحراف المعياري $σ$.",
-        "es": "Una **distribución de probabilidad** da la probabilidad de cada valor posible. La distribución **binomial** cuenta los éxitos en $n$ ensayos independientes con probabilidad de éxito $p$. La distribución **normal** es la curva de campana simétrica descrita por su media $μ$ y su desviación estándar $σ$.",
-        "fr": "Une **loi de probabilité** donne la probabilité de chaque valeur possible. La loi **binomiale** compte les succès en $n$ essais indépendants de probabilité de succès $p$. La loi **normale** est la courbe en cloche symétrique décrite par sa moyenne $μ$ et son écart-type $σ$."
+        "en": "A **probability distribution** gives the chance of each possible value. The **binomial distribution** counts successes: you repeat the same try $n$ times, each try has the same chance $p$ of success, and one try does not affect another. The **normal distribution** is the bell curve. Two numbers describe it: the mean $μ$ says where its middle is, and the standard deviation $σ$ says how wide it is.",
+        "ar": "**التوزيع الاحتمالي** يعطي احتمال كل قيمة ممكنة. و**توزيع ذي الحدين** يعدّ مرات النجاح: نكرر المحاولة نفسها $n$ مرة، واحتمال النجاح في كل محاولة هو $p$ نفسه، ولا تؤثر محاولة في أخرى. و**التوزيع الطبيعي** هو منحنى الجرس، ويصفه عددان: المتوسط $μ$ يبيّن أين يقع وسطه، والانحراف المعياري $σ$ يبيّن كم هو عريض.",
+        "es": "Una **distribución de probabilidad** da la probabilidad de cada valor posible. La **distribución binomial** cuenta éxitos: repites el mismo intento $n$ veces, cada intento tiene la misma probabilidad $p$ de éxito y ninguno afecta a otro. La **distribución normal** es la curva de campana. La describen dos números: la media $μ$ dice dónde está el centro y la desviación estándar $σ$ dice cómo de ancha es.",
+        "fr": "Une **loi de probabilité** donne la chance de chaque valeur possible. La **loi binomiale** compte les succès : on répète le même essai $n$ fois, chaque essai a la même chance $p$ de réussir, et aucun n’influence un autre. La **loi normale** est la courbe en cloche. Deux nombres la décrivent : la moyenne $μ$ dit où est son milieu, et l’écart-type $σ$ dit à quel point elle est large."
       }
     },
     {
@@ -216,10 +216,10 @@
     {
       "t": "why",
       "text": {
-        "en": "The central limit theorem says that the sum or average of many independent random effects is approximately normal, whatever the individual effects look like. Height depends on many genes and environmental factors added together, so heights are roughly bell-shaped.",
-        "ar": "تنص مبرهنة النهاية المركزية على أن مجموع مؤثرات عشوائية مستقلة كثيرة أو متوسطها يقترب من التوزيع الطبيعي، مهما كان شكل كل مؤثر منفرد. والطول يعتمد على جينات وعوامل بيئية كثيرة مجتمعة، لذا تتخذ الأطوال تقريباً شكل الجرس.",
-        "es": "El teorema del límite central dice que la suma o el promedio de muchos efectos aleatorios independientes es aproximadamente normal, sea cual sea la forma de los efectos individuales. La estatura depende de la suma de muchos genes y factores ambientales, así que las estaturas forman aproximadamente una campana.",
-        "fr": "Le théorème central limite dit que la somme ou la moyenne de nombreux effets aléatoires indépendants suit à peu près une loi normale, quelle que soit l’allure de chaque effet. La taille dépend de nombreux gènes et facteurs environnementaux qui s’additionnent, donc les tailles forment à peu près une cloche."
+        "en": "Why does the bell shape appear so often? Take a person's height. It depends on many small things: many genes, food, sleep and more. Some add a little and some take a little away. It is rare that nearly all of them push the same way, so very tall and very short people are rare. Usually they balance out, so most people are near the middle. Whenever many small independent effects add up, we get a shape close to the bell. This fact is called the central limit theorem.",
+        "ar": "لماذا يظهر شكل الجرس كثيراً؟ خذ طول الإنسان مثلاً. إنه يعتمد على أشياء صغيرة كثيرة: جينات كثيرة والغذاء والنوم وغيرها. بعضها يزيد الطول قليلاً وبعضها ينقصه قليلاً. ومن النادر أن تدفع كلها تقريباً في الاتجاه نفسه، ولذلك يندر الطوال جداً والقصار جداً. وغالباً ما يوازن بعضها بعضاً، فيكون معظم الناس قرب الوسط. وكلما اجتمعت مؤثرات صغيرة كثيرة مستقلة حصلنا على شكل قريب من الجرس. وهذه الحقيقة تسمّى مبرهنة النهاية المركزية.",
+        "es": "¿Por qué aparece tanto la forma de campana? Piensa en la estatura. Depende de muchas cosas pequeñas: muchos genes, la comida, el sueño y más. Unas suman un poco y otras restan un poco. Es raro que casi todas empujen hacia el mismo lado, por eso hay poca gente muy alta o muy baja. Lo normal es que se compensen, así que la mayoría queda cerca del centro. Siempre que se suman muchos efectos pequeños e independientes sale una forma parecida a la campana. Este hecho se llama teorema del límite central.",
+        "fr": "Pourquoi la forme en cloche apparaît-elle si souvent ? Prenez la taille d’une personne. Elle dépend de beaucoup de petites choses : de nombreux gènes, l’alimentation, le sommeil, etc. Certaines ajoutent un peu, d’autres retirent un peu. Il est rare que presque toutes poussent du même côté : les gens très grands ou très petits sont donc rares. Le plus souvent, elles se compensent, et la plupart des gens sont près du milieu. Quand beaucoup de petits effets indépendants s’ajoutent, on obtient une forme proche de la cloche. Ce fait s’appelle le théorème central limite."
       }
     },
     {
@@ -279,10 +279,10 @@
     {
       "t": "def",
       "text": {
-        "en": "The **expected value** of a discrete outcome is the average predicted over many repeats. Multiply each possible value by its probability, then add the products.",
-        "ar": "**القيمة المتوقّعة** لمتغيّر عشوائي متقطّع هي المتوسط الذي نتوقّعه بعد تكرار التجربة مرات كثيرة. نضرب كل قيمة ممكنة في احتمالها ثم نجمع النواتج.",
-        "es": "El **valor esperado** de un resultado discreto es el promedio que se predice tras muchas repeticiones. Multiplica cada valor posible por su probabilidad y suma los productos.",
-        "fr": "L’**espérance** d’une variable discrète est la moyenne prévue sur de nombreuses répétitions. Multipliez chaque valeur possible par sa probabilité, puis additionnez les produits."
+        "en": "The **expected value** is the average result you would get if you repeated the same experiment very many times. To find it, multiply each possible value by its probability, then add the answers.",
+        "ar": "**القيمة المتوقّعة** هي متوسط النتائج لو كررت التجربة نفسها مرات كثيرة جداً. ولإيجادها اضرب كل قيمة ممكنة في احتمالها ثم اجمع النواتج.",
+        "es": "El **valor esperado** es el resultado medio que obtendrías si repitieras el mismo experimento muchísimas veces. Para hallarlo, multiplica cada valor posible por su probabilidad y suma los resultados.",
+        "fr": "L’**espérance** est le résultat moyen que l’on obtiendrait en répétant la même expérience un très grand nombre de fois. Pour la trouver, multipliez chaque valeur possible par sa probabilité, puis additionnez les résultats."
       }
     },
     {
@@ -456,16 +456,16 @@
           "fr": "Une loi de probabilité indique les chances de chaque valeur."
         },
         {
-          "en": "Binomial: number of successes in repeated trials.",
-          "ar": "ذو الحدين: عدد مرات النجاح في محاولات متكررة.",
-          "es": "Binomial: número de éxitos en ensayos repetidos.",
-          "fr": "Binomiale : nombre de succès dans des essais répétés."
+          "en": "Binomial distribution: how many times you succeed when you repeat the same try.",
+          "ar": "توزيع ذي الحدين: كم مرة تنجح عندما تكرر المحاولة نفسها.",
+          "es": "Distribución binomial: cuántas veces tienes éxito al repetir el mismo intento.",
+          "fr": "Loi binomiale : combien de fois on réussit en répétant le même essai."
         },
         {
-          "en": "Normal: bell curve from many added effects; 68–95–99.7 rule.",
-          "ar": "الطبيعي: منحنى جرس ناتج عن مؤثرات كثيرة مجتمعة؛ قاعدة ٦٨–٩٥–٩٩٫٧.",
-          "es": "Normal: curva de campana que surge de sumar muchos efectos; regla 68–95–99.7.",
-          "fr": "Normale : courbe en cloche née de nombreux effets additionnés ; règle 68–95–99.7."
+          "en": "Normal distribution: the bell curve we get when many small effects add up. About 68% of values are within 1 standard deviation of the mean, 95% within 2 and 99.7% within 3.",
+          "ar": "التوزيع الطبيعي: منحنى الجرس الذي نحصل عليه عندما تجتمع مؤثرات صغيرة كثيرة. نحو ٦٨٪ من القيم تبعد عن المتوسط انحرافاً معيارياً واحداً على الأكثر، و٩٥٪ انحرافين، و٩٩٫٧٪ ثلاثة.",
+          "es": "Distribución normal: la curva de campana que sale cuando se suman muchos efectos pequeños. Cerca del 68 % de los valores está a 1 desviación estándar o menos de la media, el 95 % a 2 y el 99.7 % a 3.",
+          "fr": "Loi normale : la courbe en cloche obtenue quand beaucoup de petits effets s’ajoutent. Environ 68 % des valeurs sont à 1 écart-type au plus de la moyenne, 95 % à 2 et 99.7 % à 3."
         }
       ]
     }
@@ -523,10 +523,10 @@
     }
   ],
   "definition": {
-    "en": "A distribution lists the possible values and shows how often each one appears, or how likely it is.",
-    "ar": "التوزيع يعرض القيم الممكنة، ويبيّن كم مرة تظهر كل قيمة أو ما احتمال ظهورها.",
-    "es": "Una distribución muestra los valores posibles y con qué frecuencia aparece cada uno, o qué probabilidad tiene.",
-    "fr": "Une distribution présente les valeurs possibles et montre combien de fois chacune apparaît, ou sa probabilité."
+    "en": "A distribution shows all the values that can happen and how often each one happens. It helps you see at a glance which values are common and which are rare.",
+    "ar": "التوزيع يعرض كل القيم التي يمكن أن تحدث وكم مرة تحدث كل قيمة. ويساعدك على أن ترى بنظرة واحدة أي القيم شائعة وأيها نادرة.",
+    "es": "Una distribución muestra todos los valores que pueden salir y con qué frecuencia sale cada uno. Te ayuda a ver de un vistazo qué valores son comunes y cuáles son raros.",
+    "fr": "Une distribution montre toutes les valeurs possibles et la fréquence de chacune. Elle permet de voir d’un coup d’œil quelles valeurs sont courantes et lesquelles sont rares."
   },
   "definitionNote": {
     "en": "Shoe sizes of 28 people. Size 41 is the most common, and very small or very large sizes are rare.",

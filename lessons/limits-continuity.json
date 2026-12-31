@@ -157,10 +157,10 @@
     {
       "t": "p",
       "text": {
-        "en": "The averages approach **10 m/s**: that is the sprinter's speed at the instant 2 s. The value a quantity approaches, even if we cannot plug in the point itself, is called a **limit**. Limits are the foundation of all of calculus.",
-        "ar": "المتوسطات تقترب من **١٠ م/ث**: وهي سرعة العدّاءة في اللحظة ٢ ثانية. والقيمة التي تقترب منها كمية ما، حتى لو لم نستطع التعويض بالنقطة نفسها، تُسمى **النهاية**. والنهايات أساس حساب التفاضل والتكامل كله.",
-        "es": "Las medias se acercan a **10 m/s**: esa es la velocidad de la velocista en el instante 2 s. El valor al que se acerca una cantidad, aunque no podamos sustituir en el propio punto, se llama **límite**. Los límites son la base de todo el cálculo.",
-        "fr": "Les moyennes s’approchent de **10 m/s** : c’est la vitesse de la sprinteuse à l’instant 2 s. La valeur dont s’approche une quantité, même si l’on ne peut pas remplacer directement par le point lui-même, s’appelle une **limite**. Les limites sont le fondement de toute l’analyse."
+        "en": "The averages are 10.2, then 10.01, then 10.001. They get closer and closer to **10 m/s**, so that is the runner's speed at exactly 2 seconds. We could not find it directly, because at one single moment both the distance and the time are zero. The number that the averages approach is called the **limit**. Derivatives and integrals are both built on this idea.",
+        "ar": "المتوسطات هي ١٠٫٢ ثم ١٠٫٠١ ثم ١٠٫٠٠١. إنها تقترب أكثر فأكثر من **١٠ م/ث**، إذن هذه سرعة العدّاءة عند الثانية ٢ تماماً. لم نستطع حسابها مباشرة، لأن المسافة والزمن في لحظة واحدة كلاهما صفر. والعدد الذي تقترب منه المتوسطات اسمه **النهاية**. وعلى هذه الفكرة تقوم المشتقات والتكاملات.",
+        "es": "Las medias son 10.2, luego 10.01 y luego 10.001. Se acercan cada vez más a **10 m/s**, así que esa es la velocidad de la corredora justo a los 2 segundos. No podíamos hallarla directamente, porque en un solo instante la distancia y el tiempo son cero. El número al que se acercan las medias se llama **límite**. Las derivadas y las integrales se construyen con esta idea.",
+        "fr": "Les moyennes sont 10.2, puis 10.01, puis 10.001. Elles se rapprochent de plus en plus de **10 m/s** : c’est donc la vitesse de la coureuse à exactement 2 secondes. On ne pouvait pas la trouver directement, car à un seul instant la distance et la durée sont nulles. Le nombre dont les moyennes s’approchent s’appelle la **limite**. Les dérivées et les intégrales reposent sur cette idée."
       }
     },
     {
@@ -175,10 +175,10 @@
     {
       "t": "p",
       "text": {
-        "en": "Walk halfway to a wall, then half the remaining distance, then half again… You get as close as you like to the wall. The **limit** describes where you are heading. Calculus is built on this idea: derivatives and integrals are both limits.",
-        "ar": "امشِ نصف المسافة إلى جدار، ثم نصف المسافة المتبقية، ثم نصفها مجدداً… ستقترب من الجدار بالقدر الذي تريده. و**النهاية** تصف الوجهة التي تتجه إليها. وعلى هذه الفكرة بُني حساب التفاضل والتكامل: فالمشتقات والتكاملات كلاهما نهايات.",
-        "es": "Camina la mitad del trayecto hasta una pared, luego la mitad de lo que falta, luego otra mitad… Te acercas a la pared tanto como quieras. El **límite** describe hacia dónde vas. El cálculo se construye sobre esta idea: tanto las derivadas como las integrales son límites.",
-        "fr": "Avancez vers un mur de la moitié de la distance, puis de la moitié de ce qui reste, puis encore de la moitié… Vous vous approchez du mur autant que vous voulez. La **limite** décrit où vous allez. L’analyse repose sur cette idée : les dérivées et les intégrales sont toutes deux des limites."
+        "en": "Walk halfway to a wall. Then walk half of what is left, and half of what is left again, and so on. You get as close to the wall as you like, although no single step takes you to it. The wall is the **limit** of your positions: the place you are heading for.",
+        "ar": "امشِ نصف المسافة إلى جدار. ثم امشِ نصف ما تبقى، ثم نصف ما تبقى مرة أخرى، وهكذا. ستقترب من الجدار بالقدر الذي تريده، مع أن أي خطوة وحدها لا توصلك إليه. الجدار هو **نهاية** مواضعك، أي المكان الذي تتجه إليه.",
+        "es": "Camina hasta la mitad de la distancia a una pared. Luego camina la mitad de lo que queda, y otra vez la mitad, y así sucesivamente. Te acercas a la pared tanto como quieras, aunque ningún paso te lleva hasta ella. La pared es el **límite** de tus posiciones: el lugar hacia el que vas.",
+        "fr": "Marchez jusqu’à mi-chemin d’un mur. Puis marchez la moitié de ce qui reste, encore la moitié, et ainsi de suite. Vous vous approchez du mur autant que vous voulez, même si aucun pas ne vous y amène. Le mur est la **limite** de vos positions : l’endroit vers lequel vous allez."
       }
     },
     {
@@ -188,10 +188,10 @@
     {
       "t": "def",
       "text": {
-        "en": "$\\lim_{x→a} f(x) = L$ means $f(x)$ can be made as close to $L$ as we like by taking $x$ close enough to $a$ (but not equal to $a$). $f$ is **continuous** at $a$ if $\\lim_{x→a} f(x) = f(a)$: no jumps, holes or breaks.",
-        "ar": "$\\lim_{x→a} f(x) = L$ تعني أنه يمكن جعل $f(x)$ قريبة من $L$ بالقدر الذي نريده بأخذ $x$ قريبة بما يكفي من $a$ (دون أن تساويها). وتكون $f$ **متصلة** عند $a$ إذا كان $\\lim_{x→a} f(x) = f(a)$: لا قفزات ولا ثقوب ولا انقطاعات.",
-        "es": "$\\lim_{x→a} f(x) = L$ significa que $f(x)$ puede estar tan cerca de $L$ como queramos si tomamos $x$ lo bastante cerca de $a$ (pero distinto de $a$). $f$ es **continua** en $a$ si $\\lim_{x→a} f(x) = f(a)$: sin saltos, huecos ni cortes.",
-        "fr": "$\\lim_{x→a} f(x) = L$ signifie que l’on peut rendre $f(x)$ aussi proche de $L$ que l’on veut en prenant $x$ assez proche de $a$ (mais différent de $a$). $f$ est **continue** en $a$ si $\\lim_{x→a} f(x) = f(a)$ : ni saut, ni trou, ni coupure."
+        "en": "We write $\\lim_{x→a} f(x) = L$ and read it as \"when $x$ gets close to $a$, $f(x)$ gets close to $L$\". We can make $f(x)$ as close to $L$ as we like by taking $x$ close enough to $a$. We do not look at $x = a$ itself. The function is **continuous** at $a$ if its value there is this same number: $\\lim_{x→a} f(x) = f(a)$. Then the graph has no hole and no jump at $a$.",
+        "ar": "نكتب $\\lim_{x→a} f(x) = L$ ونقرؤها: «عندما تقترب $x$ من $a$ تقترب $f(x)$ من $L$». ويمكننا أن نجعل $f(x)$ قريبة من $L$ بالقدر الذي نريده إذا أخذنا $x$ قريبة بما يكفي من $a$. ولا ننظر إلى $x = a$ نفسها. وتكون الدالة **متصلة** عند $a$ إذا كانت قيمتها هناك هي العدد نفسه: $\\lim_{x→a} f(x) = f(a)$. عندها لا يكون في الرسم ثقب ولا قفزة عند $a$.",
+        "es": "Escribimos $\\lim_{x→a} f(x) = L$ y lo leemos «cuando $x$ se acerca a $a$, $f(x)$ se acerca a $L$». Podemos hacer que $f(x)$ esté tan cerca de $L$ como queramos tomando $x$ lo bastante cerca de $a$. No miramos el propio $x = a$. La función es **continua** en $a$ si su valor ahí es ese mismo número: $\\lim_{x→a} f(x) = f(a)$. Entonces la gráfica no tiene huecos ni saltos en $a$.",
+        "fr": "On écrit $\\lim_{x→a} f(x) = L$ et on lit « quand $x$ s’approche de $a$, $f(x)$ s’approche de $L$ ». On peut rendre $f(x)$ aussi proche de $L$ qu’on veut en prenant $x$ assez proche de $a$. On ne regarde pas $x = a$ lui-même. La fonction est **continue** en $a$ si sa valeur y est ce même nombre : $\\lim_{x→a} f(x) = f(a)$. La courbe n’a alors ni trou ni saut en $a$."
       }
     },
     {
@@ -248,10 +248,10 @@
         {
           "t": "def",
           "text": {
-            "en": "Suppose there are domain points arbitrarily close to $a$ other than $a$ itself. We write $\\lim_{x→a} f(x) = L$ if **for every** $ε > 0$ there is a $δ > 0$ such that **every** $x$ in the domain satisfying $0 < |x − a| < δ$ also satisfies $|f(x) − L| < ε$.",
-            "ar": "لنفترض أن في مجال الدالة نقاطاً غير $a$ تقترب من $a$ بالقدر الذي نريده. نكتب $\\lim_{x→a} f(x) = L$ إذا كان **لكل** $ε > 0$ عدد $δ > 0$ بحيث إن **كل** $x$ في مجال الدالة تحقق $0 < |x − a| < δ$ تحقق أيضاً $|f(x) − L| < ε$.",
-            "es": "Supón que hay puntos del dominio arbitrariamente cerca de $a$ y distintos de $a$. Escribimos $\\lim_{x→a} f(x) = L$ si **para todo** $ε > 0$ existe un $δ > 0$ tal que **todo** $x$ del dominio que cumple $0 < |x − a| < δ$ también cumple $|f(x) − L| < ε$.",
-            "fr": "Supposons que le domaine contienne des points autres que $a$, aussi proches de $a$ que l’on veut. On écrit $\\lim_{x→a} f(x) = L$ si, **pour tout** $ε > 0$, il existe un $δ > 0$ tel que **tout** $x$ du domaine vérifiant $0 < |x − a| < δ$ vérifie aussi $|f(x) − L| < ε$."
+            "en": "\"As close as we like\" can be made exact. Choose any small distance $ε > 0$ around $L$. Then there must be a distance $δ > 0$ around $a$ that works for it: **every** $x$ in the domain with $0 < |x − a| < δ$ gives $|f(x) − L| < ε$. If we can find such a $δ$ for **every** $ε$, we write $\\lim_{x→a} f(x) = L$. The domain must have points other than $a$ that are as close to $a$ as we like.",
+            "ar": "يمكن أن نجعل عبارة «بالقدر الذي نريده» دقيقة. اختر أي مسافة صغيرة $ε > 0$ حول $L$. عندها يجب أن توجد حول $a$ مسافة $δ > 0$ تناسبها: **كل** $x$ في المجال تحقق $0 < |x − a| < δ$ تعطي $|f(x) − L| < ε$. وإذا وجدنا $δ$ كهذه **لكل** $ε$ كتبنا $\\lim_{x→a} f(x) = L$. ويجب أن يكون في المجال نقاط غير $a$ قريبة منها بالقدر الذي نريده.",
+            "es": "«Tanto como queramos» se puede hacer exacto. Elige cualquier distancia pequeña $ε > 0$ alrededor de $L$. Debe haber entonces una distancia $δ > 0$ alrededor de $a$ que le sirva: **todo** $x$ del dominio con $0 < |x − a| < δ$ da $|f(x) − L| < ε$. Si encontramos un $δ$ así para **todo** $ε$, escribimos $\\lim_{x→a} f(x) = L$. El dominio debe tener puntos distintos de $a$ tan cerca de $a$ como queramos.",
+            "fr": "« Autant qu’on veut » peut être rendu exact. Choisissez une petite distance $ε > 0$ autour de $L$. Il doit alors exister autour de $a$ une distance $δ > 0$ qui convient : **tout** $x$ du domaine avec $0 < |x − a| < δ$ donne $|f(x) − L| < ε$. Si l’on trouve un tel $δ$ pour **tout** $ε$, on écrit $\\lim_{x→a} f(x) = L$. Le domaine doit avoir des points autres que $a$ aussi proches de $a$ qu’on veut."
           }
         },
         {
@@ -280,19 +280,19 @@
         {
           "t": "def",
           "text": {
-            "en": "For continuity at $a$, first require that $f(a)$ is defined. Then for every $ε>0$ there must be a $δ>0$ such that every domain input with $|x−a|<δ$ satisfies $|f(x)−f(a)|<ε$. The target is the actual value $f(a)$, and the input $x=a$ is included.",
-            "ar": "للاتصال عند $a$ يجب أولاً أن تكون $f(a)$ معرّفة. ثم يجب أن يوجد لكل $ε>0$ عدد $δ>0$ بحيث إن كل مدخل في المجال يحقّق $|x−a|<δ$ يحقّق أيضاً $|f(x)−f(a)|<ε$. الهدف هو قيمة الدالة نفسها $f(a)$، ويشمل نطاق المدخلات النقطة $x=a$.",
-            "es": "Para la continuidad en $a$, exige primero que $f(a)$ esté definida. Después, para todo $ε>0$ debe existir un $δ>0$ tal que toda entrada del dominio con $|x−a|<δ$ cumpla $|f(x)−f(a)|<ε$. El objetivo es el valor real $f(a)$, y se incluye la entrada $x=a$.",
-            "fr": "Pour la continuité en $a$, il faut d’abord que $f(a)$ soit défini. Ensuite, pour tout $ε>0$, il doit exister un $δ>0$ tel que toute entrée du domaine avec $|x−a|<δ$ vérifie $|f(x)−f(a)|<ε$. La cible est la valeur réelle $f(a)$, et l’entrée $x=a$ est comprise."
+            "en": "For continuity at $a$ we ask the same thing, but now the target is the function's own value $f(a)$, so $f(a)$ must exist. For every $ε>0$ there must be a $δ>0$ such that every input in the domain with $|x−a|<δ$ gives $|f(x)−f(a)|<ε$. This time $x=a$ is allowed too.",
+            "ar": "للاتصال عند $a$ نطلب الشيء نفسه، لكن الهدف الآن هو قيمة الدالة نفسها $f(a)$، لذلك يجب أن تكون $f(a)$ موجودة. ولكل $ε>0$ يجب أن يوجد $δ>0$ بحيث إن كل مدخل في المجال يحقق $|x−a|<δ$ يعطي $|f(x)−f(a)|<ε$. وهنا يُسمح أيضاً بأن يكون $x=a$.",
+            "es": "Para la continuidad en $a$ pedimos lo mismo, pero ahora la meta es el propio valor de la función, $f(a)$, así que $f(a)$ debe existir. Para todo $ε>0$ debe haber un $δ>0$ tal que toda entrada del dominio con $|x−a|<δ$ dé $|f(x)−f(a)|<ε$. Esta vez también se permite $x=a$.",
+            "fr": "Pour la continuité en $a$, on demande la même chose, mais la cible est maintenant la valeur $f(a)$ de la fonction : $f(a)$ doit donc exister. Pour tout $ε>0$, il doit exister un $δ>0$ tel que toute entrée du domaine avec $|x−a|<δ$ donne $|f(x)−f(a)|<ε$. Cette fois, $x=a$ est aussi permis."
           }
         },
         {
           "t": "p",
           "text": {
-            "en": "The line is $y=x+2$ near $x=2$. Start with the horizontal $ε$ band. Narrow the vertical $δ$ band until the line inside it fits. Then change the value at $x=2$ and watch what happens to the limit and to continuity.",
-            "ar": "المستقيم في الرسم هو $y=x+2$ قرب $x=2$. ابدأ بالنطاق الأفقي $ε$. ضيّق النطاق الرأسي $δ$ حتى يقع الجزء المحصور من المستقيم داخل النطاق الأفقي. ثم غيّر قيمة الدالة عند $x=2$ ولاحظ ما يحدث للنهاية والاتصال.",
-            "es": "La recta es $y=x+2$ cerca de $x=2$. Empieza con la banda horizontal $ε$. Estrecha la banda vertical $δ$ hasta que quepa la parte de la recta que contiene. Luego cambia el valor en $x=2$ y observa qué ocurre con el límite y con la continuidad.",
-            "fr": "La droite est $y=x+2$ près de $x=2$. Commencez par la bande horizontale $ε$. Rétrécissez la bande verticale $δ$ jusqu’à ce que la partie de la droite qu’elle contient tienne dans la première. Changez ensuite la valeur en $x=2$ et observez ce qui arrive à la limite et à la continuité."
+            "en": "The line in the drawing is $y=x+2$ near $x=2$. First choose the height of the horizontal band, $ε$. Then make the vertical band, $δ$, narrower until the piece of the line inside it also fits in the horizontal band. After that, change the value of the function at $x=2$ only. The limit stays the same, but the function may stop being continuous.",
+            "ar": "المستقيم في الرسم هو $y=x+2$ قرب $x=2$. اختر أولاً ارتفاع الشريط الأفقي $ε$. ثم ضيّق الشريط الرأسي $δ$ حتى يصبح الجزء الواقع داخله من المستقيم داخل الشريط الأفقي أيضاً. بعد ذلك غيّر قيمة الدالة عند $x=2$ فقط. ستبقى النهاية كما هي، لكن الدالة قد لا تبقى متصلة.",
+            "es": "La recta del dibujo es $y=x+2$ cerca de $x=2$. Primero elige la altura de la banda horizontal, $ε$. Luego estrecha la banda vertical, $δ$, hasta que el trozo de recta que queda dentro quepa también en la banda horizontal. Después cambia solo el valor de la función en $x=2$. El límite sigue igual, pero la función puede dejar de ser continua.",
+            "fr": "La droite du dessin est $y=x+2$ près de $x=2$. Choisissez d’abord la hauteur de la bande horizontale, $ε$. Rétrécissez ensuite la bande verticale, $δ$, jusqu’à ce que le morceau de droite à l’intérieur tienne aussi dans la bande horizontale. Puis changez seulement la valeur de la fonction en $x=2$. La limite reste la même, mais la fonction peut ne plus être continue."
           }
         },
         {
@@ -333,10 +333,10 @@
         {
           "t": "def",
           "text": {
-            "en": "For continuity at $a$, the value $f(a)$ must be defined. For every $ε>0$, there must be a $δ>0$ such that every $x$ in the domain with $|x−a|<δ$ satisfies $|f(x)−f(a)|<ε$. In other words, the nearby values approach the actual value at $a$.",
-            "ar": "لكي تكون الدالة متصلة عند $a$، يجب أن تكون $f(a)$ معرّفة. ولكل $ε>0$ يجب أن يوجد $δ>0$ بحيث إن كل $x$ في المجال تحقق $|x−a|<δ$ تحقق أيضاً $|f(x)−f(a)|<ε$. أي إن القيم القريبة تقترب من قيمة الدالة الفعلية عند $a$.",
-            "es": "Para la continuidad en $a$, el valor $f(a)$ debe estar definido. Para todo $ε>0$ debe existir un $δ>0$ tal que todo $x$ del dominio con $|x−a|<δ$ cumpla $|f(x)−f(a)|<ε$. En otras palabras, los valores cercanos se acercan al valor real en $a$.",
-            "fr": "Pour la continuité en $a$, la valeur $f(a)$ doit être définie. Pour tout $ε>0$, il doit exister un $δ>0$ tel que tout $x$ du domaine avec $|x−a|<δ$ vérifie $|f(x)−f(a)|<ε$. Autrement dit, les valeurs voisines s’approchent de la valeur réelle en $a$."
+            "en": "In short, a function is continuous at $a$ when three things are true: it has a value $f(a)$, it has a limit at $a$, and the two are equal. In symbols: for every $ε>0$ there is a $δ>0$ such that every $x$ in the domain with $|x−a|<δ$ gives $|f(x)−f(a)|<ε$.",
+            "ar": "باختصار، تكون الدالة متصلة عند $a$ عندما تصح ثلاثة أشياء: لها قيمة $f(a)$، ولها نهاية عند $a$، والقيمة والنهاية متساويتان. وبالرموز: لكل $ε>0$ يوجد $δ>0$ بحيث إن كل $x$ في المجال تحقق $|x−a|<δ$ تعطي $|f(x)−f(a)|<ε$.",
+            "es": "En resumen, una función es continua en $a$ cuando se cumplen tres cosas: tiene un valor $f(a)$, tiene un límite en $a$ y los dos son iguales. En símbolos: para todo $ε>0$ existe un $δ>0$ tal que todo $x$ del dominio con $|x−a|<δ$ da $|f(x)−f(a)|<ε$.",
+            "fr": "En résumé, une fonction est continue en $a$ quand trois choses sont vraies : elle a une valeur $f(a)$, elle a une limite en $a$, et les deux sont égales. Avec des symboles : pour tout $ε>0$, il existe un $δ>0$ tel que tout $x$ du domaine avec $|x−a|<δ$ donne $|f(x)−f(a)|<ε$."
           }
         }
       ]
@@ -391,10 +391,10 @@
     {
       "t": "why",
       "text": {
-        "en": "At $x = 2$ the fraction $[[x^2 − 4|x − 2]]$ is $[[0|0]]$, which has no value. But for every other $x$ it equals $x + 2$ (cancel the factor $x − 2$). The limit only cares about values **near** 2, and near 2 the function is near 4.",
-        "ar": "عند $x = 2$ يصبح الكسر $[[x^2 − 4|x − 2]]$ مساوياً لـ $[[0|0]]$، وهذا لا قيمة له. لكنه لكل $x$ أخرى يساوي $x + 2$ (بعد اختصار العامل $x − 2$). والنهاية لا تهتم إلا بالقيم **القريبة** من ٢، وقرب ٢ تقترب الدالة من ٤.",
-        "es": "En $x = 2$ la fracción $[[x^2 − 4|x − 2]]$ es $[[0|0]]$, que no tiene valor. Pero para cualquier otro $x$ es igual a $x + 2$ (cancela el factor $x − 2$). Al límite solo le importan los valores **cercanos** a 2, y cerca de 2 la función está cerca de 4.",
-        "fr": "En $x = 2$, la fraction $[[x^2 − 4|x − 2]]$ donne $[[0|0]]$, qui n’a pas de valeur. Mais pour tout autre $x$, elle est égale à $x + 2$ (on simplifie le facteur $x − 2$). La limite ne s’intéresse qu’aux valeurs **proches** de 2, et près de 2 la fonction est proche de 4."
+        "en": "Put $x = 2$ into $[[x^2 − 4|x − 2]]$ and you get $[[0|0]]$, which has no value. But the top is $(x − 2)(x + 2)$, so for every other $x$ we can cancel $x − 2$ and only $x + 2$ is left. Now take numbers near 2: $x = 1.9$ gives 3.9 and $x = 2.01$ gives 4.01. The results approach 4, so the limit is 4. A limit cares only about what happens **near** 2, not at 2.",
+        "ar": "ضع $x = 2$ في $[[x^2 − 4|x − 2]]$ فتحصل على $[[0|0]]$، وهذا لا قيمة له. لكن البسط هو $(x − 2)(x + 2)$، فإذا كانت $x$ أي عدد آخر اختصرنا $x − 2$ وبقي $x + 2$ فقط. والآن خذ أعداداً قريبة من ٢: $x = 1.9$ تعطي ٣٫٩، و$x = 2.01$ تعطي ٤٫٠١. النواتج تقترب من ٤، إذن النهاية ٤. فالنهاية تهتم بما يحدث **قرب** العدد ٢ فقط، لا عنده.",
+        "es": "Pon $x = 2$ en $[[x^2 − 4|x − 2]]$ y obtienes $[[0|0]]$, que no tiene valor. Pero arriba está $(x − 2)(x + 2)$, así que para cualquier otro $x$ podemos simplificar $x − 2$ y queda solo $x + 2$. Ahora toma números cercanos a 2: $x = 1.9$ da 3.9 y $x = 2.01$ da 4.01. Los resultados se acercan a 4, así que el límite es 4. Al límite solo le importa lo que ocurre **cerca** de 2, no en 2.",
+        "fr": "Mettez $x = 2$ dans $[[x^2 − 4|x − 2]]$ : on obtient $[[0|0]]$, qui n’a pas de valeur. Mais le haut est $(x − 2)(x + 2)$ : pour tout autre $x$, on peut simplifier par $x − 2$ et il ne reste que $x + 2$. Prenez maintenant des nombres proches de 2 : $x = 1.9$ donne 3.9 et $x = 2.01$ donne 4.01. Les résultats s’approchent de 4, donc la limite est 4. Une limite ne s’intéresse qu’à ce qui se passe **près** de 2, pas en 2."
       }
     },
     {
@@ -467,10 +467,10 @@
             "fr": "Finance"
           },
           "text": {
-            "en": "If a bank adds profit every month, then every day, then every hour, the total grows but never passes a fixed limit.",
-            "ar": "إذا أضاف المصرف الربح كل شهر ثم كل يوم ثم كل ساعة، يزيد المجموع لكنه لا يتجاوز نهاية محددة.",
-            "es": "Si un banco suma intereses cada mes, luego cada día y luego cada hora, el total crece, pero nunca supera un límite fijo.",
-            "fr": "Si une banque ajoute les intérêts chaque mois, puis chaque jour, puis chaque heure, le total augmente mais ne dépasse jamais une limite fixe."
+            "en": "A bank may add interest once a year, once a month or every day. Adding it more often gives a little more money each time, but the total never passes a certain amount. That amount is a limit.",
+            "ar": "قد يضيف المصرف الربح مرة في السنة أو كل شهر أو كل يوم. وكلما زاد عدد المرات زاد المال قليلاً، لكن المجموع لا يتجاوز مبلغاً معيّناً أبداً. هذا المبلغ نهاية.",
+            "es": "Un banco puede añadir intereses una vez al año, cada mes o cada día. Cuanto más a menudo lo hace, algo más de dinero hay, pero el total nunca pasa de cierta cantidad. Esa cantidad es un límite.",
+            "fr": "Une banque peut ajouter les intérêts une fois par an, chaque mois ou chaque jour. Plus elle le fait souvent, plus il y a d’argent, mais le total ne dépasse jamais un certain montant. Ce montant est une limite."
           }
         },
         {
@@ -591,16 +591,16 @@
           "fr": "Une limite est la valeur dont s’approche une fonction près d’un point."
         },
         {
-          "en": "$[[0|0]]$ forms often simplify by cancelling a common factor.",
-          "ar": "صيغ $[[0|0]]$ تُبسّط غالباً باختصار عامل مشترك.",
-          "es": "Las formas $[[0|0]]$ suelen simplificarse al cancelar un factor común.",
-          "fr": "Les formes $[[0|0]]$ se simplifient souvent en supprimant un facteur commun."
+          "en": "If you get $[[0|0]]$, try to cancel a common factor first, then look at the values near the point.",
+          "ar": "إذا حصلت على $[[0|0]]$ فحاول أولاً أن تختصر عاملاً مشتركاً، ثم انظر إلى القيم القريبة من النقطة.",
+          "es": "Si obtienes $[[0|0]]$, intenta primero simplificar un factor común y luego mira los valores cercanos al punto.",
+          "fr": "Si vous obtenez $[[0|0]]$, essayez d’abord de simplifier par un facteur commun, puis regardez les valeurs près du point."
         },
         {
-          "en": "Continuous = the limit equals the actual value: no breaks.",
-          "ar": "الاتصال = النهاية تساوي القيمة الفعلية: لا انقطاع.",
-          "es": "Continua = el límite es igual al valor real: sin cortes.",
-          "fr": "Continue = la limite est égale à la valeur réelle : pas de coupure."
+          "en": "A function is continuous at a point when its value there equals the limit, so the graph has no break.",
+          "ar": "تكون الدالة متصلة عند نقطة عندما تساوي قيمتها هناك النهاية، فلا يكون في الرسم انقطاع.",
+          "es": "Una función es continua en un punto cuando su valor ahí es igual al límite, y la gráfica no se corta.",
+          "fr": "Une fonction est continue en un point quand sa valeur y est égale à la limite : la courbe n’a pas de coupure."
         }
       ]
     }
@@ -668,15 +668,15 @@
     }
   ],
   "definition": {
-    "en": "A limit is the value a function gets close to as its input gets close to a point. The function is continuous there if its value at the point equals that limit, so the graph has no hole or jump.",
-    "ar": "النهاية هي القيمة التي تقترب منها الدالة عندما يقترب المُدخل من نقطة. وتكون الدالة متصلة هناك إذا كانت قيمتها عند النقطة تساوي هذه النهاية، فلا يكون في الرسم ثقب أو قفزة.",
-    "es": "Un límite es el valor al que se acerca una función cuando la entrada se acerca a un punto. La función es continua allí si su valor en el punto es igual a ese límite: la gráfica no tiene hueco ni salto.",
-    "fr": "Une limite est la valeur dont une fonction s’approche quand l’entrée s’approche d’un point. La fonction y est continue si sa valeur au point est égale à cette limite : le graphique n’a ni trou ni saut."
+    "en": "A **limit** is the number a function gets close to as we move towards a point. It answers the question \"where is it heading?\", even if the function has no value at the point itself. A function is **continuous** at a point when it really arrives there: you can draw the graph through the point without lifting your pen.",
+    "ar": "**النهاية** هي العدد الذي تقترب منه الدالة عندما نقترب من نقطة. فهي تجيب عن السؤال «إلى أين تتجه الدالة؟»، حتى لو لم تكن للدالة قيمة عند النقطة نفسها. وتكون الدالة **متصلة** عند نقطة عندما تصل فعلاً إلى ذلك العدد: أي يمكنك أن ترسم المنحنى ماراً بالنقطة دون أن ترفع القلم.",
+    "es": "Un **límite** es el número al que se acerca una función cuando nos acercamos a un punto. Responde a la pregunta «¿hacia dónde va?», aunque la función no tenga valor en ese punto. Una función es **continua** en un punto cuando de verdad llega ahí: puedes dibujar la gráfica pasando por el punto sin levantar el lápiz.",
+    "fr": "Une **limite** est le nombre dont une fonction s’approche quand on s’approche d’un point. Elle répond à la question « où va-t-elle ? », même si la fonction n’a pas de valeur en ce point. Une fonction est **continue** en un point quand elle y arrive vraiment : on peut tracer la courbe en passant par le point sans lever le crayon."
   },
   "definitionNote": {
-    "en": "Come towards $a$ from either side and the height goes towards $L$. The open circle is a hole, so this function is not continuous at $a$.",
-    "ar": "اقترب من $a$ من أي جهة فيقترب الارتفاع من $L$. والدائرة المفتوحة ثقب، لذلك هذه الدالة غير متصلة عند $a$.",
-    "es": "Acércate a $a$ por cualquier lado y la altura se acerca a $L$. El círculo abierto es un hueco: esta función no es continua en $a$.",
-    "fr": "Approchez-vous de $a$ d’un côté ou de l’autre : la hauteur s’approche de $L$. Le cercle vide est un trou : cette fonction n’est pas continue en $a$."
+    "en": "Come towards $a$ from the left or from the right, and the height of the curve gets close to $L$. The open circle is a hole: the function never reaches $L$ there, so it is not continuous at $a$.",
+    "ar": "اقترب من $a$ من اليمين أو من اليسار فيقترب ارتفاع المنحنى من $L$. والدائرة المفتوحة ثقب: لا تصل الدالة إلى $L$ عندها، لذلك فهي غير متصلة عند $a$.",
+    "es": "Acércate a $a$ por la izquierda o por la derecha y la altura de la curva se acerca a $L$. El círculo abierto es un hueco: la función no llega ahí a $L$, así que no es continua en $a$.",
+    "fr": "Approchez-vous de $a$ par la gauche ou par la droite : la hauteur de la courbe s’approche de $L$. Le cercle ouvert est un trou : la fonction n’y atteint pas $L$, donc elle n’est pas continue en $a$."
   }
 }

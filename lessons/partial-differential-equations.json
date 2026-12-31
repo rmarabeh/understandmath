@@ -17,10 +17,10 @@
     "fr": "Équations aux dérivées partielles"
   },
   "definition": {
-    "en": "A **partial differential equation** describes a quantity that depends on two or more things at once, such as heat that depends on place and on time. It links the changes in each one. A partial derivative measures one change while the others stay fixed.",
-    "ar": "**المعادلة التفاضلية الجزئية** تصف مقداراً يعتمد على شيئين أو أكثر معاً، مثل الحرارة التي تعتمد على المكان وعلى الزمن. وهي تربط بين تغيّراته بالنسبة إلى كل منها. والمشتقة الجزئية تقيس تغيّراً واحداً مع تثبيت الباقي.",
-    "es": "Una **ecuación en derivadas parciales** describe una cantidad que depende de dos o más cosas a la vez, como el calor, que depende del lugar y del tiempo. Relaciona los cambios respecto a cada una. Una derivada parcial mide un cambio mientras lo demás queda fijo.",
-    "fr": "Une **équation aux dérivées partielles** décrit une quantité qui dépend de deux choses ou plus à la fois, comme la chaleur, qui dépend du lieu et du temps. Elle relie les variations selon chacune. Une dérivée partielle mesure une variation, les autres restant fixes."
+    "en": "Some quantities depend on more than one thing. The heat in a metal rod depends on **where** you touch it and also on **when**. A **partial differential equation** is a rule that links these changes: how the heat changes with time, and how it changes from one place to the next.",
+    "ar": "بعض المقادير يعتمد على أكثر من شيء. فحرارة قضيب معدني تعتمد على **المكان** الذي تلمسه، وتعتمد أيضاً على **الوقت**. و**المعادلة التفاضلية الجزئية** قاعدة تربط بين هذه التغيّرات: كيف تتغيّر الحرارة مع مرور الوقت، وكيف تتغيّر من مكان إلى المكان المجاور.",
+    "es": "Algunas cantidades dependen de más de una cosa. El calor de una varilla de metal depende de **dónde** la tocas y también de **cuándo**. Una **ecuación en derivadas parciales** es una regla que relaciona esos cambios: cómo cambia el calor con el tiempo y cómo cambia de un lugar al de al lado.",
+    "fr": "Certaines quantités dépendent de plusieurs choses. La chaleur d’une tige de métal dépend de **l’endroit** où on la touche, et aussi du **moment**. Une **équation aux dérivées partielles** est une règle qui relie ces changements : comment la chaleur change avec le temps, et comment elle change d’un endroit à l’endroit voisin."
   },
   "definitionNote": {
     "en": "Each row is the same rod at a later time. The heat in the middle spreads out along $x$ as $t$ grows.",
@@ -36,22 +36,22 @@
   },
   "objectives": [
     {
-      "en": "Read ordinary and partial derivatives in context.",
-      "ar": "اقرأ المشتقات العادية والجزئية في سياقها.",
-      "es": "Leer derivadas ordinarias y parciales en contexto.",
-      "fr": "Lire des dérivées ordinaires et partielles en contexte."
+      "en": "Tell a change with time apart from a change from place to place.",
+      "ar": "التمييز بين التغيّر مع الزمن والتغيّر من مكان إلى آخر.",
+      "es": "Distinguir un cambio con el tiempo de un cambio de un lugar a otro.",
+      "fr": "Distinguer un changement dans le temps d’un changement d’un endroit à l’autre."
     },
     {
-      "en": "Interpret the heat equation, its initial profile, and its end conditions.",
-      "ar": "فسّر معادلة الحرارة والتوزيع الابتدائي وشروط الطرفين.",
-      "es": "Interpretar la ecuación del calor, su perfil inicial y sus condiciones en los extremos.",
-      "fr": "Interpréter l’équation de la chaleur, son profil initial et ses conditions aux extrémités."
+      "en": "Read the heat equation, the heat at the start, and what happens at the two ends.",
+      "ar": "قراءة معادلة الحرارة، ومعرفة الحرارة عند البداية وما يحدث عند الطرفين.",
+      "es": "Leer la ecuación del calor, el calor al principio y lo que ocurre en los dos extremos.",
+      "fr": "Lire l’équation de la chaleur, la chaleur au départ et ce qui se passe aux deux bouts."
     },
     {
-      "en": "Verify a candidate heat profile by differentiating it.",
-      "ar": "تحقّق من منحنى حرارة مقترح باشتقاقه.",
-      "es": "Verificar un perfil de calor propuesto derivándolo.",
-      "fr": "Vérifier un profil de chaleur proposé en le dérivant."
+      "en": "Check that a suggested heat curve really follows the rule.",
+      "ar": "التأكد من أن منحنى حرارة مقترحاً يتبع القاعدة فعلاً.",
+      "es": "Comprobar que una curva de calor propuesta cumple de verdad la regla.",
+      "fr": "Vérifier qu’une courbe de chaleur proposée suit bien la règle."
     }
   ],
   "blocks": [
@@ -86,10 +86,10 @@
     {
       "t": "why",
       "text": {
-        "en": "The heat equation is $u_t=κu_{xx}$ with $κ>0$. In words: a place that is warmer than the average of its neighbours cools down, and a place that is colder warms up. At the top of the hump, both sides are cooler, so the top falls.",
-        "ar": "معادلة الحرارة هي $u_t=κu_{xx}$ حيث $κ>0$. وبالكلمات: الموضع الأدفأ من متوسط جيرانه يبرد، والأبرد منه يدفأ. وعند قمة الحرارة يكون الجانبان أبرد، فتنخفض القمة.",
-        "es": "La ecuación del calor es $u_t=κu_{xx}$ con $κ>0$. En palabras: un lugar más caliente que el promedio de sus vecinos se enfría, y uno más frío se calienta. En lo alto de la joroba los dos lados están más fríos, así que baja.",
-        "fr": "L’équation de la chaleur est $u_t=κu_{xx}$ avec $κ>0$. En mots : un endroit plus chaud que la moyenne de ses voisins refroidit, et un endroit plus froid se réchauffe. Au sommet de la bosse, les deux côtés sont plus froids, donc le sommet descend."
+        "en": "Heat always moves from the hotter place to the colder one. So a spot that is hotter than its neighbours cools down, and a spot that is colder than its neighbours warms up. The top of the curve has colder places on both sides, so it goes down. The equation $u_t=κu_{xx}$ says the same thing in symbols: $u_t$ is how fast the heat at a spot changes, $u_{xx}$ compares the spot with its neighbours, and $κ$ is a positive number that says how well the metal carries heat.",
+        "ar": "تنتقل الحرارة دائماً من المكان الأسخن إلى المكان الأبرد. لذلك فالموضع الأسخن من جيرانه يبرد، والموضع الأبرد من جيرانه يسخن. وقمة المنحنى على جانبيها مكانان أبرد منها، ولهذا تنخفض. والمعادلة $u_t=κu_{xx}$ تقول الكلام نفسه بالرموز: $u_t$ هي سرعة تغيّر حرارة الموضع، و$u_{xx}$ تقارن الموضع بجيرانه، و$κ$ عدد موجب يبيّن مدى سهولة انتقال الحرارة في المعدن.",
+        "es": "El calor siempre va del lugar más caliente al más frío. Por eso un punto más caliente que sus vecinos se enfría y uno más frío que sus vecinos se calienta. La cima de la curva tiene lugares más fríos a los dos lados, así que baja. La ecuación $u_t=κu_{xx}$ dice lo mismo con símbolos: $u_t$ es la rapidez con que cambia el calor de un punto, $u_{xx}$ compara el punto con sus vecinos y $κ$ es un número positivo que indica lo bien que el metal conduce el calor.",
+        "fr": "La chaleur va toujours de l’endroit le plus chaud vers le plus froid. Un point plus chaud que ses voisins refroidit donc, et un point plus froid que ses voisins se réchauffe. Le sommet de la courbe a des endroits plus froids des deux côtés : il descend. L’équation $u_t=κu_{xx}$ dit la même chose avec des symboles : $u_t$ est la vitesse à laquelle la chaleur d’un point change, $u_{xx}$ compare le point à ses voisins, et $κ$ est un nombre positif qui indique si le métal conduit bien la chaleur."
       }
     },
     {
@@ -104,10 +104,10 @@
     {
       "t": "def",
       "text": {
-        "en": "For one point, the temperature $T(t)$ depends only on time, so an ordinary derivative is enough. For the whole rod, $u(x,t)$ depends on the place $x$ and the time $t$. Then $∂u/∂t$ is the change over time while you stay at one place, and $∂u/∂x$ is the change along the rod at one moment.",
-        "ar": "عند نقطة واحدة تعتمد الحرارة $T(t)$ على الزمن فقط، فتكفي المشتقة العادية. أما للقضيب كله فتعتمد $u(x,t)$ على المكان $x$ والزمن $t$. وعندها $∂u/∂t$ هي التغيّر مع الزمن وأنت ثابت في مكان واحد، و$∂u/∂x$ هي التغيّر على طول القضيب في لحظة واحدة.",
-        "es": "En un solo punto, la temperatura $T(t)$ depende solo del tiempo y basta una derivada ordinaria. En toda la varilla, $u(x,t)$ depende del lugar $x$ y del tiempo $t$. Entonces $∂u/∂t$ es el cambio con el tiempo sin moverse de un lugar, y $∂u/∂x$ es el cambio a lo largo de la varilla en un instante.",
-        "fr": "En un seul point, la température $T(t)$ ne dépend que du temps : une dérivée ordinaire suffit. Pour toute la tige, $u(x,t)$ dépend du lieu $x$ et du temps $t$. Alors $∂u/∂t$ est la variation dans le temps en restant au même endroit, et $∂u/∂x$ la variation le long de la tige à un instant donné."
+        "en": "If we watch only one spot, the heat depends on time alone, so an ordinary differential equation is enough. If we watch the whole rod, the heat $u(x,t)$ depends on the place $x$ and the time $t$, and we can ask two different questions. Stay at one spot and wait: how fast does the heat change? This is $∂u/∂t$. Stop the clock and move along the rod: how fast does the heat change? This is $∂u/∂x$. Each of these is called a **partial derivative**, because only one thing changes and the other stays fixed.",
+        "ar": "إذا راقبنا موضعاً واحداً فقط فالحرارة تعتمد على الزمن وحده، وتكفينا معادلة تفاضلية عادية. أما إذا راقبنا القضيب كله فالحرارة $u(x,t)$ تعتمد على المكان $x$ والزمن $t$، ويمكننا أن نسأل سؤالين مختلفين. نبقى في موضع واحد وننتظر: ما سرعة تغيّر الحرارة؟ هذه هي $∂u/∂t$. ثم نوقف الزمن ونتحرك على القضيب: ما سرعة تغيّر الحرارة؟ هذه هي $∂u/∂x$. وكل واحدة منهما تسمّى **مشتقة جزئية**، لأننا نغيّر شيئاً واحداً ونثبّت الآخر.",
+        "es": "Si miramos un solo punto, el calor depende solo del tiempo y basta una ecuación diferencial ordinaria. Si miramos toda la varilla, el calor $u(x,t)$ depende del lugar $x$ y del tiempo $t$, y podemos hacer dos preguntas distintas. Quédate en un punto y espera: ¿con qué rapidez cambia el calor? Eso es $∂u/∂t$. Para el reloj y muévete por la varilla: ¿con qué rapidez cambia el calor? Eso es $∂u/∂x$. Cada una se llama **derivada parcial**, porque cambia una sola cosa y la otra queda fija.",
+        "fr": "Si l’on observe un seul point, la chaleur ne dépend que du temps et une équation différentielle ordinaire suffit. Si l’on observe toute la tige, la chaleur $u(x,t)$ dépend de l’endroit $x$ et du temps $t$, et on peut poser deux questions. Restez au même endroit et attendez : à quelle vitesse la chaleur change-t-elle ? C’est $∂u/∂t$. Arrêtez l’horloge et déplacez-vous le long de la tige : à quelle vitesse la chaleur change-t-elle ? C’est $∂u/∂x$. Chacune s’appelle une **dérivée partielle**, car une seule chose change et l’autre reste fixe."
       }
     },
     {
@@ -214,10 +214,10 @@
     {
       "t": "p",
       "text": {
-        "en": "For this particular sine-shaped profile, its height multiplier depends only on time. Writing $u(x,t)=a(t)sin(πx)$ gives the ODE $a′=−π²a$. This illustrates how an ODE can describe a single mode of a PDE.",
-        "ar": "لهذا التوزيع الجيبي بالذات، يعتمد معامل ارتفاعه على الزمن وحده. كتابة $u(x,t)=a(t)sin(πx)$ تعطي المعادلة العادية $a′=−π²a$. هكذا قد تصف معادلة عادية نمطاً واحداً من حلّ معادلة جزئية.",
-        "es": "En este perfil concreto con forma de seno, el multiplicador de su altura depende solo del tiempo. Escribir $u(x,t)=a(t)sen(πx)$ da la EDO $a′=−π²a$. Esto ilustra cómo una EDO puede describir un solo modo de una EDP.",
-        "fr": "Pour ce profil particulier en forme de sinus, le facteur de hauteur ne dépend que du temps. En écrivant $u(x,t)=a(t)sin(πx)$, on obtient l’EDO $a′=−π²a$. Cela montre comment une EDO peut décrire un seul mode d’une EDP."
+        "en": "In this example the heat curve is a single hump. As time passes the hump keeps its shape and only gets lower. So we need to follow just one number, the height of the hump, which we call $a(t)$. It follows the simple rule $a′=−π²a$: the higher the hump, the faster it drops. A problem about the whole rod has become a problem about one number.",
+        "ar": "في هذا المثال يكون منحنى الحرارة قمة واحدة. ومع مرور الوقت تحافظ القمة على شكلها وينخفض ارتفاعها فقط. لذلك يكفي أن نتابع عدداً واحداً هو ارتفاع القمة، ونسمّيه $a(t)$. وهو يتبع قاعدة بسيطة $a′=−π²a$، أي كلما كانت القمة أعلى انخفضت أسرع. وهكذا تحوّلت مسألة عن القضيب كله إلى مسألة عن عدد واحد.",
+        "es": "En este ejemplo la curva del calor es una sola joroba. Con el tiempo la joroba conserva su forma y solo pierde altura. Por eso basta seguir un número, la altura de la joroba, que llamamos $a(t)$. Cumple una regla sencilla, $a′=−π²a$: cuanto más alta es la joroba, más rápido baja. Un problema sobre toda la varilla se ha convertido en un problema sobre un solo número.",
+        "fr": "Dans cet exemple, la courbe de chaleur est une seule bosse. Avec le temps, la bosse garde sa forme et perd seulement de la hauteur. Il suffit donc de suivre un seul nombre, la hauteur de la bosse, notée $a(t)$. Elle suit une règle simple, $a′=−π²a$ : plus la bosse est haute, plus elle descend vite. Un problème sur toute la tige est devenu un problème sur un seul nombre."
       },
       "ofExample": true
     },
@@ -335,16 +335,16 @@
       "t": "summary",
       "items": [
         {
-          "en": "An ODE uses one independent variable. A PDE takes partial derivatives of a function with multiple independent variables.",
-          "ar": "تستخدم المعادلة العادية متغيّراً مستقلاً واحداً. وتستخدم الجزئية مشتقات جزئية لدالة ذات عدة متغيّرات مستقلة.",
-          "es": "Una EDO usa una variable independiente. Una EDP toma derivadas parciales de una función con varias variables independientes.",
-          "fr": "Une EDO utilise une seule variable indépendante. Une EDP utilise les dérivées partielles d’une fonction de plusieurs variables indépendantes."
+          "en": "Use an ordinary equation when the quantity depends on one thing, such as time. Use a partial equation when it depends on more than one, such as time and place.",
+          "ar": "نستخدم المعادلة العادية عندما يعتمد المقدار على شيء واحد مثل الزمن، والمعادلة الجزئية عندما يعتمد على أكثر من شيء مثل الزمن والمكان.",
+          "es": "Usa una ecuación ordinaria cuando la cantidad depende de una sola cosa, como el tiempo. Usa una en derivadas parciales cuando depende de más de una, como el tiempo y el lugar.",
+          "fr": "On utilise une équation ordinaire quand la quantité dépend d’une seule chose, comme le temps, et une équation aux dérivées partielles quand elle dépend de plusieurs, comme le temps et l’endroit."
         },
         {
-          "en": "Initial conditions describe the starting profile. Boundary conditions describe the ends through time.",
-          "ar": "تصف الشروط الابتدائية التوزيع عند البداية، وتصف الشروط الحدّية الطرفين عبر الزمن.",
-          "es": "Las condiciones iniciales describen el perfil de partida. Las condiciones de contorno describen los extremos a lo largo del tiempo.",
-          "fr": "Les conditions initiales décrivent le profil de départ. Les conditions aux limites décrivent les extrémités au cours du temps."
+          "en": "To find the answer we also need to know the heat all along the rod at the start, and what happens at its two ends as time passes.",
+          "ar": "لنجد الحل نحتاج أيضاً إلى معرفة حرارة القضيب كله عند البداية، وما يحدث عند طرفيه مع مرور الوقت.",
+          "es": "Para hallar la respuesta también necesitamos saber el calor de toda la varilla al principio y lo que ocurre en sus dos extremos con el tiempo.",
+          "fr": "Pour trouver la réponse, il faut aussi connaître la chaleur de toute la tige au départ, et ce qui se passe à ses deux bouts au fil du temps."
         }
       ]
     }

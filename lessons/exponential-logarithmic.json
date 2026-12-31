@@ -25,16 +25,16 @@
   },
   "objectives": [
     {
-      "en": "Tell exponential growth from linear growth.",
-      "ar": "التمييز بين النمو الأسي والنمو الخطي.",
-      "es": "Distinguir el crecimiento exponencial del lineal.",
-      "fr": "Distinguer la croissance exponentielle de la croissance linéaire."
+      "en": "Tell growth by multiplying (exponential) from growth by adding (linear).",
+      "ar": "التمييز بين النمو بالضرب (الأسي) والنمو بالجمع (الخطي).",
+      "es": "Distinguir el crecimiento que multiplica (exponencial) del que suma (lineal).",
+      "fr": "Distinguer la croissance qui multiplie (exponentielle) de celle qui ajoute (linéaire)."
     },
     {
-      "en": "Model growth and decay with $a · b^t$.",
-      "ar": "نمذجة النمو والاضمحلال بالصيغة $a · b^t$.",
-      "es": "Modelar crecimiento y decrecimiento con $a · b^t$.",
-      "fr": "Modéliser la croissance et la décroissance avec $a · b^t$."
+      "en": "Use $a · b^t$ to describe something that grows or shrinks.",
+      "ar": "استخدام $a · b^t$ لوصف شيء يزيد أو يتناقص.",
+      "es": "Usar $a · b^t$ para describir algo que crece o disminuye.",
+      "fr": "Utiliser $a · b^t$ pour décrire une chose qui augmente ou diminue."
     },
     {
       "en": "Describe where Euler’s number comes from and what ln means.",
@@ -43,10 +43,10 @@
       "fr": "Décrire d’où vient le nombre d’Euler et ce que signifie ln."
     },
     {
-      "en": "Use logarithms to find how long growth takes.",
-      "ar": "استخدام اللوغاريتمات لإيجاد مدة النمو.",
-      "es": "Usar logaritmos para hallar cuánto tarda un crecimiento.",
-      "fr": "Utiliser les logarithmes pour trouver la durée d’une croissance."
+      "en": "Use logarithms to find how long it takes to reach an amount.",
+      "ar": "استخدام اللوغاريتمات لمعرفة كم من الوقت نحتاج للوصول إلى مقدار معيّن.",
+      "es": "Usar logaritmos para hallar cuánto se tarda en llegar a una cantidad.",
+      "fr": "Utiliser les logarithmes pour trouver le temps nécessaire pour atteindre une quantité."
     }
   ],
   "blocks": [
@@ -138,10 +138,10 @@
     {
       "t": "p",
       "text": {
-        "en": "Sara's savings grow by **adding** a constant (linear). Omar's grow by **multiplying** by a constant (exponential): $A = 1000 × 1.1^t$. To ask \"after how many years will Omar have 5000?\" we must undo the exponent, and that is what a **logarithm** does.",
-        "ar": "مدّخرات سارة تنمو بـ**إضافة** ثابت (نمو خطي)، ومدّخرات عمر تنمو بـ**الضرب** في ثابت (نمو أسي): $A = 1000 × 1.1^t$. ولكي نسأل «بعد كم سنة يصبح لدى عمر ٥٠٠٠؟» يجب أن نعكس الأس، وهذا ما يفعله **اللوغاريتم**.",
-        "es": "Los ahorros de Sara crecen **sumando** una constante (lineal). Los de Omar crecen **multiplicando** por una constante (exponencial): $A = 1000 × 1.1^t$. Para preguntar «¿después de cuántos años tendrá Omar 5000?» hay que deshacer el exponente, y eso es lo que hace un **logaritmo**.",
-        "fr": "L’épargne de Sara croît en **ajoutant** une constante (linéaire). Celle d’Omar croît en **multipliant** par une constante (exponentielle) : $A = 1000 × 1.1^t$. Pour demander « après combien d’années Omar aura-t-il 5000 ? », il faut défaire l’exposant : c’est ce que fait un **logarithme**."
+        "en": "Sara **adds** the same amount every year, so her savings grow linearly. Omar’s money is **multiplied** by the same number every year, so it grows exponentially: after $t$ years he has $A = 1000 × 1.1^t$. Now suppose we ask, “After how many years will Omar have 5000?” Here we know the result and want the exponent $t$. Finding it is the job of the **logarithm**.",
+        "ar": "سارة **تضيف** المبلغ نفسه كل سنة، فنمو مدّخراتها خطي. أما أموال عمر **فتُضرب** في العدد نفسه كل سنة، فنموها أسي: بعد $t$ سنة يكون معه $A = 1000 × 1.1^t$. والآن لنسأل: «بعد كم سنة يصبح لدى عمر ٥٠٠٠؟» هنا نعرف الناتج ونبحث عن الأس $t$. وإيجاده هو عمل **اللوغاريتم**.",
+        "es": "Sara **suma** la misma cantidad cada año, así que sus ahorros crecen de forma lineal. El dinero de Omar se **multiplica** por el mismo número cada año, así que crece de forma exponencial: después de $t$ años tiene $A = 1000 × 1.1^t$. Ahora preguntemos: «¿después de cuántos años tendrá Omar 5000?». Aquí conocemos el resultado y buscamos el exponente $t$. Hallarlo es el trabajo del **logaritmo**.",
+        "fr": "Sara **ajoute** la même somme chaque année : son épargne croît de façon linéaire. L’argent d’Omar est **multiplié** par le même nombre chaque année : il croît de façon exponentielle. Après $t$ années, il a $A = 1000 × 1.1^t$. Demandons maintenant : « après combien d’années Omar aura-t-il 5000 ? » Ici, nous connaissons le résultat et nous cherchons l’exposant $t$. Le trouver, c’est le travail du **logarithme**."
       }
     },
     {
@@ -156,19 +156,19 @@
     {
       "t": "p",
       "text": {
-        "en": "Linear growth **adds** the same amount each step: 100, 110, 120, 130… Exponential growth **multiplies** by the same factor: 100, 110, 121, 133.1… At first they look alike, but multiplying wins enormously in the long run. Bacteria doubling every 20 minutes become millions in a few hours.",
-        "ar": "النمو الخطي **يضيف** المقدار نفسه في كل خطوة: ١٠٠، ١١٠، ١٢٠، ١٣٠… أما النمو الأسي فـ**يضرب** في العامل نفسه: ١٠٠، ١١٠، ١٢١، ١٣٣٫١… يتشابهان في البداية، لكن الضرب يتفوق بفارق هائل على المدى الطويل. فالبكتيريا التي تتضاعف كل ٢٠ دقيقة تصبح ملايين خلال ساعات قليلة.",
-        "es": "El crecimiento lineal **suma** la misma cantidad en cada paso: 100, 110, 120, 130… El crecimiento exponencial **multiplica** por el mismo factor: 100, 110, 121, 133.1… Al principio se parecen, pero a la larga multiplicar gana por muchísimo. Unas bacterias que se duplican cada 20 minutos son millones en pocas horas.",
-        "fr": "La croissance linéaire **ajoute** la même quantité à chaque étape : 100, 110, 120, 130… La croissance exponentielle **multiplie** par le même facteur : 100, 110, 121, 133.1… Au début elles se ressemblent, mais à long terme la multiplication l’emporte énormément. Des bactéries qui doublent toutes les 20 minutes deviennent des millions en quelques heures."
+        "en": "Start both at 100. Linear growth **adds** 10 at every step: 100, 110, 120, 130… Exponential growth **multiplies** by 1.1 at every step: 100, 110, 121, 133.1… At first the two are close. Later, multiplying pulls far ahead, because each step multiplies a bigger number. For example, one bacterium that doubles every 20 minutes becomes more than two million in 7 hours.",
+        "ar": "لنبدأ في الحالتين من ١٠٠. النمو الخطي **يضيف** ١٠ في كل خطوة: ١٠٠، ١١٠، ١٢٠، ١٣٠… والنمو الأسي **يضرب** في ١٫١ في كل خطوة: ١٠٠، ١١٠، ١٢١، ١٣٣٫١… في البداية يكونان متقاربين، ثم يسبق الضرب بفارق كبير، لأن كل خطوة تضرب عدداً أكبر من السابق. مثلاً، بكتيريا واحدة تتضاعف كل ٢٠ دقيقة تصبح أكثر من مليونين خلال ٧ ساعات.",
+        "es": "Empecemos los dos en 100. El crecimiento lineal **suma** 10 en cada paso: 100, 110, 120, 130… El crecimiento exponencial **multiplica** por 1.1 en cada paso: 100, 110, 121, 133.1… Al principio están cerca. Después, multiplicar se adelanta mucho, porque cada paso multiplica un número más grande. Por ejemplo, una bacteria que se duplica cada 20 minutos se convierte en más de dos millones en 7 horas.",
+        "fr": "Partons de 100 dans les deux cas. La croissance linéaire **ajoute** 10 à chaque étape : 100, 110, 120, 130… La croissance exponentielle **multiplie** par 1.1 à chaque étape : 100, 110, 121, 133.1… Au début, les deux sont proches. Ensuite, la multiplication prend beaucoup d’avance, car chaque étape multiplie un nombre plus grand. Par exemple, une bactérie qui double toutes les 20 minutes devient plus de deux millions en 7 heures."
       }
     },
     {
       "t": "def",
       "text": {
-        "en": "An exponential function has the form $f(t) = a · b^t$ with $a > 0$, $b > 0$, $b ≠ 1$. If $b > 1$ it grows; if $0 < b < 1$ it decays. The logarithm undoes it: $\\log_b y = t$ means $b^t = y$.",
-        "ar": "الدالة الأسية على الصورة $f(t) = a · b^t$ حيث $a > 0$ و $b > 0$ و $b ≠ 1$. إذا كان $b > 1$ فهي متزايدة، وإذا كان $0 < b < 1$ فهي متناقصة (اضمحلال). واللوغاريتم يعكسها: $\\log_b y = t$ تعني $b^t = y$.",
-        "es": "Una función exponencial tiene la forma $f(t) = a · b^t$ con $a > 0$, $b > 0$, $b ≠ 1$. Si $b > 1$, crece; si $0 < b < 1$, decrece. El logaritmo la deshace: $\\log_b y = t$ significa $b^t = y$.",
-        "fr": "Une fonction exponentielle a la forme $f(t) = a · b^t$ avec $a > 0$, $b > 0$, $b ≠ 1$. Si $b > 1$, elle croît ; si $0 < b < 1$, elle décroît. Le logarithme la défait : $\\log_b y = t$ signifie $b^t = y$."
+        "en": "An exponential function is written $f(t) = a · b^t$. The number $a$ is the starting amount, and $b$ is the number we multiply by at each step. Both are positive, and $b$ is not 1. If $b$ is greater than 1, the amount grows. If $b$ is between 0 and 1, it shrinks. The logarithm goes the other way and finds the exponent: $\\log_b y = t$ means $b^t = y$.",
+        "ar": "تُكتب الدالة الأسية بالشكل $f(t) = a · b^t$. العدد $a$ هو مقدار البداية، و$b$ هو العدد الذي نضرب فيه في كل خطوة. كلاهما موجب، و$b$ لا يساوي ١. إذا كان $b$ أكبر من ١ زاد المقدار، وإذا كان بين ٠ و١ تناقص. واللوغاريتم يسير في الاتجاه المعاكس فيجد الأس: $\\log_b y = t$ تعني $b^t = y$.",
+        "es": "Una función exponencial se escribe $f(t) = a · b^t$. El número $a$ es la cantidad inicial y $b$ es el número por el que multiplicamos en cada paso. Los dos son positivos y $b$ no es 1. Si $b$ es mayor que 1, la cantidad crece. Si $b$ está entre 0 y 1, disminuye. El logaritmo va en sentido contrario y halla el exponente: $\\log_b y = t$ significa $b^t = y$.",
+        "fr": "Une fonction exponentielle s’écrit $f(t) = a · b^t$. Le nombre $a$ est la quantité de départ, et $b$ est le nombre par lequel on multiplie à chaque étape. Les deux sont positifs, et $b$ n’est pas 1. Si $b$ est plus grand que 1, la quantité augmente. Si $b$ est entre 0 et 1, elle diminue. Le logarithme va dans l’autre sens et trouve l’exposant : $\\log_b y = t$ signifie $b^t = y$."
       }
     },
     {
@@ -371,10 +371,10 @@
     {
       "t": "p",
       "text": {
-        "en": "You’ll see $e$ in formulas for continuous growth and decay. On a calculator, **ln** is the logarithm with base $e$. It answers “what power of $e$ gives this number?” For example, $ln(e) = 1$ because $e^1 = e$.",
-        "ar": "يظهر $e$ في صيغ النمو والتناقص المستمرين. على الآلة الحاسبة، **ln** هو اللوغاريتم للأساس $e$. يجيب عن السؤال «إلى أي أس نرفع $e$ لنحصل على هذا العدد؟». مثلاً، $ln(e) = 1$ لأن $e^1 = e$.",
-        "es": "Verás $e$ en fórmulas de crecimiento y decrecimiento continuos. En una calculadora, **ln** es el logaritmo de base $e$. Responde a «¿qué potencia de $e$ da este número?». Por ejemplo, $ln(e) = 1$ porque $e^1 = e$.",
-        "fr": "Vous verrez $e$ dans les formules de croissance et de décroissance continues. Sur une calculatrice, **ln** est le logarithme de base $e$. Il répond à la question « à quelle puissance faut-il élever $e$ pour obtenir ce nombre ? ». Par exemple, $ln(e) = 1$ car $e^1 = e$."
+        "en": "The number $e$ appears when something grows or shrinks all the time, without waiting for the end of the year. On a calculator, the **ln** key is the logarithm with base $e$. It answers the question “to which power do we raise $e$ to get this number?” For example, $ln(e) = 1$ because $e^1 = e$.",
+        "ar": "يظهر العدد $e$ عندما يزيد شيء أو يتناقص طوال الوقت، دون انتظار نهاية السنة. وعلى الآلة الحاسبة، زر **ln** هو اللوغاريتم للأساس $e$. يجيب عن السؤال «إلى أي أس نرفع $e$ لنحصل على هذا العدد؟». مثلاً، $ln(e) = 1$ لأن $e^1 = e$.",
+        "es": "El número $e$ aparece cuando algo crece o disminuye todo el tiempo, sin esperar al final del año. En una calculadora, la tecla **ln** es el logaritmo de base $e$. Responde a la pregunta «¿a qué exponente hay que elevar $e$ para obtener este número?». Por ejemplo, $ln(e) = 1$ porque $e^1 = e$.",
+        "fr": "Le nombre $e$ apparaît quand une chose augmente ou diminue tout le temps, sans attendre la fin de l’année. Sur une calculatrice, la touche **ln** est le logarithme de base $e$. Elle répond à la question « à quelle puissance faut-il élever $e$ pour obtenir ce nombre ? ». Par exemple, $ln(e) = 1$ car $e^1 = e$."
       }
     },
     {
@@ -386,10 +386,10 @@
         "fr": "Un bénéfice à capitalisation continue"
       },
       "intro": {
-        "en": "Suppose you invest 1,000 riyals at a fixed annual rate of 5%, compounded continuously. With no deposits or withdrawals, what are the balance and the profit after 3 years?",
-        "ar": "لنفترض أنك استثمرت ١٠٠٠ ريال بمعدل سنوي ثابت قدره ٥٪، مع تركيب الربح باستمرار. من دون إيداع أو سحب، كم يصبح الرصيد وكم يبلغ الربح بعد ٣ سنوات؟",
-        "es": "Supón que inviertes 1000 riyales a una tasa anual fija del 5% con capitalización continua. Sin depósitos ni retiros, ¿cuáles son el saldo y la ganancia después de 3 años?",
-        "fr": "Supposons que vous placiez 1000 riyals à un taux annuel fixe de 5 %, en capitalisation continue. Sans dépôt ni retrait, quels sont le solde et le bénéfice après 3 ans ?"
+        "en": "You invest 1000 riyals at 5% a year. The profit is added all the time, not once a year, and each small profit starts earning profit too. You add nothing and take nothing out. How much do you have after 3 years, and how much of it is profit?",
+        "ar": "استثمرت ١٠٠٠ ريال بنسبة ٥٪ في السنة. يُضاف الربح طوال الوقت، لا مرة واحدة في السنة، وكل ربح صغير يبدأ هو أيضاً في الربح. لم تُودع شيئاً ولم تسحب شيئاً. كم يصبح معك بعد ٣ سنوات؟ وكم منه ربح؟",
+        "es": "Inviertes 1000 riyales al 5% anual. La ganancia se añade todo el tiempo, no una vez al año, y cada pequeña ganancia también empieza a ganar. No depositas ni retiras nada. ¿Cuánto tienes después de 3 años y cuánto de eso es ganancia?",
+        "fr": "Vous placez 1000 riyals à 5 % par an. Le bénéfice est ajouté tout le temps, et non une fois par an, et chaque petit bénéfice rapporte à son tour. Vous n’ajoutez rien et vous ne retirez rien. Combien avez-vous après 3 ans, et quelle part est du bénéfice ?"
       },
       "figure": {
         "kind": "fn",
@@ -430,10 +430,10 @@
       },
       "steps": [
         {
-          "en": "**Why the growth compounds.** Each new gain is calculated from the current balance, including earlier gains. Continuous compounding is the limit as the intervals between additions shrink. The balance after $t$ years is $A=Pe^{rt}$, where $P$ is the starting amount and $r$ is the annual rate as a decimal.",
-          "ar": "**لماذا يتراكم الربح؟** تُحسب كل زيادة على الرصيد الحالي بما فيه الأرباح السابقة. ينتج التركيب المستمر عندما تصغر الفترات بين الإضافات حتى تقترب من الصفر. الرصيد بعد $t$ سنوات هو $A=Pe^{rt}$، حيث $P$ المبلغ الابتدائي و$r$ المعدل السنوي على صورة عدد عشري.",
-          "es": "**Por qué el crecimiento se compone.** Cada nueva ganancia se calcula sobre el saldo actual, que incluye las ganancias anteriores. La capitalización continua es el límite cuando los intervalos entre adiciones se reducen. El saldo después de $t$ años es $A=Pe^{rt}$, donde $P$ es la cantidad inicial y $r$ es la tasa anual en forma decimal.",
-          "fr": "**Pourquoi la croissance se cumule.** Chaque nouveau gain est calculé sur le solde actuel, gains précédents compris. La capitalisation continue est la limite obtenue quand les intervalles entre les ajouts rétrécissent. Le solde après $t$ années est $A=Pe^{rt}$, où $P$ est la somme de départ et $r$ le taux annuel sous forme décimale."
+          "en": "**Choose the formula.** When the profit is added all the time, the balance after $t$ years is $A=Pe^{rt}$. Here $P$ is the money you start with, and $r$ is the yearly percentage written as a decimal, so 5% becomes $0.05$.",
+          "ar": "**اختر الصيغة.** عندما يُضاف الربح طوال الوقت، يكون الرصيد بعد $t$ سنة هو $A=Pe^{rt}$. هنا $P$ هو المبلغ الذي بدأت به، و$r$ هو النسبة السنوية مكتوبة عدداً عشرياً، فتصبح ٥٪ هي $0.05$.",
+          "es": "**Elige la fórmula.** Cuando la ganancia se añade todo el tiempo, el saldo después de $t$ años es $A=Pe^{rt}$. Aquí $P$ es el dinero con el que empiezas y $r$ es el porcentaje anual escrito como decimal, así que 5% es $0.05$.",
+          "fr": "**Choisir la formule.** Quand le bénéfice est ajouté tout le temps, le solde après $t$ années est $A=Pe^{rt}$. Ici, $P$ est la somme de départ et $r$ est le pourcentage annuel écrit en nombre décimal : 5 % devient $0.05$."
         },
         {
           "en": "**Find the balance.** Use $P=1000$, $r=0.05$ and $t=3$. Then $A=1000e^{0.15}≈1161.83$ riyals.",
@@ -458,10 +458,10 @@
         "fr": "À quelle vitesse les infections hebdomadaires augmentent-elles ?"
       },
       "intro": {
-        "en": "In a fictional outbreak, 80 new cases are counted in week 0 and 125 in week 2. If the number of new cases grows by the same percentage each week over this short period, what is the weekly growth rate? What would the model give for week 3?",
-        "ar": "في تفشٍّ افتراضي، سُجّلت ٨٠ إصابة جديدة في الأسبوع ٠ و١٢٥ في الأسبوع ٢. إذا زاد عدد الإصابات الجديدة بالنسبة المئوية نفسها كل أسبوع خلال هذه الفترة القصيرة، فكم يبلغ معدل النمو الأسبوعي؟ وكم يعطي النموذج للأسبوع ٣؟",
-        "es": "En un brote ficticio se cuentan 80 casos nuevos en la semana 0 y 125 en la semana 2. Si durante este corto periodo el número de casos nuevos crece el mismo porcentaje cada semana, ¿cuál es la tasa de crecimiento semanal? ¿Qué daría el modelo para la semana 3?",
-        "fr": "Dans une épidémie fictive, on compte 80 nouveaux cas la semaine 0 et 125 la semaine 2. Si le nombre de nouveaux cas augmente du même pourcentage chaque semaine sur cette courte période, quel est le taux de croissance hebdomadaire ? Que donnerait le modèle pour la semaine 3 ?"
+        "en": "In an invented outbreak, there are 80 new cases in week 0 and 125 new cases in week 2. Suppose the number grows by the same percentage every week. What is that percentage, and how many new cases should we expect in week 3?",
+        "ar": "في انتشار مرض متخيَّل، ظهرت ٨٠ إصابة جديدة في الأسبوع ٠ و١٢٥ إصابة جديدة في الأسبوع ٢. لنفترض أن العدد يزيد بالنسبة المئوية نفسها كل أسبوع. ما هذه النسبة؟ وكم إصابة جديدة نتوقع في الأسبوع ٣؟",
+        "es": "En un brote inventado hay 80 casos nuevos en la semana 0 y 125 casos nuevos en la semana 2. Supón que el número crece el mismo porcentaje cada semana. ¿Cuál es ese porcentaje y cuántos casos nuevos esperamos en la semana 3?",
+        "fr": "Dans une épidémie inventée, il y a 80 nouveaux cas la semaine 0 et 125 nouveaux cas la semaine 2. Supposons que le nombre augmente du même pourcentage chaque semaine. Quel est ce pourcentage, et combien de nouveaux cas attend-on la semaine 3 ?"
       },
       "figure": {
         "kind": "chart",
@@ -517,22 +517,22 @@
       },
       "steps": [
         {
-          "en": "**Find the multiplier.** Let $b$ be the weekly multiplier. Two weeks give $80b²=125$. So $b²=125/80=1.5625$ and $b=1.25$.",
-          "ar": "**أوجد عامل النمو.** ليكن $b$ عامل الضرب الأسبوعي. بعد أسبوعين نحصل على $80b²=125$، إذن $b²=125/80=1.5625$ ومنها $b=1.25$.",
-          "es": "**Halla el multiplicador.** Sea $b$ el multiplicador semanal. Dos semanas dan $80b²=125$. Así, $b²=125/80=1.5625$ y $b=1.25$.",
-          "fr": "**Trouver le multiplicateur.** Soit $b$ le multiplicateur hebdomadaire. Deux semaines donnent $80b²=125$. Donc $b²=125/80=1.5625$ et $b=1.25$."
+          "en": "**Find the number we multiply by.** Call it $b$. From week 0 to week 2 we multiply by $b$ twice, so $80b²=125$. Divide by 80: $b²=125/80=1.5625$. The square root gives $b=1.25$.",
+          "ar": "**أوجد العدد الذي نضرب فيه.** سمِّه $b$. من الأسبوع ٠ إلى الأسبوع ٢ نضرب في $b$ مرتين، إذن $80b²=125$. اقسم على ٨٠: $b²=125/80=1.5625$. ثم خذ الجذر التربيعي: $b=1.25$.",
+          "es": "**Halla el número por el que multiplicamos.** Llámalo $b$. De la semana 0 a la semana 2 multiplicamos por $b$ dos veces, así que $80b²=125$. Divide entre 80: $b²=125/80=1.5625$. La raíz cuadrada da $b=1.25$.",
+          "fr": "**Trouver le nombre par lequel on multiplie.** Appelez-le $b$. De la semaine 0 à la semaine 2, on multiplie deux fois par $b$, donc $80b²=125$. Divisez par 80 : $b²=125/80=1.5625$. La racine carrée donne $b=1.25$."
         },
         {
-          "en": "**Read the rate.** Since $1.25=1+0.25$, the model grows by **25% each week**. The same percentage adds 20 cases from week 0 to 1 and 25 from week 1 to 2 because the starting count has grown.",
-          "ar": "**اقرأ معدل النمو.** بما أن $1.25=1+0.25$، يزداد العدد في النموذج بنسبة **٢٥٪ كل أسبوع**. تضيف النسبة نفسها ٢٠ إصابة من الأسبوع ٠ إلى ١، ثم ٢٥ من الأسبوع ١ إلى ٢ لأن العدد الذي نحسب منه النسبة أصبح أكبر.",
-          "es": "**Lee la tasa.** Como $1.25=1+0.25$, el modelo crece un **25% cada semana**. El mismo porcentaje suma 20 casos de la semana 0 a la 1 y 25 de la semana 1 a la 2, porque el recuento de partida ha crecido.",
-          "fr": "**Lire le taux.** Comme $1.25=1+0.25$, le modèle croît de **25 % par semaine**. Le même pourcentage ajoute 20 cas de la semaine 0 à la semaine 1 et 25 de la semaine 1 à la semaine 2, car le nombre de départ a augmenté."
+          "en": "**Turn it into a percentage.** Since $1.25=1+0.25$, the number grows by **25% each week**. The first week adds 20 cases, because 25% of 80 is 20. The second week adds 25, because 25% of 100 is 25.",
+          "ar": "**حوّله إلى نسبة مئوية.** بما أن $1.25=1+0.25$، يزيد العدد **٢٥٪ كل أسبوع**. في الأسبوع الأول نضيف ٢٠ إصابة، لأن ٢٥٪ من ٨٠ هي ٢٠. وفي الأسبوع الثاني نضيف ٢٥، لأن ٢٥٪ من ١٠٠ هي ٢٥.",
+          "es": "**Conviértelo en porcentaje.** Como $1.25=1+0.25$, el número crece un **25% cada semana**. La primera semana suma 20 casos, porque el 25% de 80 es 20. La segunda suma 25, porque el 25% de 100 es 25.",
+          "fr": "**Le changer en pourcentage.** Comme $1.25=1+0.25$, le nombre augmente de **25 % par semaine**. La première semaine ajoute 20 cas, car 25 % de 80 font 20. La deuxième en ajoute 25, car 25 % de 100 font 25."
         },
         {
-          "en": "**Estimate the next week.** If the rate holds, $125×1.25=156.25$, or **about 156 new cases in week 3**. The estimate depends on the growth rate staying steady.",
-          "ar": "**قدّر عدد الأسبوع التالي.** إذا بقي المعدل ثابتاً، فإن $125×1.25=156.25$، أي **نحو ١٥٦ إصابة جديدة في الأسبوع ٣**. يعتمد هذا التقدير على ثبات معدل النمو.",
-          "es": "**Estima la semana siguiente.** Si la tasa se mantiene, $125×1.25=156.25$, es decir, **unos 156 casos nuevos en la semana 3**. La estimación depende de que la tasa de crecimiento se mantenga estable.",
-          "fr": "**Estimer la semaine suivante.** Si le taux se maintient, $125×1.25=156.25$, soit **environ 156 nouveaux cas la semaine 3**. L’estimation suppose que le taux de croissance reste stable."
+          "en": "**Find week 3.** Multiply once more: $125×1.25=156.25$, so we expect **about 156 new cases in week 3**. This is only right if the number keeps growing by the same percentage.",
+          "ar": "**احسب الأسبوع ٣.** اضرب مرة أخرى: $125×1.25=156.25$، أي نتوقع **نحو ١٥٦ إصابة جديدة في الأسبوع ٣**. وهذا صحيح فقط إذا استمر العدد يزيد بالنسبة نفسها.",
+          "es": "**Halla la semana 3.** Multiplica una vez más: $125×1.25=156.25$, así que esperamos **unos 156 casos nuevos en la semana 3**. Esto solo vale si el número sigue creciendo el mismo porcentaje.",
+          "fr": "**Trouver la semaine 3.** Multipliez encore une fois : $125×1.25=156.25$, on attend donc **environ 156 nouveaux cas la semaine 3**. Cela n’est juste que si le nombre continue d’augmenter du même pourcentage."
         }
       ]
     },
@@ -575,10 +575,10 @@
         "fr": "$1.1^5 ≈ 1.61$ : environ 61 % de croissance."
       },
       "why": {
-        "en": "Each year's 10% is taken of a larger amount (compound growth).",
-        "ar": "نسبة الـ ١٠٪ كل عام تُحسب من مبلغ أكبر (نمو مركّب).",
-        "es": "El 10% de cada año se calcula sobre una cantidad mayor (crecimiento compuesto).",
-        "fr": "Les 10 % de chaque année portent sur un montant plus grand (croissance composée)."
+        "en": "Each year the 10% is taken from a bigger amount than the year before. So the increase itself gets bigger every year.",
+        "ar": "كل سنة نحسب ١٠٪ من مبلغ أكبر من مبلغ السنة السابقة، لذلك تكبر الزيادة نفسها كل سنة.",
+        "es": "Cada año, el 10% se calcula sobre una cantidad mayor que la del año anterior. Por eso el propio aumento es más grande cada año.",
+        "fr": "Chaque année, les 10 % sont calculés sur une somme plus grande que l’année d’avant. L’augmentation elle-même grandit donc chaque année."
       }
     },
     {
@@ -632,10 +632,10 @@
       "t": "history",
       "evidence": "documented",
       "text": {
-        "en": "John Napier published logarithms in 1614 to simplify astronomical calculations, and Henry Briggs soon produced base-10 tables. For more than 300 years, until electronic calculators, logarithm tables and slide rules were the main tools for heavy computation.",
-        "ar": "نشر جون نابير اللوغاريتمات عام ١٦١٤ لتبسيط الحسابات الفلكية، وسرعان ما أعدّ هنري بريغز جداول للأساس ١٠. وظلت جداول اللوغاريتمات والمساطر الحاسبة أكثر من ٣٠٠ عام، حتى ظهور الحاسبات الإلكترونية، الأداة الرئيسية للحسابات الثقيلة.",
-        "es": "John Napier publicó los logaritmos en 1614 para simplificar los cálculos astronómicos, y Henry Briggs elaboró pronto tablas en base 10. Durante más de 300 años, hasta las calculadoras electrónicas, las tablas de logaritmos y las reglas de cálculo fueron las principales herramientas para los cálculos pesados.",
-        "fr": "John Napier (Neper) publia les logarithmes en 1614 pour simplifier les calculs astronomiques, et Henry Briggs produisit bientôt des tables en base 10. Pendant plus de 300 ans, jusqu’aux calculatrices électroniques, les tables de logarithmes et les règles à calcul furent les principaux outils des gros calculs."
+        "en": "John Napier published logarithms in 1614 to make the long calculations of astronomers easier. Soon after, Henry Briggs made tables of logarithms with base 10. For more than 300 years, until electronic calculators came, people used these tables and slide rules to do hard calculations.",
+        "ar": "نشر جون نابير اللوغاريتمات عام ١٦١٤ ليسهّل حسابات الفلكيين الطويلة. وبعده بقليل أعدّ هنري بريغز جداول لوغاريتمات للأساس ١٠. وظل الناس أكثر من ٣٠٠ عام يستخدمون هذه الجداول والمساطر الحاسبة في الحسابات الصعبة، حتى ظهرت الآلات الحاسبة الإلكترونية.",
+        "es": "John Napier publicó los logaritmos en 1614 para facilitar los largos cálculos de los astrónomos. Poco después, Henry Briggs hizo tablas de logaritmos de base 10. Durante más de 300 años, hasta que llegaron las calculadoras electrónicas, la gente usó estas tablas y las reglas de cálculo para los cálculos difíciles.",
+        "fr": "John Napier (Neper) publia les logarithmes en 1614 pour faciliter les longs calculs des astronomes. Peu après, Henry Briggs fit des tables de logarithmes de base 10. Pendant plus de 300 ans, jusqu’à l’arrivée des calculatrices électroniques, on utilisa ces tables et les règles à calcul pour les calculs difficiles."
       }
     },
     {
@@ -677,10 +677,10 @@
       "t": "list",
       "items": [
         {
-          "en": "Exponential decay: $A = 400 × (½)^{t/6}$.",
-          "ar": "اضمحلال أسي: $A = 400 × (½)^{t/6}$.",
-          "es": "Decrecimiento exponencial: $A = 400 × (½)^{t/6}$.",
-          "fr": "Décroissance exponentielle : $A = 400 × (½)^{t/6}$."
+          "en": "We start with 400 and multiply by one half every 6 hours: $A = 400 × (½)^{t/6}$, where $t$ is the number of hours.",
+          "ar": "نبدأ من ٤٠٠ ونضرب في النصف كل ٦ ساعات: $A = 400 × (½)^{t/6}$، حيث $t$ عدد الساعات.",
+          "es": "Empezamos con 400 y multiplicamos por un medio cada 6 horas: $A = 400 × (½)^{t/6}$, donde $t$ es el número de horas.",
+          "fr": "On part de 400 et on multiplie par un demi toutes les 6 heures : $A = 400 × (½)^{t/6}$, où $t$ est le nombre d’heures."
         },
         {
           "en": "Clinical trials use statistics to test whether a treatment really works.",
@@ -784,10 +784,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Ten binary answers distinguish up to $2^{10}=1024$ possibilities. A million choices need only 20 in the worst case. Round $log₂ N$ up to get the worst-case question count.",
-        "ar": "تميّز عشر إجابات ثنائية بين ما يصل إلى $2^{10}=1024$ احتمالاً. ومليون احتمال يحتاج إلى ٢٠ سؤالاً في أسوأ الحالات. قرّب $log₂ N$ إلى العدد الصحيح الأعلى لإيجاد عدد الأسئلة في أسوأ الحالات.",
-        "es": "Diez respuestas binarias distinguen hasta $2^{10}=1024$ posibilidades. Un millón de opciones necesita solo 20 en el peor caso. Redondea $log₂ N$ hacia arriba para obtener el número de preguntas en el peor caso.",
-        "fr": "Dix réponses binaires distinguent jusqu’à $2^{10}=1024$ possibilités. Un million de choix n’en demande que 20 dans le pire des cas. Arrondissez $log₂ N$ à l’entier supérieur pour obtenir le nombre de questions du pire cas."
+        "en": "Each yes-or-no answer cuts the numbers left in half. So 10 answers are enough for $2^{10}=1024$ numbers, and 20 answers are enough for a million. The logarithm $log₂ N$ counts how many times we can halve $N$ until one number is left. If it is not a whole number, round it up to know the most questions you may need.",
+        "ar": "كل إجابة بنعم أو لا تقسم الأعداد الباقية إلى نصفين. لذلك تكفي ١٠ إجابات لـ $2^{10}=1024$ عدداً، وتكفي ٢٠ إجابة لمليون عدد. واللوغاريتم $log₂ N$ يعدّ كم مرة نقسم $N$ إلى نصفين حتى يبقى عدد واحد. وإذا لم يكن عدداً صحيحاً، فقرّبه إلى الأعلى لتعرف أكبر عدد من الأسئلة قد تحتاج إليه.",
+        "es": "Cada respuesta de sí o no deja la mitad de los números. Por eso bastan 10 respuestas para $2^{10}=1024$ números, y 20 para un millón. El logaritmo $log₂ N$ cuenta cuántas veces podemos dividir $N$ por la mitad hasta que quede un solo número. Si no es entero, redondéalo hacia arriba para saber cuántas preguntas puedes necesitar como máximo.",
+        "fr": "Chaque réponse par oui ou non ne laisse que la moitié des nombres. Ainsi, 10 réponses suffisent pour $2^{10}=1024$ nombres, et 20 pour un million. Le logarithme $log₂ N$ compte combien de fois on peut couper $N$ en deux jusqu’à ce qu’il reste un seul nombre. S’il n’est pas entier, arrondissez-le vers le haut pour connaître le plus grand nombre de questions nécessaires."
       }
     },
     {
@@ -889,22 +889,22 @@
       "t": "summary",
       "items": [
         {
-          "en": "Linear adds a constant; exponential multiplies by a constant.",
-          "ar": "الخطي يضيف ثابتاً، والأسي يضرب في ثابت.",
-          "es": "Lo lineal suma una constante; lo exponencial multiplica por una constante.",
-          "fr": "Le linéaire ajoute une constante ; l’exponentiel multiplie par une constante."
+          "en": "Linear growth adds the same number each time. Exponential growth multiplies by the same number each time.",
+          "ar": "النمو الخطي يضيف العدد نفسه في كل مرة، والنمو الأسي يضرب في العدد نفسه في كل مرة.",
+          "es": "El crecimiento lineal suma el mismo número cada vez. El exponencial multiplica por el mismo número cada vez.",
+          "fr": "La croissance linéaire ajoute le même nombre à chaque fois. La croissance exponentielle multiplie par le même nombre à chaque fois."
         },
         {
-          "en": "$a · b^t$: growth if $b > 1$, decay if $0 < b < 1$.",
-          "ar": "$a · b^t$: نمو إذا $b > 1$، واضمحلال إذا $0 < b < 1$.",
-          "es": "$a · b^t$: crecimiento si $b > 1$, decrecimiento si $0 < b < 1$.",
-          "fr": "$a · b^t$ : croissance si $b > 1$, décroissance si $0 < b < 1$."
+          "en": "In $a · b^t$, the amount grows if $b$ is greater than 1 and shrinks if $b$ is between 0 and 1.",
+          "ar": "في $a · b^t$ يزيد المقدار إذا كان $b$ أكبر من ١، ويتناقص إذا كان $b$ بين ٠ و١.",
+          "es": "En $a · b^t$, la cantidad crece si $b$ es mayor que 1 y disminuye si $b$ está entre 0 y 1.",
+          "fr": "Dans $a · b^t$, la quantité augmente si $b$ est plus grand que 1 et diminue si $b$ est entre 0 et 1."
         },
         {
           "en": "A logarithm undoes an exponential: it finds the power of the base that gives a number.",
           "ar": "اللوغاريتم يعكس الدالة الأسية: يعطينا الأس الذي نرفع إليه الأساس لنحصل على العدد.",
           "es": "El logaritmo deshace la exponencial: halla el exponente al que hay que elevar la base para obtener un número.",
-          "fr": "Le logarithme défait l’exponentielle : il donne l’exposant auquel il faut élever la base pour obtenir un nombre."
+          "fr": "Le logarithme défait l’exponentielle : il donne l’exposant auquel il faut élever la base pour obtenir un nombre."
         }
       ]
     }
@@ -972,10 +972,10 @@
     }
   ],
   "definition": {
-    "en": "An exponential function multiplies by the same positive number (other than 1) each time the input grows by 1. A logarithm asks the reverse question: which power of the base gives this number?",
-    "ar": "الدالة الأسّية تضرب في العدد الموجب نفسه (غير ١) كلما زاد المُدخل بمقدار ١. واللوغاريتم يسأل السؤال المعاكس: إلى أي أُسّ نرفع الأساس لنحصل على هذا العدد؟",
-    "es": "Una función exponencial multiplica por el mismo número positivo (distinto de 1) cada vez que la entrada aumenta 1. Un logaritmo hace la pregunta inversa: ¿a qué exponente hay que elevar la base para obtener este número?",
-    "fr": "Une fonction exponentielle multiplie par le même nombre positif (différent de 1) chaque fois que l’entrée augmente de 1. Un logarithme pose la question inverse : à quelle puissance faut-il élever la base pour obtenir ce nombre ?"
+    "en": "In an exponential function, each time the input grows by 1, the result is multiplied by the same positive number (not 1). A logarithm asks the reverse question: how many times do we multiply by that number, starting from 1, to reach a given result?",
+    "ar": "في الدالة الأسّية، كلما زاد المُدخل بمقدار ١ ضربنا الناتج في العدد الموجب نفسه (غير ١). واللوغاريتم يسأل السؤال المعاكس: إذا بدأنا من ١، فكم مرة نضرب في هذا العدد حتى نصل إلى ناتج معيّن؟",
+    "es": "En una función exponencial, cada vez que la entrada aumenta 1, el resultado se multiplica por el mismo número positivo (distinto de 1). Un logaritmo hace la pregunta inversa: si empezamos en 1, ¿cuántas veces hay que multiplicar por ese número para llegar a un resultado dado?",
+    "fr": "Dans une fonction exponentielle, chaque fois que l’entrée augmente de 1, le résultat est multiplié par le même nombre positif (différent de 1). Un logarithme pose la question inverse : en partant de 1, combien de fois faut-il multiplier par ce nombre pour arriver à un résultat donné ?"
   },
   "definitionNote": {
     "en": "From 1 to 8 we multiply by 2 three times. So $2³=8$, and the logarithm of 8 in base 2 is 3.",

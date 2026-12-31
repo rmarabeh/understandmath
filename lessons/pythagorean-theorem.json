@@ -22,16 +22,16 @@
   },
   "objectives": [
     {
-      "en": "State the theorem and identify the hypotenuse.",
-      "ar": "صياغة النظرية وتحديد الوتر.",
-      "es": "Enunciar el teorema e identificar la hipotenusa.",
-      "fr": "Énoncer le théorème et repérer l’hypoténuse."
+      "en": "Say what the theorem means and find the hypotenuse, the longest side.",
+      "ar": "معرفة معنى النظرية وتحديد الوتر، وهو أطول ضلع.",
+      "es": "Decir qué significa el teorema y reconocer la hipotenusa, el lado más largo.",
+      "fr": "Dire ce que signifie le théorème et repérer l’hypoténuse, le côté le plus long."
     },
     {
-      "en": "Understand a visual proof.",
-      "ar": "فهم برهان بصري للنظرية.",
-      "es": "Entender una demostración visual.",
-      "fr": "Comprendre une preuve visuelle."
+      "en": "See with areas what the theorem says: the two small squares together equal the big one.",
+      "ar": "رؤية ما تقوله النظرية بالمساحات: المربعان الصغيران معاً يساويان المربع الكبير.",
+      "es": "Ver con áreas lo que dice el teorema: los dos cuadrados pequeños juntos igualan al grande.",
+      "fr": "Voir avec des aires ce que dit le théorème : les deux petits carrés réunis égalent le grand."
     },
     {
       "en": "Find a missing side and a distance between two points.",
@@ -169,10 +169,10 @@
     {
       "t": "p",
       "text": {
-        "en": "The pattern says $c² = a² + b²$. For the shortcut: $c² = 300² + 400² = 250\\,000$, so $c = √250\\,000 = 500$ m. You save 200 m. The rest of this lesson shows why the pattern is **always** true, not just for the triangles we happened to measure.",
-        "ar": "النمط يقول $c² = a² + b²$. وللطريق المختصر: $c² = 300² + 400² = 250\\,000$، إذن $c = √250\\,000 = 500$ متر، فتوفّر ٢٠٠ متر. وبقية الدرس تبيّن لماذا يصح هذا النمط **دائماً**، لا في المثلثات التي صادف أن قسناها فقط.",
-        "es": "El patrón dice $c² = a² + b²$. Para el atajo: $c² = 300² + 400² = 250\\,000$, así que $c = √250\\,000 = 500$ m. Ahorras 200 m. El resto de esta lección muestra por qué el patrón es **siempre** cierto, no solo en los triángulos que medimos.",
-        "fr": "La régularité dit que $c² = a² + b²$. Pour le raccourci : $c² = 300² + 400² = 250\\,000$, donc $c = √250\\,000 = 500$ m. Vous gagnez 200 m. La suite de la leçon montre pourquoi cette régularité est **toujours** vraie, et pas seulement pour les triangles que nous avons mesurés."
+        "en": "The pattern says $c² = a² + b²$. For the short cut: $c² = 300² + 400² = 250\\,000$, so $c = √250\\,000 = 500$ m. You save 200 m. And this pattern does not work only for these streets. It works for **every** triangle with a right angle.",
+        "ar": "النمط يقول $c² = a² + b²$. وللطريق المختصر: $c² = 300² + 400² = 250\\,000$، إذن $c = √250\\,000 = 500$ متر، فتوفّر ٢٠٠ متر. وهذا النمط لا يصح لهذين الشارعين فقط، بل يصح في **كل** مثلث فيه زاوية قائمة.",
+        "es": "El patrón dice $c² = a² + b²$. Para el atajo: $c² = 300² + 400² = 250\\,000$, así que $c = √250\\,000 = 500$ m. Ahorras 200 m. Y este patrón no vale solo para estas calles. Vale para **todos** los triángulos con un ángulo recto.",
+        "fr": "La régularité dit que $c² = a² + b²$. Pour le raccourci : $c² = 300² + 400² = 250\\,000$, donc $c = √250\\,000 = 500$ m. Vous gagnez 200 m. Et cette régularité ne marche pas seulement pour ces rues. Elle marche pour **tous** les triangles qui ont un angle droit."
       }
     },
     {
@@ -206,50 +206,15 @@
         "fr": "Théorème de Pythagore"
       },
       "text": {
-        "en": "In a right triangle with legs $a$ and $b$ and hypotenuse $c$ (the side opposite the right angle), $a² + b² = c²$. Conversely, if $a² + b² = c²$ then the triangle has a right angle.",
-        "ar": "في مثلث قائم الزاوية طولا ضلعيه القائمين $a$ و $b$ وطول وتره $c$ (الضلع المقابل للزاوية القائمة) يكون $a² + b² = c²$. والعكس صحيح: إذا كان $a² + b² = c²$ فإن المثلث قائم الزاوية.",
-        "es": "En un triángulo rectángulo con catetos $a$ y $b$ e hipotenusa $c$ (el lado opuesto al ángulo recto), $a² + b² = c²$. Recíprocamente, si $a² + b² = c²$, el triángulo tiene un ángulo recto.",
-        "fr": "Dans un triangle rectangle dont les côtés de l’angle droit sont $a$ et $b$ et l’hypoténuse $c$ (le côté opposé à l’angle droit), $a² + b² = c²$. Réciproquement, si $a² + b² = c²$, alors le triangle a un angle droit."
+        "en": "In a right triangle, call the two sides that make the right angle $a$ and $b$, and call the longest side $c$. Then $a² + b² = c²$. It works the other way too: if the three sides of a triangle fit $a² + b² = c²$, the triangle has a right angle.",
+        "ar": "في المثلث القائم سمِّ الضلعين اللذين يكوّنان الزاوية القائمة $a$ و$b$، وسمِّ أطول ضلع $c$. عندها يكون $a² + b² = c²$. ويصح العكس أيضاً: إذا كانت أضلاع مثلث تحقق $a² + b² = c²$ ففيه زاوية قائمة.",
+        "es": "En un triángulo rectángulo, llama $a$ y $b$ a los dos lados que forman el ángulo recto y $c$ al lado más largo. Entonces $a² + b² = c²$. También vale al revés: si los tres lados de un triángulo cumplen $a² + b² = c²$, el triángulo tiene un ángulo recto.",
+        "fr": "Dans un triangle rectangle, appelez $a$ et $b$ les deux côtés qui forment l’angle droit, et $c$ le côté le plus long. Alors $a² + b² = c²$. L’inverse est vrai aussi : si les trois côtés d’un triangle vérifient $a² + b² = c²$, le triangle a un angle droit."
       }
     },
     {
       "t": "eq",
       "tex": "a² + b² = c²        c = √(a² + b²)"
-    },
-    {
-      "t": "proof",
-      "title": {
-        "en": "A proof by rearrangement",
-        "ar": "برهان بإعادة الترتيب",
-        "es": "Una demostración reordenando piezas",
-        "fr": "Une preuve par réarrangement"
-      },
-      "steps": [
-        {
-          "en": "Draw a big square with side $a + b$. Place four copies of the triangle inside it, one in each corner. The empty space in the middle is a tilted square with side $c$.",
-          "ar": "ارسم مربعاً كبيراً طول ضلعه $a + b$، وضع داخله أربع نسخ من المثلث، واحدة في كل زاوية. الفراغ في الوسط مربع مائل طول ضلعه $c$.",
-          "es": "Dibuja un cuadrado grande de lado $a + b$. Coloca dentro cuatro copias del triángulo, una en cada esquina. El espacio vacío del centro es un cuadrado inclinado de lado $c$.",
-          "fr": "Dessinez un grand carré de côté $a + b$. Placez-y quatre copies du triangle, une dans chaque coin. L’espace vide au milieu est un carré incliné de côté $c$."
-        },
-        {
-          "en": "Area of the big square = four triangles + middle square: $(a + b)² = 4 × [[ab|2]] + c²$.",
-          "ar": "مساحة المربع الكبير = مساحة المثلثات الأربعة + مساحة المربع الأوسط: $(a + b)² = 4 × [[ab|2]] + c²$.",
-          "es": "Área del cuadrado grande = cuatro triángulos + cuadrado central: $(a + b)² = 4 × [[ab|2]] + c²$.",
-          "fr": "Aire du grand carré = quatre triangles + carré du milieu : $(a + b)² = 4 × [[ab|2]] + c²$."
-        },
-        {
-          "en": "Expand: $a² + 2ab + b² = 2ab + c²$.",
-          "ar": "بالفك: $a² + 2ab + b² = 2ab + c²$.",
-          "es": "Desarrolla: $a² + 2ab + b² = 2ab + c²$.",
-          "fr": "Développez : $a² + 2ab + b² = 2ab + c²$."
-        },
-        {
-          "en": "Subtract $2ab$ from both sides: $a² + b² = c²$. ∎",
-          "ar": "بطرح $2ab$ من الطرفين: $a² + b² = c²$. ∎",
-          "es": "Resta $2ab$ en ambos lados: $a² + b² = c²$. ∎",
-          "fr": "Soustrayez $2ab$ des deux membres : $a² + b² = c²$. ∎"
-        }
-      ]
     },
     {
       "t": "practical",
@@ -428,10 +393,10 @@
       "t": "history",
       "evidence": "documented",
       "text": {
-        "en": "The relationship was known long before Pythagoras (6th century BCE). The Babylonian tablet Plimpton 322 (about 1800 BCE) lists sets of numbers that fit it, and the Chinese Zhoubi Suanjing discusses it as the *gougu* rule. Euclid's Elements (about 300 BCE, Book I, Proposition 47) gives the earliest surviving Greek proof.",
+        "en": "The relationship was known long before Pythagoras (6th century BCE). The Babylonian tablet Plimpton 322 (about 1800 BCE) lists sets of numbers that fit it, and the Chinese Zhoubi Suanjing discusses it as the gougu rule. Euclid's Elements (about 300 BCE, Book I, Proposition 47) gives the earliest surviving Greek proof.",
         "ar": "كانت هذه العلاقة معروفة قبل فيثاغورس (القرن السادس ق.م.) بزمن طويل. فاللوح البابلي «بليمبتون ٣٢٢» (نحو ١٨٠٠ ق.م.) يسرد مجموعات أعداد تحققها، ويناقشها الكتاب الصيني «تشوبي سوانجينغ» باسم قاعدة «غوغو». ويقدّم كتاب «العناصر» لإقليدس (نحو ٣٠٠ ق.م.، المقالة الأولى، القضية ٤٧) أقدم برهان يوناني وصل إلينا.",
-        "es": "La relación se conocía mucho antes de Pitágoras (siglo VI a. C.). La tablilla babilónica Plimpton 322 (hacia 1800 a. C.) enumera conjuntos de números que la cumplen, y el texto chino Zhoubi Suanjing la trata como la regla *gougu*. Los Elementos de Euclides (hacia 300 a. C., Libro I, proposición 47) contienen la demostración griega más antigua que se conserva.",
-        "fr": "Cette relation était connue bien avant Pythagore (VIe siècle av. J.-C.). La tablette babylonienne Plimpton 322 (vers 1800 av. J.-C.) dresse des listes de nombres qui la vérifient, et le Zhoubi Suanjing chinois en parle comme de la règle *gougu*. Les Éléments d’Euclide (vers 300 av. J.-C., livre I, proposition 47) donnent la plus ancienne preuve grecque conservée."
+        "es": "La relación se conocía mucho antes de Pitágoras (siglo VI a. C.). La tablilla babilónica Plimpton 322 (hacia 1800 a. C.) enumera conjuntos de números que la cumplen, y el texto chino Zhoubi Suanjing la trata como la regla gougu. Los Elementos de Euclides (hacia 300 a. C., Libro I, proposición 47) contienen la demostración griega más antigua que se conserva.",
+        "fr": "Cette relation était connue bien avant Pythagore (VIe siècle av. J.-C.). La tablette babylonienne Plimpton 322 (vers 1800 av. J.-C.) dresse des listes de nombres qui la vérifient, et le Zhoubi Suanjing chinois en parle comme de la règle gougu. Les Éléments d’Euclide (vers 300 av. J.-C., livre I, proposition 47) donnent la plus ancienne preuve grecque conservée."
       }
     },
     {
@@ -523,16 +488,16 @@
           "fr": "Triangle rectangle : $a² + b² = c²$, où $c$ est l’hypoténuse."
         },
         {
-          "en": "The theorem is about areas of squares, and can be proved by rearranging four triangles.",
-          "ar": "النظرية تتعلق بمساحات المربعات، ويمكن برهانها بإعادة ترتيب أربعة مثلثات.",
-          "es": "El teorema trata de áreas de cuadrados y se puede demostrar reordenando cuatro triángulos.",
-          "fr": "Le théorème porte sur des aires de carrés et se démontre en réarrangeant quatre triangles."
+          "en": "It is about areas: the squares on the two short sides together equal the square on the longest side.",
+          "ar": "النظرية عن المساحات: مربّعا الضلعين القصيرين معاً يساويان المربع المرسوم على أطول ضلع.",
+          "es": "Habla de áreas: los cuadrados de los dos lados cortos juntos igualan al cuadrado del lado más largo.",
+          "fr": "Il s’agit d’aires : les carrés des deux petits côtés réunis égalent le carré du côté le plus long."
         },
         {
-          "en": "It gives distances: $d = √(Δx² + Δy²)$.",
-          "ar": "ومنها نحسب المسافات: $d = √(Δx² + Δy²)$.",
-          "es": "Permite hallar distancias: $d = √(Δx² + Δy²)$.",
-          "fr": "Il donne des distances : $d = √(Δx² + Δy²)$."
+          "en": "It also gives distances: go across by $Δx$ and up by $Δy$, and the straight distance is $d = √(Δx² + Δy²)$.",
+          "ar": "وبها نحسب المسافات أيضاً: إذا تحركت $Δx$ أفقياً و$Δy$ رأسياً فالمسافة المستقيمة $d = √(Δx² + Δy²)$.",
+          "es": "También da distancias: si avanzas $Δx$ en horizontal y $Δy$ en vertical, la distancia en línea recta es $d = √(Δx² + Δy²)$.",
+          "fr": "Il donne aussi les distances : avancez de $Δx$ à l’horizontale et de $Δy$ à la verticale, et la distance en ligne droite est $d = √(Δx² + Δy²)$."
         }
       ]
     }

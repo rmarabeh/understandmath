@@ -28,10 +28,10 @@
       "fr": "Calculer avec les restes (« arithmétique de l’horloge »)."
     },
     {
-      "en": "Use congruence notation.",
-      "ar": "استخدام رمز التطابق.",
-      "es": "Usar la notación de congruencias.",
-      "fr": "Utiliser la notation des congruences."
+      "en": "Read and write \"same remainder\" with the sign $≡$.",
+      "ar": "قراءة «لهما الباقي نفسه» وكتابتها بالرمز $≡$.",
+      "es": "Leer y escribir «mismo resto» con el signo $≡$.",
+      "fr": "Lire et écrire « même reste » avec le signe $≡$."
     },
     {
       "en": "Apply modular arithmetic to days, codes and patterns.",
@@ -237,10 +237,10 @@
     {
       "t": "def",
       "text": {
-        "en": "$a ≡ b \\pmod{n}$ (\"$a$ is congruent to $b$ modulo $n$\") means $a$ and $b$ leave the same remainder when divided by $n$, i.e. $n$ divides $a − b$.",
-        "ar": "$a ≡ b \\pmod{n}$ (أي «$a$ يطابق $b$ بمقياس $n$») تعني أن $a$ و $b$ يتركان الباقي نفسه عند القسمة على $n$، أي أن $n$ يقسم $a − b$.",
-        "es": "$a ≡ b \\pmod{n}$ («$a$ es congruente con $b$ módulo $n$») significa que $a$ y $b$ dejan el mismo resto al dividir entre $n$, es decir, que $n$ divide a $a − b$.",
-        "fr": "$a ≡ b \\pmod{n}$ (« $a$ est congru à $b$ modulo $n$ ») signifie que $a$ et $b$ ont le même reste dans la division par $n$, c’est-à-dire que $n$ divise $a − b$."
+        "en": "We write $a ≡ b \\pmod{n}$ when $a$ and $b$ leave the same remainder after dividing by $n$. We read it \"$a$ is congruent to $b$ modulo $n$\". For example, $15 ≡ 3 \\pmod{12}$, because 15 o'clock and 3 o'clock are at the same place on the clock. The difference between two such numbers can always be divided exactly by $n$.",
+        "ar": "نكتب $a ≡ b \\pmod{n}$ عندما يترك $a$ و$b$ الباقي نفسه بعد القسمة على $n$. ونقرؤها «$a$ يطابق $b$ بمقياس $n$». مثلاً $15 ≡ 3 \\pmod{12}$، لأن الساعة ١٥ والساعة ٣ في المكان نفسه على الساعة. والفرق بين عددين كهذين يقبل القسمة على $n$ دائماً.",
+        "es": "Escribimos $a ≡ b \\pmod{n}$ cuando $a$ y $b$ dejan el mismo resto al dividir entre $n$. Se lee «$a$ es congruente con $b$ módulo $n$». Por ejemplo, $15 ≡ 3 \\pmod{12}$, porque las 15 y las 3 están en el mismo lugar del reloj. La diferencia entre dos números así siempre se puede dividir exactamente entre $n$.",
+        "fr": "On écrit $a ≡ b \\pmod{n}$ quand $a$ et $b$ laissent le même reste après division par $n$. On lit « $a$ est congru à $b$ modulo $n$ ». Par exemple, $15 ≡ 3 \\pmod{12}$, car 15 heures et 3 heures sont au même endroit sur l’horloge. La différence de deux tels nombres se divise toujours exactement par $n$."
       }
     },
     {
@@ -301,10 +301,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Write $a = b + kn$. Adding or multiplying only adds more multiples of $n$, which do not change the remainder. So we may reduce numbers at any stage of a calculation, which keeps them small. That is how computers handle enormous numbers in cryptography.",
-        "ar": "نكتب $a = b + kn$. الجمع أو الضرب يضيف فقط مضاعفات أخرى للعدد $n$، وهي لا تغيّر الباقي. لذا يمكننا اختصار الأعداد في أي مرحلة من الحساب فتبقى صغيرة. وهكذا تتعامل الحواسيب مع أعداد ضخمة في التشفير.",
-        "es": "Escribe $a = b + kn$. Sumar o multiplicar solo añade más múltiplos de $n$, que no cambian el resto. Por eso podemos reducir los números en cualquier etapa del cálculo, lo que los mantiene pequeños. Así manejan las computadoras números enormes en criptografía.",
-        "fr": "Écrivez $a = b + kn$. Additionner ou multiplier ne fait qu’ajouter des multiples de $n$, qui ne changent pas le reste. On peut donc réduire les nombres à n’importe quelle étape d’un calcul, ce qui les garde petits. C’est ainsi que les ordinateurs manipulent des nombres énormes en cryptographie."
+        "en": "Two numbers with the same remainder differ only by some full trips round the circle. Full trips bring you back to the same place, so they never change where you end, whether you add or multiply. That is why you may replace a big number by its remainder at any step and keep the numbers small. Computers use this to work with the huge numbers in secret codes.",
+        "ar": "العددان اللذان لهما الباقي نفسه لا يختلفان إلا بعدد من الدورات الكاملة حول الدائرة. والدورات الكاملة تعيدك إلى المكان نفسه، فلا تغيّر أبداً المكان الذي تصل إليه، سواء جمعت أو ضربت. ولهذا يمكنك أن تضع مكان العدد الكبير باقيه في أي خطوة فتبقى الأعداد صغيرة. وبهذا تتعامل الحواسيب مع الأعداد الضخمة في الشيفرات السرية.",
+        "es": "Dos números con el mismo resto solo se diferencian en algunas vueltas completas al círculo. Las vueltas completas te llevan al mismo lugar, así que nunca cambian dónde terminas, tanto si sumas como si multiplicas. Por eso puedes cambiar un número grande por su resto en cualquier paso y trabajar con números pequeños. Así manejan las computadoras los números enormes de los códigos secretos.",
+        "fr": "Deux nombres de même reste ne diffèrent que de quelques tours complets du cercle. Les tours complets ramènent au même endroit : ils ne changent donc jamais le point d’arrivée, que l’on ajoute ou que l’on multiplie. C’est pourquoi on peut remplacer un grand nombre par son reste à toute étape et garder de petits nombres. Les ordinateurs traitent ainsi les nombres énormes des codes secrets."
       }
     },
     {
@@ -499,10 +499,10 @@
           "fr": "L’arithmétique modulaire ne garde que les restes."
         },
         {
-          "en": "You can add and multiply, reducing at any step.",
-          "ar": "يمكنك الجمع والضرب مع الاختصار في أي خطوة.",
-          "es": "Puedes sumar y multiplicar, y reducir en cualquier paso.",
-          "fr": "On peut additionner et multiplier, en réduisant à chaque étape."
+          "en": "When you add or multiply, you may replace a number by its remainder at any step.",
+          "ar": "عند الجمع أو الضرب يمكنك أن تضع مكان العدد باقيه في أي خطوة.",
+          "es": "Al sumar o multiplicar, puedes cambiar un número por su resto en cualquier paso.",
+          "fr": "Quand on ajoute ou multiplie, on peut remplacer un nombre par son reste à toute étape."
         },
         {
           "en": "Used in calendars, check digits and encryption.",
@@ -546,10 +546,10 @@
     }
   ],
   "definition": {
-    "en": "Modular arithmetic keeps only the remainder after division by a fixed number. Numbers with the same remainder are treated as the same, as on a clock.",
-    "ar": "الحساب المعياري يحتفظ فقط بالباقي بعد القسمة على عدد ثابت. والأعداد التي لها الباقي نفسه نعاملها كأنها واحدة، كما في الساعة.",
-    "es": "La aritmética modular conserva solo el resto de dividir entre un número fijo. Los números con el mismo resto se tratan como iguales, igual que en un reloj.",
-    "fr": "L’arithmétique modulaire ne garde que le reste de la division par un nombre fixé. Les nombres de même reste sont considérés comme équivalents, comme sur une horloge."
+    "en": "In modular arithmetic we count in a circle, as on a clock: when we reach the end, we start again. So the only thing that matters is what is left over after dividing by the size of the circle.",
+    "ar": "في الحساب المعياري نعدّ في دائرة كما في الساعة: عندما نصل إلى النهاية نبدأ من جديد. لذلك لا يهمنا إلا ما يبقى بعد القسمة على حجم الدائرة.",
+    "es": "En la aritmética modular contamos en círculo, como en un reloj: al llegar al final, empezamos de nuevo. Por eso lo único que importa es lo que sobra al dividir entre el tamaño del círculo.",
+    "fr": "En arithmétique modulaire, on compte en cercle, comme sur une horloge : arrivé au bout, on recommence. Seul compte donc ce qui reste après la division par la taille du cercle."
   },
   "definitionNote": {
     "en": "Start at 0 and count 7 steps around the circle. After 5 steps you are back at 0, and 2 more steps take you to 2.",

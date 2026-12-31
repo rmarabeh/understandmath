@@ -25,22 +25,22 @@
   },
   "objectives": [
     {
-      "en": "Describe a sine wave by its amplitude and frequency.",
-      "ar": "وصف الموجة الجيبية بسعتها وترددها.",
-      "es": "Describir una onda senoidal por su amplitud y su frecuencia.",
-      "fr": "Décrire une sinusoïde par son amplitude et sa fréquence."
+      "en": "Describe a wave by how high it is and how often it repeats.",
+      "ar": "وصف الموجة بارتفاعها وبعدد مرات تكرارها.",
+      "es": "Describir una onda por su altura y por cuántas veces se repite.",
+      "fr": "Décrire une onde par sa hauteur et par le nombre de fois où elle se répète."
     },
     {
-      "en": "See how adding sine waves builds complex shapes.",
-      "ar": "رؤية كيف يبني جمع الموجات الجيبية أشكالاً معقدة.",
-      "es": "Ver cómo sumar ondas senoidales construye formas complejas.",
-      "fr": "Voir comment additionner des sinusoïdes construit des formes complexes."
+      "en": "See how adding simple waves makes complicated shapes.",
+      "ar": "رؤية كيف يصنع جمع الموجات البسيطة أشكالاً معقّدة.",
+      "es": "Ver cómo al sumar ondas sencillas salen formas complicadas.",
+      "fr": "Voir comment l’addition d’ondes simples donne des formes compliquées."
     },
     {
-      "en": "Understand the idea behind Fourier analysis and its uses.",
-      "ar": "فهم الفكرة وراء تحليل فورييه واستخداماته.",
-      "es": "Entender la idea del análisis de Fourier y sus usos.",
-      "fr": "Comprendre l’idée de l’analyse de Fourier et ses usages."
+      "en": "Understand how a complicated sound can be split into simple waves.",
+      "ar": "فهم كيف يمكن فصل صوت معقّد إلى موجات بسيطة.",
+      "es": "Entender cómo un sonido complicado se puede separar en ondas sencillas.",
+      "fr": "Comprendre comment un son compliqué se sépare en ondes simples."
     }
   ],
   "blocks": [
@@ -153,10 +153,10 @@
     {
       "t": "p",
       "text": {
-        "en": "Each component is a sine wave $A\\sin(2πft)$ with an **amplitude** $A$ (loudness) and a **frequency** $f$ (pitch). Adding them gives the actual shape of the sound wave. The surprising fact, discovered by Joseph Fourier, is that **any** repeating signal can be built this way.",
-        "ar": "كل مكوّن موجة جيبية $A\\sin(2πft)$ لها **سعة** $A$ (الشدة) و**تردد** $f$ (حدة الصوت). وجمعها يعطي الشكل الفعلي لموجة الصوت. والحقيقة المدهشة التي اكتشفها جوزيف فورييه هي أن **أي** إشارة دورية يمكن بناؤها بهذه الطريقة.",
-        "es": "Cada componente es una onda senoidal $A\\sin(2πft)$ con una **amplitud** $A$ (volumen) y una **frecuencia** $f$ (altura del sonido). Al sumarlas se obtiene la forma real de la onda sonora. El hecho sorprendente, descubierto por Joseph Fourier, es que **cualquier** señal que se repite puede construirse así.",
-        "fr": "Chaque composante est une sinusoïde $A\\sin(2πft)$ d’**amplitude** $A$ (l’intensité) et de **fréquence** $f$ (la hauteur). Leur somme donne la forme réelle de l’onde sonore. Le fait surprenant, découvert par Joseph Fourier, est que **tout** signal périodique peut être construit ainsi."
+        "en": "Each pure note is a smooth, repeating wave: $A\\sin(2πft)$. The number $A$, the **amplitude**, says how high the wave is, and we hear this as loudness. The number $f$, the **frequency**, says how many times it repeats in one second, and we hear this as a high or low note. Add the pure notes together and you get the sound of the guitar. Joseph Fourier found something surprising: practically every repeating signal can be built from simple waves in this way.",
+        "ar": "كل نغمة نقية موجة ناعمة متكررة: $A\\sin(2πft)$. العدد $A$ هو **السعة**، ويبيّن ارتفاع الموجة، ونسمعه شدةً في الصوت. والعدد $f$ هو **التردد**، ويبيّن كم مرة تتكرر الموجة في الثانية، ونسمعه نغمةً حادة أو غليظة. إذا جمعنا النغمات النقية حصلنا على صوت الغيتار. وقد اكتشف جوزيف فورييه شيئاً مدهشاً: كل إشارة متكررة تقريباً يمكن بناؤها من موجات بسيطة بهذه الطريقة.",
+        "es": "Cada nota pura es una onda suave que se repite: $A\\sin(2πft)$. El número $A$, la **amplitud**, dice lo alta que es la onda, y lo oímos como volumen. El número $f$, la **frecuencia**, dice cuántas veces se repite en un segundo, y lo oímos como nota aguda o grave. Suma las notas puras y tienes el sonido de la guitarra. Joseph Fourier descubrió algo sorprendente: prácticamente toda señal que se repite se puede construir así, con ondas sencillas.",
+        "fr": "Chaque note pure est une onde lisse qui se répète : $A\\sin(2πft)$. Le nombre $A$, l’**amplitude**, dit la hauteur de l’onde, et on l’entend comme le volume. Le nombre $f$, la **fréquence**, dit combien de fois elle se répète en une seconde, et on l’entend comme une note aiguë ou grave. Additionnez les notes pures et vous obtenez le son de la guitare. Joseph Fourier a découvert une chose surprenante : presque tout signal qui se répète peut être construit ainsi, avec des ondes simples."
       }
     },
     {
@@ -166,10 +166,10 @@
     {
       "t": "def",
       "text": {
-        "en": "A **sine wave** is $y = A\\sin(2πft)$. Its **period** is $T = [[1|f]]$. **Fourier's idea**: a periodic signal equals a sum of sine and cosine waves whose frequencies are whole-number multiples of the basic frequency.",
-        "ar": "**الموجة الجيبية** هي $y = A\\sin(2πft)$، و**دورها** $T = [[1|f]]$. و**فكرة فورييه**: الإشارة الدورية تساوي مجموع موجات جيب وجيب تمام تردداتها مضاعفات صحيحة للتردد الأساسي.",
-        "es": "Una **onda senoidal** es $y = A\\sin(2πft)$. Su **periodo** es $T = [[1|f]]$. **La idea de Fourier**: una señal periódica es igual a una suma de ondas de seno y coseno cuyas frecuencias son múltiplos enteros de la frecuencia básica.",
-        "fr": "Une **sinusoïde** a pour équation $y = A\\sin(2πft)$. Sa **période** est $T = [[1|f]]$. **L’idée de Fourier** : un signal périodique est une somme de sinus et de cosinus dont les fréquences sont des multiples entiers de la fréquence de base."
+        "en": "A **sine wave** is $y = A\\sin(2πft)$. The time for one full repeat is the **period**, $T = [[1|f]]$: if the wave repeats 5 times in a second, each repeat takes one fifth of a second. **Fourier's idea**: a repeating signal is a sum of simple waves. If the slowest one repeats $f$ times a second, the others repeat $2f$, $3f$, $4f$, … times a second.",
+        "ar": "**الموجة الجيبية** هي $y = A\\sin(2πft)$. وزمن التكرار الواحد هو **الدور** $T = [[1|f]]$: إذا تكررت الموجة ٥ مرات في الثانية فكل تكرار يستغرق خُمس ثانية. و**فكرة فورييه** أن الإشارة المتكررة مجموع موجات بسيطة. فإذا كانت أبطأ موجة تتكرر $f$ مرة في الثانية، تكررت الموجات الأخرى $2f$ و$3f$ و$4f$ … مرة في الثانية.",
+        "es": "Una **onda sinusoidal** es $y = A\\sin(2πft)$. El tiempo de una repetición completa es el **periodo**, $T = [[1|f]]$: si la onda se repite 5 veces por segundo, cada repetición dura un quinto de segundo. La **idea de Fourier**: una señal que se repite es una suma de ondas sencillas. Si la más lenta se repite $f$ veces por segundo, las otras se repiten $2f$, $3f$, $4f$, … veces por segundo.",
+        "fr": "Une **onde sinusoïdale** est $y = A\\sin(2πft)$. La durée d’une répétition complète est la **période**, $T = [[1|f]]$ : si l’onde se répète 5 fois par seconde, chaque répétition dure un cinquième de seconde. L’**idée de Fourier** : un signal qui se répète est une somme d’ondes simples. Si la plus lente se répète $f$ fois par seconde, les autres se répètent $2f$, $3f$, $4f$, … fois par seconde."
       }
     },
     {
@@ -228,10 +228,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Each sine wave is like the shadow of a point going round a circle. Adding waves is like stacking circles, each turning faster than the last. With enough circles of the right sizes, the tip can trace any repeating shape, even a square wave with sharp corners.",
-        "ar": "كل موجة جيبية تشبه ظل نقطة تدور على دائرة. وجمع الموجات يشبه تكديس دوائر، كل منها تدور أسرع من التي قبلها. ومع عدد كافٍ من الدوائر بالأحجام المناسبة يستطيع الطرف أن يرسم أي شكل دوري، حتى موجة مربعة ذات زوايا حادة.",
-        "es": "Cada onda senoidal es como la sombra de un punto que da vueltas en una circunferencia. Sumar ondas es como apilar circunferencias, cada una girando más rápido que la anterior. Con suficientes circunferencias de los tamaños adecuados, la punta puede trazar cualquier forma que se repita, incluso una onda cuadrada con esquinas marcadas.",
-        "fr": "Chaque sinusoïde est comme l’ombre d’un point qui parcourt un cercle. Additionner des ondes revient à empiler des cercles, chacun tournant plus vite que le précédent. Avec assez de cercles de la bonne taille, la pointe peut tracer n’importe quelle forme périodique, même une onde carrée aux angles vifs."
+        "en": "Picture a point going round a circle. Its height goes up and down, and this makes a simple wave. Now put a second, smaller circle on that moving point, turning faster, then a third one on the second. The height of the last point is the sum of the waves. By choosing the sizes of the circles, we can make the last point follow almost any repeating shape, even one with sharp corners.",
+        "ar": "تخيّل نقطة تدور على دائرة. يرتفع مكانها وينخفض، وهذا يصنع موجة بسيطة. ضع الآن على هذه النقطة المتحركة دائرة ثانية أصغر تدور أسرع، ثم ثالثة على الثانية. ارتفاع آخر نقطة هو مجموع الموجات. وباختيار أحجام الدوائر نستطيع أن نجعل آخر نقطة تتبع أي شكل متكرر تقريباً، حتى لو كانت له زوايا حادة.",
+        "es": "Imagina un punto que gira en un círculo. Su altura sube y baja, y eso forma una onda sencilla. Pon ahora sobre ese punto un segundo círculo, más pequeño, que gira más rápido, y un tercero sobre el segundo. La altura del último punto es la suma de las ondas. Eligiendo los tamaños de los círculos podemos hacer que el último punto siga casi cualquier forma que se repita, incluso con esquinas.",
+        "fr": "Imaginez un point qui tourne sur un cercle. Sa hauteur monte et descend, ce qui forme une onde simple. Placez maintenant sur ce point un deuxième cercle, plus petit, qui tourne plus vite, puis un troisième sur le deuxième. La hauteur du dernier point est la somme des ondes. En choisissant la taille des cercles, on peut lui faire suivre presque toute forme qui se répète, même avec des angles vifs."
       }
     },
     {
@@ -529,10 +529,10 @@
       "t": "summary",
       "items": [
         {
-          "en": "A sine wave has amplitude (loudness) and frequency (pitch).",
-          "ar": "للموجة الجيبية سعة (شدة) وتردد (حدة).",
-          "es": "Una onda senoidal tiene amplitud (volumen) y frecuencia (altura).",
-          "fr": "Une sinusoïde a une amplitude (intensité) et une fréquence (hauteur)."
+          "en": "A simple wave has an amplitude (how loud) and a frequency (how high the note is).",
+          "ar": "للموجة البسيطة سعة (شدة الصوت) وتردد (حدّة النغمة).",
+          "es": "Una onda sencilla tiene amplitud (lo fuerte que suena) y frecuencia (lo aguda que es la nota).",
+          "fr": "Une onde simple a une amplitude (le volume) et une fréquence (la hauteur de la note)."
         },
         {
           "en": "Adding sine waves builds complex signals.",
@@ -541,10 +541,10 @@
           "fr": "Additionner des sinusoïdes construit des signaux complexes."
         },
         {
-          "en": "Fourier analysis splits any repeating signal into sine waves; it powers audio, imaging and communications.",
-          "ar": "تحليل فورييه يقسم أي إشارة دورية إلى موجات جيبية، وهو أساس الصوتيات والتصوير والاتصالات.",
-          "es": "El análisis de Fourier divide cualquier señal que se repite en ondas senoidales; es la base del audio, las imágenes y las comunicaciones.",
-          "fr": "L’analyse de Fourier décompose tout signal périodique en sinusoïdes ; elle est au cœur de l’audio, de l’imagerie et des communications."
+          "en": "Going the other way, a complicated signal can be split into simple waves. Music files, medical images and phones all use this.",
+          "ar": "وبالعكس، يمكن فصل الإشارة المعقّدة إلى موجات بسيطة. وتستخدم ذلك ملفات الموسيقى والصور الطبية والهواتف.",
+          "es": "En sentido contrario, una señal complicada se puede separar en ondas sencillas. Lo usan los archivos de música, las imágenes médicas y los teléfonos.",
+          "fr": "Dans l’autre sens, un signal compliqué se sépare en ondes simples. Les fichiers de musique, les images médicales et les téléphones s’en servent."
         }
       ]
     }
@@ -602,10 +602,10 @@
     }
   ],
   "definition": {
-    "en": "A signal is a changing quantity that carries information, such as the sound of a voice. A wave is a disturbance that varies in space or time, and it often repeats in a regular pattern.",
-    "ar": "الإشارة مقدار متغيّر يحمل معلومة، مثل صوت المتحدث. والموجة اضطراب يتغيّر في المكان أو الزمن، وغالباً يتكرر بنمط منتظم.",
-    "es": "Una señal es una cantidad que cambia y lleva información, como el sonido de una voz. Una onda es una perturbación que varía en el espacio o el tiempo, y a menudo se repite con un patrón regular.",
-    "fr": "Un signal est une grandeur qui varie et porte une information, comme le son d’une voix. Une onde est une perturbation qui varie dans l’espace ou le temps, et elle se répète souvent selon un motif régulier."
+    "en": "Shake one end of a rope and a **wave** travels along it. Sound, light and radio are waves too. When something that changes carries information, like the sound of a voice, we call it a **signal**.",
+    "ar": "هزّ طرف حبل فتنتقل عليه **موجة**. والصوت والضوء والراديو موجات أيضاً. وعندما يحمل الشيء المتغيّر معلومة، مثل صوت المتحدث، نسمّيه **إشارة**.",
+    "es": "Sacude un extremo de una cuerda y por ella viaja una **onda**. El sonido, la luz y la radio también son ondas. Cuando algo que cambia lleva información, como el sonido de una voz, lo llamamos **señal**.",
+    "fr": "Secouez le bout d’une corde : une **onde** se déplace le long de la corde. Le son, la lumière et la radio sont aussi des ondes. Quand une chose qui varie porte une information, comme le son d’une voix, on l’appelle un **signal**."
   },
   "definitionNote": {
     "en": "For a sound, a taller wave is louder, and a shorter repeat gives a higher note.",

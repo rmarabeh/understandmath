@@ -23,22 +23,22 @@
   },
   "objectives": [
     {
-      "en": "Set up a quantity to maximise or minimise.",
-      "ar": "صياغة الكمية المراد جعلها عظمى أو صغرى.",
-      "es": "Plantear una cantidad que se quiere maximizar o minimizar.",
-      "fr": "Exprimer une quantité à maximiser ou à minimiser."
+      "en": "Write down the quantity you want to make as large or as small as possible.",
+      "ar": "كتابة المقدار الذي نريد أن نجعله أكبر ما يمكن أو أصغر ما يمكن.",
+      "es": "Escribir la cantidad que quieres hacer lo más grande o lo más pequeña posible.",
+      "fr": "Écrire la quantité que l’on veut rendre la plus grande ou la plus petite possible."
     },
     {
-      "en": "Use $f′(x) = 0$ to locate the best value.",
-      "ar": "استخدام $f′(x) = 0$ لتحديد أفضل قيمة.",
-      "es": "Usar $f′(x) = 0$ para localizar el mejor valor.",
-      "fr": "Utiliser $f′(x) = 0$ pour repérer la meilleure valeur."
+      "en": "Find where the curve is level, $f′(x) = 0$.",
+      "ar": "إيجاد المواضع التي يكون فيها المنحنى مستوياً، أي $f′(x) = 0$.",
+      "es": "Hallar dónde la curva está horizontal, $f′(x) = 0$.",
+      "fr": "Trouver où la courbe est horizontale, $f′(x) = 0$."
     },
     {
-      "en": "Check endpoints and interpret the answer.",
-      "ar": "فحص أطراف الفترة وتفسير الإجابة.",
-      "es": "Comprobar los extremos e interpretar la respuesta.",
-      "fr": "Vérifier les extrémités et interpréter la réponse."
+      "en": "Check the two ends as well, and say what the answer means.",
+      "ar": "فحص الطرفين أيضاً، ثم شرح معنى الجواب.",
+      "es": "Comprobar también los dos extremos y explicar qué significa la respuesta.",
+      "fr": "Vérifier aussi les deux extrémités et dire ce que la réponse signifie."
     }
   ],
   "blocks": [
@@ -347,10 +347,10 @@
     {
       "t": "p",
       "text": {
-        "en": "The table hints at the best width, but only checks a few values. With calculus we find it exactly: at the peak the graph is momentarily flat, so its slope (derivative) is zero. That idea solves design, business and engineering problems where we want the best possible choice.",
-        "ar": "الجدول يلمّح إلى أفضل عرض، لكنه يفحص قيماً قليلة فقط. أما بحساب التفاضل فنجده بدقة: عند الذروة يكون المنحنى مستوياً للحظة، فيكون ميله (مشتقته) صفراً. وهذه الفكرة تحل مسائل التصميم والأعمال والهندسة حيث نريد أفضل اختيار ممكن.",
-        "es": "La tabla da una pista del mejor ancho, pero solo comprueba unos pocos valores. Con el cálculo lo hallamos con exactitud: en el máximo, la gráfica es momentáneamente horizontal, así que su pendiente (derivada) es cero. Esa idea resuelve problemas de diseño, negocios e ingeniería en los que queremos la mejor opción posible.",
-        "fr": "Le tableau suggère la meilleure largeur, mais ne teste que quelques valeurs. Le calcul différentiel la donne exactement : au maximum, le graphique est horizontal un instant, donc sa pente (la dérivée) est nulle. Cette idée résout des problèmes de conception, de commerce et d’ingénierie où l’on cherche le meilleur choix possible."
+        "en": "The table points to the best width, but it tests only a few numbers. Calculus finds it exactly. At the very top of the curve, the curve is level for a moment, so its slope is zero. So we look for the place where the slope, which is the derivative, is zero.",
+        "ar": "الجدول يشير إلى أفضل عرض، لكنه يجرّب أعداداً قليلة فقط. أما حساب التفاضل فيجده بالضبط. عند أعلى نقطة يكون المنحنى مستوياً للحظة، فيكون ميله صفراً. لذلك نبحث عن الموضع الذي يكون فيه الميل، أي المشتقة، صفراً.",
+        "es": "La tabla señala el mejor ancho, pero solo prueba unos pocos números. El cálculo lo halla con exactitud. En lo más alto, la curva está horizontal por un momento, así que su pendiente es cero. Por eso buscamos el lugar donde la pendiente, que es la derivada, vale cero.",
+        "fr": "Le tableau indique la meilleure largeur, mais il n’essaie que quelques nombres. Le calcul la trouve exactement. Tout en haut, la courbe est horizontale un instant, donc sa pente est nulle. On cherche donc l’endroit où la pente, c’est-à-dire la dérivée, vaut zéro."
       }
     },
     {
@@ -378,10 +378,10 @@
     {
       "t": "def",
       "text": {
-        "en": "To optimise $f$ on an interval: find the critical points where $f′(x) = 0$ (or $f′$ is undefined), then compare $f$ at those points and at the endpoints. The largest is the maximum; the smallest is the minimum.",
-        "ar": "لإيجاد القيمة المثلى للدالة $f$ على فترة: أوجد النقاط الحرجة حيث $f′(x) = 0$ (أو حيث $f′$ غير معرّفة)، ثم قارن قيم $f$ عندها وعند طرفي الفترة. الأكبر هو القيمة العظمى والأصغر هو القيمة الصغرى.",
-        "es": "Para optimizar $f$ en un intervalo: halla los puntos críticos donde $f′(x) = 0$ (o $f′$ no está definida) y compara $f$ en esos puntos y en los extremos. El mayor es el máximo; el menor, el mínimo.",
-        "fr": "Pour optimiser $f$ sur un intervalle : trouvez les points critiques où $f′(x) = 0$ (ou $f′$ n’est pas définie), puis comparez $f$ en ces points et aux extrémités. La plus grande valeur est le maximum ; la plus petite est le minimum."
+        "en": "To find the best value of $f$ between two ends, make a short list of points and compare them. Include every point where the curve is level, $f′(x) = 0$. Include every point where it has a sharp corner, so that $f′$ does not exist. Include the two ends. Work out $f$ at each point. The largest result is the **maximum**, and the smallest is the **minimum**.",
+        "ar": "لإيجاد أفضل قيمة للدالة $f$ بين طرفين، اكتب قائمة قصيرة من النقاط ثم قارن بينها. ضع فيها كل نقطة يكون المنحنى عندها مستوياً، أي $f′(x) = 0$. وضع كل نقطة فيها ركن حاد، حيث لا توجد $f′$. وضع الطرفين أيضاً. ثم احسب $f$ عند كل نقطة. أكبر ناتج هو **القيمة العظمى**، وأصغر ناتج هو **القيمة الصغرى**.",
+        "es": "Para hallar el mejor valor de $f$ entre dos extremos, haz una lista corta de puntos y compáralos. Incluye todos los puntos donde la curva está horizontal, $f′(x) = 0$. Incluye los puntos con un pico, donde $f′$ no existe. Incluye los dos extremos. Calcula $f$ en cada punto. El resultado mayor es el **máximo** y el menor, el **mínimo**.",
+        "fr": "Pour trouver la meilleure valeur de $f$ entre deux extrémités, faites une courte liste de points et comparez-les. Mettez-y tous les points où la courbe est horizontale, $f′(x) = 0$. Ajoutez les points où elle a un angle vif, là où $f′$ n’existe pas. Ajoutez les deux extrémités. Calculez $f$ en chaque point. Le plus grand résultat est le **maximum**, le plus petit est le **minimum**."
       }
     },
     {
@@ -467,10 +467,10 @@
     {
       "t": "why",
       "text": {
-        "en": "If the derivative were positive at a point, moving a little to the right would increase $f$, so it could not be a maximum. If it were negative, moving left would increase $f$. So at an interior maximum or minimum the derivative must be exactly zero.",
-        "ar": "لو كانت المشتقة موجبة عند نقطة، فإن التحرك قليلاً إلى اليمين يزيد $f$، فلا يمكن أن تكون قيمة عظمى. ولو كانت سالبة، فإن التحرك إلى اليسار يزيد $f$. لذا يجب أن تكون المشتقة صفراً تماماً عند القيمة العظمى أو الصغرى الداخلية.",
-        "es": "Si la derivada fuera positiva en un punto, moverse un poco a la derecha aumentaría $f$, así que no podría ser un máximo. Si fuera negativa, moverse a la izquierda aumentaría $f$. Por eso, en un máximo o mínimo interior la derivada debe ser exactamente cero.",
-        "fr": "Si la dérivée était positive en un point, se déplacer un peu à droite augmenterait $f$, donc ce ne pourrait pas être un maximum. Si elle était négative, se déplacer à gauche augmenterait $f$. À un maximum ou un minimum intérieur, la dérivée, si elle existe, est donc exactement nulle."
+        "en": "Imagine walking on a hill. If the path goes up to the right, you can climb higher by going right, so you are not at the top. If it goes down to the right, you can climb higher by going left, so again you are not at the top. Only where the path is level can you be at the top. The same is true for the lowest point of a valley. The ends are different, because the path stops there, so we check them separately.",
+        "ar": "تخيّل أنك تمشي على تل. إذا كان الطريق يصعد نحو اليمين فيمكنك أن ترتفع أكثر بالمشي يميناً، إذن لست عند القمة. وإذا كان ينزل نحو اليمين فيمكنك أن ترتفع أكثر بالمشي يساراً، إذن لست عند القمة أيضاً. ولا يمكن أن تكون عند القمة إلا حيث يكون الطريق مستوياً. وكذلك الأمر عند أدنى نقطة في الوادي. أما الطرفان فمختلفان لأن الطريق ينتهي عندهما، لذلك نفحصهما وحدهما.",
+        "es": "Imagina que caminas por una colina. Si el camino sube hacia la derecha, puedes subir más yendo a la derecha, así que no estás en la cima. Si baja hacia la derecha, puedes subir más yendo a la izquierda, así que tampoco. Solo donde el camino es llano puedes estar en la cima. Lo mismo pasa en el punto más bajo de un valle. Los extremos son distintos, porque ahí se acaba el camino, y por eso los comprobamos aparte.",
+        "fr": "Imaginez que vous marchez sur une colline. Si le chemin monte vers la droite, vous pouvez aller plus haut en allant à droite : vous n’êtes pas au sommet. S’il descend vers la droite, vous pouvez aller plus haut en allant à gauche : vous n’y êtes pas non plus. Vous ne pouvez être au sommet que là où le chemin est plat. C’est pareil au point le plus bas d’une vallée. Les extrémités sont différentes, car le chemin s’y arrête : on les vérifie à part."
       }
     },
     {
@@ -614,16 +614,16 @@
       "t": "summary",
       "items": [
         {
-          "en": "Write the quantity as a function of one variable.",
-          "ar": "اكتب الكمية دالةً في متغير واحد.",
-          "es": "Escribe la cantidad como función de una sola variable.",
-          "fr": "Écrivez la quantité comme une fonction d’une seule variable."
+          "en": "Write the quantity you care about using one unknown, such as the width.",
+          "ar": "اكتب المقدار الذي يهمّك باستخدام مجهول واحد، مثل العرض.",
+          "es": "Escribe la cantidad que te interesa con una sola incógnita, como el ancho.",
+          "fr": "Écrivez la quantité qui vous intéresse avec une seule inconnue, comme la largeur."
         },
         {
-          "en": "Best values occur where $f′ = 0$ or at endpoints.",
-          "ar": "القيم المثلى تقع حيث $f′ = 0$ أو عند الأطراف.",
-          "es": "Los mejores valores están donde $f′ = 0$ o en los extremos.",
-          "fr": "Les meilleures valeurs se trouvent là où $f′ = 0$ ou aux extrémités."
+          "en": "The best value is found where the curve is level, $f′ = 0$, at a sharp corner, or at one of the ends.",
+          "ar": "نجد أفضل قيمة حيث يكون المنحنى مستوياً، أي $f′ = 0$، أو عند ركن حاد، أو عند أحد الطرفين.",
+          "es": "El mejor valor está donde la curva es horizontal, $f′ = 0$, en un pico o en uno de los extremos.",
+          "fr": "La meilleure valeur se trouve là où la courbe est horizontale, $f′ = 0$, à un angle vif ou à une extrémité."
         },
         {
           "en": "Optimisation is everywhere: design, business, AI.",

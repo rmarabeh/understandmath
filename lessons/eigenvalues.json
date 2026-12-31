@@ -23,10 +23,10 @@
   },
   "objectives": [
     {
-      "en": "Understand an eigenvector as a direction that is only stretched.",
-      "ar": "فهم المتجه الذاتي اتجاهاً يُمدّ فقط.",
-      "es": "Entender un vector propio como una dirección que solo se estira.",
-      "fr": "Comprendre un vecteur propre comme une direction qui est seulement étirée."
+      "en": "Recognise an eigenvector: an arrow that stays on its own line.",
+      "ar": "التعرّف على المتجه الذاتي: سهم يبقى على خطه نفسه.",
+      "es": "Reconocer un vector propio: una flecha que se queda en su propia recta.",
+      "fr": "Reconnaître un vecteur propre : une flèche qui reste sur sa droite."
     },
     {
       "en": "Find eigenvalues of a 2 × 2 matrix.",
@@ -35,10 +35,10 @@
       "fr": "Trouver les valeurs propres d’une matrice 2 × 2."
     },
     {
-      "en": "See why eigenvectors reveal long-term behaviour.",
-      "ar": "فهم لماذا تكشف المتجهات الذاتية السلوك على المدى الطويل.",
-      "es": "Ver por qué los vectores propios revelan el comportamiento a largo plazo.",
-      "fr": "Voir pourquoi les vecteurs propres révèlent le comportement à long terme."
+      "en": "See how eigenvectors tell us what happens after many repetitions.",
+      "ar": "فهم كيف تخبرنا المتجهات الذاتية بما يحدث بعد تكرارات كثيرة.",
+      "es": "Ver cómo los vectores propios nos dicen qué ocurre tras muchas repeticiones.",
+      "fr": "Voir comment les vecteurs propres disent ce qui arrive après beaucoup de répétitions."
     }
   ],
   "blocks": [
@@ -60,10 +60,10 @@
         "fr": "Ville et banlieue"
       },
       "text": {
-        "en": "Each year 10% of city residents move to the suburbs and 5% of suburban residents move to the city. Start with 600 000 in the city and 400 000 in the suburbs and apply the same rule year after year. Does the split keep changing forever?",
-        "ar": "كل عام ينتقل ١٠٪ من سكان المدينة إلى الضواحي، و٥٪ من سكان الضواحي إلى المدينة. ابدأ بـ ٦٠٠٠٠٠ في المدينة و٤٠٠٠٠٠ في الضواحي، وطبّق القاعدة نفسها عاماً بعد عام. هل يستمر التوزيع في التغير إلى الأبد؟",
-        "es": "Cada año, el 10% de los residentes de la ciudad se muda a los suburbios y el 5% de los residentes de los suburbios se muda a la ciudad. Empieza con 600 000 en la ciudad y 400 000 en los suburbios y aplica la misma regla año tras año. ¿El reparto sigue cambiando para siempre?",
-        "fr": "Chaque année, 10 % des habitants de la ville partent en banlieue et 5 % des habitants de la banlieue s’installent en ville. Partez de 600 000 habitants en ville et 400 000 en banlieue, et appliquez la même règle année après année. La répartition change-t-elle sans fin ?"
+        "en": "Each year 10% of the people in the city move to the suburbs, and 5% of the people in the suburbs move to the city. At the start there are 600 000 people in the city and 400 000 in the suburbs. The same thing happens every year. Will the two numbers keep changing forever, or will they settle?",
+        "ar": "كل عام ينتقل ١٠٪ من سكان المدينة إلى الضواحي، وينتقل ٥٪ من سكان الضواحي إلى المدينة. في البداية يسكن المدينة ٦٠٠٠٠٠ شخص، ويسكن الضواحي ٤٠٠٠٠٠ شخص. ويتكرر الأمر نفسه كل عام. هل يستمر العددان في التغيّر إلى الأبد، أم يثبتان في النهاية؟",
+        "es": "Cada año, el 10% de la gente de la ciudad se muda a los suburbios y el 5% de la gente de los suburbios se muda a la ciudad. Al principio hay 600 000 personas en la ciudad y 400 000 en los suburbios. Todos los años ocurre lo mismo. ¿Los dos números cambian para siempre o acaban por estabilizarse?",
+        "fr": "Chaque année, 10 % des habitants de la ville partent en banlieue et 5 % des habitants de la banlieue s’installent en ville. Au départ, il y a 600 000 personnes en ville et 400 000 en banlieue. La même chose se répète chaque année. Les deux nombres changent-ils sans fin, ou finissent-ils par se stabiliser ?"
       }
     },
     {
@@ -133,10 +133,10 @@
     {
       "t": "p",
       "text": {
-        "en": "The yearly rule is a matrix. The final split (333 000 : 667 000) is special: applying the rule to it gives the same numbers back. A vector that a matrix only stretches (here by a factor of 1) is an **eigenvector**, and the stretch factor is its **eigenvalue**. Eigenvectors reveal where repeated processes end up.",
-        "ar": "القاعدة السنوية مصفوفة. والتوزيع النهائي (٣٣٣٠٠٠ : ٦٦٧٠٠٠) مميز: تطبيق القاعدة عليه يعيد الأعداد نفسها. والمتجه الذي تمدّه المصفوفة فقط (هنا بمعامل ١) **متجه ذاتي**، ومعامل المدّ هو **قيمته الذاتية**. والمتجهات الذاتية تكشف أين تنتهي العمليات المتكررة.",
-        "es": "La regla anual es una matriz. El reparto final (333 000 : 667 000) es especial: al aplicarle la regla se obtienen los mismos números. Un vector que una matriz solo estira (aquí por un factor de 1) es un **vector propio**, y el factor de estiramiento es su **valor propio**. Los vectores propios revelan dónde terminan los procesos repetidos.",
-        "fr": "La règle annuelle est une matrice. La répartition finale (333 000 : 667 000) est spéciale : en lui appliquant la règle, on retrouve les mêmes nombres. Un vecteur qu’une matrice ne fait qu’étirer (ici d’un facteur 1) est un **vecteur propre**, et le facteur d’étirement est sa **valeur propre**. Les vecteurs propres révèlent où aboutissent les processus répétés."
+        "en": "The numbers settle at about 333 000 in the city and 667 000 in the suburbs. At that point 33 300 people leave the city and about the same number arrive, so nothing changes any more. The pair (333 000, 667 000) can be seen as an arrow. The yearly move leaves this arrow exactly as it is, so it is an **eigenvector**. It was multiplied by 1, so its **eigenvalue** is 1. This is why eigenvectors are useful: they show where a process ends up when it is repeated many times.",
+        "ar": "يثبت العددان عند نحو ٣٣٣٠٠٠ في المدينة و٦٦٧٠٠٠ في الضواحي. عندها يغادر المدينة نحو ٣٣٣٠٠ شخص ويصل إليها العدد نفسه تقريباً، فلا يتغيّر شيء بعد ذلك. ويمكن أن نرى العددين معاً سهماً. وانتقال السكان كل عام يترك هذا السهم كما هو تماماً، إذن هو **متجه ذاتي**. وكأنه ضُرب في ١، إذن **قيمته الذاتية** ١. ولهذا تفيدنا المتجهات الذاتية: فهي تبيّن أين تنتهي عملية نكرّرها مرات كثيرة.",
+        "es": "Los números se estabilizan en unos 333 000 en la ciudad y 667 000 en los suburbios. En ese punto unas 33 300 personas dejan la ciudad y llega casi el mismo número, así que ya nada cambia. El par (333 000, 667 000) se puede ver como una flecha. La mudanza anual deja esta flecha tal como está, así que es un **vector propio**. Se ha multiplicado por 1, así que su **valor propio** es 1. Por eso son útiles los vectores propios: muestran dónde termina un proceso que se repite muchas veces.",
+        "fr": "Les nombres se stabilisent à environ 333 000 en ville et 667 000 en banlieue. À ce moment, environ 33 300 personnes quittent la ville et presque autant y arrivent : plus rien ne change. On peut voir le couple (333 000, 667 000) comme une flèche. Le mouvement annuel laisse cette flèche telle quelle : c’est un **vecteur propre**. Elle a été multipliée par 1, donc sa **valeur propre** est 1. Voilà pourquoi les vecteurs propres sont utiles : ils montrent où aboutit un processus répété de nombreuses fois."
       }
     },
     {
@@ -151,19 +151,19 @@
     {
       "t": "p",
       "text": {
-        "en": "Stretch a rubber sheet sideways. Most arrows drawn on it change direction, but arrows pointing exactly sideways or exactly up stay on their own lines; they just get longer or shorter. Those special directions are **eigenvectors**, and the stretch factors are **eigenvalues** (\"eigen\" is German for \"own\").",
-        "ar": "اسحب لوحاً مطاطياً جانبياً. معظم الأسهم المرسومة عليه تتغير وجهتها، لكن الأسهم المتجهة جانبياً تماماً أو إلى الأعلى تماماً تبقى على خطوطها، فقط تطول أو تقصر. هذه الاتجاهات الخاصة **متجهات ذاتية**، ومعاملات المدّ **قيم ذاتية** (كلمة eigen الألمانية تعني «خاص بذاته»).",
-        "es": "Estira una lámina de goma hacia los lados. La mayoría de las flechas dibujadas en ella cambian de dirección, pero las que apuntan exactamente hacia los lados o hacia arriba se quedan en su propia recta; solo se alargan o se acortan. Esas direcciones especiales son los **vectores propios**, y los factores de estiramiento, los **valores propios** (también llamados autovectores y autovalores; en alemán, «eigen» significa «propio»).",
-        "fr": "Étirez une feuille de caoutchouc en largeur. La plupart des flèches dessinées dessus changent de direction, mais celles qui pointent exactement sur le côté ou exactement vers le haut restent sur leur droite ; elles deviennent seulement plus longues ou plus courtes. Ces directions spéciales sont les **vecteurs propres**, et les facteurs d’étirement sont les **valeurs propres** (« eigen », en allemand, signifie « propre »)."
+        "en": "Draw arrows on a sheet of rubber, then pull the sheet to the right and left. Most arrows tilt and point in a new direction. But an arrow lying exactly along the pull stays on its line and gets longer, and an arrow pointing straight up keeps its direction too. These arrows are the **eigenvectors** of the pull, and the number that multiplies each one is its **eigenvalue**.",
+        "ar": "ارسم أسهماً على قطعة مطاط، ثم شدّها نحو اليمين واليسار. معظم الأسهم يميل ويشير إلى جهة جديدة. لكن السهم المرسوم في اتجاه الشد تماماً يبقى على خطه ويطول، والسهم المتجه إلى الأعلى تماماً يحافظ على اتجاهه أيضاً. هذه الأسهم هي **المتجهات الذاتية** لهذا الشد، والعدد الذي ضُرب فيه كل سهم هو **قيمته الذاتية**.",
+        "es": "Dibuja flechas en una lámina de goma y luego estírala hacia la derecha y la izquierda. La mayoría se inclina y apunta en otra dirección. Pero una flecha que está justo en la dirección del estirón se queda en su recta y se alarga, y una flecha que apunta recto hacia arriba también conserva su dirección. Esas flechas son los **vectores propios** del estirón, y el número que multiplica a cada una es su **valor propio**.",
+        "fr": "Dessinez des flèches sur une feuille de caoutchouc, puis étirez-la vers la droite et la gauche. La plupart s’inclinent et pointent ailleurs. Mais une flèche placée exactement dans le sens de l’étirement reste sur sa droite et s’allonge, et une flèche dirigée tout droit vers le haut garde aussi sa direction. Ces flèches sont les **vecteurs propres** de l’étirement, et le nombre qui multiplie chacune est sa **valeur propre**."
       }
     },
     {
       "t": "def",
       "text": {
-        "en": "A non-zero vector $\\mathbf{v}$ is an eigenvector of $A$ with eigenvalue $λ$ if $A\\mathbf{v} = λ\\mathbf{v}$. The eigenvalues solve $\\det(A − λI) = 0$.",
-        "ar": "المتجه غير الصفري $\\mathbf{v}$ متجه ذاتي للمصفوفة $A$ بقيمة ذاتية $λ$ إذا كان $A\\mathbf{v} = λ\\mathbf{v}$. والقيم الذاتية حلول المعادلة $\\det(A − λI) = 0$.",
-        "es": "Un vector distinto de cero $\\mathbf{v}$ es vector propio de $A$ con valor propio $λ$ si $A\\mathbf{v} = λ\\mathbf{v}$. Los valores propios resuelven $\\det(A − λI) = 0$.",
-        "fr": "Un vecteur non nul $\\mathbf{v}$ est un vecteur propre de $A$ de valeur propre $λ$ si $A\\mathbf{v} = λ\\mathbf{v}$. Les valeurs propres sont les solutions de $\\det(A − λI) = 0$."
+        "en": "In symbols: $A$ is the transformation, $\\mathbf{v}$ is an arrow whose length is not zero, and $λ$ (lambda) is a number. If $A\\mathbf{v} = λ\\mathbf{v}$, then $\\mathbf{v}$ is an eigenvector and $λ$ is its eigenvalue. The left side means \"transform the arrow\", and the right side means \"multiply the arrow by a number\". For these special arrows both give the same result.",
+        "ar": "بالرموز: $A$ هو التحويل، و$\\mathbf{v}$ سهم طوله ليس صفراً، و$λ$ (لامدا) عدد. إذا كان $A\\mathbf{v} = λ\\mathbf{v}$ فإن $\\mathbf{v}$ متجه ذاتي و$λ$ قيمته الذاتية. الطرف الأيسر يعني «طبّق التحويل على السهم»، والطرف الأيمن يعني «اضرب السهم في عدد». وهذه الأسهم المميّزة هي التي يعطي فيها الطرفان النتيجة نفسها.",
+        "es": "En símbolos: $A$ es la transformación, $\\mathbf{v}$ es una flecha cuya longitud no es cero y $λ$ (lambda) es un número. Si $A\\mathbf{v} = λ\\mathbf{v}$, entonces $\\mathbf{v}$ es un vector propio y $λ$ es su valor propio. El lado izquierdo significa «transforma la flecha» y el derecho, «multiplica la flecha por un número». En estas flechas especiales los dos dan el mismo resultado.",
+        "fr": "Avec des symboles : $A$ est la transformation, $\\mathbf{v}$ est une flèche de longueur non nulle et $λ$ (lambda) est un nombre. Si $A\\mathbf{v} = λ\\mathbf{v}$, alors $\\mathbf{v}$ est un vecteur propre et $λ$ est sa valeur propre. Le côté gauche veut dire « transformer la flèche », le côté droit « multiplier la flèche par un nombre ». Pour ces flèches spéciales, les deux donnent le même résultat."
       }
     },
     {
@@ -251,10 +251,10 @@
     {
       "t": "why",
       "text": {
-        "en": "$A\\mathbf{v} = λ\\mathbf{v}$ means $(A − λI)\\mathbf{v} = \\mathbf{0}$ for a non-zero $\\mathbf{v}$. A matrix can only send a non-zero vector to zero if it squashes space flat, which happens exactly when its determinant is 0. Applying $A$ again and again, the direction with the largest eigenvalue grows fastest and takes over.",
-        "ar": "$A\\mathbf{v} = λ\\mathbf{v}$ تعني $(A − λI)\\mathbf{v} = \\mathbf{0}$ لمتجه غير صفري $\\mathbf{v}$. ولا ترسل المصفوفة متجهاً غير صفري إلى الصفر إلا إذا سحقت الفضاء وجعلته مسطحاً، وهذا يحدث تماماً عندما يكون محددها صفراً. وعند تطبيق $A$ مرة بعد مرة ينمو الاتجاه ذو القيمة الذاتية الأكبر أسرع من غيره ويطغى.",
-        "es": "$A\\mathbf{v} = λ\\mathbf{v}$ significa $(A − λI)\\mathbf{v} = \\mathbf{0}$ para un $\\mathbf{v}$ distinto de cero. Una matriz solo puede enviar a cero un vector no nulo si aplasta el espacio, lo que ocurre exactamente cuando su determinante es 0. Al aplicar $A$ una y otra vez, la dirección con el mayor valor propio crece más rápido y acaba dominando.",
-        "fr": "$A\\mathbf{v} = λ\\mathbf{v}$ signifie $(A − λI)\\mathbf{v} = \\mathbf{0}$ pour un $\\mathbf{v}$ non nul. Une matrice ne peut envoyer un vecteur non nul sur zéro que si elle aplatit l’espace, ce qui arrive exactement quand son déterminant est 0. En appliquant $A$ encore et encore, la direction de la plus grande valeur propre (en valeur absolue) croît le plus vite et l’emporte."
+        "en": "How do we find the number $λ$? Move everything to one side: $(A − λI)\\mathbf{v} = \\mathbf{0}$, where $I$ is the matrix that changes nothing. So we look for a number $λ$ that lets $A − λI$ turn a real arrow into zero. This only happens when the matrix flattens the plane, and a matrix that flattens has determinant 0. So we solve $\\det(A − λI) = 0$ to get the eigenvalues. When we repeat $A$ many times, the arrow whose eigenvalue is the largest in size grows the most, so in the end it has the most effect.",
+        "ar": "كيف نجد العدد $λ$؟ ننقل كل شيء إلى طرف واحد: $(A − λI)\\mathbf{v} = \\mathbf{0}$، حيث $I$ هي المصفوفة التي لا تغيّر شيئاً. إذن نبحث عن عدد $λ$ يجعل $A − λI$ تحوّل سهماً له طول إلى صفر. وهذا لا يحدث إلا عندما تضغط المصفوفة المستوى فيصبح خطاً أو نقطة، والمصفوفة التي تفعل ذلك محددها صفر. لذلك نحل المعادلة $\\det(A − λI) = 0$ لنجد القيم الذاتية. وعندما نكرّر $A$ مرات كثيرة، ينمو أكثر من غيره السهم الذي قيمته الذاتية هي الأكبر مقداراً، فيصبح تأثيره هو الغالب في النهاية.",
+        "es": "¿Cómo encontramos el número $λ$? Pasa todo a un lado: $(A − λI)\\mathbf{v} = \\mathbf{0}$, donde $I$ es la matriz que no cambia nada. Buscamos un número $λ$ con el que $A − λI$ convierta en cero una flecha con longitud. Eso solo ocurre cuando la matriz aplasta el plano, y una matriz que aplasta tiene determinante 0. Por eso resolvemos $\\det(A − λI) = 0$ para hallar los valores propios. Si repetimos $A$ muchas veces, crece más la flecha con el valor propio de mayor tamaño, y al final es la que más influye.",
+        "fr": "Comment trouver le nombre $λ$ ? Mettez tout du même côté : $(A − λI)\\mathbf{v} = \\mathbf{0}$, où $I$ est la matrice qui ne change rien. On cherche donc un nombre $λ$ pour lequel $A − λI$ transforme en zéro une vraie flèche. Cela n’arrive que si la matrice aplatit le plan, et une matrice qui aplatit a un déterminant nul. On résout donc $\\det(A − λI) = 0$ pour trouver les valeurs propres. Quand on répète $A$ de nombreuses fois, la flèche dont la valeur propre est la plus grande en taille grandit le plus : à la fin, c’est elle qui compte le plus."
       }
     },
     {
@@ -319,10 +319,10 @@
             "fr": "Ingénierie"
           },
           "text": {
-            "en": "A bridge shakes most easily at certain rhythms. Eigenvalues give those rhythms, so engineers can avoid them.",
-            "ar": "يهتز الجسر بسهولة أكبر عند سرعات معينة. القيم الذاتية تعطي هذه السرعات ليتجنبها المهندسون.",
-            "es": "Un puente vibra con más facilidad a ciertos ritmos. Los valores propios dan esos ritmos para que los ingenieros los eviten.",
-            "fr": "Un pont vibre plus facilement à certains rythmes. Les valeurs propres donnent ces rythmes, que les ingénieurs évitent."
+            "en": "Every bridge has certain rhythms at which it shakes most easily. If wind or footsteps match such a rhythm, the shaking can grow. Eigenvalues tell engineers what these rhythms are, so they can design the bridge to avoid them.",
+            "ar": "لكل جسر إيقاعات معيّنة يهتز عندها بسهولة أكبر. فإذا جاءت الريح أو خطوات الناس بالإيقاع نفسه فقد يزداد الاهتزاز. والقيم الذاتية تخبر المهندسين بهذه الإيقاعات ليصمّموا الجسر بحيث يتجنّبها.",
+            "es": "Cada puente tiene ciertos ritmos a los que vibra con más facilidad. Si el viento o los pasos de la gente coinciden con uno de ellos, la vibración puede crecer. Los valores propios indican a los ingenieros cuáles son esos ritmos, para diseñar el puente de modo que los evite.",
+            "fr": "Chaque pont a certains rythmes auxquels il vibre plus facilement. Si le vent ou les pas des gens suivent un de ces rythmes, la vibration peut grandir. Les valeurs propres indiquent ces rythmes aux ingénieurs, qui conçoivent le pont pour les éviter."
           }
         },
         {
@@ -333,10 +333,10 @@
             "fr": "Recherche sur le web"
           },
           "text": {
-            "en": "Imagine someone clicking links forever. The share of time spent on each page settles down, and it ranks the pages.",
-            "ar": "تخيّل شخصاً ينقر على الروابط بلا توقف. نسبة الوقت في كل صفحة تستقر، وبها تُرتَّب الصفحات.",
-            "es": "Imagina a alguien que pulsa enlaces sin parar. La parte del tiempo que pasa en cada página se estabiliza y sirve para ordenarlas.",
-            "fr": "Imaginez quelqu’un qui clique sans fin sur des liens. La part du temps passée sur chaque page se stabilise et permet de les classer."
+            "en": "Imagine a person who keeps clicking links from page to page. After a long time, the share of time spent on each page stops changing. Pages with a bigger share are more important, so a search engine shows them first. These steady shares are an eigenvector.",
+            "ar": "تخيّل شخصاً ينتقل من صفحة إلى صفحة بالنقر على الروابط بلا توقف. بعد وقت طويل تثبت نسبة الوقت الذي يقضيه في كل صفحة. والصفحة التي نسبتها أكبر أهم من غيرها، فيعرضها محرك البحث أولاً. وهذه النسب الثابتة هي متجه ذاتي.",
+            "es": "Imagina a una persona que pasa de página en página pulsando enlaces. Al cabo de mucho tiempo, la parte del tiempo que pasa en cada página deja de cambiar. Las páginas con una parte mayor son más importantes, así que el buscador las muestra primero. Esas partes estables son un vector propio.",
+            "fr": "Imaginez une personne qui passe de page en page en cliquant sur des liens. Après un long moment, la part du temps passée sur chaque page ne change plus. Les pages qui ont une plus grande part sont plus importantes : le moteur de recherche les montre en premier. Ces parts stables forment un vecteur propre."
           }
         },
         {
@@ -347,28 +347,11 @@
             "fr": "Science des données"
           },
           "text": {
-            "en": "Points on a chart may stretch mostly one way. An eigenvector gives that main direction.",
-            "ar": "قد تمتد النقاط في الرسم باتجاه واحد في الغالب. المتجه الذاتي يعطي هذا الاتجاه الرئيس.",
-            "es": "Los puntos de una gráfica pueden extenderse sobre todo en una dirección. Un vector propio da esa dirección principal.",
-            "fr": "Les points d’un graphique peuvent s’étirer surtout dans un sens. Un vecteur propre donne cette direction principale."
+            "en": "Mark each student's height and weight as a point. The points form a long cloud, because taller students are usually heavier. An eigenvector points along the length of the cloud, so it shows the main direction in which the data varies.",
+            "ar": "مثّل طول كل طالب ووزنه بنقطة. تكوّن النقاط سحابة ممدودة، لأن الطالب الأطول يكون أثقل في الغالب. والمتجه الذاتي يشير على امتداد السحابة، فيبيّن الاتجاه الرئيس الذي تتغيّر فيه البيانات.",
+            "es": "Marca la estatura y el peso de cada estudiante como un punto. Los puntos forman una nube alargada, porque los más altos suelen pesar más. Un vector propio apunta a lo largo de la nube y muestra la dirección principal en que varían los datos.",
+            "fr": "Marquez la taille et le poids de chaque élève par un point. Les points forment un nuage allongé, car les élèves plus grands sont en général plus lourds. Un vecteur propre pointe dans la longueur du nuage : il montre la direction principale dans laquelle les données varient."
           }
-        }
-      ]
-    },
-    {
-      "t": "proof",
-      "title": {
-        "en": "What repeated stretching does",
-        "ar": "أثر التمدّد المتكرّر",
-        "es": "Lo que hace estirar repetidamente",
-        "fr": "L’effet d’étirements répétés"
-      },
-      "steps": [
-        {
-          "en": "If $Av=λv$, linearity gives $A(λv)=λAv=λ²v$. Repeating this argument proves $A^nv=λ^nv$ by induction. Eigenvectors reveal exactly what repeated applications do on their lines.",
-          "ar": "إذا كان $Av=λv$ فالخطية تعطي $A(λv)=λAv=λ²v$. وبتكرار الحجة نثبت $A^nv=λ^nv$ بالاستقراء. وتكشف المتجهات الذاتية أثر التطبيقات المتكرّرة على مستقيماتها.",
-          "es": "Si $Av=λv$, la linealidad da $A(λv)=λAv=λ²v$. Al repetir este argumento se demuestra por inducción que $A^nv=λ^nv$. Los vectores propios revelan exactamente lo que hacen las aplicaciones repetidas en sus rectas.",
-          "fr": "Si $Av=λv$, la linéarité donne $A(λv)=λAv=λ²v$. En répétant ce raisonnement, on démontre par récurrence que $A^nv=λ^nv$. Les vecteurs propres révèlent exactement l’effet d’applications répétées sur leurs droites."
         }
       ]
     },
@@ -502,22 +485,22 @@
       "t": "summary",
       "items": [
         {
-          "en": "Eigenvectors keep their direction; eigenvalues are their stretch factors.",
-          "ar": "المتجهات الذاتية تحافظ على اتجاهها، والقيم الذاتية معاملات مدّها.",
-          "es": "Los vectores propios conservan su dirección; los valores propios son sus factores de estiramiento.",
-          "fr": "Les vecteurs propres gardent leur direction ; les valeurs propres sont leurs facteurs d’étirement."
+          "en": "An eigenvector is an arrow that stays on its own line. Its eigenvalue is the number that multiplies it.",
+          "ar": "المتجه الذاتي سهم يبقى على خطه نفسه، وقيمته الذاتية هي العدد الذي ضُرب فيه.",
+          "es": "Un vector propio es una flecha que se queda en su propia recta. Su valor propio es el número que la multiplica.",
+          "fr": "Un vecteur propre est une flèche qui reste sur sa droite. Sa valeur propre est le nombre qui la multiplie."
         },
         {
-          "en": "Find eigenvalues from $\\det(A − λI) = 0$.",
-          "ar": "نجد القيم الذاتية من $\\det(A − λI) = 0$.",
-          "es": "Halla los valores propios con $\\det(A − λI) = 0$.",
-          "fr": "Trouvez les valeurs propres avec $\\det(A − λI) = 0$."
+          "en": "We find the eigenvalues by solving $\\det(A − λI) = 0$.",
+          "ar": "نجد القيم الذاتية بحل المعادلة $\\det(A − λI) = 0$.",
+          "es": "Hallamos los valores propios resolviendo $\\det(A − λI) = 0$.",
+          "fr": "On trouve les valeurs propres en résolvant $\\det(A − λI) = 0$."
         },
         {
-          "en": "They describe long-term behaviour, vibrations and key patterns in data.",
-          "ar": "تصف السلوك على المدى الطويل والاهتزازات والأنماط الأساسية في البيانات.",
-          "es": "Describen el comportamiento a largo plazo, las vibraciones y los patrones clave de los datos.",
-          "fr": "Elles décrivent le comportement à long terme, les vibrations et les structures clés des données."
+          "en": "They show where a repeated process ends up, how things vibrate and in which direction data varies most.",
+          "ar": "وهي تبيّن أين تنتهي العملية المتكررة، وكيف تهتز الأشياء، وفي أي اتجاه تتغيّر البيانات أكثر.",
+          "es": "Muestran dónde termina un proceso repetido, cómo vibran las cosas y en qué dirección varían más los datos.",
+          "fr": "Ils montrent où aboutit un processus répété, comment les objets vibrent et dans quelle direction les données varient le plus."
         }
       ]
     }
@@ -565,15 +548,15 @@
     }
   ],
   "definition": {
-    "en": "Apply a transformation to an arrow. If the arrow, not of length zero, stays on its own line, it is an eigenvector. The number that multiplies it is the eigenvalue.",
-    "ar": "طبّق تحويلاً على سهم طوله غير صفري. إذا بقي السهم على مستقيمه نفسه فهو متجه ذاتي. والعدد الذي ضُرب فيه هو القيمة الذاتية.",
-    "es": "Aplica una transformación a una flecha de longitud no nula. Si se queda en su propia recta, es un vector propio. El número que la multiplica es el valor propio.",
-    "fr": "Appliquez une transformation à une flèche de longueur non nulle. Si elle reste sur sa propre droite, c’est un vecteur propre. Le nombre qui la multiplie est la valeur propre."
+    "en": "A transformation moves arrows, and most arrows end up pointing in a new direction. A few special arrows stay on their own line: they only get longer or shorter, or flip to point the opposite way. Such an arrow is an **eigenvector**. The number that multiplies it is its **eigenvalue**. For example, if the arrow becomes 3 times as long, its eigenvalue is 3.",
+    "ar": "التحويل يحرّك الأسهم، ومعظم الأسهم يصبح متجهاً إلى جهة جديدة. لكن هناك أسهماً مميّزة تبقى على خطها نفسه: تطول أو تقصر فقط، أو تنقلب إلى الجهة المعاكسة. السهم الذي يبقى على خطه اسمه **متجه ذاتي**، والعدد الذي ضُرب فيه السهم اسمه **القيمة الذاتية**. مثلاً: إذا أصبح طول السهم ٣ أمثال ما كان، فقيمته الذاتية ٣.",
+    "es": "Una transformación mueve flechas, y la mayoría acaba apuntando en otra dirección. Unas pocas flechas especiales se quedan en su propia recta: solo se alargan, se acortan o se dan la vuelta. Una flecha así es un **vector propio**. El número que la multiplica es su **valor propio**. Por ejemplo, si la flecha se hace 3 veces más larga, su valor propio es 3.",
+    "fr": "Une transformation déplace des flèches, et la plupart pointent ensuite dans une nouvelle direction. Quelques flèches spéciales restent sur leur droite : elles s’allongent, raccourcissent ou se retournent. Une telle flèche est un **vecteur propre**. Le nombre qui la multiplie est sa **valeur propre**. Par exemple, si la flèche devient 3 fois plus longue, sa valeur propre est 3."
   },
   "definitionNote": {
-    "en": "The blue arrow only gets longer, so it is an eigenvector. The orange arrow changes direction, so it is not.",
-    "ar": "السهم الأزرق طال فقط، فهو متجه ذاتي. أما السهم البرتقالي فتغيّر اتجاهه، فليس متجهاً ذاتياً.",
-    "es": "La flecha azul solo se alarga: es un vector propio. La naranja cambia de dirección: no lo es.",
-    "fr": "La flèche bleue ne fait que s’allonger : c’est un vecteur propre. La flèche orange change de direction : ce n’en est pas un."
+    "en": "The blue arrow stayed on its line and only got longer, so it is an eigenvector. The orange arrow now points in another direction, so it is not.",
+    "ar": "السهم الأزرق بقي على خطه وصار أطول فقط، فهو متجه ذاتي. أما السهم البرتقالي فصار يشير إلى جهة أخرى، فليس متجهاً ذاتياً.",
+    "es": "La flecha azul se quedó en su recta y solo se alargó: es un vector propio. La naranja apunta ahora en otra dirección: no lo es.",
+    "fr": "La flèche bleue est restée sur sa droite et s’est seulement allongée : c’est un vecteur propre. La flèche orange pointe maintenant ailleurs : ce n’en est pas un."
   }
 }

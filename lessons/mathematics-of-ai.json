@@ -27,22 +27,22 @@
   },
   "objectives": [
     {
-      "en": "See how data is represented as vectors.",
-      "ar": "فهم كيف تُمثَّل البيانات متجهات.",
-      "es": "Ver cómo se representan los datos como vectores.",
-      "fr": "Voir comment les données sont représentées par des vecteurs."
+      "en": "See how a picture, a song or a word becomes a list of numbers.",
+      "ar": "فهم كيف تتحوّل الصورة أو الأغنية أو الكلمة إلى قائمة أعداد.",
+      "es": "Ver cómo una imagen, una canción o una palabra se convierte en una lista de números.",
+      "fr": "Voir comment une image, une chanson ou un mot devient une liste de nombres."
     },
     {
-      "en": "Understand learning as minimising an error with gradient descent.",
-      "ar": "فهم التعلم على أنه تقليل للخطأ بالانحدار التدريجي.",
-      "es": "Entender el aprendizaje como la minimización de un error con descenso de gradiente.",
-      "fr": "Comprendre l’apprentissage comme la minimisation d’une erreur par descente de gradient."
+      "en": "Understand learning as many small steps that make the error smaller.",
+      "ar": "فهم التعلّم على أنه خطوات صغيرة كثيرة تقلّل الخطأ.",
+      "es": "Entender el aprendizaje como muchos pasos pequeños que reducen el error.",
+      "fr": "Comprendre l’apprentissage comme beaucoup de petits pas qui réduisent l’erreur."
     },
     {
-      "en": "Recognise the role of probability in predictions.",
-      "ar": "إدراك دور الاحتمالات في التنبؤات.",
-      "es": "Reconocer el papel de la probabilidad en las predicciones.",
-      "fr": "Reconnaître le rôle des probabilités dans les prédictions."
+      "en": "See why an answer comes with a chance, such as \"cat, 90%\".",
+      "ar": "فهم لماذا يأتي الجواب مع احتمال، مثل «قطة بنسبة ٩٠٪».",
+      "es": "Ver por qué una respuesta viene con una probabilidad, como «gato, 90%».",
+      "fr": "Voir pourquoi une réponse vient avec une probabilité, comme « chat, 90 % »."
     }
   ],
   "blocks": [
@@ -198,10 +198,10 @@
     {
       "t": "p",
       "text": {
-        "en": "Three pieces of mathematics make this work. **Vectors and matrices** store the data. A **loss function** measures the error. **Derivatives** tell us which way to adjust each number to reduce the error. Modern AI repeats this with billions of numbers instead of one.",
-        "ar": "ثلاثة أجزاء من الرياضيات تجعل ذلك ممكناً. **المتجهات والمصفوفات** تخزّن البيانات، و**دالة الخسارة** تقيس الخطأ، و**المشتقات** تخبرنا بأي اتجاه نعدّل كل عدد لتقليل الخطأ. والذكاء الاصطناعي الحديث يكرر ذلك بمليارات الأعداد بدلاً من عدد واحد.",
-        "es": "Tres piezas matemáticas hacen que esto funcione. Los **vectores y las matrices** guardan los datos. Una **función de pérdida** mide el error. Las **derivadas** nos dicen hacia dónde ajustar cada número para reducir el error. La IA moderna repite esto con miles de millones de números en lugar de uno.",
-        "fr": "Trois outils mathématiques rendent cela possible. Les **vecteurs et matrices** stockent les données. Une **fonction de perte** mesure l’erreur. Les **dérivées** indiquent dans quel sens ajuster chaque nombre pour réduire l’erreur. L’IA moderne répète cela avec des milliards de nombres au lieu d’un seul."
+        "en": "Three parts of mathematics make this work. The data is stored as lists and tables of numbers, called **vectors and matrices**. A **loss function** gives one number that says how wrong the program is. And the **derivative** says whether to raise or lower each number to make the error smaller. A modern AI does the same with billions of numbers.",
+        "ar": "ثلاثة أجزاء من الرياضيات تجعل ذلك ممكناً. نخزّن البيانات في قوائم وجداول من الأعداد اسمها **المتجهات والمصفوفات**. و**دالة الخسارة** تعطي عدداً واحداً يبيّن كم أخطأ البرنامج. و**المشتقة** تبيّن هل نزيد كل عدد أم ننقصه ليصغر الخطأ. والذكاء الاصطناعي الحديث يفعل الشيء نفسه مع مليارات الأعداد.",
+        "es": "Tres partes de las matemáticas lo hacen posible. Los datos se guardan en listas y tablas de números, llamadas **vectores y matrices**. Una **función de pérdida** da un número que dice cuánto se equivoca el programa. Y la **derivada** dice si hay que subir o bajar cada número para que el error sea menor. Una IA moderna hace lo mismo con miles de millones de números.",
+        "fr": "Trois parties des mathématiques rendent cela possible. Les données sont rangées dans des listes et des tableaux de nombres, appelés **vecteurs et matrices**. Une **fonction de perte** donne un nombre qui dit à quel point le programme se trompe. Et la **dérivée** dit s’il faut augmenter ou diminuer chaque nombre pour réduire l’erreur. Une IA moderne fait la même chose avec des milliards de nombres."
       }
     },
     {
@@ -225,10 +225,10 @@
     {
       "t": "def",
       "text": {
-        "en": "A model maps an input vector $\\mathbf{x}$ to a prediction using parameters (weights). A **loss function** measures error, e.g. the mean of squared differences. **Gradient descent** updates each weight by a small step against the derivative of the loss.",
-        "ar": "النموذج يحوّل متجه المدخلات $\\mathbf{x}$ إلى تنبؤ باستخدام معاملات (أوزان). و**دالة الخسارة** تقيس الخطأ، مثل متوسط مربعات الفروق. و**الانحدار التدريجي** يحدّث كل وزن بخطوة صغيرة عكس اتجاه مشتقة الخسارة.",
-        "es": "Un modelo lleva un vector de entrada $\\mathbf{x}$ a una predicción mediante parámetros (pesos). Una **función de pérdida** mide el error, p. ej., la media de los cuadrados de las diferencias. El **descenso de gradiente** actualiza cada peso con un pequeño paso en contra de la derivada de la pérdida.",
-        "fr": "Un modèle associe à un vecteur d’entrée $\\mathbf{x}$ une prédiction à l’aide de paramètres (les poids). Une **fonction de perte** mesure l’erreur, par ex. la moyenne des carrés des écarts. La **descente de gradient** modifie chaque poids d’un petit pas dans le sens opposé à la dérivée de la perte."
+        "en": "A **model** takes a list of numbers $\\mathbf{x}$ and gives a prediction. Inside it there are other numbers, called **weights**, that we can change. The **loss** measures how far the predictions are from the true answers. In **gradient descent** we look at the slope of the loss for each weight and move the weight a small step in the downhill direction. Then we do it again.",
+        "ar": "**النموذج** يأخذ قائمة أعداد $\\mathbf{x}$ ويعطي توقّعاً. وفي داخله أعداد أخرى يمكننا تغييرها اسمها **الأوزان**. و**الخسارة** تقيس كم تبعد التوقّعات عن الأجوبة الصحيحة. وفي **الانحدار التدريجي** ننظر إلى ميل الخسارة بالنسبة إلى كل وزن، ثم نحرّك الوزن خطوة صغيرة في اتجاه النزول، ثم نكرّر.",
+        "es": "Un **modelo** recibe una lista de números $\\mathbf{x}$ y da una predicción. Dentro hay otros números, llamados **pesos**, que podemos cambiar. La **pérdida** mide lo lejos que están las predicciones de las respuestas verdaderas. En el **descenso de gradiente** miramos la pendiente de la pérdida para cada peso y movemos el peso un pequeño paso cuesta abajo. Y repetimos.",
+        "fr": "Un **modèle** reçoit une liste de nombres $\\mathbf{x}$ et donne une prédiction. Il contient d’autres nombres, appelés **poids**, que l’on peut changer. La **perte** mesure l’écart entre les prédictions et les vraies réponses. Dans la **descente de gradient**, on regarde la pente de la perte pour chaque poids et on déplace ce poids d’un petit pas vers le bas. Puis on recommence."
       }
     },
     {
@@ -318,10 +318,10 @@
     {
       "t": "why",
       "text": {
-        "en": "The derivative tells you which way is \"downhill\" for the error. Taking a small step downhill in every weight at once reduces the error a little; many steps find a valley. Linear algebra (matrices) does the calculations for millions of examples efficiently, and probability turns outputs into confidence levels such as \"90% cat\".",
-        "ar": "المشتقة تخبرك أي اتجاه هو «النزول» بالنسبة إلى الخطأ. وأخذ خطوة صغيرة نزولاً في كل الأوزان معاً يقلل الخطأ قليلاً، وخطوات كثيرة تصل إلى وادٍ. ويتولى الجبر الخطي (المصفوفات) الحسابات لملايين الأمثلة بكفاءة، وتحوّل الاحتمالات المخرجات إلى مستويات ثقة مثل «قطة بنسبة ٩٠٪».",
-        "es": "La derivada te dice hacia dónde es «cuesta abajo» para el error. Dar un pequeño paso cuesta abajo en todos los pesos a la vez reduce un poco el error; muchos pasos encuentran un valle. El álgebra lineal (matrices) hace los cálculos de millones de ejemplos con eficiencia, y la probabilidad convierte las salidas en niveles de confianza, como «90% gato».",
-        "fr": "La dérivée indique dans quel sens l’erreur « descend ». Faire un petit pas vers le bas pour tous les poids à la fois réduit un peu l’erreur ; beaucoup de pas mènent à une vallée. L’algèbre linéaire (les matrices) fait efficacement les calculs pour des millions d’exemples, et les probabilités transforment les sorties en niveaux de confiance comme « chat à 90 % »."
+        "en": "Think of the error as the height of a hill, and of the weights as your position on it. The derivative tells you which way is down. One small step down makes the error a little smaller, and after many steps you reach a valley. Matrices let the computer do this for millions of examples quickly. At the end, probability turns the result into an answer such as \"cat, 90%\".",
+        "ar": "تخيّل أن الخطأ هو ارتفاع تلّ، وأن الأوزان هي مكانك عليه. المشتقة تخبرك أين اتجاه النزول. خطوة صغيرة إلى الأسفل تقلّل الخطأ قليلاً، وبعد خطوات كثيرة تصل إلى وادٍ. والمصفوفات تتيح للحاسوب أن يفعل ذلك بسرعة مع ملايين الأمثلة. وفي النهاية تحوّل الاحتمالات الناتج إلى جواب مثل «قطة بنسبة ٩٠٪».",
+        "es": "Imagina que el error es la altura de una colina y los pesos, tu posición en ella. La derivada te dice hacia dónde se baja. Un pequeño paso hacia abajo reduce un poco el error, y tras muchos pasos llegas a un valle. Las matrices permiten al ordenador hacerlo rápido con millones de ejemplos. Al final, la probabilidad convierte el resultado en una respuesta como «gato, 90%».",
+        "fr": "Imaginez que l’erreur est la hauteur d’une colline et que les poids sont votre position. La dérivée vous dit de quel côté descendre. Un petit pas vers le bas réduit un peu l’erreur, et après beaucoup de pas vous atteignez une vallée. Les matrices permettent à l’ordinateur de faire cela vite pour des millions d’exemples. À la fin, les probabilités transforment le résultat en une réponse comme « chat, 90 % »."
       }
     },
     {
@@ -629,22 +629,22 @@
       "t": "summary",
       "items": [
         {
-          "en": "Data becomes vectors; models are functions with adjustable weights.",
-          "ar": "البيانات تصبح متجهات، والنماذج دوال بأوزان قابلة للضبط.",
-          "es": "Los datos se convierten en vectores; los modelos son funciones con pesos ajustables.",
-          "fr": "Les données deviennent des vecteurs ; les modèles sont des fonctions aux poids ajustables."
+          "en": "Data becomes lists of numbers, and a model has weights that we can change.",
+          "ar": "البيانات تصبح قوائم أعداد، وفي النموذج أوزان يمكننا تغييرها.",
+          "es": "Los datos se convierten en listas de números, y un modelo tiene pesos que podemos cambiar.",
+          "fr": "Les données deviennent des listes de nombres, et un modèle a des poids que l’on peut changer."
         },
         {
-          "en": "Learning = minimising a loss with derivatives (gradient descent).",
-          "ar": "التعلّم = تقليل الخسارة بالمشتقات (الانحدار التدريجي).",
-          "es": "Aprender = minimizar una pérdida con derivadas (descenso de gradiente).",
-          "fr": "Apprendre = minimiser une perte avec des dérivées (descente de gradient)."
+          "en": "Learning means making the error smaller, step by step, by following the derivative downhill.",
+          "ar": "التعلّم يعني تقليل الخطأ خطوة بعد خطوة باتباع المشتقة نزولاً.",
+          "es": "Aprender es reducir el error paso a paso siguiendo la derivada cuesta abajo.",
+          "fr": "Apprendre, c’est réduire l’erreur pas à pas en suivant la dérivée vers le bas."
         },
         {
-          "en": "Linear algebra computes, probability expresses confidence.",
-          "ar": "الجبر الخطي يحسب، والاحتمالات تعبّر عن الثقة.",
-          "es": "El álgebra lineal calcula; la probabilidad expresa la confianza.",
-          "fr": "L’algèbre linéaire calcule, les probabilités expriment la confiance."
+          "en": "Matrices do the calculations, and probability says how sure the answer is.",
+          "ar": "المصفوفات تجري الحسابات، والاحتمالات تبيّن مدى الثقة بالجواب.",
+          "es": "Las matrices hacen los cálculos y la probabilidad dice lo segura que es la respuesta.",
+          "fr": "Les matrices font les calculs, et les probabilités disent à quel point la réponse est sûre."
         }
       ]
     }

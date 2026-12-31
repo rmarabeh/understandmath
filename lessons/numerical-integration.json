@@ -23,22 +23,22 @@
   },
   "objectives": [
     {
-      "en": "Estimate an integral with the midpoint and trapezoid rules.",
-      "ar": "تقدير التكامل بقاعدتي النقطة الوسطى وشبه المنحرف.",
-      "es": "Estimar una integral con las reglas del punto medio y del trapecio.",
-      "fr": "Estimer une intégrale avec les méthodes du point milieu et des trapèzes."
+      "en": "Estimate an area with rectangles or with strips that have a sloping top.",
+      "ar": "تقدير المساحة بمستطيلات أو بشرائح حافتها العليا مائلة.",
+      "es": "Estimar un área con rectángulos o con tiras de borde superior inclinado.",
+      "fr": "Estimer une aire avec des rectangles ou avec des bandes au bord supérieur incliné."
     },
     {
-      "en": "Use Simpson's rule with parabolas.",
-      "ar": "استخدام قاعدة سمبسون بالقطوع المكافئة.",
-      "es": "Usar la regla de Simpson con parábolas.",
-      "fr": "Utiliser la méthode de Simpson avec des paraboles."
+      "en": "Get a better estimate with curved tops (Simpson's rule).",
+      "ar": "الحصول على تقدير أفضل بحواف عليا منحنية (قاعدة سمبسون).",
+      "es": "Conseguir una estimación mejor con bordes curvos (regla de Simpson).",
+      "fr": "Obtenir une meilleure estimation avec des bords courbes (règle de Simpson)."
     },
     {
-      "en": "Compare the errors and how they shrink as strips get thinner.",
-      "ar": "مقارنة الأخطاء وكيف تصغر كلما رقّت الشرائح.",
-      "es": "Comparar los errores y cómo se reducen al estrechar las franjas.",
-      "fr": "Comparer les erreurs et voir comment elles diminuent quand les bandes s’amincissent."
+      "en": "See how thinner strips make the error smaller.",
+      "ar": "رؤية كيف تقلّل الشرائح الأرفع الخطأ.",
+      "es": "Ver cómo unas tiras más finas reducen el error.",
+      "fr": "Voir comment des bandes plus fines réduisent l’erreur."
     }
   ],
   "blocks": [
@@ -139,10 +139,10 @@
     {
       "t": "def",
       "text": {
-        "en": "With $n$ strips of width $h = [[b − a|n]]$ and points $x_0, x_1, …, x_n$: **Trapezoid** $T = [[h|2]](f_0 + 2f_1 + ⋯ + 2f_{n−1} + f_n)$. **Simpson** ($n$ even) $S = [[h|3]](f_0 + 4f_1 + 2f_2 + 4f_3 + ⋯ + 4f_{n−1} + f_n)$.",
-        "ar": "مع $n$ من الشرائح عرض كل منها $h = [[b − a|n]]$ والنقاط $x_0, x_1, …, x_n$: **شبه المنحرف** $T = [[h|2]](f_0 + 2f_1 + ⋯ + 2f_{n−1} + f_n)$. **سمبسون** ($n$ زوجي) $S = [[h|3]](f_0 + 4f_1 + 2f_2 + 4f_3 + ⋯ + 4f_{n−1} + f_n)$.",
-        "es": "Con $n$ franjas de ancho $h = [[b − a|n]]$ y puntos $x_0, x_1, …, x_n$: **Trapecio** $T = [[h|2]](f_0 + 2f_1 + ⋯ + 2f_{n−1} + f_n)$. **Simpson** ($n$ par) $S = [[h|3]](f_0 + 4f_1 + 2f_2 + 4f_3 + ⋯ + 4f_{n−1} + f_n)$.",
-        "fr": "Avec $n$ bandes de largeur $h = [[b − a|n]]$ et les points $x_0, x_1, …, x_n$ : **Trapèzes** $T = [[h|2]](f_0 + 2f_1 + ⋯ + 2f_{n−1} + f_n)$. **Simpson** ($n$ pair) $S = [[h|3]](f_0 + 4f_1 + 2f_2 + 4f_3 + ⋯ + 4f_{n−1} + f_n)$."
+        "en": "Cut the width from $a$ to $b$ into $n$ strips. Each strip has width $h = [[b − a|n]]$, and $f_0, f_1, …, f_n$ are the heights of the curve at the edges of the strips. **Trapezium rule**: join the heights with straight lines. The two end heights count once and the others count twice, because each belongs to two strips: $T = [[h|2]](f_0 + 2f_1 + ⋯ + 2f_{n−1} + f_n)$. **Simpson's rule**: join them with curves. The number of strips must be even: $S = [[h|3]](f_0 + 4f_1 + 2f_2 + 4f_3 + ⋯ + 4f_{n−1} + f_n)$.",
+        "ar": "نقسم العرض من $a$ إلى $b$ إلى $n$ من الشرائح. عرض كل شريحة $h = [[b − a|n]]$، و$f_0, f_1, …, f_n$ هي ارتفاعات المنحنى عند حدود الشرائح. **قاعدة شبه المنحرف**: نصل الارتفاعات بخطوط مستقيمة. الارتفاعان عند الطرفين يُحسبان مرة، والباقي مرتين لأن كلاً منها حدّ لشريحتين: $T = [[h|2]](f_0 + 2f_1 + ⋯ + 2f_{n−1} + f_n)$. **قاعدة سمبسون**: نصلها بمنحنيات، ويجب أن يكون عدد الشرائح زوجياً: $S = [[h|3]](f_0 + 4f_1 + 2f_2 + 4f_3 + ⋯ + 4f_{n−1} + f_n)$.",
+        "es": "Corta el ancho de $a$ a $b$ en $n$ tiras. Cada una mide $h = [[b − a|n]]$ de ancho, y $f_0, f_1, …, f_n$ son las alturas de la curva en los bordes de las tiras. **Regla del trapecio**: une las alturas con rectas. Las dos alturas de los extremos cuentan una vez y las demás dos, porque cada una pertenece a dos tiras: $T = [[h|2]](f_0 + 2f_1 + ⋯ + 2f_{n−1} + f_n)$. **Regla de Simpson**: únelas con curvas. El número de tiras debe ser par: $S = [[h|3]](f_0 + 4f_1 + 2f_2 + 4f_3 + ⋯ + 4f_{n−1} + f_n)$.",
+        "fr": "Coupez la largeur de $a$ à $b$ en $n$ bandes. Chacune a pour largeur $h = [[b − a|n]]$, et $f_0, f_1, …, f_n$ sont les hauteurs de la courbe aux bords des bandes. **Méthode des trapèzes** : reliez les hauteurs par des droites. Les deux hauteurs des extrémités comptent une fois et les autres deux fois, car chacune appartient à deux bandes : $T = [[h|2]](f_0 + 2f_1 + ⋯ + 2f_{n−1} + f_n)$. **Méthode de Simpson** : reliez-les par des courbes. Le nombre de bandes doit être pair : $S = [[h|3]](f_0 + 4f_1 + 2f_2 + 4f_3 + ⋯ + 4f_{n−1} + f_n)$."
       }
     },
     {
@@ -187,10 +187,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Trapezoids replace the curve by straight segments, so they miss the bend; doubling the number of strips cuts the error to about a quarter. Simpson's rule fits a **parabola** through every three points, which follows the bend much better; doubling the strips cuts its error to about a sixteenth.",
-        "ar": "أشباه المنحرف تستبدل المنحنى بقطع مستقيمة، فتفوّت الانحناء؛ ومضاعفة عدد الشرائح تقلّص الخطأ إلى نحو الربع. أما قاعدة سمبسون فترسم **قطعاً مكافئاً** عبر كل ثلاث نقاط، فتتبع الانحناء أفضل بكثير؛ ومضاعفة الشرائح تقلّص خطأها إلى نحو جزء من ستة عشر.",
-        "es": "Los trapecios sustituyen la curva por segmentos rectos, así que no siguen su curvatura; duplicar el número de franjas reduce el error a aproximadamente un cuarto. La regla de Simpson ajusta una **parábola** por cada tres puntos, que sigue mucho mejor la curvatura; duplicar las franjas reduce su error a aproximadamente un dieciseisavo.",
-        "fr": "Les trapèzes remplacent la courbe par des segments et manquent donc sa courbure ; doubler le nombre de bandes réduit l’erreur à environ un quart. La méthode de Simpson fait passer une **parabole** par trois points à la fois, ce qui suit bien mieux la courbure ; doubler les bandes réduit son erreur à environ un seizième."
+        "en": "A straight line cannot follow a bend, so the trapezium rule misses a little in each strip. With twice as many strips, the error usually becomes about 4 times smaller. Simpson's rule uses a small curve (a parabola) through every three points, so it follows the bend much better. With twice as many strips, its error usually becomes about 16 times smaller.",
+        "ar": "الخط المستقيم لا يستطيع أن يتبع الانحناء، لذلك تخطئ قاعدة شبه المنحرف قليلاً في كل شريحة. وإذا ضاعفنا عدد الشرائح أصبح الخطأ في الغالب نحو ربع ما كان. أما قاعدة سمبسون فتستخدم منحنى صغيراً (قطعاً مكافئاً) يمر بكل ثلاث نقاط، فتتبع الانحناء أفضل بكثير. وإذا ضاعفنا عدد الشرائح أصبح خطؤها في الغالب نحو جزء من ١٦ مما كان.",
+        "es": "Una recta no puede seguir una curva, así que la regla del trapecio falla un poco en cada tira. Con el doble de tiras, el error suele ser unas 4 veces menor. La regla de Simpson usa una pequeña curva (una parábola) por cada tres puntos y sigue mucho mejor la forma. Con el doble de tiras, su error suele ser unas 16 veces menor.",
+        "fr": "Une droite ne peut pas suivre une courbure : la méthode des trapèzes se trompe un peu dans chaque bande. Avec deux fois plus de bandes, l’erreur devient en général environ 4 fois plus petite. La méthode de Simpson fait passer une petite courbe (une parabole) par trois points à la fois et suit bien mieux la forme. Avec deux fois plus de bandes, son erreur devient en général environ 16 fois plus petite."
       }
     },
     {
@@ -479,16 +479,16 @@
           "fr": "L’intégration numérique additionne des formes simples sur des bandes minces."
         },
         {
-          "en": "Trapezoid: straight tops. Simpson: parabolic tops, far more accurate.",
-          "ar": "شبه المنحرف: قمم مستقيمة. سمبسون: قمم مكافئة، أدق بكثير.",
-          "es": "Trapecio: bordes superiores rectos. Simpson: bordes parabólicos, mucho más preciso.",
-          "fr": "Trapèzes : sommets droits. Simpson : sommets paraboliques, bien plus précis."
+          "en": "The trapezium rule uses straight tops. Simpson's rule uses curved tops and is usually much closer.",
+          "ar": "قاعدة شبه المنحرف تستخدم حوافّ مستقيمة، وقاعدة سمبسون تستخدم حوافّ منحنية وتكون أقرب بكثير في الغالب.",
+          "es": "La regla del trapecio usa bordes rectos. La de Simpson usa bordes curvos y suele acercarse mucho más.",
+          "fr": "La méthode des trapèzes utilise des bords droits. Celle de Simpson utilise des bords courbes et est en général bien plus proche."
         },
         {
-          "en": "Works with measured data and with functions that have no antiderivative.",
-          "ar": "تعمل مع البيانات المقيسة ومع الدوال التي ليس لها دالة أصلية.",
-          "es": "Funciona con datos medidos y con funciones que no tienen antiderivada.",
-          "fr": "Elle marche avec des données mesurées et avec des fonctions sans primitive simple."
+          "en": "We can use these rules even when we have only measurements and no formula.",
+          "ar": "يمكننا استخدام هذه القواعد حتى لو كانت لدينا قياسات فقط دون قانون.",
+          "es": "Podemos usar estas reglas aunque solo tengamos medidas y ninguna fórmula.",
+          "fr": "On peut utiliser ces méthodes même quand on n’a que des mesures, sans formule."
         }
       ]
     }

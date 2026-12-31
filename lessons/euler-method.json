@@ -24,10 +24,10 @@
   },
   "objectives": [
     {
-      "en": "Follow a differential equation step by step along tangent lines.",
-      "ar": "تتبّع معادلة تفاضلية خطوة بخطوة على امتداد المماسات.",
-      "es": "Seguir una ecuación diferencial paso a paso por rectas tangentes.",
-      "fr": "Suivre une équation différentielle pas à pas le long de tangentes."
+      "en": "Follow an unknown curve one small straight step at a time.",
+      "ar": "تتبّع منحنى مجهول بخطوات صغيرة مستقيمة.",
+      "es": "Seguir una curva desconocida con pequeños pasos rectos.",
+      "fr": "Suivre une courbe inconnue par petits pas droits."
     },
     {
       "en": "Apply $y_{n+1} = y_n + h · f(x_n, y_n)$.",
@@ -61,10 +61,10 @@
         "fr": "Naviguer sans GPS"
       },
       "text": {
-        "en": "Old sailors used \"dead reckoning\": from their current position, speed and heading they worked out where they would be one hour later, then repeated from the new position. Euler's method does exactly this with any rule of change: know the slope now, take a small step, recompute.",
-        "ar": "استخدم البحارة القدماء «الملاحة التقديرية»: من موقعهم الحالي وسرعتهم واتجاههم يحسبون أين سيكونون بعد ساعة، ثم يكررون من الموقع الجديد. وطريقة أويلر تفعل ذلك تماماً مع أي قاعدة تغيّر: اعرف الميل الآن، وخذ خطوة صغيرة، وأعد الحساب.",
-        "es": "Los antiguos marinos navegaban «a estima»: a partir de su posición, velocidad y rumbo actuales calculaban dónde estarían una hora después, y luego repetían desde la nueva posición. El método de Euler hace exactamente esto con cualquier regla de cambio: conoce la pendiente ahora, da un paso pequeño y vuelve a calcular.",
-        "fr": "Les marins d’autrefois naviguaient « à l’estime » : à partir de leur position, de leur vitesse et de leur cap, ils calculaient où ils seraient une heure plus tard, puis recommençaient depuis la nouvelle position. La méthode d’Euler fait exactement cela avec n’importe quelle règle de variation : connaître la pente actuelle, faire un petit pas, recalculer."
+        "en": "Sailors long ago had no satellites. They knew where they were, how fast they were going and in which direction, so they could work out where they would be an hour later. Then they did it again from the new place. Euler's method does the same with any rule of change: find the slope now, take a small step, and find the slope again.",
+        "ar": "لم يكن لدى البحارة قديماً أقمار صناعية. كانوا يعرفون مكانهم وسرعتهم واتجاههم، فيحسبون أين سيكونون بعد ساعة، ثم يكررون الحساب من المكان الجديد. وطريقة أويلر تفعل الشيء نفسه مع أي قاعدة تغيّر: احسب الميل الآن، وتقدّم خطوة صغيرة، ثم احسب الميل من جديد.",
+        "es": "Los marinos de antes no tenían satélites. Sabían dónde estaban, a qué velocidad iban y en qué dirección, así que podían calcular dónde estarían una hora después. Luego lo repetían desde el nuevo lugar. El método de Euler hace lo mismo con cualquier regla de cambio: halla la pendiente ahora, da un pequeño paso y halla la pendiente otra vez.",
+        "fr": "Les marins d’autrefois n’avaient pas de satellites. Ils savaient où ils étaient, à quelle vitesse et dans quelle direction ils allaient : ils pouvaient donc calculer leur position une heure plus tard. Puis ils recommençaient depuis le nouvel endroit. La méthode d’Euler fait pareil avec toute règle de changement : trouvez la pente maintenant, faites un petit pas, et trouvez de nouveau la pente."
       }
     },
     {
@@ -127,10 +127,10 @@
     {
       "t": "p",
       "text": {
-        "en": "Take the growth law $y′ = y$ (the rate of growth equals the current amount), starting at $y(0) = 1$. The exact answer is $y = e^x$. Euler's method only uses \"slope = current value\": at each step, move forward by $h$ and up by $h × y$. Choose a step size and press play to watch the red staircase-like path chase the true blue curve.",
-        "ar": "خذ قانون النمو $y′ = y$ (معدل النمو يساوي الكمية الحالية) بدءاً من $y(0) = 1$. الإجابة الدقيقة $y = e^x$. أما طريقة أويلر فتستخدم فقط «الميل = القيمة الحالية»: في كل خطوة تتقدم بمقدار $h$ وترتفع بمقدار $h × y$. اختر حجم الخطوة واضغط تشغيل لترى المسار الأحمر يلاحق المنحنى الأزرق الحقيقي.",
-        "es": "Toma la ley de crecimiento $y′ = y$ (la tasa de crecimiento es igual a la cantidad actual), empezando en $y(0) = 1$. La respuesta exacta es $y = e^x$. El método de Euler solo usa «pendiente = valor actual»: en cada paso, avanza $h$ y sube $h × y$. Elige un tamaño de paso y presiona reproducir para ver cómo el camino rojo por tramos persigue la curva azul verdadera.",
-        "fr": "Prenez la loi de croissance $y′ = y$ (la vitesse de croissance est égale à la quantité actuelle), avec $y(0) = 1$. La réponse exacte est $y = e^x$. La méthode d’Euler utilise seulement « pente = valeur actuelle » : à chaque étape, avancez de $h$ et montez de $h × y$. Choisissez un pas et lancez l’animation : la ligne brisée rouge poursuit la vraie courbe bleue."
+        "en": "Take something that grows as fast as its own size: $y′ = y$, starting at 1. At height 1 the slope is 1, and at height 2 the slope is 2. In each step we move $h$ to the right and rise by $h × y$. The true curve is $y = e^x$, drawn in blue. Choose a step size, press play, and watch how closely the red path follows the blue curve.",
+        "ar": "خذ شيئاً ينمو بسرعة تساوي حجمه: $y′ = y$ ويبدأ من ١. عند الارتفاع ١ يكون الميل ١، وعند الارتفاع ٢ يكون الميل ٢. في كل خطوة نتحرك $h$ إلى اليمين ونرتفع $h × y$. والمنحنى الحقيقي هو $y = e^x$ المرسوم بالأزرق. اختر حجم الخطوة واضغط تشغيل، وانظر كم يقترب المسار الأحمر من المنحنى الأزرق.",
+        "es": "Toma algo que crece tan rápido como su propio tamaño: $y′ = y$, empezando en 1. A la altura 1 la pendiente es 1, y a la altura 2 es 2. En cada paso avanzamos $h$ a la derecha y subimos $h × y$. La curva verdadera es $y = e^x$, dibujada en azul. Elige el tamaño del paso, pulsa reproducir y mira lo cerca que sigue el camino rojo a la curva azul.",
+        "fr": "Prenez une chose qui grandit aussi vite que sa propre taille : $y′ = y$, en partant de 1. À la hauteur 1, la pente est 1 ; à la hauteur 2, elle est 2. À chaque pas, on avance de $h$ vers la droite et on monte de $h × y$. La vraie courbe est $y = e^x$, dessinée en bleu. Choisissez la taille du pas, lancez l’animation et regardez si le chemin rouge suit bien la courbe bleue."
       }
     },
     {
@@ -145,10 +145,10 @@
     {
       "t": "def",
       "text": {
-        "en": "For $y′ = f(x, y)$ with $y(x_0) = y_0$ and step $h$: $x_{n+1} = x_n + h$ and $y_{n+1} = y_n + h · f(x_n, y_n)$.",
-        "ar": "للمعادلة $y′ = f(x, y)$ مع $y(x_0) = y_0$ وحجم الخطوة $h$: $x_{n+1} = x_n + h$ و $y_{n+1} = y_n + h · f(x_n, y_n)$.",
-        "es": "Para $y′ = f(x, y)$ con $y(x_0) = y_0$ y paso $h$: $x_{n+1} = x_n + h$ e $y_{n+1} = y_n + h · f(x_n, y_n)$.",
-        "fr": "Pour $y′ = f(x, y)$ avec $y(x_0) = y_0$ et un pas $h$ : $x_{n+1} = x_n + h$ et $y_{n+1} = y_n + h · f(x_n, y_n)$."
+        "en": "The rule $y′ = f(x, y)$ gives the slope at every point, and we start at $(x_0, y_0)$. Choose a step size $h$. For each step: $x_{n+1} = x_n + h$, which moves right, and $y_{n+1} = y_n + h · f(x_n, y_n)$, which means new height = old height + step × slope.",
+        "ar": "القاعدة $y′ = f(x, y)$ تعطي الميل عند كل نقطة، ونبدأ من $(x_0, y_0)$. نختار حجم الخطوة $h$. وفي كل خطوة: $x_{n+1} = x_n + h$، أي نتحرك إلى اليمين، و $y_{n+1} = y_n + h · f(x_n, y_n)$، أي الارتفاع الجديد = الارتفاع القديم + الخطوة × الميل.",
+        "es": "La regla $y′ = f(x, y)$ da la pendiente en cada punto, y empezamos en $(x_0, y_0)$. Elige el tamaño del paso, $h$. En cada paso: $x_{n+1} = x_n + h$, que avanza a la derecha, e $y_{n+1} = y_n + h · f(x_n, y_n)$, es decir, altura nueva = altura anterior + paso × pendiente.",
+        "fr": "La règle $y′ = f(x, y)$ donne la pente en chaque point, et on part de $(x_0, y_0)$. Choisissez la taille du pas, $h$. À chaque pas : $x_{n+1} = x_n + h$, on avance vers la droite, et $y_{n+1} = y_n + h · f(x_n, y_n)$, c’est-à-dire nouvelle hauteur = ancienne hauteur + pas × pente."
       }
     },
     {
@@ -158,10 +158,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Over a short step the curve is almost straight, so following its tangent is nearly right. But the slope changes during the step and Euler ignores that, so small errors pile up. The total error is roughly proportional to $h$: halve the step, halve the error (but double the work).",
-        "ar": "خلال خطوة قصيرة يكون المنحنى شبه مستقيم، لذا يكون اتباع المماس صحيحاً تقريباً. لكن الميل يتغير أثناء الخطوة وطريقة أويلر تتجاهل ذلك، فتتراكم أخطاء صغيرة. والخطأ الكلي يتناسب تقريباً مع $h$: نصّف الخطوة يتنصف الخطأ (لكن العمل يتضاعف).",
-        "es": "En un paso corto la curva es casi recta, así que seguir su tangente es casi correcto. Pero la pendiente cambia durante el paso y Euler lo ignora, así que se acumulan errores pequeños. El error total es aproximadamente proporcional a $h$: mitad de paso, mitad de error (pero el doble de trabajo).",
-        "fr": "Sur un petit pas, la courbe est presque droite ; suivre sa tangente est donc presque juste. Mais la pente change pendant le pas et Euler l’ignore : de petites erreurs s’accumulent. L’erreur totale est à peu près proportionnelle à $h$ : divisez le pas par deux, l’erreur est divisée par deux (mais le travail double)."
+        "en": "Over a short step a curve is almost straight, so following the slope is nearly right. But the real slope changes during the step, and we ignore that, so each step adds a small error. Smaller steps mean smaller errors. If we make the step half as long, the total error becomes about half as big, but we need twice as many steps.",
+        "ar": "في الخطوة القصيرة يكاد المنحنى يكون مستقيماً، فاتباع الميل صحيح تقريباً. لكن الميل الحقيقي يتغيّر أثناء الخطوة ونحن نتجاهل ذلك، فتضيف كل خطوة خطأ صغيراً. والخطوات الأصغر أخطاؤها أصغر. إذا جعلنا الخطوة نصف ما كانت أصبح الخطأ الكلي نحو النصف، لكننا نحتاج إلى ضعف عدد الخطوات.",
+        "es": "En un paso corto la curva es casi recta, así que seguir la pendiente es casi correcto. Pero la pendiente real cambia durante el paso y no lo tenemos en cuenta, así que cada paso añade un pequeño error. Pasos menores dan errores menores. Si el paso es la mitad de largo, el error total es más o menos la mitad, pero necesitamos el doble de pasos.",
+        "fr": "Sur un petit pas, la courbe est presque droite : suivre la pente est presque juste. Mais la vraie pente change pendant le pas et on l’ignore, donc chaque pas ajoute une petite erreur. Des pas plus petits donnent des erreurs plus petites. Avec un pas deux fois plus court, l’erreur totale est environ deux fois plus petite, mais il faut deux fois plus de pas."
       }
     },
     {
@@ -381,10 +381,10 @@
       "t": "summary",
       "items": [
         {
-          "en": "Euler's method follows tangent lines in small steps.",
-          "ar": "طريقة أويلر تتبع المماسات بخطوات صغيرة.",
-          "es": "El método de Euler sigue rectas tangentes en pasos pequeños.",
-          "fr": "La méthode d’Euler suit des tangentes par petits pas."
+          "en": "Take small straight steps in the direction of the slope.",
+          "ar": "نخطو خطوات صغيرة مستقيمة في اتجاه الميل.",
+          "es": "Damos pequeños pasos rectos en la dirección de la pendiente.",
+          "fr": "On fait de petits pas droits dans la direction de la pente."
         },
         {
           "en": "$y_{n+1} = y_n + h · f(x_n, y_n)$.",
@@ -393,10 +393,10 @@
           "fr": "$y_{n+1} = y_n + h · f(x_n, y_n)$."
         },
         {
-          "en": "Error shrinks roughly in proportion to the step size.",
-          "ar": "يصغر الخطأ تقريباً بالتناسب مع حجم الخطوة.",
-          "es": "El error se reduce aproximadamente en proporción al tamaño del paso.",
-          "fr": "L’erreur diminue à peu près proportionnellement au pas."
+          "en": "If the step is half as long, the error is about half as big.",
+          "ar": "إذا كانت الخطوة نصف ما كانت، أصبح الخطأ نحو نصف ما كان.",
+          "es": "Si el paso es la mitad de largo, el error es más o menos la mitad.",
+          "fr": "Si le pas est deux fois plus court, l’erreur est environ deux fois plus petite."
         }
       ]
     }

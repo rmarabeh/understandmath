@@ -26,16 +26,16 @@
   ],
   "objectives": [
     {
-      "en": "Correlation measures the direction and strength of a linear association. A least-squares regression line minimizes the sum of squared vertical residuals, where a residual is observed minus predicted.",
-      "ar": "يقيس الارتباط اتجاه العلاقة الخطية وقوّتها. ويقلّل مستقيم المربّعات الصغرى مجموع مربّعات البواقي الرأسية، حيث الباقي هو القيمة المرصودة مطروحاً منها التوقّع.",
-      "es": "La correlación mide la dirección y la fuerza de una asociación lineal. Una recta de regresión de mínimos cuadrados minimiza la suma de los cuadrados de los residuos verticales, donde un residuo es el valor observado menos el predicho.",
-      "fr": "La corrélation mesure le sens et la force d’une association linéaire. Une droite de régression des moindres carrés minimise la somme des carrés des résidus verticaux, un résidu étant la valeur observée moins la valeur prédite."
+      "en": "Say whether points follow a rising or falling line and how closely, and understand how the best line is chosen.",
+      "ar": "معرفة هل تتبع النقاط خطاً صاعداً أم نازلاً وكم تقترب منه، وفهم كيف نختار أفضل خط.",
+      "es": "Decir si los puntos siguen una recta que sube o que baja y con qué precisión, y entender cómo se elige la mejor recta.",
+      "fr": "Dire si les points suivent une droite qui monte ou qui descend, et à quel point, et comprendre comment on choisit la meilleure droite."
     },
     {
-      "en": "Use a fitted line within the observed range and inspect the residuals. Extrapolation beyond that range requires additional assumptions.",
-      "ar": "استخدم خط الملاءمة داخل نطاق المشاهدات وافحص البواقي. ويتطلّب التمديد خارج هذا النطاق افتراضات إضافية.",
-      "es": "Usa una recta ajustada dentro del rango observado y examina los residuos. Extrapolar más allá de ese rango exige supuestos adicionales.",
-      "fr": "Utilisez une droite ajustée à l’intérieur du domaine observé et examinez les résidus. Extrapoler au-delà demande des hypothèses supplémentaires."
+      "en": "Use the line only inside the range you measured. Far outside it, the pattern may change.",
+      "ar": "استخدام الخط داخل المدى الذي قسناه فقط، فقد يتغيّر النمط بعيداً عنه.",
+      "es": "Usar la recta solo dentro del rango medido. Lejos de él, el patrón puede cambiar.",
+      "fr": "Utiliser la droite seulement dans la plage mesurée. Loin de celle-ci, le comportement peut changer."
     }
   ],
   "blocks": [
@@ -213,10 +213,10 @@
     {
       "t": "def",
       "text": {
-        "en": "Correlation tells how closely points follow a straight line, and whether the line goes up or down. Linear regression draws the line that fits best: it makes the total of the squared vertical misses as small as possible. A miss, or residual, is the real value minus the value on the line.",
-        "ar": "الارتباط يبيّن مدى قرب النقاط من خط مستقيم، وهل يصعد الخط أم ينزل. والانحدار الخطي يرسم أفضل خط: يجعل مجموع مربعات الأخطاء الرأسية أصغر ما يمكن. والخطأ، أو الباقي، هو القيمة الحقيقية ناقص القيمة التي على الخط.",
-        "es": "La correlación dice cuánto se acercan los puntos a una recta y si esta sube o baja. La regresión lineal traza la recta que mejor se ajusta: hace mínima la suma de los cuadrados de los errores verticales. Un error, o residuo, es el valor real menos el valor de la recta.",
-        "fr": "La corrélation dit à quel point les points suivent une droite, et si elle monte ou descend. La régression linéaire trace la droite la mieux ajustée : elle rend minimale la somme des carrés des écarts verticaux. Un écart, ou résidu, est la valeur réelle moins la valeur sur la droite."
+        "en": "Measure two things, such as a plant's age and its height, and mark each pair as a point. If the points lie close to a straight line, the two things have a strong **correlation**. **Linear regression** draws the line that fits the points best. Each point misses the line by some vertical distance, called its error or residual: the measured value minus the value on the line. The best line is the one for which the squares of these errors have the smallest total.",
+        "ar": "قِس شيئين، مثل عمر النبتة وطولها، وارسم كل قياسين معاً نقطة. إذا كانت النقاط قريبة من خط مستقيم فبين الشيئين **ارتباط** قوي. و**الانحدار الخطي** يرسم الخط الأنسب لهذه النقاط. كل نقطة تبعد عن الخط مسافة رأسية نسمّيها الخطأ أو الباقي، وهي القيمة المقيسة ناقص القيمة التي على الخط. وأفضل خط هو الذي يكون مجموع مربعات هذه الأخطاء أصغر ما يمكن.",
+        "es": "Mide dos cosas, como la edad de una planta y su altura, y marca cada par como un punto. Si los puntos están cerca de una recta, las dos cosas tienen una **correlación** fuerte. La **regresión lineal** dibuja la recta que mejor se ajusta a los puntos. Cada punto se aparta de la recta una distancia vertical, llamada error o residuo: el valor medido menos el valor de la recta. La mejor recta es aquella en que los cuadrados de esos errores suman lo menos posible.",
+        "fr": "Mesurez deux choses, comme l’âge d’une plante et sa hauteur, et marquez chaque couple par un point. Si les points sont proches d’une droite, les deux choses ont une forte **corrélation**. La **régression linéaire** trace la droite qui convient le mieux aux points. Chaque point s’écarte de la droite d’une distance verticale, appelée erreur ou résidu : la valeur mesurée moins la valeur sur la droite. La meilleure droite est celle où la somme des carrés de ces erreurs est la plus petite."
       }
     },
     {
@@ -452,10 +452,10 @@
           "fr": "La droite de régression est celle dont la somme des carrés des écarts verticaux est la plus petite."
         },
         {
-          "en": "Correlation describes an association. A causal conclusion needs a design or additional evidence that addresses other explanations.",
-          "ar": "يصف الارتباط علاقة. ويحتاج الاستنتاج السببي إلى تصميم أو دليل إضافي يتناول التفسيرات الأخرى.",
-          "es": "La correlación describe una asociación. Una conclusión causal necesita un diseño o evidencia adicional que aborde otras explicaciones.",
-          "fr": "La corrélation décrit une association. Une conclusion causale demande un protocole ou des preuves supplémentaires qui écartent les autres explications."
+          "en": "Correlation shows that two things change together. It does not show that one causes the other.",
+          "ar": "الارتباط يبيّن أن شيئين يتغيّران معاً، لكنه لا يبيّن أن أحدهما سبب الآخر.",
+          "es": "La correlación muestra que dos cosas cambian juntas. No muestra que una cause la otra.",
+          "fr": "La corrélation montre que deux choses changent ensemble. Elle ne montre pas que l’une cause l’autre."
         }
       ]
     }
@@ -467,10 +467,10 @@
     }
   ],
   "definition": {
-    "en": "Correlation tells how closely points follow a straight line, and whether the line goes up or down. Linear regression draws the line that fits best: it makes the total of the squared vertical misses as small as possible. A miss, or residual, is the real value minus the value on the line.",
-    "ar": "الارتباط يبيّن مدى قرب النقاط من خط مستقيم، وهل يصعد الخط أم ينزل. والانحدار الخطي يرسم أفضل خط: يجعل مجموع مربعات الأخطاء الرأسية أصغر ما يمكن. والخطأ، أو الباقي، هو القيمة الحقيقية ناقص القيمة التي على الخط.",
-    "es": "La correlación dice cuánto se acercan los puntos a una recta y si esta sube o baja. La regresión lineal traza la recta que mejor se ajusta: hace mínima la suma de los cuadrados de los errores verticales. Un error, o residuo, es el valor real menos el valor de la recta.",
-    "fr": "La corrélation dit à quel point les points suivent une droite, et si elle monte ou descend. La régression linéaire trace la droite la mieux ajustée : elle rend minimale la somme des carrés des écarts verticaux. Un écart, ou résidu, est la valeur réelle moins la valeur sur la droite."
+    "en": "Measure two things, such as a plant's age and its height, and mark each pair as a point. If the points lie close to a straight line, the two things have a strong **correlation**. **Linear regression** draws the line that fits the points best. Each point misses the line by some vertical distance, called its error or residual: the measured value minus the value on the line. The best line is the one for which the squares of these errors have the smallest total.",
+    "ar": "قِس شيئين، مثل عمر النبتة وطولها، وارسم كل قياسين معاً نقطة. إذا كانت النقاط قريبة من خط مستقيم فبين الشيئين **ارتباط** قوي. و**الانحدار الخطي** يرسم الخط الأنسب لهذه النقاط. كل نقطة تبعد عن الخط مسافة رأسية نسمّيها الخطأ أو الباقي، وهي القيمة المقيسة ناقص القيمة التي على الخط. وأفضل خط هو الذي يكون مجموع مربعات هذه الأخطاء أصغر ما يمكن.",
+    "es": "Mide dos cosas, como la edad de una planta y su altura, y marca cada par como un punto. Si los puntos están cerca de una recta, las dos cosas tienen una **correlación** fuerte. La **regresión lineal** dibuja la recta que mejor se ajusta a los puntos. Cada punto se aparta de la recta una distancia vertical, llamada error o residuo: el valor medido menos el valor de la recta. La mejor recta es aquella en que los cuadrados de esos errores suman lo menos posible.",
+    "fr": "Mesurez deux choses, comme l’âge d’une plante et sa hauteur, et marquez chaque couple par un point. Si les points sont proches d’une droite, les deux choses ont une forte **corrélation**. La **régression linéaire** trace la droite qui convient le mieux aux points. Chaque point s’écarte de la droite d’une distance verticale, appelée erreur ou résidu : la valeur mesurée moins la valeur sur la droite. La meilleure droite est celle où la somme des carrés de ces erreurs est la plus petite."
   },
   "definitionNote": {
     "en": "The dots are the measurements. Each short red line shows how far the green line misses one of them.",

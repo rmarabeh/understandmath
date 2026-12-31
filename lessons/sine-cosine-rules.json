@@ -29,10 +29,10 @@
       "fr": "Utiliser la loi des sinus pour trouver des côtés ou des angles."
     },
     {
-      "en": "Use the cosine rule as an extended Pythagoras.",
-      "ar": "استخدام قانون جيب التمام تعميماً لنظرية فيثاغورس.",
-      "es": "Usar el teorema del coseno como un Pitágoras ampliado.",
-      "fr": "Utiliser la loi des cosinus comme un Pythagore étendu."
+      "en": "See that the cosine rule is Pythagoras' theorem adjusted for triangles without a right angle.",
+      "ar": "إدراك أن قانون جيب التمام هو نظرية فيثاغورس معدَّلة للمثلثات التي ليس فيها زاوية قائمة.",
+      "es": "Ver que el teorema del coseno es el de Pitágoras ajustado para triángulos sin ángulo recto.",
+      "fr": "Voir que la loi des cosinus est le théorème de Pythagore adapté aux triangles sans angle droit."
     },
     {
       "en": "Choose the right rule for the information given.",
@@ -115,10 +115,10 @@
     {
       "t": "p",
       "text": {
-        "en": "Two sides and the angle between them fix the triangle completely, like a hinge locked at one angle. The **cosine rule** computes the third side for any angle, and reduces to Pythagoras at 90°. The **sine rule** handles cases where you know a side and the angle opposite it.",
-        "ar": "ضلعان والزاوية المحصورة بينهما تحدد المثلث تماماً، مثل مفصلة مثبتة على زاوية واحدة. و**قانون جيب التمام** يحسب الضلع الثالث لأي زاوية، ويصبح نظرية فيثاغورس عند $90°$. أما **قانون الجيب** فيعالج الحالات التي تعرف فيها ضلعاً والزاوية المقابلة له.",
-        "es": "Dos lados y el ángulo entre ellos fijan el triángulo por completo, como una bisagra bloqueada en un ángulo. El **teorema del coseno** calcula el tercer lado para cualquier ángulo y se reduce a Pitágoras a 90°. El **teorema del seno** se ocupa de los casos en que conoces un lado y su ángulo opuesto.",
-        "fr": "Deux côtés et l’angle compris fixent complètement le triangle, comme une charnière bloquée à un certain angle. La **loi des cosinus** calcule le troisième côté pour tout angle et se ramène à Pythagore à 90°. La **loi des sinus** sert quand on connaît un côté et l’angle opposé."
+        "en": "Yes, it is enough. Think of a door hinge: once you know the length of its two arms and how wide it is open, the distance between the two ends cannot change. The **cosine rule** calculates that distance from the two sides and the angle between them. When the angle is $90°$ it is the same as Pythagoras' theorem. The **sine rule** is for the other case, when you know a side and the angle facing it.",
+        "ar": "نعم، هذا يكفي. فكّر في مفصلة باب: إذا عرفت طول ذراعيها ومقدار فتحتها فلا يمكن أن تتغير المسافة بين الطرفين. و**قانون جيب التمام** يحسب هذه المسافة من الضلعين والزاوية التي بينهما. وعندما تكون الزاوية $90°$ يصبح نظرية فيثاغورس نفسها. أما **قانون الجيب** فللحالة الأخرى، حين تعرف ضلعاً والزاوية المقابلة له.",
+        "es": "Sí, es suficiente. Piensa en una bisagra: si sabes cuánto miden sus dos brazos y cuánto está abierta, la distancia entre los extremos ya no puede cambiar. El **teorema del coseno** calcula esa distancia a partir de los dos lados y del ángulo entre ellos. Cuando el ángulo es $90°$, es lo mismo que el teorema de Pitágoras. El **teorema del seno** sirve para el otro caso, cuando conoces un lado y el ángulo que tiene enfrente.",
+        "fr": "Oui, cela suffit. Pensez à une charnière : si l’on connaît la longueur de ses deux bras et son ouverture, la distance entre les deux bouts ne peut plus changer. La **loi des cosinus** calcule cette distance à partir des deux côtés et de l’angle entre eux. Quand l’angle vaut $90°$, c’est le théorème de Pythagore. La **loi des sinus** sert dans l’autre cas, quand on connaît un côté et l’angle qui lui fait face."
       }
     },
     {
@@ -151,19 +151,19 @@
     {
       "t": "def",
       "text": {
-        "en": "In any triangle with sides $a, b, c$ opposite angles $A, B, C$: the **sine rule** links each side to the sine of its opposite angle; the **cosine rule** finds a side from the two others and the angle between them.",
-        "ar": "في أي مثلث أضلاعه $a$ و $b$ و $c$ تقابل الزوايا $A$ و $B$ و $C$: **قانون الجيب** يربط كل ضلع بجيب الزاوية المقابلة له، و**قانون جيب التمام** يعطي ضلعاً من الضلعين الآخرين والزاوية المحصورة بينهما.",
-        "es": "En cualquier triángulo de lados $a, b, c$ opuestos a los ángulos $A, B, C$: el **teorema del seno** relaciona cada lado con el seno de su ángulo opuesto; el **teorema del coseno** halla un lado a partir de los otros dos y del ángulo entre ellos.",
-        "fr": "Dans tout triangle de côtés $a, b, c$ opposés aux angles $A, B, C$ : la **loi des sinus** relie chaque côté au sinus de l’angle opposé ; la **loi des cosinus** donne un côté à partir des deux autres et de l’angle qu’ils forment."
+        "en": "Name the sides $a$, $b$, $c$ and the angles facing them $A$, $B$, $C$. The **sine rule** says: divide each side by the sine of the angle facing it and you get the same number three times. The **cosine rule** gives the third side when you know two sides and the angle between them.",
+        "ar": "سمِّ الأضلاع $a$ و$b$ و$c$ والزوايا المقابلة لها $A$ و$B$ و$C$. يقول **قانون الجيب**: اقسم كل ضلع على جيب الزاوية المقابلة له فتحصل على العدد نفسه ثلاث مرات. و**قانون جيب التمام** يعطيك الضلع الثالث إذا عرفت ضلعين والزاوية التي بينهما.",
+        "es": "Llama $a$, $b$, $c$ a los lados y $A$, $B$, $C$ a los ángulos que tienen enfrente. El **teorema del seno** dice: divide cada lado entre el seno del ángulo de enfrente y obtienes tres veces el mismo número. El **teorema del coseno** da el tercer lado cuando conoces dos lados y el ángulo entre ellos.",
+        "fr": "Appelez les côtés $a$, $b$, $c$ et les angles qui leur font face $A$, $B$, $C$. La **loi des sinus** dit : divisez chaque côté par le sinus de l’angle qui lui fait face et vous obtenez trois fois le même nombre. La **loi des cosinus** donne le troisième côté quand on connaît deux côtés et l’angle entre eux."
       }
     },
     {
       "t": "why",
       "text": {
-        "en": "The cosine rule is Pythagoras with a correction: if $C = 90°$ then $\\cos C = 0$ and it becomes $c^2 = a^2 + b^2$. When $C$ is wider than 90°, $\\cos C$ is negative and $c$ gets longer, exactly as you would expect when you open a hinge.",
-        "ar": "قانون جيب التمام هو نظرية فيثاغورس مع تصحيح: إذا كانت $C = 90°$ فإن $\\cos C = 0$ ويصبح $c^2 = a^2 + b^2$. وعندما تكون $C$ أوسع من $90°$ يكون $\\cos C$ سالباً فيطول $c$، تماماً كما تتوقع عند فتح مفصلة.",
-        "es": "El teorema del coseno es Pitágoras con una corrección: si $C = 90°$, entonces $\\cos C = 0$ y se convierte en $c^2 = a^2 + b^2$. Cuando $C$ supera los 90°, $\\cos C$ es negativo y $c$ se alarga, justo lo que esperas al abrir una bisagra.",
-        "fr": "La loi des cosinus est Pythagore avec une correction : si $C = 90°$, alors $\\cos C = 0$ et elle devient $c^2 = a^2 + b^2$. Quand $C$ dépasse 90°, $\\cos C$ est négatif et $c$ s’allonge, exactement comme on s’y attend en ouvrant une charnière."
+        "en": "Compare the cosine rule with Pythagoras' theorem: it has one extra part, $−2ab\\cos C$, which corrects for the angle. If $C = 90°$, then $\\cos C = 0$, the extra part disappears and we are left with $c^2 = a^2 + b^2$. If $C$ is wider than $90°$, $\\cos C$ is negative, so the extra part makes $c$ longer. This is what you see when you open a hinge wider: the ends move apart.",
+        "ar": "قارن قانون جيب التمام بنظرية فيثاغورس: فيه جزء زائد هو $−2ab\\cos C$ يصحّح الناتج بحسب الزاوية. إذا كانت $C = 90°$ فإن $\\cos C = 0$، فيختفي الجزء الزائد ويبقى $c^2 = a^2 + b^2$. وإذا كانت $C$ أوسع من $90°$ كان $\\cos C$ سالباً، فيجعل الجزء الزائد الضلع $c$ أطول. وهذا ما تراه عندما تفتح مفصلة أكثر: يبتعد الطرفان.",
+        "es": "Compara el teorema del coseno con el de Pitágoras: tiene una parte más, $−2ab\\cos C$, que corrige según el ángulo. Si $C = 90°$, entonces $\\cos C = 0$, esa parte desaparece y queda $c^2 = a^2 + b^2$. Si $C$ es mayor que $90°$, $\\cos C$ es negativo, así que esa parte alarga $c$. Es lo que ves al abrir más una bisagra: los extremos se separan.",
+        "fr": "Comparez la loi des cosinus avec le théorème de Pythagore : elle a une partie de plus, $−2ab\\cos C$, qui corrige selon l’angle. Si $C = 90°$, alors $\\cos C = 0$, cette partie disparaît et il reste $c^2 = a^2 + b^2$. Si $C$ dépasse $90°$, $\\cos C$ est négatif, et cette partie allonge $c$. C’est ce que l’on voit en ouvrant davantage une charnière : les bouts s’éloignent."
       }
     },
     {
@@ -387,10 +387,10 @@
           "fr": "Loi des sinus : $a/\\sin A = b/\\sin B = c/\\sin C$."
         },
         {
-          "en": "Cosine rule: Pythagoras plus a correction term.",
-          "ar": "قانون جيب التمام: فيثاغورس مع حد تصحيحي.",
-          "es": "Teorema del coseno: Pitágoras más un término de corrección.",
-          "fr": "Loi des cosinus : Pythagore plus un terme correctif."
+          "en": "Cosine rule: Pythagoras' theorem with an extra part that depends on the angle.",
+          "ar": "قانون جيب التمام: نظرية فيثاغورس ومعها جزء زائد يعتمد على الزاوية.",
+          "es": "Teorema del coseno: el de Pitágoras con una parte más que depende del ángulo.",
+          "fr": "Loi des cosinus : le théorème de Pythagore avec une partie de plus qui dépend de l’angle."
         },
         {
           "en": "Together they solve any triangle.",

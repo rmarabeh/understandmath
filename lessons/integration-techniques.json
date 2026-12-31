@@ -26,16 +26,16 @@
   ],
   "objectives": [
     {
-      "en": "Substitution reverses the chain rule. Integration by parts reverses the product rule by shifting the derivative to a different factor.",
-      "ar": "يعكس التعويض قاعدة السلسلة. ويعكس التكامل بالتجزئة قاعدة الضرب بنقل المشتقة إلى عامل آخر.",
-      "es": "La sustitución invierte la regla de la cadena. La integración por partes invierte la regla del producto al trasladar la derivada a otro factor.",
-      "fr": "Le changement de variable est l’inverse de la règle de la chaîne. L’intégration par parties est l’inverse de la règle du produit : elle déplace la dérivée sur un autre facteur."
+      "en": "Choose between substitution and integration by parts.",
+      "ar": "الاختيار بين التعويض والتكامل بالتجزئة.",
+      "es": "Elegir entre la sustitución y la integración por partes.",
+      "fr": "Choisir entre le changement de variable et l’intégration par parties."
     },
     {
-      "en": "Find total volume by integrating the flow rate over an interval.",
-      "ar": "أوجد الحجم الكلّي بتكامل معدّل التدفق على فترة.",
-      "es": "Halla el volumen total integrando el caudal en un intervalo.",
-      "fr": "Trouvez le volume total en intégrant le débit sur un intervalle."
+      "en": "Find how much water has flowed when you know how fast it flows.",
+      "ar": "إيجاد كمية الماء التي تدفّقت إذا عرفنا سرعة تدفّقها.",
+      "es": "Hallar cuánta agua ha salido si sabes con qué rapidez sale.",
+      "fr": "Trouver combien d’eau a coulé quand on sait à quelle vitesse elle coule."
     }
   ],
   "blocks": [
@@ -123,10 +123,10 @@
     {
       "t": "def",
       "text": {
-        "en": "Two methods turn a hard integral into an easier one. Substitution undoes the chain rule: rename the inner part as $u$. Integration by parts undoes the product rule: use it for a product such as $x·e^x$.",
-        "ar": "طريقتان تحوّلان التكامل الصعب إلى تكامل أسهل. التعويض يعكس قاعدة السلسلة: نسمّي الجزء الداخلي $u$. والتكامل بالتجزئة يعكس قاعدة الضرب: نستخدمه مع حاصل ضرب مثل $x·e^x$.",
-        "es": "Dos métodos convierten una integral difícil en otra más fácil. La sustitución deshace la regla de la cadena: se llama $u$ a la parte interior. La integración por partes deshace la regla del producto: se usa con productos como $x·e^x$.",
-        "fr": "Deux méthodes transforment une intégrale difficile en une plus simple. La substitution inverse la règle de la chaîne : on appelle $u$ la partie intérieure. L’intégration par parties inverse la règle du produit : on l’utilise pour un produit comme $x·e^x$."
+        "en": "Some integrals look hard, but we can change them into easier ones. There are two main ways. **Substitution**: when a complicated part keeps appearing, give it a short name, $u$, and write everything using $u$. **Integration by parts**: when two different things are multiplied, such as $x·e^x$, change the integral into another one where one of them has become simpler.",
+        "ar": "بعض التكاملات يبدو صعباً، لكن يمكننا تحويله إلى تكامل أسهل. وهناك طريقتان رئيستان. **التعويض**: إذا كان في التكامل جزء معقّد نعطيه اسماً قصيراً هو $u$، ونكتب كل شيء باستخدام $u$. و**التكامل بالتجزئة**: إذا كان هناك شيئان مختلفان مضروبان، مثل $x·e^x$، نحوّل التكامل إلى تكامل آخر يكون فيه أحدهما أبسط.",
+        "es": "Algunas integrales parecen difíciles, pero podemos convertirlas en otras más fáciles. Hay dos maneras principales. **Sustitución**: si hay una parte complicada, dale un nombre corto, $u$, y escribe todo con $u$. **Integración por partes**: si se multiplican dos cosas distintas, como $x·e^x$, cambia la integral por otra en la que una de ellas es más sencilla.",
+        "fr": "Certaines intégrales semblent difficiles, mais on peut les changer en intégrales plus faciles. Il y a deux façons principales. **Changement de variable** : si une partie est compliquée, donnez-lui un nom court, $u$, et écrivez tout avec $u$. **Intégration par parties** : si deux choses différentes sont multipliées, comme $x·e^x$, remplacez l’intégrale par une autre où l’une d’elles est plus simple."
       }
     },
     {
@@ -316,16 +316,16 @@
       "t": "summary",
       "items": [
         {
-          "en": "Substitution undoes the chain rule. Integration by parts undoes the product rule.",
-          "ar": "التعويض يعكس قاعدة السلسلة. والتكامل بالتجزئة يعكس قاعدة الضرب.",
-          "es": "La sustitución deshace la regla de la cadena. La integración por partes deshace la regla del producto.",
-          "fr": "La substitution inverse la règle de la chaîne. L’intégration par parties inverse la règle du produit."
+          "en": "Substitution gives a complicated part a short name. Integration by parts is for two different things multiplied together.",
+          "ar": "التعويض يعطي الجزء المعقّد اسماً قصيراً. والتكامل بالتجزئة نستخدمه مع شيئين مختلفين مضروبين معاً.",
+          "es": "La sustitución da un nombre corto a una parte complicada. La integración por partes sirve para dos cosas distintas multiplicadas.",
+          "fr": "Le changement de variable donne un nom court à une partie compliquée. L’intégration par parties sert quand deux choses différentes sont multipliées."
         },
         {
-          "en": "Convert each endpoint to its u-value or substitute back before evaluating.",
-          "ar": "حوّل كل طرف إلى قيمة u المقابلة أو أعد التعويض قبل التقييم.",
-          "es": "Convierte cada extremo a su valor en u o vuelve a sustituir antes de evaluar.",
-          "fr": "Convertissez chaque borne en sa valeur de u, ou revenez à x avant d’évaluer."
+          "en": "After a substitution, change the start and end numbers to values of $u$ as well, or go back to the first letter before you put the numbers in.",
+          "ar": "بعد التعويض حوّل عددي البداية والنهاية إلى قيم $u$ أيضاً، أو ارجع إلى الحرف الأصلي قبل أن تضع الأعداد.",
+          "es": "Tras una sustitución, cambia también los números inicial y final a valores de $u$, o vuelve a la letra original antes de poner los números.",
+          "fr": "Après un changement de variable, changez aussi les bornes en valeurs de $u$, ou revenez à la lettre de départ avant de mettre les nombres."
         }
       ]
     }
@@ -337,15 +337,15 @@
     }
   ],
   "definition": {
-    "en": "Two methods turn a hard integral into an easier one. Substitution undoes the chain rule: rename the inner part as $u$. Integration by parts undoes the product rule: use it for a product such as $x·e^x$.",
-    "ar": "طريقتان تحوّلان التكامل الصعب إلى تكامل أسهل. التعويض يعكس قاعدة السلسلة: نسمّي الجزء الداخلي $u$. والتكامل بالتجزئة يعكس قاعدة الضرب: نستخدمه مع حاصل ضرب مثل $x·e^x$.",
-    "es": "Dos métodos convierten una integral difícil en otra más fácil. La sustitución deshace la regla de la cadena: se llama $u$ a la parte interior. La integración por partes deshace la regla del producto: se usa con productos como $x·e^x$.",
-    "fr": "Deux méthodes transforment une intégrale difficile en une plus simple. La substitution inverse la règle de la chaîne : on appelle $u$ la partie intérieure. L’intégration par parties inverse la règle du produit : on l’utilise pour un produit comme $x·e^x$."
+    "en": "Some integrals look hard, but we can change them into easier ones. There are two main ways. **Substitution**: when a complicated part keeps appearing, give it a short name, $u$, and write everything using $u$. **Integration by parts**: when two different things are multiplied, such as $x·e^x$, change the integral into another one where one of them has become simpler.",
+    "ar": "بعض التكاملات يبدو صعباً، لكن يمكننا تحويله إلى تكامل أسهل. وهناك طريقتان رئيستان. **التعويض**: إذا كان في التكامل جزء معقّد نعطيه اسماً قصيراً هو $u$، ونكتب كل شيء باستخدام $u$. و**التكامل بالتجزئة**: إذا كان هناك شيئان مختلفان مضروبان، مثل $x·e^x$، نحوّل التكامل إلى تكامل آخر يكون فيه أحدهما أبسط.",
+    "es": "Algunas integrales parecen difíciles, pero podemos convertirlas en otras más fáciles. Hay dos maneras principales. **Sustitución**: si hay una parte complicada, dale un nombre corto, $u$, y escribe todo con $u$. **Integración por partes**: si se multiplican dos cosas distintas, como $x·e^x$, cambia la integral por otra en la que una de ellas es más sencilla.",
+    "fr": "Certaines intégrales semblent difficiles, mais on peut les changer en intégrales plus faciles. Il y a deux façons principales. **Changement de variable** : si une partie est compliquée, donnez-lui un nom court, $u$, et écrivez tout avec $u$. **Intégration par parties** : si deux choses différentes sont multipliées, comme $x·e^x$, remplacez l’intégrale par une autre où l’une d’elles est plus simple."
   },
   "definitionNote": {
-    "en": "Go right to differentiate and left to integrate. Each method follows the green arrow back.",
-    "ar": "نتجه إلى اليمين عندما نشتق وإلى اليسار عندما نكامل. وكل طريقة تعود مع السهم الأخضر.",
-    "es": "Hacia la derecha se deriva y hacia la izquierda se integra. Cada método regresa por la flecha verde.",
-    "fr": "Vers la droite on dérive, vers la gauche on intègre. Chaque méthode revient en suivant la flèche verte."
+    "en": "Going right we differentiate, and going left we integrate. Integration undoes differentiation. So each way of integrating (green arrow) comes from a rule for differentiating: substitution undoes the chain rule, and integration by parts undoes the product rule.",
+    "ar": "عندما نتجه إلى اليمين نشتق، وعندما نتجه إلى اليسار نكامل. والتكامل يعكس الاشتقاق. لذلك تأتي كل طريقة تكامل (السهم الأخضر) من قاعدة اشتقاق: التعويض يعكس قاعدة السلسلة، والتكامل بالتجزئة يعكس قاعدة الضرب.",
+    "es": "Hacia la derecha derivamos y hacia la izquierda integramos. Integrar deshace derivar. Por eso cada método (flecha verde) viene de una regla de derivación: la sustitución deshace la regla de la cadena y la integración por partes deshace la regla del producto.",
+    "fr": "Vers la droite, on dérive ; vers la gauche, on intègre. Intégrer défait dériver. Chaque méthode (flèche verte) vient donc d’une règle de dérivation : le changement de variable défait la règle de la chaîne, et l’intégration par parties défait la règle du produit."
   }
 }

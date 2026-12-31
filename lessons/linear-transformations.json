@@ -23,22 +23,22 @@
   },
   "objectives": [
     {
-      "en": "See a matrix as a transformation of the plane.",
-      "ar": "رؤية المصفوفة تحويلاً للمستوى.",
-      "es": "Ver una matriz como una transformación del plano.",
-      "fr": "Voir une matrice comme une transformation du plan."
+      "en": "See a matrix as an instruction for moving every point.",
+      "ar": "فهم المصفوفة على أنها تعليمات لتحريك كل النقاط.",
+      "es": "Ver una matriz como una instrucción para mover todos los puntos.",
+      "fr": "Voir une matrice comme une consigne qui déplace tous les points."
     },
     {
-      "en": "Read the transformation from where the basis vectors go.",
-      "ar": "قراءة التحويل من مواضع متجهات الأساس الجديدة.",
-      "es": "Leer la transformación a partir de adónde van los vectores de la base.",
-      "fr": "Lire la transformation à partir de l’endroit où vont les vecteurs de base."
+      "en": "Read the change from where two arrows land: one step to the right and one step up.",
+      "ar": "معرفة التحويل من المكان الذي يصل إليه سهمان: خطوة إلى اليمين وخطوة إلى الأعلى.",
+      "es": "Leer el cambio en el lugar al que llegan dos flechas: un paso a la derecha y un paso hacia arriba.",
+      "fr": "Lire le changement d’après l’arrivée de deux flèches : un pas à droite et un pas vers le haut."
     },
     {
-      "en": "Interpret the determinant as an area scale factor.",
-      "ar": "تفسير المحدد معاملاً لتغير المساحة.",
-      "es": "Interpretar el determinante como factor de escala de las áreas.",
-      "fr": "Interpréter le déterminant comme un facteur d’échelle des aires."
+      "en": "Use the determinant to see how many times larger areas become.",
+      "ar": "استخدام المحدّد لمعرفة كم مرة تكبر المساحات.",
+      "es": "Usar el determinante para ver cuántas veces mayores se hacen las áreas.",
+      "fr": "Utiliser le déterminant pour voir combien de fois les aires sont agrandies."
     }
   ],
   "blocks": [
@@ -179,10 +179,10 @@
     {
       "t": "def",
       "text": {
-        "en": "A transformation $T$ is linear if $T(\\mathbf{u} + \\mathbf{v}) = T(\\mathbf{u}) + T(\\mathbf{v})$ and $T(k\\mathbf{v}) = kT(\\mathbf{v})$. Its matrix has as columns the images of $(1, 0)$ and $(0, 1)$.",
-        "ar": "يكون التحويل $T$ خطياً إذا كان $T(\\mathbf{u} + \\mathbf{v}) = T(\\mathbf{u}) + T(\\mathbf{v})$ و $T(k\\mathbf{v}) = kT(\\mathbf{v})$. وأعمدة مصفوفته هي صورتا $(1, 0)$ و $(0, 1)$.",
-        "es": "Una transformación $T$ es lineal si $T(\\mathbf{u} + \\mathbf{v}) = T(\\mathbf{u}) + T(\\mathbf{v})$ y $T(k\\mathbf{v}) = kT(\\mathbf{v})$. Su matriz tiene como columnas las imágenes de $(1, 0)$ y $(0, 1)$.",
-        "fr": "Une transformation $T$ est linéaire si $T(\\mathbf{u} + \\mathbf{v}) = T(\\mathbf{u}) + T(\\mathbf{v})$ et $T(k\\mathbf{v}) = kT(\\mathbf{v})$. Sa matrice a pour colonnes les images de $(1, 0)$ et $(0, 1)$."
+        "en": "In symbols, a transformation $T$ is linear when two rules hold. Adding two arrows and then transforming gives the same as transforming each and then adding: $T(\\mathbf{u} + \\mathbf{v}) = T(\\mathbf{u}) + T(\\mathbf{v})$. And making an arrow $k$ times as long before or after gives the same result: $T(k\\mathbf{v}) = kT(\\mathbf{v})$. The first column of its matrix is where $(1, 0)$ lands, and the second is where $(0, 1)$ lands.",
+        "ar": "بالرموز، يكون التحويل $T$ خطياً إذا صحّت قاعدتان. الأولى: أن نجمع سهمين ثم نحوّل يعطي ما يعطيه أن نحوّل كلاً منهما ثم نجمع: $T(\\mathbf{u} + \\mathbf{v}) = T(\\mathbf{u}) + T(\\mathbf{v})$. والثانية: أن نضرب السهم في $k$ قبل التحويل أو بعده يعطي النتيجة نفسها: $T(k\\mathbf{v}) = kT(\\mathbf{v})$. والعمود الأول في مصفوفته هو المكان الذي يصل إليه $(1, 0)$، والعمود الثاني هو المكان الذي يصل إليه $(0, 1)$.",
+        "es": "En símbolos, una transformación $T$ es lineal cuando se cumplen dos reglas. Sumar dos flechas y luego transformar da lo mismo que transformar cada una y luego sumar: $T(\\mathbf{u} + \\mathbf{v}) = T(\\mathbf{u}) + T(\\mathbf{v})$. Y multiplicar la flecha por $k$ antes o después da el mismo resultado: $T(k\\mathbf{v}) = kT(\\mathbf{v})$. La primera columna de su matriz es adonde llega $(1, 0)$, y la segunda, adonde llega $(0, 1)$.",
+        "fr": "Avec des symboles, une transformation $T$ est linéaire quand deux règles sont vraies. Additionner deux flèches puis transformer donne la même chose que transformer chacune puis additionner : $T(\\mathbf{u} + \\mathbf{v}) = T(\\mathbf{u}) + T(\\mathbf{v})$. Et multiplier la flèche par $k$ avant ou après donne le même résultat : $T(k\\mathbf{v}) = kT(\\mathbf{v})$. La première colonne de sa matrice est l’endroit où arrive $(1, 0)$, et la seconde celui où arrive $(0, 1)$."
       }
     },
     {
@@ -261,10 +261,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Every vector is $x(1, 0) + y(0, 1)$. By linearity, its image is $x · T(1, 0) + y · T(0, 1)$. So once you know where the two basis vectors land, you know where everything lands: that is why their images form the matrix. The unit square becomes a parallelogram whose area is $|\\det|$.",
-        "ar": "كل متجه هو $x(1, 0) + y(0, 1)$. وبالخطية تكون صورته $x · T(1, 0) + y · T(0, 1)$. لذا بمجرد أن تعرف أين يقع متجها الأساس تعرف أين يقع كل شيء، ولهذا تكوّن صورتاهما المصفوفة. ويتحول مربع الوحدة إلى متوازي أضلاع مساحته $|\\det|$.",
-        "es": "Todo vector es $x(1, 0) + y(0, 1)$. Por linealidad, su imagen es $x · T(1, 0) + y · T(0, 1)$. Así, una vez que sabes adónde llegan los dos vectores de la base, sabes adónde llega todo: por eso sus imágenes forman la matriz. El cuadrado unitario se convierte en un paralelogramo de área $|\\det|$.",
-        "fr": "Tout vecteur s’écrit $x(1, 0) + y(0, 1)$. Par linéarité, son image est $x · T(1, 0) + y · T(0, 1)$. Dès que l’on sait où arrivent les deux vecteurs de base, on sait donc où tout arrive : c’est pourquoi leurs images forment la matrice. Le carré unité devient un parallélogramme d’aire $|\\det|$."
+        "en": "Every point is reached by steps to the right and steps up. For example, $(3, 2)$ is 3 steps right and 2 steps up. After the transformation, each step to the right becomes the new arrow for $(1, 0)$, and each step up becomes the new arrow for $(0, 1)$. So the point lands at 3 of the first plus 2 of the second. That is why these two arrows are enough to know where everything goes, and why they are the columns of the matrix. The square with side 1 becomes a leaning shape, and its area is the size of the determinant, $|\\det|$.",
+        "ar": "نصل إلى كل نقطة بخطوات إلى اليمين وخطوات إلى الأعلى. مثلاً $(3, 2)$ هي ٣ خطوات يميناً وخطوتان إلى الأعلى. وبعد التحويل تصبح كل خطوة يميناً هي السهم الجديد لـ $(1, 0)$، وكل خطوة إلى الأعلى هي السهم الجديد لـ $(0, 1)$. إذن تصل النقطة إلى ٣ من الأول زائد ٢ من الثاني. ولهذا يكفي هذان السهمان لنعرف أين يذهب كل شيء، ولهذا هما عمودا المصفوفة. أما المربع الذي ضلعه ١ فيصبح شكلاً مائلاً، ومساحته هي مقدار المحدّد $|\\det|$.",
+        "es": "A cada punto se llega con pasos a la derecha y pasos hacia arriba. Por ejemplo, $(3, 2)$ son 3 pasos a la derecha y 2 hacia arriba. Tras la transformación, cada paso a la derecha se convierte en la nueva flecha de $(1, 0)$ y cada paso hacia arriba, en la nueva flecha de $(0, 1)$. Así, el punto llega a 3 de la primera más 2 de la segunda. Por eso bastan esas dos flechas para saber adónde va todo, y por eso son las columnas de la matriz. El cuadrado de lado 1 se convierte en una figura inclinada, y su área es el tamaño del determinante, $|\\det|$.",
+        "fr": "On atteint chaque point par des pas à droite et des pas vers le haut. Par exemple, $(3, 2)$, c’est 3 pas à droite et 2 vers le haut. Après la transformation, chaque pas à droite devient la nouvelle flèche de $(1, 0)$ et chaque pas vers le haut, celle de $(0, 1)$. Le point arrive donc à 3 fois la première plus 2 fois la seconde. Ces deux flèches suffisent ainsi pour savoir où va chaque point, et ce sont les colonnes de la matrice. Le carré de côté 1 devient une forme inclinée, et son aire est la taille du déterminant, $|\\det|$."
       }
     },
     {
@@ -503,16 +503,16 @@
           "fr": "Une matrice est une transformation qui garde droites les lignes du quadrillage et fixe l’origine."
         },
         {
-          "en": "Its columns are where the basis vectors go.",
-          "ar": "أعمدتها هي مواضع متجهات الأساس الجديدة.",
-          "es": "Sus columnas son los lugares adonde van los vectores de la base.",
-          "fr": "Ses colonnes sont les images des vecteurs de base."
+          "en": "Its columns show where one step to the right and one step up land.",
+          "ar": "عموداها يبيّنان أين تصل خطوة واحدة إلى اليمين وخطوة واحدة إلى الأعلى.",
+          "es": "Sus columnas muestran adónde llegan un paso a la derecha y un paso hacia arriba.",
+          "fr": "Ses colonnes montrent où arrivent un pas à droite et un pas vers le haut."
         },
         {
-          "en": "$|\\det|$ is the area scale factor.",
-          "ar": "$|\\det|$ هو معامل تغير المساحة.",
-          "es": "$|\\det|$ es el factor de escala de las áreas.",
-          "fr": "$|\\det|$ est le facteur d’échelle des aires."
+          "en": "$|\\det|$ tells us how many times larger every area becomes.",
+          "ar": "$|\\det|$ يخبرنا كم مرة تكبر كل مساحة.",
+          "es": "$|\\det|$ nos dice cuántas veces mayor se hace cada área.",
+          "fr": "$|\\det|$ nous dit combien de fois chaque aire est agrandie."
         }
       ]
     }
@@ -550,10 +550,10 @@
     }
   ],
   "definition": {
-    "en": "A linear transformation moves every point of the plane by one rule. Straight lines stay straight, evenly spaced points stay evenly spaced, and the origin does not move. In symbols, it respects adding vectors and multiplying them by a number.",
-    "ar": "التحويل الخطي يحرّك كل نقاط المستوى بقاعدة واحدة. تبقى الخطوط المستقيمة مستقيمة، والنقاط المتساوية التباعد متساوية التباعد، ولا تتحرك نقطة الأصل. وبلغة الرموز: يحافظ على جمع المتجهات وضربها في عدد.",
-    "es": "Una transformación lineal mueve todos los puntos del plano con una regla. Las rectas siguen rectas, los puntos igualmente separados siguen igualmente separados y el origen no se mueve. En símbolos, respeta la suma de vectores y su producto por un número.",
-    "fr": "Une transformation linéaire déplace tous les points du plan selon une règle. Les droites restent droites, les points régulièrement espacés le restent et l’origine ne bouge pas. En symboles, elle respecte l’addition des vecteurs et leur multiplication par un nombre."
+    "en": "Draw a picture on squared paper made of rubber, and pin down its centre. Now turn the whole paper, stretch it evenly or make it lean. The centre stays in place, straight lines stay straight, and equal squares become equal shapes. A change of this kind is a **linear transformation**. Every point moves by the same rule.",
+    "ar": "ارسم صورة على ورقة مربعات مصنوعة من المطاط، وثبّت مركزها بدبوس. ثم أدر الورقة كلها، أو مدّها بالتساوي، أو أمِلها. يبقى المركز في مكانه، وتبقى الخطوط المستقيمة مستقيمة، وتتحوّل المربعات المتساوية إلى أشكال متساوية. تغيير كهذا اسمه **تحويل خطي**. وكل النقاط تتحرك فيه بالقاعدة نفسها.",
+    "es": "Haz un dibujo en un papel cuadriculado de goma y clava su centro. Ahora gira todo el papel, estíralo por igual o inclínalo. El centro no se mueve, las rectas siguen siendo rectas y los cuadrados iguales se convierten en formas iguales. Un cambio así es una **transformación lineal**. Todos los puntos se mueven con la misma regla.",
+    "fr": "Faites un dessin sur un papier quadrillé en caoutchouc et fixez son centre. Tournez maintenant toute la feuille, étirez-la régulièrement ou inclinez-la. Le centre reste en place, les droites restent droites et les carrés égaux deviennent des formes égales. Un tel changement est une **transformation linéaire**. Tous les points se déplacent selon la même règle."
   },
   "definitionNote": {
     "en": "The square grid leans to the side. Every line is still straight, and equal squares become equal slanted tiles.",

@@ -31,16 +31,16 @@
       "fr": "Lire |x − h| < r comme « à moins de r de h » et |x − h| > r comme « à plus de r de h »."
     },
     {
-      "en": "Write the solution as one interval (between) or two rays (outside).",
-      "ar": "كتابة الحل فترةً واحدة (بين) أو شعاعين (خارج).",
-      "es": "Escribir la solución como un intervalo (entre) o dos semirrectas (fuera).",
-      "fr": "Écrire la solution comme un intervalle (entre) ou deux demi-droites (à l’extérieur)."
+      "en": "Write the answer as one piece (between two numbers) or as two pieces (outside them).",
+      "ar": "كتابة الجواب قطعة واحدة (بين عددين) أو قطعتين (خارجهما).",
+      "es": "Escribir la respuesta como un trozo (entre dos números) o como dos trozos (fuera de ellos).",
+      "fr": "Écrire la réponse sous forme d’un morceau (entre deux nombres) ou de deux morceaux (à l’extérieur)."
     },
     {
-      "en": "Explain the special cases: no solution and all real numbers.",
-      "ar": "تفسير الحالات الخاصة: لا حل، وجميع الأعداد الحقيقية.",
-      "es": "Explicar los casos especiales: sin solución y todos los números reales.",
-      "fr": "Expliquer les cas particuliers : aucune solution et tous les nombres réels."
+      "en": "Recognise when nothing works and when every number works.",
+      "ar": "معرفة متى لا ينجح أي عدد ومتى تنجح كل الأعداد.",
+      "es": "Reconocer cuándo no sirve ningún número y cuándo sirven todos.",
+      "fr": "Reconnaître quand aucun nombre ne convient et quand tous conviennent."
     }
   ],
   "blocks": [
@@ -183,19 +183,19 @@
     {
       "t": "key",
       "text": {
-        "en": "Less than → **between** (one interval). Greater than → **outside** (two rays joined by \"or\").",
-        "ar": "أقل من ← **بين** (فترة واحدة). أكبر من ← **خارج** (شعاعان يربطهما «أو»).",
-        "es": "Menor que → **entre** (un intervalo). Mayor que → **fuera** (dos semirrectas unidas por «o»).",
-        "fr": "Inférieur à → **entre** (un intervalle). Supérieur à → **à l’extérieur** (deux demi-droites reliées par « ou »)."
+        "en": "Closer than $r$: the numbers **between** two ends. Farther than $r$: the numbers **outside** them, on one side or the other.",
+        "ar": "أقرب من $r$: الأعداد **بين** طرفين. وأبعد من $r$: الأعداد **خارجهما** في هذه الجهة أو تلك.",
+        "es": "Más cerca que $r$: los números **entre** dos extremos. Más lejos que $r$: los números **fuera** de ellos, a un lado o al otro.",
+        "fr": "Plus près que $r$ : les nombres **entre** deux bouts. Plus loin que $r$ : les nombres **à l’extérieur**, d’un côté ou de l’autre."
       }
     },
     {
       "t": "def",
       "text": {
-        "en": "For $r > 0$: $|A| < r$ means $−r < A < r$, and $|A| > r$ means $A < −r$ **or** $A > r$. The same holds with ≤ and ≥, including the endpoints. If $r ≤ 0$, look at the meaning first: some inequalities then have **no solution** and some are true for **all real numbers**.",
-        "ar": "عندما $r > 0$: $|A| < r$ تعني $−r < A < r$، و $|A| > r$ تعني $A < −r$ **أو** $A > r$. والأمر نفسه مع ≤ و ≥ مع شمول الطرفين. وإذا كان $r ≤ 0$ فانظر إلى المعنى أولاً: بعض المتباينات عندئذ **ليس لها حل**، وبعضها صحيح لـ**جميع الأعداد الحقيقية**.",
-        "es": "Para $r > 0$: $|A| < r$ significa $−r < A < r$, y $|A| > r$ significa $A < −r$ **o** $A > r$. Lo mismo vale con ≤ y ≥, incluidos los extremos. Si $r ≤ 0$, mira primero el significado: algunas desigualdades **no tienen solución** y otras se cumplen para **todos los números reales**.",
-        "fr": "Pour $r > 0$ : $|A| < r$ signifie $−r < A < r$, et $|A| > r$ signifie $A < −r$ **ou** $A > r$. Il en va de même avec ≤ et ≥, extrémités comprises. Si $r ≤ 0$, réfléchissez d’abord au sens : certaines inéquations n’ont alors **aucune solution** et d’autres sont vraies pour **tous les nombres réels**."
+        "en": "Let $r > 0$. $|A| < r$ says \"$A$ is closer to zero than $r$\", so $A$ is between $−r$ and $r$: $−r < A < r$. $|A| > r$ says \"$A$ is farther from zero than $r$\", so $A < −r$ **or** $A > r$. With ≤ and ≥ the two ends are included. If $r$ is zero or negative, do not use these rules. Think about the meaning: sometimes no number works, and sometimes every number works.",
+        "ar": "ليكن $r > 0$. $|A| < r$ تقول «$A$ أقرب إلى الصفر من $r$»، إذن $A$ بين $−r$ و$r$، أي $−r < A < r$. و $|A| > r$ تقول «$A$ أبعد عن الصفر من $r$»، إذن $A < −r$ **أو** $A > r$. ومع ≤ و≥ ندخل الطرفين أيضاً. أما إذا كان $r$ صفراً أو سالباً فلا تستخدم هاتين القاعدتين، بل فكّر في المعنى: أحياناً لا ينجح أي عدد، وأحياناً تنجح كل الأعداد.",
+        "es": "Sea $r > 0$. $|A| < r$ dice «$A$ está más cerca de cero que $r$», así que $A$ está entre $−r$ y $r$: $−r < A < r$. $|A| > r$ dice «$A$ está más lejos de cero que $r$», así que $A < −r$ **o** $A > r$. Con ≤ y ≥ se incluyen los dos extremos. Si $r$ es cero o negativo, no uses estas reglas. Piensa en el significado: a veces no sirve ningún número y a veces sirven todos.",
+        "fr": "Soit $r > 0$. $|A| < r$ dit « $A$ est plus près de zéro que $r$ », donc $A$ est entre $−r$ et $r$ : $−r < A < r$. $|A| > r$ dit « $A$ est plus loin de zéro que $r$ », donc $A < −r$ **ou** $A > r$. Avec ≤ et ≥, les deux bouts sont inclus. Si $r$ est nul ou négatif, n’utilisez pas ces règles. Pensez au sens : parfois aucun nombre ne convient, parfois tous conviennent."
       }
     },
     {
@@ -210,10 +210,10 @@
     {
       "t": "why",
       "text": {
-        "en": "\"Less than 3 units from 2\" is a walk of up to 3 steps in either direction from 2, which fills the gap between −1 and 5: one connected piece. \"More than 3 units\" means you walked past −1 on the left or past 5 on the right; you cannot do both at once, so the two pieces are joined by **or**, never \"and\". On the graph, $|x − 2| < 3$ is where the V lies **below** the line $y = 3$, and $|x − 2| > 3$ is where it lies **above**.",
-        "ar": "«أقل من 3 وحدات عن 2» تعني السير حتى 3 خطوات في أي اتجاه من 2، وهذا يملأ الفجوة بين −1 و5: قطعة واحدة متصلة. و«أكثر من 3 وحدات» تعني أنك تجاوزت −1 يساراً أو تجاوزت 5 يميناً، ولا يمكن الأمران معاً، لذا تُربط القطعتان بـ**أو** لا بـ«و». وعلى المنحنى، $|x − 2| < 3$ حيث يقع V **تحت** الخط $y = 3$، و $|x − 2| > 3$ حيث يقع **فوقه**.",
-        "es": "«A menos de 3 unidades de 2» es caminar hasta 3 pasos en cualquier sentido desde 2, lo que llena el espacio entre −1 y 5: una sola parte conectada. «A más de 3 unidades» significa que pasaste de −1 por la izquierda o de 5 por la derecha; no puedes hacer ambas cosas a la vez, así que las dos partes se unen con **o**, nunca con «y». En la gráfica, $|x − 2| < 3$ es donde la V está **por debajo** de la recta $y = 3$, y $|x − 2| > 3$, donde está **por encima**.",
-        "fr": "« À moins de 3 unités de 2 », c’est marcher moins de 3 pas dans un sens ou dans l’autre à partir de 2, ce qui remplit l’espace entre −1 et 5 : un seul morceau. « À plus de 3 unités » signifie que l’on a dépassé −1 à gauche ou 5 à droite ; on ne peut pas faire les deux à la fois, donc les deux morceaux sont reliés par **ou**, jamais par « et ». Sur le graphique, $|x − 2| < 3$ correspond à l’endroit où le V est **sous** la droite $y = 3$, et $|x − 2| > 3$ à celui où il est **au-dessus**."
+        "en": "Stand at 2 on the number line. \"Less than 3 steps from 2\" lets you walk almost to −1 on one side and almost to 5 on the other, so the answer is one piece between them. \"More than 3 steps from 2\" means you have gone past −1 or past 5. You cannot do both at once, so we join the two pieces with **or**. On the graph, the first is where the V is **below** the line $y = 3$, and the second is where it is **above** it.",
+        "ar": "قف عند ٢ على خط الأعداد. «أقل من ٣ خطوات عن ٢» يسمح لك بأن تصل تقريباً إلى −١ في جهة وإلى ٥ في الجهة الأخرى، فالجواب قطعة واحدة بينهما. و«أكثر من ٣ خطوات عن ٢» يعني أنك تجاوزت −١ أو تجاوزت ٥. ولا يمكن أن تفعل الأمرين معاً، لذلك نربط القطعتين بكلمة **أو**. وعلى الرسم، الأولى حيث يكون V **تحت** الخط $y = 3$، والثانية حيث يكون **فوقه**.",
+        "es": "Ponte en el 2 de la recta numérica. «A menos de 3 pasos de 2» te deja llegar casi a −1 por un lado y casi a 5 por el otro: la respuesta es un solo trozo entre ellos. «A más de 3 pasos de 2» significa que has pasado de −1 o de 5. No puedes hacer las dos cosas a la vez, y por eso unimos los dos trozos con **o**. En la gráfica, lo primero es donde la V está **debajo** de la recta $y = 3$, y lo segundo, donde está **encima**.",
+        "fr": "Placez-vous au nombre 2 sur la droite numérique. « À moins de 3 pas de 2 » vous permet d’aller presque à −1 d’un côté et presque à 5 de l’autre : la réponse est un seul morceau entre les deux. « À plus de 3 pas de 2 » signifie que vous avez dépassé −1 ou 5. On ne peut pas faire les deux à la fois : on relie donc les deux morceaux par **ou**. Sur le graphique, le premier cas est là où le V est **sous** la droite $y = 3$, le second là où il est **au-dessus**."
       }
     },
     {
@@ -349,10 +349,10 @@
     {
       "t": "p",
       "text": {
-        "en": "Why? A distance can never be below 0, so asking for a distance **less than** a negative number (or less than 0) asks for the impossible: **no solution**. On the other hand, every distance is already 0 or more, so it is automatically **greater than** any negative number: the inequality is true for **all real numbers**. On the graph, the V never goes below the x-axis: a horizontal line $y = −2$ lies completely under it, so the V is never below the line (no solution) and always above it (all real numbers).",
-        "ar": "لماذا؟ المسافة لا تكون أقل من 0 أبداً، لذا فطلب مسافة **أقل من** عدد سالب (أو أقل من 0) طلب للمستحيل: **لا حل**. ومن جهة أخرى، كل مسافة هي أصلاً 0 أو أكثر، فهي تلقائياً **أكبر من** أي عدد سالب: المتباينة صحيحة لـ**جميع الأعداد الحقيقية**. وعلى المنحنى، لا ينزل V تحت محور x أبداً: الخط الأفقي $y = −2$ يقع كله تحته، فلا يكون V تحت الخط أبداً (لا حل) ويكون فوقه دائماً (جميع الأعداد الحقيقية).",
-        "es": "¿Por qué? Una distancia nunca puede ser menor que 0, así que pedir una distancia **menor que** un número negativo (o menor que 0) es pedir lo imposible: **sin solución**. En cambio, toda distancia ya es 0 o más, así que automáticamente es **mayor que** cualquier número negativo: la desigualdad se cumple para **todos los números reales**. En la gráfica, la V nunca baja del eje x: una recta horizontal $y = −2$ queda por completo debajo, así que la V nunca está por debajo de la recta (sin solución) y siempre está por encima (todos los números reales).",
-        "fr": "Pourquoi ? Une distance ne peut jamais être inférieure à 0 : demander une distance **inférieure à** un nombre négatif (ou inférieure à 0), c’est demander l’impossible : **aucune solution**. À l’inverse, toute distance vaut déjà 0 ou plus ; elle est donc automatiquement **supérieure à** n’importe quel nombre négatif : l’inéquation est vraie pour **tous les nombres réels**. Sur le graphique, le V ne passe jamais sous l’axe des x : une droite horizontale $y = −2$ est entièrement au-dessous de lui ; le V n’est donc jamais sous la droite (aucune solution) et toujours au-dessus (tous les nombres réels)."
+        "en": "A distance is always 0 or more. So asking for a distance **less than** −2 is asking for something impossible, and there is **no solution**. But every distance is **greater than** −2 without any effort, so every number is a solution. The graph shows this too: the V never goes below the horizontal axis, and the line $y = −2$ is completely under it.",
+        "ar": "المسافة دائماً ٠ أو أكثر. لذلك فطلب مسافة **أقل من** −٢ طلب لشيء مستحيل، و**لا يوجد حل**. لكن كل مسافة **أكبر من** −٢ دون أي جهد، لذلك كل الأعداد حلول. والرسم يبيّن ذلك أيضاً: لا ينزل V تحت المحور الأفقي أبداً، والخط $y = −2$ يقع كله تحته.",
+        "es": "Una distancia es siempre 0 o más. Por eso pedir una distancia **menor que** −2 es pedir algo imposible: **no hay solución**. En cambio, toda distancia es **mayor que** −2 sin hacer nada, así que todos los números son solución. La gráfica también lo muestra: la V nunca baja del eje horizontal y la recta $y = −2$ queda toda por debajo.",
+        "fr": "Une distance vaut toujours 0 ou plus. Demander une distance **plus petite que** −2, c’est demander l’impossible : il n’y a **aucune solution**. Mais toute distance est **plus grande que** −2 sans rien faire : tous les nombres sont donc solutions. Le graphique le montre aussi : le V ne descend jamais sous l’axe horizontal, et la droite $y = −2$ est entièrement au-dessous."
       }
     },
     {
@@ -735,22 +735,22 @@
       "t": "summary",
       "items": [
         {
-          "en": "$|x − h| < r$: within $r$ of $h$, one interval $(h − r, h + r)$.",
-          "ar": "$|x − h| < r$: ضمن $r$ من $h$، فترة واحدة $(h − r, h + r)$.",
-          "es": "$|x − h| < r$: a menos de $r$ de $h$, un intervalo $(h − r, h + r)$.",
-          "fr": "$|x − h| < r$ : à moins de $r$ de $h$, un seul intervalle $(h − r, h + r)$."
+          "en": "$|x − h| < r$ means closer to $h$ than $r$: one piece, from $h − r$ to $h + r$.",
+          "ar": "$|x − h| < r$ تعني أقرب إلى $h$ من $r$: قطعة واحدة من $h − r$ إلى $h + r$.",
+          "es": "$|x − h| < r$ significa más cerca de $h$ que $r$: un trozo, de $h − r$ a $h + r$.",
+          "fr": "$|x − h| < r$ signifie plus près de $h$ que $r$ : un morceau, de $h − r$ à $h + r$."
         },
         {
-          "en": "$|x − h| > r$: further than $r$, two rays joined by \"or\".",
-          "ar": "$|x − h| > r$: أبعد من $r$، شعاعان يربطهما «أو».",
-          "es": "$|x − h| > r$: a más de $r$, dos semirrectas unidas por «o».",
-          "fr": "$|x − h| > r$ : à plus de $r$, deux demi-droites reliées par « ou »."
+          "en": "$|x − h| > r$ means farther from $h$ than $r$: two pieces joined by \"or\".",
+          "ar": "$|x − h| > r$ تعني أبعد عن $h$ من $r$: قطعتان بينهما «أو».",
+          "es": "$|x − h| > r$ significa más lejos de $h$ que $r$: dos trozos unidos por «o».",
+          "fr": "$|x − h| > r$ signifie plus loin de $h$ que $r$ : deux morceaux reliés par « ou »."
         },
         {
-          "en": "Negative right side: \"less than\" → no solution; \"greater than\" → all real numbers.",
-          "ar": "طرف أيمن سالب: «أقل من» ← لا حل؛ «أكبر من» ← جميع الأعداد الحقيقية.",
-          "es": "Lado derecho negativo: «menor que» → sin solución; «mayor que» → todos los números reales.",
-          "fr": "Membre de droite négatif : « inférieur à » → aucune solution ; « supérieur à » → tous les nombres réels."
+          "en": "If the right side is negative, \"less than\" has no solution and \"greater than\" is true for every number.",
+          "ar": "إذا كان الطرف الأيمن سالباً فإن «أقل من» لا حل لها، و«أكبر من» صحيحة لكل الأعداد.",
+          "es": "Si el lado derecho es negativo, «menor que» no tiene solución y «mayor que» vale para todos los números.",
+          "fr": "Si le côté droit est négatif, « plus petit que » n’a pas de solution et « plus grand que » est vrai pour tous les nombres."
         }
       ]
     }

@@ -22,22 +22,22 @@
   },
   "objectives": [
     {
-      "en": "Approximate an area with Riemann sums and see the limit.",
-      "ar": "تقريب المساحة بمجاميع ريمان ورؤية النهاية.",
-      "es": "Aproximar un área con sumas de Riemann y ver el límite.",
-      "fr": "Approcher une aire par des sommes de Riemann et voir la limite."
+      "en": "Estimate an area with rectangles, then make the rectangles thinner.",
+      "ar": "تقدير المساحة بمستطيلات، ثم جعل المستطيلات أرفع.",
+      "es": "Estimar un área con rectángulos y luego hacerlos más finos.",
+      "fr": "Estimer une aire avec des rectangles, puis les rendre plus fins."
     },
     {
-      "en": "Interpret the definite integral as area and accumulation.",
-      "ar": "تفسير التكامل المحدد على أنه مساحة وتراكم.",
-      "es": "Interpretar la integral definida como área y acumulación.",
-      "fr": "Interpréter l’intégrale définie comme une aire et une accumulation."
+      "en": "Understand the integral as an area and as a total that builds up.",
+      "ar": "فهم التكامل على أنه مساحة، وعلى أنه مجموع يتجمّع شيئاً فشيئاً.",
+      "es": "Entender la integral como un área y como un total que se va acumulando.",
+      "fr": "Comprendre l’intégrale comme une aire et comme un total qui s’accumule."
     },
     {
-      "en": "Use the Fundamental Theorem of Calculus to evaluate integrals.",
-      "ar": "استخدام المبرهنة الأساسية في التفاضل والتكامل لحساب التكاملات.",
-      "es": "Usar el teorema fundamental del cálculo para evaluar integrales.",
-      "fr": "Utiliser le théorème fondamental de l’analyse pour calculer des intégrales."
+      "en": "Find an integral quickly by undoing a derivative.",
+      "ar": "إيجاد التكامل بسرعة بعكس عملية الاشتقاق.",
+      "es": "Hallar una integral rápidamente deshaciendo una derivada.",
+      "fr": "Trouver rapidement une intégrale en faisant l’inverse d’une dérivée."
     }
   ],
   "blocks": [
@@ -300,10 +300,10 @@
     {
       "t": "def",
       "text": {
-        "en": "Split $[a, b]$ into $n$ strips of width $Δx = [[b − a|n]]$ and choose a point $x_i$ in each. The **definite integral** is the limit of the Riemann sums: $∫_a^b f(x)\\,dx = \\lim_{n→∞} Σ f(x_i)\\,Δx$.",
-        "ar": "نقسم الفترة $[a, b]$ إلى $n$ من الشرائح عرض كل منها $Δx = [[b − a|n]]$ ونختار نقطة $x_i$ في كل شريحة. **التكامل المحدد** هو نهاية مجاميع ريمان: $∫_a^b f(x)\\,dx = \\lim_{n→∞} Σ f(x_i)\\,Δx$.",
-        "es": "Divide $[a, b]$ en $n$ franjas de ancho $Δx = [[b − a|n]]$ y elige un punto $x_i$ en cada una. La **integral definida** es el límite de las sumas de Riemann: $∫_a^b f(x)\\,dx = \\lim_{n→∞} Σ f(x_i)\\,Δx$.",
-        "fr": "Découpez $[a, b]$ en $n$ bandes de largeur $Δx = [[b − a|n]]$ et choisissez un point $x_i$ dans chacune. L’**intégrale définie** est la limite des sommes de Riemann : $∫_a^b f(x)\\,dx = \\lim_{n→∞} Σ f(x_i)\\,Δx$."
+        "en": "Let us write this in symbols. Cut the width from $a$ to $b$ into $n$ strips. Each strip has width $Δx = [[b − a|n]]$. Pick a point $x_i$ in each strip, and use the height of the curve there, $f(x_i)$. The area of one rectangle is $f(x_i)\\,Δx$, and the sign $Σ$ means \"add them all\". As the strips become thinner, the total approaches one number, the **definite integral**: $∫_a^b f(x)\\,dx = \\lim_{n→∞} Σ f(x_i)\\,Δx$.",
+        "ar": "لنكتب ذلك بالرموز. نقسم العرض من $a$ إلى $b$ إلى $n$ من الشرائح، وعرض كل شريحة $Δx = [[b − a|n]]$. نختار نقطة $x_i$ في كل شريحة، ونستخدم ارتفاع المنحنى عندها وهو $f(x_i)$. مساحة المستطيل الواحد هي $f(x_i)\\,Δx$، والرمز $Σ$ يعني «اجمعها كلها». وكلما صارت الشرائح أرفع اقترب المجموع من عدد واحد هو **التكامل المحدّد**: $∫_a^b f(x)\\,dx = \\lim_{n→∞} Σ f(x_i)\\,Δx$.",
+        "es": "Escribámoslo con símbolos. Corta el ancho de $a$ a $b$ en $n$ tiras, cada una de ancho $Δx = [[b − a|n]]$. Elige un punto $x_i$ en cada tira y usa la altura de la curva ahí, $f(x_i)$. El área de un rectángulo es $f(x_i)\\,Δx$, y el signo $Σ$ significa «súmalos todos». Cuando las tiras se hacen más finas, el total se acerca a un número, la **integral definida**: $∫_a^b f(x)\\,dx = \\lim_{n→∞} Σ f(x_i)\\,Δx$.",
+        "fr": "Écrivons cela avec des symboles. Coupez la largeur de $a$ à $b$ en $n$ bandes, chacune de largeur $Δx = [[b − a|n]]$. Choisissez un point $x_i$ dans chaque bande et prenez la hauteur de la courbe à cet endroit, $f(x_i)$. L’aire d’un rectangle est $f(x_i)\\,Δx$, et le signe $Σ$ veut dire « additionnez-les tous ». Quand les bandes deviennent plus fines, le total s’approche d’un nombre, l’**intégrale définie** : $∫_a^b f(x)\\,dx = \\lim_{n→∞} Σ f(x_i)\\,Δx$."
       }
     },
     {
@@ -351,35 +351,6 @@
       "tex": "∫ₐᵇ f(x) dx = lim (n → ∞)  Σ f(xᵢ) Δx"
     },
     {
-      "t": "proof",
-      "title": {
-        "en": "The area under $y = x²$ from 0 to 2 is $[[8|3]]$",
-        "ar": "المساحة تحت $y = x²$ من ٠ إلى ٢ تساوي $[[8|3]]$",
-        "es": "El área bajo $y = x²$ de 0 a 2 es $[[8|3]]$",
-        "fr": "L’aire sous $y = x²$ de 0 à 2 est $[[8|3]]$"
-      },
-      "steps": [
-        {
-          "en": "Use $n$ strips of width $[[2|n]]$ and right endpoints $x_i = [[2i|n]]$.",
-          "ar": "نستخدم $n$ من الشرائح عرض كل منها $[[2|n]]$ والأطراف اليمنى $x_i = [[2i|n]]$.",
-          "es": "Usa $n$ franjas de ancho $[[2|n]]$ y extremos derechos $x_i = [[2i|n]]$.",
-          "fr": "Utilisez $n$ bandes de largeur $[[2|n]]$ et leurs extrémités droites $x_i = [[2i|n]]$."
-        },
-        {
-          "en": "Sum: $Σ ([[2i|n]])² · [[2|n]] = [[8|n³]] Σ i² = [[8|n³]] · [[n(n + 1)(2n + 1)|6]]$.",
-          "ar": "المجموع: $Σ ([[2i|n]])² · [[2|n]] = [[8|n³]] Σ i² = [[8|n³]] · [[n(n + 1)(2n + 1)|6]]$.",
-          "es": "Suma: $Σ ([[2i|n]])² · [[2|n]] = [[8|n³]] Σ i² = [[8|n³]] · [[n(n + 1)(2n + 1)|6]]$.",
-          "fr": "Somme : $Σ ([[2i|n]])² · [[2|n]] = [[8|n³]] Σ i² = [[8|n³]] · [[n(n + 1)(2n + 1)|6]]$."
-        },
-        {
-          "en": "This equals $[[4|3]](1 + [[1|n]])(2 + [[1|n]])$, which approaches $[[4|3]] · 2 = [[8|3]]$ as $n → ∞$. ∎",
-          "ar": "وهذا يساوي $[[4|3]](1 + [[1|n]])(2 + [[1|n]])$، الذي يقترب من $[[4|3]] · 2 = [[8|3]]$ عندما $n → ∞$. ∎",
-          "es": "Esto es igual a $[[4|3]](1 + [[1|n]])(2 + [[1|n]])$, que se acerca a $[[4|3]] · 2 = [[8|3]]$ cuando $n → ∞$. ∎",
-          "fr": "Cela vaut $[[4|3]](1 + [[1|n]])(2 + [[1|n]])$, qui tend vers $[[4|3]] · 2 = [[8|3]]$ quand $n → ∞$. ∎"
-        }
-      ]
-    },
-    {
       "t": "thm",
       "title": {
         "en": "Fundamental Theorem of Calculus",
@@ -388,19 +359,19 @@
         "fr": "Théorème fondamental de l’analyse"
       },
       "text": {
-        "en": "If $f$ is continuous on $[a, b]$ and $F′ = f$, then $∫_a^b f(x)\\,dx = F(b) − F(a)$.",
-        "ar": "إذا كانت $f$ متصلة على $[a, b]$ وكانت $F′ = f$، فإن $∫_a^b f(x)\\,dx = F(b) − F(a)$.",
-        "es": "Si $f$ es continua en $[a, b]$ y $F′ = f$, entonces $∫_a^b f(x)\\,dx = F(b) − F(a)$.",
-        "fr": "Si $f$ est continue sur $[a, b]$ et si $F′ = f$, alors $∫_a^b f(x)\\,dx = F(b) − F(a)$."
+        "en": "There is a much faster way than adding strips. Look for a function $F$ whose derivative is $f$. Then subtract its value at the start from its value at the end: $∫_a^b f(x)\\,dx = F(b) − F(a)$. For example, the derivative of $[[x³|3]]$ is $x²$, so the area under $x²$ from 0 to 2 is $[[8|3]] − 0 = [[8|3]]$. This works whenever the curve has no breaks between $a$ and $b$.",
+        "ar": "هناك طريقة أسرع بكثير من جمع الشرائح. ابحث عن دالة $F$ مشتقتها هي $f$، ثم اطرح قيمتها عند البداية من قيمتها عند النهاية: $∫_a^b f(x)\\,dx = F(b) − F(a)$. مثلاً، مشتقة $[[x³|3]]$ هي $x²$، إذن المساحة تحت $x²$ من ٠ إلى ٢ هي $[[8|3]] − 0 = [[8|3]]$. وتصح هذه الطريقة عندما لا يكون في المنحنى انقطاع بين $a$ و$b$.",
+        "es": "Hay un camino mucho más rápido que sumar tiras. Busca una función $F$ cuya derivada sea $f$. Luego resta su valor al principio de su valor al final: $∫_a^b f(x)\\,dx = F(b) − F(a)$. Por ejemplo, la derivada de $[[x³|3]]$ es $x²$, así que el área bajo $x²$ de 0 a 2 es $[[8|3]] − 0 = [[8|3]]$. Funciona siempre que la curva no tenga cortes entre $a$ y $b$.",
+        "fr": "Il existe un moyen bien plus rapide que d’additionner des bandes. Cherchez une fonction $F$ dont la dérivée est $f$. Puis soustrayez sa valeur au départ de sa valeur à l’arrivée : $∫_a^b f(x)\\,dx = F(b) − F(a)$. Par exemple, la dérivée de $[[x³|3]]$ est $x²$, donc l’aire sous $x²$ de 0 à 2 est $[[8|3]] − 0 = [[8|3]]$. Cela marche dès que la courbe n’a pas de coupure entre $a$ et $b$."
       }
     },
     {
       "t": "why",
       "text": {
-        "en": "Let $A(x)$ be the area from $a$ up to $x$. Move a tiny bit $h$ to the right: we gain a thin strip of height about $f(x)$ and width $h$. So the area grows at the rate $f(x)$, which means $A′(x)=f(x)$. That is why integration undoes differentiation.",
-        "ar": "لتكن $A(x)$ المساحة من $a$ إلى $x$. نتحرك مقداراً صغيراً جداً $h$ إلى اليمين، فنكسب شريطاً رفيعاً ارتفاعه نحو $f(x)$ وعرضه $h$. إذن تزيد المساحة بمعدل $f(x)$، أي $A′(x)=f(x)$. لهذا التكامل يعكس الاشتقاق.",
-        "es": "Sea $A(x)$ el área desde $a$ hasta $x$. Al avanzar un poquito $h$ hacia la derecha ganamos una tira fina de altura aproximada $f(x)$ y ancho $h$. Entonces el área crece a la tasa $f(x)$, es decir, $A′(x)=f(x)$. Por eso integrar deshace la derivación.",
-        "fr": "Soit $A(x)$ l’aire de $a$ à $x$. En avançant d’un tout petit $h$ vers la droite, on gagne une bande fine de hauteur environ $f(x)$ et de largeur $h$. L’aire augmente donc au taux $f(x)$, c’est-à-dire $A′(x)=f(x)$. Voilà pourquoi intégrer défait la dérivation."
+        "en": "Imagine painting the area under the curve from left to right. Move the brush a tiny bit further, and you paint one more thin strip. Where the curve is high, the strip is tall and the painted area grows fast. Where the curve is low, it grows slowly. So the speed at which the area grows is the height of the curve. In other words, the derivative of the area is the curve itself, $A′(x)=f(x)$. That is why integration is the reverse of differentiation.",
+        "ar": "تخيّل أنك تدهن المساحة تحت المنحنى من اليسار إلى اليمين. إذا حرّكت الفرشاة قليلاً دهنت شريطاً رفيعاً آخر. وحيث يكون المنحنى مرتفعاً يكون الشريط طويلاً فتزداد المساحة المدهونة بسرعة، وحيث يكون منخفضاً تزداد ببطء. إذن سرعة زيادة المساحة هي ارتفاع المنحنى. أي إن مشتقة المساحة هي المنحنى نفسه: $A′(x)=f(x)$. ولهذا كان التكامل عكس الاشتقاق.",
+        "es": "Imagina que pintas el área bajo la curva de izquierda a derecha. Mueve un poco la brocha y pintas otra tira fina. Donde la curva es alta, la tira es alta y el área pintada crece rápido. Donde la curva es baja, crece despacio. Así, la rapidez con que crece el área es la altura de la curva. Es decir, la derivada del área es la propia curva, $A′(x)=f(x)$. Por eso integrar es lo contrario de derivar.",
+        "fr": "Imaginez que vous peignez l’aire sous la courbe de gauche à droite. Avancez un peu le pinceau et vous peignez une bande fine de plus. Là où la courbe est haute, la bande est haute et l’aire peinte grandit vite. Là où elle est basse, l’aire grandit lentement. La vitesse à laquelle l’aire grandit est donc la hauteur de la courbe. Autrement dit, la dérivée de l’aire est la courbe elle-même, $A′(x)=f(x)$. Voilà pourquoi intégrer est l’inverse de dériver."
       }
     },
     {
@@ -655,22 +626,22 @@
       "t": "summary",
       "items": [
         {
-          "en": "The definite integral is the limit of sums of thin rectangles.",
-          "ar": "التكامل المحدد هو نهاية مجاميع مستطيلات رفيعة.",
-          "es": "La integral definida es el límite de sumas de rectángulos finos.",
-          "fr": "L’intégrale définie est la limite de sommes de rectangles étroits."
+          "en": "A definite integral is what the total of many thin rectangles approaches as they get thinner.",
+          "ar": "التكامل المحدّد هو العدد الذي يقترب منه مجموع المستطيلات عندما تصبح أرفع فأرفع.",
+          "es": "Una integral definida es el número al que se acerca el total de muchos rectángulos al hacerse más finos.",
+          "fr": "Une intégrale définie est le nombre dont s’approche le total des rectangles quand ils deviennent plus fins."
         },
         {
-          "en": "It measures signed area and total accumulation.",
-          "ar": "يقيس المساحة بإشارتها والتراكم الكلي.",
-          "es": "Mide el área con signo y la acumulación total.",
-          "fr": "Elle mesure une aire algébrique et une accumulation totale."
+          "en": "It gives an area (negative below the axis) or a total, such as the distance a car travels.",
+          "ar": "يعطينا مساحة (سالبة تحت المحور) أو مقداراً كلياً، مثل المسافة التي تقطعها سيارة.",
+          "es": "Da un área (negativa por debajo del eje) o un total, como la distancia que recorre un coche.",
+          "fr": "Elle donne une aire (négative sous l’axe) ou un total, comme la distance parcourue par une voiture."
         },
         {
-          "en": "Fundamental Theorem: $∫_a^b f = F(b) − F(a)$ when $F′ = f$.",
-          "ar": "المبرهنة الأساسية: $∫_a^b f = F(b) − F(a)$ عندما $F′ = f$.",
-          "es": "Teorema fundamental: $∫_a^b f = F(b) − F(a)$ cuando $F′ = f$.",
-          "fr": "Théorème fondamental : $∫_a^b f = F(b) − F(a)$ quand $F′ = f$."
+          "en": "Shortcut: find $F$ with $F′ = f$, then $∫_a^b f = F(b) − F(a)$.",
+          "ar": "الطريقة السريعة: نجد $F$ بحيث $F′ = f$، ثم $∫_a^b f = F(b) − F(a)$.",
+          "es": "Atajo: halla $F$ con $F′ = f$; entonces $∫_a^b f = F(b) − F(a)$.",
+          "fr": "Raccourci : trouvez $F$ avec $F′ = f$, puis $∫_a^b f = F(b) − F(a)$."
         }
       ]
     }
@@ -768,10 +739,10 @@
     }
   ],
   "definition": {
-    "en": "The definite integral adds up very many thin slices to give a total. On a graph, it is the area between the curve and the horizontal axis. Area above the axis counts as positive and area below it as negative.",
-    "ar": "التكامل المحدّد يجمع شرائح رفيعة كثيرة جداً ليعطي المجموع الكلي. وعلى الرسم هو المساحة بين المنحنى والمحور الأفقي. ما فوق المحور نحسبه موجباً وما تحته سالباً.",
-    "es": "La integral definida suma muchísimas rebanadas finas para dar un total. En una gráfica es el área entre la curva y el eje horizontal. El área por encima del eje cuenta como positiva y la de abajo, como negativa.",
-    "fr": "L’intégrale définie additionne un très grand nombre de tranches fines pour donner un total. Sur un graphique, c’est l’aire entre la courbe et l’axe horizontal. Au-dessus de l’axe, l’aire compte positivement ; en dessous, négativement."
+    "en": "Integration finds a total by adding many thin slices. On a graph, the **definite integral** is the area between the curve and the horizontal axis. Area above the axis counts as positive, and area below it counts as negative.",
+    "ar": "التكامل يجد المقدار الكلي بجمع شرائح رفيعة كثيرة. وعلى الرسم، **التكامل المحدّد** هو المساحة بين المنحنى والمحور الأفقي. المساحة فوق المحور نحسبها موجبة، والمساحة تحته نحسبها سالبة.",
+    "es": "La integración halla un total sumando muchas tiras finas. En una gráfica, la **integral definida** es el área entre la curva y el eje horizontal. El área por encima del eje cuenta como positiva y el área por debajo, como negativa.",
+    "fr": "L’intégration trouve un total en additionnant beaucoup de tranches fines. Sur un graphique, l’**intégrale définie** est l’aire entre la courbe et l’axe horizontal. L’aire au-dessus de l’axe compte comme positive, et l’aire au-dessous comme négative."
   },
   "definitionNote": {
     "en": "The green area is added and the red area is subtracted. Here they are equal, so the integral over the whole width is 0.",

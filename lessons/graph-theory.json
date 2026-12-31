@@ -23,16 +23,16 @@
   },
   "objectives": [
     {
-      "en": "Model connections as vertices and edges.",
-      "ar": "نمذجة الروابط برؤوس وأضلاع.",
-      "es": "Modelar conexiones con vértices y aristas.",
-      "fr": "Modéliser des liaisons par des sommets et des arêtes."
+      "en": "Draw a situation as dots joined by lines.",
+      "ar": "رسم موقف على شكل نقاط تصل بينها خطوط.",
+      "es": "Dibujar una situación con puntos unidos por líneas.",
+      "fr": "Représenter une situation par des points reliés par des traits."
     },
     {
-      "en": "Use vertex degrees and Euler's rule for walks.",
-      "ar": "استخدام درجات الرؤوس وقاعدة أويلر للمسارات.",
-      "es": "Usar los grados de los vértices y la regla de Euler para recorridos.",
-      "fr": "Utiliser les degrés des sommets et la règle d’Euler pour les parcours."
+      "en": "Count the lines at each dot and use this to decide whether every line can be walked exactly once.",
+      "ar": "عدّ الخطوط عند كل نقطة واستخدامه لمعرفة هل يمكن المشي على كل خط مرة واحدة تماماً.",
+      "es": "Contar las líneas de cada punto y usarlo para saber si se puede recorrer cada línea exactamente una vez.",
+      "fr": "Compter les traits à chaque point et s’en servir pour savoir si l’on peut parcourir chaque trait exactement une fois."
     },
     {
       "en": "Understand shortest-path problems.",
@@ -117,10 +117,10 @@
     {
       "t": "p",
       "text": {
-        "en": "Drawing shops as dots and roads as lines gives a **graph**. Euler discovered that a route using every line once exists only when at most two dots have an odd number of lines. This kind of reasoning plans delivery routes, networks and even social media recommendations.",
-        "ar": "رسم المتاجر نقاطاً والطرق خطوطاً يعطي **مخططاً**. واكتشف أويلر أن المسار الذي يمر بكل خط مرة واحدة لا يوجد إلا إذا كان عدد النقاط التي لها عدد فردي من الخطوط اثنتين على الأكثر. وهذا النوع من التفكير يخطط مسارات التوصيل والشبكات وحتى توصيات وسائل التواصل.",
-        "es": "Al dibujar las tiendas como puntos y las carreteras como líneas se obtiene un **grafo**. Euler descubrió que solo existe una ruta que use cada línea una vez cuando como máximo dos puntos tienen un número impar de líneas. Este tipo de razonamiento planifica rutas de reparto, redes e incluso recomendaciones en redes sociales.",
-        "fr": "En représentant les magasins par des points et les routes par des lignes, on obtient un **graphe**. Euler découvrit que, dans un graphe connexe, un parcours utilisant chaque ligne une fois n’existe que si au plus deux points ont un nombre impair de lignes. Ce raisonnement sert à planifier des tournées, des réseaux et même des recommandations sur les réseaux sociaux."
+        "en": "Draw each store as a dot and each road as a line. This picture is called a **graph**. Euler discovered a simple test. Count the lines at each dot. If more than two dots have an odd number of lines, no route can use every line exactly once. The same kind of thinking is used to plan delivery routes and networks, and even to suggest friends on social media.",
+        "ar": "ارسم كل متجر نقطة وكل طريق خطاً. هذا الرسم اسمه **مخطط**. وقد اكتشف أويلر اختباراً بسيطاً. عُدّ الخطوط عند كل نقطة. إذا كان عند أكثر من نقطتين عدد فردي من الخطوط فلا يوجد مسار يمر بكل خط مرة واحدة تماماً. وبهذا النوع من التفكير تُخطَّط مسارات التوصيل والشبكات، بل وتُقترح الصداقات على مواقع التواصل.",
+        "es": "Dibuja cada tienda como un punto y cada carretera como una línea. Ese dibujo se llama **grafo**. Euler descubrió una prueba sencilla. Cuenta las líneas de cada punto. Si más de dos puntos tienen un número impar de líneas, ninguna ruta puede usar cada línea exactamente una vez. Con este tipo de ideas se planifican rutas de reparto y redes, y hasta se sugieren amistades en las redes sociales.",
+        "fr": "Dessinez chaque magasin comme un point et chaque route comme un trait. Ce dessin s’appelle un **graphe**. Euler a découvert un test simple. Comptez les traits à chaque point. Si plus de deux points ont un nombre impair de traits, aucun trajet ne peut utiliser chaque trait exactement une fois. Ce genre d’idée sert à planifier des livraisons et des réseaux, et même à suggérer des amis sur les réseaux sociaux."
       }
     },
     {
@@ -144,10 +144,10 @@
     {
       "t": "def",
       "text": {
-        "en": "A **graph** consists of **vertices** (points) joined by **edges** (lines). The **degree** of a vertex is the number of edges at it. A path that uses every edge exactly once is an **Euler path**.",
-        "ar": "يتكون **المخطط** من **رؤوس** (نقاط) تصل بينها **أضلاع** (خطوط). و**درجة** الرأس عدد الأضلاع المتصلة به. والمسار الذي يمر بكل ضلع مرة واحدة تماماً يُسمى **مسار أويلر**.",
-        "es": "Un **grafo** está formado por **vértices** (puntos) unidos por **aristas** (líneas). El **grado** de un vértice es el número de aristas que llegan a él. Un recorrido que usa cada arista exactamente una vez es un **camino euleriano**.",
-        "fr": "Un **graphe** est formé de **sommets** (des points) reliés par des **arêtes** (des lignes). Le **degré** d’un sommet est le nombre d’arêtes qui y arrivent. Un chemin qui utilise chaque arête exactement une fois est un **chemin eulérien**."
+        "en": "A **graph** is made of dots, called **vertices**, and lines that join them, called **edges**. The **degree** of a vertex is the number of lines that end at it. A route that uses every line exactly once is called an **Euler path**.",
+        "ar": "يتكون **المخطط** من نقاط تسمّى **رؤوساً** وخطوط تصل بينها تسمّى **أضلاعاً**. و**درجة** الرأس هي عدد الخطوط التي تنتهي عنده. والمسار الذي يستخدم كل خط مرة واحدة تماماً يسمّى **مسار أويلر**.",
+        "es": "Un **grafo** está formado por puntos, llamados **vértices**, y líneas que los unen, llamadas **aristas**. El **grado** de un vértice es el número de líneas que llegan a él. Una ruta que usa cada línea exactamente una vez se llama **camino de Euler**.",
+        "fr": "Un **graphe** est formé de points, appelés **sommets**, et de traits qui les relient, appelés **arêtes**. Le **degré** d’un sommet est le nombre de traits qui y arrivent. Un trajet qui utilise chaque trait exactement une fois s’appelle un **chemin eulérien**."
       }
     },
     {
@@ -213,10 +213,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Each edge has two ends, so it adds 2 to the total degree. Euler's insight: to walk along every edge once, every time you enter a vertex you must leave it, which uses edges in pairs. So a connected graph has such a walk only if at most two vertices (the start and end) have odd degree.",
-        "ar": "لكل ضلع طرفان، لذا يضيف ٢ إلى مجموع الدرجات. وفكرة أويلر: لكي تمشي على كل ضلع مرة واحدة، يجب أن تخرج من كل رأس تدخله، وهذا يستهلك الأضلاع أزواجاً. لذا لا يوجد مثل هذا المسار في مخطط متصل إلا إذا كان عدد الرؤوس ذات الدرجة الفردية اثنين على الأكثر (البداية والنهاية).",
-        "es": "Cada arista tiene dos extremos, así que suma 2 al grado total. La idea de Euler: para recorrer cada arista una vez, cada vez que entras en un vértice debes salir de él, lo que usa las aristas por parejas. Por eso un grafo conexo tiene un recorrido así solo si como máximo dos vértices (el inicio y el final) tienen grado impar.",
-        "fr": "Chaque arête a deux extrémités, elle ajoute donc 2 au degré total. L’idée d’Euler : pour parcourir chaque arête une fois, chaque fois que l’on entre dans un sommet il faut en ressortir, ce qui utilise les arêtes par paires. Un graphe connexe n’admet donc un tel parcours que si au plus deux sommets (le départ et l’arrivée) ont un degré impair."
+        "en": "Imagine walking along the lines. Every time you arrive at a dot you must leave it by a different line, so passing through uses the lines in pairs. That is why a dot in the middle of the route needs an even number of lines. Only the first dot and the last dot may have an odd number. So if more than two dots have an odd number of lines, no such route exists. The degree sum has a simple reason too: every line has two ends, so it is counted twice.",
+        "ar": "تخيّل أنك تمشي على الخطوط. كلما وصلت إلى نقطة وجب أن تخرج منها من خط آخر، فالمرور بالنقطة يستهلك الخطوط زوجاً زوجاً. ولهذا تحتاج كل نقطة في وسط المسار إلى عدد زوجي من الخطوط. ونقطة البداية ونقطة النهاية فقط يمكن أن يكون عندهما عدد فردي. فإذا كان عند أكثر من نقطتين عدد فردي فلا يوجد هذا المسار. ولمجموع الدرجات سبب بسيط أيضاً: لكل خط طرفان، لذلك نعدّه مرتين.",
+        "es": "Imagina que caminas por las líneas. Cada vez que llegas a un punto tienes que salir por otra línea, así que pasar por él gasta las líneas de dos en dos. Por eso un punto en medio de la ruta necesita un número par de líneas. Solo el primero y el último pueden tener un número impar. Si más de dos puntos tienen un número impar de líneas, esa ruta no existe. La suma de los grados también tiene una razón sencilla: cada línea tiene dos extremos y se cuenta dos veces.",
+        "fr": "Imaginez que vous marchez sur les traits. Chaque fois que vous arrivez à un point, vous devez repartir par un autre trait : le passage utilise donc les traits deux par deux. C’est pourquoi un point au milieu du trajet a besoin d’un nombre pair de traits. Seuls le premier et le dernier point peuvent en avoir un nombre impair. Si plus de deux points ont un nombre impair de traits, ce trajet n’existe donc pas. La somme des degrés a aussi une raison simple : chaque trait a deux bouts, il est donc compté deux fois."
       }
     },
     {
@@ -402,22 +402,22 @@
       "t": "summary",
       "items": [
         {
-          "en": "Graphs model anything made of connections.",
-          "ar": "المخططات تنمذج أي شيء مكوّن من روابط.",
-          "es": "Los grafos modelan todo lo que está hecho de conexiones.",
-          "fr": "Les graphes modélisent tout ce qui est fait de liaisons."
+          "en": "A graph can describe anything made of things and the links between them.",
+          "ar": "يمكن للمخطط أن يصف أي شيء مكوّن من أشياء وروابط بينها.",
+          "es": "Un grafo puede describir cualquier cosa formada por elementos y las conexiones entre ellos.",
+          "fr": "Un graphe peut décrire tout ce qui est fait d’éléments et de liens entre eux."
         },
         {
-          "en": "Sum of degrees = twice the number of edges.",
-          "ar": "مجموع الدرجات = ضعف عدد الأضلاع.",
-          "es": "Suma de los grados = el doble del número de aristas.",
-          "fr": "Somme des degrés = deux fois le nombre d’arêtes."
+          "en": "Add up the degrees of all the dots and you get twice the number of lines.",
+          "ar": "اجمع درجات كل النقاط فتحصل على ضعف عدد الخطوط.",
+          "es": "Suma los grados de todos los puntos y obtienes el doble del número de líneas.",
+          "fr": "Additionnez les degrés de tous les points : vous obtenez le double du nombre de traits."
         },
         {
-          "en": "Euler: every-edge-once walks need 0 or 2 odd vertices.",
-          "ar": "أويلر: المرور بكل ضلع مرة واحدة يتطلب ٠ أو ٢ من الرؤوس الفردية.",
-          "es": "Euler: los recorridos que usan cada arista una vez necesitan 0 o 2 vértices impares.",
-          "fr": "Euler : parcourir chaque arête une fois exige 0 ou 2 sommets impairs."
+          "en": "If all the dots are connected, you can walk every line exactly once only when no dot, or exactly two dots, have an odd number of lines.",
+          "ar": "إذا كانت النقاط كلها متصلة فيمكنك المشي على كل خط مرة واحدة تماماً فقط عندما لا توجد أي نقطة عندها عدد فردي من الخطوط، أو توجد نقطتان كذلك.",
+          "es": "Si todos los puntos están conectados, puedes recorrer cada línea exactamente una vez solo cuando ningún punto, o exactamente dos, tienen un número impar de líneas.",
+          "fr": "Si tous les points sont reliés, on peut parcourir chaque trait exactement une fois seulement quand aucun point, ou exactement deux, ont un nombre impair de traits."
         }
       ]
     }

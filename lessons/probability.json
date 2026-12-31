@@ -30,16 +30,16 @@
       "fr": "Calculer des probabilités d’issues équiprobables."
     },
     {
-      "en": "Distinguish probability from observed frequency.",
-      "ar": "التمييز بين الاحتمال والتكرار النسبي المشاهد.",
-      "es": "Distinguir la probabilidad de la frecuencia observada.",
-      "fr": "Distinguer la probabilité de la fréquence observée."
+      "en": "Tell the difference between the chance of something and how often it really happened.",
+      "ar": "التمييز بين احتمال وقوع شيء وعدد المرات التي وقع فيها فعلاً.",
+      "es": "Distinguir entre la probabilidad de algo y las veces que ocurrió de verdad.",
+      "fr": "Faire la différence entre la chance d’un événement et le nombre de fois où il s’est vraiment produit."
     },
     {
-      "en": "Use the complement rule and avoid the gambler's fallacy.",
-      "ar": "استخدام قاعدة الحدث المتمم وتجنّب «مغالطة المقامر».",
-      "es": "Usar la regla del complemento y evitar la falacia del jugador.",
-      "fr": "Utiliser la règle du complémentaire et éviter l’erreur du parieur."
+      "en": "Find the chance that something does **not** happen, and see why a coin has no memory.",
+      "ar": "إيجاد احتمال **ألا** يقع الشيء، وفهم لماذا لا تتذكر القطعة النقدية ما حدث قبل ذلك.",
+      "es": "Hallar la probabilidad de que algo **no** ocurra y ver por qué una moneda no tiene memoria.",
+      "fr": "Trouver la chance qu’une chose **n’**arrive **pas**, et voir pourquoi une pièce n’a pas de mémoire."
     }
   ],
   "blocks": [
@@ -256,10 +256,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Probability describes what happens **in the long run**, not in a few trials. Jacob Bernoulli proved the law of large numbers: as the number of independent trials grows, the relative frequency gets closer and closer to the probability. Closer, though, does not mean equal; the count of heads still varies by chance.",
-        "ar": "الاحتمال يصف ما يحدث **على المدى الطويل** لا في عدد قليل من المحاولات. وقد برهن ياكوب برنولي قانون الأعداد الكبيرة: كلما زاد عدد المحاولات المستقلة اقترب التكرار النسبي من الاحتمال أكثر فأكثر. لكن الاقتراب لا يعني التساوي، فعدد مرات ظهور الصورة يبقى متغيراً بالصدفة.",
-        "es": "La probabilidad describe lo que ocurre **a largo plazo**, no en unos pocos intentos. Jacob Bernoulli demostró la ley de los grandes números: a medida que crece el número de ensayos independientes, la frecuencia relativa se acerca cada vez más a la probabilidad. Pero acercarse no es ser igual; el recuento de caras sigue variando por azar.",
-        "fr": "La probabilité décrit ce qui se passe **à long terme**, et non sur quelques essais. Jacques Bernoulli a démontré la loi des grands nombres : quand le nombre d’essais indépendants augmente, la fréquence relative se rapproche de plus en plus de la probabilité. Se rapprocher ne veut pourtant pas dire être égal ; le nombre de faces varie toujours au hasard."
+        "en": "A probability tells you what to expect **in the long run**, not in a few tries. In 10 throws you may easily get 7 heads. In 10 000 throws the share of heads will almost surely be very close to one half. The more often you repeat, the closer the share usually gets to the probability. This is called the law of large numbers. \"Close\" does not mean \"equal\": the exact number of heads still changes by chance.",
+        "ar": "الاحتمال يخبرك بما تتوقعه **على المدى الطويل**، لا في بضع محاولات. في ١٠ رميات قد تحصل بسهولة على ٧ صور. وفي ١٠٠٠٠ رمية تكون نسبة الصور في الغالب قريبة جداً من النصف. وكلما كررت أكثر اقتربت النسبة عادةً من الاحتمال. وهذا اسمه قانون الأعداد الكبيرة. لكن «قريبة» لا تعني «مساوية»، فعدد الصور بالضبط يبقى متغيراً بالصدفة.",
+        "es": "Una probabilidad dice qué esperar **a la larga**, no en unos pocos intentos. En 10 lanzamientos es fácil sacar 7 caras. En 10 000 lanzamientos, la proporción de caras estará casi seguro muy cerca de la mitad. Cuanto más repites, más suele acercarse la proporción a la probabilidad. Esto se llama ley de los grandes números. «Cerca» no significa «igual»: el número exacto de caras sigue cambiando por azar.",
+        "fr": "Une probabilité dit à quoi s’attendre **à la longue**, pas en quelques essais. En 10 lancers, on peut facilement avoir 7 fois face. En 10 000 lancers, la part de faces sera presque sûrement très proche de la moitié. Plus on répète, plus cette part se rapproche en général de la probabilité. C’est la loi des grands nombres. « Proche » ne veut pas dire « égal » : le nombre exact de faces change encore au hasard."
       }
     },
     {
@@ -313,10 +313,10 @@
     {
       "t": "def",
       "text": {
-        "en": "Two events are **independent** if knowing that one occurred leaves the probability of the other unchanged. A **conditional probability** is the chance of an event after we learn that a given condition holds.",
-        "ar": "حدثان **مستقلان** إذا بقي احتمال أحدهما كما هو عند معرفة أن الآخر وقع. و**الاحتمال الشرطي** هو احتمال وقوع حدث بعد أن نعرف أن شرطاً معيّناً تحقّق.",
-        "es": "Dos sucesos son **independientes** si saber que uno ocurrió no cambia la probabilidad del otro. Una **probabilidad condicional** es la probabilidad de un suceso cuando ya sabemos que se cumple cierta condición.",
-        "fr": "Deux événements sont **indépendants** si savoir que l’un s’est produit ne change pas la probabilité de l’autre. Une **probabilité conditionnelle** est la probabilité d’un événement une fois que l’on sait qu’une condition donnée est vérifiée."
+        "en": "Two events are **independent** when one does not change the chance of the other. For example, today's coin throw does not affect tomorrow's. A **conditional probability** is the chance of something after you have learned a fact that may change it, for example the chance of rain when you already see dark clouds.",
+        "ar": "يكون الحدثان **مستقلين** عندما لا يغيّر أحدهما احتمال الآخر. مثلاً، رمية القطعة النقدية اليوم لا تؤثر في رمية الغد. و**الاحتمال الشرطي** هو احتمال وقوع شيء بعد أن عرفت معلومة قد تغيّره، مثل احتمال المطر عندما ترى غيوماً داكنة.",
+        "es": "Dos sucesos son **independientes** cuando uno no cambia la probabilidad del otro. Por ejemplo, lanzar una moneda hoy no afecta al lanzamiento de mañana. Una **probabilidad condicional** es la probabilidad de algo cuando ya sabes un dato que puede cambiarla, por ejemplo la de que llueva si ya ves nubes oscuras.",
+        "fr": "Deux événements sont **indépendants** quand l’un ne change pas la chance de l’autre. Par exemple, lancer une pièce aujourd’hui n’a aucun effet sur le lancer de demain. Une **probabilité conditionnelle** est la chance d’une chose quand on connaît déjà un fait qui peut la changer, par exemple la chance de pluie quand on voit des nuages sombres."
       }
     },
     {
@@ -701,10 +701,10 @@
           "fr": "La fréquence relative se rapproche de la probabilité à long terme, mais lui est rarement exactement égale."
         },
         {
-          "en": "$P(\\text{not } A) = 1 − P(A)$; independent events have no memory.",
-          "ar": "احتمال الحدث المتمم $= 1 − P(A)$، والأحداث المستقلة لا ذاكرة لها.",
-          "es": "$P(\\text{no } A) = 1 − P(A)$; los sucesos independientes no tienen memoria.",
-          "fr": "$P(\\text{non } A) = 1 − P(A)$ ; les événements indépendants n’ont pas de mémoire."
+          "en": "The chance that $A$ does not happen is $1 − P(A)$. When events are independent, the past does not change the next result.",
+          "ar": "احتمال ألا يقع $A$ هو $1 − P(A)$. وعندما تكون الأحداث مستقلة فإن ما مضى لا يغيّر النتيجة التالية.",
+          "es": "La probabilidad de que $A$ no ocurra es $1 − P(A)$. Si los sucesos son independientes, el pasado no cambia el próximo resultado.",
+          "fr": "La chance que $A$ n’arrive pas est $1 − P(A)$. Quand les événements sont indépendants, le passé ne change pas le résultat suivant."
         }
       ]
     }

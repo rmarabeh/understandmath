@@ -237,10 +237,10 @@
     {
       "t": "def",
       "text": {
-        "en": "An **identity** is an equality that is true for every value of its letters, such as $2(x + 3) = 2x + 6$. An **equation** like $2x + 6 = 10$ is true only for particular values.",
-        "ar": "**المتطابقة** مساواة صحيحة لكل قيم رموزها، مثل $2(x + 3) = 2x + 6$. أما **المعادلة** مثل $2x + 6 = 10$ فصحيحة لقيم معينة فقط.",
-        "es": "Una **identidad** es una igualdad cierta para todos los valores de sus letras, como $2(x + 3) = 2x + 6$. Una **ecuación** como $2x + 6 = 10$ solo es cierta para algunos valores.",
-        "fr": "Une **identité** est une égalité vraie pour toutes les valeurs de ses lettres, comme $2(x + 3) = 2x + 6$. Une **équation** comme $2x + 6 = 10$ n’est vraie que pour certaines valeurs."
+        "en": "An **identity** is true whatever number you put in: $2(x + 3) = 2x + 6$ works for every $x$. An **equation** such as $2x + 6 = 10$ is true only for some numbers, here only for $x = 2$.",
+        "ar": "**المتطابقة** صحيحة أيّاً كان العدد الذي تضعه: $2(x + 3) = 2x + 6$ تصح لكل $x$. أما **المعادلة** مثل $2x + 6 = 10$ فتصح لبعض الأعداد فقط، وهنا لا تصح إلا عندما $x = 2$.",
+        "es": "Una **identidad** se cumple pongas el número que pongas: $2(x + 3) = 2x + 6$ vale para todo $x$. Una **ecuación** como $2x + 6 = 10$ se cumple solo para algunos números, aquí solo para $x = 2$.",
+        "fr": "Une **identité** est vraie quel que soit le nombre choisi : $2(x + 3) = 2x + 6$ marche pour tout $x$. Une **équation** comme $2x + 6 = 10$ n’est vraie que pour certains nombres, ici seulement pour $x = 2$."
       }
     },
     {
@@ -250,10 +250,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Draw a square of side $a + b$. It splits into a square $a^2$, a square $b^2$ and **two** rectangles $ab$. The two rectangles are why $(a + b)^2$ has the extra $2ab$. Algebraically, the distributive law gives $(a + b)(a + b) = a^2 + ab + ba + b^2$.",
-        "ar": "ارسم مربعاً طول ضلعه $a + b$. ينقسم إلى مربع $a^2$ ومربع $b^2$ و**مستطيلين** مساحة كل منهما $ab$. وهذان المستطيلان هما سبب وجود الحد الإضافي $2ab$. وجبرياً تعطي خاصية التوزيع $(a + b)(a + b) = a^2 + ab + ba + b^2$.",
-        "es": "Dibuja un cuadrado de lado $a + b$. Se divide en un cuadrado $a^2$, un cuadrado $b^2$ y **dos** rectángulos $ab$. Por esos dos rectángulos $(a + b)^2$ tiene el $2ab$ adicional. En álgebra, la propiedad distributiva da $(a + b)(a + b) = a^2 + ab + ba + b^2$.",
-        "fr": "Dessinez un carré de côté $a + b$. Il se partage en un carré $a^2$, un carré $b^2$ et **deux** rectangles $ab$. C’est à cause de ces deux rectangles que $(a + b)^2$ contient le terme supplémentaire $2ab$. Algébriquement, la distributivité donne $(a + b)(a + b) = a^2 + ab + ba + b^2$."
+        "en": "Draw a square with side $a + b$ and cut it where $a$ ends and $b$ begins, both ways. You get four pieces: a square $a^2$, a square $b^2$ and **two** rectangles, each with area $ab$. People often forget the two rectangles, but they are why we need the extra $2ab$. Multiplying each part by each part says the same: $(a + b)(a + b) = a^2 + ab + ba + b^2$.",
+        "ar": "ارسم مربعاً طول ضلعه $a + b$ وقُصّه في الاتجاهين حيث ينتهي $a$ ويبدأ $b$. تحصل على أربع قطع: مربع $a^2$ ومربع $b^2$ و**مستطيلين** مساحة كل منهما $ab$. وكثيراً ما ينسى الناس المستطيلين، لكنهما سبب وجود $2ab$. وإذا ضربت كل جزء في كل جزء حصلت على الشيء نفسه: $(a + b)(a + b) = a^2 + ab + ba + b^2$.",
+        "es": "Dibuja un cuadrado de lado $a + b$ y córtalo en las dos direcciones donde termina $a$ y empieza $b$. Salen cuatro piezas: un cuadrado $a^2$, un cuadrado $b^2$ y **dos** rectángulos de área $ab$ cada uno. Mucha gente olvida los dos rectángulos, pero por ellos hace falta el $2ab$. Multiplicar cada parte por cada parte dice lo mismo: $(a + b)(a + b) = a^2 + ab + ba + b^2$.",
+        "fr": "Dessinez un carré de côté $a + b$ et coupez-le dans les deux sens, là où $a$ finit et où $b$ commence. Vous obtenez quatre morceaux : un carré $a^2$, un carré $b^2$ et **deux** rectangles d’aire $ab$ chacun. On oublie souvent les deux rectangles, mais c’est à cause d’eux qu’il faut ajouter $2ab$. Multiplier chaque partie par chaque partie dit la même chose : $(a + b)(a + b) = a^2 + ab + ba + b^2$."
       }
     },
     {
@@ -625,10 +625,10 @@
     }
   ],
   "definition": {
-    "en": "An expression combines numbers, letters and operations, such as $3x+2$. An identity is an equality that is true for every value of the letter for which both sides make sense.",
-    "ar": "التعبير الجبري يجمع أعداداً ورموزاً وعمليات، مثل $3x+2$. أما المتطابقة فهي مساواة تبقى صحيحة لكل قيمة للرمز يكون الطرفان معرّفين عندها.",
-    "es": "Una expresión combina números, letras y operaciones, como $3x+2$. Una identidad es una igualdad que se cumple para todo valor de la letra en el que ambos lados tienen sentido.",
-    "fr": "Une expression combine des nombres, des lettres et des opérations, comme $3x+2$. Une identité est une égalité vraie pour toute valeur de la lettre où les deux membres ont un sens."
+    "en": "An algebraic expression is like a recipe with a letter in it, such as $3x+2$: choose a number for $x$ and it gives you a result. An identity says that two recipes always give the same result, whatever number you choose, as long as both sides have a value.",
+    "ar": "التعبير الجبري مثل وصفة فيها حرف، مثل $3x+2$: اختر عدداً مكان $x$ فيعطيك ناتجاً. والمتطابقة تقول إن وصفتين تعطيان الناتج نفسه دائماً، أيّاً كان العدد الذي تختاره، ما دام للطرفين قيمة عنده.",
+    "es": "Una expresión algebraica es como una receta con una letra, por ejemplo $3x+2$: elige un número para $x$ y te da un resultado. Una identidad dice que dos recetas dan siempre el mismo resultado, elijas el número que elijas, siempre que ambos lados tengan valor.",
+    "fr": "Une expression algébrique est comme une recette avec une lettre, par exemple $3x+2$ : choisissez un nombre pour $x$ et elle donne un résultat. Une identité dit que deux recettes donnent toujours le même résultat, quel que soit le nombre choisi, tant que les deux côtés ont une valeur."
   },
   "definitionNote": {
     "en": "Put any number in place of $x$ in the lower box. The two sides always give the same result. The drawing tries 1 and 5.",

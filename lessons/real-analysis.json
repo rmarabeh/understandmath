@@ -23,22 +23,22 @@
   },
   "objectives": [
     {
-      "en": "Understand convergence of sequences and series.",
-      "ar": "فهم تقارب المتتاليات والمتسلسلات.",
-      "es": "Entender la convergencia de sucesiones y series.",
-      "fr": "Comprendre la convergence des suites et des séries."
+      "en": "Know when an endless list or an endless sum settles at a number.",
+      "ar": "معرفة متى تستقر قائمة أعداد لا تنتهي أو مجموع لا ينتهي عند عدد معيّن.",
+      "es": "Saber cuándo una lista o una suma sin fin se estabiliza en un número.",
+      "fr": "Savoir quand une liste ou une somme sans fin se stabilise à un nombre."
     },
     {
-      "en": "Read the ε (epsilon) idea behind limits.",
-      "ar": "فهم فكرة إبسيلون (ε) وراء النهايات.",
-      "es": "Leer la idea de ε (épsilon) que hay detrás de los límites.",
-      "fr": "Lire l’idée de ε (epsilon) derrière les limites."
+      "en": "Understand ε (epsilon): how close we ask the numbers to be.",
+      "ar": "فهم معنى ε (إبسيلون): مقدار القرب الذي نطلبه من الأعداد.",
+      "es": "Entender ε (épsilon): lo cerca que pedimos que estén los números.",
+      "fr": "Comprendre ε (epsilon) : la proximité que l’on exige des nombres."
     },
     {
-      "en": "Appreciate the completeness of the real numbers.",
-      "ar": "إدراك خاصية الاكتمال في الأعداد الحقيقية.",
-      "es": "Apreciar la completitud de los números reales.",
-      "fr": "Apprécier la complétude des nombres réels."
+      "en": "See that the real numbers leave no gaps on the number line.",
+      "ar": "إدراك أن الأعداد الحقيقية تملأ خط الأعداد دون فراغات.",
+      "es": "Ver que los números reales no dejan huecos en la recta numérica.",
+      "fr": "Voir que les nombres réels ne laissent aucun trou sur la droite numérique."
     }
   ],
   "blocks": [
@@ -130,10 +130,10 @@
     {
       "t": "p",
       "text": {
-        "en": "Infinitely many pieces can add up to a finite amount. Making \"gets as close as you like\" precise is the job of **real analysis**. It answers questions like whether 0.999… equals 1 (it does) and when an infinite sum has a value at all.",
-        "ar": "يمكن لعدد لا نهائي من الأجزاء أن يكون مجموعها مقداراً منتهياً. وجعل عبارة «يقترب بالقدر الذي تريده» دقيقة هو مهمة **التحليل الحقيقي**. فهو يجيب عن أسئلة مثل: هل ٠٫٩٩٩… يساوي ١ (نعم)، ومتى يكون لمجموع لا نهائي قيمة أصلاً.",
-        "es": "Infinitos trozos pueden sumar una cantidad finita. Precisar «se acerca tanto como quieras» es la tarea del **análisis real**. Responde preguntas como si 0.999… es igual a 1 (lo es) y cuándo una suma infinita tiene valor.",
-        "fr": "Une infinité de morceaux peut donner un total fini. Rendre précis « s’approche autant que l’on veut » est le travail de l’**analyse réelle**. Elle répond à des questions comme : 0.999… est-il égal à 1 (oui), et quand une somme infinie a-t-elle une valeur ?"
+        "en": "The answer is no. All the steps together cover only the 1 m to the wall: $[[1|2]]+[[1|4]]+[[1|8]]+⋯$ gets as close to 1 as we like and never passes it. So a sum with endlessly many parts can still be an ordinary number. **Real analysis** tells us exactly when this happens. It also answers a famous question: is 0.999… equal to 1? Yes, it is.",
+        "ar": "الجواب لا. كل الخطوات معاً لا تقطع إلا المتر الذي يفصلك عن الجدار: $[[1|2]]+[[1|4]]+[[1|8]]+⋯$ يقترب من ١ بالقدر الذي نريده ولا يتجاوزه أبداً. إذن يمكن أن نجمع أجزاء لا تنتهي ويكون المجموع عدداً عادياً. و**التحليل الحقيقي** يخبرنا متى يحدث ذلك بالضبط. ويجيب أيضاً عن سؤال مشهور: هل ٠٫٩٩٩… يساوي ١؟ نعم، يساويه.",
+        "es": "La respuesta es no. Todos los pasos juntos recorren solo el metro que te separa de la pared: $[[1|2]]+[[1|4]]+[[1|8]]+⋯$ se acerca a 1 tanto como queramos y nunca lo supera. Así, una suma con infinitas partes puede ser un número normal. El **análisis real** nos dice exactamente cuándo ocurre esto. También responde a una pregunta famosa: ¿0.999… es igual a 1? Sí, lo es.",
+        "fr": "La réponse est non. Tous les pas réunis ne couvrent que le mètre qui vous sépare du mur : $[[1|2]]+[[1|4]]+[[1|8]]+⋯$ s’approche de 1 autant qu’on veut sans jamais le dépasser. Une somme d’une infinité de parties peut donc être un nombre ordinaire. L’**analyse réelle** nous dit exactement quand cela arrive. Elle répond aussi à une question célèbre : 0.999… est-il égal à 1 ? Oui."
       }
     },
     {
@@ -148,19 +148,19 @@
     {
       "t": "p",
       "text": {
-        "en": "Calculus works brilliantly, but its early versions relied on vague ideas like \"infinitely small\". Real analysis rebuilds calculus on exact definitions, so that we can answer questions like whether an infinite sum has a value and be certain of the answer.",
-        "ar": "يعمل حساب التفاضل والتكامل ببراعة، لكن صوره الأولى اعتمدت على أفكار غامضة مثل «الصغير لا نهائياً». والتحليل الحقيقي يعيد بناءه على تعريفات دقيقة، لنتمكن من الإجابة عن أسئلة مثل: هل لمجموع لا نهائي قيمة؟ ونكون واثقين من الإجابة.",
-        "es": "El cálculo funciona de maravilla, pero sus primeras versiones se apoyaban en ideas vagas como «infinitamente pequeño». El análisis real reconstruye el cálculo sobre definiciones exactas, para poder responder preguntas como si una suma infinita tiene valor y estar seguros de la respuesta.",
-        "fr": "Le calcul différentiel et intégral marche à merveille, mais ses premières versions s’appuyaient sur des idées vagues comme « infiniment petit ». L’analyse réelle le reconstruit sur des définitions exactes, pour que l’on puisse répondre avec certitude à des questions comme : cette somme infinie a-t-elle une valeur ?"
+        "en": "Calculus was used with great success for more than a hundred years while its basic ideas were still unclear. People spoke of \"infinitely small\" amounts, but nobody could say exactly what that meant, and sometimes this led to wrong answers. Real analysis gives each idea a clear definition, so we know which steps are safe.",
+        "ar": "استُخدم حساب التفاضل والتكامل بنجاح كبير أكثر من مئة عام وأفكاره الأساسية ما زالت غير واضحة. كان الناس يتحدثون عن مقادير «صغيرة بلا نهاية»، ولم يستطع أحد أن يقول ما معنى ذلك بالضبط، فأدى ذلك أحياناً إلى أجوبة خاطئة. والتحليل الحقيقي يعطي كل فكرة تعريفاً واضحاً، فنعرف أي الخطوات صحيحة.",
+        "es": "El cálculo se usó con gran éxito durante más de cien años mientras sus ideas básicas seguían sin estar claras. Se hablaba de cantidades «infinitamente pequeñas», pero nadie sabía decir exactamente qué significaba, y a veces eso llevaba a respuestas falsas. El análisis real da a cada idea una definición clara, y así sabemos qué pasos son seguros.",
+        "fr": "Le calcul infinitésimal a été utilisé avec grand succès pendant plus de cent ans alors que ses idées de base restaient floues. On parlait de quantités « infiniment petites » sans pouvoir dire exactement ce que cela signifiait, et cela menait parfois à des réponses fausses. L’analyse réelle donne à chaque idée une définition claire : on sait alors quels pas sont sûrs."
       }
     },
     {
       "t": "def",
       "text": {
-        "en": "A sequence $a_n$ **converges** to $L$ if, for every tolerance $ε > 0$, all terms from some point on are within $ε$ of $L$. An infinite series converges if its partial sums converge.",
-        "ar": "**تتقارب** المتتالية $a_n$ إلى $L$ إذا كانت، لكل هامش تسامح $ε > 0$، جميع الحدود ابتداءً من موضع ما تبعد عن $L$ أقل من $ε$. وتتقارب المتسلسلة اللانهائية إذا تقاربت مجاميعها الجزئية.",
-        "es": "Una sucesión $a_n$ **converge** a $L$ si, para toda tolerancia $ε > 0$, todos los términos a partir de cierto punto están a menos de $ε$ de $L$. Una serie infinita converge si convergen sus sumas parciales.",
-        "fr": "Une suite $a_n$ **converge** vers $L$ si, pour toute tolérance $ε > 0$, tous les termes à partir d’un certain rang sont à moins de $ε$ de $L$. Une série infinie converge si ses sommes partielles convergent."
+        "en": "A **sequence** is an endless list of numbers $a_1, a_2, a_3, …$ We say it **converges** to $L$ when this is true: choose any small distance $ε$ greater than zero, and from some place in the list on, all the numbers are closer to $L$ than $ε$. For an endless sum, look at the totals after 1 term, 2 terms, 3 terms and so on. If these totals converge to a number, that number is the sum.",
+        "ar": "**المتتالية** قائمة أعداد لا تنتهي: $a_1, a_2, a_3, …$ ونقول إنها **تتقارب** إلى $L$ عندما يتحقق ما يلي: نختار أي مسافة صغيرة $ε$ أكبر من الصفر، فنجد أن كل الأعداد بعد موضع معيّن في القائمة تبعد عن $L$ أقل من $ε$. أما المجموع الذي لا ينتهي فننظر إلى ناتجه بعد حد واحد، ثم بعد حدين، ثم بعد ثلاثة، وهكذا. فإذا تقاربت هذه النواتج إلى عدد، فذلك العدد هو المجموع.",
+        "es": "Una **sucesión** es una lista sin fin de números $a_1, a_2, a_3, …$ Decimos que **converge** a $L$ cuando ocurre esto: eliges cualquier distancia pequeña $ε$ mayor que cero y, a partir de cierto lugar de la lista, todos los números están a menos de $ε$ de $L$. En una suma sin fin, mira los totales tras 1 término, 2 términos, 3 términos, etc. Si esos totales convergen a un número, ese número es la suma.",
+        "fr": "Une **suite** est une liste sans fin de nombres $a_1, a_2, a_3, …$ On dit qu’elle **converge** vers $L$ quand ceci est vrai : on choisit une petite distance $ε$ plus grande que zéro et, à partir d’un certain endroit de la liste, tous les nombres sont à moins de $ε$ de $L$. Pour une somme sans fin, regardez les totaux après 1 terme, 2 termes, 3 termes, etc. Si ces totaux convergent vers un nombre, ce nombre est la somme."
       }
     },
     {
@@ -326,10 +326,10 @@
     {
       "t": "why",
       "text": {
-        "en": "The ε definition turns \"gets close\" into a challenge-and-response game: you name any tolerance, however small, and I must show the sequence eventually stays within it. For 0.999…, the partial sums are $1 − 10^{−n}$, which beat any tolerance. There is no gap between 0.999… and 1, so they are the same number.",
-        "ar": "تعريف إبسيلون يحوّل عبارة «يقترب» إلى لعبة تحدٍّ واستجابة: تختار أنت أي هامش تسامح مهما صغر، وعليّ أن أبيّن أن المتتالية تبقى ضمنه في النهاية. وفي ٠٫٩٩٩… تكون المجاميع الجزئية $1 − 10^{−n}$، وهي تتغلب على أي هامش. لا فجوة بين ٠٫٩٩٩… و١، فهما العدد نفسه.",
-        "es": "La definición con ε convierte «se acerca» en un juego de reto y respuesta: tú nombras cualquier tolerancia, por pequeña que sea, y yo debo mostrar que la sucesión acaba quedándose dentro de ella. Para 0.999…, las sumas parciales son $1 − 10^{−n}$, que superan cualquier tolerancia. No hay ningún hueco entre 0.999… y 1, así que son el mismo número.",
-        "fr": "La définition avec ε transforme « s’approche » en un jeu de défi et de réponse : vous choisissez une tolérance, aussi petite soit-elle, et je dois montrer que la suite finit par y rester. Pour 0.999…, les sommes partielles sont $1 − 10^{−n}$, qui battent n’importe quelle tolérance. Il n’y a aucun écart entre 0.999… et 1 : c’est donc le même nombre."
+        "en": "Think of it as a game. You say how close you want to be, for example within one thousandth of 1. I must find a place in the list after which every number is that close. For 0.9, 0.99, 0.999, … I can always win: the distances to 1 are 0.1, 0.01, 0.001, and they become smaller than any distance you name. So there is no room between 0.999… and 1. They are two ways to write the same number.",
+        "ar": "فكّر فيها كأنها لعبة. أنت تقول كم تريد أن نقترب، مثلاً أقل من جزء من ألف من العدد ١. وعليّ أن أجد موضعاً في القائمة تكون كل الأعداد بعده بهذا القرب. وفي القائمة ٠٫٩ ثم ٠٫٩٩ ثم ٠٫٩٩٩ … أفوز دائماً، لأن المسافات إلى ١ هي ٠٫١ ثم ٠٫٠١ ثم ٠٫٠٠١، وتصبح أصغر من أي مسافة تختارها. إذن لا يوجد أي فراغ بين ٠٫٩٩٩… و١، فهما طريقتان لكتابة العدد نفسه.",
+        "es": "Piénsalo como un juego. Tú dices a qué distancia quieres estar, por ejemplo a menos de una milésima de 1. Yo debo encontrar un lugar de la lista a partir del cual todos los números estén así de cerca. Con 0.9, 0.99, 0.999, … siempre puedo ganar: las distancias a 1 son 0.1, 0.01, 0.001, y se hacen menores que cualquier distancia que digas. Así que no hay hueco entre 0.999… y 1. Son dos maneras de escribir el mismo número.",
+        "fr": "Voyez cela comme un jeu. Vous dites à quelle distance vous voulez être, par exemple à moins d’un millième de 1. Je dois trouver un endroit de la liste après lequel tous les nombres sont aussi proches. Avec 0.9, 0.99, 0.999, … je gagne toujours : les distances à 1 sont 0.1, 0.01, 0.001, et elles deviennent plus petites que toute distance que vous choisissez. Il n’y a donc aucun espace entre 0.999… et 1. Ce sont deux écritures du même nombre."
       }
     },
     {
@@ -422,10 +422,10 @@
             "fr": "Probabilités"
           },
           "text": {
-            "en": "Choose any point on a stick. The chance of one exact point is 0, yet some point is chosen. Analysis explains how both can be true.",
-            "ar": "اختر نقطة عشوائية على عصا. احتمال أي نقطة بعينها صفر، ومع ذلك تُختار نقطة. التحليل يفسّر كيف يصح الأمران.",
-            "es": "Elige un punto al azar en una vara. La probabilidad de un punto exacto es 0 y, aun así, se elige alguno. El análisis explica cómo ambas cosas son ciertas.",
-            "fr": "Choisissez au hasard un point sur un bâton. La probabilité d’un point précis est 0, et pourtant un point est choisi. L’analyse explique comment les deux sont vrais."
+            "en": "Choose a point on a stick completely at random. The chance of hitting exactly one given point is zero, yet some point is chosen every time. Analysis explains how both can be true.",
+            "ar": "اختر نقطة على عصا بشكل عشوائي تماماً. احتمال أن تصيب نقطة حدّدتها مسبقاً هو صفر، ومع ذلك تُختار نقطة ما في كل مرة. التحليل يفسّر كيف يصح الأمران معاً.",
+            "es": "Elige un punto de un palo completamente al azar. La probabilidad de acertar un punto fijado de antemano es cero, y sin embargo cada vez sale algún punto. El análisis explica cómo pueden ser ciertas las dos cosas.",
+            "fr": "Choisissez un point d’un bâton complètement au hasard. La chance de tomber sur un point fixé à l’avance est nulle, et pourtant un point est choisi à chaque fois. L’analyse explique comment les deux peuvent être vrais."
           }
         }
       ]
@@ -439,23 +439,6 @@
         "es": "Cauchy (década de 1820) y Weierstrass (década de 1860) dieron una base rigurosa a los límites, y Dedekind (1872) y Cantor construyeron con precisión los números reales. Nicole Oresme demostró la divergencia de la serie armónica en el siglo XIV.",
         "fr": "Cauchy (années 1820) et Weierstrass (années 1860) donnèrent des bases rigoureuses aux limites, et Dedekind (1872) et Cantor construisirent les nombres réels de façon précise. La divergence de la série harmonique fut démontrée par Nicole Oresme au XIVe siècle."
       }
-    },
-    {
-      "t": "proof",
-      "title": {
-        "en": "A bounded increasing sequence converges",
-        "ar": "متتالية متزايدة ومحدودة تتقارب",
-        "es": "Una sucesión creciente y acotada converge",
-        "fr": "Une suite croissante majorée converge"
-      },
-      "steps": [
-        {
-          "en": "Let L be the least upper bound of the terms. For $ε>0$, some term must exceed $L−ε$. All later terms stay above that term by monotonicity and at most L by the upper bound. This proves convergence.",
-          "ar": "ليكن L أصغر حد علوي للحدود. لكل $ε>0$ يوجد حد يفوق $L−ε$. تبقى جميع الحدود اللاحقة فوقه بسبب التزايد، ولا تتجاوز L بسبب الحد العلوي. هذا يثبت التقارب.",
-          "es": "Sea L el supremo (la menor cota superior) de los términos. Para $ε>0$, algún término debe superar $L−ε$. Todos los términos posteriores quedan por encima de ese término por la monotonía y son como máximo L por la cota superior. Esto demuestra la convergencia.",
-          "fr": "Soit L le plus petit majorant des termes. Pour $ε>0$, un terme dépasse forcément $L−ε$. Tous les termes suivants restent au-dessus de ce terme, car la suite est croissante, et ne dépassent pas L, qui est un majorant. Cela prouve la convergence."
-        }
-      ]
     },
     {
       "t": "example",
@@ -493,10 +476,10 @@
     {
       "t": "p",
       "text": {
-        "en": "Try to put a real number strictly between $0.999…$ and $1$. Before answering, inspect the gap for finite decimals 0.9, 0.99, and so on.",
-        "ar": "حاول وضع عدد حقيقي بين $0.999…$ و$1$ تماماً. قبل الإجابة، افحص الفجوة للأعداد العشرية المنتهية مثل ٠٫٩ و٠٫٩٩ وهكذا.",
-        "es": "Intenta poner un número real estrictamente entre $0.999…$ y $1$. Antes de responder, examina la diferencia para los decimales finitos 0.9, 0.99, etc.",
-        "fr": "Essayez de placer un nombre réel strictement entre $0.999…$ et $1$. Avant de répondre, examinez l’écart pour les décimaux finis 0.9, 0.99, etc."
+        "en": "Try to find a number between $0.999…$ and $1$. First look at how far 0.9 is from 1, then 0.99, then 0.999. What happens to the distance?",
+        "ar": "حاول أن تجد عدداً بين $0.999…$ و$1$. انظر أولاً كم يبعد ٠٫٩ عن ١، ثم ٠٫٩٩، ثم ٠٫٩٩٩. ماذا يحدث للمسافة؟",
+        "es": "Intenta encontrar un número entre $0.999…$ y $1$. Mira primero a qué distancia de 1 está 0.9, luego 0.99 y luego 0.999. ¿Qué pasa con la distancia?",
+        "fr": "Essayez de trouver un nombre entre $0.999…$ et $1$. Regardez d’abord la distance de 0.9 à 1, puis celle de 0.99, puis celle de 0.999. Que devient cette distance ?"
       }
     },
     {
@@ -506,10 +489,10 @@
     {
       "t": "why",
       "text": {
-        "en": "After $n$ digits the gap is $10^{−n}$. This tends to zero, so the infinite decimal, defined as the limit of the finite decimals, equals 1.",
-        "ar": "بعد $n$ من الأرقام تكون الفجوة $10^{−n}$. تقترب من الصفر، لذا فإن العدد العشري غير المنتهي، المعرَّف بنهاية الأعداد المنتهية، يساوي ١.",
-        "es": "Con $n$ cifras, la diferencia es $10^{−n}$. Tiende a cero, así que el decimal infinito, definido como el límite de los decimales finitos, es igual a 1.",
-        "fr": "Après $n$ chiffres, l’écart est $10^{−n}$. Il tend vers zéro ; le développement décimal illimité, défini comme la limite des décimaux finis, vaut donc 1."
+        "en": "With one 9 the distance to 1 is 0.1, with two 9s it is 0.01, and with each new 9 it is ten times smaller. It gets as close to zero as we like. In 0.999… the 9s never stop, so no distance is left, and the number equals 1.",
+        "ar": "مع رقم ٩ واحد تكون المسافة إلى ١ هي ٠٫١، ومع رقمين تكون ٠٫٠١، ومع كل ٩ جديدة تصبح المسافة عُشر ما كانت. فهي تقترب من الصفر بالقدر الذي نريده. وفي ٠٫٩٩٩… لا تتوقف التسعات أبداً، فلا تبقى أي مسافة، ويكون العدد مساوياً لـ ١.",
+        "es": "Con un 9 la distancia a 1 es 0.1, con dos es 0.01 y con cada nuevo 9 es diez veces menor. Se acerca a cero tanto como queramos. En 0.999… los nueves no acaban nunca, así que no queda ninguna distancia y el número es igual a 1.",
+        "fr": "Avec un 9, la distance à 1 est 0.1 ; avec deux, 0.01 ; et chaque nouveau 9 la rend dix fois plus petite. Elle s’approche de zéro autant qu’on veut. Dans 0.999…, les 9 ne s’arrêtent jamais : il ne reste aucune distance, et le nombre est égal à 1."
       }
     },
     {
@@ -626,10 +609,10 @@
       "t": "summary",
       "items": [
         {
-          "en": "Analysis makes limits precise with ε.",
-          "ar": "التحليل يجعل النهايات دقيقة باستخدام ε.",
-          "es": "El análisis precisa los límites con ε.",
-          "fr": "L’analyse rend les limites précises grâce à ε."
+          "en": "Analysis gives an exact meaning to \"gets closer and closer\", using a small distance ε that we may choose freely.",
+          "ar": "التحليل يعطي عبارة «يقترب أكثر فأكثر» معنى دقيقاً باستخدام مسافة صغيرة ε نختارها كما نشاء.",
+          "es": "El análisis da un significado exacto a «se acerca cada vez más» usando una distancia pequeña ε que elegimos libremente.",
+          "fr": "L’analyse donne un sens exact à « se rapproche de plus en plus » grâce à une petite distance ε que l’on choisit librement."
         },
         {
           "en": "0.999… = 1 exactly.",
@@ -638,10 +621,10 @@
           "fr": "0.999… = 1 exactement."
         },
         {
-          "en": "Terms → 0 does not guarantee a finite sum.",
-          "ar": "اقتراب الحدود من الصفر لا يضمن مجموعاً منتهياً.",
-          "es": "Que los términos → 0 no garantiza una suma finita.",
-          "fr": "Des termes qui tendent vers 0 ne garantissent pas une somme finie."
+          "en": "In an endless sum, the terms may shrink to zero and the total can still grow without end.",
+          "ar": "في المجموع الذي لا ينتهي قد تصغر الحدود حتى تقترب من الصفر، ومع ذلك يكبر المجموع بلا نهاية.",
+          "es": "En una suma sin fin, los términos pueden acercarse a cero y el total seguir creciendo sin fin.",
+          "fr": "Dans une somme sans fin, les termes peuvent se rapprocher de zéro alors que le total grandit sans limite."
         }
       ]
     }
@@ -679,15 +662,15 @@
     }
   ],
   "definition": {
-    "en": "Real analysis studies the real numbers. It gives exact meanings to ideas such as “gets closer and closer”, a limit, and a graph with no breaks.",
-    "ar": "التحليل الحقيقي يدرس الأعداد الحقيقية. ويعطي معنى دقيقاً لأفكار مثل «يقترب أكثر فأكثر» والنهاية والرسم الذي لا ينقطع.",
-    "es": "El análisis real estudia los números reales. Da un significado exacto a ideas como «se acerca cada vez más», el límite o una gráfica sin cortes.",
-    "fr": "L’analyse réelle étudie les nombres réels. Elle donne un sens précis à des idées comme « s’approcher de plus en plus », la limite ou un graphique sans coupure."
+    "en": "In everyday language we say \"it gets closer and closer to 1\". But how close is close enough, and does it really arrive? **Real analysis** is the part of mathematics that gives such phrases an exact meaning, so that we can be sure of the answer.",
+    "ar": "في الكلام اليومي نقول «يقترب أكثر فأكثر من ١». لكن ما مقدار القرب الكافي؟ وهل يصل فعلاً؟ **التحليل الحقيقي** هو فرع الرياضيات الذي يعطي عبارات كهذه معنى دقيقاً، حتى نكون واثقين من الجواب.",
+    "es": "En el lenguaje de cada día decimos «se acerca cada vez más a 1». Pero ¿cuánto hay que acercarse?, ¿llega de verdad? El **análisis real** es la parte de las matemáticas que da a esas frases un significado exacto, para que podamos estar seguros de la respuesta.",
+    "fr": "Dans la vie courante, on dit « ça se rapproche de plus en plus de 1 ». Mais à quel point faut-il être proche, et y arrive-t-on vraiment ? L’**analyse réelle** est la partie des mathématiques qui donne à ces phrases un sens exact, pour que l’on soit sûr de la réponse."
   },
   "definitionNote": {
-    "en": "Choose any green band around $L$, however thin. From some point on, all the dots stay inside it.",
-    "ar": "اختر أي شريط أخضر حول $L$، مهما كان رفيعاً. بعد موضع ما تبقى كل النقاط داخله.",
-    "es": "Elige cualquier banda verde alrededor de $L$, por fina que sea. A partir de cierto punto, todos los puntos quedan dentro.",
-    "fr": "Choisissez une bande verte autour de $L$, aussi fine que vous voulez. À partir d’un certain rang, tous les points restent dedans."
+    "en": "Imagine the points as steps getting closer to the height $L$. Choose a green band around $L$, as thin as you like. From some step on, all the points stay inside the band.",
+    "ar": "تخيّل أن النقاط خطوات تقترب من الارتفاع $L$. اختر شريطاً أخضر حول $L$ بالسُّمك الذي تريده، حتى لو كان رفيعاً جداً. بعد خطوة معيّنة تبقى كل النقاط داخل الشريط.",
+    "es": "Imagina que los puntos son pasos que se acercan a la altura $L$. Elige una banda verde alrededor de $L$, tan fina como quieras. A partir de cierto paso, todos los puntos quedan dentro de la banda.",
+    "fr": "Imaginez que les points sont des pas qui s’approchent de la hauteur $L$. Choisissez une bande verte autour de $L$, aussi fine que vous voulez. À partir d’un certain pas, tous les points restent dans la bande."
   }
 }

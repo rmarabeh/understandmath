@@ -158,10 +158,10 @@
     {
       "t": "p",
       "text": {
-        "en": "Every trigonometric identity is a fact about the unit circle written as an equation. Because the point $(\\cos θ, \\sin θ)$ is always at distance 1 from the centre, and because rotations combine in a simple way, a few core identities generate all the others.",
-        "ar": "كل متطابقة مثلثية حقيقة عن دائرة الوحدة مكتوبة على صورة معادلة. ولأن النقطة $(\\cos θ, \\sin θ)$ تبعد دائماً ١ عن المركز، ولأن الدورانات تتركب بطريقة بسيطة، فإن عدداً قليلاً من المتطابقات الأساسية يولّد جميع المتطابقات الأخرى.",
-        "es": "Toda identidad trigonométrica es un hecho de la circunferencia unitaria escrito como ecuación. Como el punto $(\\cos θ, \\sin θ)$ siempre está a distancia 1 del centro, y como las rotaciones se combinan de forma sencilla, unas pocas identidades básicas generan todas las demás.",
-        "fr": "Chaque identité trigonométrique est un fait sur le cercle trigonométrique écrit sous forme d’équation. Comme le point $(\\cos θ, \\sin θ)$ est toujours à la distance 1 du centre, et que les rotations se combinent simplement, quelques identités de base engendrent toutes les autres."
+        "en": "Every trig identity describes something we can see on a circle of radius 1. The point at angle $θ$ is $\\cos θ$ across and $\\sin θ$ up, and it is always 1 away from the centre. From this fact, and from what happens when we turn by one angle and then by another, we get all the other identities. So you need to remember only a few.",
+        "ar": "كل متطابقة مثلثية تصف شيئاً نراه على دائرة نصف قطرها ١. النقطة عند الزاوية $θ$ تبعد $\\cos θ$ أفقياً و$\\sin θ$ رأسياً، وتبعد دائماً ١ عن المركز. ومن هذه الحقيقة، ومما يحدث عندما ندور بزاوية ثم بزاوية أخرى، نحصل على كل المتطابقات الباقية. لذلك يكفي أن تتذكر القليل منها.",
+        "es": "Cada identidad trigonométrica describe algo que se ve en un círculo de radio 1. El punto en el ángulo $θ$ está a $\\cos θ$ en horizontal y a $\\sin θ$ en vertical, y siempre a distancia 1 del centro. De este hecho, y de lo que ocurre al girar un ángulo y luego otro, salen todas las demás identidades. Por eso basta con recordar unas pocas.",
+        "fr": "Chaque identité trigonométrique décrit quelque chose que l’on voit sur un cercle de rayon 1. Le point à l’angle $θ$ est à $\\cos θ$ à l’horizontale et à $\\sin θ$ à la verticale, et toujours à distance 1 du centre. De ce fait, et de ce qui se passe quand on tourne d’un angle puis d’un autre, viennent toutes les autres identités. Il suffit donc d’en retenir quelques-unes."
       }
     },
     {
@@ -176,19 +176,19 @@
     {
       "t": "def",
       "text": {
-        "en": "A trigonometric **identity** is an equation that holds for every angle where both sides are defined.",
-        "ar": "**المتطابقة المثلثية** معادلة صحيحة لكل زاوية يكون عندها الطرفان معرّفين.",
-        "es": "Una **identidad** trigonométrica es una ecuación que se cumple para todos los ángulos en los que ambos lados están definidos.",
-        "fr": "Une **identité** trigonométrique est une égalité vraie pour tout angle où les deux membres sont définis."
+        "en": "A **trigonometric identity** is an equation that is true for every angle, as long as both sides have a value.",
+        "ar": "**المتطابقة المثلثية** معادلة صحيحة لكل زاوية، ما دام للطرفين قيمة عندها.",
+        "es": "Una **identidad trigonométrica** es una ecuación que se cumple para todos los ángulos, siempre que ambos lados tengan valor.",
+        "fr": "Une **identité trigonométrique** est une équation vraie pour tous les angles, tant que les deux côtés ont une valeur."
       }
     },
     {
       "t": "why",
       "text": {
-        "en": "The double-angle formula is just the angle-sum formula with $a = b = θ$: $\\sin(θ + θ) = \\sin θ \\cos θ + \\cos θ \\sin θ = 2\\sin θ \\cos θ$. Dividing the Pythagorean identity by $\\cos^2θ$ gives $\\tan^2θ + 1 = \\sec^2θ$. Learn a few, derive the rest.",
-        "ar": "صيغة ضعف الزاوية هي صيغة المجموع نفسها مع $a = b = θ$: $\\sin(θ + θ) = \\sin θ \\cos θ + \\cos θ \\sin θ = 2\\sin θ \\cos θ$. وقسمة متطابقة فيثاغورس على $\\cos^2θ$ تعطي $\\tan^2θ + 1 = \\sec^2θ$. تعلّم القليل واستنتج الباقي.",
-        "es": "La fórmula del ángulo doble no es más que la de la suma con $a = b = θ$: $\\sin(θ + θ) = \\sin θ \\cos θ + \\cos θ \\sin θ = 2\\sin θ \\cos θ$. Al dividir la identidad pitagórica entre $\\cos^2θ$ se obtiene $\\tan^2θ + 1 = \\sec^2θ$. Aprende unas pocas y deduce el resto.",
-        "fr": "La formule de l’angle double est simplement la formule d’addition avec $a = b = θ$ : $\\sin(θ + θ) = \\sin θ \\cos θ + \\cos θ \\sin θ = 2\\sin θ \\cos θ$. En divisant l’identité de Pythagore par $\\cos^2θ$, on obtient $\\tan^2θ + 1 = \\sec^2θ$. Apprenez-en quelques-unes et retrouvez les autres."
+        "en": "You do not need a separate formula for twice an angle. Twice $θ$ is just $θ + θ$, so use the sum formula with both angles equal to $θ$: $\\sin(θ + θ) = \\sin θ \\cos θ + \\cos θ \\sin θ = 2\\sin θ \\cos θ$. In the same way, new identities come from old ones. For example, divide $\\sin^2θ + \\cos^2θ = 1$ by $\\cos^2θ$ and you get $\\tan^2θ + 1 = \\sec^2θ$, where $\\sec θ$ is short for $[[1|\\cos θ]]$.",
+        "ar": "لا تحتاج إلى قانون منفصل لضعف الزاوية. ضعف $θ$ هو ببساطة $θ + θ$، فاستخدم صيغة المجموع واجعل الزاويتين تساويان $θ$: $\\sin(θ + θ) = \\sin θ \\cos θ + \\cos θ \\sin θ = 2\\sin θ \\cos θ$. وبالطريقة نفسها نحصل على متطابقات جديدة من القديمة. مثلاً، اقسم $\\sin^2θ + \\cos^2θ = 1$ على $\\cos^2θ$ فتحصل على $\\tan^2θ + 1 = \\sec^2θ$، حيث $\\sec θ$ اختصار لـ$[[1|\\cos θ]]$.",
+        "es": "No necesitas una fórmula aparte para el doble de un ángulo. El doble de $θ$ es simplemente $θ + θ$, así que usa la fórmula de la suma con los dos ángulos iguales a $θ$: $\\sin(θ + θ) = \\sin θ \\cos θ + \\cos θ \\sin θ = 2\\sin θ \\cos θ$. Del mismo modo, de unas identidades salen otras. Por ejemplo, divide $\\sin^2θ + \\cos^2θ = 1$ entre $\\cos^2θ$ y obtienes $\\tan^2θ + 1 = \\sec^2θ$, donde $\\sec θ$ es una forma corta de escribir $[[1|\\cos θ]]$.",
+        "fr": "Il ne faut pas de formule à part pour le double d’un angle. Le double de $θ$ est simplement $θ + θ$ : utilisez la formule de la somme avec deux angles égaux à $θ$, $\\sin(θ + θ) = \\sin θ \\cos θ + \\cos θ \\sin θ = 2\\sin θ \\cos θ$. De la même façon, de nouvelles identités viennent des anciennes. Par exemple, divisez $\\sin^2θ + \\cos^2θ = 1$ par $\\cos^2θ$ et vous obtenez $\\tan^2θ + 1 = \\sec^2θ$, où $\\sec θ$ est une écriture courte de $[[1|\\cos θ]]$."
       }
     },
     {
@@ -275,10 +275,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Turn by $θ$ and then turn by $θ$ again. You land at $2θ$. In the sum formulas, set both angles to $θ$. The two sine terms match and add, while the cosine formula subtracts the two squares. Dividing the new sine by the new cosine gives the tangent formula where both sides are defined.",
-        "ar": "أدر نصف القطر بزاوية $θ$ ثم أدره بالزاوية نفسها مرة أخرى، فتصل إلى $2θ$. في صيغ الجمع اجعل الزاويتين تساويان $θ$. يُجمع حدّا الجيب المتساويان، بينما تطرح صيغة جيب التمام أحد المربعين من الآخر. وبقسمة الجيب الجديد على جيب التمام الجديد نحصل على صيغة الظل حيث يكون الطرفان معرّفين.",
-        "es": "Gira $θ$ y luego vuelve a girar $θ$. Llegas a $2θ$. En las fórmulas de la suma, pon ambos ángulos iguales a $θ$. Los dos términos del seno coinciden y se suman, mientras que la fórmula del coseno resta los dos cuadrados. Al dividir el nuevo seno entre el nuevo coseno se obtiene la fórmula de la tangente donde ambos lados están definidos.",
-        "fr": "Tournez de $θ$, puis encore de $θ$. Vous arrivez à $2θ$. Dans les formules d’addition, donnez aux deux angles la valeur $θ$. Les deux termes du sinus sont égaux et s’additionnent, tandis que la formule du cosinus soustrait les deux carrés. En divisant le nouveau sinus par le nouveau cosinus, on obtient la formule de la tangente là où les deux membres sont définis."
+        "en": "Turn the radius by the angle $θ$, then turn it by $θ$ again: you have turned by $2θ$. So take the sum formulas and put $θ$ in place of both angles. For sine, the two parts are equal, so they add up to $2\\sin θ \\cos θ$. For cosine, one square is taken away from the other: $\\cos²θ − \\sin²θ$. Divide the new sine by the new cosine and you get the formula for the tangent.",
+        "ar": "أدر نصف القطر بزاوية $θ$ ثم أدره بـ$θ$ مرة أخرى، فتكون قد درت بمقدار $2θ$. لذلك خذ صيغتَي المجموع وضع $θ$ مكان الزاويتين. في الجيب يتساوى الجزآن فيصبح مجموعهما $2\\sin θ \\cos θ$. وفي جيب التمام نطرح أحد المربعين من الآخر: $\\cos²θ − \\sin²θ$. وإذا قسمت الجيب الجديد على جيب التمام الجديد حصلت على صيغة الظل.",
+        "es": "Gira el radio un ángulo $θ$ y luego gíralo $θ$ otra vez: has girado $2θ$. Así que toma las fórmulas de la suma y pon $θ$ en lugar de los dos ángulos. En el seno, las dos partes son iguales y suman $2\\sin θ \\cos θ$. En el coseno, un cuadrado se resta del otro: $\\cos²θ − \\sin²θ$. Divide el nuevo seno entre el nuevo coseno y obtienes la fórmula de la tangente.",
+        "fr": "Tournez le rayon de l’angle $θ$, puis encore de $θ$ : vous avez tourné de $2θ$. Prenez donc les formules de la somme et mettez $θ$ à la place des deux angles. Pour le sinus, les deux parties sont égales et donnent ensemble $2\\sin θ \\cos θ$. Pour le cosinus, on retire un carré de l’autre : $\\cos²θ − \\sin²θ$. Divisez le nouveau sinus par le nouveau cosinus et vous obtenez la formule de la tangente."
       }
     },
     {
@@ -306,10 +306,10 @@
     {
       "t": "p",
       "text": {
-        "en": "The last two cosine forms come from replacing one square using $\\sin²θ+\\cos²θ=1$. Choose the form that uses the value you already know. For instance, with $θ=60°$ the radius lands at $120°$ after two turns. The point is left of the vertical axis, so $\\cos 120°=−[[1|2]]$.",
-        "ar": "نحصل على الصورتين الأخيرتين لجيب التمام بتعويض أحد المربعين من $\\sin²θ+\\cos²θ=1$. اختر الصورة التي تستعمل القيمة المعروفة لديك. مثلاً، عندما تكون $θ=60°$ يصل نصف القطر إلى $120°$ بعد الدوران مرتين. تقع النقطة يسار المحور الرأسي، لذا فإن $\\cos 120°=−[[1|2]]$.",
-        "es": "Las dos últimas formas del coseno se obtienen al sustituir uno de los cuadrados con $\\sin²θ+\\cos²θ=1$. Elige la forma que use el valor que ya conoces. Por ejemplo, con $θ=60°$ el radio llega a $120°$ después de dos giros. El punto está a la izquierda del eje vertical, así que $\\cos 120°=−[[1|2]]$.",
-        "fr": "Les deux dernières formes du cosinus s’obtiennent en remplaçant un carré grâce à $\\sin²θ+\\cos²θ=1$. Choisissez la forme qui utilise la valeur que vous connaissez déjà. Par exemple, avec $θ=60°$, le rayon arrive à $120°$ après deux rotations. Le point est à gauche de l’axe vertical, donc $\\cos 120°=−[[1|2]]$."
+        "en": "Cosine has three forms because $\\sin²θ+\\cos²θ=1$ lets us replace one square by the other. Choose the form that uses the number you already know. For example, take $θ=60°$. Turning twice brings the radius to $120°$, where the point is to the left of the centre. That is why $\\cos 120°=−[[1|2]]$ is negative.",
+        "ar": "لجيب التمام ثلاث صور لأن $\\sin²θ+\\cos²θ=1$ تسمح لنا بأن نضع أحد المربعين مكان الآخر. اختر الصورة التي تستعمل العدد الذي تعرفه. مثلاً خذ $θ=60°$. الدوران مرتين يوصل نصف القطر إلى $120°$، وهناك تقع النقطة إلى يسار المركز. ولهذا كان $\\cos 120°=−[[1|2]]$ سالباً.",
+        "es": "El coseno tiene tres formas porque $\\sin²θ+\\cos²θ=1$ nos deja cambiar un cuadrado por el otro. Elige la forma que use el número que ya conoces. Por ejemplo, toma $θ=60°$. Al girar dos veces, el radio llega a $120°$, donde el punto está a la izquierda del centro. Por eso $\\cos 120°=−[[1|2]]$ es negativo.",
+        "fr": "Le cosinus a trois formes, car $\\sin²θ+\\cos²θ=1$ permet de remplacer un carré par l’autre. Choisissez la forme qui utilise le nombre que vous connaissez. Par exemple, prenez $θ=60°$. En tournant deux fois, le rayon arrive à $120°$, où le point est à gauche du centre. C’est pourquoi $\\cos 120°=−[[1|2]]$ est négatif."
       }
     },
     {
@@ -324,10 +324,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Replace $θ$ in the double-angle cosine formulas with $θ/2$. Now the left side is $\\cos θ$. Solve for the squares of the sine and cosine of $θ/2$. The square root gives a magnitude. Choose its sign by checking where the **half-angle point** lies on the circle. Above or below the horizontal axis gives the sign of sine. Right or left of the vertical axis gives the sign of cosine. On the relevant axis, the coordinate is zero.",
-        "ar": "عوّض بـ $θ/2$ مكان $θ$ في صيغ جيب التمام لضعف الزاوية. يصبح الطرف الأيسر $\\cos θ$. أوجد مربّعي جيب وجيب تمام نصف الزاوية. يعطي الجذر التربيعي المقدار، وتُحدّد الإشارة من موضع **نقطة نصف الزاوية** على الدائرة. فوق المحور الأفقي يكون الجيب موجباً وتحته يكون سالباً. يمين المحور الرأسي يكون جيب التمام موجباً ويساره يكون سالباً. وعلى المحور المعني يساوي الإحداثي صفراً.",
-        "es": "Sustituye $θ$ por $θ/2$ en las fórmulas del coseno del ángulo doble. Ahora el lado izquierdo es $\\cos θ$. Despeja los cuadrados del seno y del coseno de $θ/2$. La raíz cuadrada da una magnitud. Elige su signo viendo en qué parte de la circunferencia está el **punto del ángulo mitad**. Que esté encima o debajo del eje horizontal da el signo del seno. Que esté a la derecha o a la izquierda del eje vertical da el signo del coseno. Sobre el eje correspondiente, la coordenada es cero.",
-        "fr": "Remplacez $θ$ par $θ/2$ dans les formules du cosinus de l’angle double. Le membre de gauche devient $\\cos θ$. Isolez les carrés du sinus et du cosinus de $θ/2$. La racine carrée donne une valeur absolue. Choisissez le signe en regardant où se trouve le **point de l’angle moitié** sur le cercle. Au-dessus ou au-dessous de l’axe horizontal : signe du sinus. À droite ou à gauche de l’axe vertical : signe du cosinus. Sur l’axe concerné, la coordonnée est nulle."
+        "en": "The half-angle formulas are the double-angle formulas read backwards: $θ$ is twice $θ/2$. So put $θ/2$ in the cosine formula and solve for the sine or the cosine of the half angle. This gives a square, so we take a square root, and a square root does not tell us the sign. To find the sign, look at where the half angle ends on the circle. Sine is positive above the centre and negative below it. Cosine is positive to the right and negative to the left.",
+        "ar": "صيغ نصف الزاوية هي صيغ ضعف الزاوية مقروءة بالعكس، لأن $θ$ ضعف $θ/2$. لذلك ضع $θ/2$ في صيغة جيب التمام وأوجد جيب نصف الزاوية أو جيب تمامه. نحصل على مربّع فنأخذ الجذر التربيعي، والجذر لا يخبرنا بالإشارة. ولنعرف الإشارة ننظر أين ينتهي نصف الزاوية على الدائرة. الجيب موجب فوق المركز وسالب تحته. وجيب التمام موجب إلى اليمين وسالب إلى اليسار.",
+        "es": "Las fórmulas del ángulo mitad son las del ángulo doble leídas al revés: $θ$ es el doble de $θ/2$. Así que pon $θ/2$ en la fórmula del coseno y despeja el seno o el coseno del ángulo mitad. Sale un cuadrado, por lo que tomamos una raíz cuadrada, y la raíz no nos dice el signo. Para saberlo, mira dónde termina el ángulo mitad en el círculo. El seno es positivo por encima del centro y negativo por debajo. El coseno es positivo a la derecha y negativo a la izquierda.",
+        "fr": "Les formules de l’angle moitié sont celles de l’angle double lues à l’envers : $θ$ est le double de $θ/2$. Mettez donc $θ/2$ dans la formule du cosinus et cherchez le sinus ou le cosinus de l’angle moitié. On trouve un carré, donc on prend une racine carrée, et la racine ne donne pas le signe. Pour le connaître, regardez où l’angle moitié s’arrête sur le cercle. Le sinus est positif au-dessus du centre et négatif en dessous. Le cosinus est positif à droite et négatif à gauche."
       }
     },
     {
@@ -355,10 +355,10 @@
     {
       "t": "p",
       "text": {
-        "en": "For example, half of $240°$ is $120°$. Its point lies above the horizontal axis and to the left of the vertical axis. So $\\sin 120°=[[√3|2]]$, $\\cos 120°=−[[1|2]]$, and $\\tan 120°=−√3$. Tangent is defined only when its cosine denominator is nonzero.",
-        "ar": "مثلاً، نصف $240°$ هو $120°$. تقع نقطته فوق المحور الأفقي ويسار المحور الرأسي. إذن $\\sin 120°=[[√3|2]]$ و$\\cos 120°=−[[1|2]]$ و$\\tan 120°=−√3$. ويكون الظل معرّفاً فقط عندما يكون جيب التمام في المقام غير صفري.",
-        "es": "Por ejemplo, la mitad de $240°$ es $120°$. Su punto está encima del eje horizontal y a la izquierda del eje vertical. Así, $\\sin 120°=[[√3|2]]$, $\\cos 120°=−[[1|2]]$ y $\\tan 120°=−√3$. La tangente solo está definida cuando el coseno de su denominador no es cero.",
-        "fr": "Par exemple, la moitié de $240°$ est $120°$. Son point est au-dessus de l’axe horizontal et à gauche de l’axe vertical. Donc $\\sin 120°=[[√3|2]]$, $\\cos 120°=−[[1|2]]$ et $\\tan 120°=−√3$. La tangente n’est définie que si le cosinus au dénominateur n’est pas nul."
+        "en": "For example, half of $240°$ is $120°$. At $120°$ the point is above the centre, so the sine is positive, and to the left of it, so the cosine is negative: $\\sin 120°=[[√3|2]]$ and $\\cos 120°=−[[1|2]]$. The tangent is one divided by the other: $\\tan 120°=−√3$. It has no value only when the cosine is zero.",
+        "ar": "مثلاً، نصف $240°$ هو $120°$. عند $120°$ تقع النقطة فوق المركز فيكون الجيب موجباً، وإلى يساره فيكون جيب التمام سالباً: $\\sin 120°=[[√3|2]]$ و$\\cos 120°=−[[1|2]]$. والظل ناتج قسمة الأول على الثاني: $\\tan 120°=−√3$. ولا يكون بلا قيمة إلا عندما يكون جيب التمام صفراً.",
+        "es": "Por ejemplo, la mitad de $240°$ es $120°$. En $120°$ el punto está por encima del centro, así que el seno es positivo, y a su izquierda, así que el coseno es negativo: $\\sin 120°=[[√3|2]]$ y $\\cos 120°=−[[1|2]]$. La tangente es el primero dividido entre el segundo: $\\tan 120°=−√3$. Solo se queda sin valor cuando el coseno es cero.",
+        "fr": "Par exemple, la moitié de $240°$ est $120°$. À $120°$, le point est au-dessus du centre, donc le sinus est positif, et à sa gauche, donc le cosinus est négatif : $\\sin 120°=[[√3|2]]$ et $\\cos 120°=−[[1|2]]$. La tangente est le premier divisé par le second : $\\tan 120°=−√3$. Elle n’a pas de valeur seulement quand le cosinus est nul."
       }
     },
     {
@@ -512,22 +512,22 @@
       "t": "summary",
       "items": [
         {
-          "en": "Identities are unit-circle facts true for all angles.",
-          "ar": "المتطابقات حقائق عن دائرة الوحدة صحيحة لكل الزوايا.",
-          "es": "Las identidades son hechos de la circunferencia unitaria que valen para todos los ángulos.",
-          "fr": "Les identités sont des faits sur le cercle trigonométrique, vrais pour tous les angles."
+          "en": "A trig identity is true for every angle where both sides have a value.",
+          "ar": "المتطابقة المثلثية صحيحة لكل زاوية يكون للطرفين قيمة عندها.",
+          "es": "Una identidad trigonométrica se cumple para todo ángulo en el que ambos lados tienen valor.",
+          "fr": "Une identité trigonométrique est vraie pour tout angle où les deux côtés ont une valeur."
         },
         {
-          "en": "Core: $\\sin^2 + \\cos^2 = 1$ and the angle-sum formulas.",
-          "ar": "الأساس: $\\sin^2 + \\cos^2 = 1$ وصيغ مجموع زاويتين.",
-          "es": "Lo esencial: $\\sin^2 + \\cos^2 = 1$ y las fórmulas de la suma de ángulos.",
-          "fr": "L’essentiel : $\\sin^2 + \\cos^2 = 1$ et les formules d’addition."
+          "en": "Remember $\\sin^2 + \\cos^2 = 1$ and the formulas for the sum of two angles. The others come from them.",
+          "ar": "تذكّر $\\sin^2 + \\cos^2 = 1$ وصيغ مجموع زاويتين، والباقي ينتج منها.",
+          "es": "Recuerda $\\sin^2 + \\cos^2 = 1$ y las fórmulas de la suma de dos ángulos. Las demás salen de ellas.",
+          "fr": "Retenez $\\sin^2 + \\cos^2 = 1$ et les formules de la somme de deux angles. Les autres en découlent."
         },
         {
-          "en": "Double-angle formulas use two equal turns. Half-angle formulas use the same identities and the signs of the half-angle point.",
-          "ar": "تستخدم صيغ ضعف الزاوية دورانين متساويين. وتستخدم صيغ نصف الزاوية المتطابقات نفسها وإشارتَي إحداثيَي نقطة نصف الزاوية.",
-          "es": "Las fórmulas del ángulo doble usan dos giros iguales. Las del ángulo mitad usan las mismas identidades y los signos del punto del ángulo mitad.",
-          "fr": "Les formules d’angle double utilisent deux rotations égales. Celles d’angle moitié utilisent les mêmes identités et les signes du point de l’angle moitié."
+          "en": "Twice an angle means turning by it two times. For half an angle, take the square root and then find the sign from where the half angle ends on the circle.",
+          "ar": "ضعف الزاوية يعني أن ندور بها مرتين. أما نصف الزاوية فنأخذ فيه الجذر التربيعي، ثم نعرف الإشارة من مكان انتهاء نصف الزاوية على الدائرة.",
+          "es": "El doble de un ángulo es girar ese ángulo dos veces. Para la mitad, toma la raíz cuadrada y busca el signo según dónde termina el ángulo mitad en el círculo.",
+          "fr": "Le double d’un angle, c’est tourner deux fois de cet angle. Pour la moitié, prenez la racine carrée puis trouvez le signe d’après l’endroit où l’angle moitié s’arrête sur le cercle."
         }
       ]
     }
@@ -565,10 +565,10 @@
     }
   ],
   "definition": {
-    "en": "A trigonometric identity is an equality with sines, cosines or tangents that is true for every angle where both sides are defined.",
-    "ar": "المتطابقة المثلثية مساواة فيها جيب أو جيب تمام أو ظل، وتصحّ لكل زاوية يكون الطرفان معرّفين عندها.",
-    "es": "Una identidad trigonométrica es una igualdad con senos, cosenos o tangentes que se cumple para todo ángulo en el que ambos lados están definidos.",
-    "fr": "Une identité trigonométrique est une égalité avec des sinus, cosinus ou tangentes, vraie pour tout angle où les deux membres sont définis."
+    "en": "A trig identity says that two expressions with sine, cosine or tangent always give the same number, whatever angle you put in. So you may swap one for the other whenever that makes your work easier. The only angles left out are those where one side has no value.",
+    "ar": "المتطابقة المثلثية تقول إن تعبيرين فيهما جيب أو جيب تمام أو ظل يعطيان العدد نفسه دائماً، أيّاً كانت الزاوية التي تضعها. لذلك يمكنك أن تضع أحدهما مكان الآخر كلما سهّل ذلك عملك. ولا نستثني إلا الزوايا التي لا يكون لأحد الطرفين قيمة عندها.",
+    "es": "Una identidad trigonométrica dice que dos expresiones con seno, coseno o tangente dan siempre el mismo número, sea cual sea el ángulo. Por eso puedes cambiar una por la otra cuando te facilite el trabajo. Solo quedan fuera los ángulos en los que un lado no tiene valor.",
+    "fr": "Une identité trigonométrique dit que deux expressions avec sinus, cosinus ou tangente donnent toujours le même nombre, quel que soit l’angle. Vous pouvez donc remplacer l’une par l’autre quand cela vous facilite le travail. Seuls sont exclus les angles où un côté n’a pas de valeur."
   },
   "definitionNote": {
     "en": "The long side is 1, so the short sides are $\\sin θ$ and $\\cos θ$. Pythagoras gives $\\sin²θ+\\cos²θ=1$.",

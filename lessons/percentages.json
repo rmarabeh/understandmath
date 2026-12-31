@@ -35,10 +35,10 @@
       "fr": "Calculer un pourcentage d’une quantité et une variation en pourcentage."
     },
     {
-      "en": "Explain why successive percentage changes multiply.",
-      "ar": "تفسير سبب تضاعف نسب التغيّر المتتالية بالضرب.",
-      "es": "Explicar por qué los cambios porcentuales sucesivos se multiplican.",
-      "fr": "Expliquer pourquoi des variations successives en pourcentage se multiplient."
+      "en": "See why two changes one after the other are multiplied, not added.",
+      "ar": "فهم لماذا نضرب التغيّرين المتتاليين ولا نجمعهما.",
+      "es": "Ver por qué dos cambios seguidos se multiplican y no se suman.",
+      "fr": "Voir pourquoi deux changements successifs se multiplient au lieu de s’additionner."
     }
   ],
   "blocks": [
@@ -334,10 +334,10 @@
     {
       "t": "why",
       "text": {
-        "en": "A percentage is always a percentage **of something**. After the rise, the base is 300, not 200, so 50% of it is a larger amount. Each change multiplies by a factor ($1 + [[p|100]]$ for a rise, $1 − [[p|100]]$ for a fall), and factors multiply rather than add.",
-        "ar": "النسبة المئوية هي دائماً نسبة **من شيء ما**. بعد الزيادة يصبح الأساس ٣٠٠ لا ٢٠٠، فتكون ٥٠٪ منه مقداراً أكبر. كل تغيّر يعني الضرب في عامل ($1 + [[p|100]]$ للزيادة، و $1 − [[p|100]]$ للانخفاض)، والعوامل تُضرب ولا تُجمع.",
-        "es": "Un porcentaje siempre es un porcentaje **de algo**. Tras la subida, la base es 300, no 200, así que su 50% es una cantidad mayor. Cada cambio multiplica por un factor ($1 + [[p|100]]$ si sube, $1 − [[p|100]]$ si baja), y los factores se multiplican, no se suman.",
-        "fr": "Un pourcentage est toujours un pourcentage **de quelque chose**. Après la hausse, la base est 300 et non 200, donc 50 % de cette base est une quantité plus grande. Chaque variation multiplie par un facteur ($1 + [[p|100]]$ pour une hausse, $1 − [[p|100]]$ pour une baisse), et les facteurs se multiplient au lieu de s’additionner."
+        "en": "A percentage is always a part **of something**, so first ask what that something is. Here the price went from 200 to 300. The next 50% is taken from 300, not from 200, so it is a bigger amount. Think of each change as a multiplication: to go up by $p\\%$, multiply by $1 + [[p|100]]$; to go down by $p\\%$, multiply by $1 − [[p|100]]$. For two changes, multiply twice. Do not add the percentages.",
+        "ar": "النسبة المئوية دائماً جزء **من شيء ما**، فاسأل أولاً ما هذا الشيء. هنا ارتفع السعر من ٢٠٠ إلى ٣٠٠. والـ٥٠٪ التالية تُؤخذ من ٣٠٠ لا من ٢٠٠، فهي مقدار أكبر. فكّر في كل تغيّر على أنه ضرب: للزيادة بنسبة $p\\%$ اضرب في $1 + [[p|100]]$، وللنقصان بنسبة $p\\%$ اضرب في $1 − [[p|100]]$. وإذا حدث تغيّران فاضرب مرتين، ولا تجمع النسبتين.",
+        "es": "Un porcentaje siempre es una parte **de algo**, así que pregunta primero de qué. Aquí el precio pasó de 200 a 300. El siguiente 50 % se toma de 300, no de 200, así que es una cantidad mayor. Piensa en cada cambio como una multiplicación: para subir un $p\\%$, multiplica por $1 + [[p|100]]$; para bajar un $p\\%$, multiplica por $1 − [[p|100]]$. Si hay dos cambios, multiplica dos veces. No sumes los porcentajes.",
+        "fr": "Un pourcentage est toujours une partie **de quelque chose** : demandez d’abord de quoi. Ici, le prix est passé de 200 à 300. Les 50 % suivants se prennent sur 300, pas sur 200 : c’est donc un montant plus grand. Pensez à chaque changement comme à une multiplication : pour augmenter de $p\\%$, multipliez par $1 + [[p|100]]$ ; pour baisser de $p\\%$, multipliez par $1 − [[p|100]]$. Pour deux changements, multipliez deux fois. N’additionnez pas les pourcentages."
       }
     },
     {
@@ -545,10 +545,10 @@
       "t": "history",
       "evidence": "documented",
       "text": {
-        "en": "Calculating in hundredths is old: the Roman emperor Augustus introduced a tax of one hundredth on goods sold at auction (the *centesima rerum venalium*). The % sign developed gradually from abbreviations of \"per cento\" in Italian commercial manuscripts from the 15th century onward.",
+        "en": "Calculating in hundredths is old: the Roman emperor Augustus introduced a tax of one hundredth on goods sold at auction (the centesima rerum venalium). The % sign developed gradually from abbreviations of \"per cento\" in Italian commercial manuscripts from the 15th century onward.",
         "ar": "الحساب بأجزاء من مئة قديم؛ فقد فرض الإمبراطور الروماني أغسطس ضريبة مقدارها جزء من مئة على السلع المبيعة في المزادات. وتطوّر الرمز ٪ تدريجياً من اختصارات عبارة «per cento» في المخطوطات التجارية الإيطالية منذ القرن الخامس عشر.",
-        "es": "Calcular en centésimas es antiguo: el emperador romano Augusto introdujo un impuesto de un centésimo sobre los bienes vendidos en subasta (la *centesima rerum venalium*). El signo % se formó poco a poco a partir de abreviaturas de «per cento» en manuscritos comerciales italianos desde el siglo XV.",
-        "fr": "Le calcul en centièmes est ancien : l’empereur romain Auguste créa une taxe d’un centième sur les biens vendus aux enchères (la *centesima rerum venalium*). Le signe % s’est formé peu à peu à partir d’abréviations de « per cento » dans des manuscrits commerciaux italiens, à partir du XVe siècle."
+        "es": "Calcular en centésimas es antiguo: el emperador romano Augusto introdujo un impuesto de un centésimo sobre los bienes vendidos en subasta (la centesima rerum venalium). El signo % se formó poco a poco a partir de abreviaturas de «per cento» en manuscritos comerciales italianos desde el siglo XV.",
+        "fr": "Le calcul en centièmes est ancien : l’empereur romain Auguste créa une taxe d’un centième sur les biens vendus aux enchères (la centesima rerum venalium). Le signe % s’est formé peu à peu à partir d’abréviations de « per cento » dans des manuscrits commerciaux italiens, à partir du XVe siècle."
       }
     },
     {

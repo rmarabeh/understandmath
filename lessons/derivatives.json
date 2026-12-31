@@ -26,22 +26,22 @@
   },
   "objectives": [
     {
-      "en": "Interpret the derivative as the slope of a tangent line and an instantaneous rate of change.",
-      "ar": "تفسير المشتقة على أنها ميل المماس ومعدل التغيّر اللحظي.",
-      "es": "Interpretar la derivada como la pendiente de una recta tangente y como una tasa de cambio instantánea.",
-      "fr": "Interpréter la dérivée comme la pente d’une tangente et comme un taux de variation instantané."
+      "en": "Understand the derivative as the speed of change at one moment and as the slope of the tangent.",
+      "ar": "فهم المشتقة على أنها سرعة التغيّر في لحظة واحدة، وعلى أنها ميل المماس.",
+      "es": "Entender la derivada como la rapidez del cambio en un momento y como la pendiente de la tangente.",
+      "fr": "Comprendre la dérivée comme la vitesse du changement à un instant et comme la pente de la tangente."
     },
     {
-      "en": "Compute a derivative from the limit definition for $x²$.",
-      "ar": "حساب مشتقة $x²$ من تعريف النهاية.",
-      "es": "Calcular una derivada a partir de la definición de límite para $x²$.",
-      "fr": "Calculer une dérivée à partir de la définition par la limite pour $x²$."
+      "en": "See how the slope between two points becomes the slope at one point.",
+      "ar": "فهم كيف يتحوّل الميل بين نقطتين إلى ميل عند نقطة واحدة.",
+      "es": "Ver cómo la pendiente entre dos puntos se convierte en la pendiente en un punto.",
+      "fr": "Voir comment la pente entre deux points devient la pente en un point."
     },
     {
-      "en": "Use the power rule to find velocities and turning points.",
-      "ar": "استخدام قاعدة القوة لإيجاد السرعات ونقاط التحول.",
-      "es": "Usar la regla de la potencia para hallar velocidades y extremos locales.",
-      "fr": "Utiliser la règle des puissances pour trouver des vitesses et des points stationnaires."
+      "en": "Use the power rule to find speeds and the highest or lowest points.",
+      "ar": "استخدام قاعدة القوة لإيجاد السرعات وأعلى النقاط وأدناها.",
+      "es": "Usar la regla de la potencia para hallar velocidades y los puntos más altos o más bajos.",
+      "fr": "Utiliser la règle de la puissance pour trouver des vitesses et les points les plus hauts ou les plus bas."
     }
   ],
   "blocks": [
@@ -137,10 +137,10 @@
     {
       "t": "p",
       "text": {
-        "en": "We never divide by zero. Instead we shrink the interval and watch where the average speeds are heading: 25, 22.5, 20.5, 20.05… They approach **20 m/s**, the speed at the instant $t = 2$. That limiting value is the **derivative**. On the graph of $s$ against $t$, each average speed is the slope of a line through two points (a secant); as the points merge, it becomes the slope of the tangent.",
-        "ar": "نحن لا نقسم على الصفر أبداً، بل نقصّر الفترة ونراقب إلى أين تتجه السرعات المتوسطة: ٢٥، ٢٢٫٥، ٢٠٫٥، ٢٠٫٠٥… إنها تقترب من **٢٠ م/ث**، وهي السرعة في اللحظة $t = 2$. وهذه القيمة النهائية هي **المشتقة**. وعلى رسم $s$ مقابل $t$ تكون كل سرعة متوسطة ميلَ مستقيم يمر بنقطتين (قاطع)، وعندما تنطبق النقطتان يصبح ميلَ المماس.",
-        "es": "Nunca dividimos entre cero. Lo que hacemos es reducir el intervalo y observar hacia dónde van las velocidades medias: 25, 22.5, 20.5, 20.05… Se acercan a **20 m/s**, la velocidad en el instante $t = 2$. Ese valor límite es la **derivada**. En la gráfica de $s$ según $t$, cada velocidad media es la pendiente de una recta que pasa por dos puntos (una secante); cuando los puntos se juntan, se convierte en la pendiente de la tangente.",
-        "fr": "On ne divise jamais par zéro. On réduit plutôt l’intervalle et on observe vers quoi tendent les vitesses moyennes : 25, 22.5, 20.5, 20.05… Elles s’approchent de **20 m/s**, la vitesse à l’instant $t = 2$. Cette valeur limite est la **dérivée**. Sur le graphique de $s$ en fonction de $t$, chaque vitesse moyenne est la pente d’une droite passant par deux points (une sécante) ; quand les points se confondent, elle devient la pente de la tangente."
+        "en": "We never divide by zero. Instead we make the time shorter and shorter and watch the average speeds: 25, 22.5, 20.5, 20.05… They get closer and closer to **20 m/s**, so this is the speed at the moment $t = 2$. This number is the **derivative**. On the graph, each average speed is the slope of a line through two points of the curve. As the second point slides towards the first, the line turns into the tangent.",
+        "ar": "نحن لا نقسم على الصفر أبداً. بل نجعل المدة أقصر فأقصر ونراقب السرعات المتوسطة: ٢٥، ٢٢٫٥، ٢٠٫٥، ٢٠٫٠٥… إنها تقترب أكثر فأكثر من **٢٠ م/ث**، إذن هذه هي السرعة في اللحظة $t = 2$. وهذا العدد هو **المشتقة**. وعلى الرسم، كل سرعة متوسطة هي ميل مستقيم يمر بنقطتين من المنحنى. وعندما تنزلق النقطة الثانية نحو الأولى يتحوّل هذا المستقيم إلى المماس.",
+        "es": "Nunca dividimos entre cero. Hacemos el tiempo cada vez más corto y observamos las velocidades medias: 25, 22.5, 20.5, 20.05… Se acercan cada vez más a **20 m/s**, así que esa es la velocidad en el momento $t = 2$. Ese número es la **derivada**. En la gráfica, cada velocidad media es la pendiente de una recta que pasa por dos puntos de la curva. Cuando el segundo punto se desliza hacia el primero, la recta se convierte en la tangente.",
+        "fr": "On ne divise jamais par zéro. On prend une durée de plus en plus courte et on observe les vitesses moyennes : 25, 22.5, 20.5, 20.05… Elles se rapprochent de plus en plus de **20 m/s** : c’est donc la vitesse à l’instant $t = 2$. Ce nombre est la **dérivée**. Sur le graphique, chaque vitesse moyenne est la pente d’une droite passant par deux points de la courbe. Quand le second point glisse vers le premier, la droite devient la tangente."
       }
     },
     {
@@ -155,10 +155,10 @@
     {
       "t": "p",
       "text": {
-        "en": "A car's speedometer shows speed at an instant, yet speed is distance ÷ time, which needs two moments. The trick: take the average over a shorter and shorter interval and see what it approaches. Geometrically, a **secant** line through two points of a curve turns into the **tangent** line as the points merge.",
-        "ar": "يُظهر عدّاد السرعة في السيارة السرعة في لحظة معينة، مع أن السرعة هي المسافة ÷ الزمن، وهذا يحتاج إلى لحظتين. والحيلة أن نأخذ المتوسط على فترة تقصر أكثر فأكثر ونرى إلى أي قيمة يقترب. وهندسياً، يتحول **القاطع** المار بنقطتين على المنحنى إلى **المماس** عندما تقترب النقطتان حتى تنطبقا.",
-        "es": "El velocímetro muestra la velocidad en un instante, pero la velocidad es distancia ÷ tiempo, y para eso hacen falta dos momentos. El truco: toma la media en un intervalo cada vez más corto y mira a qué se acerca. Geométricamente, una recta **secante** por dos puntos de una curva se convierte en la recta **tangente** cuando los puntos se juntan.",
-        "fr": "Le compteur d’une voiture indique la vitesse à un instant ; pourtant la vitesse est distance ÷ temps, ce qui demande deux instants. L’astuce : prendre la moyenne sur un intervalle de plus en plus court et voir vers quoi elle tend. Géométriquement, une **sécante** passant par deux points d’une courbe devient la **tangente** quand les points se confondent."
+        "en": "To find a speed we divide a distance by a time, and that needs two moments. But a speedometer shows the speed at one moment. The trick is to use two moments that are very close together, then bring them even closer and see which number the speed approaches. On a graph we do the same: draw a line through two points of the curve (a **secant**), then move the points together until the line only follows the curve at one point (the **tangent**).",
+        "ar": "لنجد السرعة نقسم المسافة على الزمن، وهذا يحتاج إلى لحظتين. لكن عدّاد السرعة يعرض السرعة في لحظة واحدة. والحيلة أن نأخذ لحظتين متقاربتين جداً، ثم نقرّبهما أكثر ونرى أي عدد تقترب منه السرعة. ونفعل الشيء نفسه على الرسم: نرسم مستقيماً يمر بنقطتين من المنحنى (اسمه **القاطع**)، ثم نقرّب النقطتين حتى يساير المستقيم المنحنى عند نقطة واحدة (وهذا هو **المماس**).",
+        "es": "Para hallar una velocidad dividimos una distancia entre un tiempo, y eso requiere dos momentos. Pero un velocímetro muestra la velocidad en un solo momento. El truco es usar dos momentos muy cercanos, acercarlos todavía más y ver a qué número se aproxima la velocidad. En una gráfica hacemos lo mismo: trazamos una recta por dos puntos de la curva (una **secante**) y juntamos los puntos hasta que la recta sigue la curva en un solo punto (la **tangente**).",
+        "fr": "Pour trouver une vitesse, on divise une distance par une durée, ce qui demande deux instants. Pourtant un compteur affiche la vitesse à un seul instant. L’astuce : prendre deux instants très proches, les rapprocher encore et voir de quel nombre la vitesse s’approche. Sur un graphique, on fait pareil : on trace une droite par deux points de la courbe (une **sécante**), puis on rapproche les points jusqu’à ce que la droite suive la courbe en un seul point (la **tangente**)."
       }
     },
     {
@@ -168,10 +168,10 @@
     {
       "t": "def",
       "text": {
-        "en": "The **derivative** of $f$ at $a$ is the limit of the slopes of secant lines: $f′(a) = \\lim_{h→0} [[f(a + h) − f(a)|h]]$, when this limit exists. It is the slope of the tangent line at $x = a$.",
-        "ar": "**مشتقة** الدالة $f$ عند $a$ هي نهاية ميول القواطع: $f′(a) = \\lim_{h→0} [[f(a + h) − f(a)|h]]$ إن وُجدت هذه النهاية، وهي ميل المماس عند $x = a$.",
-        "es": "La **derivada** de $f$ en $a$ es el límite de las pendientes de las rectas secantes: $f′(a) = \\lim_{h→0} [[f(a + h) − f(a)|h]]$, cuando este límite existe. Es la pendiente de la recta tangente en $x = a$.",
-        "fr": "La **dérivée** de $f$ en $a$ est la limite des pentes des sécantes : $f′(a) = \\lim_{h→0} [[f(a + h) − f(a)|h]]$, quand cette limite existe. C’est la pente de la tangente en $x = a$."
+        "en": "Take the point $a$ and a second point a small step $h$ away. The slope of the line between them is $[[f(a + h) − f(a)|h]]$: how much the height changed, divided by the step. Now make the step $h$ smaller and smaller. The number this slope approaches is the **derivative** of $f$ at $a$, written $f′(a)$, provided it settles at one number. In symbols: $f′(a) = \\lim_{h→0} [[f(a + h) − f(a)|h]]$.",
+        "ar": "خذ النقطة $a$ ونقطة ثانية تبعد عنها خطوة صغيرة $h$. ميل المستقيم بينهما هو $[[f(a + h) − f(a)|h]]$، أي مقدار تغيّر الارتفاع مقسوماً على طول الخطوة. والآن اجعل الخطوة $h$ أصغر فأصغر. العدد الذي يقترب منه الميل هو **مشتقة** $f$ عند $a$، ونكتبها $f′(a)$، بشرط أن يستقر الميل عند عدد واحد. وبالرموز: $f′(a) = \\lim_{h→0} [[f(a + h) − f(a)|h]]$.",
+        "es": "Toma el punto $a$ y otro punto a un pequeño paso $h$. La pendiente de la recta entre ellos es $[[f(a + h) − f(a)|h]]$: cuánto cambió la altura, dividido entre el paso. Ahora haz el paso $h$ cada vez más pequeño. El número al que se acerca esa pendiente es la **derivada** de $f$ en $a$, escrita $f′(a)$, siempre que se estabilice en un número. En símbolos: $f′(a) = \\lim_{h→0} [[f(a + h) − f(a)|h]]$.",
+        "fr": "Prenez le point $a$ et un second point à un petit pas $h$ de là. La pente de la droite entre les deux est $[[f(a + h) − f(a)|h]]$ : le changement de hauteur divisé par le pas. Rendez maintenant le pas $h$ de plus en plus petit. Le nombre dont cette pente s’approche est la **dérivée** de $f$ en $a$, notée $f′(a)$, à condition qu’elle se stabilise. Avec des symboles : $f′(a) = \\lim_{h→0} [[f(a + h) − f(a)|h]]$."
       }
     },
     {
@@ -246,35 +246,6 @@
       "tex": "f′(a) = lim (h → 0)  [[f(a + h) − f(a)|h]]"
     },
     {
-      "t": "proof",
-      "title": {
-        "en": "The derivative of $x²$ is $2x$",
-        "ar": "مشتقة $x²$ هي $2x$",
-        "es": "La derivada de $x²$ es $2x$",
-        "fr": "La dérivée de $x²$ est $2x$"
-      },
-      "steps": [
-        {
-          "en": "$[[(a + h)² − a²|h]] = [[a² + 2ah + h² − a²|h]] = [[2ah + h²|h]]$.",
-          "ar": "$[[(a + h)² − a²|h]] = [[a² + 2ah + h² − a²|h]] = [[2ah + h²|h]]$.",
-          "es": "$[[(a + h)² − a²|h]] = [[a² + 2ah + h² − a²|h]] = [[2ah + h²|h]]$.",
-          "fr": "$[[(a + h)² − a²|h]] = [[a² + 2ah + h² − a²|h]] = [[2ah + h²|h]]$."
-        },
-        {
-          "en": "For $h ≠ 0$ divide by $h$: the secant slope is $2a + h$.",
-          "ar": "عندما $h ≠ 0$ نقسم على $h$، فيكون ميل القاطع $2a + h$.",
-          "es": "Para $h ≠ 0$ divide entre $h$: la pendiente de la secante es $2a + h$.",
-          "fr": "Pour $h ≠ 0$, divisez par $h$ : la pente de la sécante est $2a + h$."
-        },
-        {
-          "en": "As $h → 0$ this approaches $2a$. So $f′(a) = 2a$. ∎",
-          "ar": "عندما $h → 0$ يقترب هذا من $2a$، إذن $f′(a) = 2a$. ∎",
-          "es": "Cuando $h → 0$, esto se acerca a $2a$. Por tanto, $f′(a) = 2a$. ∎",
-          "fr": "Quand $h → 0$, cela tend vers $2a$. Donc $f′(a) = 2a$. ∎"
-        }
-      ]
-    },
-    {
       "t": "deeper",
       "title": {
         "en": "The ε–δ definition of the derivative",
@@ -286,19 +257,19 @@
         {
           "t": "def",
           "text": {
-            "en": "Suppose $f(a)$ is defined and its domain has other points arbitrarily close to $a$. The derivative equals $m$ if **for every** $ε>0$ there is a $δ>0$ such that whenever $0<|h|<δ$ and $a+h$ is in the domain, $|[[f(a+h)−f(a)|h]]−m|<ε$.",
-            "ar": "لنفترض أن $f(a)$ معرّفة وأن في مجال الدالة نقاطاً غير $a$ تقترب منها كما نشاء. المشتقة تساوي $m$ إذا كان **لكل** $ε>0$ عدد $δ>0$ بحيث إنه كلما تحقّق $0<|h|<δ$ وكان $a+h$ في المجال، تحقّق $|[[f(a+h)−f(a)|h]]−m|<ε$.",
-            "es": "Supón que $f(a)$ está definida y que su dominio tiene otros puntos tan cerca de $a$ como se quiera. La derivada es igual a $m$ si **para todo** $ε>0$ existe un $δ>0$ tal que siempre que $0<|h|<δ$ y $a+h$ esté en el dominio, $|[[f(a+h)−f(a)|h]]−m|<ε$.",
-            "fr": "Supposons que $f(a)$ soit défini et que le domaine contienne d’autres points aussi proches de $a$ que l’on veut. La dérivée est égale à $m$ si, **pour tout** $ε>0$, il existe un $δ>0$ tel que, dès que $0<|h|<δ$ et que $a+h$ est dans le domaine, $|[[f(a+h)−f(a)|h]]−m|<ε$."
+            "en": "What does \"the slope gets as close as we like to $m$\" mean exactly? Choose any small error $ε>0$. Then there must be a distance $δ>0$ such that every step $h$ shorter than $δ$ (but not zero) gives a slope whose distance from $m$ is less than $ε$. In symbols: if $0<|h|<δ$ and $a+h$ is in the domain, then $|[[f(a+h)−f(a)|h]]−m|<ε$. If this works for **every** $ε$, however small, the derivative is $m$. Here $f(a)$ must exist, and the domain must have points as close to $a$ as we like.",
+            "ar": "ماذا تعني عبارة «يقترب الميل من $m$ بالقدر الذي نريده» بالضبط؟ اختر أي خطأ صغير $ε>0$. عندها يجب أن توجد مسافة $δ>0$ بحيث إن كل خطوة $h$ أقصر من $δ$ (ولا تساوي صفراً) تعطي ميلاً يبعد عن $m$ أقل من $ε$. وبالرموز: إذا كان $0<|h|<δ$ وكان $a+h$ في المجال، فإن $|[[f(a+h)−f(a)|h]]−m|<ε$. وإذا نجح ذلك مع **كل** $ε$ مهما كان صغيراً، فالمشتقة هي $m$. ويجب هنا أن تكون $f(a)$ موجودة، وأن يكون في المجال نقاط قريبة من $a$ بالقدر الذي نريده.",
+            "es": "¿Qué significa exactamente «la pendiente se acerca a $m$ tanto como queramos»? Elige cualquier error pequeño $ε>0$. Debe haber entonces una distancia $δ>0$ tal que todo paso $h$ más corto que $δ$ (pero no cero) dé una pendiente a menos de $ε$ de $m$. En símbolos: si $0<|h|<δ$ y $a+h$ está en el dominio, entonces $|[[f(a+h)−f(a)|h]]−m|<ε$. Si esto funciona con **todo** $ε$, por pequeño que sea, la derivada es $m$. Aquí $f(a)$ debe existir y el dominio debe tener puntos tan cerca de $a$ como queramos.",
+            "fr": "Que veut dire exactement « la pente s’approche de $m$ autant qu’on veut » ? Choisissez une petite erreur $ε>0$. Il doit alors exister une distance $δ>0$ telle que tout pas $h$ plus court que $δ$ (mais non nul) donne une pente à moins de $ε$ de $m$. Avec des symboles : si $0<|h|<δ$ et si $a+h$ est dans le domaine, alors $|[[f(a+h)−f(a)|h]]−m|<ε$. Si cela marche pour **tout** $ε$, aussi petit soit-il, la dérivée est $m$. Il faut ici que $f(a)$ existe et que le domaine ait des points aussi proches de $a$ qu’on veut."
           }
         },
         {
           "t": "p",
           "text": {
-            "en": "For $f(x)=x²$ at $a=1$, the secant slope at any nonzero step is $2+h$. In the graph below, the horizontal axis is the step $h$ and the vertical axis is the secant slope. The hole at $h=0$ marks the step where the original quotient is undefined. The slope error is $|(2+h)−2|=|h|$, so choosing $δ=ε$ works for every tolerance. This shows that $f′(1)=2$.",
-            "ar": "للدالة $f(x)=x²$ عند $a=1$، ميل القاطع هو $2+h$ لأي خطوة غير صفرية. في الرسم أدناه المحور الأفقي يمثّل الخطوة $h$، والمحور الرأسي يمثّل ميل القاطع. الدائرة المفتوحة عند $h=0$ تشير إلى أن الكسر الأصلي غير معرّف هناك. مقدار الخطأ في الميل هو $|(2+h)−2|=|h|$، لذلك يكفي اختيار $δ=ε$ لأي دقّة مطلوبة. وهذا يبيّن أن $f′(1)=2$.",
-            "es": "Para $f(x)=x²$ en $a=1$, la pendiente de la secante con cualquier paso no nulo es $2+h$. En la gráfica de abajo, el eje horizontal es el paso $h$ y el vertical es la pendiente de la secante. El hueco en $h=0$ marca el paso donde el cociente original no está definido. El error de la pendiente es $|(2+h)−2|=|h|$, así que elegir $δ=ε$ sirve para cualquier tolerancia. Esto muestra que $f′(1)=2$.",
-            "fr": "Pour $f(x)=x²$ en $a=1$, la pente de la sécante pour tout pas non nul est $2+h$. Sur le graphique ci-dessous, l’axe horizontal est le pas $h$ et l’axe vertical est la pente de la sécante. Le trou en $h=0$ marque le pas où le quotient de départ n’est pas défini. L’erreur sur la pente est $|(2+h)−2|=|h|$, donc choisir $δ=ε$ convient pour toute tolérance. Cela montre que $f′(1)=2$."
+            "en": "Try it with $f(x)=x²$ at $a=1$. For a step $h$, the slope of the line is $2+h$. The graph below shows this slope for each step: the step $h$ is on the horizontal axis and the slope is on the vertical axis. There is an open circle at $h=0$ because we cannot divide by zero there. The slope differs from 2 by exactly the size of the step, $|h|$. So if we want an error smaller than $ε$, a step shorter than $ε$ is enough. The derivative is $f′(1)=2$.",
+            "ar": "جرّب ذلك مع $f(x)=x²$ عند $a=1$. للخطوة $h$ يكون ميل المستقيم $2+h$. والرسم أدناه يبيّن الميل لكل خطوة: الخطوة $h$ على المحور الأفقي، والميل على المحور الرأسي. وعند $h=0$ دائرة مفتوحة لأننا لا نستطيع القسمة على صفر. والفرق بين الميل والعدد ٢ يساوي طول الخطوة نفسها $|h|$. فإذا أردنا خطأ أصغر من $ε$ تكفي خطوة أقصر من $ε$. والمشتقة هي $f′(1)=2$.",
+            "es": "Pruébalo con $f(x)=x²$ en $a=1$. Para un paso $h$, la pendiente de la recta es $2+h$. La gráfica de abajo muestra esa pendiente para cada paso: el paso $h$ está en el eje horizontal y la pendiente, en el vertical. En $h=0$ hay un círculo abierto porque ahí no podemos dividir entre cero. La diferencia entre la pendiente y 2 es justo el tamaño del paso, $|h|$. Si queremos un error menor que $ε$, basta un paso más corto que $ε$. La derivada es $f′(1)=2$.",
+            "fr": "Essayez avec $f(x)=x²$ en $a=1$. Pour un pas $h$, la pente de la droite est $2+h$. Le graphique ci-dessous montre cette pente pour chaque pas : le pas $h$ est sur l’axe horizontal et la pente sur l’axe vertical. En $h=0$, il y a un cercle ouvert, car on ne peut pas y diviser par zéro. L’écart entre la pente et 2 est exactement la taille du pas, $|h|$. Pour une erreur plus petite que $ε$, un pas plus court que $ε$ suffit. La dérivée est $f′(1)=2$."
           }
         },
         {
@@ -310,10 +281,10 @@
     {
       "t": "why",
       "text": {
-        "en": "For positive integer $n$, the same calculation for $xⁿ$ (using the binomial expansion) gives the **power rule**: the derivative of $xⁿ$ is $n xⁿ⁻¹$. Derivatives also add: the derivative of $f + g$ is $f′ + g′$, and constants factor out.",
-        "ar": "عندما يكون $n$ عدداً صحيحاً موجباً، فإن الحساب نفسه مع $xⁿ$ (باستخدام مفكوك ذي الحدين) يعطي **قاعدة القوة**: مشتقة $xⁿ$ هي $n xⁿ⁻¹$. كما أن مشتقة المجموع $f + g$ هي $f′ + g′$، والثوابت تخرج عاملاً مشتركاً.",
-        "es": "Para un entero positivo $n$, el mismo cálculo con $xⁿ$ (usando el desarrollo del binomio) da la **regla de la potencia**: la derivada de $xⁿ$ es $n xⁿ⁻¹$. Las derivadas también se suman: la derivada de $f + g$ es $f′ + g′$, y las constantes salen como factor.",
-        "fr": "Pour un entier $n$ positif, le même calcul pour $xⁿ$ (avec la formule du binôme) donne la **règle des puissances** : la dérivée de $xⁿ$ est $n xⁿ⁻¹$. Les dérivées s’additionnent aussi : la dérivée de $f + g$ est $f′ + g′$, et les constantes sortent en facteur."
+        "en": "We do not have to repeat the small steps for every function. For powers there is a short rule: bring the power down in front, then lower the power by one. So the derivative of $x²$ is $2x$, and the derivative of $x³$ is $3x²$. In general, the derivative of $xⁿ$ is $n xⁿ⁻¹$. This is the **power rule**. To differentiate a sum, differentiate each part and add. A number multiplied in front simply stays there.",
+        "ar": "لا نحتاج إلى تكرار الخطوات الصغيرة مع كل دالة. للقوى قاعدة قصيرة: أنزل الأس إلى الأمام، ثم أنقص الأس واحداً. فمشتقة $x²$ هي $2x$، ومشتقة $x³$ هي $3x²$. وبشكل عام مشتقة $xⁿ$ هي $n xⁿ⁻¹$. وهذه هي **قاعدة القوة**. ولنشتق مجموعاً نشتق كل جزء ثم نجمع. أما العدد المضروب في الأمام فيبقى كما هو.",
+        "es": "No hace falta repetir los pasos pequeños con cada función. Para las potencias hay una regla corta: baja el exponente delante y réstale uno. Así, la derivada de $x²$ es $2x$ y la de $x³$ es $3x²$. En general, la derivada de $xⁿ$ es $n xⁿ⁻¹$. Es la **regla de la potencia**. Para derivar una suma, deriva cada parte y suma. Un número que multiplica delante se queda como está.",
+        "fr": "Inutile de refaire les petits pas pour chaque fonction. Pour les puissances, il y a une règle courte : descendez l’exposant devant, puis diminuez-le de un. La dérivée de $x²$ est donc $2x$ et celle de $x³$ est $3x²$. En général, la dérivée de $xⁿ$ est $n xⁿ⁻¹$. C’est la **règle de la puissance**. Pour dériver une somme, dérivez chaque partie et additionnez. Un nombre qui multiplie devant reste tel quel."
       }
     },
     {
@@ -441,10 +412,10 @@
             "fr": "Apprentissage automatique"
           },
           "text": {
-            "en": "A program learns by making small changes that lower its error. The derivative tells it which way to go.",
-            "ar": "يتعلّم البرنامج بتغييرات صغيرة تقلّل خطأه، والمشتقة تخبره بأي اتجاه يتحرك.",
-            "es": "Un programa aprende con pequeños cambios que reducen su error. La derivada le dice hacia dónde ir.",
-            "fr": "Un programme apprend par petits changements qui réduisent son erreur. La dérivée lui indique dans quel sens aller."
+            "en": "A program learns by making many tiny changes and keeping its mistakes small. The derivative tells it whether a number should go up or down to make the mistake smaller.",
+            "ar": "يتعلّم البرنامج بأن يجري تعديلات صغيرة كثيرة ليقلّل خطأه. والمشتقة تخبره هل يزيد العدد أم ينقصه لكي يصغر الخطأ.",
+            "es": "Un programa aprende haciendo muchos cambios pequeños para reducir su error. La derivada le dice si debe subir o bajar un número para que el error sea menor.",
+            "fr": "Un programme apprend en faisant beaucoup de petits changements pour réduire son erreur. La dérivée lui dit s’il faut augmenter ou diminuer un nombre pour que l’erreur soit plus petite."
           }
         },
         {
@@ -572,10 +543,10 @@
     {
       "t": "p",
       "text": {
-        "en": "Zoom in on $(1,1)$ on the graph of $y=x²$. Track the slope from that fixed point to its neighbour as the distance shrinks.",
-        "ar": "كبّر الرسم حول $(1,1)$ على منحنى $y=x²$. تتبّع الميل بين هذه النقطة الثابتة ونقطة مجاورة كلّما صغرت المسافة.",
-        "es": "Amplía alrededor de $(1,1)$ en la gráfica de $y=x²$. Sigue la pendiente desde ese punto fijo hasta su vecino a medida que la distancia se reduce.",
-        "fr": "Zoomez sur $(1,1)$ dans le graphique de $y=x²$. Suivez la pente entre ce point fixe et son voisin quand la distance diminue."
+        "en": "Zoom in on the curve $y=x²$ around the point $(1,1)$. Keep this point fixed, bring a second point closer and closer to it, and watch the slope between them.",
+        "ar": "كبّر الرسم حول النقطة $(1,1)$ على المنحنى $y=x²$. ثبّت هذه النقطة، وقرّب منها نقطة ثانية شيئاً فشيئاً، وراقب الميل بينهما.",
+        "es": "Amplía la curva $y=x²$ alrededor del punto $(1,1)$. Deja fijo ese punto, acerca cada vez más un segundo punto y observa la pendiente entre los dos.",
+        "fr": "Zoomez sur la courbe $y=x²$ autour du point $(1,1)$. Gardez ce point fixe, rapprochez-en peu à peu un second point et observez la pente entre les deux."
       }
     },
     {
@@ -585,10 +556,10 @@
     {
       "t": "why",
       "text": {
-        "en": "The secant slope is $[(1+h)²−1]/h=2+h$. As $h$ tends to zero it tends to 2, the tangent slope. The graph increasingly resembles its tangent near the chosen point.",
-        "ar": "ميل القاطع $[(1+h)²−1]/h=2+h$. عندما تقترب $h$ من الصفر يقترب الميل من ٢، وهو ميل المماس. ويزداد شبه المنحنى بمماسه قرب النقطة.",
-        "es": "La pendiente de la secante es $[(1+h)²−1]/h=2+h$. Cuando $h$ tiende a cero, tiende a 2, la pendiente de la tangente. Cerca del punto elegido, la gráfica se parece cada vez más a su tangente.",
-        "fr": "La pente de la sécante est $[(1+h)²−1]/h=2+h$. Quand $h$ tend vers zéro, elle tend vers 2, la pente de la tangente. Près du point choisi, le graphique ressemble de plus en plus à sa tangente."
+        "en": "If the second point is a step $h$ away, the slope is $[(1+h)²−1]/h=2+h$. A step of 0.1 gives 2.1 and a step of 0.01 gives 2.01. So the slope approaches 2, which is the slope of the tangent. The more we zoom in, the more the curve looks like that straight line.",
+        "ar": "إذا كانت النقطة الثانية تبعد خطوة $h$ فالميل هو $[(1+h)²−1]/h=2+h$. الخطوة ٠٫١ تعطي ٢٫١، والخطوة ٠٫٠١ تعطي ٢٫٠١. إذن يقترب الميل من ٢، وهو ميل المماس. وكلما كبّرنا الرسم أكثر بدا المنحنى أشبه بهذا المستقيم.",
+        "es": "Si el segundo punto está a un paso $h$, la pendiente es $[(1+h)²−1]/h=2+h$. Un paso de 0.1 da 2.1 y uno de 0.01 da 2.01. Así, la pendiente se acerca a 2, que es la pendiente de la tangente. Cuanto más ampliamos, más se parece la curva a esa recta.",
+        "fr": "Si le second point est à un pas $h$, la pente est $[(1+h)²−1]/h=2+h$. Un pas de 0.1 donne 2.1 et un pas de 0.01 donne 2.01. La pente s’approche donc de 2, qui est la pente de la tangente. Plus on zoome, plus la courbe ressemble à cette droite."
       }
     },
     {
@@ -748,10 +719,10 @@
       "t": "summary",
       "items": [
         {
-          "en": "The derivative is the limit of secant slopes: the slope of the tangent.",
-          "ar": "المشتقة هي نهاية ميول القواطع، أي ميل المماس.",
-          "es": "La derivada es el límite de las pendientes de las secantes: la pendiente de la tangente.",
-          "fr": "La dérivée est la limite des pentes des sécantes : la pente de la tangente."
+          "en": "The derivative is the speed of change at one moment. On a graph it is the slope of the tangent.",
+          "ar": "المشتقة هي سرعة التغيّر في لحظة واحدة، وعلى الرسم هي ميل المماس.",
+          "es": "La derivada es la rapidez del cambio en un momento. En una gráfica es la pendiente de la tangente.",
+          "fr": "La dérivée est la vitesse du changement à un instant. Sur un graphique, c’est la pente de la tangente."
         },
         {
           "en": "Power rule: $(xⁿ)′ = n xⁿ⁻¹$.",
@@ -760,10 +731,10 @@
           "fr": "Règle des puissances : $(xⁿ)′ = n xⁿ⁻¹$."
         },
         {
-          "en": "Where $f′ = 0$ the graph can have a maximum or a minimum.",
-          "ar": "حيث $f′ = 0$ قد يكون للمنحنى قيمة عظمى أو صغرى.",
-          "es": "Donde $f′ = 0$, la gráfica puede tener un máximo o un mínimo.",
-          "fr": "Là où $f′ = 0$, le graphique peut avoir un maximum ou un minimum."
+          "en": "Where the curve is level, $f′ = 0$. The curve may have its highest or lowest point there.",
+          "ar": "حيث يكون المنحنى مستوياً يكون $f′ = 0$. وقد تكون هناك أعلى نقطة على المنحنى أو أدنى نقطة.",
+          "es": "Donde la curva está horizontal, $f′ = 0$. Ahí puede estar su punto más alto o más bajo.",
+          "fr": "Là où la courbe est horizontale, $f′ = 0$. Elle peut y avoir son point le plus haut ou le plus bas."
         }
       ]
     }
@@ -861,10 +832,10 @@
     }
   ],
   "definition": {
-    "en": "The derivative tells how fast something is changing at one moment. On a graph, it is the slope of the line that just follows the curve at that point, called the tangent.",
-    "ar": "المشتقة تبيّن مدى سرعة تغيّر شيء ما في لحظة واحدة. وعلى الرسم هي ميل المماس، أي المستقيم الذي يساير المنحنى عند تلك النقطة.",
-    "es": "La derivada dice qué tan rápido cambia algo en un momento. En una gráfica es la pendiente de la tangente, la recta que sigue a la curva en ese punto.",
-    "fr": "La dérivée dit à quelle vitesse une chose change à un instant donné. Sur un graphique, c’est la pente de la tangente, la droite qui suit la courbe en ce point."
+    "en": "The derivative tells us how fast something is changing at one single moment. A car's speedometer shows exactly this: not the average speed of the trip, but the speed right now. On a graph, the derivative is the steepness of the curve at one point. We measure it with the straight line that just follows the curve there, called the **tangent**.",
+    "ar": "المشتقة تخبرنا بسرعة تغيّر شيء ما في لحظة واحدة. وهذا ما يعرضه عدّاد السرعة في السيارة: ليس متوسط سرعة الرحلة، بل السرعة الآن. وعلى الرسم، المشتقة هي مقدار انحدار المنحنى عند نقطة واحدة. ونقيسه بالمستقيم الذي يساير المنحنى عند تلك النقطة، واسمه **المماس**.",
+    "es": "La derivada nos dice con qué rapidez cambia algo en un solo momento. Es justo lo que muestra el velocímetro de un coche: no la velocidad media del viaje, sino la de ahora. En una gráfica, la derivada es la inclinación de la curva en un punto. La medimos con la recta que sigue la curva justo ahí, llamada **tangente**.",
+    "fr": "La dérivée nous dit à quelle vitesse une chose change à un instant précis. C’est ce qu’affiche le compteur d’une voiture : non pas la vitesse moyenne du trajet, mais la vitesse en ce moment. Sur un graphique, la dérivée est la pente de la courbe en un point. On la mesure avec la droite qui suit la courbe à cet endroit, appelée **tangente**."
   },
   "definitionNote": {
     "en": "The red line follows the curve at the green point. If it were steeper, the change there would be faster.",

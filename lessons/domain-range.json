@@ -83,10 +83,10 @@
     {
       "t": "p",
       "text": {
-        "en": "A relation connects inputs to outputs. A function is a relation in which every declared input has exactly one output. The domain is the set of inputs; the codomain is the set of allowed outputs; the range is the set actually reached. In the exam example, the domain is {Ahmad, Sara, Omar}, the illustrated codomain is {85, 90, 100}, and the range is {85, 90}. Different inputs may share an output.",
-        "ar": "العلاقة تربط المدخلات بالمخرجات. الدالة علاقة يكون لكل مدخل معلن فيها مخرج واحد بالضبط. المجال مجموعة المدخلات، والمجال المقابل مجموعة المخرجات المسموح بها، والمدى مجموعة المخرجات التي تظهر فعلاً. في مثال الامتحان المجال هو {أحمد، سارة، عمر} والمجال المقابل الموضح هو {85، 90، 100} والمدى {85، 90}. وقد يشترك مدخلان في المخرج نفسه.",
-        "es": "Una relación conecta entradas con salidas. Una función es una relación en la que cada entrada declarada tiene exactamente una salida. El dominio es el conjunto de entradas; el codominio, el conjunto de salidas permitidas; el rango, el conjunto que realmente se alcanza. En el ejemplo del examen, el dominio es {Ahmad, Sara, Omar}, el codominio ilustrado es {85, 90, 100} y el rango es {85, 90}. Entradas distintas pueden compartir una salida.",
-        "fr": "Une relation relie des entrées à des sorties. Une fonction est une relation où chaque entrée déclarée a exactement une sortie. Le domaine est l’ensemble des entrées ; l’ensemble d’arrivée est l’ensemble des sorties permises ; l’image est l’ensemble des sorties réellement atteintes. Dans l’exemple de l’examen, le domaine est {Ahmad, Sara, Omar}, l’ensemble d’arrivée représenté est {85, 90, 100} et l’image est {85, 90}. Des entrées différentes peuvent avoir la même sortie."
+        "en": "Look at the exam example. Each student is matched with one mark, so this is a **function**. The **domain** is the list of students: {Ahmad, Sara, Omar}. The marks shown on the right, {85, 90, 100}, are the marks that were possible; this list is called the **codomain**. But nobody got 100. The marks that really appear, {85, 90}, are the **range**. Two students may have the same mark. What is not allowed is one student with two marks.",
+        "ar": "انظر إلى مثال الامتحان. لكل طالب علامة واحدة، فهذه **دالة**. **المجال** هو قائمة الطلاب: {أحمد، سارة، عمر}. والعلامات الظاهرة في الجهة الأخرى {85، 90، 100} هي العلامات التي كانت ممكنة، وتسمّى هذه القائمة **المجال المقابل**. لكن لم يحصل أحد على 100. والعلامات التي ظهرت فعلاً {85، 90} هي **المدى**. ويمكن أن يحصل طالبان على العلامة نفسها. أما غير المسموح فهو أن يكون لطالب واحد علامتان.",
+        "es": "Mira el ejemplo del examen. A cada estudiante le corresponde una sola nota, así que es una **función**. El **dominio** es la lista de estudiantes: {Ahmad, Sara, Omar}. Las notas que se muestran al otro lado, {85, 90, 100}, son las que eran posibles; esa lista se llama **codominio**. Pero nadie sacó 100. Las notas que de verdad aparecen, {85, 90}, son el **rango**. Dos estudiantes pueden tener la misma nota. Lo que no se permite es un estudiante con dos notas.",
+        "fr": "Regardez l’exemple de l’examen. Chaque élève a une seule note, c’est donc une **fonction**. Le **domaine** est la liste des élèves : {Ahmad, Sara, Omar}. Les notes affichées de l’autre côté, {85, 90, 100}, sont celles qui étaient possibles ; cette liste s’appelle l’**ensemble d’arrivée**. Mais personne n’a eu 100. Les notes qui apparaissent vraiment, {85, 90}, forment l’**image**. Deux élèves peuvent avoir la même note. Ce qui est interdit, c’est un élève avec deux notes."
       }
     },
     {
@@ -191,10 +191,10 @@
     {
       "t": "def",
       "text": {
-        "en": "A function $f$ assigns to each input $x$ in its **domain** exactly one output $f(x)$. The **range** is the set of all outputs.",
-        "ar": "الدالة $f$ تربط كل مدخل $x$ في **مجالها** بمخرج واحد فقط $f(x)$. و**المدى** مجموعة كل المخرجات.",
-        "es": "Una función $f$ asigna a cada entrada $x$ de su **dominio** exactamente una salida $f(x)$. El **rango** es el conjunto de todas las salidas.",
-        "fr": "Une fonction $f$ associe à chaque entrée $x$ de son **domaine** exactement une sortie $f(x)$. L’**image** est l’ensemble de toutes les sorties."
+        "en": "A function $f$ gives exactly one output for every input $x$ in its **domain**. We write this output $f(x)$. The **range** is the collection of all the outputs that appear.",
+        "ar": "الدالة $f$ تعطي ناتجاً واحداً فقط لكل مدخل $x$ في **مجالها**. ونكتب هذا الناتج $f(x)$. و**المدى** هو كل النواتج التي تظهر.",
+        "es": "Una función $f$ da exactamente una salida para cada entrada $x$ de su **dominio**. Escribimos esa salida $f(x)$. El **rango** son todas las salidas que aparecen.",
+        "fr": "Une fonction $f$ donne exactement une sortie pour chaque entrée $x$ de son **domaine**. On note cette sortie $f(x)$. L’**image** est l’ensemble de toutes les sorties qui apparaissent."
       }
     },
     {
@@ -250,10 +250,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Inputs are left out of the domain when the rule makes no sense for them: we cannot divide by 0, and (with real numbers) we cannot take the square root of a negative number. On a graph, the domain is how far the curve spreads left and right; the range is how far it spreads up and down.",
-        "ar": "تُستبعد من المجال المدخلات التي لا معنى للقاعدة عندها: لا يمكننا القسمة على الصفر، ولا أخذ الجذر التربيعي لعدد سالب (في الأعداد الحقيقية). وعلى الرسم البياني يكون المجال مدى امتداد المنحنى يميناً ويساراً، والمدى مدى امتداده إلى الأعلى والأسفل.",
-        "es": "Se dejan fuera del dominio las entradas para las que la regla no tiene sentido: no podemos dividir entre 0 ni (con números reales) sacar la raíz cuadrada de un número negativo. En una gráfica, el dominio es lo que la curva se extiende a izquierda y derecha; el rango, lo que se extiende arriba y abajo.",
-        "fr": "On exclut du domaine les entrées pour lesquelles la règle n’a pas de sens : on ne peut pas diviser par 0 et (avec les nombres réels) on ne peut pas prendre la racine carrée d’un nombre négatif. Sur un graphique, le domaine est l’étendue de la courbe de gauche à droite ; l’image est son étendue de bas en haut."
+        "en": "Some numbers break the rule, so we leave them out of the domain. For example, you cannot divide by zero, and with ordinary (real) numbers you cannot take the square root of a negative number. On a graph you can see both ideas. Look from left to right to find the domain: which $x$ values does the graph cover? Look from bottom to top to find the range: which heights does it reach?",
+        "ar": "بعض الأعداد لا تصلح للقاعدة، فنتركها خارج المجال. مثلاً لا يمكنك القسمة على الصفر، ولا يمكنك مع الأعداد العادية (الحقيقية) أن تأخذ الجذر التربيعي لعدد سالب. ويمكنك أن ترى الفكرتين على الرسم. انظر من اليسار إلى اليمين لتجد المجال: أي قيم $x$ يغطيها المنحنى؟ وانظر من الأسفل إلى الأعلى لتجد المدى: إلى أي ارتفاعات يصل؟",
+        "es": "Algunos números rompen la regla, así que los dejamos fuera del dominio. Por ejemplo, no se puede dividir entre cero y, con los números corrientes (reales), no hay raíz cuadrada de un número negativo. En una gráfica se ven las dos ideas. Mira de izquierda a derecha para hallar el dominio: ¿qué valores de $x$ cubre? Mira de abajo arriba para hallar el rango: ¿a qué alturas llega?",
+        "fr": "Certains nombres cassent la règle : on les laisse hors du domaine. Par exemple, on ne peut pas diviser par zéro et, avec les nombres ordinaires (réels), on ne peut pas prendre la racine carrée d’un nombre négatif. Sur un graphique, on voit les deux idées. Regardez de gauche à droite pour le domaine : quelles valeurs de $x$ la courbe couvre-t-elle ? Regardez de bas en haut pour l’image : quelles hauteurs atteint-elle ?"
       }
     },
     {
@@ -476,10 +476,10 @@
     }
   ],
   "definition": {
-    "en": "A function gives exactly one output for each allowed input. The domain is the set of allowed inputs. The range is the set of outputs that actually appear.",
-    "ar": "الدالة تعطي ناتجاً واحداً فقط لكل مُدخل مسموح. المجال هو مجموعة المدخلات المسموحة، والمدى هو مجموعة النواتج التي تظهر فعلاً.",
-    "es": "Una función da exactamente una salida para cada entrada permitida. El dominio es el conjunto de entradas permitidas. El rango es el conjunto de salidas que aparecen de verdad.",
-    "fr": "Une fonction donne exactement une sortie pour chaque entrée permise. Le domaine est l’ensemble des entrées permises. L’image est l’ensemble des sorties réellement obtenues."
+    "en": "A function is like a machine: you put something in and it gives you one thing out, always the same one for the same input. The domain is everything you are allowed to put in. The range is everything that can actually come out.",
+    "ar": "الدالة مثل آلة: تُدخل فيها شيئاً فتعطيك شيئاً واحداً، وتعطي دائماً الناتج نفسه للمدخل نفسه. والمجال هو كل ما يُسمح لك بإدخاله. والمدى هو كل ما يمكن أن يخرج منها فعلاً.",
+    "es": "Una función es como una máquina: metes algo y te da una sola cosa, siempre la misma para la misma entrada. El dominio es todo lo que puedes meter. El rango es todo lo que de verdad puede salir.",
+    "fr": "Une fonction est comme une machine : on y met quelque chose et elle donne une seule chose, toujours la même pour la même entrée. Le domaine est tout ce que l’on a le droit d’y mettre. L’image est tout ce qui peut vraiment en sortir."
   },
   "definitionNote": {
     "en": "Follow the arrows: the rule is “multiply by 2”. One arrow leaves each input.",

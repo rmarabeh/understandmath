@@ -22,16 +22,16 @@
   ],
   "objectives": [
     {
-      "en": "The product rule adds the contribution of each changing factor. The quotient rule combines a changing numerator and denominator and requires a nonzero denominator.",
-      "ar": "تجمع قاعدة الضرب مساهمة كل عامل متغيّر. تجمع قاعدة القسمة أثر تغيّر البسط والمقام وتتطلّب مقاماً غير صفري.",
-      "es": "La regla del producto suma la aportación de cada factor que cambia. La regla del cociente combina un numerador y un denominador que cambian y exige un denominador distinto de cero.",
-      "fr": "La règle du produit additionne la contribution de chaque facteur qui change. La règle du quotient combine un numérateur et un dénominateur qui changent et exige un dénominateur non nul."
+      "en": "Add the effect of each changing quantity when two are multiplied, and handle division when the bottom is not zero.",
+      "ar": "جمع أثر كل مقدار متغيّر عندما نضرب مقدارين، والتعامل مع القسمة عندما لا يكون المقام صفراً.",
+      "es": "Sumar el efecto de cada cantidad que cambia al multiplicar dos, y tratar la división cuando el denominador no es cero.",
+      "fr": "Additionner l’effet de chaque quantité qui change dans un produit, et traiter la division quand le dénominateur n’est pas nul."
     },
     {
-      "en": "A change in revenue can come from price changes and changes in how many units are sold.",
-      "ar": "قد يتغيّر الإيراد بفعل تغيّر السعر أو عدد الوحدات المباعة.",
-      "es": "Un cambio en los ingresos puede venir de cambios de precio y de cambios en la cantidad de unidades vendidas.",
-      "fr": "Une variation de recette peut venir de changements de prix et de changements du nombre d’unités vendues."
+      "en": "See why a shop's income can change through its price, through the number of items sold, or through both.",
+      "ar": "فهم كيف يتغيّر دخل المتجر بسبب السعر أو عدد القطع المبيعة أو كليهما.",
+      "es": "Ver cómo los ingresos de una tienda cambian por el precio, por el número de ventas o por ambos.",
+      "fr": "Voir comment les recettes d’un magasin changent à cause du prix, du nombre de ventes ou des deux."
     }
   ],
   "blocks": [
@@ -113,10 +113,10 @@
     {
       "t": "def",
       "text": {
-        "en": "The product rule finds the derivative of two changing quantities multiplied together: let one change at a time, then add the two effects. The quotient rule does the same job for a division, when the denominator is not zero.",
-        "ar": "قاعدة الضرب تجد مشتقة مقدارين متغيّرين مضروبين معاً: نترك كل مقدار يتغيّر وحده، ثم نجمع الأثرين. وقاعدة القسمة تفعل ذلك مع القسمة، بشرط ألا يكون المقام صفراً.",
-        "es": "La regla del producto da la derivada de dos cantidades variables multiplicadas: se deja cambiar una cada vez y se suman los dos efectos. La regla del cociente hace lo mismo con una división, si el denominador no es cero.",
-        "fr": "La règle du produit donne la dérivée de deux quantités variables multipliées : on fait varier l’une, puis l’autre, et on additionne les deux effets. La règle du quotient fait de même pour une division, si le dénominateur n’est pas nul."
+        "en": "Suppose two changing quantities are multiplied, like the length and width of a growing rectangle. To find how fast the product changes, let the first one change while the second stays still, then let the second change while the first stays still, and add the two effects. This is the **product rule**: $(uv)′ = u′v + uv′$. The **quotient rule** does the same job when one quantity is divided by another that is not zero.",
+        "ar": "لنفترض أن مقدارين متغيّرين مضروبان معاً، مثل طول مستطيل يكبر وعرضه. لنعرف سرعة تغيّر الناتج نترك الأول يتغيّر ونثبّت الثاني، ثم نترك الثاني يتغيّر ونثبّت الأول، ثم نجمع الأثرين. هذه هي **قاعدة الضرب**: $(uv)′ = u′v + uv′$. أما **قاعدة القسمة** فتفعل ذلك عندما نقسم مقداراً على مقدار آخر لا يساوي صفراً.",
+        "es": "Supón que se multiplican dos cantidades que cambian, como el largo y el ancho de un rectángulo que crece. Para saber con qué rapidez cambia el producto, deja que cambie la primera con la segunda quieta, luego la segunda con la primera quieta, y suma los dos efectos. Es la **regla del producto**: $(uv)′ = u′v + uv′$. La **regla del cociente** hace lo mismo cuando una cantidad se divide entre otra que no es cero.",
+        "fr": "Supposons que deux quantités qui changent soient multipliées, comme la longueur et la largeur d’un rectangle qui grandit. Pour savoir à quelle vitesse le produit change, laissez la première changer pendant que la seconde reste fixe, puis l’inverse, et additionnez les deux effets. C’est la **règle du produit** : $(uv)′ = u′v + uv′$. La **règle du quotient** fait la même chose quand une quantité est divisée par une autre, non nulle."
       }
     },
     {
@@ -212,10 +212,10 @@
             "fr": "Recette"
           },
           "text": {
-            "en": "A shop's income is price × number sold. If both change, add two effects: the price change on what is sold, and the sales change at the current price.",
-            "ar": "دخل المتجر = السعر × الكمية المبيعة. إذا تغيّر الاثنان فاجمع أثرين: أثر تغيّر السعر في الكمية المبيعة، وأثر تغيّر الكمية بالسعر الحالي.",
-            "es": "El ingreso de una tienda es precio × cantidad vendida. Si cambian ambos, suma dos efectos: el del precio sobre lo vendido y el de la cantidad al precio actual.",
-            "fr": "La recette d’un magasin est prix × quantité vendue. Si les deux changent, additionnez deux effets : celui du prix sur la quantité vendue et celui de la quantité au prix actuel."
+            "en": "A shop's income is the price times the number of items sold. If the price goes up and fewer items are sold, there are two effects. The higher price brings in more money for each item, and the lost sales take money away. Add the two effects to see whether the income goes up or down.",
+            "ar": "دخل المتجر يساوي السعر مضروباً في عدد القطع المبيعة. إذا ارتفع السعر وقلّ عدد القطع المبيعة فهناك أثران: السعر الأعلى يزيد ما نكسبه من كل قطعة، ونقص المبيعات يخسّرنا مالاً. نجمع الأثرين لنعرف هل زاد الدخل أم نقص.",
+            "es": "Los ingresos de una tienda son el precio por el número de artículos vendidos. Si el precio sube y se venden menos, hay dos efectos. El precio más alto da más dinero por artículo y las ventas perdidas lo quitan. Suma los dos efectos para ver si los ingresos suben o bajan.",
+            "fr": "Les recettes d’un magasin sont le prix multiplié par le nombre d’articles vendus. Si le prix monte et que l’on vend moins, il y a deux effets. Le prix plus élevé rapporte plus par article, et les ventes perdues font perdre de l’argent. Additionnez les deux effets pour voir si les recettes montent ou baissent."
           }
         }
       ]
@@ -285,10 +285,10 @@
           "fr": "Un produit change de deux façons, une pour chaque facteur. On additionne les deux changements."
         },
         {
-          "en": "Differentiate one factor at a time and add both contributions.",
-          "ar": "اشتق عاملاً واحداً في كل حد ثم اجمع المساهمتين.",
-          "es": "Deriva un factor cada vez y suma ambas aportaciones.",
-          "fr": "Dérivez un facteur à la fois et additionnez les deux contributions."
+          "en": "Differentiate one quantity at a time while the other stays as it is, then add.",
+          "ar": "نشتق مقداراً واحداً في كل مرة ونترك الآخر كما هو، ثم نجمع.",
+          "es": "Deriva una cantidad cada vez y deja la otra como está; luego suma.",
+          "fr": "Dérivez une quantité à la fois en laissant l’autre telle quelle, puis additionnez."
         }
       ]
     }
@@ -300,10 +300,10 @@
     }
   ],
   "definition": {
-    "en": "The product rule finds the derivative of two changing quantities multiplied together: let one change at a time, then add the two effects. The quotient rule does the same job for a division, when the denominator is not zero.",
-    "ar": "قاعدة الضرب تجد مشتقة مقدارين متغيّرين مضروبين معاً: نترك كل مقدار يتغيّر وحده، ثم نجمع الأثرين. وقاعدة القسمة تفعل ذلك مع القسمة، بشرط ألا يكون المقام صفراً.",
-    "es": "La regla del producto da la derivada de dos cantidades variables multiplicadas: se deja cambiar una cada vez y se suman los dos efectos. La regla del cociente hace lo mismo con una división, si el denominador no es cero.",
-    "fr": "La règle du produit donne la dérivée de deux quantités variables multipliées : on fait varier l’une, puis l’autre, et on additionne les deux effets. La règle du quotient fait de même pour une division, si le dénominateur n’est pas nul."
+    "en": "Suppose two changing quantities are multiplied, like the length and width of a growing rectangle. To find how fast the product changes, let the first one change while the second stays still, then let the second change while the first stays still, and add the two effects. This is the **product rule**: $(uv)′ = u′v + uv′$. The **quotient rule** does the same job when one quantity is divided by another that is not zero.",
+    "ar": "لنفترض أن مقدارين متغيّرين مضروبان معاً، مثل طول مستطيل يكبر وعرضه. لنعرف سرعة تغيّر الناتج نترك الأول يتغيّر ونثبّت الثاني، ثم نترك الثاني يتغيّر ونثبّت الأول، ثم نجمع الأثرين. هذه هي **قاعدة الضرب**: $(uv)′ = u′v + uv′$. أما **قاعدة القسمة** فتفعل ذلك عندما نقسم مقداراً على مقدار آخر لا يساوي صفراً.",
+    "es": "Supón que se multiplican dos cantidades que cambian, como el largo y el ancho de un rectángulo que crece. Para saber con qué rapidez cambia el producto, deja que cambie la primera con la segunda quieta, luego la segunda con la primera quieta, y suma los dos efectos. Es la **regla del producto**: $(uv)′ = u′v + uv′$. La **regla del cociente** hace lo mismo cuando una cantidad se divide entre otra que no es cero.",
+    "fr": "Supposons que deux quantités qui changent soient multipliées, comme la longueur et la largeur d’un rectangle qui grandit. Pour savoir à quelle vitesse le produit change, laissez la première changer pendant que la seconde reste fixe, puis l’inverse, et additionnez les deux effets. C’est la **règle du produit** : $(uv)′ = u′v + uv′$. La **règle du quotient** fait la même chose quand une quantité est divisée par une autre, non nulle."
   },
   "definitionNote": {
     "en": "The rectangle has area $u×v$. When $u$ grows we gain the green strip. When $v$ grows we gain the orange strip.",

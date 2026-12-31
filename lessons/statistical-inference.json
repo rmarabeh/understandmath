@@ -22,22 +22,22 @@
   },
   "objectives": [
     {
-      "en": "Distinguish a sample from a population.",
-      "ar": "التمييز بين العينة والمجتمع.",
-      "es": "Distinguir una muestra de una población.",
-      "fr": "Distinguer un échantillon d’une population."
+      "en": "Tell the sample (the people we ask) apart from the population (everyone).",
+      "ar": "التمييز بين العيّنة (من نسألهم) والمجتمع (الجميع).",
+      "es": "Distinguir la muestra (a quienes preguntamos) de la población (todos).",
+      "fr": "Distinguer l’échantillon (les gens interrogés) de la population (tout le monde)."
     },
     {
-      "en": "Interpret a confidence interval and margin of error.",
-      "ar": "تفسير فترة الثقة وهامش الخطأ.",
-      "es": "Interpretar un intervalo de confianza y un margen de error.",
-      "fr": "Interpréter un intervalle de confiance et une marge d’erreur."
+      "en": "Understand a result such as \"60%, give or take 3%\".",
+      "ar": "فهم نتيجة مثل «٦٠٪ بزيادة أو نقصان ٣٪».",
+      "es": "Entender un resultado como «60%, más o menos 3%».",
+      "fr": "Comprendre un résultat comme « 60 %, à 3 % près »."
     },
     {
-      "en": "Understand the idea of a significance test.",
-      "ar": "فهم فكرة اختبار الدلالة.",
-      "es": "Entender la idea de una prueba de significación.",
-      "fr": "Comprendre l’idée d’un test de signification."
+      "en": "Ask whether a difference is real or could be luck.",
+      "ar": "السؤال: هل الفرق حقيقي أم يمكن أن يكون صدفة؟",
+      "es": "Preguntarse si una diferencia es real o podría ser suerte.",
+      "fr": "Se demander si une différence est réelle ou peut être due au hasard."
     }
   ],
   "blocks": [
@@ -138,10 +138,10 @@
     {
       "t": "p",
       "text": {
-        "en": "Random groups always differ a little by chance. **Statistical inference** measures how big a difference chance alone usually produces. If the observed difference is much bigger, we conclude the effect is probably real. The same reasoning lets a poll of 1000 people describe a whole country.",
-        "ar": "المجموعات العشوائية تختلف دائماً قليلاً بالصدفة. و**الاستدلال الإحصائي** يقيس حجم الفرق الذي تنتجه الصدفة وحدها عادةً. فإذا كان الفرق المشاهد أكبر بكثير استنتجنا أن الأثر حقيقي على الأرجح. والمنطق نفسه يمكّن استطلاعاً لألف شخص من وصف بلد كامل.",
-        "es": "Los grupos aleatorios siempre difieren un poco por azar. La **inferencia estadística** mide cuán grande es la diferencia que suele producir el azar por sí solo. Si la diferencia observada es mucho mayor, concluimos que el efecto probablemente es real. El mismo razonamiento permite que una encuesta a 1000 personas describa todo un país.",
-        "fr": "Des groupes tirés au hasard diffèrent toujours un peu. L’**inférence statistique** mesure l’ampleur de la différence que le hasard produit habituellement à lui seul. Si la différence observée est bien plus grande, on conclut que l’effet est probablement réel. Le même raisonnement permet à un sondage de 1000 personnes de décrire tout un pays."
+        "en": "Even if the drug did nothing, the two groups would rarely give exactly the same number. So we ask: how big a difference does luck alone usually make? If the difference we see is much bigger than that, the drug probably works. If it is about the same size, we cannot be sure. This way of thinking is called **statistical inference**. It also lets us describe a whole country by asking only a thousand people.",
+        "ar": "حتى لو لم يكن للدواء أي أثر، فنادراً ما تعطي المجموعتان العدد نفسه تماماً. لذلك نسأل: ما حجم الفرق الذي تصنعه الصدفة وحدها في العادة؟ إذا كان الفرق الذي نراه أكبر من ذلك بكثير، فالدواء فعّال على الأرجح. وإذا كان بالحجم نفسه تقريباً، فلا يمكننا أن نتأكد. هذه الطريقة في التفكير اسمها **الاستدلال الإحصائي**. وبها نستطيع أن نصف بلداً كاملاً بسؤال ألف شخص فقط.",
+        "es": "Aunque el medicamento no hiciera nada, los dos grupos rara vez darían exactamente el mismo número. Por eso preguntamos: ¿qué diferencia suele producir el azar por sí solo? Si la diferencia que vemos es mucho mayor, es probable que el medicamento funcione. Si es más o menos igual, no podemos estar seguros. Esta forma de pensar se llama **inferencia estadística**. También permite describir un país entero preguntando solo a mil personas.",
+        "fr": "Même si le médicament ne faisait rien, les deux groupes donneraient rarement exactement le même nombre. On demande donc : quelle différence le hasard seul produit-il d’habitude ? Si la différence observée est bien plus grande, le médicament agit probablement. Si elle est du même ordre, on ne peut pas être sûr. Cette façon de penser s’appelle l’**inférence statistique**. Elle permet aussi de décrire un pays entier en interrogeant seulement mille personnes."
       }
     },
     {
@@ -174,19 +174,19 @@
     {
       "t": "def",
       "text": {
-        "en": "**Sampling bias** occurs when the way we select or reach people systematically favours some groups over others. Increasing the sample size can reduce chance variation while leaving that bias in place.",
-        "ar": "**تحيّز العيّنة** يحدث عندما تجعل طريقة الاختيار أو التواصل مشاركة بعض الفئات أرجح من غيرها بصورة منتظمة. زيادة حجم العيّنة قد تقلّل التفاوت الناتج عن الصدفة بينما يبقى هذا التحيّز.",
-        "es": "El **sesgo de muestreo** aparece cuando la forma de seleccionar o de contactar a las personas favorece sistemáticamente a unos grupos sobre otros. Aumentar el tamaño de la muestra puede reducir la variación por azar y dejar intacto ese sesgo.",
-        "fr": "Il y a **biais d’échantillonnage** quand la façon de choisir ou de joindre les personnes favorise systématiquement certains groupes. Augmenter la taille de l’échantillon peut réduire les variations dues au hasard sans supprimer ce biais."
+        "en": "A sample is **biased** when the way we choose people makes some groups more likely to be included than others. For example, if you ask only people in a library about reading, you will hear that everyone loves reading. Asking more people in the same library does not fix this.",
+        "ar": "تكون العيّنة **متحيّزة** عندما تجعل طريقة اختيار الناس بعض الفئات أكثر حضوراً من غيرها. مثلاً، إذا سألت عن القراءة الموجودين في المكتبة فقط، فستسمع أن الجميع يحب القراءة. وسؤال عدد أكبر من الناس في المكتبة نفسها لا يصلح هذا الخطأ.",
+        "es": "Una muestra está **sesgada** cuando la forma de elegir a las personas hace que unos grupos tengan más posibilidades de entrar que otros. Por ejemplo, si preguntas sobre la lectura solo en una biblioteca, oirás que a todos les encanta leer. Preguntar a más gente en la misma biblioteca no lo arregla.",
+        "fr": "Un échantillon est **biaisé** quand la façon de choisir les gens favorise certains groupes. Par exemple, si l’on interroge sur la lecture uniquement des personnes dans une bibliothèque, on entendra que tout le monde adore lire. Interroger plus de monde dans la même bibliothèque ne corrige pas cela."
       }
     },
     {
       "t": "p",
       "text": {
-        "en": "A school wants to know whether students want a new reading room. It first asks only current library users, then tries a random sample from the full student list. The percentages below are hypothetical.",
-        "ar": "تريد مدرسة أن تعرف هل يرغب طلابها في قاعة قراءة جديدة. تسأل أولاً مرتادي المكتبة الحاليين وحدهم، ثم تختار عيّنة عشوائية من قائمة الطلاب كاملة. النسب التالية افتراضية.",
-        "es": "Una escuela quiere saber si los estudiantes desean una nueva sala de lectura. Primero pregunta solo a quienes ya usan la biblioteca y luego prueba con una muestra aleatoria de la lista completa de estudiantes. Los porcentajes siguientes son hipotéticos.",
-        "fr": "Une école veut savoir si les élèves souhaitent une nouvelle salle de lecture. Elle interroge d’abord uniquement les usagers actuels de la bibliothèque, puis un échantillon aléatoire tiré de la liste complète des élèves. Les pourcentages ci-dessous sont fictifs."
+        "en": "A school wants to know whether its students want a new reading room. First it asks only the students who are already in the library. Then it chooses students at random from the full list of the school. The percentages below are made up for this example.",
+        "ar": "تريد مدرسة أن تعرف هل يرغب طلابها في قاعة قراءة جديدة. في المرة الأولى تسأل الطلاب الموجودين في المكتبة فقط. وفي المرة الثانية تختار الطلاب عشوائياً من قائمة المدرسة كلها. النسب التالية وضعناها للمثال فقط.",
+        "es": "Una escuela quiere saber si sus estudiantes desean una nueva sala de lectura. Primero pregunta solo a los que ya están en la biblioteca. Después elige estudiantes al azar de la lista completa de la escuela. Los porcentajes siguientes son inventados para este ejemplo.",
+        "fr": "Une école veut savoir si ses élèves souhaitent une nouvelle salle de lecture. Elle interroge d’abord seulement ceux qui sont déjà à la bibliothèque. Ensuite, elle choisit des élèves au hasard dans la liste complète de l’école. Les pourcentages ci-dessous sont inventés pour l’exemple."
       }
     },
     {
@@ -243,19 +243,19 @@
     {
       "t": "p",
       "text": {
-        "en": "Start by naming the **population**, here all students. Then ask who had a chance to be selected, who actually responded, and whether the people left out might answer differently. Random selection from a complete list helps with coverage. Following up with selected students helps reduce nonresponse bias.",
-        "ar": "ابدأ بتحديد **المجتمع الإحصائي**، وهو هنا جميع الطلاب. ثم اسأل مَن أُتيحت له فرصة الاختيار، ومَن أجاب فعلاً، وهل يُحتمل أن تختلف إجابات مَن غابوا. الاختيار العشوائي من قائمة كاملة يوسّع التغطية، ومتابعة الطلاب المختارين تساعد في تقليل تحيّز عدم الاستجابة.",
-        "es": "Empieza por nombrar la **población**; aquí, todos los estudiantes. Luego pregunta quién tuvo la posibilidad de ser seleccionado, quién respondió realmente y si las personas ausentes podrían responder de otra manera. La selección aleatoria a partir de una lista completa mejora la cobertura. Insistir a los estudiantes seleccionados ayuda a reducir el sesgo por falta de respuesta.",
-        "fr": "Commencez par nommer la **population**, ici tous les élèves. Demandez-vous ensuite qui avait une chance d’être choisi, qui a réellement répondu, et si les personnes laissées de côté pourraient répondre autrement. Un tirage au hasard dans une liste complète améliore la couverture. Relancer les élèves choisis aide à réduire le biais de non-réponse."
+        "en": "Before you trust a survey, ask three questions. Who is it about? Here, all the students. Who could have been chosen? Only the library visitors, or everyone? And who did not answer? Perhaps they think differently. Choosing at random from the full list gives everyone a chance, and reminding the students who did not answer helps too.",
+        "ar": "قبل أن تثق باستطلاع اسأل ثلاثة أسئلة. عمّن يتحدث؟ هنا عن كل الطلاب. ومن كان يمكن أن يُختار؟ روّاد المكتبة فقط أم الجميع؟ ومن لم يُجب؟ فربما كان رأيهم مختلفاً. الاختيار العشوائي من القائمة الكاملة يعطي كل طالب فرصة، وتذكير من لم يُجيبوا يساعد أيضاً.",
+        "es": "Antes de fiarte de una encuesta, haz tres preguntas. ¿De quién habla? Aquí, de todos los estudiantes. ¿Quién podía ser elegido? ¿Solo los de la biblioteca o todos? ¿Y quién no respondió? Quizá piensen de otra manera. Elegir al azar de la lista completa da una oportunidad a todos, y recordárselo a quienes no respondieron también ayuda.",
+        "fr": "Avant de croire un sondage, posez trois questions. De qui parle-t-il ? Ici, de tous les élèves. Qui pouvait être choisi ? Seulement ceux de la bibliothèque, ou tout le monde ? Et qui n’a pas répondu ? Ils pensent peut-être autrement. Choisir au hasard dans la liste complète donne sa chance à chacun, et relancer ceux qui n’ont pas répondu aide aussi."
       }
     },
     {
       "t": "def",
       "text": {
-        "en": "**Inference** uses sample data to draw conclusions about a population. A **95% confidence interval** is a range built by a method that captures the true value in 95% of samples. A **p-value** is the probability of results at least as extreme as observed, if there were really no effect.",
-        "ar": "**الاستدلال** يستخدم بيانات العينة لاستخلاص نتائج عن المجتمع. و**فترة الثقة ٩٥٪** مدى تبنيه طريقة تحتوي القيمة الحقيقية في ٩٥٪ من العينات. و**القيمة الاحتمالية** (p) هي احتمال الحصول على نتائج متطرفة بقدر ما شوهد أو أكثر لو لم يكن هناك أثر حقيقي.",
-        "es": "La **inferencia** usa los datos de una muestra para sacar conclusiones sobre una población. Un **intervalo de confianza del 95%** es un rango construido con un método que contiene el valor verdadero en el 95% de las muestras. Un **valor p** es la probabilidad de obtener resultados al menos tan extremos como los observados si en realidad no hubiera ningún efecto.",
-        "fr": "L’**inférence** utilise les données d’un échantillon pour tirer des conclusions sur une population. Un **intervalle de confiance à 95 %** est une plage construite par une méthode qui contient la vraie valeur pour 95 % des échantillons. Une **valeur p** est la probabilité d’obtenir des résultats au moins aussi extrêmes que ceux observés s’il n’y avait en réalité aucun effet."
+        "en": "A result from a sample comes with two helpers. A **95% confidence interval** is a range such as \"57% to 63%\". It is made by a method that, if we repeated the survey many times, would catch the true value about 95 times out of 100. A **p-value** answers this question: if there were no real effect, how often would luck alone give a difference at least as big as the one we saw? A small p-value means that luck alone would rarely do this.",
+        "ar": "مع نتيجة العيّنة نستخدم أداتين. **فترة الثقة ٩٥٪** مدى مثل «من ٥٧٪ إلى ٦٣٪». ونحسبها بطريقة لو كرّرنا الاستطلاع مرات كثيرة لاحتوت القيمة الحقيقية في نحو ٩٥ مرة من كل ١٠٠. و**القيمة الاحتمالية** (p) تجيب عن هذا السؤال: لو لم يكن هناك أثر حقيقي، فكم مرة تعطي الصدفة وحدها فرقاً بحجم الفرق الذي رأيناه أو أكبر؟ فإذا كانت p صغيرة فالصدفة وحدها نادراً ما تفعل ذلك.",
+        "es": "Con el resultado de una muestra usamos dos herramientas. Un **intervalo de confianza del 95%** es un rango como «del 57% al 63%». Se obtiene con un método que, si repitiéramos la encuesta muchas veces, contendría el valor verdadero unas 95 veces de cada 100. Un **valor p** responde a esta pregunta: si no hubiera un efecto real, ¿con qué frecuencia el azar daría una diferencia al menos tan grande como la que vimos? Un valor p pequeño significa que el azar rara vez haría algo así.",
+        "fr": "Avec le résultat d’un échantillon, on utilise deux outils. Un **intervalle de confiance à 95 %** est une plage comme « de 57 % à 63 % ». Il vient d’une méthode qui, si l’on répétait le sondage de nombreuses fois, contiendrait la vraie valeur environ 95 fois sur 100. Une **valeur p** répond à cette question : s’il n’y avait aucun effet réel, à quelle fréquence le hasard donnerait-il une différence au moins aussi grande que celle observée ? Une petite valeur p signifie que le hasard seul le ferait rarement."
       }
     },
     {
@@ -314,10 +314,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Random samples vary, but in a predictable way: their averages follow a roughly normal distribution around the true value, and the spread shrinks like $[[1|√n]]$. That is why 1000 random people give about ±3% whatever the size of the country: precision depends on sample size, not population size. Random selection matters far more than sheer size.",
-        "ar": "العينات العشوائية تتفاوت، لكن بطريقة يمكن التنبؤ بها: تتوزع متوسطاتها توزيعاً طبيعياً تقريباً حول القيمة الحقيقية، ويتقلص تشتتها بنسبة $[[1|√n]]$. لذلك يعطي ١٠٠٠ شخص عشوائي دقة نحو ±٣٪ مهما كان حجم البلد: فالدقة تعتمد على حجم العينة لا حجم المجتمع. والاختيار العشوائي أهم بكثير من الحجم وحده.",
-        "es": "Las muestras aleatorias varían, pero de forma predecible: sus promedios siguen una distribución aproximadamente normal alrededor del valor verdadero, y la dispersión se reduce como $[[1|√n]]$. Por eso 1000 personas al azar dan alrededor de ±3%, sea cual sea el tamaño del país: la precisión depende del tamaño de la muestra, no del de la población. La selección aleatoria importa mucho más que el tamaño por sí solo.",
-        "fr": "Les échantillons aléatoires varient, mais de façon prévisible : leurs moyennes suivent à peu près une loi normale autour de la vraie valeur, et la dispersion diminue comme $[[1|√n]]$. C’est pourquoi 1000 personnes tirées au hasard donnent environ ±3 %, quelle que soit la taille du pays : la précision dépend de la taille de l’échantillon, et non de celle de la population. Le tirage au hasard compte bien plus que la seule taille."
+        "en": "Ask 1000 people chosen at random, then ask another 1000. The two results will differ a little, but both will usually be close to the truth. Larger samples give results that are closer together. To cut the uncertainty in half you need 4 times as many people, because the uncertainty shrinks like $[[1|√n]]$. With 1000 people the error is usually at most about 3%, and this is true for a small country and for a large one. What matters most is that the people are chosen at random.",
+        "ar": "اسأل ١٠٠٠ شخص مختارين عشوائياً، ثم اسأل ١٠٠٠ آخرين. ستختلف النتيجتان قليلاً، لكن كلتيهما تكون في الغالب قريبة من الحقيقة. والعيّنات الأكبر تعطي نتائج أقرب بعضها إلى بعض. ولتقليل عدم اليقين إلى النصف تحتاج إلى ٤ أمثال عدد الناس، لأن عدم اليقين يصغر مثل $[[1|√n]]$. ومع ١٠٠٠ شخص لا يزيد الخطأ في الغالب على نحو ٣٪، سواء كان البلد صغيراً أم كبيراً. والأهم من كل ذلك أن يكون الاختيار عشوائياً.",
+        "es": "Pregunta a 1000 personas elegidas al azar y luego a otras 1000. Los dos resultados serán algo distintos, pero normalmente ambos estarán cerca de la verdad. Con muestras mayores los resultados se parecen más entre sí. Para reducir la incertidumbre a la mitad necesitas 4 veces más personas, porque disminuye como $[[1|√n]]$. Con 1000 personas el error suele ser como máximo de un 3%, tanto en un país pequeño como en uno grande. Lo más importante es elegir a las personas al azar.",
+        "fr": "Interrogez 1000 personnes choisies au hasard, puis 1000 autres. Les deux résultats différeront un peu, mais seront en général proches de la vérité. Avec de plus grands échantillons, les résultats se ressemblent davantage. Pour diviser l’incertitude par deux, il faut 4 fois plus de personnes, car elle diminue comme $[[1|√n]]$. Avec 1000 personnes, l’erreur ne dépasse en général pas environ 3 %, dans un petit pays comme dans un grand. Le plus important est de choisir les gens au hasard."
       }
     },
     {
@@ -440,10 +440,10 @@
     {
       "t": "p",
       "text": {
-        "en": "Taste a spoonful from the surface before stirring and then after stirring. Increase the spoon size and compare repeated samples with the share of orange pieces in the whole pot.",
-        "ar": "تذوّق ملعقة من السطح قبل التحريك ثم بعده. كبّر حجم الملعقة وقارن عيّنات متكرّرة بنسبة القطع البرتقالية في القدر كله.",
-        "es": "Prueba una cucharada de la superficie antes de remover y otra después. Aumenta el tamaño de la cuchara y compara muestras repetidas con la proporción de trozos naranjas en toda la olla.",
-        "fr": "Goûtez une cuillerée prise en surface avant de mélanger, puis après. Augmentez la taille de la cuillère et comparez des échantillons répétés à la part de morceaux orange dans toute la marmite."
+        "en": "Taste a spoonful from the top of the pot before stirring, then stir and taste again. Make the spoon bigger, take several samples, and compare the share of orange pieces in the spoon with the share in the whole pot.",
+        "ar": "تذوّق ملعقة من أعلى القدر قبل التحريك، ثم حرّك وتذوّق مرة أخرى. كبّر الملعقة، وخذ عدة عيّنات، وقارن نسبة القطع البرتقالية في الملعقة بنسبتها في القدر كله.",
+        "es": "Prueba una cucharada de arriba antes de remover; luego remueve y prueba otra vez. Agranda la cuchara, toma varias muestras y compara la proporción de trozos naranjas en la cuchara con la de toda la olla.",
+        "fr": "Goûtez une cuillerée du dessus avant de remuer, puis remuez et goûtez encore. Agrandissez la cuillère, prenez plusieurs échantillons et comparez la part de morceaux orange dans la cuillère à celle de toute la marmite."
       }
     },
     {
@@ -453,10 +453,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Stirring helps the surface represent the pot. With a well-mixed population, a larger random sample generally reduces sampling error. One sample is still an estimate.",
-        "ar": "يساعد التحريك على تمثيل السطح للقدر كله. عند الاختيار العشوائي من مجتمع ممثّل جيداً، فإنّ زيادة حجم العيّنة تقلّل عادةً خطأ المعاينة. تبقى العيّنة الواحدة تقديراً.",
-        "es": "Remover ayuda a que la superficie represente la olla. Con una población bien mezclada, una muestra aleatoria mayor suele reducir el error de muestreo. Una muestra sigue siendo una estimación.",
-        "fr": "Mélanger aide la surface à représenter la marmite. Avec une population bien mélangée, un échantillon aléatoire plus grand réduit en général l’erreur d’échantillonnage. Un seul échantillon reste une estimation."
+        "en": "Before stirring, the orange pieces may all be at the top or at the bottom, so a spoonful from the top tells us little about the rest. After stirring, any spoonful looks much like the whole pot. A bigger spoon then gives a better estimate. But it is still an estimate, not the exact answer.",
+        "ar": "قبل التحريك قد تكون القطع البرتقالية كلها في الأعلى أو في الأسفل، فلا تخبرنا ملعقة من الأعلى بالكثير عن الباقي. وبعد التحريك تشبه أي ملعقة القدر كله. وعندها تعطي الملعقة الأكبر تقديراً أفضل. لكنه يبقى تقديراً لا جواباً مضبوطاً.",
+        "es": "Antes de remover, los trozos naranjas pueden estar todos arriba o abajo, y una cucharada de arriba dice poco del resto. Después de remover, cualquier cucharada se parece a toda la olla. Entonces una cuchara más grande da una estimación mejor. Pero sigue siendo una estimación, no la respuesta exacta.",
+        "fr": "Avant de remuer, les morceaux orange peuvent être tous en haut ou en bas : une cuillerée du dessus en dit peu sur le reste. Après avoir remué, toute cuillerée ressemble à la marmite entière. Une cuillère plus grande donne alors une meilleure estimation. Mais cela reste une estimation, pas la réponse exacte."
       }
     },
     {
@@ -596,22 +596,22 @@
       "t": "summary",
       "items": [
         {
-          "en": "A random sample can describe a whole population.",
-          "ar": "العينة العشوائية يمكن أن تصف مجتمعاً كاملاً.",
-          "es": "Una muestra aleatoria puede describir a toda una población.",
-          "fr": "Un échantillon aléatoire peut décrire toute une population."
+          "en": "A sample chosen at random can tell us a lot about everyone.",
+          "ar": "العيّنة المختارة عشوائياً تخبرنا بالكثير عن الجميع.",
+          "es": "Una muestra elegida al azar puede decirnos mucho sobre todos.",
+          "fr": "Un échantillon choisi au hasard peut nous dire beaucoup sur tout le monde."
         },
         {
-          "en": "Uncertainty shrinks like $[[1|√n]]$; random selection is essential.",
-          "ar": "يتقلص عدم اليقين بنسبة $[[1|√n]]$، والاختيار العشوائي ضروري.",
-          "es": "La incertidumbre se reduce como $[[1|√n]]$; la selección aleatoria es esencial.",
-          "fr": "L’incertitude diminue comme $[[1|√n]]$ ; le tirage au hasard est essentiel."
+          "en": "More people means less uncertainty, but only if they are chosen at random.",
+          "ar": "كلما زاد عدد الناس قلّ عدم اليقين، بشرط أن يكون اختيارهم عشوائياً.",
+          "es": "Más personas significa menos incertidumbre, pero solo si se eligen al azar.",
+          "fr": "Plus de personnes, c’est moins d’incertitude, à condition de les choisir au hasard."
         },
         {
-          "en": "Correlation is not causation.",
-          "ar": "الارتباط ليس سببية.",
-          "es": "Correlación no es causalidad.",
-          "fr": "Corrélation n’est pas causalité."
+          "en": "Two things that change together do not have to cause each other.",
+          "ar": "إذا تغيّر شيئان معاً فليس من الضروري أن يكون أحدهما سبب الآخر.",
+          "es": "Que dos cosas cambien juntas no significa que una cause la otra.",
+          "fr": "Deux choses qui changent ensemble ne sont pas forcément cause l’une de l’autre."
         }
       ]
     }
