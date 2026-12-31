@@ -69,82 +69,8 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🏀",
-          "label": {
-            "en": "Ali: five games",
-            "ar": "علي: خمس مباريات",
-            "es": "Ali: cinco partidos",
-            "fr": "Ali : cinq matchs"
-          },
-          "value": "10, 11, 9, 10, 10"
-        },
-        {
-          "icon": "🏀",
-          "label": {
-            "en": "Hassan: five games",
-            "ar": "حسن: خمس مباريات",
-            "es": "Hassan: cinco partidos",
-            "fr": "Hassan : cinq matchs"
-          },
-          "value": "2, 20, 4, 18, 6"
-        }
-      ],
-      "caption": {
-        "en": "Ali: five games (10, 11, 9, 10, 10), Hassan: five games (2, 20, 4, 18, 6).",
-        "ar": "علي: خمس مباريات (10, 11, 9, 10, 10)، حسن: خمس مباريات (2, 20, 4, 18, 6).",
-        "es": "Ali: cinco partidos (10, 11, 9, 10, 10), Hassan: cinco partidos (2, 20, 4, 18, 6).",
-        "fr": "Ali : cinq matchs (10, 11, 9, 10, 10), Hassan : cinq matchs (2, 20, 4, 18, 6)."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "chart",
-      "max": 20,
-      "items": [
-        {
-          "label": {
-            "en": "Ali, lowest",
-            "ar": "علي، الأدنى",
-            "es": "Ali, mínimo",
-            "fr": "Ali, minimum"
-          },
-          "value": 9,
-          "color": "#0d9488"
-        },
-        {
-          "label": {
-            "en": "Ali, highest",
-            "ar": "علي، الأعلى",
-            "es": "Ali, máximo",
-            "fr": "Ali, maximum"
-          },
-          "value": 11,
-          "color": "#0d9488"
-        },
-        {
-          "label": {
-            "en": "Hassan, lowest",
-            "ar": "حسن، الأدنى",
-            "es": "Hassan, mínimo",
-            "fr": "Hassan, minimum"
-          },
-          "value": 2,
-          "color": "#e11d48"
-        },
-        {
-          "label": {
-            "en": "Hassan, highest",
-            "ar": "حسن، الأعلى",
-            "es": "Hassan, máximo",
-            "fr": "Hassan, maximum"
-          },
-          "value": 20,
-          "color": "#e11d48"
-        }
-      ],
+      "kind": "scene",
+      "scene": "basketball-scores",
       "caption": {
         "en": "Same average (10), very different spread.",
         "ar": "المتوسط نفسه (١٠)، والتشتت مختلف جداً.",
@@ -588,75 +514,8 @@
     },
     {
       "t": "visual",
-      "kind": "chart",
-      "max": 34,
-      "items": [
-        {
-          "label": {
-            "en": "Mon",
-            "ar": "الاثنين",
-            "es": "Lun",
-            "fr": "lun."
-          },
-          "value": 31
-        },
-        {
-          "label": {
-            "en": "Tue",
-            "ar": "الثلاثاء",
-            "es": "Mar",
-            "fr": "mar."
-          },
-          "value": 33
-        },
-        {
-          "label": {
-            "en": "Wed",
-            "ar": "الأربعاء",
-            "es": "Mié",
-            "fr": "mer."
-          },
-          "value": 34,
-          "color": "#e11d48"
-        },
-        {
-          "label": {
-            "en": "Thu",
-            "ar": "الخميس",
-            "es": "Jue",
-            "fr": "jeu."
-          },
-          "value": 30
-        },
-        {
-          "label": {
-            "en": "Fri",
-            "ar": "الجمعة",
-            "es": "Vie",
-            "fr": "ven."
-          },
-          "value": 28,
-          "color": "#2563eb"
-        },
-        {
-          "label": {
-            "en": "Sat",
-            "ar": "السبت",
-            "es": "Sáb",
-            "fr": "sam."
-          },
-          "value": 29
-        },
-        {
-          "label": {
-            "en": "Sun",
-            "ar": "الأحد",
-            "es": "Dom",
-            "fr": "dim."
-          },
-          "value": 32
-        }
-      ],
+      "kind": "scene",
+      "scene": "week-temperatures",
       "caption": {
         "en": "Hottest day in red, coolest in blue.",
         "ar": "أحرّ يوم بالأحمر، وأبرده بالأزرق.",

@@ -68,74 +68,8 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🚚",
-          "label": {
-            "en": "Delivery driver",
-            "ar": "سائقة التوصيل",
-            "es": "Repartidora",
-            "fr": "Personne qui livre"
-          },
-          "value": ""
-        },
-        {
-          "icon": "🏪",
-          "label": {
-            "en": "Shops on the route",
-            "ar": "المتاجر على المسار",
-            "es": "Tiendas de la ruta",
-            "fr": "Magasins de la tournée"
-          },
-          "value": "5"
-        },
-        {
-          "icon": "🛣️",
-          "label": {
-            "en": "Can every road be used once?",
-            "ar": "هل تمرّ بكل طريق مرة واحدة؟",
-            "es": "¿Se puede usar cada carretera una vez?",
-            "fr": "Peut-on emprunter chaque route une seule fois ?"
-          },
-          "value": ""
-        }
-      ],
-      "caption": {
-        "en": "Delivery driver, Shops on the route (5), Can every road be used once?.",
-        "ar": "سائقة التوصيل، المتاجر على المسار (5)، هل تمرّ بكل طريق مرة واحدة؟.",
-        "es": "Repartidora, Tiendas de la ruta (5), ¿Se puede usar cada carretera una vez?",
-        "fr": "Personne qui livre, magasins de la tournée (5), peut-on emprunter chaque route une seule fois ?"
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "chart",
-      "max": 3,
-      "items": [
-        {
-          "label": "A",
-          "value": 2
-        },
-        {
-          "label": "B",
-          "value": 3,
-          "color": "#e11d48"
-        },
-        {
-          "label": "C",
-          "value": 2
-        },
-        {
-          "label": "D",
-          "value": 3,
-          "color": "#e11d48"
-        },
-        {
-          "label": "E",
-          "value": 2
-        }
-      ],
+      "kind": "scene",
+      "scene": "delivery-map",
       "caption": {
         "en": "Roads at each shop. Only B and D are odd (red), so the route starts at B and ends at D.",
         "ar": "الطرق عند كل متجر. فقط B و D فرديان (بالأحمر)، لذا يبدأ المسار من B وينتهي عند D.",

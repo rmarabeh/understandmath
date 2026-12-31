@@ -48,44 +48,13 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🔨",
-          "label": {
-            "en": "Hours building",
-            "ar": "ساعات البناء",
-            "es": "Horas construyendo",
-            "fr": "Heures de construction"
-          },
-          "value": "x"
-        },
-        {
-          "icon": "🎨",
-          "label": {
-            "en": "Hours painting",
-            "ar": "ساعات الطلاء",
-            "es": "Horas pintando",
-            "fr": "Heures de peinture"
-          },
-          "value": "y"
-        },
-        {
-          "icon": "⏱️",
-          "label": {
-            "en": "At most six hours total",
-            "ar": "ست ساعات على الأكثر",
-            "es": "Seis horas en total como máximo",
-            "fr": "Six heures au plus en tout"
-          },
-          "value": "x + y ≤ 6"
-        }
-      ],
+      "kind": "scene",
+      "scene": "weekend-hours",
       "caption": {
-        "en": "Hours building (x), Hours painting (y), At most six hours total (x + y ≤ 6).",
-        "ar": "ساعات البناء (x)، ساعات الطلاء (y)، ست ساعات على الأكثر (x + y ≤ 6).",
-        "es": "Horas construyendo (x), Horas pintando (y), Seis horas en total como máximo (x + y ≤ 6).",
-        "fr": "Heures de construction (x), heures de peinture (y), six heures au plus en tout (x + y ≤ 6)."
+        "en": "2 hours of building and 1 of painting fit into 6 hours. 4 and 4 go past the red line.",
+        "ar": "ساعتا بناء وساعة طلاء تتسع لها ٦ ساعات. أما ٤ و٤ فتتجاوز الخط الأحمر.",
+        "es": "2 horas de construir y 1 de pintar caben en 6 horas. 4 y 4 pasan la línea roja.",
+        "fr": "2 heures de construction et 1 de peinture tiennent en 6 heures. 4 et 4 dépassent la ligne rouge."
       }
     },
     {
