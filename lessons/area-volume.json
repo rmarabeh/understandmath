@@ -212,44 +212,13 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "▱",
-          "label": {
-            "en": "Tank base",
-            "ar": "قاعدة الخزان",
-            "es": "Base del tanque",
-            "fr": "Base du réservoir"
-          },
-          "value": "2 × 1.5 m"
-        },
-        {
-          "icon": "💧",
-          "label": {
-            "en": "A layer 1 m high",
-            "ar": "طبقة بارتفاع متر",
-            "es": "Una capa de 1 m de altura",
-            "fr": "Une couche de 1 m de haut"
-          },
-          "value": "3 m³"
-        },
-        {
-          "icon": "▽",
-          "label": {
-            "en": "Matching cone",
-            "ar": "مخروط مماثل",
-            "es": "Cono correspondiente",
-            "fr": "Cône correspondant"
-          },
-          "value": "? m³"
-        }
-      ],
+      "kind": "scene",
+      "scene": "tank-layers",
       "caption": {
-        "en": "Tank base (2 × 1.5 m), A layer 1 m high (3 m³), Matching cone (? m³).",
-        "ar": "قاعدة الخزان (2 × 1.5 m)، طبقة بارتفاع متر (3 m³)، مخروط مماثل (? m³).",
-        "es": "Base del tanque (2 × 1.5 m), Una capa de 1 m de altura (3 m³), Cono correspondiente (? m³).",
-        "fr": "Base du réservoir (2 × 1.5 m), une couche de 1 m de haut (3 m³), cône correspondant (? m³)."
+        "en": "Each layer of water 1 m high holds 3 m³. The cone has the same base area and height as the tank.",
+        "ar": "كل طبقة ماء ارتفاعها ١ م تحوي ٣ م³. للمخروط مساحة القاعدة والارتفاع نفساهما كالخزان.",
+        "es": "Cada capa de agua de 1 m de alto contiene 3 m³. El cono tiene la misma área de base y la misma altura que el depósito.",
+        "fr": "Chaque couche d’eau de 1 m de haut contient 3 m³. Le cône a la même aire de base et la même hauteur que le réservoir."
       }
     },
     {

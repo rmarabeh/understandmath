@@ -68,71 +68,8 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🚶",
-          "label": {
-            "en": "Start 1 m from the wall",
-            "ar": "ابدأ على بُعد متر من الجدار",
-            "es": "Empieza a 1 m de la pared",
-            "fr": "Départ à 1 m du mur"
-          },
-          "value": ""
-        },
-        {
-          "icon": "→",
-          "label": {
-            "en": "Walk half the gap",
-            "ar": "اقطع نصف المسافة المتبقية",
-            "es": "Camina la mitad de lo que falta",
-            "fr": "Parcourir la moitié de l’écart"
-          },
-          "value": "½ m"
-        },
-        {
-          "icon": "▉",
-          "label": {
-            "en": "Keep halving the gap",
-            "ar": "واصل تنصيف المسافة",
-            "es": "Sigue reduciendo a la mitad",
-            "fr": "Continuer à diviser l’écart par deux"
-          },
-          "value": "¼ m, ⅛ m, …"
-        }
-      ],
-      "caption": {
-        "en": "Start 1 m from the wall, Walk half the gap (½ m), Keep halving the gap (¼ m, ⅛ m, …).",
-        "ar": "ابدأ على بُعد متر من الجدار، اقطع نصف المسافة المتبقية (½ m)، واصل تنصيف المسافة (¼ m, ⅛ m, …).",
-        "es": "Empieza a 1 m de la pared, Camina la mitad de lo que falta (½ m), Sigue reduciendo a la mitad (¼ m, ⅛ m, …).",
-        "fr": "Départ à 1 m du mur, parcourir la moitié de l’écart (½ m), continuer à diviser l’écart par deux (¼ m, ⅛ m, …)."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "bars",
-      "rows": [
-        {
-          "n": 2,
-          "k": 1,
-          "label": "1/2"
-        },
-        {
-          "n": 4,
-          "k": 3,
-          "label": "3/4"
-        },
-        {
-          "n": 8,
-          "k": 7,
-          "label": "7/8"
-        },
-        {
-          "n": 16,
-          "k": 15,
-          "label": "15/16"
-        }
-      ],
+      "kind": "scene",
+      "scene": "walk-to-wall",
       "caption": {
         "en": "Each step covers half of what is left: the total gets as close to 1 as you like.",
         "ar": "كل خطوة تغطي نصف ما تبقى: المجموع يقترب من ١ بالقدر الذي تريده.",

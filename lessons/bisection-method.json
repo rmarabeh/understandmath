@@ -69,44 +69,13 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🔢",
-          "label": {
-            "en": "Possible numbers",
-            "ar": "الأعداد الممكنة",
-            "es": "Números posibles",
-            "fr": "Nombres possibles"
-          },
-          "value": "1–1000"
-        },
-        {
-          "icon": "🎯",
-          "label": {
-            "en": "First guess",
-            "ar": "التخمين الأول",
-            "es": "Primer intento",
-            "fr": "Premier essai"
-          },
-          "value": "500"
-        },
-        {
-          "icon": "↔",
-          "label": {
-            "en": "Keep the indicated half",
-            "ar": "أبقِ النصف الذي يشير إليه الجواب",
-            "es": "Quédate con la mitad indicada",
-            "fr": "Garder la moitié indiquée"
-          },
-          "value": ""
-        }
-      ],
+      "kind": "scene",
+      "scene": "guess-the-number",
       "caption": {
-        "en": "Possible numbers (1–1000), First guess (500), Keep the indicated half.",
-        "ar": "الأعداد الممكنة (1–1000)، التخمين الأول (500)، أبقِ النصف الذي يشير إليه الجواب.",
-        "es": "Números posibles (1–1000), Primer intento (500), Quédate con la mitad indicada.",
-        "fr": "Nombres possibles (1–1000), premier essai (500), garder la moitié indiquée."
+        "en": "The coloured part shows where the number can still be. Each guess in the middle halves it.",
+        "ar": "يبيّن الجزء الملوّن أين يمكن أن يكون العدد. كل تخمين في المنتصف يقسمه إلى نصفين.",
+        "es": "La parte de color muestra dónde puede estar todavía el número. Cada intento en el medio la reduce a la mitad.",
+        "fr": "La partie colorée montre où le nombre peut encore être. Chaque essai au milieu la divise par deux."
       }
     },
     {

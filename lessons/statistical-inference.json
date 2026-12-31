@@ -67,74 +67,8 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "👥",
-          "label": {
-            "en": "Randomly assigned",
-            "ar": "توزيع عشوائي",
-            "es": "Asignados al azar",
-            "fr": "Répartis au hasard"
-          },
-          "value": "200"
-        },
-        {
-          "icon": "💊",
-          "label": {
-            "en": "Medicine: recovered",
-            "ar": "الدواء: عدد المتعافين",
-            "es": "Medicamento: recuperados",
-            "fr": "Médicament : guéris"
-          },
-          "value": "62 / 100"
-        },
-        {
-          "icon": "💊",
-          "label": {
-            "en": "Placebo: recovered",
-            "ar": "الدواء الوهمي: المتعافون",
-            "es": "Placebo: recuperados",
-            "fr": "Placebo : guéris"
-          },
-          "value": "50 / 100"
-        }
-      ],
-      "caption": {
-        "en": "Randomly assigned (200), Medicine: recovered (62 / 100), Placebo: recovered (50 / 100).",
-        "ar": "توزيع عشوائي (200)، الدواء: عدد المتعافين (62 / 100)، الدواء الوهمي: المتعافون (50 / 100).",
-        "es": "Asignados al azar (200), Medicamento: recuperados (62 / 100), Placebo: recuperados (50 / 100).",
-        "fr": "Répartis au hasard (200), médicament : guéris (62 / 100), placebo : guéris (50 / 100)."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "chart",
-      "max": 100,
-      "items": [
-        {
-          "label": {
-            "en": "Medicine",
-            "ar": "الدواء",
-            "es": "Medicina",
-            "fr": "Médecine"
-          },
-          "value": 62,
-          "text": "62%",
-          "color": "#059669"
-        },
-        {
-          "label": {
-            "en": "Placebo",
-            "ar": "الدواء الوهمي",
-            "es": "Placebo",
-            "fr": "Placebo"
-          },
-          "value": 50,
-          "text": "50%",
-          "color": "#94a3b8"
-        }
-      ],
+      "kind": "scene",
+      "scene": "recovery-groups",
       "caption": {
         "en": "Recovery rates in the two random groups.",
         "ar": "نسبة التعافي في المجموعتين العشوائيتين.",

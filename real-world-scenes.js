@@ -1,25 +1,4 @@
 /* Lesson diagram renderers. Diagram data is stored with each lesson. */
-function vRealWorldScene(b, P) {
-  const width = 600 / b.panels.length;
-  const svg = b.panels.map(({icon, label, value}, i) => {
-    const left = 20 + i * width, centre = left + width / 2;
-    const appear = vPhase(P, i * .2, i * .2 + .35);
-    const lines = [];
-    for (const word of L(label).split(' ')) {
-      const last = lines.length - 1;
-      if (last >= 0 && lines[last].length + word.length < 22) lines[last] += ' ' + word;
-      else lines.push(word);
-    }
-    return `<rect x="${left + 5}" y="14" width="${width - 10}" height="125" rx="14" fill="var(--card)" stroke="var(--line)"/>
-      <g opacity="${appear}" transform="translate(0,${(1 - appear) * 8})">
-        <text x="${centre}" y="59" text-anchor="middle" font-size="32">${esc(icon)}</text>
-        ${lines.map((line, n) => vText(centre, 81 + n * 19, line, 'var(--ink)', 17)).join('')}
-        ${vText(centre, 125, value, 'var(--primary-text)', 19, 'middle', 'direction="ltr"')}
-      </g>`;
-  }).join('');
-  return { h: 145, svg };
-}
-
 function vMessageTree(P) {
   const stages = [[217], [72, 217, 362], [20, 72, 124, 165, 217, 269, 310, 362, 414]];
   const heights = [35, 104, 184];

@@ -69,86 +69,13 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "👥",
-          "label": {
-            "en": "Customers arrive",
-            "ar": "وصول الزبائن",
-            "es": "Llegan clientes",
-            "fr": "Arrivée des clients"
-          },
-          "value": "1 / min"
-        },
-        {
-          "icon": "☕",
-          "label": {
-            "en": "One drink takes",
-            "ar": "تحضير مشروب يستغرق",
-            "es": "Una bebida tarda",
-            "fr": "Temps par boisson"
-          },
-          "value": "1.5 min"
-        },
-        {
-          "icon": "🚶",
-          "label": {
-            "en": "Will the queue grow?",
-            "ar": "هل يطول الطابور؟",
-            "es": "¿Crecerá la fila?",
-            "fr": "La file va-t-elle s’allonger ?"
-          },
-          "value": ""
-        }
-      ],
+      "kind": "scene",
+      "scene": "cafe-queue",
       "caption": {
-        "en": "Customers arrive (1 / min), One drink takes (1.5 min), Will the queue grow?.",
-        "ar": "وصول الزبائن (1 / min)، تحضير مشروب يستغرق (1.5 min)، هل يطول الطابور؟.",
-        "es": "Llegan clientes (1 / min), Una bebida tarda (1.5 min), ¿Crecerá la fila?",
-        "fr": "Arrivée des clients (1 / min), temps par boisson (1.5 min), la file va-t-elle s’allonger ?"
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "chart",
-      "max": 1.4,
-      "items": [
-        {
-          "label": {
-            "en": "arrivals / min",
-            "ar": "القادمون/دقيقة",
-            "es": "llegadas / min",
-            "fr": "arrivées / min"
-          },
-          "value": 1,
-          "color": "#e11d48"
-        },
-        {
-          "label": {
-            "en": "1 barista serves",
-            "ar": "عامل واحد يخدم",
-            "es": "atiende 1 barista",
-            "fr": "1 barista sert"
-          },
-          "value": 0.67
-        },
-        {
-          "label": {
-            "en": "2 baristas serve",
-            "ar": "عاملان يخدمان",
-            "es": "atienden 2 baristas",
-            "fr": "2 baristas servent"
-          },
-          "value": 1.33,
-          "color": "#059669"
-        }
-      ],
-      "caption": {
-        "en": "If serving is slower than arriving, the queue grows.",
-        "ar": "إذا كانت الخدمة أبطأ من الوصول طال الطابور.",
-        "es": "Si se atiende más despacio de lo que llegan, la fila crece.",
-        "fr": "Si l’on sert moins vite que les clients n’arrivent, la file s’allonge."
+        "en": "After 12 minutes, 12 customers have come. One barista has served 8, so 4 are waiting. Two baristas keep up.",
+        "ar": "بعد ١٢ دقيقة وصل ١٢ زبوناً. خدم العامل الواحد ٨ منهم، فبقي ٤ ينتظرون. أما العاملان فيواكبان الطلب.",
+        "es": "En 12 minutos han llegado 12 clientes. Un barista ha atendido a 8, así que 4 esperan. Dos baristas dan abasto.",
+        "fr": "En 12 minutes, 12 clients sont arrivés. Un barista en a servi 8 : 4 attendent. Deux baristas suivent le rythme."
       }
     },
     {

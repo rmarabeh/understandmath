@@ -70,44 +70,13 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🏠",
-          "label": {
-            "en": "Your home",
-            "ar": "منزلك",
-            "es": "Tu casa",
-            "fr": "Votre maison"
-          },
-          "value": "(1, 2)"
-        },
-        {
-          "icon": "📍",
-          "label": {
-            "en": "Meeting point",
-            "ar": "نقطة اللقاء",
-            "es": "Punto de encuentro",
-            "fr": "Point de rendez-vous"
-          },
-          "value": "?"
-        },
-        {
-          "icon": "🏠",
-          "label": {
-            "en": "Friend’s home",
-            "ar": "منزل الصديق",
-            "es": "Casa de tu amiga",
-            "fr": "Maison de l’ami"
-          },
-          "value": "(7, 10)"
-        }
-      ],
+      "kind": "scene",
+      "scene": "city-map",
       "caption": {
-        "en": "Your home ((1, 2)), Meeting point (?), Friend’s home ((7, 10)).",
-        "ar": "منزلك ((1, 2))، نقطة اللقاء (?)، منزل الصديق ((7, 10)).",
-        "es": "Tu casa ((1, 2)), Punto de encuentro (?), Casa de tu amiga ((7, 10)).",
-        "fr": "Votre maison ((1, 2)), point de rendez-vous (?), maison de l’ami ((7, 10))."
+        "en": "The dashed line joins the two homes. The yellow mark is the point halfway along it.",
+        "ar": "يصل الخط المتقطّع بين البيتين. العلامة الصفراء هي النقطة في منتصفه.",
+        "es": "La línea discontinua une las dos casas. La marca amarilla es el punto que está a mitad de camino.",
+        "fr": "La ligne pointillée relie les deux maisons. Le repère jaune est le point à mi-chemin."
       }
     },
     {
@@ -485,50 +454,8 @@
     },
     {
       "t": "visual",
-      "kind": "chart",
-      "max": 7,
-      "items": [
-        {
-          "label": {
-            "en": "east",
-            "ar": "شرقاً",
-            "es": "este",
-            "fr": "est"
-          },
-          "value": 3,
-          "color": "#2563eb"
-        },
-        {
-          "label": {
-            "en": "north",
-            "ar": "شمالاً",
-            "es": "norte",
-            "fr": "nord"
-          },
-          "value": 4,
-          "color": "#0d9488"
-        },
-        {
-          "label": {
-            "en": "walked in total",
-            "ar": "المشي الكلي",
-            "es": "caminado en total",
-            "fr": "marche totale"
-          },
-          "value": 7,
-          "color": "#94a3b8"
-        },
-        {
-          "label": {
-            "en": "straight line",
-            "ar": "الخط المستقيم",
-            "es": "línea recta",
-            "fr": "ligne droite"
-          },
-          "value": 5,
-          "color": "#e11d48"
-        }
-      ],
+      "kind": "scene",
+      "scene": "east-then-north",
       "caption": {
         "en": "$√(3² + 4²) = 5$ km: a straight path saves 2 km.",
         "ar": "$√(3² + 4²) = 5$ كم: الطريق المستقيم يوفّر ٢ كم.",

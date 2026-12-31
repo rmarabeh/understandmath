@@ -67,65 +67,13 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "✏️",
-          "label": {
-            "en": "Pencils",
-            "ar": "أقلام رصاص",
-            "es": "Lápices",
-            "fr": "Crayons"
-          },
-          "value": "84"
-        },
-        {
-          "icon": "▰",
-          "label": {
-            "en": "Erasers",
-            "ar": "مماحٍ",
-            "es": "Gomas",
-            "fr": "Gommes"
-          },
-          "value": "36"
-        },
-        {
-          "icon": "🎁",
-          "label": {
-            "en": "Identical gift bags",
-            "ar": "أكياس هدايا متماثلة",
-            "es": "Bolsas de regalo idénticas",
-            "fr": "Sachets identiques"
-          },
-          "value": "?"
-        }
-      ],
+      "kind": "scene",
+      "scene": "gift-bags",
       "caption": {
-        "en": "Pencils (84), Erasers (36), Identical gift bags (?).",
-        "ar": "أقلام رصاص (84)، مماحٍ (36)، أكياس هدايا متماثلة (?).",
-        "es": "Lápices (84), Gomas (36), Bolsas de regalo idénticas (?).",
-        "fr": "Crayons (84), gommes (36), sachets identiques (?)."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "barmodel",
-      "total": 84,
-      "parts": 12,
-      "shade": 12,
-      "partLabel": "7",
-      "totalLabel": {
-        "en": "84 pencils",
-        "ar": "٨٤ قلماً",
-        "es": "84 lápices",
-        "fr": "84 crayons"
-      },
-      "color": "#0d9488",
-      "caption": {
-        "en": "84 pencils shared into 12 bags: 7 each, nothing left over.",
-        "ar": "٨٤ قلماً موزعة على ١٢ كيساً: ٧ في كل كيس دون باقٍ.",
-        "es": "84 lápices repartidos en 12 bolsas: 7 en cada una, sin que sobre nada.",
-        "fr": "84 crayons répartis en 12 sachets : 7 dans chacun, sans reste."
+        "en": "12 identical bags with 7 pencils and 3 erasers each: $12 × 7 = 84$ and $12 × 3 = 36$, with nothing left over.",
+        "ar": "١٢ كيساً متطابقاً في كل منها ٧ أقلام و٣ ممحاوات: $12 × 7 = 84$ و $12 × 3 = 36$، ولا يتبقى شيء.",
+        "es": "12 bolsas iguales con 7 lápices y 3 gomas cada una: $12 × 7 = 84$ y $12 × 3 = 36$, sin que sobre nada.",
+        "fr": "12 sachets identiques avec 7 crayons et 3 gommes chacun : $12 × 7 = 84$ et $12 × 3 = 36$, sans aucun reste."
       }
     },
     {

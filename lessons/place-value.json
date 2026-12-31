@@ -340,49 +340,9 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "▦",
-          "label": {
-            "en": "Thousands",
-            "ar": "الآلاف",
-            "es": "Millares",
-            "fr": "Milliers"
-          },
-          "value": "5 × 1000"
-        },
-        {
-          "icon": "▣",
-          "label": {
-            "en": "Hundreds",
-            "ar": "المئات",
-            "es": "Centenas",
-            "fr": "Centaines"
-          },
-          "value": "2 × 100"
-        },
-        {
-          "icon": "▯",
-          "label": {
-            "en": "Tens",
-            "ar": "العشرات",
-            "es": "Decenas",
-            "fr": "Dizaines"
-          },
-          "value": "0 × 10"
-        },
-        {
-          "icon": "●",
-          "label": {
-            "en": "Ones",
-            "ar": "الآحاد",
-            "es": "Unidades",
-            "fr": "Unités"
-          },
-          "value": "8 × 1"
-        }
-      ],
+      "kind": "scene",
+      "scene": "block-digits",
+      "still": true,
       "caption": {
         "en": "Each digit counts groups of its own size. The zero holds the tens place in 5,208.",
         "ar": "يعدّ كل رقم مجموعات بحجم منزلته. يحفظ الصفر منزلة العشرات في ٥٢٠٨.",

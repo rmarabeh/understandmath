@@ -68,73 +68,13 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🌊",
-          "label": {
-            "en": "Across the lake",
-            "ar": "عبر البحيرة",
-            "es": "A través del lago",
-            "fr": "À travers le lac"
-          },
-          "value": "? m"
-        },
-        {
-          "icon": "📏",
-          "label": {
-            "en": "Measured from shore",
-            "ar": "مسافتان من الشاطئ",
-            "es": "Medido desde la orilla",
-            "fr": "Mesuré depuis la rive"
-          },
-          "value": "300 m, 400 m"
-        },
-        {
-          "icon": "∠",
-          "label": {
-            "en": "Angle between directions",
-            "ar": "الزاوية بين الاتجاهين",
-            "es": "Ángulo entre direcciones",
-            "fr": "Angle entre les directions"
-          },
-          "value": "50°"
-        }
-      ],
+      "kind": "scene",
+      "scene": "lake-survey",
       "caption": {
-        "en": "Across the lake (? m), Measured from shore (300 m, 400 m), Angle between directions (50°).",
-        "ar": "عبر البحيرة (? m)، مسافتان من الشاطئ (300 m, 400 m)، الزاوية بين الاتجاهين (50°).",
-        "es": "A través del lago (? m), Medido desde la orilla (300 m, 400 m), Ángulo entre direcciones (50°).",
-        "fr": "À travers le lac (? m), mesuré depuis la rive (300 m, 400 m), angle entre les directions (50°)."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "chart",
-      "max": 608,
-      "items": [
-        {
-          "label": "30°",
-          "value": 205
-        },
-        {
-          "label": "50°",
-          "value": 309
-        },
-        {
-          "label": "90°",
-          "value": 500
-        },
-        {
-          "label": "120°",
-          "value": 608
-        }
-      ],
-      "caption": {
-        "en": "Third side (m) for sides 300 m and 400 m: the wider the angle, the longer the side.",
-        "ar": "الضلع الثالث (م) للضلعين ٣٠٠ م و٤٠٠ م: كلما اتسعت الزاوية طال الضلع.",
-        "es": "Tercer lado (m) para lados de 300 m y 400 m: cuanto más abierto es el ángulo, más largo es el lado.",
-        "fr": "Troisième côté (m) pour des côtés de 300 m et 400 m : plus l’angle est ouvert, plus le côté est long."
+        "en": "The surveyor can walk to both trees. The red distance crosses the water, so it must be calculated.",
+        "ar": "يستطيع المسّاح الوصول إلى الشجرتين. أما المسافة الحمراء فتعبر الماء، فلا بد من حسابها.",
+        "es": "El topógrafo puede llegar a los dos árboles. La distancia roja cruza el agua, así que hay que calcularla.",
+        "fr": "Le géomètre peut aller jusqu’aux deux arbres. La distance rouge traverse l’eau : il faut donc la calculer."
       }
     },
     {

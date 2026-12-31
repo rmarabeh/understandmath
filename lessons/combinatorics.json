@@ -68,80 +68,19 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🔢",
-          "label": {
-            "en": "Choices per position",
-            "ar": "خيارات في كل خانة",
-            "es": "Opciones por posición",
-            "fr": "Choix par position"
-          },
-          "value": "0–9"
-        },
-        {
-          "icon": "🔒",
-          "label": {
-            "en": "Positions in the PIN",
-            "ar": "خانات الرمز",
-            "es": "Posiciones del PIN",
-            "fr": "Positions du code PIN"
-          },
-          "value": "4"
-        },
-        {
-          "icon": "⏱️",
-          "label": {
-            "en": "One try per second",
-            "ar": "محاولة كل ثانية",
-            "es": "Un intento por segundo",
-            "fr": "Un essai par seconde"
-          },
-          "value": ""
-        }
-      ],
+      "kind": "scene",
+      "scene": "lock-dials",
       "caption": {
-        "en": "Choices per position (0–9), Positions in the PIN (4), One try per second.",
-        "ar": "خيارات في كل خانة (0–9)، خانات الرمز (4)، محاولة كل ثانية.",
-        "es": "Opciones por posición (0–9), Posiciones del PIN (4), Un intento por segundo.",
-        "fr": "Choix par position (0–9), positions du code PIN (4), un essai par seconde."
+        "en": "Each of the four places can show any of 10 digits.",
+        "ar": "يمكن لكل خانة من الخانات الأربع أن تُظهر أي رقم من ١٠ أرقام.",
+        "es": "Cada una de las cuatro posiciones puede mostrar cualquiera de los 10 dígitos.",
+        "fr": "Chacune des quatre positions peut afficher l’un des 10 chiffres."
       }
     },
     {
       "t": "visual",
-      "kind": "chart",
-      "max": 12,
-      "items": [
-        {
-          "label": {
-            "en": "shirts",
-            "ar": "القمصان",
-            "es": "camisas",
-            "fr": "chemises"
-          },
-          "value": 3
-        },
-        {
-          "label": {
-            "en": "trousers",
-            "ar": "السراويل",
-            "es": "pantalones",
-            "fr": "pantalons"
-          },
-          "value": 4
-        },
-        {
-          "label": {
-            "en": "outfits = 3 × 4",
-            "ar": "الأطقم = ٣ × ٤",
-            "es": "conjuntos = 3 × 4",
-            "fr": "tenues = 3 × 4"
-          },
-          "value": 12,
-          "color": "#e11d48"
-        }
-      ],
+      "kind": "scene",
+      "scene": "outfits",
       "caption": {
         "en": "Independent choices multiply.",
         "ar": "الاختيارات المستقلة تُضرب.",

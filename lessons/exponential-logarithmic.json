@@ -76,97 +76,13 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "💰",
-          "label": {
-            "en": "Same starting amount",
-            "ar": "المبلغ الابتدائي نفسه",
-            "es": "La misma cantidad inicial",
-            "fr": "Même somme de départ"
-          },
-          "value": "1000"
-        },
-        {
-          "icon": "➕",
-          "label": {
-            "en": "Sara adds each year",
-            "ar": "سارة تضيف كل سنة",
-            "es": "Lo que Sara añade cada año",
-            "fr": "Ajout annuel de Sara"
-          },
-          "value": "+100"
-        },
-        {
-          "icon": "📈",
-          "label": {
-            "en": "Omar’s yearly multiplier",
-            "ar": "معامل نمو مبلغ عمر سنوياً",
-            "es": "Multiplicador anual de Omar",
-            "fr": "Multiplicateur annuel d’Omar"
-          },
-          "value": "×1.1"
-        }
-      ],
+      "kind": "scene",
+      "scene": "coin-towers",
       "caption": {
-        "en": "Same starting amount (1000), Sara adds each year (+100), Omar’s yearly multiplier (×1.1).",
-        "ar": "المبلغ الابتدائي نفسه (1000)، سارة تضيف كل سنة (+100)، معامل نمو مبلغ عمر سنوياً (×1.1).",
-        "es": "La misma cantidad inicial (1000), Lo que Sara añade cada año (+100), Multiplicador anual de Omar (×1.1).",
-        "fr": "Même somme de départ (1000), ajout annuel de Sara (+100), multiplicateur annuel d’Omar (×1.1)."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "chart",
-      "max": 17449,
-      "items": [
-        {
-          "label": {
-            "en": "Sara, 10 y",
-            "ar": "سارة، ١٠ سنوات",
-            "es": "Sara, 10 a",
-            "fr": "Sara, 10 ans"
-          },
-          "value": 2000,
-          "color": "#0d9488"
-        },
-        {
-          "label": {
-            "en": "Omar, 10 y",
-            "ar": "عمر، ١٠ سنوات",
-            "es": "Omar, 10 a",
-            "fr": "Omar, 10 ans"
-          },
-          "value": 2594,
-          "color": "#9333ea"
-        },
-        {
-          "label": {
-            "en": "Sara, 30 y",
-            "ar": "سارة، ٣٠ سنة",
-            "es": "Sara, 30 a",
-            "fr": "Sara, 30 ans"
-          },
-          "value": 4000,
-          "color": "#0d9488"
-        },
-        {
-          "label": {
-            "en": "Omar, 30 y",
-            "ar": "عمر، ٣٠ سنة",
-            "es": "Omar, 30 a",
-            "fr": "Omar, 30 ans"
-          },
-          "value": 17449,
-          "color": "#9333ea"
-        }
-      ],
-      "caption": {
-        "en": "Adding 100 a year versus multiplying by 1.1 a year.",
-        "ar": "إضافة ١٠٠ سنوياً مقابل الضرب في ١٫١ سنوياً.",
-        "es": "Sumar 100 al año frente a multiplicar por 1.1 al año.",
-        "fr": "Ajouter 100 par an ou multiplier par 1.1 par an."
+        "en": "Each coin is worth 1000. Sara adds 100 a year. Omar multiplies by 1.1 a year, and after 30 years his pile is far taller.",
+        "ar": "قيمة كل قطعة ١٠٠٠. تضيف سارة ١٠٠ كل سنة. ويُضرب مال عمر في ١٫١ كل سنة، فتصير كومته بعد ٣٠ سنة أعلى بكثير.",
+        "es": "Cada moneda vale 1000. Sara suma 100 al año. Omar multiplica por 1.1 al año, y a los 30 años su pila es mucho más alta.",
+        "fr": "Chaque pièce vaut 1000. Sara ajoute 100 par an. Omar multiplie par 1.1 par an, et après 30 ans sa pile est bien plus haute."
       }
     },
     {
@@ -748,55 +664,8 @@
     },
     {
       "t": "visual",
-      "kind": "chart",
-      "max": 400,
-      "items": [
-        {
-          "label": {
-            "en": "0 h",
-            "ar": "٠ ساعة",
-            "es": "0 h",
-            "fr": "0 h"
-          },
-          "value": 400
-        },
-        {
-          "label": {
-            "en": "6 h",
-            "ar": "٦ ساعات",
-            "es": "6 h",
-            "fr": "6 h"
-          },
-          "value": 200
-        },
-        {
-          "label": {
-            "en": "12 h",
-            "ar": "١٢ ساعة",
-            "es": "12 h",
-            "fr": "12 h"
-          },
-          "value": 100
-        },
-        {
-          "label": {
-            "en": "18 h",
-            "ar": "١٨ ساعة",
-            "es": "18 h",
-            "fr": "18 h"
-          },
-          "value": 50
-        },
-        {
-          "label": {
-            "en": "24 h",
-            "ar": "٢٤ ساعة",
-            "es": "24 h",
-            "fr": "24 h"
-          },
-          "value": 25
-        }
-      ],
+      "kind": "scene",
+      "scene": "medicine-halves",
       "caption": {
         "en": "mg remaining: halved every 6 hours.",
         "ar": "الملغ المتبقية: تنقص إلى النصف كل ٦ ساعات.",

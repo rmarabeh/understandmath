@@ -69,93 +69,13 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🚶",
-          "label": {
-            "en": "Three kilometres before",
-            "ar": "قبلها بثلاثة كيلومترات",
-            "es": "Tres kilómetros antes",
-            "fr": "Trois kilomètres avant"
-          },
-          "value": "−1 km"
-        },
-        {
-          "icon": "🚏",
-          "label": {
-            "en": "Bus stop",
-            "ar": "محطة الحافلة",
-            "es": "Parada del autobús",
-            "fr": "Arrêt de bus"
-          },
-          "value": "2 km"
-        },
-        {
-          "icon": "🚶",
-          "label": {
-            "en": "Three kilometres after",
-            "ar": "بعدها بثلاثة كيلومترات",
-            "es": "Tres kilómetros después",
-            "fr": "Trois kilomètres après"
-          },
-          "value": "5 km"
-        }
-      ],
+      "kind": "scene",
+      "scene": "bus-stop",
       "caption": {
-        "en": "Three kilometres before (−1 km), Bus stop (2 km), Three kilometres after (5 km).",
-        "ar": "قبلها بثلاثة كيلومترات (−1 km)، محطة الحافلة (2 km)، بعدها بثلاثة كيلومترات (5 km).",
-        "es": "Tres kilómetros antes (−1 km), Parada del autobús (2 km), Tres kilómetros después (5 km).",
-        "fr": "Trois kilomètres avant (−1 km), arrêt de bus (2 km), trois kilomètres après (5 km)."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "numberline",
-      "min": -3,
-      "max": 7,
-      "step": 1,
-      "jumps": [
-        {
-          "from": 2,
-          "to": -1,
-          "label": "3",
-          "color": "#d97706"
-        },
-        {
-          "from": 2,
-          "to": 5,
-          "label": "3",
-          "color": "#d97706"
-        }
-      ],
-      "points": [
-        {
-          "v": 2,
-          "label": {
-            "en": "stop",
-            "ar": "الموقف",
-            "es": "parada",
-            "fr": "arrêt"
-          },
-          "color": "#4f46e5"
-        },
-        {
-          "v": -1,
-          "label": "−1",
-          "color": "#16a34a"
-        },
-        {
-          "v": 5,
-          "label": "5",
-          "color": "#16a34a"
-        }
-      ],
-      "caption": {
-        "en": "Walk 3 units left and 3 units right from the centre 2.",
-        "ar": "امشِ 3 وحدات يساراً و3 وحدات يميناً من المركز 2.",
-        "es": "Camina 3 unidades a la izquierda y 3 a la derecha desde el centro, 2.",
-        "fr": "Faites 3 unités vers la gauche et 3 vers la droite à partir du centre 2."
+        "en": "Your friend is 3 km from the stop, so they are at −1 km or at 5 km.",
+        "ar": "يبعد صديقك ٣ كم عن الموقف، فهو إما عند الكيلومتر −1 أو عند الكيلومتر 5.",
+        "es": "Tu amigo está a 3 km de la parada: puede estar en el km −1 o en el km 5.",
+        "fr": "Votre ami est à 3 km de l’arrêt : il est au km −1 ou au km 5."
       }
     },
     {

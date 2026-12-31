@@ -69,44 +69,13 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "□",
-          "label": {
-            "en": "Square room area",
-            "ar": "مساحة غرفة مربعة",
-            "es": "Área de la habitación cuadrada",
-            "fr": "Aire de la pièce carrée"
-          },
-          "value": "2 m²"
-        },
-        {
-          "icon": "📏",
-          "label": {
-            "en": "Trial side length",
-            "ar": "طول ضلع تجريبي",
-            "es": "Longitud de prueba del lado",
-            "fr": "Longueur d’essai du côté"
-          },
-          "value": "1.4 m"
-        },
-        {
-          "icon": "🧮",
-          "label": {
-            "en": "Refine the estimate",
-            "ar": "حسّن التقدير",
-            "es": "Afina la estimación",
-            "fr": "Affiner l’estimation"
-          },
-          "value": "√2"
-        }
-      ],
+      "kind": "scene",
+      "scene": "square-room",
       "caption": {
-        "en": "Square room area (2 m²), Trial side length (1.4 m), Refine the estimate (√2).",
-        "ar": "مساحة غرفة مربعة (2 m²)، طول ضلع تجريبي (1.4 m)، حسّن التقدير (√2).",
-        "es": "Área de la habitación cuadrada (2 m²), Longitud de prueba del lado (1.4 m), Afina la estimación (√2).",
-        "fr": "Aire de la pièce carrée (2 m²), longueur d’essai du côté (1.4 m), affiner l’estimation (√2)."
+        "en": "Try a side length and multiply it by itself. Blue results are below 2 and the red one is above it.",
+        "ar": "جرّب طولاً للضلع واضربه في نفسه. النتائج الزرقاء أقل من ٢، والنتيجة الحمراء أكبر منه.",
+        "es": "Prueba una longitud para el lado y multiplícala por sí misma. Los resultados azules son menores que 2 y el rojo es mayor.",
+        "fr": "Essayez une longueur de côté et multipliez-la par elle-même. Les résultats bleus sont inférieurs à 2 et le rouge est supérieur."
       }
     },
     {

@@ -68,76 +68,8 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🍞",
-          "label": {
-            "en": "Target per loaf",
-            "ar": "الوزن المستهدف للرغيف",
-            "es": "Objetivo por pan",
-            "fr": "Cible par pain"
-          },
-          "value": "500 g"
-        },
-        {
-          "icon": "⚖️",
-          "label": {
-            "en": "Loaves weighed",
-            "ar": "عدد الأرغفة الموزونة",
-            "es": "Panes pesados",
-            "fr": "Pains pesés"
-          },
-          "value": "1000"
-        },
-        {
-          "icon": "📊",
-          "label": {
-            "en": "Count in each weight band",
-            "ar": "عدّ الأرغفة في كل فئة وزن",
-            "es": "Recuento en cada intervalo",
-            "fr": "Nombre dans chaque tranche"
-          },
-          "value": ""
-        }
-      ],
-      "caption": {
-        "en": "Target per loaf (500 g), Loaves weighed (1000), Count in each weight band.",
-        "ar": "الوزن المستهدف للرغيف (500 g)، عدد الأرغفة الموزونة (1000)، عدّ الأرغفة في كل فئة وزن.",
-        "es": "Objetivo por pan (500 g), Panes pesados (1000), Recuento en cada intervalo.",
-        "fr": "Cible par pain (500 g), pains pesés (1000), nombre dans chaque tranche."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "chart",
-      "max": 341,
-      "items": [
-        {
-          "label": "485–490",
-          "value": 21
-        },
-        {
-          "label": "490–495",
-          "value": 136
-        },
-        {
-          "label": "495–500",
-          "value": 341
-        },
-        {
-          "label": "500–505",
-          "value": 341
-        },
-        {
-          "label": "505–510",
-          "value": 136
-        },
-        {
-          "label": "510–515",
-          "value": 21
-        }
-      ],
+      "kind": "scene",
+      "scene": "loaf-stacks",
       "caption": {
         "en": "Number of loaves in each weight band (g): most near 500 g, few far away.",
         "ar": "عدد الأرغفة في كل فئة وزن (غ): معظمها قرب ٥٠٠ غ، وقليل منها بعيد.",
@@ -364,37 +296,13 @@
     },
     {
       "t": "visual",
-      "kind": "chart",
-      "max": 100,
-      "items": [
-        {
-          "label": {
-            "en": "0 points",
-            "ar": "٠ نقطة",
-            "es": "0 puntos",
-            "fr": "0 point"
-          },
-          "value": 75,
-          "text": "75%",
-          "color": "#4338ca"
-        },
-        {
-          "label": {
-            "en": "6 points",
-            "ar": "٦ نقاط",
-            "es": "6 puntos",
-            "fr": "6 points"
-          },
-          "value": 25,
-          "text": "25%",
-          "color": "#0f766e"
-        }
-      ],
+      "kind": "scene",
+      "scene": "score-spinner",
       "caption": {
-        "en": "Each bar shows the probability of a score. The less frequent score of 6 still contributes to the average.",
-        "ar": "يمثّل كل عمود احتمال نتيجة. وتساهم نتيجة ٦ نقاط في المتوسط رغم أنها الأقل تكراراً.",
-        "es": "Cada barra muestra la probabilidad de una puntuación. La puntuación 6, menos frecuente, también contribuye al promedio.",
-        "fr": "Chaque barre montre la probabilité d’un score. Le score 6, moins fréquent, contribue tout de même à la moyenne."
+        "en": "Three spins out of four give 0 on average, and one gives 6.",
+        "ar": "في المتوسط، ثلاث دورات من كل أربع تعطي ٠، وواحدة تعطي ٦.",
+        "es": "De media, tres de cada cuatro giros dan 0 y uno da 6.",
+        "fr": "En moyenne, trois tours sur quatre donnent 0 et un donne 6."
       }
     },
     {

@@ -70,103 +70,13 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "💰",
-          "label": {
-            "en": "Week 1",
-            "ar": "الأسبوع الأول",
-            "es": "Semana 1",
-            "fr": "Semaine 1"
-          },
-          "value": "10"
-        },
-        {
-          "icon": "💰",
-          "label": {
-            "en": "Week 2",
-            "ar": "الأسبوع الثاني",
-            "es": "Semana 2",
-            "fr": "Semaine 2"
-          },
-          "value": "20"
-        },
-        {
-          "icon": "💰",
-          "label": {
-            "en": "Week 3",
-            "ar": "الأسبوع الثالث",
-            "es": "Semana 3",
-            "fr": "Semaine 3"
-          },
-          "value": "30"
-        }
-      ],
+      "kind": "scene",
+      "scene": "savings-weeks",
       "caption": {
-        "en": "Week 1 (10), Week 2 (20), Week 3 (30).",
-        "ar": "الأسبوع الأول (10)، الأسبوع الثاني (20)، الأسبوع الثالث (30).",
-        "es": "Semana 1 (10), Semana 2 (20), Semana 3 (30).",
-        "fr": "Semaine 1 (10), semaine 2 (20), semaine 3 (30)."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "chart",
-      "max": 780,
-      "items": [
-        {
-          "label": {
-            "en": "week 1",
-            "ar": "الأسبوع ١",
-            "es": "semana 1",
-            "fr": "semaine 1"
-          },
-          "value": 10
-        },
-        {
-          "label": {
-            "en": "week 3",
-            "ar": "الأسبوع ٣",
-            "es": "semana 3",
-            "fr": "semaine 3"
-          },
-          "value": 60
-        },
-        {
-          "label": {
-            "en": "week 6",
-            "ar": "الأسبوع ٦",
-            "es": "semana 6",
-            "fr": "semaine 6"
-          },
-          "value": 210
-        },
-        {
-          "label": {
-            "en": "week 9",
-            "ar": "الأسبوع ٩",
-            "es": "semana 9",
-            "fr": "semaine 9"
-          },
-          "value": 450
-        },
-        {
-          "label": {
-            "en": "week 12",
-            "ar": "الأسبوع ١٢",
-            "es": "semana 12",
-            "fr": "semaine 12"
-          },
-          "value": 780,
-          "color": "#e11d48"
-        }
-      ],
-      "caption": {
-        "en": "The running total grows faster and faster because each week's amount grows.",
-        "ar": "المجموع التراكمي يزداد بسرعة متزايدة لأن مبلغ كل أسبوع يزداد.",
-        "es": "El total acumulado crece cada vez más rápido porque crece la cantidad de cada semana.",
-        "fr": "Le total grandit de plus en plus vite, car le montant de chaque semaine augmente."
+        "en": "Each coin is worth 10. Every week the pile is one coin taller, and the 12 piles together make 780.",
+        "ar": "قيمة كل قطعة ١٠. تزيد الكومة قطعة واحدة كل أسبوع، ومجموع الكومات الاثنتي عشرة ٧٨٠.",
+        "es": "Cada moneda vale 10. Cada semana la pila tiene una moneda más, y las 12 pilas juntas suman 780.",
+        "fr": "Chaque pièce vaut 10. Chaque semaine, la pile a une pièce de plus, et les 12 piles font 780 en tout."
       }
     },
     {

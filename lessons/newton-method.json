@@ -69,44 +69,13 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🧮",
-          "label": {
-            "en": "Calculator starts here",
-            "ar": "تبدأ الآلة الحاسبة هنا",
-            "es": "La calculadora empieza aquí",
-            "fr": "La calculatrice part d’ici"
-          },
-          "value": "2.5"
-        },
-        {
-          "icon": "↻",
-          "label": {
-            "en": "Improve each guess",
-            "ar": "حسّن كل تخمين",
-            "es": "Mejora cada aproximación",
-            "fr": "Améliorer chaque estimation"
-          },
-          "value": ""
-        },
-        {
-          "icon": "🎯",
-          "label": {
-            "en": "Approaches the answer",
-            "ar": "يقترب من الناتج",
-            "es": "Se acerca a la respuesta",
-            "fr": "S’approche de la réponse"
-          },
-          "value": "√2"
-        }
-      ],
+      "kind": "scene",
+      "scene": "calculator-guesses",
       "caption": {
-        "en": "Calculator starts here (2.5), Improve each guess, Approaches the answer (√2).",
-        "ar": "تبدأ الآلة الحاسبة هنا (2.5)، حسّن كل تخمين، يقترب من الناتج (√2).",
-        "es": "La calculadora empieza aquí (2.5), Mejora cada aproximación, Se acerca a la respuesta (√2).",
-        "fr": "La calculatrice part d’ici (2.5), améliorer chaque estimation, s’approche de la réponse (√2)."
+        "en": "Each guess lands closer to the green line at √2. The last ones almost touch it.",
+        "ar": "يقع كل تخمين أقرب إلى الخط الأخضر عند $√2$. والتخمينات الأخيرة تكاد تلامسه.",
+        "es": "Cada intento cae más cerca de la línea verde en √2. Los últimos casi la tocan.",
+        "fr": "Chaque essai tombe plus près de la ligne verte en √2. Les derniers la touchent presque."
       }
     },
     {

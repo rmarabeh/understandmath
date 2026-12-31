@@ -69,44 +69,13 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "⛵",
-          "label": {
-            "en": "Current position",
-            "ar": "الموقع الحالي",
-            "es": "Posición actual",
-            "fr": "Position actuelle"
-          },
-          "value": ""
-        },
-        {
-          "icon": "🧭",
-          "label": {
-            "en": "Speed and heading",
-            "ar": "السرعة والاتجاه",
-            "es": "Velocidad y rumbo",
-            "fr": "Vitesse et cap"
-          },
-          "value": ""
-        },
-        {
-          "icon": "📍",
-          "label": {
-            "en": "Position one hour later",
-            "ar": "الموقع بعد ساعة",
-            "es": "Posición una hora después",
-            "fr": "Position une heure plus tard"
-          },
-          "value": ""
-        }
-      ],
+      "kind": "scene",
+      "scene": "ship-log",
       "caption": {
-        "en": "Current position, Speed and heading, Position one hour later.",
-        "ar": "الموقع الحالي، السرعة والاتجاه، الموقع بعد ساعة.",
-        "es": "Posición actual, Velocidad y rumbo, Posición una hora después.",
-        "fr": "Position actuelle, vitesse et cap, position une heure plus tard."
+        "en": "The sailor plots a straight step each hour (red). The true route curves a little (green).",
+        "ar": "يرسم البحّار خطوة مستقيمة كل ساعة (بالأحمر). أما المسار الحقيقي فينحني قليلاً (بالأخضر).",
+        "es": "El marino traza un paso recto cada hora (rojo). La ruta real se curva un poco (verde).",
+        "fr": "Le marin trace un pas droit chaque heure (en rouge). La vraie route est un peu courbe (en vert)."
       }
     },
     {

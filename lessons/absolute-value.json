@@ -69,78 +69,8 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🅿️",
-          "label": {
-            "en": "Underground parking",
-            "ar": "موقف تحت الأرض",
-            "es": "Estacionamiento subterráneo",
-            "fr": "Parking souterrain"
-          },
-          "value": "−3"
-        },
-        {
-          "icon": "🛗",
-          "label": {
-            "en": "Ground floor",
-            "ar": "الطابق الأرضي",
-            "es": "Planta baja",
-            "fr": "Rez-de-chaussée"
-          },
-          "value": "0"
-        },
-        {
-          "icon": "☕",
-          "label": {
-            "en": "Café upstairs",
-            "ar": "المقهى في الأعلى",
-            "es": "Café arriba",
-            "fr": "Café à l’étage"
-          },
-          "value": "+3"
-        }
-      ],
-      "caption": {
-        "en": "Underground parking (−3), Ground floor (0), Café upstairs (+3).",
-        "ar": "موقف تحت الأرض (−3)، الطابق الأرضي (0)، المقهى في الأعلى (+3).",
-        "es": "Estacionamiento subterráneo (−3), Planta baja (0), Café arriba (+3).",
-        "fr": "Parking souterrain (−3), rez-de-chaussée (0), café à l’étage (+3)."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "numberline",
-      "min": -5,
-      "max": 5,
-      "step": 1,
-      "jumps": [
-        {
-          "from": 0,
-          "to": -3,
-          "label": "3",
-          "color": "#e11d48"
-        },
-        {
-          "from": 0,
-          "to": 3,
-          "label": "3",
-          "color": "#0d9488"
-        }
-      ],
-      "points": [
-        {
-          "v": -3,
-          "label": "−3",
-          "color": "#e11d48"
-        },
-        {
-          "v": 3,
-          "label": "3",
-          "color": "#0d9488"
-        }
-      ],
+      "kind": "scene",
+      "scene": "lift-floors",
       "caption": {
         "en": "−3 and 3 are both 3 steps from 0, so $|−3| = |3| = 3$.",
         "ar": "كل من −3 و3 يبعد 3 خطوات عن الصفر، إذن $|−3| = |3| = 3$.",

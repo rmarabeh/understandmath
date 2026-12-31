@@ -69,84 +69,8 @@
     },
     {
       "t": "visual",
-      "kind": "real-world-scene",
-      "panels": [
-        {
-          "icon": "🚗",
-          "label": {
-            "en": "Steady speed",
-            "ar": "سرعة ثابتة",
-            "es": "Velocidad constante",
-            "fr": "Vitesse constante"
-          },
-          "value": "80 km/h"
-        },
-        {
-          "icon": "⏱️",
-          "label": {
-            "en": "Time travelled",
-            "ar": "زمن الرحلة",
-            "es": "Tiempo de viaje",
-            "fr": "Temps de trajet"
-          },
-          "value": "2½ h"
-        },
-        {
-          "icon": "📍",
-          "label": {
-            "en": "How far?",
-            "ar": "ما المسافة؟",
-            "es": "¿Qué distancia?",
-            "fr": "Quelle distance ?"
-          },
-          "value": "? km"
-        }
-      ],
-      "caption": {
-        "en": "Steady speed (80 km/h), Time travelled (2½ h), How far? (? km).",
-        "ar": "سرعة ثابتة (80 km/h)، زمن الرحلة (2½ h)، ما المسافة؟ (? km).",
-        "es": "Velocidad constante (80 km/h), Tiempo de viaje (2½ h), ¿Qué distancia? (? km).",
-        "fr": "Vitesse constante (80 km/h), temps de trajet (2½ h), quelle distance ? (? km)."
-      }
-    },
-    {
-      "t": "visual",
-      "kind": "numberline",
-      "min": 0,
-      "max": 240,
-      "step": 40,
-      "jumps": [
-        {
-          "from": 0,
-          "to": 80,
-          "label": {
-            "en": "1 h",
-            "ar": "ساعة",
-            "es": "1 h",
-            "fr": "1 h"
-          }
-        },
-        {
-          "from": 80,
-          "to": 160,
-          "label": {
-            "en": "1 h",
-            "ar": "ساعة",
-            "es": "1 h",
-            "fr": "1 h"
-          }
-        },
-        {
-          "from": 160,
-          "to": 200,
-          "label": {
-            "en": "½ h",
-            "ar": "½ ساعة",
-            "es": "½ h",
-            "fr": "½ h"
-          }
-        }
-      ],
+      "kind": "scene",
+      "scene": "drive-hours",
       "caption": {
         "en": "Each hour is an 80 km hop; half an hour is half a hop.",
         "ar": "كل ساعة قفزة طولها ٨٠ كم، ونصف الساعة نصف قفزة.",
