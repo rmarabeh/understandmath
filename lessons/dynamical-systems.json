@@ -30,16 +30,16 @@
       "fr": "Décrire un système qui évolue selon une règle fixe."
     },
     {
-      "en": "Recognise equilibria, cycles and chaos.",
-      "ar": "تمييز نقاط الاتزان والدورات والفوضى.",
-      "es": "Reconocer equilibrios, ciclos y caos.",
-      "fr": "Reconnaître des équilibres, des cycles et le chaos."
+      "en": "Tell apart a system that settles, one that repeats and one that is chaotic.",
+      "ar": "التمييز بين نظام يستقر ونظام يتكرر ونظام فوضوي.",
+      "es": "Distinguir un sistema que se estabiliza, uno que se repite y uno caótico.",
+      "fr": "Distinguer un système qui se stabilise, un système qui se répète et un système chaotique."
     },
     {
-      "en": "Explain sensitivity to initial conditions.",
-      "ar": "تفسير الحساسية للشروط الابتدائية.",
-      "es": "Explicar la sensibilidad a las condiciones iniciales.",
-      "fr": "Expliquer la sensibilité aux conditions initiales."
+      "en": "See how a tiny change at the start can change everything later.",
+      "ar": "فهم كيف يمكن لتغيّر صغير جداً عند البداية أن يغيّر كل ما يأتي بعده.",
+      "es": "Ver cómo un cambio diminuto al principio puede cambiarlo todo después.",
+      "fr": "Voir comment un minuscule changement au départ peut tout changer ensuite."
     }
   ],
   "blocks": [
@@ -61,10 +61,10 @@
         "fr": "Des poissons dans un lac"
       },
       "text": {
-        "en": "Each year a fish population grows, but the lake has limited food, so growth slows when there are many fish. Ecologists model this with a rule: next year's population (as a fraction of the maximum) is $r × x × (1 − x)$. The growth factor $r$ changes everything.",
-        "ar": "كل عام ينمو مجتمع الأسماك، لكن الغذاء في البحيرة محدود، فيتباطأ النمو عندما تكثر الأسماك. ينمذج علماء البيئة ذلك بقاعدة: مجتمع العام القادم (كنسبة من الحد الأقصى) يساوي $r × x × (1 − x)$. ومعامل النمو $r$ يغيّر كل شيء.",
-        "es": "Cada año crece la población de peces, pero el lago tiene alimento limitado, así que el crecimiento se frena cuando hay muchos peces. En ecología se modela con una regla: la población del año siguiente (como fracción del máximo) es $r × x × (1 − x)$. El factor de crecimiento $r$ lo cambia todo.",
-        "fr": "Chaque année, une population de poissons augmente, mais la nourriture du lac est limitée : la croissance ralentit quand il y a beaucoup de poissons. Les écologues modélisent cela par une règle : la population de l’année suivante (en fraction du maximum) est $r × x × (1 − x)$. Le facteur de croissance $r$ change tout."
+        "en": "The fish in a lake have young every year, but there is only so much food. When there are few fish, their number grows fast. When there are many, food runs short and the number drops. A simple rule describes this. Let $x$ be how full the lake is, from 0 (empty) to 1 (completely full). Then next year's value is $r × x × (1 − x)$. The number $r$ says how fast the fish multiply, and changing it changes everything.",
+        "ar": "تتكاثر الأسماك في البحيرة كل عام، لكن الغذاء محدود. عندما تكون الأسماك قليلة يزداد عددها بسرعة، وعندما تكثر لا يكفي الغذاء فيقل عددها. وتصف ذلك قاعدة بسيطة. ليكن $x$ مقدار امتلاء البحيرة بالأسماك، من ٠ (فارغة) إلى ١ (ممتلئة تماماً). عندها تكون القيمة في العام القادم $r × x × (1 − x)$. والعدد $r$ يبيّن سرعة تكاثر الأسماك، وتغييره يغيّر كل شيء.",
+        "es": "Los peces de un lago tienen crías cada año, pero la comida es limitada. Cuando hay pocos peces, su número crece rápido. Cuando hay muchos, falta comida y el número baja. Una regla sencilla lo describe. Sea $x$ lo lleno que está el lago, de 0 (vacío) a 1 (completamente lleno). El valor del año siguiente es $r × x × (1 − x)$. El número $r$ dice con qué rapidez se multiplican los peces, y cambiarlo lo cambia todo.",
+        "fr": "Les poissons d’un lac ont des petits chaque année, mais la nourriture est limitée. Quand ils sont peu nombreux, leur nombre augmente vite. Quand ils sont nombreux, la nourriture manque et leur nombre baisse. Une règle simple décrit cela. Soit $x$ le remplissage du lac, de 0 (vide) à 1 (complètement plein). La valeur de l’année suivante est $r × x × (1 − x)$. Le nombre $r$ dit à quelle vitesse les poissons se multiplient, et le changer change tout."
       }
     },
     {
@@ -231,10 +231,10 @@
     {
       "t": "p",
       "text": {
-        "en": "A system that changes by a fixed rule is a **dynamical system**. Here one rule produces steady states, regular cycles or chaos, depending on one number. That is why fish stocks, weather and markets can be so hard to predict, even when the rules are known.",
-        "ar": "النظام الذي يتغير وفق قاعدة ثابتة **نظام ديناميكي**. وهنا تنتج قاعدة واحدة حالات استقرار أو دورات منتظمة أو فوضى بحسب عدد واحد. ولهذا يصعب التنبؤ بأعداد الأسماك والطقس والأسواق حتى عندما تكون القواعد معروفة.",
-        "es": "Un sistema que cambia según una regla fija es un **sistema dinámico**. Aquí una sola regla produce estados estables, ciclos regulares o caos, según el valor de un número. Por eso las poblaciones de peces, el tiempo y los mercados pueden ser tan difíciles de predecir aunque se conozcan las reglas.",
-        "fr": "Un système qui change selon une règle fixe est un **système dynamique**. Ici, une même règle produit des états stables, des cycles réguliers ou du chaos, selon un seul nombre. C’est pourquoi les stocks de poissons, la météo et les marchés peuvent être si difficiles à prévoir, même quand on connaît les règles."
+        "en": "One rule gives three very different stories, depending only on the number $r$. The number of fish may settle at one value, it may go up and down in a regular pattern, or it may jump about with no pattern at all. This is why fish numbers and the weather can be hard to predict even when we know the rules.",
+        "ar": "قاعدة واحدة تعطي ثلاث نتائج مختلفة جداً، والفرق بينها هو العدد $r$ فقط. فقد يثبت عدد الأسماك عند قيمة واحدة، وقد يزيد وينقص بنمط منتظم، وقد يقفز دون أي نمط. ولهذا قد يصعب توقّع أعداد الأسماك أو حالة الطقس حتى عندما نعرف القواعد.",
+        "es": "Una sola regla da tres historias muy distintas, según el número $r$. El número de peces puede estabilizarse en un valor, puede subir y bajar con un patrón regular o puede saltar sin ningún patrón. Por eso cuesta predecir el número de peces o el tiempo aunque conozcamos las reglas.",
+        "fr": "Une seule règle donne trois histoires très différentes, selon le nombre $r$. Le nombre de poissons peut se stabiliser, il peut monter et descendre de façon régulière, ou il peut sauter sans aucun motif. C’est pourquoi le nombre de poissons ou la météo peuvent être difficiles à prévoir même quand on connaît les règles."
       }
     },
     {
@@ -249,19 +249,19 @@
     {
       "t": "p",
       "text": {
-        "en": "A pendulum, the planets, a population of fish, the weather: each changes according to a fixed rule from its current state. These are **dynamical systems**. Some settle down, some repeat, and some, even with very simple rules, behave in a way that looks random. That is **chaos**.",
-        "ar": "البندول والكواكب ومجتمع الأسماك والطقس: كل منها يتغير وفق قاعدة ثابتة انطلاقاً من حالته الراهنة. هذه **أنظمة ديناميكية**. بعضها يستقر، وبعضها يتكرر، وبعضها، حتى مع قواعد بسيطة جداً، يتصرف بطريقة تبدو عشوائية، وهذه هي **الفوضى**.",
-        "es": "Un péndulo, los planetas, una población de peces, el tiempo: cada uno cambia según una regla fija a partir de su estado actual. Son **sistemas dinámicos**. Algunos se estabilizan, otros se repiten y otros, incluso con reglas muy sencillas, se comportan de un modo que parece aleatorio. Eso es el **caos**.",
-        "fr": "Un pendule, les planètes, une population de poissons, la météo : chacun change selon une règle fixe à partir de son état actuel. Ce sont des **systèmes dynamiques**. Certains se stabilisent, d’autres se répètent, et d’autres encore, même avec des règles très simples, ont un comportement qui paraît aléatoire. C’est le **chaos**."
+        "en": "A swinging pendulum, the planets, the fish in a lake and the weather have something in common: what happens next depends on what is happening now, by a fixed rule. Some of these systems settle down, like a pendulum that slowly stops. Some repeat, like the planets. And some look random even though their rule is simple. We call this last kind **chaos**.",
+        "ar": "البندول المتأرجح والكواكب والأسماك في البحيرة والطقس بينها شيء مشترك: ما سيحدث بعد قليل يعتمد على ما يحدث الآن وفق قاعدة ثابتة. بعض هذه الأنظمة يهدأ ويستقر، مثل بندول يتوقف ببطء. وبعضها يتكرر، مثل الكواكب. وبعضها يبدو عشوائياً مع أن قاعدته بسيطة، وهذا النوع الأخير نسمّيه **الفوضى**.",
+        "es": "Un péndulo que oscila, los planetas, los peces de un lago y el tiempo tienen algo en común: lo que pasa después depende de lo que pasa ahora, según una regla fija. Algunos de estos sistemas se calman, como un péndulo que se va parando. Otros se repiten, como los planetas. Y otros parecen aleatorios aunque su regla sea sencilla. A estos últimos los llamamos **caos**.",
+        "fr": "Un pendule qui oscille, les planètes, les poissons d’un lac et la météo ont un point commun : la suite dépend de ce qui se passe maintenant, selon une règle fixe. Certains de ces systèmes se calment, comme un pendule qui s’arrête peu à peu. D’autres se répètent, comme les planètes. Et d’autres semblent aléatoires alors que leur règle est simple. Ce dernier cas s’appelle le **chaos**."
       }
     },
     {
       "t": "def",
       "text": {
-        "en": "A discrete dynamical system repeats a rule $x_{n+1} = f(x_n)$. A fixed point satisfies $f(x^*) = x^*$. A system is **chaotic** if tiny differences in the starting state grow exponentially, so long-term prediction is impossible in practice.",
-        "ar": "النظام الديناميكي المتقطع يكرر قاعدة $x_{n+1} = f(x_n)$. والنقطة الثابتة تحقق $f(x^*) = x^*$. ويكون النظام **فوضوياً** إذا كانت الفروق الضئيلة في الحالة الابتدائية تنمو أسياً، فيصبح التنبؤ على المدى الطويل مستحيلاً عملياً.",
-        "es": "Un sistema dinámico discreto repite una regla $x_{n+1} = f(x_n)$. Un punto fijo cumple $f(x^*) = x^*$. Un sistema es **caótico** si diferencias diminutas en el estado inicial crecen exponencialmente, de modo que la predicción a largo plazo es imposible en la práctica.",
-        "fr": "Un système dynamique discret répète une règle $x_{n+1} = f(x_n)$. Un point fixe vérifie $f(x^*) = x^*$. Dans un système **chaotique**, de minuscules différences dans l’état de départ croissent exponentiellement, ce qui rend la prévision à long terme impossible en pratique."
+        "en": "In symbols, the rule is $x_{n+1} = f(x_n)$: put today's value $x_n$ into the rule $f$ and you get tomorrow's value. If the rule gives back the same value, nothing changes any more, and this value is a **fixed point**. The system is **chaotic** when two starts that are almost the same soon lead to completely different results. Then nobody can predict far ahead, because no measurement is perfect.",
+        "ar": "بالرموز، القاعدة هي $x_{n+1} = f(x_n)$، أي نضع قيمة اليوم $x_n$ في القاعدة $f$ فنحصل على قيمة الغد. وإذا أعطت القاعدة القيمة نفسها فلن يتغيّر شيء بعدها، وتسمّى هذه القيمة **نقطة ثابتة**. ويكون النظام **فوضوياً** عندما تؤدي بدايتان متشابهتان جداً إلى نتائج مختلفة كلياً بعد وقت قصير. وعندها لا يستطيع أحد أن يتوقّع المستقبل البعيد، لأن القياس لا يكون دقيقاً تماماً أبداً.",
+        "es": "En símbolos, la regla es $x_{n+1} = f(x_n)$: pones el valor de hoy $x_n$ en la regla $f$ y obtienes el de mañana. Si la regla devuelve el mismo valor, ya nada cambia, y ese valor es un **punto fijo**. El sistema es **caótico** cuando dos comienzos casi iguales llevan pronto a resultados completamente distintos. Entonces nadie puede predecir a largo plazo, porque ninguna medida es perfecta.",
+        "fr": "Avec des symboles, la règle est $x_{n+1} = f(x_n)$ : on met la valeur du jour $x_n$ dans la règle $f$ et on obtient celle du lendemain. Si la règle redonne la même valeur, plus rien ne change, et cette valeur est un **point fixe**. Le système est **chaotique** quand deux départs presque identiques mènent vite à des résultats complètement différents. Personne ne peut alors prévoir loin, car aucune mesure n’est parfaite."
       }
     },
     {
@@ -321,10 +321,10 @@
     {
       "t": "why",
       "text": {
-        "en": "In the logistic map (a simple population model), small $r$ makes the population settle at one value. Increase $r$ and it alternates between 2 values, then 4, 8, … and beyond about $r ≈ 3.57$ it becomes chaotic. The rule is completely known, yet a change in the 10th decimal place of the start soon gives a completely different future.",
-        "ar": "في الخريطة اللوجستية (نموذج بسيط للمجتمعات) تجعل قيمة $r$ الصغيرة المجتمع يستقر عند قيمة واحدة. وبزيادة $r$ يتناوب بين قيمتين، ثم ٤، ثم ٨، … وبعد نحو $r ≈ 3.57$ يصبح فوضوياً. القاعدة معروفة تماماً، ومع ذلك فإن تغييراً في المنزلة العشرية العاشرة للبداية سرعان ما يعطي مستقبلاً مختلفاً كلياً.",
-        "es": "En la aplicación logística (un modelo sencillo de población), con $r$ pequeño la población se estabiliza en un valor. Aumenta $r$ y alterna entre 2 valores, luego 4, 8, … y más allá de $r ≈ 3.57$ aproximadamente se vuelve caótica. La regla se conoce por completo, pero un cambio en la 10.ª cifra decimal del inicio da pronto un futuro completamente distinto.",
-        "fr": "Dans la suite logistique (un modèle simple de population), une petite valeur de $r$ stabilise la population à une seule valeur. Augmentez $r$ et elle alterne entre 2 valeurs, puis 4, 8, … et au-delà d’environ $r ≈ 3.57$ elle devient chaotique. La règle est entièrement connue ; pourtant, changer la 10e décimale du départ donne bientôt un avenir complètement différent."
+        "en": "Try different values of $r$ in the fish rule. When $r$ is small, the number of fish settles at one value. When $r$ is a little larger, it switches between 2 values: a good year, a bad year, a good year. Then it switches between 4 values, then 8. Above about $r ≈ 3.57$ there is usually no pattern left. The rule has no secrets and nothing in it is random. Yet if we change the start by less than a billionth, the later years soon look completely different.",
+        "ar": "جرّب قيماً مختلفة للعدد $r$ في قاعدة الأسماك. عندما يكون $r$ صغيراً يثبت عدد الأسماك عند قيمة واحدة. وعندما يزيد $r$ قليلاً يتنقّل العدد بين قيمتين: عام جيد ثم عام سيئ ثم عام جيد. ثم يتنقّل بين ٤ قيم، ثم ٨. وبعد نحو $r ≈ 3.57$ لا يبقى في الغالب أي نمط. القاعدة معروفة كلها وليس فيها شيء عشوائي. ومع ذلك، إذا غيّرنا البداية بأقل من جزء من مليار، اختلفت الأعوام اللاحقة كلياً بعد وقت قصير.",
+        "es": "Prueba distintos valores de $r$ en la regla de los peces. Si $r$ es pequeño, el número de peces se estabiliza en un valor. Si $r$ es algo mayor, alterna entre 2 valores: un año bueno, uno malo, uno bueno. Luego alterna entre 4 valores, y luego 8. Por encima de $r ≈ 3.57$, aproximadamente, casi nunca queda ningún patrón. La regla no tiene secretos ni nada aleatorio. Aun así, si cambiamos el inicio en menos de una milmillonésima, los años siguientes pronto son completamente distintos.",
+        "fr": "Essayez différentes valeurs de $r$ dans la règle des poissons. Si $r$ est petit, le nombre de poissons se stabilise. Si $r$ est un peu plus grand, il alterne entre 2 valeurs : une bonne année, une mauvaise, une bonne. Puis il alterne entre 4 valeurs, puis 8. Au-delà d’environ $r ≈ 3.57$, il ne reste en général plus aucun motif. La règle n’a pas de secret et rien n’y est aléatoire. Pourtant, si l’on change le départ de moins d’un milliardième, les années suivantes deviennent vite complètement différentes."
       }
     },
     {
@@ -578,16 +578,16 @@
           "fr": "Un système dynamique applique la même règle encore et encore."
         },
         {
-          "en": "Behaviour can settle, cycle or become chaotic.",
-          "ar": "قد يستقر السلوك أو يتكرر دورياً أو يصبح فوضوياً.",
-          "es": "El comportamiento puede estabilizarse, repetirse o volverse caótico.",
-          "fr": "Le comportement peut se stabiliser, former un cycle ou devenir chaotique."
+          "en": "The result may settle at one value, repeat in a pattern, or become chaotic.",
+          "ar": "قد تستقر النتيجة عند قيمة واحدة، أو تتكرر بنمط، أو تصبح فوضوية.",
+          "es": "El resultado puede estabilizarse en un valor, repetirse con un patrón o volverse caótico.",
+          "fr": "Le résultat peut se stabiliser, se répéter selon un motif ou devenir chaotique."
         },
         {
-          "en": "Chaos: deterministic but extremely sensitive to the start.",
-          "ar": "الفوضى: حتمية لكنها شديدة الحساسية للبداية.",
-          "es": "Caos: determinista, pero extremadamente sensible al inicio.",
-          "fr": "Chaos : déterministe mais extrêmement sensible au départ."
+          "en": "Chaos does not mean luck. The rule is fixed, but a tiny change at the start leads to a very different result.",
+          "ar": "الفوضى لا تعني الحظ. فالقاعدة ثابتة، لكن أي تغيّر صغير جداً عند البداية يؤدي إلى نتيجة مختلفة جداً.",
+          "es": "Caos no significa azar. La regla es fija, pero un cambio diminuto al principio lleva a un resultado muy distinto.",
+          "fr": "Le chaos n’est pas du hasard. La règle est fixe, mais un minuscule changement au départ mène à un résultat très différent."
         }
       ]
     }
@@ -665,10 +665,10 @@
     }
   ],
   "definition": {
-    "en": "A dynamical system has a state, such as the number of fish today, and a rule that tells how the state changes over time.",
-    "ar": "النظام الديناميكي له حالة، مثل عدد الأسماك اليوم، وقاعدة تبيّن كيف تتغيّر هذه الحالة مع الزمن.",
-    "es": "Un sistema dinámico tiene un estado, como el número de peces hoy, y una regla que dice cómo cambia ese estado con el tiempo.",
-    "fr": "Un système dynamique a un état, comme le nombre de poissons aujourd’hui, et une règle qui dit comment cet état change au fil du temps."
+    "en": "Think of the number of fish in a lake. Each year's number depends on the number the year before, and the same rule is used every year. Anything that changes step by step or moment by moment by a fixed rule like this is a **dynamical system**. The number of fish now is called its **state**.",
+    "ar": "فكّر في عدد الأسماك في بحيرة. عددها كل عام يعتمد على عددها في العام السابق، ونستخدم القاعدة نفسها كل عام. وكل شيء يتغيّر مع الزمن وفق قاعدة ثابتة كهذه اسمه **نظام ديناميكي**. أما عدد الأسماك الآن فنسمّيه **حالة** النظام.",
+    "es": "Piensa en el número de peces de un lago. El número de cada año depende del número del año anterior, y todos los años se usa la misma regla. Todo lo que cambia con el tiempo según una regla fija como esta es un **sistema dinámico**. El número de peces que hay ahora se llama su **estado**.",
+    "fr": "Pensez au nombre de poissons d’un lac. Celui de chaque année dépend de celui de l’année précédente, et on utilise la même règle tous les ans. Tout ce qui change avec le temps selon une règle fixe de ce genre est un **système dynamique**. Le nombre de poissons présents maintenant s’appelle son **état**."
   },
   "definitionNote": {
     "en": "The rule here is “double every day”. The same rule is used again and again: 3, 6, 12, 24.",

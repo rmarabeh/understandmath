@@ -26,16 +26,16 @@
   ],
   "objectives": [
     {
-      "en": "A hypothesis test compares a statistic with its distribution under a null hypothesis. The p-value is the probability under that model of a result at least as extreme in the direction specified by the alternative.",
-      "ar": "يقارن اختبار الفرضيات إحصاءً بتوزيعه في ظل فرضية العدم. والقيمة الاحتمالية هي احتمال نتيجة بهذه الدرجة من التطرّف أو أكثر في الاتجاه الذي تحدّده الفرضية البديلة وفق ذلك النموذج.",
-      "es": "Una prueba de hipótesis compara un estadístico con su distribución bajo una hipótesis nula. El valor p es la probabilidad, según ese modelo, de un resultado al menos igual de extremo en la dirección que indica la alternativa.",
-      "fr": "Un test d’hypothèse compare une statistique à sa distribution sous une hypothèse nulle. La valeur p est la probabilité, selon ce modèle, d’un résultat au moins aussi extrême dans le sens indiqué par l’hypothèse alternative."
+      "en": "Explain what a p-value tells us.",
+      "ar": "شرح ما تخبرنا به القيمة p.",
+      "es": "Explicar qué nos dice un valor p.",
+      "fr": "Expliquer ce que nous dit une valeur p."
     },
     {
-      "en": "Choose the statistic and alternative first when comparing two randomized versions of a page.",
-      "ar": "حدّد الإحصاء والفرضية البديلة مسبقاً عند مقارنة نسختين من صفحة بتوزيع عشوائي.",
-      "es": "Elige primero el estadístico y la alternativa al comparar dos versiones aleatorizadas de una página.",
-      "fr": "Choisissez d’abord la statistique et l’hypothèse alternative quand vous comparez deux versions d’une page attribuées au hasard."
+      "en": "Decide what you will count, and what would surprise you, before you look at the results.",
+      "ar": "تحديد ما سنعدّه وما الذي سيفاجئنا قبل أن ننظر إلى النتائج.",
+      "es": "Decidir qué vas a contar y qué te sorprendería antes de mirar los resultados.",
+      "fr": "Décider ce que l’on va compter, et ce qui surprendrait, avant de regarder les résultats."
     }
   ],
   "blocks": [
@@ -129,10 +129,10 @@
     {
       "t": "def",
       "text": {
-        "en": "A hypothesis test asks: if nothing special were going on, how surprising would this result be? The assumption that nothing special is going on is the null hypothesis. The p-value is the chance, under it, of a result at least this extreme.",
-        "ar": "اختبار الفرضيات يسأل: لو لم يكن هناك شيء خاص، فكم ستكون هذه النتيجة مفاجئة؟ وافتراض أنه لا شيء خاص يسمّى فرضية العدم. والقيمة الاحتمالية p هي احتمال أن نحصل، وفق هذه الفرضية، على نتيجة بهذا التطرف أو أكثر.",
-        "es": "Una prueba de hipótesis pregunta: si no pasara nada especial, ¿qué tan sorprendente sería este resultado? Suponer que no pasa nada especial es la hipótesis nula. El valor p es la probabilidad, bajo ella, de un resultado al menos tan extremo.",
-        "fr": "Un test d’hypothèse demande : s’il ne se passait rien de particulier, ce résultat serait-il surprenant ? Supposer qu’il ne se passe rien de particulier est l’hypothèse nulle. La valeur p est la probabilité, sous cette hypothèse, d’un résultat au moins aussi extrême."
+        "en": "You see a surprising result. Did something real cause it, or was it only luck? A **hypothesis test** answers in two steps. First, suppose that nothing special is going on; this is called the **null hypothesis**. Then ask how often luck alone would give a result at least this extreme. That chance is the **p-value**. If it is very small, luck is a poor explanation.",
+        "ar": "رأيت نتيجة غريبة. هل سببها شيء حقيقي أم مجرد صدفة؟ **اختبار الفرضيات** يجيب بخطوتين. أولاً نفترض أنه لا شيء خاص يحدث، وهذا الافتراض اسمه **فرضية العدم**. ثم نسأل: كم مرة تعطي الصدفة وحدها نتيجة بهذه الغرابة أو أكثر؟ هذا الاحتمال هو **القيمة p**. فإذا كان صغيراً جداً، فالصدفة تفسير ضعيف.",
+        "es": "Ves un resultado sorprendente. ¿Lo causó algo real o fue solo suerte? Una **prueba de hipótesis** responde en dos pasos. Primero, supón que no pasa nada especial; esto se llama **hipótesis nula**. Luego pregunta con qué frecuencia el azar por sí solo daría un resultado al menos tan extremo. Esa probabilidad es el **valor p**. Si es muy pequeña, el azar es una mala explicación.",
+        "fr": "Vous voyez un résultat surprenant. A-t-il une vraie cause, ou est-ce seulement le hasard ? Un **test d’hypothèse** répond en deux étapes. D’abord, on suppose qu’il ne se passe rien de spécial ; c’est l’**hypothèse nulle**. Puis on demande à quelle fréquence le hasard seul donnerait un résultat au moins aussi extrême. Cette probabilité est la **valeur p**. Si elle est très petite, le hasard est une mauvaise explication."
       }
     },
     {
@@ -312,10 +312,10 @@
           "fr": "Supposez qu’il ne se passe rien de particulier, puis demandez à quel point le résultat serait surprenant."
         },
         {
-          "en": "The p-value assumes the null and measures how unusual the observed statistic is under that assumption.",
-          "ar": "تفترض القيمة الاحتمالية صحّة فرضية العدم وتقيس مدى غرابة الإحصاء المرصود وفق ذلك الافتراض.",
-          "es": "El valor p supone cierta la hipótesis nula y mide lo inusual que es el estadístico observado bajo ese supuesto.",
-          "fr": "La valeur p suppose l’hypothèse nulle vraie et mesure à quel point la statistique observée est inhabituelle sous cette hypothèse."
+          "en": "A small p-value means the result would be rare if only luck were at work. It is not the chance that luck was the cause.",
+          "ar": "القيمة p الصغيرة تعني أن النتيجة ستكون نادرة لو كانت الصدفة وحدها تعمل. وهي ليست احتمال أن تكون الصدفة هي السبب.",
+          "es": "Un valor p pequeño significa que el resultado sería raro si solo actuara el azar. No es la probabilidad de que la causa fuera el azar.",
+          "fr": "Une petite valeur p signifie que le résultat serait rare si seul le hasard agissait. Ce n’est pas la probabilité que le hasard en soit la cause."
         }
       ]
     }
@@ -327,10 +327,10 @@
     }
   ],
   "definition": {
-    "en": "A hypothesis test asks: if nothing special were going on, how surprising would this result be? The assumption that nothing special is going on is the null hypothesis. The p-value is the chance, under it, of a result at least this extreme.",
-    "ar": "اختبار الفرضيات يسأل: لو لم يكن هناك شيء خاص، فكم ستكون هذه النتيجة مفاجئة؟ وافتراض أنه لا شيء خاص يسمّى فرضية العدم. والقيمة الاحتمالية p هي احتمال أن نحصل، وفق هذه الفرضية، على نتيجة بهذا التطرف أو أكثر.",
-    "es": "Una prueba de hipótesis pregunta: si no pasara nada especial, ¿qué tan sorprendente sería este resultado? Suponer que no pasa nada especial es la hipótesis nula. El valor p es la probabilidad, bajo ella, de un resultado al menos tan extremo.",
-    "fr": "Un test d’hypothèse demande : s’il ne se passait rien de particulier, ce résultat serait-il surprenant ? Supposer qu’il ne se passe rien de particulier est l’hypothèse nulle. La valeur p est la probabilité, sous cette hypothèse, d’un résultat au moins aussi extrême."
+    "en": "You see a surprising result. Did something real cause it, or was it only luck? A **hypothesis test** answers in two steps. First, suppose that nothing special is going on; this is called the **null hypothesis**. Then ask how often luck alone would give a result at least this extreme. That chance is the **p-value**. If it is very small, luck is a poor explanation.",
+    "ar": "رأيت نتيجة غريبة. هل سببها شيء حقيقي أم مجرد صدفة؟ **اختبار الفرضيات** يجيب بخطوتين. أولاً نفترض أنه لا شيء خاص يحدث، وهذا الافتراض اسمه **فرضية العدم**. ثم نسأل: كم مرة تعطي الصدفة وحدها نتيجة بهذه الغرابة أو أكثر؟ هذا الاحتمال هو **القيمة p**. فإذا كان صغيراً جداً، فالصدفة تفسير ضعيف.",
+    "es": "Ves un resultado sorprendente. ¿Lo causó algo real o fue solo suerte? Una **prueba de hipótesis** responde en dos pasos. Primero, supón que no pasa nada especial; esto se llama **hipótesis nula**. Luego pregunta con qué frecuencia el azar por sí solo daría un resultado al menos tan extremo. Esa probabilidad es el **valor p**. Si es muy pequeña, el azar es una mala explicación.",
+    "fr": "Vous voyez un résultat surprenant. A-t-il une vraie cause, ou est-ce seulement le hasard ? Un **test d’hypothèse** répond en deux étapes. D’abord, on suppose qu’il ne se passe rien de spécial ; c’est l’**hypothèse nulle**. Puis on demande à quelle fréquence le hasard seul donnerait un résultat au moins aussi extrême. Cette probabilité est la **valeur p**. Si elle est très petite, le hasard est une mauvaise explication."
   },
   "definitionNote": {
     "en": "The curve shows the results chance alone would give. The red area is the p-value: the smaller it is, the more surprising the result.",

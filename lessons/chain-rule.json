@@ -24,16 +24,16 @@
   ],
   "objectives": [
     {
-      "en": "The chain rule differentiates a composition. Multiply the outer derivative evaluated at the inner value by the inner derivative.",
-      "ar": "تشتق قاعدة السلسلة دالة مركّبة. اضرب مشتقة الدالة الخارجية عند القيمة الداخلية في مشتقة الدالة الداخلية.",
-      "es": "La regla de la cadena deriva una composición. Multiplica la derivada exterior, evaluada en el valor interior, por la derivada interior.",
-      "fr": "La règle de la chaîne dérive une fonction composée. Multipliez la dérivée extérieure, évaluée en la valeur intérieure, par la dérivée intérieure."
+      "en": "Differentiate a function that sits inside another one: take the derivative of the outside, then multiply by the derivative of the inside.",
+      "ar": "اشتقاق دالة موجودة داخل دالة أخرى: نشتق الخارجية، ثم نضرب في مشتقة الداخلية.",
+      "es": "Derivar una función que está dentro de otra: deriva la de fuera y multiplica por la derivada de la de dentro.",
+      "fr": "Dériver une fonction placée dans une autre : dérivez celle de l’extérieur, puis multipliez par la dérivée de celle de l’intérieur."
     },
     {
-      "en": "Chain rates when a measurement is converted and then used in another formula.",
-      "ar": "اربط معدلات التغيّر عند تحويل قياس ثم استخدامه في صيغة أخرى.",
-      "es": "Encadena tasas cuando una medida se convierte y luego se usa en otra fórmula.",
-      "fr": "Enchaînez les taux quand une mesure est convertie puis utilisée dans une autre formule."
+      "en": "Find how fast something changes when it depends on something else that is changing.",
+      "ar": "إيجاد سرعة تغيّر شيء يعتمد على شيء آخر يتغيّر.",
+      "es": "Hallar con qué rapidez cambia algo que depende de otra cosa que cambia.",
+      "fr": "Trouver à quelle vitesse change une chose qui dépend d’une autre chose qui change."
     }
   ],
   "blocks": [
@@ -121,10 +121,10 @@
     {
       "t": "def",
       "text": {
-        "en": "The chain rule finds the rate of change when one change causes another. Multiply the rates along the chain. In symbols, the derivative of $f(g(x))$ is $f′(g(x)) · g′(x)$.",
-        "ar": "قاعدة السلسلة تجد معدل التغيّر عندما يسبب تغيّرٌ تغيّراً آخر. نضرب المعدلات على طول السلسلة. وبالرموز: مشتقة $f(g(x))$ هي $f′(g(x)) · g′(x)$.",
-        "es": "La regla de la cadena halla la tasa de cambio cuando un cambio provoca otro. Se multiplican las tasas a lo largo de la cadena. En símbolos, la derivada de $f(g(x))$ es $f′(g(x)) · g′(x)$.",
-        "fr": "La règle de la chaîne donne le taux de variation quand un changement en provoque un autre. On multiplie les taux le long de la chaîne. En symboles, la dérivée de $f(g(x))$ est $f′(g(x)) · g′(x)$."
+        "en": "Sometimes one change causes another, like gears that turn each other. If A makes B turn twice as fast, and B makes C turn three times as fast, then C turns $2×3=6$ times as fast as A. The **chain rule** says the same for any rates of change: multiply them along the chain. In symbols, the derivative of $f(g(x))$ is $f′(g(x)) · g′(x)$.",
+        "ar": "أحياناً يسبب تغيّرٌ تغيّراً آخر، مثل تروس يدير بعضها بعضاً. إذا كان A يدير B بضعف سرعته، وكان B يدير C بثلاثة أمثال سرعته، فإن C يدور أسرع من A بـ $2×3=6$ مرات. و**قاعدة السلسلة** تقول الشيء نفسه عن أي معدلات تغيّر: نضربها على طول السلسلة. وبالرموز، مشتقة $f(g(x))$ هي $f′(g(x)) · g′(x)$.",
+        "es": "A veces un cambio causa otro, como engranajes que se mueven entre sí. Si A hace girar a B el doble de rápido y B hace girar a C el triple de rápido, C gira $2×3=6$ veces más rápido que A. La **regla de la cadena** dice lo mismo de cualquier ritmo de cambio: multiplícalos a lo largo de la cadena. En símbolos, la derivada de $f(g(x))$ es $f′(g(x)) · g′(x)$.",
+        "fr": "Parfois, un changement en provoque un autre, comme des engrenages qui s’entraînent. Si A fait tourner B deux fois plus vite, et si B fait tourner C trois fois plus vite, alors C tourne $2×3=6$ fois plus vite que A. La **règle de la chaîne** dit la même chose pour toutes les vitesses de changement : on les multiplie le long de la chaîne. Avec des symboles, la dérivée de $f(g(x))$ est $f′(g(x)) · g′(x)$."
       }
     },
     {
@@ -299,10 +299,10 @@
           "fr": "Quand un changement en provoque un autre, multipliez les taux le long de la chaîne."
         },
         {
-          "en": "Always multiply by the derivative of the inner function.",
-          "ar": "اضرب دائماً في مشتقة الدالة الداخلية.",
-          "es": "Multiplica siempre por la derivada de la función interior.",
-          "fr": "Multipliez toujours par la dérivée de la fonction intérieure."
+          "en": "Do not forget the inside: always multiply by the derivative of the inner function.",
+          "ar": "لا تنسَ الداخل: اضرب دائماً في مشتقة الدالة الداخلية.",
+          "es": "No olvides la de dentro: multiplica siempre por la derivada de la función interior.",
+          "fr": "N’oubliez pas l’intérieur : multipliez toujours par la dérivée de la fonction intérieure."
         }
       ]
     }
@@ -314,10 +314,10 @@
     }
   ],
   "definition": {
-    "en": "The chain rule finds the rate of change when one change causes another. Multiply the rates along the chain. In symbols, the derivative of $f(g(x))$ is $f′(g(x)) · g′(x)$.",
-    "ar": "قاعدة السلسلة تجد معدل التغيّر عندما يسبب تغيّرٌ تغيّراً آخر. نضرب المعدلات على طول السلسلة. وبالرموز: مشتقة $f(g(x))$ هي $f′(g(x)) · g′(x)$.",
-    "es": "La regla de la cadena halla la tasa de cambio cuando un cambio provoca otro. Se multiplican las tasas a lo largo de la cadena. En símbolos, la derivada de $f(g(x))$ es $f′(g(x)) · g′(x)$.",
-    "fr": "La règle de la chaîne donne le taux de variation quand un changement en provoque un autre. On multiplie les taux le long de la chaîne. En symboles, la dérivée de $f(g(x))$ est $f′(g(x)) · g′(x)$."
+    "en": "Sometimes one change causes another, like gears that turn each other. If A makes B turn twice as fast, and B makes C turn three times as fast, then C turns $2×3=6$ times as fast as A. The **chain rule** says the same for any rates of change: multiply them along the chain. In symbols, the derivative of $f(g(x))$ is $f′(g(x)) · g′(x)$.",
+    "ar": "أحياناً يسبب تغيّرٌ تغيّراً آخر، مثل تروس يدير بعضها بعضاً. إذا كان A يدير B بضعف سرعته، وكان B يدير C بثلاثة أمثال سرعته، فإن C يدور أسرع من A بـ $2×3=6$ مرات. و**قاعدة السلسلة** تقول الشيء نفسه عن أي معدلات تغيّر: نضربها على طول السلسلة. وبالرموز، مشتقة $f(g(x))$ هي $f′(g(x)) · g′(x)$.",
+    "es": "A veces un cambio causa otro, como engranajes que se mueven entre sí. Si A hace girar a B el doble de rápido y B hace girar a C el triple de rápido, C gira $2×3=6$ veces más rápido que A. La **regla de la cadena** dice lo mismo de cualquier ritmo de cambio: multiplícalos a lo largo de la cadena. En símbolos, la derivada de $f(g(x))$ es $f′(g(x)) · g′(x)$.",
+    "fr": "Parfois, un changement en provoque un autre, comme des engrenages qui s’entraînent. Si A fait tourner B deux fois plus vite, et si B fait tourner C trois fois plus vite, alors C tourne $2×3=6$ fois plus vite que A. La **règle de la chaîne** dit la même chose pour toutes les vitesses de changement : on les multiplie le long de la chaîne. Avec des symboles, la dérivée de $f(g(x))$ est $f′(g(x)) · g′(x)$."
   },
   "definitionNote": {
     "en": "When gear A turns once, B turns twice. B makes C turn 3 times as fast as itself. So C turns $2×3=6$ times.",

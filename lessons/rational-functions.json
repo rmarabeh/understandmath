@@ -24,10 +24,10 @@
   },
   "objectives": [
     {
-      "en": "Keep denominator restrictions and distinguish holes from vertical asymptotes.",
-      "ar": "حافظ على قيود المقام وميّز بين الثقوب وخطوط التقارب الرأسية.",
-      "es": "Conservar las restricciones del denominador y distinguir los huecos de las asíntotas verticales.",
-      "fr": "Garder les restrictions du dénominateur et distinguer les trous des asymptotes verticales."
+      "en": "Find the numbers that make the bottom zero, and see whether the graph has a hole or shoots up there.",
+      "ar": "إيجاد الأعداد التي تجعل المقام صفراً، ومعرفة هل يكون في الرسم ثقب أم يندفع المنحنى بعيداً عندها.",
+      "es": "Hallar los números que hacen cero el denominador y ver si ahí la gráfica tiene un hueco o se dispara.",
+      "fr": "Trouver les nombres qui annulent le bas, et voir si la courbe y a un trou ou s’envole."
     }
   ],
   "blocks": [
@@ -56,10 +56,10 @@
     {
       "t": "why",
       "text": {
-        "en": "As $v$ approaches 0 from above, $t$ grows without bound. As $v$ grows without bound, $t$ approaches 0 and stays positive. These are the vertical and horizontal asymptotes.",
-        "ar": "عندما تقترب $v$ من الصفر من جهة القيم الموجبة، يزيد $t$ بلا حدّ. وعندما تزيد $v$ بلا حدّ، يقترب $t$ من الصفر ويبقى موجباً. هذان هما خطّا التقارب الرأسي والأفقي.",
-        "es": "Cuando $v$ se acerca a 0 por la derecha, $t$ crece sin límite. Cuando $v$ crece sin límite, $t$ se acerca a 0 y sigue siendo positivo. Estas son las asíntotas vertical y horizontal.",
-        "fr": "Quand $v$ tend vers 0 par valeurs positives, $t$ croît sans borne. Quand $v$ croît sans borne, $t$ tend vers 0 en restant positif. Ce sont les asymptotes verticale et horizontale."
+        "en": "The slower you drive, the longer the trip takes. At 1 km/h it takes 120 hours, and if the speed gets even closer to zero, the time grows without end. So the curve climbs beside the vertical line $v = 0$ and never touches it. The faster you drive, the shorter the trip, but it never takes zero time. So the curve gets close to the horizontal axis and never touches it. A line that a curve approaches like this is called an **asymptote**.",
+        "ar": "كلما قلّت السرعة طالت الرحلة. عند سرعة ١ كم/س تستغرق ١٢٠ ساعة، وإذا اقتربت السرعة أكثر من الصفر زاد الزمن بلا نهاية. لذلك يصعد المنحنى بجانب الخط الرأسي $v = 0$ ولا يلمسه أبداً. وكلما زادت السرعة قصرت الرحلة، لكن زمنها لا يصبح صفراً أبداً. لذلك يقترب المنحنى من المحور الأفقي ولا يلمسه. والخط الذي يقترب منه المنحنى هكذا اسمه **خط تقارب**.",
+        "es": "Cuanto más despacio conduces, más dura el viaje. A 1 km/h dura 120 horas, y si la velocidad se acerca aún más a cero, el tiempo crece sin fin. Por eso la curva sube junto a la recta vertical $v = 0$ y nunca la toca. Cuanto más rápido conduces, menos dura, pero nunca dura cero. Por eso la curva se acerca al eje horizontal sin tocarlo. Una recta a la que se acerca así una curva se llama **asíntota**.",
+        "fr": "Plus on roule lentement, plus le trajet est long. À 1 km/h, il dure 120 heures, et si la vitesse s’approche encore de zéro, la durée grandit sans fin. La courbe monte donc le long de la droite verticale $v = 0$ sans jamais la toucher. Plus on roule vite, plus le trajet est court, mais il ne dure jamais zéro. La courbe s’approche donc de l’axe horizontal sans le toucher. Une droite dont la courbe s’approche ainsi s’appelle une **asymptote**."
       }
     },
     {
@@ -171,10 +171,10 @@
     {
       "t": "def",
       "text": {
-        "en": "A rational function is a quotient of polynomials. List the zeros of the original denominator before simplifying. These inputs are excluded.",
-        "ar": "الدالة الكسرية هي حاصل قسمة كثيرتي حدود. حدّد أصفار المقام الأصلي قبل التبسيط. هذه المدخلات مستبعدة.",
-        "es": "Una función racional es un cociente de polinomios. Anota los ceros del denominador original antes de simplificar. Esas entradas están excluidas.",
-        "fr": "Une fonction rationnelle est un quotient de polynômes. Notez les zéros du dénominateur de départ avant de simplifier. Ces entrées sont exclues."
+        "en": "Before you simplify, find the numbers that make the bottom zero, and remember them: the function has no value there. For example, $[[x² − 4|x − 2]]$ has no value at $x = 2$, even though it simplifies to $x + 2$ everywhere else.",
+        "ar": "قبل أن تبسّط، ابحث عن الأعداد التي تجعل المقام صفراً واحتفظ بها، فلا قيمة للدالة عندها. مثلاً $[[x² − 4|x − 2]]$ لا قيمة لها عند $x = 2$، مع أنها تصبح $x + 2$ بعد التبسيط في كل مكان آخر.",
+        "es": "Antes de simplificar, busca los números que hacen cero el denominador y recuérdalos: ahí la función no tiene valor. Por ejemplo, $[[x² − 4|x − 2]]$ no tiene valor en $x = 2$, aunque en todos los demás lugares se simplifica a $x + 2$.",
+        "fr": "Avant de simplifier, cherchez les nombres qui annulent le bas et retenez-les : la fonction n’y a pas de valeur. Par exemple, $[[x² − 4|x − 2]]$ n’a pas de valeur en $x = 2$, même si partout ailleurs elle se simplifie en $x + 2$."
       }
     },
     {
@@ -424,16 +424,16 @@
       "t": "summary",
       "items": [
         {
-          "en": "The original denominator determines excluded inputs. A matching numerator factor can cancel and leave a hole. An uncancelled zero in the denominator can give a vertical asymptote.",
-          "ar": "المقام الأصلي يحدّد المدخلات المستبعدة. قد يُختصر عامل مشترك مع البسط فيبقى ثقب. وإذا بقي سبب انعدام المقام فقد يظهر خط تقارب رأسي.",
-          "es": "El denominador original determina las entradas excluidas. Un factor igual en el numerador puede cancelarse y dejar un hueco. Un cero del denominador que no se cancela puede dar una asíntota vertical.",
-          "fr": "Le dénominateur de départ détermine les entrées exclues. Un facteur commun avec le numérateur peut se simplifier et laisser un trou. Un zéro non simplifié du dénominateur peut donner une asymptote verticale."
+          "en": "If the factor that makes the bottom zero cancels completely, the graph has a hole there. If it does not, the graph shoots up or down beside a vertical line.",
+          "ar": "إذا اختُصر العامل الذي يجعل المقام صفراً بالكامل كان في الرسم ثقب. وإذا لم يُختصر اندفع المنحنى إلى الأعلى أو الأسفل بجانب خط رأسي.",
+          "es": "Si el factor que hace cero el denominador se cancela del todo, la gráfica tiene un hueco. Si no, la gráfica se dispara hacia arriba o hacia abajo junto a una recta vertical.",
+          "fr": "Si le facteur qui annule le bas se simplifie entièrement, la courbe a un trou à cet endroit. Sinon, elle s’envole vers le haut ou le bas le long d’une droite verticale."
         },
         {
-          "en": "Keep the original domain after simplifying.",
-          "ar": "احتفظ بالمجال الأصلي بعد التبسيط.",
-          "es": "Conserva el dominio original después de simplificar.",
-          "fr": "Gardez le domaine de départ après simplification."
+          "en": "After simplifying, the numbers that made the original bottom zero are still not allowed.",
+          "ar": "بعد التبسيط تبقى الأعداد التي كانت تجعل المقام الأصلي صفراً غير مسموحة.",
+          "es": "Después de simplificar, los números que hacían cero el denominador original siguen sin estar permitidos.",
+          "fr": "Après simplification, les nombres qui annulaient le bas de départ restent interdits."
         }
       ]
     }
@@ -451,10 +451,10 @@
     }
   ],
   "definition": {
-    "en": "A rational function is one polynomial divided by another. An input that makes the denominator zero is not allowed, because we cannot divide by zero.",
-    "ar": "الدالة الكسرية هي كثيرة حدود مقسومة على كثيرة حدود أخرى. ولا يُسمح بأي مُدخل يجعل المقام صفراً، لأن القسمة على الصفر غير ممكنة.",
-    "es": "Una función racional es un polinomio dividido entre otro. No se permite ninguna entrada que haga cero el denominador, porque no se puede dividir entre cero.",
-    "fr": "Une fonction rationnelle est un polynôme divisé par un autre. Une entrée qui rend le dénominateur nul est interdite, car on ne peut pas diviser par zéro."
+    "en": "Share a 60 riyal cost between $n$ people, and each person pays $60/n$. The unknown is on the bottom of the fraction. A **rational function** is a fraction whose top and bottom are both polynomials. The bottom may never be zero, because we cannot divide by zero.",
+    "ar": "إذا قسمنا تكلفة ٦٠ ريالاً على $n$ من الأشخاص دفع كل شخص $60/n$. هنا المجهول في مقام الكسر. و**الدالة الكسرية** كسر بسطه ومقامه كثيرتا حدود. ولا يجوز أن يكون المقام صفراً أبداً، لأننا لا نستطيع القسمة على صفر.",
+    "es": "Si se reparte un coste de 60 riyales entre $n$ personas, cada una paga $60/n$. La incógnita está abajo en la fracción. Una **función racional** es una fracción cuyo numerador y denominador son polinomios. El denominador nunca puede ser cero, porque no se puede dividir entre cero.",
+    "fr": "Si l’on partage un coût de 60 riyals entre $n$ personnes, chacune paie $60/n$. L’inconnue est en bas de la fraction. Une **fonction rationnelle** est une fraction dont le haut et le bas sont des polynômes. Le bas ne peut jamais être nul, car on ne peut pas diviser par zéro."
   },
   "definitionNote": {
     "en": "In $y=1÷x$ we cannot use $x=0$. The curve gets close to the red line but never touches it.",

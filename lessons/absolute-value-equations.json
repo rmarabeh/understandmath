@@ -30,16 +30,16 @@
       "fr": "Lire |x − h| = r comme « x est exactement à r unités de h »."
     },
     {
-      "en": "Solve by splitting into two linear equations.",
-      "ar": "الحل بالتقسيم إلى معادلتين خطيتين.",
-      "es": "Resolver separando en dos ecuaciones lineales.",
-      "fr": "Résoudre en séparant en deux équations du premier degré."
+      "en": "Write one equation as two simple ones, one for each side.",
+      "ar": "تحويل المعادلة إلى معادلتين بسيطتين، واحدة لكل جهة.",
+      "es": "Escribir la ecuación como dos sencillas, una para cada lado.",
+      "fr": "Écrire l’équation sous forme de deux équations simples, une pour chaque côté."
     },
     {
-      "en": "Explain why r < 0 gives no solution and r = 0 gives one.",
-      "ar": "تفسير لماذا لا يوجد حل عندما r < 0، ولماذا يوجد حل واحد عندما r = 0.",
-      "es": "Explicar por qué r < 0 no da ninguna solución y r = 0 da una.",
-      "fr": "Expliquer pourquoi r < 0 ne donne aucune solution et r = 0 une seule."
+      "en": "See why there may be two answers, one answer or none.",
+      "ar": "فهم لماذا قد يكون هناك جوابان أو جواب واحد أو لا جواب.",
+      "es": "Ver por qué puede haber dos respuestas, una o ninguna.",
+      "fr": "Voir pourquoi il peut y avoir deux réponses, une seule ou aucune."
     }
   ],
   "blocks": [
@@ -215,10 +215,10 @@
     {
       "t": "def",
       "text": {
-        "en": "To solve $|A| = r$ where $r > 0$, the inside $A$ must be $r$ or $−r$ (the two numbers whose distance from 0 is $r$). So solve $A = r$ **or** $A = −r$. If $r = 0$, then $A = 0$ (one solution). If $r < 0$, there is **no solution**.",
-        "ar": "لحل $|A| = r$ حيث $r > 0$، يجب أن يكون ما بالداخل $A$ إما $r$ أو $−r$ (العددان اللذان يبعدان $r$ عن الصفر). إذن حُلّ $A = r$ **أو** $A = −r$. وإذا كان $r = 0$ فإن $A = 0$ (حل واحد). وإذا كان $r < 0$ فلا يوجد **أي حل**.",
-        "es": "Para resolver $|A| = r$ con $r > 0$, el interior $A$ debe ser $r$ o $−r$ (los dos números cuya distancia a 0 es $r$). Así que resuelve $A = r$ **o** $A = −r$. Si $r = 0$, entonces $A = 0$ (una solución). Si $r < 0$, **no hay solución**.",
-        "fr": "Pour résoudre $|A| = r$ avec $r > 0$, l’intérieur $A$ doit valoir $r$ ou $−r$ (les deux nombres situés à la distance $r$ de 0). Résolvez donc $A = r$ **ou** $A = −r$. Si $r = 0$, alors $A = 0$ (une solution). Si $r < 0$, il n’y a **aucune solution**."
+        "en": "$|A| = r$ means that $A$ is at distance $r$ from zero. If $r > 0$, there are two such places, one on each side, so solve $A = r$ **or** $A = −r$. If $r = 0$, there is only one place, so $A = 0$. If $r < 0$, there is **no solution**, because a distance is never negative.",
+        "ar": "$|A| = r$ تعني أن $A$ يبعد عن الصفر مسافة $r$. إذا كان $r > 0$ فهناك مكانان كهذان، واحد في كل جهة، لذلك نحل $A = r$ **أو** $A = −r$. وإذا كان $r = 0$ فهناك مكان واحد فقط، إذن $A = 0$. وإذا كان $r < 0$ فلا يوجد **أي حل**، لأن المسافة لا تكون سالبة أبداً.",
+        "es": "$|A| = r$ significa que $A$ está a distancia $r$ de cero. Si $r > 0$, hay dos lugares así, uno a cada lado: resuelve $A = r$ **o** $A = −r$. Si $r = 0$, hay un solo lugar, así que $A = 0$. Si $r < 0$, **no hay solución**, porque una distancia nunca es negativa.",
+        "fr": "$|A| = r$ signifie que $A$ est à la distance $r$ de zéro. Si $r > 0$, il y a deux endroits possibles, un de chaque côté : résolvez $A = r$ **ou** $A = −r$. Si $r = 0$, il n’y en a qu’un : $A = 0$. Si $r < 0$, il n’y a **aucune solution**, car une distance n’est jamais négative."
       }
     },
     {
@@ -233,10 +233,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Why no solution for $|x| = −3$? The left side is a distance, and a distance is never negative. No point on the number line is \"−3 units\" away from anything. On the graph, the V of $y = |x|$ never goes below the x-axis, so the line $y = −3$ never meets it. When $r = 0$, the line $y = 0$ just touches the corner of the V: only the centre itself is 0 units away.",
-        "ar": "لماذا لا يوجد حل للمعادلة $|x| = −3$؟ الطرف الأيسر مسافة، والمسافة لا تكون سالبة أبداً. لا توجد نقطة على خط الأعداد تبعد «−3 وحدات» عن أي شيء. وعلى المنحنى، شكل V لـ $y = |x|$ لا ينزل تحت محور x أبداً، فلا يلتقي به الخط $y = −3$. وعندما $r = 0$ يلمس الخط $y = 0$ رأس V فقط: المركز نفسه وحده يبعد 0 وحدة.",
-        "es": "¿Por qué $|x| = −3$ no tiene solución? El lado izquierdo es una distancia, y una distancia nunca es negativa. Ningún punto de la recta numérica está a «−3 unidades» de nada. En la gráfica, la V de $y = |x|$ nunca baja del eje x, así que la recta $y = −3$ nunca la corta. Cuando $r = 0$, la recta $y = 0$ solo toca el vértice de la V: únicamente el propio centro está a 0 unidades.",
-        "fr": "Pourquoi $|x| = −3$ n’a-t-elle pas de solution ? Le membre de gauche est une distance, et une distance n’est jamais négative. Aucun point de la droite numérique n’est à « −3 unités » de quoi que ce soit. Sur le graphique, le V de $y = |x|$ ne passe jamais sous l’axe des x : la droite $y = −3$ ne le rencontre donc jamais. Quand $r = 0$, la droite $y = 0$ touche juste le sommet du V : seul le centre lui-même est à 0 unité."
+        "en": "Why does $|x| = −3$ have no solution? The left side is a distance, and nothing can be \"−3 steps away\". The graph shows the same thing: the V of $y = |x|$ never goes below the horizontal axis, so the line $y = −3$ never meets it. The line $y = 0$ touches only the tip of the V, so $r = 0$ gives exactly one answer. A line above that cuts both arms of the V and gives two answers.",
+        "ar": "لماذا لا يوجد حل للمعادلة $|x| = −3$؟ الطرف الأيسر مسافة، ولا يمكن أن يبعد شيء «−٣ خطوات». والرسم يبيّن ذلك أيضاً: شكل V للدالة $y = |x|$ لا ينزل تحت المحور الأفقي أبداً، فلا يلتقي به الخط $y = −3$. والخط $y = 0$ يلمس رأس V فقط، لذلك يعطي $r = 0$ جواباً واحداً. وأي خط أعلى من ذلك يقطع ذراعي V ويعطي جوابين.",
+        "es": "¿Por qué $|x| = −3$ no tiene solución? El lado izquierdo es una distancia, y nada puede estar «a −3 pasos». La gráfica muestra lo mismo: la V de $y = |x|$ nunca baja del eje horizontal, así que la recta $y = −3$ no la toca. La recta $y = 0$ toca solo la punta de la V, así que $r = 0$ da una sola respuesta. Una recta más alta corta los dos brazos de la V y da dos respuestas.",
+        "fr": "Pourquoi $|x| = −3$ n’a-t-elle pas de solution ? Le côté gauche est une distance, et rien ne peut être « à −3 pas ». Le graphique le montre aussi : le V de $y = |x|$ ne descend jamais sous l’axe horizontal, donc la droite $y = −3$ ne le rencontre pas. La droite $y = 0$ ne touche que la pointe du V : $r = 0$ donne une seule réponse. Une droite plus haute coupe les deux branches du V et donne deux réponses."
       }
     },
     {
@@ -625,10 +625,10 @@
           "fr": "$|x − h| = r$ : les points exactement à $r$ unités de $h$."
         },
         {
-          "en": "Isolate the bars, then split: inside $= r$ or inside $= −r$.",
-          "ar": "اعزل الخطين ثم قسّم: ما بالداخل $= r$ أو ما بالداخل $= −r$.",
-          "es": "Aísla las barras y luego separa: interior $= r$ o interior $= −r$.",
-          "fr": "Isolez les barres, puis séparez : intérieur $= r$ ou intérieur $= −r$."
+          "en": "First get $|…|$ alone on one side. Then write two equations: what is inside equals $r$, or it equals $−r$.",
+          "ar": "اجعل $|…|$ وحدها في طرف أولاً. ثم اكتب معادلتين: ما بالداخل يساوي $r$، أو يساوي $−r$.",
+          "es": "Primero deja $|…|$ solo en un lado. Luego escribe dos ecuaciones: lo de dentro es $r$ o es $−r$.",
+          "fr": "Isolez d’abord $|…|$ d’un côté. Puis écrivez deux équations : l’intérieur vaut $r$, ou il vaut $−r$."
         },
         {
           "en": "$r > 0$: two solutions; $r = 0$: one; $r < 0$: none.",

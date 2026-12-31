@@ -22,16 +22,16 @@
   ],
   "objectives": [
     {
-      "en": "Integration accumulates slices. For area, integrate the nonnegative height between the two curves. For volume, integrate each cross-section’s area.",
-      "ar": "يجمع التكامل الشرائح. لإيجاد المساحة، كامل الارتفاع غير السالب بين المنحنيين. ولإيجاد الحجم، كامل مساحة المقطع العرضي.",
-      "es": "La integración acumula rebanadas. Para el área, integra la altura no negativa entre las dos curvas. Para el volumen, integra el área de cada sección transversal.",
-      "fr": "L’intégration accumule des tranches. Pour une aire, intégrez la hauteur positive ou nulle entre les deux courbes. Pour un volume, intégrez l’aire de chaque section."
+      "en": "Find the area between two curves, and the volume of a solid, by adding thin slices.",
+      "ar": "إيجاد المساحة بين منحنيين وحجم المجسّم بجمع شرائح رفيعة.",
+      "es": "Hallar el área entre dos curvas y el volumen de un sólido sumando tiras finas.",
+      "fr": "Trouver l’aire entre deux courbes et le volume d’un solide en additionnant des tranches fines."
     },
     {
-      "en": "Cross-sections from a design can estimate the volume of a manufactured part.",
-      "ar": "تقدّر المقاطع العرضية في التصميم حجم جزء مُصنّع.",
-      "es": "Las secciones transversales de un diseño permiten estimar el volumen de una pieza fabricada.",
-      "fr": "Les sections d’un plan permettent d’estimer le volume d’une pièce fabriquée."
+      "en": "Estimate the volume of a real object, such as a vase, from the area of its slices.",
+      "ar": "تقدير حجم شيء حقيقي مثل مزهرية من مساحة شرائحه.",
+      "es": "Estimar el volumen de un objeto real, como un jarrón, con el área de sus cortes.",
+      "fr": "Estimer le volume d’un objet réel, comme un vase, avec l’aire de ses tranches."
     }
   ],
   "blocks": [
@@ -282,10 +282,10 @@
           "fr": "Pour trouver un total, découpez-le en tranches fines et additionnez-les : bandes pour une aire, couches pour un volume."
         },
         {
-          "en": "Split at each crossing and subtract lower from upper on every piece.",
-          "ar": "اقسم الفترة عند التقاطعات واطرح الأدنى من الأعلى في كل جزء.",
-          "es": "Divide en cada cruce y, en cada tramo, resta la inferior de la superior.",
-          "fr": "Séparez à chaque croisement et soustrayez la courbe inférieure de la supérieure sur chaque morceau."
+          "en": "If the two curves cross, split the work at the crossing point. In each part, subtract the lower curve from the upper one.",
+          "ar": "إذا تقاطع المنحنيان فقسّم العمل عند نقطة التقاطع. وفي كل جزء اطرح المنحنى الأدنى من المنحنى الأعلى.",
+          "es": "Si las dos curvas se cruzan, divide el trabajo en el punto de cruce. En cada parte, resta la curva de abajo de la de arriba.",
+          "fr": "Si les deux courbes se croisent, coupez le travail au point de croisement. Dans chaque partie, soustrayez la courbe du bas de celle du haut."
         }
       ]
     }

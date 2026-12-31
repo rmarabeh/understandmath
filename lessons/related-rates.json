@@ -24,16 +24,16 @@
   ],
   "objectives": [
     {
-      "en": "Related rates come from differentiating an equation that links changing quantities, treating each quantity as a function of time.",
-      "ar": "نحصل على المعدلات المرتبطة باشتقاق معادلة تربط مقادير متغيّرة، مع اعتبار كل مقدار دالة في الزمن.",
-      "es": "Las tasas relacionadas surgen al derivar una ecuación que vincula cantidades que cambian, tratando cada cantidad como función del tiempo.",
-      "fr": "On obtient des taux liés en dérivant une équation qui relie des quantités variables, chacune étant vue comme une fonction du temps."
+      "en": "Write an equation that ties two changing quantities, then differentiate it with respect to time.",
+      "ar": "كتابة معادلة تربط مقدارين متغيّرين، ثم اشتقاقها بالنسبة إلى الزمن.",
+      "es": "Escribir una ecuación que una dos cantidades que cambian y derivarla respecto al tiempo.",
+      "fr": "Écrire une équation qui relie deux quantités qui changent, puis la dériver par rapport au temps."
     },
     {
-      "en": "An inflow rate and the surface area at the current height determine how fast the water level rises.",
-      "ar": "يحدد معدّل التدفق ومساحة سطح الماء عند الارتفاع الحالي سرعة ارتفاع مستواه.",
-      "es": "El caudal de entrada y el área de la superficie a la altura actual determinan con qué rapidez sube el nivel del agua.",
-      "fr": "Un débit d’arrivée et l’aire de la surface à la hauteur actuelle déterminent la vitesse à laquelle le niveau de l’eau monte."
+      "en": "Explain why water rises faster in the narrow part of a glass than in the wide part.",
+      "ar": "تفسير لماذا يرتفع الماء في الجزء الضيق من الكوب أسرع من الجزء الواسع.",
+      "es": "Explicar por qué el agua sube más rápido en la parte estrecha de un vaso que en la ancha.",
+      "fr": "Expliquer pourquoi l’eau monte plus vite dans la partie étroite d’un verre que dans la partie large."
     }
   ],
   "blocks": [
@@ -93,10 +93,10 @@
     {
       "t": "def",
       "text": {
-        "en": "Two quantities have related rates when an equation links them, so that when one changes the other must change too. We differentiate that equation with respect to time to find one rate from the other.",
-        "ar": "ترتبط سرعتا تغيّر مقدارين عندما تجمعهما معادلة، فإذا تغيّر أحدهما تغيّر الآخر معه. نشتق هذه المعادلة بالنسبة إلى الزمن لنجد إحدى السرعتين من الأخرى.",
-        "es": "Dos cantidades tienen tasas relacionadas cuando una ecuación las une: si cambia una, también cambia la otra. Derivamos esa ecuación respecto al tiempo para hallar una tasa a partir de la otra.",
-        "fr": "Deux quantités ont des taux liés quand une équation les relie : si l’une change, l’autre change aussi. On dérive cette équation par rapport au temps pour trouver un taux à partir de l’autre."
+        "en": "Sometimes two quantities are tied together, so when one changes the other must change too. A ladder slides down a wall: the faster its foot moves away, the faster its top comes down. If we write an equation that ties the two quantities, we can differentiate it with respect to time. This gives us one speed when we know the other.",
+        "ar": "أحياناً يرتبط مقداران معاً، فإذا تغيّر أحدهما وجب أن يتغيّر الآخر. مثلاً سلّم ينزلق على جدار: عندما تبتعد قاعدته تنزل قمته. نكتب معادلة تربط المقدارين، ثم نشتقها بالنسبة إلى الزمن. وهكذا نجد إحدى السرعتين إذا عرفنا الأخرى.",
+        "es": "A veces dos cantidades están unidas, y si una cambia la otra también debe cambiar. Una escalera resbala por una pared: cuando su pie se aleja, la parte de arriba baja. Si escribimos una ecuación que une las dos cantidades, podemos derivarla respecto al tiempo. Así obtenemos una velocidad cuando conocemos la otra.",
+        "fr": "Parfois, deux quantités sont liées : quand l’une change, l’autre doit changer aussi. Une échelle glisse le long d’un mur : quand son pied s’éloigne, son sommet descend. On écrit une équation qui relie les deux quantités, puis on la dérive par rapport au temps. On trouve ainsi une vitesse quand on connaît l’autre."
       }
     },
     {
@@ -274,16 +274,16 @@
       "t": "summary",
       "items": [
         {
-          "en": "When an equation links two changing quantities, differentiating it links their rates.",
-          "ar": "عندما تربط معادلة بين مقدارين متغيّرين، فإن اشتقاقها يربط بين معدلي تغيّرهما.",
-          "es": "Cuando una ecuación une dos cantidades que cambian, al derivarla se unen sus tasas.",
-          "fr": "Quand une équation relie deux quantités qui changent, la dériver relie leurs taux."
+          "en": "If an equation ties two changing quantities, differentiating it ties their speeds together.",
+          "ar": "إذا ربطت معادلة بين مقدارين متغيّرين، فإن اشتقاقها يربط بين سرعتي تغيّرهما.",
+          "es": "Si una ecuación une dos cantidades que cambian, al derivarla quedan unidas sus velocidades.",
+          "fr": "Si une équation relie deux quantités qui changent, la dériver relie leurs vitesses."
         },
         {
-          "en": "Differentiate the time-dependent relationship first.",
-          "ar": "اشتق العلاقة المتعلّقة بالزمن أولاً.",
-          "es": "Deriva primero la relación que depende del tiempo.",
-          "fr": "Dérivez d’abord la relation qui dépend du temps."
+          "en": "Differentiate first, and put in the numbers for the moment you want only at the end.",
+          "ar": "اشتق أولاً، ثم ضع أعداد اللحظة المطلوبة في النهاية فقط.",
+          "es": "Deriva primero y pon los números del momento que te interesa solo al final.",
+          "fr": "Dérivez d’abord, et ne mettez les nombres de l’instant voulu qu’à la fin."
         }
       ]
     }
@@ -295,10 +295,10 @@
     }
   ],
   "definition": {
-    "en": "Two quantities have related rates when an equation links them, so that when one changes the other must change too. We differentiate that equation with respect to time to find one rate from the other.",
-    "ar": "ترتبط سرعتا تغيّر مقدارين عندما تجمعهما معادلة، فإذا تغيّر أحدهما تغيّر الآخر معه. نشتق هذه المعادلة بالنسبة إلى الزمن لنجد إحدى السرعتين من الأخرى.",
-    "es": "Dos cantidades tienen tasas relacionadas cuando una ecuación las une: si cambia una, también cambia la otra. Derivamos esa ecuación respecto al tiempo para hallar una tasa a partir de la otra.",
-    "fr": "Deux quantités ont des taux liés quand une équation les relie : si l’une change, l’autre change aussi. On dérive cette équation par rapport au temps pour trouver un taux à partir de l’autre."
+    "en": "Sometimes two quantities are tied together, so when one changes the other must change too. A ladder slides down a wall: the faster its foot moves away, the faster its top comes down. If we write an equation that ties the two quantities, we can differentiate it with respect to time. This gives us one speed when we know the other.",
+    "ar": "أحياناً يرتبط مقداران معاً، فإذا تغيّر أحدهما وجب أن يتغيّر الآخر. مثلاً سلّم ينزلق على جدار: عندما تبتعد قاعدته تنزل قمته. نكتب معادلة تربط المقدارين، ثم نشتقها بالنسبة إلى الزمن. وهكذا نجد إحدى السرعتين إذا عرفنا الأخرى.",
+    "es": "A veces dos cantidades están unidas, y si una cambia la otra también debe cambiar. Una escalera resbala por una pared: cuando su pie se aleja, la parte de arriba baja. Si escribimos una ecuación que une las dos cantidades, podemos derivarla respecto al tiempo. Así obtenemos una velocidad cuando conocemos la otra.",
+    "fr": "Parfois, deux quantités sont liées : quand l’une change, l’autre doit changer aussi. Une échelle glisse le long d’un mur : quand son pied s’éloigne, son sommet descend. On écrit une équation qui relie les deux quantités, puis on la dérive par rapport au temps. On trouve ainsi une vitesse quand on connaît l’autre."
   },
   "definitionNote": {
     "en": "A ladder slides. Its length $L$ stays the same, so when the foot moves away, the top must come down.",

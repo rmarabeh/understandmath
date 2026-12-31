@@ -22,10 +22,10 @@
     "fr": "Que signifie dériver une demi-fois ?"
   },
   "definition": {
-    "en": "An ordinary derivative can be taken once or twice. A fractional derivative extends this to orders in between, such as one half. Caputo’s version looks at all the past changes and gives more weight to the recent ones.",
-    "ar": "يمكن أن نشتق الدالة مرة أو مرتين. والمشتقة الكسرية توسّع ذلك إلى رتب بينهما، مثل النصف. وفي تعريف كابوتو ننظر إلى كل التغيّرات السابقة ونعطي الأحدث منها وزناً أكبر.",
-    "es": "Una derivada común se toma una o dos veces. La derivada fraccionaria lo amplía a órdenes intermedios, como un medio. La versión de Caputo mira todos los cambios pasados y da más peso a los recientes.",
-    "fr": "On peut dériver une fonction une ou deux fois. La dérivée fractionnaire étend cela à des ordres intermédiaires, comme un demi. Celle de Caputo regarde tous les changements passés et donne plus de poids aux plus récents."
+    "en": "We can differentiate a function once or twice. A **fractional derivative** lets us do it \"half a time\", or any amount in between. The ordinary derivative looks only at what is happening now. The fractional one also remembers the past: it takes all the earlier changes into account, and recent changes count more than old ones. The version in this lesson is due to Caputo.",
+    "ar": "يمكننا أن نشتق الدالة مرة أو مرتين. و**المشتقة الكسرية** تسمح لنا بأن نشتق «نصف مرة» أو أي مقدار بين ذلك. المشتقة العادية تنظر إلى ما يحدث الآن فقط. أما الكسرية فتتذكّر الماضي أيضاً: تأخذ في الحساب كل التغيّرات السابقة، وتعطي التغيّرات القريبة أهمية أكبر من القديمة. والصيغة المستخدمة في هذا الدرس وضعها كابوتو.",
+    "es": "Podemos derivar una función una o dos veces. Una **derivada fraccionaria** permite hacerlo «media vez», o cualquier cantidad intermedia. La derivada normal mira solo lo que ocurre ahora. La fraccionaria también recuerda el pasado: tiene en cuenta todos los cambios anteriores, y los recientes cuentan más que los antiguos. La versión de esta lección se debe a Caputo.",
+    "fr": "On peut dériver une fonction une ou deux fois. Une **dérivée fractionnaire** permet de le faire « une demi-fois », ou toute quantité intermédiaire. La dérivée ordinaire ne regarde que ce qui se passe maintenant. La dérivée fractionnaire se souvient aussi du passé : elle tient compte de tous les changements précédents, et les plus récents comptent davantage. La version de cette leçon est due à Caputo."
   },
   "definitionNote": {
     "en": "The bars show the weight of each past moment. The nearer it is to now, the taller the bar.",
@@ -35,32 +35,32 @@
   },
   "objectives": [
     {
-      "en": "Compare orders 0, ½ and 1 on the same function.",
-      "ar": "قارن الرتب ٠ و½ و١ على الدالة نفسها.",
-      "es": "Compara los órdenes 0, ½ y 1 en una misma función.",
-      "fr": "Comparez les ordres 0, ½ et 1 pour une même fonction."
+      "en": "Compare differentiating no times, half a time and once for the same function.",
+      "ar": "مقارنة عدم الاشتقاق والاشتقاق نصف مرة والاشتقاق مرة واحدة للدالة نفسها.",
+      "es": "Comparar no derivar, derivar media vez y derivar una vez la misma función.",
+      "fr": "Comparer ne pas dériver, dériver une demi-fois et dériver une fois la même fonction."
     },
     {
-      "en": "Explain why earlier rates of change can affect a Caputo derivative.",
-      "ar": "اشرح كيف تؤثّر معدلات التغيّر السابقة في مشتقة كابوتو.",
-      "es": "Explica por qué las tasas de cambio anteriores influyen en una derivada de Caputo.",
-      "fr": "Expliquez pourquoi les taux de variation passés peuvent influer sur une dérivée de Caputo."
+      "en": "Explain how the past affects a fractional derivative.",
+      "ar": "شرح كيف يؤثّر الماضي في المشتقة الكسرية.",
+      "es": "Explicar cómo influye el pasado en una derivada fraccionaria.",
+      "fr": "Expliquer comment le passé influence une dérivée fractionnaire."
     },
     {
-      "en": "Find the half-order derivative of a linear function starting at zero.",
-      "ar": "احسب مشتقة الرتبة ½ لدالة خطية تبدأ من الصفر.",
-      "es": "Calcula la derivada de orden ½ de una función lineal que parte de cero.",
-      "fr": "Calculez la dérivée d’ordre ½ d’une fonction linéaire qui part de zéro."
+      "en": "Find the \"half\" derivative of a straight line that starts at zero.",
+      "ar": "إيجاد المشتقة «النصفية» لخط مستقيم يبدأ من الصفر.",
+      "es": "Hallar la derivada «media» de una recta que empieza en cero.",
+      "fr": "Trouver la « demi-dérivée » d’une droite qui part de zéro."
     }
   ],
   "blocks": [
     {
       "t": "model",
       "text": {
-        "en": "Press a memory-foam cushion and hold your hand still. You can feel the push against your hand slowly change, even at the same depth. An ideal spring responds to how far you press, and an ideal shock absorber responds to how fast you press. With foam, how you pressed earlier can also matter. Fractional derivatives can model that memory. The half-order is one example of an order you could try.",
-        "ar": "اضغط على وسادة من الإسفنج المرن وثبّت يدك. قد تلاحظ أن ضغط الوسادة على يدك يتغيّر تدريجيًا حتى عند العمق نفسه. يعتمد ردّ النابض المثالي على مقدار انضغاطه، ويعتمد ردّ ممتص الصدمات المثالي على سرعة انضغاطه. أما الإسفنج فقد يتأثّر أيضًا بطريقة ضغطك عليه قبل لحظات. تساعد المشتقات الكسرية في نمذجة هذا الأثر، والرتبة ½ مثال على رتبة يمكن تجربتها.",
-        "es": "Presiona un cojín viscoelástico y mantén la mano quieta. Puedes sentir que el empuje cambia poco a poco aun sin cambiar la profundidad. Un resorte ideal responde a cuánto lo comprimes y un amortiguador ideal, a la velocidad de compresión. En la espuma también puede importar cómo la presionaste antes. Una derivada fraccionaria ayuda a modelar esa memoria. El orden ½ es un ejemplo de orden que podrías probar.",
-        "fr": "Appuyez sur un coussin en mousse à mémoire de forme et gardez la main immobile. La force exercée sur votre main peut varier, même à profondeur constante. Un ressort idéal réagit à l’enfoncement et un amortisseur idéal, à sa vitesse. La mousse peut aussi réagir à la façon dont vous avez appuyé auparavant. Une dérivée fractionnaire aide à modéliser cette mémoire. L’ordre ½ est un exemple d’ordre à essayer."
+        "en": "Press a memory-foam cushion and hold your hand still. The cushion pushes back hard at first, and then the push slowly fades, even though your hand has not moved. A spring is different: its push depends only on how far it is pressed now. Foam seems to remember how you pressed it a moment ago. A fractional derivative can describe this kind of memory.",
+        "ar": "اضغط على وسادة من الإسفنج المرن وثبّت يدك. تدفع الوسادة يدك بقوة في البداية، ثم تضعف هذه القوة ببطء مع أن يدك لم تتحرّك. النابض مختلف: قوته تعتمد فقط على مقدار انضغاطه الآن. أما الإسفنج فكأنه يتذكّر كيف ضغطت عليه قبل لحظات. والمشتقة الكسرية تستطيع أن تصف هذا النوع من الذاكرة.",
+        "es": "Aprieta un cojín viscoelástico y deja la mano quieta. Al principio el cojín empuja con fuerza y después el empuje se va apagando poco a poco, aunque tu mano no se ha movido. Un muelle es distinto: su empuje depende solo de cuánto está apretado ahora. La espuma parece recordar cómo la apretaste hace un momento. Una derivada fraccionaria puede describir este tipo de memoria.",
+        "fr": "Appuyez sur un coussin à mémoire de forme et gardez la main immobile. Le coussin repousse fort au début, puis la poussée faiblit lentement, alors que votre main n’a pas bougé. Un ressort est différent : sa poussée ne dépend que de son enfoncement actuel. La mousse semble se souvenir de la façon dont vous avez appuyé juste avant. Une dérivée fractionnaire peut décrire ce genre de mémoire."
       },
       "title": {
         "en": "Press a memory-foam cushion",
@@ -85,10 +85,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Each earlier rate contributes to the Caputo derivative, and the most recent rates have more weight. In the graph, the ordinary derivative of $f(t)=t$ is always 1. Its half-order derivative grows with the length of the time interval.",
-        "ar": "يساهم كل معدل تغيّر سابق في مشتقة كابوتو، والمعدلات الأحدث لها وزن أكبر. في الرسم، المشتقة العادية للدالة $f(t)=t$ تساوي ١ دائمًا. أما مشتقة الرتبة ½ فتزداد كلما طالت الفترة الزمنية.",
-        "es": "Cada tasa anterior contribuye a la derivada de Caputo y las más recientes tienen más peso. En la gráfica, la derivada ordinaria de $f(t)=t$ siempre vale 1. La derivada de orden ½ crece con la longitud del intervalo de tiempo.",
-        "fr": "Chaque taux de variation passé contribue à la dérivée de Caputo et les plus récents ont un poids plus grand. Sur le graphique, la dérivée ordinaire de $f(t)=t$ vaut toujours 1. La dérivée d’ordre ½ croît avec la durée de l’intervalle."
+        "en": "The drawing uses the simplest function, $f(t)=t$, which grows at the same speed all the time. Its ordinary derivative is always 1, because the speed now is always 1. The \"half\" derivative also adds up the changes from the past. As time goes on there is more past to add, so it keeps growing.",
+        "ar": "يستخدم الرسم أبسط دالة، وهي $f(t)=t$، التي تزيد بالسرعة نفسها دائماً. مشتقتها العادية تساوي ١ دائماً، لأن سرعتها الآن هي ١ في كل لحظة. أما المشتقة «النصفية» فتجمع أيضاً أثر التغيّرات السابقة. وكلما مرّ الوقت زاد الماضي الذي نجمعه، لذلك تستمر في الزيادة.",
+        "es": "El dibujo usa la función más sencilla, $f(t)=t$, que crece siempre a la misma velocidad. Su derivada normal es siempre 1, porque la velocidad de ahora es siempre 1. La derivada «media» suma además los cambios del pasado. Con el tiempo hay más pasado que sumar, así que sigue creciendo.",
+        "fr": "Le dessin utilise la fonction la plus simple, $f(t)=t$, qui grandit toujours à la même vitesse. Sa dérivée ordinaire vaut toujours 1, car la vitesse actuelle est toujours 1. La « demi-dérivée » additionne aussi les changements du passé. Avec le temps, il y a plus de passé à additionner : elle continue donc de grandir."
       }
     },
     {
@@ -98,10 +98,10 @@
     {
       "t": "p",
       "text": {
-        "en": "Here $s$ is a past time, $t-s$ is how long ago it was, and $\\Gamma$ is the gamma function. For order ½, its normalization factor is $\\Gamma(1/2)=\\sqrt{\\pi}$.",
-        "ar": "هنا $s$ زمن سابق، و$t-s$ المدّة التي مضت منذ ذلك الزمن، و$\\Gamma$ دالة غاما. عند الرتبة ½، عامل التطبيع هو $\\Gamma(1/2)=\\sqrt{\\pi}$.",
-        "es": "Aquí $s$ es un instante pasado, $t-s$ es el tiempo transcurrido desde entonces y $\\Gamma$ es la función gamma. Para el orden ½, el factor de normalización es $\\Gamma(1/2)=\\sqrt{\\pi}$.",
-        "fr": "Ici, $s$ est un instant passé, $t-s$ est le temps écoulé depuis cet instant et $\\Gamma$ est la fonction gamma. Pour l’ordre ½, le facteur de normalisation est $\\Gamma(1/2)=\\sqrt{\\pi}$."
+        "en": "In this formula, $s$ is a moment in the past and $t-s$ is how long ago it was. The longer ago it was, the less it counts. $\\Gamma$ is a known function (the gamma function), and it only sets the scale. For the \"half\" derivative its value is $\\Gamma(1/2)=\\sqrt{\\pi}$.",
+        "ar": "في هذه الصيغة، $s$ لحظة في الماضي، و$t-s$ هو الوقت الذي مضى منذ تلك اللحظة. وكلما كانت اللحظة أقدم كان أثرها أقل. أما $\\Gamma$ فهي دالة معروفة اسمها دالة غاما، ودورها هنا ضبط المقياس فقط. وقيمتها في المشتقة «النصفية» هي $\\Gamma(1/2)=\\sqrt{\\pi}$.",
+        "es": "En esta fórmula, $s$ es un momento del pasado y $t-s$ es cuánto tiempo hace de él. Cuanto más antiguo, menos cuenta. $\\Gamma$ es una función conocida (la función gamma) que solo ajusta la escala. Para la derivada «media» vale $\\Gamma(1/2)=\\sqrt{\\pi}$.",
+        "fr": "Dans cette formule, $s$ est un moment du passé et $t-s$ est le temps écoulé depuis. Plus il est ancien, moins il compte. $\\Gamma$ est une fonction connue (la fonction gamma) qui règle seulement l’échelle. Pour la « demi-dérivée », elle vaut $\\Gamma(1/2)=\\sqrt{\\pi}$."
       }
     },
     {
@@ -315,16 +315,16 @@
       "t": "summary",
       "items": [
         {
-          "en": "The Caputo derivative weights past rates of change, with more weight on recent ones.",
-          "ar": "تعطي مشتقة كابوتو أوزانًا مختلفة لمعدلات التغيّر السابقة، والوزن أكبر للمعدلات الأحدث.",
-          "es": "La derivada de Caputo pondera las tasas de cambio pasadas y da más peso a las recientes.",
-          "fr": "La dérivée de Caputo pondère les taux de variation passés, avec plus de poids pour les récents."
+          "en": "A fractional derivative takes the whole past into account, and recent changes count more.",
+          "ar": "المشتقة الكسرية تأخذ الماضي كله في الحساب، والتغيّرات القريبة أهم من القديمة.",
+          "es": "Una derivada fraccionaria tiene en cuenta todo el pasado, y los cambios recientes cuentan más.",
+          "fr": "Une dérivée fractionnaire tient compte de tout le passé, et les changements récents comptent plus."
         },
         {
-          "en": "For $f(t)=t$, order 1 gives 1 and order ½ gives $2\\sqrt{t}/\\sqrt{\\pi}$.",
-          "ar": "للدالة $f(t)=t$، تعطي الرتبة ١ القيمة ١، وتعطي الرتبة ½ القيمة $2\\sqrt{t}/\\sqrt{\\pi}$.",
-          "es": "Para $f(t)=t$, el orden 1 da 1 y el orden ½ da $2\\sqrt{t}/\\sqrt{\\pi}$.",
-          "fr": "Pour $f(t)=t$, l’ordre 1 donne 1 et l’ordre ½ donne $2\\sqrt{t}/\\sqrt{\\pi}$."
+          "en": "For $f(t)=t$, differentiating once gives 1, and differentiating \"half a time\" gives $2\\sqrt{t}/\\sqrt{\\pi}$.",
+          "ar": "للدالة $f(t)=t$، الاشتقاق مرة واحدة يعطي ١، والاشتقاق «نصف مرة» يعطي $2\\sqrt{t}/\\sqrt{\\pi}$.",
+          "es": "Para $f(t)=t$, derivar una vez da 1 y derivar «media vez» da $2\\sqrt{t}/\\sqrt{\\pi}$.",
+          "fr": "Pour $f(t)=t$, dériver une fois donne 1, et dériver « une demi-fois » donne $2\\sqrt{t}/\\sqrt{\\pi}$."
         }
       ]
     }

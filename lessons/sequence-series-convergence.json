@@ -18,10 +18,10 @@
     "fr": "Convergence des suites et des séries"
   },
   "definition": {
-    "en": "A **sequence** is an ordered list of numbers. It converges when its terms get as close as we like to one number and stay close. A **series** adds the terms. It converges when the running totals do the same. If there is no such number, it diverges.",
-    "ar": "**المتتالية** قائمة أعداد مرتّبة. تتقارب إذا اقتربت حدودها من عدد واحد بقدر ما نريد وبقيت قريبة منه. و**المتسلسلة** تجمع الحدود. وتتقارب إذا فعلت المجاميع الشيء نفسه. وإذا لم يوجد عدد كهذا نقول إنها تتباعد.",
-    "es": "Una **sucesión** es una lista ordenada de números. Converge cuando sus términos se acercan a un número tanto como queramos y se quedan cerca. Una **serie** suma los términos. Converge cuando las sumas acumuladas hacen lo mismo. Si no existe tal número, diverge.",
-    "fr": "Une **suite** est une liste ordonnée de nombres. Elle converge quand ses termes s’approchent d’un nombre autant qu’on le veut et en restent proches. Une **série** additionne les termes. Elle converge quand les sommes successives font de même. Si un tel nombre n’existe pas, elle diverge."
+    "en": "A **sequence** is a list of numbers in order, such as $[[1|2]], [[1|4]], [[1|8]], …$ A **series** is what you get when you add the numbers of the list one after another. Each of them may settle down: the numbers, or the totals, get as close as we like to one fixed number and stay close. Then we say it **converges**. If this does not happen, we say it **diverges**.",
+    "ar": "**المتتالية** قائمة أعداد مرتّبة، مثل $[[1|2]], [[1|4]], [[1|8]], …$ و**المتسلسلة** هي ما نحصل عليه عندما نجمع أعداد القائمة واحداً بعد الآخر. وقد تستقر كل منهما، أي تقترب الأعداد أو المجاميع من عدد ثابت بالقدر الذي نريده وتبقى قريبة منه. عندها نقول إنها **تتقارب**. وإذا لم يحدث ذلك نقول إنها **تتباعد**.",
+    "es": "Una **sucesión** es una lista ordenada de números, como $[[1|2]], [[1|4]], [[1|8]], …$ Una **serie** es lo que obtienes al sumar los números de la lista uno tras otro. Cualquiera de las dos puede estabilizarse: los números, o los totales, se acercan tanto como queramos a un número fijo y se quedan cerca. Entonces decimos que **converge**. Si eso no ocurre, decimos que **diverge**.",
+    "fr": "Une **suite** est une liste ordonnée de nombres, comme $[[1|2]], [[1|4]], [[1|8]], …$ Une **série** est ce qu’on obtient en additionnant les nombres de la liste l’un après l’autre. L’une ou l’autre peut se stabiliser : les nombres, ou les totaux, s’approchent autant qu’on veut d’un nombre fixe et restent proches. On dit alors qu’elle **converge**. Sinon, on dit qu’elle **diverge**."
   },
   "definitionNote": {
     "en": "Left: the terms $[[1|2]], [[1|4]], [[1|8]], …$ go towards 0. Right: the totals of the same numbers go towards 1.",
@@ -37,22 +37,22 @@
   },
   "objectives": [
     {
-      "en": "Distinguish the sequence of terms from the sequence of partial sums.",
-      "ar": "ميّز متتالية الحدود عن متتالية المجاميع الجزئية.",
-      "es": "Distinguir la sucesión de los términos de la sucesión de las sumas parciales.",
-      "fr": "Distinguer la suite des termes de la suite des sommes partielles."
+      "en": "Tell the list of numbers apart from the list of totals.",
+      "ar": "التمييز بين قائمة الأعداد وقائمة المجاميع.",
+      "es": "Distinguir la lista de números de la lista de totales.",
+      "fr": "Distinguer la liste des nombres de la liste des totaux."
     },
     {
-      "en": "Recognize convergence, unbounded growth and oscillation on a graph.",
-      "ar": "ميّز في الرسم بين التقارب والنمو بلا حدّ والتذبذب.",
-      "es": "Reconocer en una gráfica la convergencia, el crecimiento sin límite y la oscilación.",
-      "fr": "Reconnaître la convergence, la croissance non bornée et l’oscillation sur un graphique."
+      "en": "See on a graph whether the numbers settle, grow without end or jump up and down.",
+      "ar": "معرفة من الرسم هل تستقر الأعداد أم تكبر بلا نهاية أم تصعد وتهبط.",
+      "es": "Ver en una gráfica si los números se estabilizan, crecen sin fin o suben y bajan.",
+      "fr": "Voir sur un graphique si les nombres se stabilisent, grandissent sans fin ou montent et descendent."
     },
     {
-      "en": "Use the geometric-series rule and explain why the harmonic series diverges.",
-      "ar": "استخدم قاعدة المتسلسلة الهندسية وفسّر تباعد المتسلسلة التوافقية.",
-      "es": "Usar la regla de la serie geométrica y explicar por qué diverge la serie armónica.",
-      "fr": "Utiliser la règle des séries géométriques et expliquer pourquoi la série harmonique diverge."
+      "en": "Find the sum when each number is a fixed fraction of the one before, and see why $1+[[1|2]]+[[1|3]]+⋯$ never settles.",
+      "ar": "إيجاد المجموع عندما يكون كل عدد كسراً ثابتاً من العدد السابق، وفهم لماذا لا يستقر $1+[[1|2]]+[[1|3]]+⋯$ أبداً.",
+      "es": "Hallar la suma cuando cada número es una fracción fija del anterior, y ver por qué $1+[[1|2]]+[[1|3]]+⋯$ nunca se estabiliza.",
+      "fr": "Trouver la somme quand chaque nombre est une fraction fixe du précédent, et voir pourquoi $1+[[1|2]]+[[1|3]]+⋯$ ne se stabilise jamais."
     }
   ],
   "blocks": [
@@ -305,22 +305,22 @@
       "t": "summary",
       "items": [
         {
-          "en": "Read the terms for sequence convergence. Read the partial sums for series convergence.",
-          "ar": "اقرأ الحدود لتقارب المتتالية، والمجاميع الجزئية لتقارب المتسلسلة.",
-          "es": "Mira los términos para la convergencia de una sucesión. Mira las sumas parciales para la convergencia de una serie.",
-          "fr": "Lisez les termes pour la convergence de la suite. Lisez les sommes partielles pour la convergence de la série."
+          "en": "For a sequence, watch the numbers. For a series, watch the totals.",
+          "ar": "في المتتالية راقب الأعداد نفسها، وفي المتسلسلة راقب المجاميع.",
+          "es": "En una sucesión, mira los números. En una serie, mira los totales.",
+          "fr": "Pour une suite, observez les nombres. Pour une série, observez les totaux."
         },
         {
-          "en": "A sequence can diverge by growing without bound or by oscillating.",
-          "ar": "قد تتباعد المتتالية بالنمو بلا حدّ أو بالتذبذب.",
-          "es": "Una sucesión puede divergir creciendo sin límite u oscilando.",
-          "fr": "Une suite peut diverger en croissant sans borne ou en oscillant."
+          "en": "A sequence that keeps growing, or keeps jumping between values, does not settle.",
+          "ar": "المتتالية التي تستمر في الكبر، أو تستمر في التنقّل بين قيم مختلفة، لا تستقر.",
+          "es": "Una sucesión que sigue creciendo o que sigue saltando entre valores no se estabiliza.",
+          "fr": "Une suite qui continue de grandir, ou de sauter entre des valeurs, ne se stabilise pas."
         },
         {
-          "en": "Terms approaching zero leave the convergence question open.",
-          "ar": "اقتراب الحدود من الصفر يترك مسألة تقارب المتسلسلة مفتوحة.",
-          "es": "Que los términos se acerquen a cero no decide si la serie converge.",
-          "fr": "Que les termes tendent vers zéro laisse ouverte la question de la convergence."
+          "en": "Even if the numbers shrink to zero, the total may still grow without end.",
+          "ar": "حتى لو صغرت الأعداد واقتربت من الصفر، فقد يستمر المجموع في الكبر بلا نهاية.",
+          "es": "Aunque los números se acerquen a cero, el total puede seguir creciendo sin fin.",
+          "fr": "Même si les nombres se rapprochent de zéro, le total peut grandir sans fin."
         }
       ]
     }

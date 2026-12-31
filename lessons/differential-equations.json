@@ -32,16 +32,16 @@
       "fr": "Lire une équation différentielle comme une règle de changement."
     },
     {
-      "en": "Recognise exponential growth and decay solutions.",
-      "ar": "تمييز حلول النمو والاضمحلال الأسي.",
-      "es": "Reconocer soluciones de crecimiento y decrecimiento exponencial.",
-      "fr": "Reconnaître les solutions de croissance et de décroissance exponentielles."
+      "en": "Recognise two common solutions: fast growth and gradual fading.",
+      "ar": "التعرّف على حلّين شائعين: النمو المتسارع والتناقص التدريجي.",
+      "es": "Reconocer dos soluciones comunes: el crecimiento rápido y la disminución gradual.",
+      "fr": "Reconnaître deux solutions courantes : la croissance rapide et la diminution progressive."
     },
     {
-      "en": "Understand how initial conditions fix one solution.",
-      "ar": "فهم كيف تحدد الشروط الابتدائية حلاً واحداً.",
-      "es": "Entender cómo las condiciones iniciales fijan una solución.",
-      "fr": "Comprendre comment les conditions initiales fixent une seule solution."
+      "en": "See why we need the starting value to know which solution is ours.",
+      "ar": "فهم لماذا نحتاج إلى قيمة البداية لنعرف أي حل هو المطلوب.",
+      "es": "Ver por qué necesitamos el valor inicial para saber cuál es nuestra solución.",
+      "fr": "Voir pourquoi il faut la valeur de départ pour savoir quelle solution est la nôtre."
     }
   ],
   "blocks": [
@@ -63,10 +63,10 @@
         "fr": "Une tasse de thé qui refroidit"
       },
       "text": {
-        "en": "A cup of tea at 90 °C sits in a 20 °C room. When it is very hot it cools fast; as it gets close to room temperature it cools slowly. We know the **rule for the change**: the cooling rate is proportional to the difference from room temperature. Can we predict the temperature at any time?",
-        "ar": "كوب شاي حرارته ٩٠ درجة مئوية في غرفة حرارتها ٢٠ درجة. عندما يكون ساخناً جداً يبرد بسرعة، وكلما اقترب من حرارة الغرفة برد ببطء. نحن نعرف **قاعدة التغيّر**: معدل التبريد يتناسب مع الفرق عن حرارة الغرفة. هل يمكننا التنبؤ بالحرارة في أي لحظة؟",
-        "es": "Una taza de té a 90 °C está en una habitación a 20 °C. Cuando está muy caliente se enfría rápido; al acercarse a la temperatura ambiente se enfría despacio. Conocemos la **regla del cambio**: la rapidez de enfriamiento es proporcional a la diferencia con la temperatura ambiente. ¿Podemos predecir la temperatura en cualquier momento?",
-        "fr": "Une tasse de thé à 90 °C est posée dans une pièce à 20 °C. Quand il est très chaud, le thé refroidit vite ; en s’approchant de la température de la pièce, il refroidit lentement. On connaît la **règle du changement** : la vitesse de refroidissement est proportionnelle à l’écart avec la température de la pièce. Peut-on prédire la température à tout moment ?"
+        "en": "A cup of tea is at 90 °C in a room at 20 °C. While it is very hot it cools fast, and as it gets close to room temperature it cools slowly. So we know the **rule of change**: the bigger the gap between the tea and the room, the faster the cooling. Can we use this rule to predict the temperature at any moment?",
+        "ar": "كوب شاي حرارته ٩٠ درجة مئوية في غرفة حرارتها ٢٠ درجة. عندما يكون ساخناً جداً يبرد بسرعة، وكلما اقترب من حرارة الغرفة برد ببطء. إذن نحن نعرف **قاعدة التغيّر**: كلما كبر الفرق بين حرارة الشاي وحرارة الغرفة كان التبريد أسرع. هل يمكن أن نستخدم هذه القاعدة لنتوقّع حرارة الشاي في أي لحظة؟",
+        "es": "Una taza de té está a 90 °C en una habitación a 20 °C. Cuando está muy caliente se enfría rápido, y al acercarse a la temperatura de la habitación se enfría despacio. Así conocemos la **regla del cambio**: cuanto mayor es la diferencia entre el té y la habitación, más rápido se enfría. ¿Podemos usar esta regla para predecir la temperatura en cualquier momento?",
+        "fr": "Une tasse de thé est à 90 °C dans une pièce à 20 °C. Très chaude, elle refroidit vite ; en s’approchant de la température de la pièce, elle refroidit lentement. On connaît donc la **règle du changement** : plus l’écart entre le thé et la pièce est grand, plus le refroidissement est rapide. Peut-on s’en servir pour prévoir la température à tout instant ?"
       }
     },
     {
@@ -189,10 +189,10 @@
     {
       "t": "p",
       "text": {
-        "en": "The rule $y′=−y$ tells the slope at every height. At height 2 the slope is −2: the curve falls fast. At height 1 it is −1: it falls more slowly. The starting value $y(0)$ tells where the curve begins. After that, just follow the slopes.",
-        "ar": "القاعدة $y′=−y$ تعطي الميل عند كل ارتفاع. عند الارتفاع ٢ الميل −٢، فينخفض المنحنى بسرعة. وعند الارتفاع ١ الميل −١، فينخفض أبطأ. والقيمة $y(0)$ تبيّن أين يبدأ المنحنى. وبعدها ما عليك إلا أن تتبع الميول.",
-        "es": "La regla $y′=−y$ da la pendiente a cada altura. A la altura 2 la pendiente es −2: la curva baja rápido. A la altura 1 es −1: baja más despacio. El valor inicial $y(0)$ dice dónde empieza la curva. Después basta con seguir las pendientes.",
-        "fr": "La règle $y′=−y$ donne la pente à chaque hauteur. À la hauteur 2, la pente est −2 : la courbe descend vite. À la hauteur 1, elle est −1 : la courbe descend plus lentement. La valeur de départ $y(0)$ dit où la courbe commence. Ensuite, il suffit de suivre les pentes."
+        "en": "The rule $y′=−y$ says: the slope of the curve at any point is minus its height there. At height 2 the slope is −2, so the curve falls fast. At height 1 the slope is −1, so it falls more slowly. All we need now is where the curve starts, which we write $y(0)$. From there, just follow the slopes.",
+        "ar": "القاعدة $y′=−y$ تقول: ميل المنحنى عند أي نقطة يساوي ارتفاعه هناك بإشارة سالبة. عند الارتفاع ٢ يكون الميل −٢، فينخفض المنحنى بسرعة. وعند الارتفاع ١ يكون الميل −١، فينخفض أبطأ. يبقى أن نعرف أين يبدأ المنحنى، ونكتب ذلك $y(0)$. ومن هناك نتبع الميول فقط.",
+        "es": "La regla $y′=−y$ dice: la pendiente de la curva en cada punto es su altura con signo menos. A la altura 2 la pendiente es −2, así que la curva baja rápido. A la altura 1 la pendiente es −1, así que baja más despacio. Solo falta saber dónde empieza la curva, que se escribe $y(0)$. Desde ahí, basta con seguir las pendientes.",
+        "fr": "La règle $y′=−y$ dit : la pente de la courbe en un point est l’opposé de sa hauteur. À la hauteur 2, la pente est −2 : la courbe descend vite. À la hauteur 1, la pente est −1 : elle descend plus lentement. Il reste à savoir où la courbe commence, ce qu’on note $y(0)$. De là, il suffit de suivre les pentes."
       }
     },
     {
@@ -202,10 +202,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Above zero the short lines point down, and below zero they point up. So every curve moves towards zero. The curve $y(t)=Ce^{−t}$ follows them everywhere and starts at height $C$.",
-        "ar": "فوق الصفر تتجه الخطوط القصيرة إلى الأسفل، وتحته إلى الأعلى. لذلك يتجه كل منحنى نحو الصفر. والمنحنى $y(t)=Ce^{−t}$ يتبعها في كل مكان ويبدأ من الارتفاع $C$.",
-        "es": "Por encima de cero las líneas cortas apuntan hacia abajo y por debajo, hacia arriba. Por eso todas las curvas van hacia cero. La curva $y(t)=Ce^{−t}$ las sigue siempre y empieza a la altura $C$.",
-        "fr": "Au-dessus de zéro, les petits traits descendent ; en dessous, ils montent. Toutes les courbes vont donc vers zéro. La courbe $y(t)=Ce^{−t}$ les suit partout et part de la hauteur $C$."
+        "en": "Look at the short lines. Above zero they point down, and below zero they point up. So wherever a curve starts, it is pushed towards zero. It falls fast at first and then more and more slowly, like the tea. This curve has a formula: $y(t)=Ce^{−t}$, where $C$ is the starting height.",
+        "ar": "انظر إلى الخطوط القصيرة. فوق الصفر تتجه إلى الأسفل، وتحت الصفر تتجه إلى الأعلى. لذلك أينما بدأ المنحنى فإنه يُدفع نحو الصفر. ينخفض بسرعة في البداية ثم أبطأ فأبطأ، مثل الشاي. ولهذا المنحنى صيغة هي $y(t)=Ce^{−t}$، حيث $C$ هو الارتفاع عند البداية.",
+        "es": "Mira las líneas cortas. Por encima de cero apuntan hacia abajo y por debajo de cero, hacia arriba. Así, empiece donde empiece, la curva es empujada hacia cero. Baja rápido al principio y luego cada vez más despacio, como el té. Esta curva tiene una fórmula: $y(t)=Ce^{−t}$, donde $C$ es la altura inicial.",
+        "fr": "Regardez les petits traits. Au-dessus de zéro, ils pointent vers le bas ; au-dessous, vers le haut. Quel que soit son départ, la courbe est donc poussée vers zéro. Elle descend vite au début, puis de plus en plus lentement, comme le thé. Cette courbe a une formule : $y(t)=Ce^{−t}$, où $C$ est la hauteur de départ."
       }
     },
     {
@@ -220,19 +220,19 @@
     {
       "t": "p",
       "text": {
-        "en": "We often know **how** something changes before we know what it is. \"A population grows in proportion to its size.\" \"A hot drink cools faster when it is much hotter than the room.\" These are rules about the derivative: **differential equations**. Solving one gives the whole story over time.",
-        "ar": "كثيراً ما نعرف **كيف** يتغير شيء ما قبل أن نعرفه هو نفسه. «ينمو المجتمع بما يتناسب مع حجمه.» «يبرد المشروب الساخن أسرع عندما يكون أسخن بكثير من الغرفة.» هذه قواعد عن المشتقة، أي **معادلات تفاضلية**، وحلها يعطي القصة كاملة عبر الزمن.",
-        "es": "A menudo sabemos **cómo** cambia algo antes de saber cuánto vale. «Una población crece en proporción a su tamaño». «Una bebida caliente se enfría más rápido cuando está mucho más caliente que la habitación». Son reglas sobre la derivada: **ecuaciones diferenciales**. Resolver una da toda la historia a lo largo del tiempo.",
-        "fr": "On sait souvent **comment** une chose change avant de savoir ce qu’elle vaut. « Une population croît proportionnellement à sa taille. » « Une boisson chaude refroidit plus vite quand elle est beaucoup plus chaude que la pièce. » Ce sont des règles sur la dérivée : des **équations différentielles**. En résoudre une donne toute l’histoire au cours du temps."
+        "en": "Often it is easier to describe **how** something changes than to describe the thing itself. \"The more people there are, the more babies are born each year.\" \"The hotter the drink, the faster it cools.\" Each sentence is a differential equation in words. From a rule like this and a starting value, we can work out everything that happens afterwards.",
+        "ar": "كثيراً ما يكون وصف **طريقة تغيّر** الشيء أسهل من وصف الشيء نفسه. «كلما زاد عدد السكان زاد عدد المواليد كل عام.» «كلما كان المشروب أسخن برد أسرع.» كل جملة من هذه معادلة تفاضلية مكتوبة بالكلمات. وإذا عرفنا القاعدة وعرفنا قيمة البداية استطعنا أن نعرف كل ما يحدث بعد ذلك.",
+        "es": "Muchas veces es más fácil describir **cómo** cambia algo que describir la cosa misma. «Cuanta más gente hay, más bebés nacen cada año.» «Cuanto más caliente está la bebida, más rápido se enfría.» Cada frase es una ecuación diferencial en palabras. Con una regla así y un valor inicial podemos averiguar todo lo que ocurre después.",
+        "fr": "Il est souvent plus facile de décrire **comment** une chose change que de décrire la chose elle-même. « Plus il y a d’habitants, plus il y a de naissances chaque année. » « Plus la boisson est chaude, plus elle refroidit vite. » Chaque phrase est une équation différentielle écrite avec des mots. Avec une telle règle et une valeur de départ, on peut trouver tout ce qui se passe ensuite."
       }
     },
     {
       "t": "def",
       "text": {
-        "en": "A differential equation relates a function to its derivatives. The simplest, $[[dy|dt]] = ky$, says the rate of change is proportional to the current amount. Its solutions are $y = y_0 e^{kt}$, where $y_0$ is the starting amount.",
-        "ar": "المعادلة التفاضلية تربط دالة بمشتقاتها. وأبسطها $[[dy|dt]] = ky$، وتعني أن معدل التغير يتناسب مع الكمية الحالية. وحلولها $y = y_0 e^{kt}$، حيث $y_0$ الكمية الابتدائية.",
-        "es": "Una ecuación diferencial relaciona una función con sus derivadas. La más sencilla, $[[dy|dt]] = ky$, dice que la tasa de cambio es proporcional a la cantidad actual. Sus soluciones son $y = y_0 e^{kt}$, donde $y_0$ es la cantidad inicial.",
-        "fr": "Une équation différentielle relie une fonction à ses dérivées. La plus simple, $[[dy|dt]] = ky$, dit que le taux de variation est proportionnel à la quantité actuelle. Ses solutions sont $y = y_0 e^{kt}$, où $y_0$ est la quantité de départ."
+        "en": "In symbols, $[[dy|dt]]$ means \"how fast $y$ changes\". The simplest differential equation is $[[dy|dt]] = ky$: the speed of change is a fixed number $k$ times the amount there is now. Its solution is $y = y_0 e^{kt}$, where $y_0$ is the amount at the start.",
+        "ar": "بالرموز، $[[dy|dt]]$ تعني «ما سرعة تغيّر $y$». وأبسط معادلة تفاضلية هي $[[dy|dt]] = ky$، أي إن سرعة التغيّر تساوي عدداً ثابتاً $k$ مضروباً في الكمية الموجودة الآن. وحلّها $y = y_0 e^{kt}$، حيث $y_0$ هي الكمية عند البداية.",
+        "es": "En símbolos, $[[dy|dt]]$ significa «con qué rapidez cambia $y$». La ecuación diferencial más sencilla es $[[dy|dt]] = ky$: la rapidez del cambio es un número fijo $k$ por la cantidad que hay ahora. Su solución es $y = y_0 e^{kt}$, donde $y_0$ es la cantidad al principio.",
+        "fr": "Avec des symboles, $[[dy|dt]]$ signifie « à quelle vitesse $y$ change ». L’équation différentielle la plus simple est $[[dy|dt]] = ky$ : la vitesse du changement est un nombre fixe $k$ multiplié par la quantité présente. Sa solution est $y = y_0 e^{kt}$, où $y_0$ est la quantité au départ."
       }
     },
     {
@@ -282,10 +282,10 @@
     {
       "t": "why",
       "text": {
-        "en": "The derivative of $e^{kt}$ is $k$ times itself, which is exactly what the rule asks for. There is one curve for each starting value. Knowing where we start, $y(0)=y_0$, tells us which curve is ours.",
-        "ar": "مشتقة $e^{kt}$ هي $k$ مضروباً في الدالة نفسها، وهذا ما تطلبه القاعدة بالضبط. ولكل قيمة ابتدائية منحنى. ومعرفة نقطة البداية $y(0)=y_0$ تخبرنا أي منحنى هو المطلوب.",
-        "es": "La derivada de $e^{kt}$ es $k$ por ella misma, justo lo que pide la regla. Hay una curva para cada valor inicial. Saber dónde empezamos, $y(0)=y_0$, nos dice cuál es la nuestra.",
-        "fr": "La dérivée de $e^{kt}$ est $k$ fois elle-même, exactement ce que demande la règle. Il y a une courbe pour chaque valeur de départ. Savoir d’où l’on part, $y(0)=y_0$, dit laquelle est la nôtre."
+        "en": "The function $e^{kt}$ has a special property: its speed of change is $k$ times itself. That is exactly what the rule asks for, so it fits. The rule alone gives many curves, one for each starting amount. Once we know the starting amount, only one curve is left.",
+        "ar": "للدالة $e^{kt}$ خاصية مميّزة: سرعة تغيّرها تساوي $k$ مضروباً في الدالة نفسها. وهذا بالضبط ما تطلبه القاعدة، لذلك هي الحل. والقاعدة وحدها تعطي منحنيات كثيرة، واحداً لكل كمية بداية. فإذا عرفنا الكمية عند البداية بقي منحنى واحد فقط.",
+        "es": "La función $e^{kt}$ tiene una propiedad especial: su rapidez de cambio es $k$ veces ella misma. Eso es justo lo que pide la regla, así que encaja. La regla sola da muchas curvas, una por cada cantidad inicial. Cuando conocemos la cantidad inicial, queda una sola.",
+        "fr": "La fonction $e^{kt}$ a une propriété spéciale : sa vitesse de changement est $k$ fois elle-même. C’est exactement ce que demande la règle, donc elle convient. La règle seule donne beaucoup de courbes, une pour chaque quantité de départ. Quand on connaît cette quantité, il n’en reste qu’une."
       }
     },
     {
@@ -515,16 +515,16 @@
           "fr": "Une équation différentielle est une règle qui décrit comment une chose change."
         },
         {
-          "en": "$y′ = ky$ gives exponential growth ($k > 0$) or decay ($k < 0$).",
-          "ar": "$y′ = ky$ تعطي نمواً أسياً ($k > 0$) أو اضمحلالاً ($k < 0$).",
-          "es": "$y′ = ky$ da crecimiento ($k > 0$) o decrecimiento ($k < 0$) exponencial.",
-          "fr": "$y′ = ky$ donne une croissance ($k > 0$) ou une décroissance ($k < 0$) exponentielle."
+          "en": "$y′ = ky$ describes something that grows faster and faster when $k > 0$, and something that shrinks towards zero when $k < 0$.",
+          "ar": "$y′ = ky$ تصف شيئاً يزداد أسرع فأسرع عندما $k > 0$، وشيئاً يتناقص نحو الصفر عندما $k < 0$.",
+          "es": "$y′ = ky$ describe algo que crece cada vez más rápido si $k > 0$ y algo que disminuye hacia cero si $k < 0$.",
+          "fr": "$y′ = ky$ décrit une chose qui grandit de plus en plus vite si $k > 0$, et une chose qui diminue vers zéro si $k < 0$."
         },
         {
-          "en": "Initial conditions select the solution that matches reality.",
-          "ar": "الشروط الابتدائية تختار الحل المطابق للواقع.",
-          "es": "Las condiciones iniciales seleccionan la solución que coincide con la realidad.",
-          "fr": "Les conditions initiales choisissent la solution qui correspond à la réalité."
+          "en": "The rule gives many possible curves. The starting value tells us which one is ours.",
+          "ar": "القاعدة تعطي منحنيات كثيرة ممكنة، وقيمة البداية تخبرنا أيها هو المطلوب.",
+          "es": "La regla da muchas curvas posibles. El valor inicial nos dice cuál es la nuestra.",
+          "fr": "La règle donne beaucoup de courbes possibles. La valeur de départ nous dit laquelle est la nôtre."
         }
       ]
     }
@@ -572,10 +572,10 @@
     }
   ],
   "definition": {
-    "en": "An **ordinary differential equation** tells how fast a quantity changes, and we look for the quantity itself. It links an unknown function of one variable, often time, to its derivatives. A starting value often picks out one solution.",
-    "ar": "**المعادلة التفاضلية العادية** تخبرنا كم يسرع تغيّر مقدار ما، ونبحث نحن عن المقدار نفسه. فهي تربط دالة مجهولة في متغيّر واحد، غالباً الزمن، بمشتقاتها. وكثيراً ما تحدّد القيمة عند البداية حلاً واحداً.",
-    "es": "Una **ecuación diferencial ordinaria** dice qué tan rápido cambia una cantidad, y buscamos la cantidad misma. Relaciona una función desconocida de una variable, a menudo el tiempo, con sus derivadas. Un valor inicial suele elegir una solución.",
-    "fr": "Une **équation différentielle ordinaire** dit à quelle vitesse une quantité change, et on cherche la quantité elle-même. Elle relie une fonction inconnue d’une variable, souvent le temps, à ses dérivées. Une valeur de départ désigne souvent une solution."
+    "en": "Sometimes we do not know a quantity itself, but we know the rule for how fast it changes. For example: \"the hotter the tea is compared with the room, the faster it cools.\" Such a rule is a **differential equation**. Solving it means finding the quantity itself at every moment. It is called *ordinary* when the quantity depends on one thing only, usually time.",
+    "ar": "أحياناً لا نعرف المقدار نفسه، لكننا نعرف القاعدة التي تحدّد سرعة تغيّره. مثلاً: «كلما كان الشاي أسخن من الغرفة برد أسرع». هذه القاعدة اسمها **معادلة تفاضلية**. وحلّها يعني أن نجد المقدار نفسه في كل لحظة. ونسمّيها *عادية* عندما يعتمد المقدار على شيء واحد فقط، وهو الزمن غالباً.",
+    "es": "A veces no conocemos una cantidad, pero sí la regla que dice con qué rapidez cambia. Por ejemplo: «cuanto más caliente está el té respecto a la habitación, más rápido se enfría». Esa regla es una **ecuación diferencial**. Resolverla es hallar la cantidad en cada momento. Se llama *ordinaria* cuando la cantidad depende de una sola cosa, normalmente el tiempo.",
+    "fr": "Parfois, on ne connaît pas une quantité, mais on connaît la règle qui dit à quelle vitesse elle change. Par exemple : « plus le thé est chaud par rapport à la pièce, plus il refroidit vite ». Cette règle est une **équation différentielle**. La résoudre, c’est trouver la quantité à chaque instant. On la dit *ordinaire* quand la quantité ne dépend que d’une seule chose, le plus souvent le temps."
   },
   "definitionNote": {
     "en": "Each short line shows the direction to follow at that place. Start at the red point and follow them to draw the blue solution.",

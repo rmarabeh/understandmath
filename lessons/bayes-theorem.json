@@ -24,16 +24,16 @@
   ],
   "objectives": [
     {
-      "en": "Conditional probability restricts the sample to outcomes matching the evidence. Bayes’ rule finds the probability of a cause after observing that evidence.",
-      "ar": "يحصر الاحتمال الشرطي العيّنة في النتائج التي توافق المعلومة الجديدة. وتحسب قاعدة بايز احتمال سبب بعد ملاحظة تلك المعلومة.",
-      "es": "La probabilidad condicional limita la muestra a los resultados que coinciden con la evidencia. La regla de Bayes halla la probabilidad de una causa después de observar esa evidencia.",
-      "fr": "Une probabilité conditionnelle restreint l’univers aux issues compatibles avec l’observation. La formule de Bayes donne la probabilité d’une cause après cette observation."
+      "en": "Find a probability again after learning a new fact, and use it to judge which cause is more likely.",
+      "ar": "إعادة حساب الاحتمال بعد معرفة معلومة جديدة، ثم معرفة السبب الأرجح.",
+      "es": "Volver a calcular una probabilidad tras conocer un dato nuevo y usarla para juzgar qué causa es más probable.",
+      "fr": "Recalculer une probabilité après avoir appris un fait nouveau, et juger quelle cause est la plus probable."
     },
     {
-      "en": "When reviewing flagged items, combine the flag rates with each workshop’s production share.",
-      "ar": "عند مراجعة القطع المعلّمة اجمع بين نسب ظهور العلامة وحصّة الإنتاج لكل ورشة.",
-      "es": "Al revisar artículos señalados, combina las tasas de señalamiento con la parte de la producción de cada taller.",
-      "fr": "Pour examiner des articles signalés, combinez les taux de signalement avec la part de production de chaque atelier."
+      "en": "Use two facts together: how much each workshop makes, and how often its products are faulty.",
+      "ar": "استخدام معلومتين معاً: كم تنتج كل ورشة، وكم مرة يكون في إنتاجها عيب.",
+      "es": "Usar dos datos a la vez: cuánto produce cada taller y con qué frecuencia salen defectuosos sus productos.",
+      "fr": "Utiliser deux faits ensemble : combien chaque atelier produit, et à quelle fréquence ses produits ont un défaut."
     }
   ],
   "blocks": [
@@ -177,10 +177,10 @@
     {
       "t": "def",
       "text": {
-        "en": "Conditional probability asks how likely something is once we know a new fact: look only at the cases that fit the fact. Bayes’ rule uses this to find how likely each possible cause is.",
-        "ar": "الاحتمال الشرطي يسأل: ما احتمال أمر ما بعد أن عرفنا معلومة جديدة؟ ننظر فقط إلى الحالات التي توافق المعلومة. وقاعدة بايز تستخدم ذلك لإيجاد احتمال كل سبب ممكن.",
-        "es": "La probabilidad condicional pregunta qué tan probable es algo cuando ya sabemos un dato nuevo: se miran solo los casos que lo cumplen. La regla de Bayes usa esto para hallar qué tan probable es cada causa posible.",
-        "fr": "La probabilité conditionnelle demande quelle est la chance d’une chose quand on connaît un fait nouveau : on ne regarde que les cas qui y correspondent. La règle de Bayes s’en sert pour trouver la probabilité de chaque cause possible."
+        "en": "New information can change how likely something is. If you see that the ground is wet, rain last night becomes more likely. **Conditional probability** is the chance of something after we learn a new fact: we keep only the cases that fit the fact and count among them. **Bayes' theorem** uses this to work backwards, from what we see to how likely each possible cause is.",
+        "ar": "المعلومة الجديدة قد تغيّر احتمال الشيء. إذا رأيت الأرض مبلّلة أصبح احتمال أن المطر نزل ليلاً أكبر. و**الاحتمال الشرطي** هو احتمال شيء بعد أن نعرف معلومة جديدة: نُبقي فقط الحالات التي توافق المعلومة، ثم نعدّ بينها. و**قاعدة بايز** تستخدم ذلك لنرجع من الشيء الذي رأيناه إلى احتمال كل سبب ممكن له.",
+        "es": "Una información nueva puede cambiar lo probable que es algo. Si ves el suelo mojado, es más probable que haya llovido anoche. La **probabilidad condicional** es la probabilidad de algo después de saber un dato nuevo: nos quedamos solo con los casos que encajan con el dato y contamos entre ellos. El **teorema de Bayes** usa esto para ir hacia atrás: de lo que vemos a lo probable que es cada causa posible.",
+        "fr": "Une information nouvelle peut changer la probabilité d’une chose. Si le sol est mouillé, il est plus probable qu’il ait plu cette nuit. La **probabilité conditionnelle** est la probabilité d’une chose une fois qu’on connaît un fait nouveau : on ne garde que les cas qui correspondent à ce fait, et on compte parmi eux. Le **théorème de Bayes** s’en sert pour remonter de ce qu’on voit à la probabilité de chaque cause possible."
       }
     },
     {
@@ -403,10 +403,10 @@
     }
   ],
   "definition": {
-    "en": "Conditional probability asks how likely something is once we know a new fact: look only at the cases that fit the fact. Bayes’ rule uses this to find how likely each possible cause is.",
-    "ar": "الاحتمال الشرطي يسأل: ما احتمال أمر ما بعد أن عرفنا معلومة جديدة؟ ننظر فقط إلى الحالات التي توافق المعلومة. وقاعدة بايز تستخدم ذلك لإيجاد احتمال كل سبب ممكن.",
-    "es": "La probabilidad condicional pregunta qué tan probable es algo cuando ya sabemos un dato nuevo: se miran solo los casos que lo cumplen. La regla de Bayes usa esto para hallar qué tan probable es cada causa posible.",
-    "fr": "La probabilité conditionnelle demande quelle est la chance d’une chose quand on connaît un fait nouveau : on ne regarde que les cas qui y correspondent. La règle de Bayes s’en sert pour trouver la probabilité de chaque cause possible."
+    "en": "New information can change how likely something is. If you see that the ground is wet, rain last night becomes more likely. **Conditional probability** is the chance of something after we learn a new fact: we keep only the cases that fit the fact and count among them. **Bayes' theorem** uses this to work backwards, from what we see to how likely each possible cause is.",
+    "ar": "المعلومة الجديدة قد تغيّر احتمال الشيء. إذا رأيت الأرض مبلّلة أصبح احتمال أن المطر نزل ليلاً أكبر. و**الاحتمال الشرطي** هو احتمال شيء بعد أن نعرف معلومة جديدة: نُبقي فقط الحالات التي توافق المعلومة، ثم نعدّ بينها. و**قاعدة بايز** تستخدم ذلك لنرجع من الشيء الذي رأيناه إلى احتمال كل سبب ممكن له.",
+    "es": "Una información nueva puede cambiar lo probable que es algo. Si ves el suelo mojado, es más probable que haya llovido anoche. La **probabilidad condicional** es la probabilidad de algo después de saber un dato nuevo: nos quedamos solo con los casos que encajan con el dato y contamos entre ellos. El **teorema de Bayes** usa esto para ir hacia atrás: de lo que vemos a lo probable que es cada causa posible.",
+    "fr": "Une information nouvelle peut changer la probabilité d’une chose. Si le sol est mouillé, il est plus probable qu’il ait plu cette nuit. La **probabilité conditionnelle** est la probabilité d’une chose une fois qu’on connaît un fait nouveau : on ne garde que les cas qui correspondent à ce fait, et on compte parmi eux. Le **théorème de Bayes** s’en sert pour remonter de ce qu’on voit à la probabilité de chaque cause possible."
   },
   "definitionNote": {
     "en": "Among all 20 people, 2 are red. Once we keep only the 8 who match the evidence, the chance of red is 2 out of 8.",

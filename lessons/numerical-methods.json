@@ -24,22 +24,22 @@
   },
   "objectives": [
     {
-      "en": "Understand iteration: improving a guess step by step.",
-      "ar": "فهم التكرار: تحسين التخمين خطوة بعد خطوة.",
-      "es": "Entender la iteración: mejorar una aproximación paso a paso.",
-      "fr": "Comprendre l’itération : améliorer une estimation pas à pas."
+      "en": "See how a guess gets better when we repeat the same step.",
+      "ar": "فهم كيف يتحسّن التخمين عندما نكرّر الخطوة نفسها.",
+      "es": "Ver cómo mejora una estimación al repetir el mismo paso.",
+      "fr": "Voir comment une estimation s’améliore quand on répète la même étape."
     },
     {
-      "en": "Use bisection and Newton's method to find roots.",
-      "ar": "استخدام طريقة التنصيف وطريقة نيوتن لإيجاد الجذور.",
-      "es": "Usar la bisección y el método de Newton para hallar raíces.",
-      "fr": "Utiliser la dichotomie et la méthode de Newton pour trouver des racines."
+      "en": "Use bisection and Newton's method to find where a function is zero.",
+      "ar": "استخدام التنصيف وطريقة نيوتن لإيجاد أين تساوي الدالة صفراً.",
+      "es": "Usar la bisección y el método de Newton para hallar dónde una función vale cero.",
+      "fr": "Utiliser la dichotomie et la méthode de Newton pour trouver où une fonction s’annule."
     },
     {
-      "en": "Think about accuracy and error.",
-      "ar": "التفكير في الدقة والخطأ.",
-      "es": "Pensar en la precisión y el error.",
-      "fr": "Réfléchir à la précision et à l’erreur."
+      "en": "Know how close the answer is.",
+      "ar": "معرفة مدى قرب الجواب من القيمة الصحيحة.",
+      "es": "Saber lo cerca que está la respuesta.",
+      "fr": "Savoir à quel point la réponse est proche."
     }
   ],
   "blocks": [
@@ -234,10 +234,10 @@
     {
       "t": "p",
       "text": {
-        "en": "This \"guess, check, improve\" loop is a **numerical method**. Smarter versions, like Newton's method, improve the guess so fast that a few steps give a dozen correct digits. Computers use such methods to solve equations that have no neat formula.",
-        "ar": "هذه الحلقة «خمّن، تحقّق، حسّن» **طريقة عددية**. والإصدارات الأذكى، مثل طريقة نيوتن، تحسّن التخمين بسرعة كبيرة حتى إن خطوات قليلة تعطي اثني عشر رقماً صحيحاً. وتستخدم الحواسيب هذه الطرق لحل معادلات ليس لها صيغة جاهزة.",
-        "es": "Este ciclo de «probar, comprobar, mejorar» es un **método numérico**. Versiones más ingeniosas, como el método de Newton, mejoran la aproximación tan rápido que unos pocos pasos dan una docena de cifras correctas. Las computadoras usan estos métodos para resolver ecuaciones que no tienen una fórmula sencilla.",
-        "fr": "Cette boucle « estimer, vérifier, améliorer » est une **méthode numérique**. Des versions plus astucieuses, comme la méthode de Newton, améliorent l’estimation si vite que quelques étapes donnent une douzaine de chiffres exacts. Les ordinateurs utilisent ces méthodes pour résoudre des équations sans formule simple."
+        "en": "Guess, check, improve, and repeat. A method like this is called a **numerical method**. Some methods improve the guess very quickly: with Newton's method a few steps give twelve correct digits. Computers use these methods to solve equations that have no ready formula.",
+        "ar": "خمّن، ثم تحقّق، ثم حسّن، ثم كرّر. طريقة كهذه اسمها **طريقة عددية**. وبعض الطرق يحسّن التخمين بسرعة كبيرة: في طريقة نيوتن تكفي خطوات قليلة للحصول على اثني عشر رقماً صحيحاً. وتستخدم الحواسيب هذه الطرق لحل معادلات ليس لها قانون جاهز.",
+        "es": "Estima, comprueba, mejora y repite. Un método así se llama **método numérico**. Algunos mejoran la estimación muy rápido: con el método de Newton, unos pocos pasos dan doce cifras correctas. Los ordenadores usan estos métodos para resolver ecuaciones que no tienen una fórmula lista.",
+        "fr": "Estimez, vérifiez, améliorez, et recommencez. Une telle méthode s’appelle une **méthode numérique**. Certaines améliorent l’estimation très vite : avec la méthode de Newton, quelques étapes donnent douze chiffres corrects. Les ordinateurs s’en servent pour résoudre des équations qui n’ont pas de formule toute prête."
       }
     },
     {
@@ -261,10 +261,10 @@
     {
       "t": "def",
       "text": {
-        "en": "**Bisection**: if $f$ changes sign on $[a, b]$, a root lies inside; test the midpoint and keep the half where the sign changes. **Newton's method**: from a guess $x_n$, follow the tangent line to the x-axis.",
-        "ar": "**التنصيف**: إذا غيّرت $f$ إشارتها على $[a, b]$ فهناك جذر بينهما؛ نختبر نقطة المنتصف ونُبقي النصف الذي تتغير فيه الإشارة. **طريقة نيوتن**: من تخمين $x_n$ نتبع المماس حتى المحور السيني.",
-        "es": "**Bisección**: si $f$ cambia de signo en $[a, b]$, dentro hay una raíz; prueba el punto medio y quédate con la mitad donde cambia el signo. **Método de Newton**: desde una aproximación $x_n$, sigue la recta tangente hasta el eje x.",
-        "fr": "**Dichotomie** : si $f$ est continue et change de signe sur $[a, b]$, une racine s’y trouve ; testez le milieu et gardez la moitié où le signe change. **Méthode de Newton** : à partir d’une estimation $x_n$, suivez la tangente jusqu’à l’axe des x."
+        "en": "**Bisection** (cutting in half): find two numbers $a$ and $b$ where the unbroken curve $f$ is below zero at one and above zero at the other. It must cross zero somewhere between them. Test the middle, keep the half where the crossing is, and repeat. **Newton's method**: at your guess $x_n$, draw the tangent, the straight line that follows the curve there. Where this line meets the horizontal axis is your next guess.",
+        "ar": "**التنصيف**: نجد عددين $a$ و$b$ يكون المنحنى المتصل $f$ تحت الصفر عند أحدهما وفوقه عند الآخر. لا بد أن يقطع المنحنى الصفر في مكان بينهما. نختبر الوسط، ونُبقي النصف الذي فيه نقطة القطع، ثم نكرّر. **طريقة نيوتن**: عند التخمين $x_n$ نرسم المماس، وهو المستقيم الذي يساير المنحنى هناك. والمكان الذي يلتقي فيه هذا المستقيم بالمحور الأفقي هو التخمين التالي.",
+        "es": "**Bisección** (cortar por la mitad): busca dos números $a$ y $b$ en los que la curva sin cortes $f$ esté por debajo de cero en uno y por encima en el otro. Tiene que cruzar el cero en algún lugar entre ellos. Prueba el centro, quédate con la mitad donde está el cruce y repite. **Método de Newton**: en tu estimación $x_n$, traza la tangente, la recta que sigue la curva ahí. El punto donde esa recta corta el eje horizontal es tu siguiente estimación.",
+        "fr": "**Dichotomie** (couper en deux) : trouvez deux nombres $a$ et $b$ où la courbe sans coupure $f$ est au-dessous de zéro pour l’un et au-dessus pour l’autre. Elle doit traverser zéro quelque part entre eux. Testez le milieu, gardez la moitié où se trouve la traversée, et recommencez. **Méthode de Newton** : à votre estimation $x_n$, tracez la tangente, la droite qui suit la courbe à cet endroit. Le point où cette droite coupe l’axe horizontal est l’estimation suivante."
       }
     },
     {
@@ -322,10 +322,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Close to a root, a smooth curve looks almost like its tangent line, and the tangent's root is easy to find. Each Newton step roughly doubles the number of correct digits when you are near the answer. Bisection is slower but never fails if the sign really changes.",
-        "ar": "قرب الجذر يبدو المنحنى الأملس شبيهاً جداً بمماسه، وجذر المماس سهل الإيجاد. وكل خطوة من خطوات نيوتن تضاعف تقريباً عدد الأرقام الصحيحة عندما نكون قريبين من الإجابة. أما التنصيف فأبطأ لكنه لا يفشل أبداً إذا تغيّرت الإشارة فعلاً.",
-        "es": "Cerca de una raíz, una curva suave se parece casi a su recta tangente, y la raíz de la tangente es fácil de hallar. Cada paso de Newton duplica aproximadamente el número de cifras correctas cuando estás cerca de la respuesta. La bisección es más lenta, pero nunca falla si el signo cambia de verdad.",
-        "fr": "Près d’une racine, une courbe lisse ressemble presque à sa tangente, et la racine de la tangente est facile à trouver. Près de la réponse, chaque étape de Newton double à peu près le nombre de chiffres exacts. La dichotomie est plus lente, mais n’échoue jamais si la fonction est continue et change vraiment de signe."
+        "en": "Close to the place where it crosses zero, a smooth curve looks almost like a straight line. It is easy to find where a straight line meets the axis, and that point is very near the true answer. This is why Newton's method is so fast: near the answer, each step usually doubles the number of correct digits. Bisection is slower, but it always works if the curve has no breaks and really goes from below zero to above it.",
+        "ar": "قرب المكان الذي يقطع فيه المنحنى الأملس الصفر، يبدو المنحنى كأنه خط مستقيم. ومن السهل أن نجد أين يلتقي الخط المستقيم بالمحور، وتكون هذه النقطة قريبة جداً من الجواب الصحيح. ولهذا فطريقة نيوتن سريعة: قرب الجواب تضاعف كل خطوة عدد الأرقام الصحيحة في الغالب. أما التنصيف فأبطأ، لكنه ينجح دائماً إذا كان المنحنى بلا انقطاع ويعبر الصفر فعلاً من تحته إلى فوقه أو العكس.",
+        "es": "Cerca del lugar donde cruza el cero, una curva suave parece casi una recta. Es fácil hallar dónde corta una recta el eje, y ese punto está muy cerca de la respuesta verdadera. Por eso el método de Newton es tan rápido: cerca de la respuesta, cada paso suele duplicar el número de cifras correctas. La bisección es más lenta, pero siempre funciona si la curva no tiene cortes y de verdad pasa de un lado del cero al otro.",
+        "fr": "Près de l’endroit où elle traverse zéro, une courbe lisse ressemble presque à une droite. Il est facile de trouver où une droite coupe l’axe, et ce point est très proche de la vraie réponse. C’est pourquoi la méthode de Newton est si rapide : près de la réponse, chaque étape double en général le nombre de chiffres corrects. La dichotomie est plus lente, mais elle marche toujours si la courbe n’a pas de coupure et passe vraiment d’un côté de zéro à l’autre."
       }
     },
     {
@@ -496,10 +496,10 @@
       "t": "summary",
       "items": [
         {
-          "en": "Iteration improves an approximate answer step by step.",
-          "ar": "التكرار يحسّن الإجابة التقريبية خطوة بعد خطوة.",
-          "es": "La iteración mejora paso a paso una respuesta aproximada.",
-          "fr": "L’itération améliore pas à pas une réponse approchée."
+          "en": "We start with a guess and improve it by repeating the same step.",
+          "ar": "نبدأ بتخمين ونحسّنه بتكرار الخطوة نفسها.",
+          "es": "Empezamos con una estimación y la mejoramos repitiendo el mismo paso.",
+          "fr": "On part d’une estimation et on l’améliore en répétant la même étape."
         },
         {
           "en": "Bisection is safe; Newton is fast near the root.",
@@ -508,10 +508,10 @@
           "fr": "La dichotomie est sûre ; Newton est rapide près de la racine."
         },
         {
-          "en": "Every numerical answer comes with an error to keep track of.",
-          "ar": "كل إجابة عددية يصاحبها خطأ يجب تتبّعه.",
-          "es": "Toda respuesta numérica lleva un error que hay que controlar.",
-          "fr": "Toute réponse numérique s’accompagne d’une erreur à surveiller."
+          "en": "The answer is close, not exact, so always ask how close it is.",
+          "ar": "الجواب قريب وليس مضبوطاً تماماً، لذلك اسأل دائماً: كم هو قريب؟",
+          "es": "La respuesta es cercana, no exacta, así que pregunta siempre cuánto se acerca.",
+          "fr": "La réponse est proche, pas exacte : demandez toujours à quel point."
         }
       ]
     }

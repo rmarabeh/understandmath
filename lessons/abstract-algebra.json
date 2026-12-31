@@ -35,10 +35,10 @@
       "fr": "Reconnaître des groupes dans les symétries et l’arithmétique."
     },
     {
-      "en": "See why studying structure pays off.",
-      "ar": "فهم لماذا تفيد دراسة البنية.",
-      "es": "Ver por qué merece la pena estudiar la estructura.",
-      "fr": "Voir pourquoi étudier la structure est payant."
+      "en": "See why it helps to study the shared rules only once.",
+      "ar": "فهم فائدة أن ندرس القواعد المشتركة مرة واحدة فقط.",
+      "es": "Ver por qué conviene estudiar una sola vez las reglas comunes.",
+      "fr": "Voir l’intérêt d’étudier une seule fois les règles communes."
     }
   ],
   "blocks": [
@@ -161,10 +161,10 @@
     {
       "t": "p",
       "text": {
-        "en": "The turn table and the clock table have the same structure. Mathematicians call any collection of moves with these properties (combine, undo, do nothing) a **group**. Studying the structure once answers questions about tiles, clocks, molecules and Rubik's cubes all at once.",
-        "ar": "جدول الدورانات وجدول الساعة لهما البنية نفسها. ويسمي الرياضيون أي مجموعة من الحركات لها هذه الخصائص (التركيب، والتراجع، وعدم الفعل) **زمرة**. ودراسة البنية مرة واحدة تجيب عن أسئلة عن البلاط والساعات والجزيئات ومكعبات روبيك معاً.",
-        "es": "La tabla de los giros y la del reloj tienen la misma estructura. En matemáticas, cualquier colección de movimientos con estas propiedades (combinar, deshacer, no hacer nada) se llama **grupo**. Estudiar la estructura una sola vez responde a la vez preguntas sobre baldosas, relojes, moléculas y cubos de Rubik.",
-        "fr": "La table des rotations et celle de l’horloge ont la même structure. Les mathématiciens appellent **groupe** toute collection de mouvements ayant ces propriétés (combiner, annuler, ne rien faire). Étudier la structure une seule fois répond à des questions sur les carreaux, les horloges, les molécules et les Rubik’s Cubes à la fois."
+        "en": "The table of turns and the table of the clock have the same pattern. In both, two moves make another move, every move can be undone, and one move does nothing. Mathematicians call any set like this a **group**. So we study the pattern once, and the result is true for tiles, clocks, molecules and Rubik's cubes at the same time.",
+        "ar": "جدول الدورانات وجدول الساعة لهما النمط نفسه. في كليهما حركتان متتاليتان تعطيان حركة أخرى، وكل حركة يمكن إلغاؤها، وهناك حركة لا تفعل شيئاً. ويسمّي الرياضيون كل مجموعة كهذه **زمرة**. لذلك ندرس النمط مرة واحدة، فتصح النتيجة على البلاط والساعات والجزيئات ومكعبات روبيك معاً.",
+        "es": "La tabla de los giros y la del reloj tienen el mismo patrón. En las dos, dos movimientos dan otro movimiento, todo movimiento se puede deshacer y hay uno que no hace nada. Los matemáticos llaman **grupo** a cualquier conjunto así. Estudiamos el patrón una vez y el resultado vale a la vez para baldosas, relojes, moléculas y cubos de Rubik.",
+        "fr": "La table des rotations et celle de l’horloge ont le même motif. Dans les deux, deux mouvements en donnent un autre, tout mouvement peut s’annuler et un mouvement ne fait rien. Les mathématiciens appellent **groupe** tout ensemble de ce genre. On étudie le motif une seule fois, et le résultat vaut à la fois pour les carreaux, les horloges, les molécules et les Rubik’s cubes."
       }
     },
     {
@@ -179,19 +179,19 @@
     {
       "t": "p",
       "text": {
-        "en": "Rotating a square, adding hours on a clock, and twisting a Rubik's cube look unrelated. Yet each involves actions you can combine, undo, and that include \"do nothing\". Abstract algebra studies these shared **structures**, so one theorem can answer questions about all of them at once.",
-        "ar": "تدوير مربع، وجمع الساعات على ساعة الحائط، ولفّ مكعب روبيك أمور تبدو غير مترابطة. لكن كلاً منها يتضمن أفعالاً يمكن تركيبها وعكسها، ومن بينها «لا تفعل شيئاً». والجبر المجرد يدرس هذه **البنى** المشتركة، فتجيب مبرهنة واحدة عن أسئلة تخصها جميعاً في آن واحد.",
-        "es": "Girar un cuadrado, sumar horas en un reloj y mover un cubo de Rubik no parecen tener relación. Sin embargo, en todos hay acciones que puedes combinar y deshacer, y que incluyen «no hacer nada». El álgebra abstracta estudia estas **estructuras** compartidas, para que un solo teorema responda preguntas sobre todas ellas a la vez.",
-        "fr": "Faire tourner un carré, additionner des heures sur une horloge et manipuler un Rubik’s Cube semblent sans rapport. Pourtant, chacun comporte des actions que l’on peut combiner et annuler, et parmi lesquelles figure « ne rien faire ». L’algèbre abstraite étudie ces **structures** communes : un seul théorème peut alors répondre à des questions sur toutes à la fois."
+        "en": "Here is a small example. On a clock, 9 o'clock plus 5 hours is 2 o'clock. You can undo \"plus 5 hours\" by adding 7 more hours, because 12 hours bring you back to the start. And \"plus 12 hours\" changes nothing. Turning a square works in the same way: a quarter-turn is undone by three more quarter-turns.",
+        "ar": "إليك مثالاً صغيراً. على الساعة، ٩ زائد ٥ ساعات تعطي ٢. ويمكنك إلغاء «زائد ٥ ساعات» بإضافة ٧ ساعات أخرى، لأن ١٢ ساعة تعيدك إلى البداية. و«زائد ١٢ ساعة» لا تغيّر شيئاً. وتدوير المربع يشبه ذلك: ربع الدورة نلغيه بثلاثة أرباع دورة أخرى.",
+        "es": "Un ejemplo pequeño. En un reloj, las 9 más 5 horas son las 2. Puedes deshacer «más 5 horas» sumando otras 7, porque 12 horas te devuelven al principio. Y «más 12 horas» no cambia nada. Girar un cuadrado funciona igual: un cuarto de vuelta se deshace con otros tres cuartos.",
+        "fr": "Voici un petit exemple. Sur une horloge, 9 heures plus 5 heures donne 2 heures. On annule « plus 5 heures » en ajoutant encore 7 heures, car 12 heures ramènent au départ. Et « plus 12 heures » ne change rien. Tourner un carré marche pareil : un quart de tour s’annule avec trois quarts de tour de plus."
       }
     },
     {
       "t": "def",
       "text": {
-        "en": "A **group** is a set with an operation $∗$ that is (1) closed, (2) associative: $(a ∗ b) ∗ c = a ∗ (b ∗ c)$, (3) has an identity $e$ with $a ∗ e = a$, (4) gives every element an inverse $a^{−1}$ with $a ∗ a^{−1} = e$.",
-        "ar": "**الزمرة** مجموعة مع عملية $∗$ تكون (١) مغلقة، (٢) تجميعية: $(a ∗ b) ∗ c = a ∗ (b ∗ c)$، (٣) لها عنصر محايد $e$ يحقق $a ∗ e = a$، (٤) لكل عنصر معكوس $a^{−1}$ يحقق $a ∗ a^{−1} = e$.",
-        "es": "Un **grupo** es un conjunto con una operación $∗$ que (1) es cerrada, (2) es asociativa: $(a ∗ b) ∗ c = a ∗ (b ∗ c)$, (3) tiene un elemento neutro $e$ con $a ∗ e = a$, (4) da a cada elemento un inverso $a^{−1}$ con $a ∗ a^{−1} = e$.",
-        "fr": "Un **groupe** est un ensemble muni d’une opération $∗$ qui (1) est interne, (2) est associative : $(a ∗ b) ∗ c = a ∗ (b ∗ c)$, (3) possède un élément neutre $e$ tel que $a ∗ e = a$, (4) donne à chaque élément un inverse $a^{−1}$ tel que $a ∗ a^{−1} = e$."
+        "en": "A **group** is a set of things with a way $∗$ to combine two of them, and four rules. (1) Combining two things in the set gives something in the set. (2) In a combination of three, it does not matter which pair you do first: $(a ∗ b) ∗ c = a ∗ (b ∗ c)$. (3) One element $e$, called the **identity**, changes nothing: $a ∗ e = a$. (4) Every element $a$ has an **inverse** $a^{−1}$ that undoes it: $a ∗ a^{−1} = e$.",
+        "ar": "**الزمرة** مجموعة أشياء معها طريقة $∗$ لتركيب شيئين منها، وأربع قواعد. (١) تركيب شيئين من المجموعة يعطي شيئاً من المجموعة نفسها. (٢) عند تركيب ثلاثة أشياء لا يهم أي زوج متجاور نبدأ به: $(a ∗ b) ∗ c = a ∗ (b ∗ c)$. (٣) فيها عنصر $e$ لا يغيّر شيئاً، ويسمّى **العنصر المحايد**: $a ∗ e = a$. (٤) لكل عنصر $a$ **معكوس** $a^{−1}$ يلغي أثره: $a ∗ a^{−1} = e$.",
+        "es": "Un **grupo** es un conjunto de cosas con una forma $∗$ de combinar dos de ellas y cuatro reglas. (1) Combinar dos cosas del conjunto da algo del conjunto. (2) Al combinar tres, no importa qué par vecino haces primero: $(a ∗ b) ∗ c = a ∗ (b ∗ c)$. (3) Un elemento $e$, llamado **neutro**, no cambia nada: $a ∗ e = a$. (4) Cada elemento $a$ tiene un **inverso** $a^{−1}$ que lo deshace: $a ∗ a^{−1} = e$.",
+        "fr": "Un **groupe** est un ensemble de choses avec une façon $∗$ d’en combiner deux, et quatre règles. (1) Combiner deux choses de l’ensemble donne une chose de l’ensemble. (2) Quand on en combine trois, peu importe la paire voisine par laquelle on commence : $(a ∗ b) ∗ c = a ∗ (b ∗ c)$. (3) Un élément $e$, appelé **neutre**, ne change rien : $a ∗ e = a$. (4) Chaque élément $a$ a un **inverse** $a^{−1}$ qui l’annule : $a ∗ a^{−1} = e$."
       }
     },
     {
@@ -268,10 +268,10 @@
     {
       "t": "why",
       "text": {
-        "en": "Once you know something is a group, every theorem about groups applies. For example, Lagrange's theorem says the size of any subgroup divides the size of the group. So the 8 symmetries of a square can only contain subgroups of size 1, 2, 4 or 8, without checking anything by hand.",
-        "ar": "بمجرد أن تعرف أن شيئاً ما زمرة، تنطبق عليه كل مبرهنات الزمر. فمثلاً تنص مبرهنة لاغرانج على أن رتبة أي زمرة جزئية تقسم رتبة الزمرة. لذا فإن تماثلات المربع الثمانية لا يمكن أن تحتوي إلا على زمر جزئية رتبتها ١ أو ٢ أو ٤ أو ٨، دون أي فحص يدوي.",
-        "es": "Una vez que sabes que algo es un grupo, se aplican todos los teoremas sobre grupos. Por ejemplo, el teorema de Lagrange dice que el tamaño de cualquier subgrupo divide al tamaño del grupo. Así, las 8 simetrías de un cuadrado solo pueden contener subgrupos de tamaño 1, 2, 4 u 8, sin comprobar nada a mano.",
-        "fr": "Dès que l’on sait qu’un objet est un groupe, tous les théorèmes sur les groupes s’appliquent. Par exemple, le théorème de Lagrange dit que la taille de tout sous-groupe divise celle du groupe. Les 8 symétries d’un carré ne peuvent donc contenir que des sous-groupes de taille 1, 2, 4 ou 8, sans rien vérifier à la main."
+        "en": "What do we gain? Once we know that something is a group, every fact about groups is true for it. For example, there are 8 ways to turn or flip a square so that it looks the same. A fact about finite groups, due to Lagrange, says that any smaller group inside it must have a size that divides 8. So the size can only be 1, 2, 4 or 8, and we know this without checking a single case.",
+        "ar": "ماذا نستفيد؟ عندما نعرف أن شيئاً ما زمرة، تصح عليه كل الحقائق المعروفة عن الزمر. مثلاً، هناك ٨ طرق لتدوير المربع أو قلبه بحيث يبدو كما كان. وتقول حقيقة عن الزمر المنتهية اكتشفها لاغرانج إن عدد عناصر أي زمرة أصغر بداخلها يجب أن يقسم ٨. إذن لا يمكن أن يكون العدد إلا ١ أو ٢ أو ٤ أو ٨، ونعرف ذلك دون أن نفحص أي حالة.",
+        "es": "¿Qué ganamos? Cuando sabemos que algo es un grupo, todo lo que se sabe de los grupos vale para ello. Por ejemplo, hay 8 formas de girar o voltear un cuadrado de modo que se vea igual. Un hecho sobre los grupos finitos, debido a Lagrange, dice que el tamaño de cualquier grupo menor contenido en él debe dividir a 8. Así que solo puede ser 1, 2, 4 u 8, y lo sabemos sin comprobar ningún caso.",
+        "fr": "Qu’y gagne-t-on ? Dès qu’on sait qu’une chose est un groupe, tout ce qu’on sait des groupes est vrai pour elle. Par exemple, il y a 8 façons de tourner ou de retourner un carré sans changer son aspect. Un fait sur les groupes finis, dû à Lagrange, dit que la taille de tout groupe plus petit qu’il contient doit diviser 8. Elle ne peut donc être que 1, 2, 4 ou 8, et on le sait sans vérifier un seul cas."
       }
     },
     {
@@ -364,10 +364,10 @@
             "fr": "Cryptographie"
           },
           "text": {
-            "en": "Phones protect messages by \"adding\" points on a curve. The points follow the same rules as adding numbers.",
-            "ar": "تحمي الهواتف الرسائل بـ«جمع» نقاط على منحنى، وتتبع هذه النقاط قواعد تشبه قواعد جمع الأعداد.",
-            "es": "Los teléfonos protegen mensajes «sumando» puntos de una curva. Los puntos siguen reglas como las de sumar números.",
-            "fr": "Les téléphones protègent les messages en « additionnant » des points d’une courbe. Ces points suivent des règles semblables à celles de l’addition des nombres."
+            "en": "Phones protect messages with special points on a curve. Two points can be \"added\" to give a third point, and this adding follows the rules of a group.",
+            "ar": "تحمي الهواتف الرسائل باستخدام نقاط خاصة على منحنى. يمكن «جمع» نقطتين منها لنحصل على نقطة ثالثة، وهذا الجمع يتبع قواعد الزمرة.",
+            "es": "Los teléfonos protegen los mensajes con puntos especiales de una curva. Dos puntos se pueden «sumar» para dar un tercero, y esa suma sigue las reglas de un grupo.",
+            "fr": "Les téléphones protègent les messages avec des points spéciaux d’une courbe. On peut « additionner » deux points pour en obtenir un troisième, et cette addition suit les règles d’un groupe."
           }
         }
       ]
@@ -525,22 +525,22 @@
       "t": "summary",
       "items": [
         {
-          "en": "A group: combine, identity, inverses, associativity.",
-          "ar": "الزمرة: تركيب، وعنصر محايد، ومعكوسات، وتجميعية.",
-          "es": "Un grupo: combinar, neutro, inversos, asociatividad.",
-          "fr": "Un groupe : combiner, élément neutre, inverses, associativité."
+          "en": "A group is a set where we can combine, undo, and do nothing, and where the way we pair up three elements does not matter.",
+          "ar": "الزمرة مجموعة يمكن فيها أن نركّب عنصرين، وأن نلغي أثر أي عنصر، وفيها عنصر لا يغيّر شيئاً، ولا يهم فيها أي زوج متجاور نركّبه أولاً.",
+          "es": "Un grupo es un conjunto en el que podemos combinar, deshacer y no hacer nada, y en el que no importa qué par vecino combinamos primero.",
+          "fr": "Un groupe est un ensemble où l’on peut combiner, annuler et ne rien faire, et où peu importe la paire voisine que l’on combine en premier."
         },
         {
-          "en": "Symmetries and modular arithmetic are groups.",
-          "ar": "التماثلات والحساب المعياري زمر.",
-          "es": "Las simetrías y la aritmética modular son grupos.",
-          "fr": "Les symétries et l’arithmétique modulaire forment des groupes."
+          "en": "The turns of a square and the hours on a clock are both groups.",
+          "ar": "دورانات المربع والساعات على ساعة الحائط كلاهما زمرة.",
+          "es": "Los giros de un cuadrado y las horas de un reloj son grupos.",
+          "fr": "Les rotations d’un carré et les heures d’une horloge sont des groupes."
         },
         {
-          "en": "Studying structure lets one theorem solve many problems.",
-          "ar": "دراسة البنية تمكّن مبرهنة واحدة من حل مسائل كثيرة.",
-          "es": "Estudiar la estructura permite que un teorema resuelva muchos problemas.",
-          "fr": "Étudier la structure permet à un seul théorème de résoudre beaucoup de problèmes."
+          "en": "What we learn about groups once can be used for many different problems.",
+          "ar": "ما نتعلّمه عن الزمر مرة واحدة نستخدمه في مسائل كثيرة مختلفة.",
+          "es": "Lo que aprendemos una vez sobre los grupos sirve para muchos problemas distintos.",
+          "fr": "Ce qu’on apprend une fois sur les groupes sert dans beaucoup de problèmes différents."
         }
       ]
     }
@@ -588,10 +588,10 @@
     }
   ],
   "definition": {
-    "en": "Abstract algebra studies sets of things that can be combined, and the rules the combining follows. A group is one example: you can combine any two members, one member changes nothing, every member can be undone, and grouping does not matter.",
-    "ar": "الجبر المجرّد يدرس مجموعات من الأشياء التي يمكن تركيبها، والقواعد التي يتبعها التركيب. والزمرة مثال: يمكن تركيب أي عنصرين، وفيها عنصر لا يغيّر شيئاً، وكل عنصر يمكن إلغاء أثره، ولا يهمّ أي عنصرين متجاورين نركّب أولاً.",
-    "es": "El álgebra abstracta estudia conjuntos de cosas que se pueden combinar y las reglas que siguen. Un grupo es un ejemplo: se combinan dos elementos cualesquiera, uno no cambia nada, cada uno se puede deshacer y no importa cómo se agrupen.",
-    "fr": "L’algèbre abstraite étudie des ensembles d’objets que l’on peut combiner et les règles suivies. Un groupe en est un exemple : on combine deux éléments quelconques, l’un ne change rien, chacun peut être annulé et la façon de les regrouper n’importe pas."
+    "en": "Turning a square, adding hours on a clock and twisting a Rubik's cube look very different, but they follow the same rules. You can do two moves one after the other, you can undo any move, and there is a move that changes nothing. A set of moves with these rules is called a **group**. **Abstract algebra** studies such shared rules instead of the objects themselves.",
+    "ar": "تدوير مربع، وجمع الساعات على ساعة، ولفّ مكعب روبيك أشياء تبدو مختلفة جداً، لكنها تتبع القواعد نفسها. يمكنك أن تنفّذ حركة بعد أخرى، ويمكنك أن تلغي أي حركة، وهناك حركة لا تغيّر شيئاً. ومجموعة الحركات التي تتبع هذه القواعد اسمها **زمرة**. و**الجبر المجرّد** يدرس هذه القواعد المشتركة بدلاً من دراسة الأشياء نفسها.",
+    "es": "Girar un cuadrado, sumar horas en un reloj y mover un cubo de Rubik parecen cosas muy distintas, pero siguen las mismas reglas. Puedes hacer un movimiento tras otro, puedes deshacer cualquiera y hay un movimiento que no cambia nada. Un conjunto de movimientos con estas reglas se llama **grupo**. El **álgebra abstracta** estudia esas reglas comunes en lugar de los objetos mismos.",
+    "fr": "Tourner un carré, ajouter des heures sur une horloge et manipuler un Rubik’s cube semblent très différents, mais suivent les mêmes règles. On peut faire un mouvement après l’autre, on peut annuler tout mouvement, et il existe un mouvement qui ne change rien. Un ensemble de mouvements qui suit ces règles s’appelle un **groupe**. L’**algèbre abstraite** étudie ces règles communes plutôt que les objets eux-mêmes."
   },
   "definitionNote": {
     "en": "Adding on a clock with only 0, 1 and 2. After 2 comes 0 again, so $1+2$ gives 0. Every answer in the table is still 0, 1 or 2.",
