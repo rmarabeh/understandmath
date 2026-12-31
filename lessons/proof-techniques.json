@@ -293,35 +293,6 @@
       "stepDiagram": true
     },
     {
-      "t": "proof",
-      "title": {
-        "en": "Induction: $1 + 2 + ⋯ + n = [[n(n + 1)|2]]$",
-        "ar": "الاستقراء: $1 + 2 + ⋯ + n = [[n(n + 1)|2]]$",
-        "es": "Inducción: $1 + 2 + ⋯ + n = [[n(n + 1)|2]]$",
-        "fr": "Récurrence : $1 + 2 + ⋯ + n = [[n(n + 1)|2]]$"
-      },
-      "steps": [
-        {
-          "en": "For $n = 1$: both sides equal 1.",
-          "ar": "عندما $n = 1$: الطرفان يساويان ١.",
-          "es": "Para $n = 1$: ambos lados valen 1.",
-          "fr": "Pour $n = 1$ : les deux membres valent 1."
-        },
-        {
-          "en": "Suppose it holds for $n$. Then $1 + ⋯ + n + (n + 1) = [[n(n + 1)|2]] + (n + 1) = [[(n + 1)(n + 2)|2]]$, which is the formula for $n + 1$.",
-          "ar": "لنفترض أنها صحيحة لـ $n$. عندئذ $1 + ⋯ + n + (n + 1) = [[n(n + 1)|2]] + (n + 1) = [[(n + 1)(n + 2)|2]]$، وهي الصيغة لـ $n + 1$.",
-          "es": "Supón que se cumple para $n$. Entonces $1 + ⋯ + n + (n + 1) = [[n(n + 1)|2]] + (n + 1) = [[(n + 1)(n + 2)|2]]$, que es la fórmula para $n + 1$.",
-          "fr": "Supposons la formule vraie pour $n$. Alors $1 + ⋯ + n + (n + 1) = [[n(n + 1)|2]] + (n + 1) = [[(n + 1)(n + 2)|2]]$, qui est la formule pour $n + 1$."
-        },
-        {
-          "en": "Like dominoes: the first falls, and each knocks over the next, so all fall. ∎",
-          "ar": "مثل أحجار الدومينو: يسقط الأول، وكل حجر يُسقط الذي يليه، فتسقط جميعها. ∎",
-          "es": "Como las fichas de dominó: cae la primera y cada una tira a la siguiente, así que caen todas. ∎",
-          "fr": "Comme des dominos : le premier tombe, et chacun fait tomber le suivant, donc tous tombent. ∎"
-        }
-      ]
-    },
-    {
       "t": "why",
       "text": {
         "en": "Examples can never cover every case, because there are always more numbers to try. A pattern can work a thousand times and then fail. When we have a reason that covers every case, we can stop checking, and the result stays true for ever. What Euclid explained about 2300 years ago is still true today.",

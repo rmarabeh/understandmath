@@ -232,33 +232,13 @@
       }
     },
     {
-      "t": "proof",
-      "title": {
-        "en": "Pythagoras gives $sin²θ + cos²θ = 1$",
-        "ar": "من فيثاغورس نحصل على $sin²θ + cos²θ = 1$",
-        "es": "Pitágoras da $sen²θ + cos²θ = 1$",
-        "fr": "Pythagore donne $sin²θ + cos²θ = 1$"
-      },
-      "steps": [
-        {
-          "en": "Look at the labeled triangle above. By Pythagoras, the square on the opposite side plus the square on the adjacent side equals the square on the hypotenuse, so $a²+b²=c²$.",
-          "ar": "انظر إلى المثلث المرسوم أعلاه. بحسب فيثاغورس، مجموع مربّعي طولي الضلعين المقابل والمجاور يساوي مربّع طول الوتر، أي $a²+b²=c²$.",
-          "es": "Mira el triángulo rotulado de arriba. Por Pitágoras, el cuadrado del lado opuesto más el cuadrado del adyacente es igual al cuadrado de la hipotenusa, así que $a²+b²=c²$.",
-          "fr": "Regardez le triangle légendé ci-dessus. D’après Pythagore, le carré du côté opposé plus le carré du côté adjacent est égal au carré de l’hypoténuse, donc $a²+b²=c²$."
-        },
-        {
-          "en": "Divide every term by the square of the hypotenuse, $c²$. This gives $([[a|c]])² + ([[b|c]])² = 1$.",
-          "ar": "اقسم كل حد على مربّع طول الوتر $c²$، فتحصل على $([[a|c]])² + ([[b|c]])² = 1$.",
-          "es": "Divide cada término entre el cuadrado de la hipotenusa, $c²$. Esto da $([[a|c]])² + ([[b|c]])² = 1$.",
-          "fr": "Divisez chaque terme par le carré de l’hypoténuse, $c²$. On obtient $([[a|c]])² + ([[b|c]])² = 1$."
-        },
-        {
-          "en": "Replace $[[a|c]]$ with $sin θ$ and $[[b|c]]$ with $cos θ$. So $sin²θ + cos²θ = 1$. The square applies to each ratio.",
-          "ar": "عوّض عن $[[a|c]]$ بـ $sin θ$ وعن $[[b|c]]$ بـ $cos θ$، فينتج $sin²θ + cos²θ = 1$. التربيع هنا للنسبة نفسها.",
-          "es": "Sustituye $[[a|c]]$ por $sen θ$ y $[[b|c]]$ por $cos θ$. Entonces $sen²θ + cos²θ = 1$. El cuadrado se aplica a cada razón.",
-          "fr": "Remplacez $[[a|c]]$ par $sin θ$ et $[[b|c]]$ par $cos θ$. Donc $sin²θ + cos²θ = 1$. Le carré porte sur chaque rapport."
-        }
-      ]
+      "t": "p",
+      "text": {
+        "en": "Take a right triangle whose longest side is 1. Then the side facing $θ$ is $\\sin θ$ and the side next to it is $\\cos θ$. Pythagoras' theorem says that the squares of the two short sides add up to the square of the longest side, which is $1² = 1$. So $\\sin²θ + \\cos²θ = 1$.",
+        "ar": "خذ مثلثاً قائماً طول أطول أضلاعه ١. عندها يكون الضلع المقابل لـ$θ$ هو $\\sin θ$ والضلع المجاور لها $\\cos θ$. وتقول نظرية فيثاغورس إن مجموع مربعَي الضلعين القصيرين يساوي مربع أطول ضلع، أي $1² = 1$. إذن $\\sin²θ + \\cos²θ = 1$.",
+        "es": "Toma un triángulo rectángulo cuyo lado más largo mide 1. El lado de enfrente de $θ$ es $\\sin θ$ y el de al lado es $\\cos θ$. El teorema de Pitágoras dice que los cuadrados de los dos lados cortos suman el cuadrado del lado más largo, que es $1² = 1$. Por eso $\\sin²θ + \\cos²θ = 1$.",
+        "fr": "Prenez un triangle rectangle dont le plus long côté vaut 1. Le côté en face de $θ$ est alors $\\sin θ$ et le côté voisin est $\\cos θ$. Le théorème de Pythagore dit que les carrés des deux petits côtés font ensemble le carré du plus long, c’est-à-dire $1² = 1$. Donc $\\sin²θ + \\cos²θ = 1$."
+      }
     },
     {
       "t": "h",
@@ -729,10 +709,10 @@
       "t": "history",
       "evidence": "documented",
       "text": {
-        "en": "Hipparchus (2nd century BCE) is credited with the first table of chords. Indian astronomers used the half-chord, *jyā*; Arabic writers wrote it as *jība* (جيب), which was read as *jayb* (\"pocket\" or \"fold\") and translated into Latin as *sinus*, giving the word \"sine\". Al-Battani and Abu al-Wafa developed the functions further, and Nasir al-Din al-Tusi (13th century) treated trigonometry as a subject in its own right.",
+        "en": "Hipparchus (2nd century BCE) is credited with the first table of chords. Indian astronomers used the half-chord, jyā; Arabic writers wrote it as jība (جيب), which was read as jayb (\"pocket\" or \"fold\") and translated into Latin as sinus, giving the word \"sine\". Al-Battani and Abu al-Wafa developed the functions further, and Nasir al-Din al-Tusi (13th century) treated trigonometry as a subject in its own right.",
         "ar": "يُنسب إلى هيبارخوس (القرن الثاني ق.م.) أول جدول للأوتار. واستخدم الفلكيون الهنود نصف الوتر وسمّوه «جيا»، فنقله العرب «جيبا» وكُتب «جيب»، ثم تُرجم إلى اللاتينية sinus، ومنه جاءت كلمة sine. وطوّر البتّاني وأبو الوفاء البوزجاني هذه الدوال، وعالج نصير الدين الطوسي (القرن الثالث عشر) علم المثلثات علماً مستقلاً.",
-        "es": "A Hiparco (siglo II a. C.) se le atribuye la primera tabla de cuerdas. Los astrónomos indios usaban la semicuerda, *jyā*; los autores árabes la escribieron como *jība* (جيب), que se leyó como *jayb* («bolsillo» o «pliegue») y se tradujo al latín como *sinus*, de donde viene la palabra «seno». Al-Battani y Abu al-Wafa desarrollaron más estas funciones, y Nasir al-Din al-Tusi (siglo XIII) trató la trigonometría como una disciplina propia.",
-        "fr": "On attribue à Hipparque (IIe siècle av. J.-C.) la première table de cordes. Les astronomes indiens utilisaient la demi-corde, *jyā* ; les auteurs arabes l’écrivirent *jība* (جيب), qui fut lu *jayb* (« poche » ou « pli ») et traduit en latin par *sinus*, d’où notre mot « sinus ». Al-Battani et Abu al-Wafa développèrent ces fonctions, et Nasir al-Din al-Tusi (XIIIe siècle) traita la trigonométrie comme une discipline à part entière."
+        "es": "A Hiparco (siglo II a. C.) se le atribuye la primera tabla de cuerdas. Los astrónomos indios usaban la semicuerda, jyā; los autores árabes la escribieron como jība (جيب), que se leyó como jayb («bolsillo» o «pliegue») y se tradujo al latín como sinus, de donde viene la palabra «seno». Al-Battani y Abu al-Wafa desarrollaron más estas funciones, y Nasir al-Din al-Tusi (siglo XIII) trató la trigonometría como una disciplina propia.",
+        "fr": "On attribue à Hipparque (IIe siècle av. J.-C.) la première table de cordes. Les astronomes indiens utilisaient la demi-corde, jyā ; les auteurs arabes l’écrivirent jība (جيب), qui fut lu jayb (« poche » ou « pli ») et traduit en latin par sinus, d’où notre mot « sinus ». Al-Battani et Abu al-Wafa développèrent ces fonctions, et Nasir al-Din al-Tusi (XIIIe siècle) traita la trigonométrie comme une discipline à part entière."
       }
     },
     {

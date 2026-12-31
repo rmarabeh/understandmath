@@ -351,35 +351,6 @@
       "tex": "∫ₐᵇ f(x) dx = lim (n → ∞)  Σ f(xᵢ) Δx"
     },
     {
-      "t": "proof",
-      "title": {
-        "en": "The area under $y = x²$ from 0 to 2 is $[[8|3]]$",
-        "ar": "المساحة تحت $y = x²$ من ٠ إلى ٢ تساوي $[[8|3]]$",
-        "es": "El área bajo $y = x²$ de 0 a 2 es $[[8|3]]$",
-        "fr": "L’aire sous $y = x²$ de 0 à 2 est $[[8|3]]$"
-      },
-      "steps": [
-        {
-          "en": "Use $n$ strips of width $[[2|n]]$ and right endpoints $x_i = [[2i|n]]$.",
-          "ar": "نستخدم $n$ من الشرائح عرض كل منها $[[2|n]]$ والأطراف اليمنى $x_i = [[2i|n]]$.",
-          "es": "Usa $n$ franjas de ancho $[[2|n]]$ y extremos derechos $x_i = [[2i|n]]$.",
-          "fr": "Utilisez $n$ bandes de largeur $[[2|n]]$ et leurs extrémités droites $x_i = [[2i|n]]$."
-        },
-        {
-          "en": "Sum: $Σ ([[2i|n]])² · [[2|n]] = [[8|n³]] Σ i² = [[8|n³]] · [[n(n + 1)(2n + 1)|6]]$.",
-          "ar": "المجموع: $Σ ([[2i|n]])² · [[2|n]] = [[8|n³]] Σ i² = [[8|n³]] · [[n(n + 1)(2n + 1)|6]]$.",
-          "es": "Suma: $Σ ([[2i|n]])² · [[2|n]] = [[8|n³]] Σ i² = [[8|n³]] · [[n(n + 1)(2n + 1)|6]]$.",
-          "fr": "Somme : $Σ ([[2i|n]])² · [[2|n]] = [[8|n³]] Σ i² = [[8|n³]] · [[n(n + 1)(2n + 1)|6]]$."
-        },
-        {
-          "en": "This equals $[[4|3]](1 + [[1|n]])(2 + [[1|n]])$, which approaches $[[4|3]] · 2 = [[8|3]]$ as $n → ∞$. ∎",
-          "ar": "وهذا يساوي $[[4|3]](1 + [[1|n]])(2 + [[1|n]])$، الذي يقترب من $[[4|3]] · 2 = [[8|3]]$ عندما $n → ∞$. ∎",
-          "es": "Esto es igual a $[[4|3]](1 + [[1|n]])(2 + [[1|n]])$, que se acerca a $[[4|3]] · 2 = [[8|3]]$ cuando $n → ∞$. ∎",
-          "fr": "Cela vaut $[[4|3]](1 + [[1|n]])(2 + [[1|n]])$, qui tend vers $[[4|3]] · 2 = [[8|3]]$ quand $n → ∞$. ∎"
-        }
-      ]
-    },
-    {
       "t": "thm",
       "title": {
         "en": "Fundamental Theorem of Calculus",

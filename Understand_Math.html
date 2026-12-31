@@ -833,7 +833,7 @@ const I18N = {
     'lessons.text': 'Each lesson starts from intuition, lets you experiment, then builds up to the formal idea, with examples from real life.',
     'lvl.foundation': 'Foundation', 'lvl.beginner': 'Beginner', 'lvl.intermediate': 'Intermediate', 'lvl.advanced': 'Advanced', 'lvl.university': 'University', 'lvl.expert': 'Expert',
     'ls.home': 'Home', 'ls.all': 'Lessons', 'ls.objectives': 'In this lesson you will', 'ls.prereq': 'Helpful to know first',
-    'ls.def': 'Definition', 'ls.thm': 'Theorem', 'ls.why': 'Why does it work?', 'ls.proof': 'Proof', 'ls.example': 'Example',
+    'ls.def': 'Definition', 'ls.thm': 'Theorem', 'ls.why': 'Why does it work?', 'ls.example': 'Example',
     'ls.apply': 'Mathematics in real life', 'ls.history': 'History', 'ls.mistake': 'Common mistake', 'ls.wrong': '✗ Mistake', 'ls.right': '✓ Correct',
     'ls.practice': 'Practice', 'ls.check': 'Check', 'ls.solution': 'Show solution', 'ls.correct': 'Correct.', 'ls.incorrect': 'Not quite.',
     'ls.answerIs': 'The answer is {a}.', 'ls.enter': 'Your answer', 'ls.summary': 'Summary', 'ls.related': 'Related lessons',
@@ -967,7 +967,7 @@ const I18N = {
     'lessons.text': 'يبدأ كل درس من الفهم البديهي، ويتيح لك التجربة، ثم يتدرج حتى الفكرة الرسمية، مع أمثلة من حياتنا.',
     'lvl.foundation': 'تأسيسي', 'lvl.beginner': 'مبتدئ', 'lvl.intermediate': 'متوسط', 'lvl.advanced': 'متقدم', 'lvl.university': 'جامعي', 'lvl.expert': 'خبير',
     'ls.home': 'الرئيسية', 'ls.all': 'الدروس', 'ls.objectives': 'ستتعلم في هذا الدرس', 'ls.prereq': 'يُستحسن أن تعرف أولاً',
-    'ls.def': 'تعريف', 'ls.thm': 'مبرهنة', 'ls.why': 'لماذا تصح؟', 'ls.proof': 'برهان', 'ls.example': 'مثال',
+    'ls.def': 'تعريف', 'ls.thm': 'مبرهنة', 'ls.why': 'لماذا تصح؟', 'ls.example': 'مثال',
     'ls.apply': 'الرياضيات في حياتنا', 'ls.history': 'من التاريخ', 'ls.mistake': 'خطأ شائع', 'ls.wrong': '✗ خطأ', 'ls.right': '✓ صواب',
     'ls.practice': 'تدرّب', 'ls.check': 'تحقّق', 'ls.solution': 'اعرض الحل', 'ls.correct': 'إجابة صحيحة.', 'ls.incorrect': 'ليس تماماً.',
     'ls.answerIs': 'الإجابة هي {a}.', 'ls.enter': 'إجابتك', 'ls.summary': 'الخلاصة', 'ls.related': 'دروس ذات صلة',
@@ -1156,7 +1156,6 @@ const I18N = {
     'ls.def': 'Definición',
     'ls.thm': 'Teorema',
     'ls.why': '¿Por qué funciona?',
-    'ls.proof': 'Demostración',
     'ls.example': 'Ejemplo',
     'ls.apply': 'Las matemáticas en la vida real',
     'ls.history': 'Historia',
@@ -1519,7 +1518,6 @@ const I18N = {
     'ls.def': 'Définition',
     'ls.thm': 'Théorème',
     'ls.why': 'Pourquoi ça marche ?',
-    'ls.proof': 'Preuve',
     'ls.example': 'Exemple',
     'ls.apply': 'Les mathématiques dans la vie réelle',
     'ls.history': 'Histoire',
@@ -2689,7 +2687,7 @@ function lessonLayout(ls) {
     else if (b.t === 'h') { sections.push({ heading: b, key: part.key, body: [] }); host = null; }
     else if (b.t === 'example' && first && !b.explains && isHidden(b)) host = null;   // its picture opens the section
     else if (b.t === 'example' && b.explains !== 'section' || b.t === 'practical' && practicalTitle(b.id)) addRow(examples);
-    else if (b.t === 'proof' || b.t === 'deeper') addRow(ideas);
+    else if (b.t === 'deeper') addRow(ideas);
     else if (b.t === 'mistake' || b.t === 'apply' || b.t === 'history' && !(section.heading && first)) addRow(notes);
     else if (host && !b.explains && (b.t === 'visual' || b.ofExample)) host.after.push(part);
     else {
@@ -2757,7 +2755,6 @@ function blockHTML(b, key, after = '') {
     case 'def': return box('def', esc(t('ls.def')), `<p>${rich(L(b.text))}</p>`);
     case 'thm': return box('thm', esc(t('ls.thm')) + (b.title ? ' · ' + rich(L(b.title)) : ''), `<p>${rich(L(b.text))}</p>`);
     case 'why': return box('why', esc(t('ls.why')), `<p>${rich(L(b.text))}</p>`);
-    case 'proof': return lessonRow(key, 'proof', t('ls.proof'), L(b.title), `<ol>${b.steps.map(s => `<li>${rich(L(s))}</li>`).join('')}</ol>${after}`);
     case 'example': return lessonRow(key, 'example', t('ls.example'), L(b.title), `${b.intro ? `<p>${rich(L(b.intro))}</p>` : ''}${b.table ? blockHTML({ ...b.table, t: 'table' }, key) : ''}${b.figure ? visualHTML(b.figure, b.figure.dur ? key : undefined) : ''}
       <ol${b.stepDiagram ? ' class="worked-step-diagram" role="list"' : ''}>${b.steps.map(s => `<li>${rich(L(s))}</li>`).join('')}</ol>${after}`);
     case 'lab': return `<div class="labhost" data-lab="${b.id}"></div>`;

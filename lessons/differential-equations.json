@@ -387,23 +387,6 @@
       ]
     },
     {
-      "t": "proof",
-      "title": {
-        "en": "Separation gives a family",
-        "ar": "فصل المتغيّرات يعطي عائلة حلول",
-        "es": "Separar variables da una familia",
-        "fr": "La séparation donne une famille"
-      },
-      "steps": [
-        {
-          "en": "On an interval where $y$ is nonzero, $y′=ky$ gives $y′/y=k$. The left side is the derivative of $ln|y|$, so integration gives $y=Ce^{kt}$. The zero function also satisfies the original equation. An initial value selects one member of the family.",
-          "ar": "على فترة لا ينعدم فيها $y$، تؤدّي $y′=ky$ إلى $y′/y=k$. الطرف الأيسر مشتقة $ln|y|$، لذا يعطي التكامل $y=Ce^{kt}$. وتحقّق الدالة الصفرية المعادلة الأصلية أيضاً. تختار القيمة الابتدائية حلاً واحداً من العائلة.",
-          "es": "En un intervalo donde $y$ no se anula, $y′=ky$ da $y′/y=k$. El lado izquierdo es la derivada de $ln|y|$, así que al integrar se obtiene $y=Ce^{kt}$. La función cero también cumple la ecuación original. Un valor inicial selecciona un miembro de la familia.",
-          "fr": "Sur un intervalle où $y$ ne s’annule pas, $y′=ky$ donne $y′/y=k$. Le membre de gauche est la dérivée de $ln|y|$, donc l’intégration donne $y=Ce^{kt}$. La fonction nulle vérifie aussi l’équation de départ. Une valeur initiale choisit un membre de la famille."
-        }
-      ]
-    },
-    {
       "t": "example",
       "title": {
         "en": "Check an initial-value solution",
@@ -572,10 +555,10 @@
     }
   ],
   "definition": {
-    "en": "Sometimes we do not know a quantity itself, but we know the rule for how fast it changes. For example: \"the hotter the tea is compared with the room, the faster it cools.\" Such a rule is a **differential equation**. Solving it means finding the quantity itself at every moment. It is called *ordinary* when the quantity depends on one thing only, usually time.",
-    "ar": "أحياناً لا نعرف المقدار نفسه، لكننا نعرف القاعدة التي تحدّد سرعة تغيّره. مثلاً: «كلما كان الشاي أسخن من الغرفة برد أسرع». هذه القاعدة اسمها **معادلة تفاضلية**. وحلّها يعني أن نجد المقدار نفسه في كل لحظة. ونسمّيها *عادية* عندما يعتمد المقدار على شيء واحد فقط، وهو الزمن غالباً.",
-    "es": "A veces no conocemos una cantidad, pero sí la regla que dice con qué rapidez cambia. Por ejemplo: «cuanto más caliente está el té respecto a la habitación, más rápido se enfría». Esa regla es una **ecuación diferencial**. Resolverla es hallar la cantidad en cada momento. Se llama *ordinaria* cuando la cantidad depende de una sola cosa, normalmente el tiempo.",
-    "fr": "Parfois, on ne connaît pas une quantité, mais on connaît la règle qui dit à quelle vitesse elle change. Par exemple : « plus le thé est chaud par rapport à la pièce, plus il refroidit vite ». Cette règle est une **équation différentielle**. La résoudre, c’est trouver la quantité à chaque instant. On la dit *ordinaire* quand la quantité ne dépend que d’une seule chose, le plus souvent le temps."
+    "en": "Sometimes we do not know a quantity itself, but we know the rule for how fast it changes. For example: \"the hotter the tea is compared with the room, the faster it cools.\" Such a rule is a **differential equation**. Solving it means finding the quantity itself at every moment. It is called ordinary when the quantity depends on one thing only, usually time.",
+    "ar": "أحياناً لا نعرف المقدار نفسه، لكننا نعرف القاعدة التي تحدّد سرعة تغيّره. مثلاً: «كلما كان الشاي أسخن من الغرفة برد أسرع». هذه القاعدة اسمها **معادلة تفاضلية**. وحلّها يعني أن نجد المقدار نفسه في كل لحظة. ونسمّيها عادية عندما يعتمد المقدار على شيء واحد فقط، وهو الزمن غالباً.",
+    "es": "A veces no conocemos una cantidad, pero sí la regla que dice con qué rapidez cambia. Por ejemplo: «cuanto más caliente está el té respecto a la habitación, más rápido se enfría». Esa regla es una **ecuación diferencial**. Resolverla es hallar la cantidad en cada momento. Se llama ordinaria cuando la cantidad depende de una sola cosa, normalmente el tiempo.",
+    "fr": "Parfois, on ne connaît pas une quantité, mais on connaît la règle qui dit à quelle vitesse elle change. Par exemple : « plus le thé est chaud par rapport à la pièce, plus il refroidit vite ». Cette règle est une **équation différentielle**. La résoudre, c’est trouver la quantité à chaque instant. On la dit ordinaire quand la quantité ne dépend que d’une seule chose, le plus souvent le temps."
   },
   "definitionNote": {
     "en": "Each short line shows the direction to follow at that place. Start at the red point and follow them to draw the blue solution.",

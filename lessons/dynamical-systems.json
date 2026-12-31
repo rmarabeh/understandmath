@@ -436,23 +436,6 @@
       }
     },
     {
-      "t": "proof",
-      "title": {
-        "en": "Prove stability with an error",
-        "ar": "أثبت الاستقرار باستعمال الخطأ",
-        "es": "Demuestra la estabilidad con un error",
-        "fr": "Prouver la stabilité avec une erreur"
-      },
-      "steps": [
-        {
-          "en": "If $x_{n+1}=a x_n+b$ and $p=ap+b$ is fixed, subtract p to obtain $x_{n+1}−p=a(x_n−p)$. The error is multiplied by a at every step, so it approaches zero when $|a|<1$.",
-          "ar": "إذا كان $x_{n+1}=a x_n+b$ و$p=ap+b$ نقطة ثابتة، اطرح p فتحصل على $x_{n+1}−p=a(x_n−p)$. يُضرب الخطأ في a في كل خطوة، فيقترب من الصفر إن كان $|a|<1$.",
-          "es": "Si $x_{n+1}=a x_n+b$ y $p=ap+b$ es fijo, resta p para obtener $x_{n+1}−p=a(x_n−p)$. El error se multiplica por a en cada paso, así que tiende a cero cuando $|a|<1$.",
-          "fr": "Si $x_{n+1}=a x_n+b$ et si $p=ap+b$ est fixe, soustrayez p pour obtenir $x_{n+1}−p=a(x_n−p)$. L’erreur est multipliée par a à chaque étape, elle tend donc vers zéro quand $|a|<1$."
-        }
-      ]
-    },
-    {
       "t": "example",
       "title": {
         "en": "A fixed point with alternating error",
