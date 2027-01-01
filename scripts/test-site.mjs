@@ -532,7 +532,7 @@ try {
   // The questions are hidden, but their answers must still be checked correctly if they are shown again.
   assert.deepEqual(await page.evaluate(() => {
     const graded = (key, value) => numericQuizCorrect(lessonForKey(key), value);
-    return [graded('sequences-recursion:35', '1,023'), graded('sequences-recursion:35', '١٬٠٢٣'),
+    return [graded('sequences-recursion:34', '1,023'), graded('sequences-recursion:34', '١٬٠٢٣'),
       graded('percentages:36', '25%'), graded('percentages:36', '٢٥٪'), graded('percentages:35', '75%')];
   }), [true, true, true, true, false]);
   assert.equal(await page.evaluate(() => parseNumber('1,25')), 1.25);

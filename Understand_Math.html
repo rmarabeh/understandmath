@@ -221,6 +221,8 @@ svg{direction:ltr}
 .m{direction:ltr;unicode-bidi:isolate;font-family:"Cambria Math","STIX Two Math","Latin Modern Math",Georgia,serif;white-space:normal;overflow-wrap:anywhere;font-size:1.05em}
 html[lang=ar] .m.short-math{display:inline-block;max-width:100%;vertical-align:baseline}
 .m .katex{font-size:1.1em;white-space:normal}.m .katex .base{margin-block:.12em}.eqblock .katex .base{margin-block:.3em}
+/* In Arabic text a formula moves to the next line whole, because a formula cut in two is hard to read. */
+html[lang=ar] .m .katex-html{display:inline-block;max-width:100%;text-align:left}
 .m .katex .text{font-family:KaTeX_Main,var(--font-en)}html[lang=ar] .m .katex .text{font-family:KaTeX_Main,var(--font-ar)}
 /* KaTeX draws the root bar as an SVG, so the diagram rules above must not resize it */
 .m .katex svg{width:100%!important;max-width:none!important;height:inherit!important;max-height:none!important;margin:0!important}
@@ -2966,6 +2968,27 @@ function renderRoute() {
   document.title = title ? `${title} | ${t('brand')}` : ['es', 'fr'].includes(language) ? t('brand') : 'Understand Math | افهم الرياضيات';
   return r;
 }
+/** A page can stay open for days while the site changes, so load the new version when there is one.
+    The build writes the version. Opening the files directly has none, and nothing is checked. */
+const siteVersion = document.querySelector('meta[name="um-version"]')?.content;
+let versionCheckedAt = Date.now(), pageHiddenAt = Infinity;
+async function loadNewVersion() {
+  if (!siteVersion || Date.now() - versionCheckedAt < 60_000) return;
+  versionCheckedAt = Date.now();
+  const root = document.querySelector('meta[name="um-site-root"]').content;
+  const latest = await fetch(`${root}version.txt`, { cache: 'no-store' }).then(r => r.ok ? r.text() : '').catch(() => '');
+  if (!/^[0-9a-f]{12}$/.test(latest) || latest === siteVersion) return;
+  // Keep what the reader is writing, and never reload twice for one version.
+  const writing = [...document.querySelectorAll('textarea, input[type="text"], input[type="email"], input[type="number"]')]
+    .some(field => field.value !== field.defaultValue);
+  if (writing) return;
+  try {
+    if (sessionStorage.getItem('um-version') === latest) return;
+    sessionStorage.setItem('um-version', latest);
+  } catch (e) { return; }
+  location.reload();
+}
+
 function onHashChange() {
   $('results').classList.add('hidden');
   const savedScroll = history.state?.scrollY;
@@ -4617,6 +4640,12 @@ function init() {
   $('lessonview').addEventListener('keydown', onLessonKey);
   $('lessonview').addEventListener('toggle', onRowToggle, true);
   window.addEventListener('hashchange', onHashChange);
+  window.addEventListener('hashchange', loadNewVersion);
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) pageHiddenAt = Date.now();
+    // A short look at another app should not restart an exercise.
+    else if (Date.now() - pageHiddenAt > 600_000) loadNewVersion();
+  });
   window.addEventListener('resize', fitExperiments);
 
   setLanguage(initial);

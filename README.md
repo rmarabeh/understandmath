@@ -33,7 +33,7 @@ The catalogue labels lessons with a short structure so a teacher can identify th
 
 ## Web build
 
-Run `npm run build` and publish the contents of `dist/` on a static host. The build includes the original entry point plus `index.html`, a lesson index, and full lesson pages at `en/lessons/<slug>.html`, `ar/lessons/<slug>.html`, `es/lessons/<slug>.html` and `fr/lessons/<slug>.html`. Each page has its own title and an introduction readable without JavaScript. Set `SITE_URL` to the public base URL when building the sitemap and absolute sharing image URLs.
+Run `npm run build` and publish the contents of `dist/` on a static host. The build includes the original entry point plus `index.html`, a lesson index, and full lesson pages at `en/lessons/<slug>.html`, `ar/lessons/<slug>.html`, `es/lessons/<slug>.html` and `fr/lessons/<slug>.html`. Each page has its own title and an introduction readable without JavaScript. Set `SITE_URL` to the public base URL when building the sitemap and absolute sharing image URLs. The build also writes `version.txt`. A page that was left open compares it with its own version and reloads when the site has changed, unless the reader is writing in a form.
 
 ## Checks
 

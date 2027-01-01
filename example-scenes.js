@@ -165,20 +165,173 @@ const vScene = (() => {
       return { h: 244, svg: box(30, 8, 22, 34, '#1f2937', 4) + box(33, 13, 16, 22, BLUE, 1) + tx(108, 33, say('Plan A', 'الباقة أ', 'Plan A', 'Forfait A'), 21, INK) + box(180, 8, 22, 34, '#1f2937', 4) + box(183, 13, 16, 22, AMBER, 1) + tx(258, 33, say('Plan B', 'الباقة ب', 'Plan B', 'Forfait B'), 21, INK) +
         path(`M16 ${base} H624`, MUTED, 3) + group(0, 50, 27.5, 20) + group(1, 100, 40, 40) + group(2, 150, 52.5, 60) };
     },
-    'card-boxes': P => {
-      const fold = vPhase(P, .1, .8);
-      const made = (cx, x, volume, best) => { const s = 5, w = (20 - 2 * x) * s, h = x * s, d = w * .32, left = cx - (w + d) / 2, base = 184, c = best ? '#e6a15c' : '#d9b48a', edge = 'stroke="#7c4a12" stroke-width="2" stroke-linejoin="round"';
-        return `<g opacity="${fold}">` + fill(`M${left + d} ${base - h - d} h${w} l${-d} ${d} h${-w} Z`, '#a87442', edge) + fill(`M${left} ${base - h} h${w} v${h} h${-w} Z`, c, edge) + fill(`M${left + w} ${base - h} l${d} ${-d} v${h} l${-d} ${d} Z`, '#c08a55', edge) + '</g>' + tx(cx, 212, `x = ${x}`, 21) + tx(cx, 240, q(volume, 'cm³'), 22, best ? GREEN : INK); };
-      const cut = 24;
-      return { h: 254, svg: box(20, 24, 160, 160, '#d9b48a', 0, 'stroke="#7c4a12" stroke-width="2"') + [[20, 24], [156, 24], [20, 160], [156, 160]].map(([x, y]) => box(x, y, cut, cut, CARD, 0, `stroke="${RED}" stroke-width="2" stroke-dasharray="5 4"`)).join('') + path('M44 48 H156 V160 H44 Z', '#7c4a12', 2, DASH) + tx(32, 18, 'x', 22, RED) +
-        ink(100, 112, language === 'ar' ? '٢٠ سم' : '20 cm', 22, '#4a2a06') + arrow(194, 104, 226, 104, MAIN) + made(302, 2, 512) + made(440, 3, 588, true) + made(570, 8, 128) };
-    },
     'weekend-hours': P => {
       const S = 60, x0 = 70, row = (y, build, paint, ok) => {
         const shown = (build + paint) * vPhase(P, ok ? 0 : .4, ok ? .5 : 1);
         return times(6, i => frame(x0 + i * S, y, S, 52, MUTED, 0, SOFT, 1.5)) + times(build + paint, i => i < shown - 1e-9 ? box(x0 + i * S + 3, y + 3, S - 6, 46, i < build ? '#c98b4e' : '#a78bfa', 6) + `<text x="${x0 + i * S + S / 2}" y="${y + 35}" font-size="26" text-anchor="middle">${i < build ? '🔨' : '🖌️'}</text>` : '') + tx(596, y + 38, ok ? '✓' : '✗', 32, ok ? GREEN : RED);
       };
       return { h: 208, svg: path(`M${x0 + 6 * S} 14 V160`, RED, 4) + row(24, 2, 1, true) + row(92, 4, 4, false) + times(9, i => tx(x0 + i * S, 176, i, 20, i > 6 ? RED : MUTED)) + tx(x0 + 3 * S, 200, say('6 hours available', '٦ ساعات متاحة', '6 horas disponibles', '6 heures disponibles'), 21) };
+    },
+    /* ---- situations added for clearer openings ---- */
+    'garden-parts': P => {
+      const S = 40, x0 = 92, y0 = 44, X = 4 * S, W = 3 * S, H = 2 * S, show = i => vPhase(P, i * .22, i * .22 + .3);
+      const soil = (x, y, w, h) => box(x, y, w, h, '#b58a5f');
+      const label = (x, y, s) => box(x - 27, y - 24, 54, 34, '#fffdf5', 8, 'stroke="#64748b" stroke-width="1.5"') + ink(x, y + 1, s, 25);
+      const flower = (x, y, c) => path(`M${x} ${y} v11`, '#2f6b3a', 2.5) + times(5, k => dot(...polar(x, y - 2, 4.5, 90 + k * 72), 3.4, c)) + dot(x, y - 2, 2.6, '#fde68a');
+      const row = (i, s, color) => box(462, 58 + i * 46, 26, 26, color, 4, 'stroke="#475569" stroke-width="1.5"') + tx(544, 79 + i * 46, s, 26);
+      return { h: 300, svg:
+        box(x0, y0, X, X, GRASS) + tree(x0 + 34, y0 + 62, 1.05) + tree(x0 + 128, y0 + 150, 1.05) + person(x0 + 42, y0 + 146, BLUE, .9) + label(x0 + 102, y0 + 66, 'x²') +
+        at(0, 0, soil(x0 + X, y0, W, X) + times(20, i => flower(x0 + X + 15 + i % 4 * 30, y0 + 16 + Math.floor(i / 4) * 32, i % 2 ? RED : PURPLE)) + label(x0 + X + W / 2, y0 + X / 2 + 8, '3x'), '', show(0)) +
+        at(0, 0, soil(x0, y0 + X, X, H) + times(15, i => { const a = x0 + 18 + i % 5 * 31, b = y0 + X + 20 + Math.floor(i / 5) * 25; return dot(a, b, 9, '#4d9a58') + dot(a, b, 4, '#a7d99b'); }) + label(x0 + X / 2, y0 + X + H / 2 + 8, '2x'), '', show(1)) +
+        at(0, 0, box(x0 + X, y0 + X, W, H, '#d6d3c4') + oval(x0 + X + W / 2, y0 + X + H / 2, 50, 30, SEA) + fish(x0 + X + 44, y0 + X + 62) + fish(x0 + X + 76, y0 + X + 17, '#f97316', -1) + label(x0 + X + W / 2, y0 + X + H / 2 + 8, '6'), '', show(2)) +
+        path(`M${x0 + X} ${y0} V${y0 + X + H} M${x0} ${y0 + X} H${x0 + X + W}`, '#5b3b27', 4) + frame(x0, y0, X + W, X + H, '#5b3b27', 0, 'none', 4) +
+        tx(x0 + X / 2, 32, 'x', 27, BLUE) + tx(x0 + X + W / 2, 32, q(3, 'm'), 24, RED) + tx(62, y0 + X / 2 + 8, 'x', 27, BLUE) + tx(56, y0 + X + H / 2 + 8, q(2, 'm'), 24, RED) +
+        row(0, 'x²', GRASS) + tx(434, 126, '+', 26) + row(1, '3x', PURPLE) + tx(434, 172, '+', 26) + row(2, '2x', '#4d9a58') + tx(434, 218, '+', 26) + row(3, '6', SEA) + path('M424 238 H616', MUTED, 3) + tx(522, 272, 'x² + 5x + 6', 27, MAIN) };
+    },
+    'box-steps': P => {
+      const rtl = language === 'ar', edge = 'stroke="#7c4a12" stroke-width="2.5" stroke-linejoin="round"', C = '#e0b07a', cm = v => q(v, 'cm');
+      const px = i => (i % 2 === (rtl ? 0 : 1) ? 320 : 0), py = i => i > 1 ? 224 : 0;
+      const panel = (i, name, inner) => at(px(i), py(i), frame(6, 6, 308, 212, LINE, 14, 'none', 2) + dot(rtl ? 288 : 32, 32, 17, MAIN) + `<text x="${rtl ? 288 : 32}" y="39" font-size="21" font-weight="bold" text-anchor="middle" fill="${CARD}">${num(i + 1)}</text>` + tx(160, 38, name, 22) + inner);
+      const s = 7, a = 90, b = 54, L = 20 * s, c = 3 * s;
+      const corners = draw => [[a, b], [a + L - c, b], [a, b + L - c], [a + L - c, b + L - c]].map(draw).join('');
+      const cross = `M${a + c} ${b} h${14 * s} v${c} h${c} v${14 * s} h${-c} v${c} h${-14 * s} v${-c} h${-c} v${-14 * s} h${c} Z`;
+      const tray = (cx, cy, k, deg) => {
+        const o = 3 * Math.cos(deg * Math.PI / 180), z = 3 * Math.sin(deg * Math.PI / 180), at3 = (u, v, h) => `${(cx + (u - v) * .87 * k).toFixed(1)} ${(cy + (u + v) * .42 * k - h * k).toFixed(1)}`;
+        const quad = (color, ...p) => fill('M' + p.map(v => at3(...v)).join(' L') + ' Z', color, edge);
+        return quad('#c08a55', [-7, -7, 0], [-7, 7, 0], [-7 - o, 7, z], [-7 - o, -7, z]) + quad('#cf9b63', [-7, -7, 0], [7, -7, 0], [7, -7 - o, z], [-7, -7 - o, z]) + quad(C, [-7, -7, 0], [7, -7, 0], [7, 7, 0], [-7, 7, 0]) +
+          quad('#d9a56c', [7, -7, 0], [7, 7, 0], [7 + o, 7, z], [7 + o, -7, z]) + quad('#eabf8d', [-7, 7, 0], [7, 7, 0], [7, 7 + o, z], [-7, 7 + o, z]);
+      };
+      const half = 38 * vPhase(P, .1, .6), full = mix(50, 90, vPhase(P, .5, .95));
+      return { h: 446, svg:
+        panel(0, say('The sheet', 'الورقة', 'La hoja', 'La feuille'), box(a, b, L, L, C, 0, edge) + corners(([x, y]) => box(x, y, c, c, '#fecdd3', 0, `stroke="${RED}" stroke-width="2.5" stroke-dasharray="5 4"`) + ink(x + c / 2, y + 17, num(3), 20, '#9f1239')) + ink(a + L / 2, b + L / 2 + 8, `${num(20)} × ${num(20)}`, 23, '#4a2a06') + '') +
+        panel(1, say('Cut the corners', 'قصّ الزوايا', 'Corta las esquinas', 'Couper les coins'), fill(cross, C, edge) + path(`M${a + c} ${b + c} h${14 * s} v${14 * s} h${-14 * s} Z`, '#7c4a12', 2.5, DASH) + span(a + c + 6, b + L / 2 + 16, a + L - c - 6, b + L / 2 + 16, '#7c4a12') + ink(a + L / 2, b + L / 2 + 4, cm(14), 22, '#4a2a06') + [[34, 62], [262, 62], [34, 176], [262, 176]].map(([x, y]) => box(x, y, c, c, '#fecdd3', 0, `stroke="${RED}" stroke-width="2"`)).join('')) +
+        panel(2, say('Fold up the sides', 'اطوِ الجوانب إلى أعلى', 'Dobla los lados', 'Relever les côtés'), tray(160, 138, 7.6, half) + path('M40 176 q-16 -26 -4 -52', RED, 4) + path('M27 134 L36 122 L46 133', RED, 4) + path('M280 176 q16 -26 4 -52', RED, 4) + path('M274 133 L284 122 L293 134', RED, 4)) +
+        panel(3, say('The open box', 'الصندوق المفتوح', 'La caja abierta', 'La boîte ouverte'), tray(146, 126, 8.4, full) + tx(66, 194, cm(14), 22) + tx(224, 194, cm(14), 22) + span(260, 102, 260, 128, RED) + tx(284, 84, cm(3), 22, RED)) };
+    },
+    'shopping-estimate': P => {
+      const items = [
+        x => box(x - 30, 26, 60, 76, BLUE, 5) + box(x - 30, 26, 11, 76, '#1e3a8a', 4) + box(x - 10, 42, 30, 20, '#fff', 3),
+        x => dot(x, 64, 38, '#f8fafc', 'stroke="#334155" stroke-width="2.5"') + fill('M' + times(5, k => polar(x, 64, 14, 90 + k * 72).join(' ') + ' ') + 'Z', '#334155') + times(5, k => path(`M${polar(x, 64, 14, 90 + k * 72)} L${polar(x, 64, 37, 90 + k * 72)}`, '#334155', 2.5)),
+        x => path(`M${x - 16} 40 q0 -22 16 -22 t16 22`, '#7f1d1d', 5) + box(x - 36, 36, 72, 66, RED, 14) + box(x - 24, 66, 48, 28, '#fb7185', 6) + path(`M${x - 24} 74 h48`, '#7f1d1d', 2)];
+      return { h: 232, svg: [[19, 20], [31, 30], [48, 50]].map(([v, r], i) => {
+        const x = 72 + i * 138, p = vPhase(P, i * .2, i * .2 + .4);
+        return items[i](x) + box(x - 28, 110, 56, 32, '#fffdf5', 6, 'stroke="#94a3b8" stroke-width="2"') + ink(x, 134, v, 23) + arrow(x, 150, x, 174, MAIN) + tx(x, 208, r, 29, MAIN) + (i ? tx(x - 69, 208, '+', 27) + tx(x - 69, 134, '+', 25) : '');
+      }).join('') + tx(434, 134, '= 98', 25) + tx(434, 208, '= 100', 27, MAIN) + at(0, 0, box(506, 100, 118, 58, '#86b98a', 6, 'stroke="#2f6b3a" stroke-width="2.5"') + dot(565, 129, 21, '#b8dcb9') + ink(565, 138, '100', 25, '#173d20')) + tx(565, 90, say('You have', 'معك', 'Tienes', 'Vous avez'), 21) + tx(565, 190, '✓', 28, GREEN) };
+    },
+    'mark-bonus': P => {
+      const rtl = language === 'ar';
+      return { h: 238, svg: [4, 3, 2, 1].map((m, i) => {
+        const x = 10 + (rtl ? 3 - i : i) * 158, add = 4 - m, p = vPhase(P, .1 + i * .15, .4 + i * .15);
+        return paper(x, 8, 146, 178) + dot(x + 73, 52, 32, 'none', `stroke="${RED}" stroke-width="4"`) + ink(x + 73, 61, `${m}/5`, 26, RED) + path(`M${x + 20} 96 h106`, '#cbd5e1', 3) +
+          times(5, k => { const cx = x + 21 + k * 26; return dot(cx, 118, 10, k < m ? BLUE : '#fff', `stroke="${k < m ? BLUE : '#94a3b8'}" stroke-width="2"`) + (k >= m && k < 4 ? dot(cx, 118, 10, AMBER, `opacity="${p}"`) : ''); }) +
+          ink(x + 73, 164, `+${add}`, 28, add ? '#b45309' : '#475569') + tx(x + 73, 220, `${m} + ${add} = 4`, 23, MAIN);
+      }).join('') };
+    },
+    'car-rental': P => {
+      const row = (y, days, price, color, start) => car(52, y + 50, color, 1.1) + times(days, i => at(0, 0, box(106 + i * 58, y, 52, 56, '#fffdf5', 6, `stroke="${color}" stroke-width="2.5"`) + box(106 + i * 58, y, 52, 17, color, 5) + ink(132 + i * 58, y + 44, price, 23), '', vPhase(P, start + i * .06, start + i * .06 + .12))) + tx(580, y + 39, `= ${days * price}`, 26, color);
+      const label = (y, s) => tx(309, y, s, 21);
+      return { h: 220, svg: label(26, say('6 days', '٦ أيام', '6 días', '6 jours')) + row(36, 6, 60, PURPLE, 0) + label(134, say('7 days', '٧ أيام', '7 días', '7 jours')) + row(144, 7, 50, TEAL, .4) + tx(580, 144, '✓', 27, GREEN) };
+    },
+    'sliding-ladder': P => {
+      const S = 52, x0 = 150, g = 258, foot = 3 + vPhase(P, .1, .9), top = Math.sqrt(25 - foot * foot);
+      const ladder = (f, t, opacity) => { const [x1, y1, x2, y2] = [x0 + f * S, g, x0, g - t * S], len = 5 * S, nx = (y1 - y2) / len * 9, ny = (x1 - x2) / len * 9;
+        return `<g opacity="${opacity}">` + path(`M${x1 - nx} ${y1 - ny} L${x2 - nx} ${y2 - ny} M${x1 + nx} ${y1 + ny} L${x2 + nx} ${y2 + ny} ` + times(9, i => { const k = (i + 1) / 10, a = mix(x1, x2, k), b = mix(y1, y2, k); return `M${a - nx} ${b - ny} L${a + nx} ${b + ny} `; }), WOOD, 5) + '</g>'; };
+      return { h: 314, svg: box(104, 14, 46, g - 14, '#c9826a') + path(times(11, i => `M104 ${34 + i * 21} h46 M${i % 2 ? 119 : 135} ${34 + i * 21} v21 `), '#f3d9cd', 2) + box(20, g, 600, 8, GRASS) +
+        ladder(foot, top, .38) + ladder(3, 4, 1) + tx(268, 128, q(5, 'm'), 24) + span(82, g - 4 * S, 82, g - 2, BLUE) + tx(46, g - 2 * S + 8, q(4, 'm'), 24, BLUE) + span(x0, g + 20, x0 + 3 * S - 4, g + 20, TEAL) + tx(x0 + 1.5 * S, g + 44, q(3, 'm'), 24, TEAL) +
+        arrow(x0 + 3 * S + 4, g + 20, x0 + 4 * S + 30, g + 20, RED, 5) + tx(x0 + 4 * S + 76, g + 30, q(2, 'm/s'), 24, RED) + arrow(176, 26, 176, 90, RED, 5) + tx(198, 50, '?', 30, RED) + person(520, g, BLUE, 1.7) };
+    },
+    'tank-filling': P => ({ h: 254, svg: [[0, 0], [.5, .32], [1, 2.33]].map(([t, litres], i) => {
+      const x = 28 + (language === 'ar' ? 2 - i : i) * 208, rate = 2 * t * (t * t + 1) ** 2, level = 44 * litres * vPhase(P, .1, .9), stream = Math.sqrt(rate) * 6;
+      return path(`M${x} 26 h54 q14 0 14 14 v10`, '#64748b', 13) + box(x + 28, 8, 8, 16, '#64748b') + box(x + 14, 4, 36, 8, RED, 4) + (stream ? box(x + 68 - stream / 2, 54, stream, 142, SEA, 3, 'fill-opacity=".75"') : '') +
+        box(x + 14, 198 - level, 140, level, SEA) + path(`M${x + 12} 78 V200 h144 V78`, MUTED, 5) + tx(x + 84, 242, `${q(t === .5 ? '½' : t, 'min')}`, 23) + tx(x + 116, 72, q(litres, 'L'), 24, BLUE);
+    }).join('') }),
+    'painted-panel': P => {
+      const S = 116, x0 = 90, y0 = 38, top = x => y0 + 2 * S - x * S, p = vPhase(P, .05, .9), w = 2 * S * p;
+      return { h: 300, svg: box(x0, y0, 2 * S, 2 * S, '#e9d8bf', 0, 'stroke="#8a6a45" stroke-width="4"') + path(times(7, i => { const k = (i + 1) * 29; return `M${x0} ${y0 + k} h${2 * S} `; }), '#d3bd9c', 2) +
+        fill(`M${x0} ${y0} H${x0 + w} V${top(2 * p)} L${x0} ${y0 + 2 * S} Z`, '#5b9bd5') + path(`M${x0} ${y0 + 2 * S} L${x0 + 2 * S} ${y0}`, '#7c2d12', 4) + frame(x0, y0, 2 * S, 2 * S, '#8a6a45', 0, 'none', 4) +
+        span(x0 + 13, y0 + 5, x0 + 13, y0 + 2 * S - 22, '#fff', 3) + ink(x0 + 50, y0 + 88, q(2, 'm'), 23, '#0b2545') + span(x0 + S, y0 + 5, x0 + S, y0 + S - 6, '#fff', 3) + ink(x0 + S + 34, y0 + 42, q(1, 'm'), 23, '#0b2545') + tx(x0 + 2 * S + 32, y0 + 10, q(0, 'm'), 23) +
+        tx(x0 + S, 26, q(2, 'm'), 23) + tx(50, y0 + S + 8, q(2, 'm'), 23) + ink(x0 + 1.5 * S, y0 + 1.5 * S, 'y = x', 23, '#7c2d12') +
+        person(500, 270, TEAL, 2.4) + path('M518 196 L470 118 H456', '#475569', 5) + box(424, 104, 34, 26, '#2563eb', 6) + fill('M560 238 h44 l-5 32 h-34 Z', '#94a3b8', 'stroke="#475569" stroke-width="2"') + oval(582, 238, 22, 6, '#5b9bd5') };
+    },
+    'plant-weeks': P => {
+      const S = 18, g = 222, X = w => 76 + w * 122, y = v => g - v * S, p = vPhase(P, 0, .6);
+      const plant = (x, h, ghost) => { const H = h * S; return `<g ${ghost ? 'opacity=".4"' : ''}>` + path(`M${x} ${g} V${g - H}`, '#2f7d4a', 6) + times(Math.max(1, Math.floor(h / 2)), i => { const b = g - 16 - i * 34; return fill(`M${x} ${b} q22 -22 34 -8 q-14 16 -34 8 M${x} ${b - 12} q-22 -22 -34 -8 q14 16 34 8 Z`, '#4d9a58'); }) + dot(x, g - H, 7, ghost ? MUTED : RED) + '</g>'; };
+      const pot = x => fill(`M${x - 26} ${g} h52 l-7 32 h-38 Z`, '#c2643f') + box(x - 30, g - 3, 60, 10, '#a34f2f', 2);
+      return { h: 290, svg: path(`M${X(0)} ${g + 32} H616`, MUTED, 3) + path(`M${X(0)} ${g} V22 ` + times(6, i => `M${X(0) - 7} ${y(i * 2)} h14 `), MUTED, 3) + times(6, i => tx(X(0) - 26, y(i * 2) + 7, i * 2, 20, MUTED)) + tx(X(0) + 30, 24, 'cm'.replace('cm', language === 'ar' ? 'سم' : 'cm'), 20, MUTED) +
+        [3, 4, 8].map((h, i) => plant(X(i + 1), h * vPhase(P, i * .15, i * .15 + .4)) + pot(X(i + 1)) + tx(X(i + 1) + (i === 1 ? 50 : -26), y(h) + (i === 1 ? 4 : -4), h, 23, RED)).join('') + plant(X(4), 10, true) + pot(X(4)) + tx(X(4) - 8, y(10) - 13, '10?', 23, MAIN) +
+        path(`M${X(0)} ${y(0)} L${mix(X(0), X(4), p)} ${y(10 * p)}`, MAIN, 4, DASH) + times(4, i => tx(X(i + 1), 282, say(`week ${i + 1}`, `الأسبوع ${num(i + 1)}`, `semana ${i + 1}`, `semaine ${i + 1}`), 20)) };
+    },
+    'faulty-toys': P => {
+      const bad = [6, 23, 48, 71], badB = [1, 4, 7, 11, 14, 18], p = vPhase(P, .2, .8);
+      const toys = (x, n, cols, list) => times(n, i => { const f = list.includes(i), a = x + i % cols * 33, b = 82 + Math.floor(i / cols) * 23; return car(a, b, f ? RED : '#94a3b8', .4) + (f ? `<g opacity="${p}">` + dot(a, b - 8, 14, 'none', `stroke="${RED}" stroke-width="2.5"`) + '</g>' : ''); });
+      const name = (x, s) => tx(x, 34, s, 23);
+      return { h: 330, svg: name(188, say('Workshop A: 80', 'الورشة A: ٨٠', 'Taller A: 80', 'Atelier A : 80')) + name(530, say('Workshop B: 20', 'الورشة B: ٢٠', 'Taller B: 20', 'Atelier B : 20')) +
+        frame(12, 48, 352, 200, MUTED, 12, 'none', 2) + toys(39, 80, 10, bad) + frame(436, 48, 188, 200, MUTED, 12, 'none', 2) + toys(464, 20, 5, badB) +
+        arrow(188, 254, 188, 280, RED) + arrow(530, 254, 530, 280, RED) + tx(188, 316, say('4 faulty', '٤ معيبة', '4 con defecto', '4 défectueux'), 24, RED) + tx(530, 316, say('6 faulty', '٦ معيبة', '6 con defecto', '6 défectueux'), 24, RED) };
+    },
+    'five-tosses': P => ({ h: 206, svg: times(32, i => {
+      const x = 6 + i % 8 * 79, y = 10 + Math.floor(i / 8) * 38, all = i === 0, shown = vPhase(P, i * .02, i * .02 + .2);
+      return `<g opacity="${shown}">` + (all ? box(x, y, 76, 30, 'rgba(5,150,105,.25)', 8, `stroke="${GREEN}" stroke-width="3"`) : '') + times(5, k => { const tails = i >> k & 1; return dot(x + 10 + k * 14, y + 15, 6, tails ? '#cbd5e1' : GOLD, `stroke="${tails ? '#64748b' : '#a16207'}" stroke-width="1.8"`); }) + '</g>';
+    }) + dot(150, 184, 9, GOLD, 'stroke="#a16207" stroke-width="2"') + tx(214, 191, say('heads', 'صورة', 'cara', 'face'), 22) + dot(388, 184, 9, '#cbd5e1', 'stroke="#64748b" stroke-width="2"') + tx(452, 191, say('tails', 'كتابة', 'cruz', 'pile'), 22) }),
+    'two-routes': P => {
+      const x = m => 40 + m * 24, p = vPhase(P, .05, .9);
+      const bus = (cx, y, color) => at(cx, y, box(-24, -32, 48, 26, color, 5) + times(4, i => box(-20 + i * 10.5, -27, 8, 9, '#dbeafe', 1)) + dot(-13, -5, 5.5, '#1f2937') + dot(13, -5, 5.5, '#1f2937'));
+      const route = (y, name, color, times3) => tx(66, y - 44, name, 22, color) + box(20, y - 4, 600, 26, ROAD, 4) + path(`M30 ${y + 9} H612`, '#fff', 2, 'stroke-dasharray="16 12"') + times3.map(m => bus(x(m * p), y + 12, color) + tx(x(m), y - 27, q(m, 'min'), 20)).join('');
+      return { h: 224, svg: route(70, say('Route A', 'المسار أ', 'Línea A', 'Ligne A'), TEAL, [12, 15, 18]) + route(178, say('Route B', 'المسار ب', 'Línea B', 'Ligne B'), RED, [10, 16, 22]) };
+    },
+    'wheel-stops': P => {
+      const S = 10.4, cx = 320, g = 262, cy = g - 12 * S, r = 10 * S;
+      const cabin = (x, y, c) => path(`M${x} ${y} v7`, INK, 3) + box(x - 14, y + 6, 28, 22, c, 5, 'stroke="#fff" stroke-width="2"');
+      const height = (x, angle, h, color, side) => path(`M${x} ${g} V${g - h * S}`, color, 3, DASH) + tx(x + side * 44, g - h * S + (h === 2 ? 2 : 18), q(h, 'm'), 24, color) + (angle === '' ? '' : tx(x + side * 44, g - h * S + (h === 2 ? -24 : -10), angle, 20, MUTED));
+      const spin = 360 * vPhase(P, 0, .95);
+      return { h: 280, svg: box(20, g, 600, 8, GRASS) + path(`M${cx} ${cy} L${cx - 50} ${g} M${cx} ${cy} L${cx + 50} ${g}`, '#64748b', 7) + dot(cx, cy, r, 'none', `stroke="${PURPLE}" stroke-width="6"`) + path(times(8, i => `M${cx} ${cy} L${polar(cx, cy, r, i * 45 + spin)} `), MUTED, 2) + dot(cx, cy, 9, PURPLE) +
+        [[0, RED], [90, AMBER], [180, TEAL], [270, BLUE]].map(([a, c]) => cabin(...polar(cx, cy, r, a), c)).join('') +
+        height(cx + r + 24, '0°', 12, RED, 1) + height(cx - r - 24, '180°', 12, TEAL, -1) + tx(cx + 66, 30, '90°', 20, MUTED) + tx(cx + 130, 42, q(22, 'm'), 24, AMBER) + tx(cx + 86, 254, q(2, 'm'), 24, BLUE) + tx(cx - 86, 254, '270°', 20, MUTED) };
+    },
+    'counted-solids': P => {
+      const phi = (1 + Math.sqrt(5)) / 2, signs = [-1, 1];
+      const cube = signs.flatMap(a => signs.flatMap(b => signs.map(c => [a, b, c])));
+      const twenty = signs.flatMap(a => signs.flatMap(b => [[0, a, b * phi], [a, b * phi, 0], [b * phi, 0, a]]));
+      const turn = .5 + .5 * vPhase(P, 0, 1);
+      const solid = (points, edge, size, cx, counts) => {
+        const see = ([x, y, z]) => { const a = turn, b = .42, X = x * Math.cos(a) + z * Math.sin(a), Z = -x * Math.sin(a) + z * Math.cos(a); return [X, y * Math.cos(b) - Z * Math.sin(b), y * Math.sin(b) + Z * Math.cos(b)]; };
+        const v = points.map(see), n = v.length, far = (i, j) => Math.hypot(...v[i].map((k, m) => k - v[j][m])), joined = (i, j) => Math.abs(far(i, j) - edge) < 1e-6;
+        const spot = i => `${(cx + v[i][0] * size).toFixed(1)} ${(104 - v[i][1] * size).toFixed(1)}`;
+        /* A side of the solid is a plane with every corner on one side of it. */
+        const lit = new Set(), sides = [];
+        for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) for (let k = j + 1; k < n; k++) {
+          const [a, b] = [v[j].map((t, m) => t - v[i][m]), v[k].map((t, m) => t - v[i][m])];
+          let N = [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]];
+          const gaps = v.map(t => t.reduce((sum, c, m) => sum + (c - v[i][m]) * N[m], 0));
+          if (gaps.some(t => t > 1e-6) && gaps.some(t => t < -1e-6)) continue;
+          if (gaps.some(t => t > 1e-6)) N = N.map(t => -t);
+          if (N[2] <= 1e-6) continue;
+          const on = gaps.flatMap((t, m) => Math.abs(t) < 1e-6 ? [m] : []), mid = [0, 1].map(m => on.reduce((sum, t) => sum + v[t][m], 0) / on.length);
+          const ring = on.sort((s, t) => Math.atan2(v[s][1] - mid[1], v[s][0] - mid[0]) - Math.atan2(v[t][1] - mid[1], v[t][0] - mid[0]));
+          if (!sides.some(s => s.key === [...ring].sort().join())) sides.push({ key: [...ring].sort().join(), ring, light: N[2] / Math.hypot(...N) });
+          ring.forEach((s, m) => { const t = ring[(m + 1) % ring.length]; lit.add([s, t].sort().join()); });
+        }
+        const pairs = v.flatMap((_, i) => v.flatMap((_, j) => i < j && joined(i, j) ? [[i, j]] : []));
+        return pairs.filter(e => !lit.has([...e].sort().join())).map(([i, j]) => path(`M${spot(i)} L${spot(j)}`, MUTED, 2, 'stroke-dasharray="4 6"')).join('') +
+          sides.map(s => fill('M' + s.ring.map(spot).join(' L') + ' Z', '#6366f1', `fill-opacity="${.15 + .3 * s.light}"`)).join('') + pairs.filter(e => lit.has([...e].sort().join())).map(([i, j]) => path(`M${spot(i)} L${spot(j)}`, '#6366f1', 4)).join('') + v.map((_, i) => { const [a, b] = spot(i).split(' '); return dot(a, b, 5.5, AMBER, 'stroke="#7c4a12" stroke-width="1.5"'); }).join('') +
+          tx(cx, 222, counts + ' = 2', 23);
+      };
+      return { h: 236, svg: solid(cube, 2, 47, 106, '8 − 12 + 6') + solid([[1, 1, 1], [1, -1, -1], [-1, 1, -1], [-1, -1, 1]], Math.sqrt(8), 52, 318, '4 − 6 + 4') + solid(twenty, 2, 44, 526, '12 − 30 + 20') };
+    },
+    'open-scissors': P => {
+      const pair = (cx, wide) => {
+        const cy = 122, blade = (a, flip) => at(cx, cy, fill('M-8 -4 L120 -9 L146 0 L120 5 L-8 6 Z', '#cbd5e1', 'stroke="#475569" stroke-width="2"') + box(-66, -6, 62, 12, RED, 4) + oval(-88, 13 * flip, 26, 19, 'none', `stroke="${RED}" stroke-width="10"`), `rotate(${a})`);
+        const w = wide / 2;
+        return fill(`M${cx} ${cy} L${polar(cx, cy, 50, w)} ${arc(cx, cy, 50, w, -w).slice(1).split(' L').map(v => 'L' + v).join(' ')} Z`, TEAL, 'fill-opacity=".35"') + fill(`M${cx} ${cy} L${polar(cx, cy, 50, 180 - w)} ${arc(cx, cy, 50, 180 - w, 180 + w).slice(1).split(' L').map(v => 'L' + v).join(' ')} Z`, TEAL, 'fill-opacity=".35"') +
+          blade(-w, -1) + blade(w, 1) + dot(cx, cy, 6, '#334155') + tx(cx + 84, cy + 8, Math.round(wide) + '°', 24, TEAL);
+      };
+      return { h: 246, svg: pair(136, 50) + pair(452, mix(50, 90, vPhase(P, .1, .9))) };
+    },
+    'road-over-rails': P => {
+      const p = vPhase(P, 0, .8), slope = 1 / Math.tan(Math.PI / 3), y1 = 82, y2 = 190, xAt = y => 330 + (136 - y) * slope;
+      const rail = y => box(20, y - 5, 600, 10, '#475569', 2), mark = (y, o) => { const x = xAt(y); return `<g opacity="${o}">` + fill(`M${x} ${y} L${arc(x, y, 62, 0, 60).slice(1)} Z`, AMBER, 'fill-opacity=".55"') + '</g>' + tx(x + 92, y - 20, '60°', 25); };
+      return { h: 272, svg: times(19, i => box(34 + i * 32, y1 - 22, 12, y2 - y1 + 44, '#b58a5f', 2, 'fill-opacity=".7"')) + rail(y1) + rail(y2) +
+        path(`M${xAt(262)} 262 L${xAt(10)} 10`, ROAD, 40, 'style="stroke-linecap:butt"') + path(`M${xAt(258)} 258 L${xAt(14)} 14`, '#fff', 3, 'stroke-dasharray="14 11"') + [y1, y2].map(y => path(`M${xAt(y) - 34} ${y} H${xAt(y) + 74}`, '#1f2937', 5)).join('') + mark(y1, p) + mark(y2, p) + car(560, 262, RED, .9) };
     },
     /* ---- functions ---- */
     'car-park': P => ({ h: 232, svg: box(0, 90, 640, 90, ROAD) + [1, 2, 4, 8].map((h, i) => {

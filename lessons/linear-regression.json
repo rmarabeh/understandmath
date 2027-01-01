@@ -56,43 +56,13 @@
     },
     {
       "t": "visual",
-      "kind": "fn",
-      "xr": [
-        0,
-        4
-      ],
-      "yr": [
-        0,
-        10
-      ],
-      "xstep": 1,
-      "ystep": 2,
-      "curves": [
-        {
-          "f": "2.5*x",
-          "label": "ŷ = 2.5x",
-          "lx": 3.1
-        }
-      ],
-      "points": [
-        {
-          "x": 1,
-          "y": 3
-        },
-        {
-          "x": 2,
-          "y": 4
-        },
-        {
-          "x": 3,
-          "y": 8
-        }
-      ],
+      "kind": "scene",
+      "scene": "plant-weeks",
       "caption": {
-        "en": "The dots are the measurements. The line passes between them.",
-        "ar": "النقاط هي القياسات، والخط يمر بينها.",
-        "es": "Los puntos son las medidas. La recta pasa entre ellos.",
-        "fr": "Les points sont les mesures. La droite passe entre eux."
+        "en": "The red dots are the measured heights. The dashed line $ŷ = 2.5x$ passes between them. Follow it to week 4 to estimate the next height.",
+        "ar": "النقاط الحمراء هي الارتفاعات المقاسة. ويمر الخط المتقطع $ŷ = 2.5x$ بينها. تابعه إلى الأسبوع ٤ لتقدّر الارتفاع التالي.",
+        "es": "Los puntos rojos son las alturas medidas. La recta discontinua $ŷ = 2.5x$ pasa entre ellos. Síguela hasta la semana 4 para estimar la próxima altura.",
+        "fr": "Les points rouges sont les hauteurs mesurées. La droite en pointillés $ŷ = 2.5x$ passe entre eux. Suivez-la jusqu’à la semaine 4 pour estimer la prochaine hauteur."
       }
     },
     {

@@ -157,42 +157,13 @@
     },
     {
       "t": "visual",
-      "kind": "chart",
-      "max": 2,
-      "items": [
-        {
-          "label": {
-            "en": "cube 8 − 12 + 6",
-            "ar": "المكعب ٨ − ١٢ + ٦",
-            "es": "cubo 8 − 12 + 6",
-            "fr": "cube 8 − 12 + 6"
-          },
-          "value": 2
-        },
-        {
-          "label": {
-            "en": "tetrahedron 4 − 6 + 4",
-            "ar": "رباعي الأوجه ٤ − ٦ + ٤",
-            "es": "tetraedro 4 − 6 + 4",
-            "fr": "tétraèdre 4 − 6 + 4"
-          },
-          "value": 2
-        },
-        {
-          "label": {
-            "en": "icosahedron 12 − 30 + 20",
-            "ar": "عشروني الوجوه ١٢ − ٣٠ + ٢٠",
-            "es": "icosaedro 12 − 30 + 20",
-            "fr": "icosaèdre 12 − 30 + 20"
-          },
-          "value": 2
-        }
-      ],
+      "kind": "scene",
+      "scene": "counted-solids",
       "caption": {
-        "en": "Different shapes, same answer: V − E + F = 2.",
-        "ar": "أشكال مختلفة والإجابة نفسها: V − E + F = 2.",
-        "es": "Formas distintas, misma respuesta: V − E + F = 2.",
-        "fr": "Des formes différentes, la même réponse : V − E + F = 2."
+        "en": "A cube, a tetrahedron and an icosahedron. Count the corners, take away the edges, then add the faces. The answer is always 2.",
+        "ar": "مكعب، ورباعي وجوه، وعشريني وجوه. عُدّ الرؤوس، واطرح الأحرف، ثم أضف الوجوه. الناتج دائماً ٢.",
+        "es": "Un cubo, un tetraedro y un icosaedro. Cuenta los vértices, resta las aristas y suma las caras. El resultado siempre es 2.",
+        "fr": "Un cube, un tétraèdre et un icosaèdre. Comptez les sommets, retirez les arêtes, puis ajoutez les faces. Le résultat est toujours 2."
       }
     },
     {
